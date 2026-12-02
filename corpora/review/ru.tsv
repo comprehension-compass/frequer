@@ -7701,3 +7701,2114 @@ Fox News	drop	Latin script, brand
 Южная Азия	pending-names	region
 аль-Багдади	drop	personal name
 квитанцие	merge:квитанция	cut-off lemma, nominative singular
+# round 2 (cascade into the 40.5k window)
+одноименний	merge:одноимённый	misspelt ending and missing ё; the lemma is одноимённый
+спиртова	merge:спиртовой	the written form is the masculine спиртовой
+Алтая	merge:Алтай	place name filed under the genitive (call 10); the names list decides Алтай
+Гаага	pending-names	city
+Диксон	pending-names	settlement; the examples are the place
+Дюссельдорф	pending-names	city
+Компресс	merge:компресс	common noun tagged as a name
+Конрад	drop	personal name
+Мансур	drop	personal name
+Мел	merge:мел	common noun (chalk) tagged as a name
+ПЗУ	drop	abbreviation of a phrase (постоянное запоминающее устройство) with no examples (call 6)
+ПКМ	drop	abbreviation of a phrase (правая кнопка мыши) and computer jargon (call 6)
+Панам	merge:Панама	cut-off place name; its nominative is Панама
+Саск	drop	anime character (Саске), not a common word
+Твен	drop	surname
+ФФУ	drop	national football federation, no examples
+Ферма	merge:ферма	common noun (farm) tagged as a name
+Хеллоуин	keep	holiday
+ЮВАО	drop	regional subdivision of Moscow
+Юрген	drop	personal name
+ацетилсалициловый	keep	standard dictionary form of an everyday medical term (ацетилсалициловая кислота)
+дичиа	merge:дичь	garbled form of дичи
+ефим	drop	personal name
+камешк	merge:камешек	cut-off lemma of the diminutive камешек, which is an ordinary word
+митральний	merge:митральный	misspelt ending
+по-особенному	keep	real hyphenated adverb
+проездний	merge:проездной	misspelt ending
+Анчелотти	drop	surname
+Висконсин	pending-names	US state
+ГФС	drop	Ukrainian state fiscal service, not a top foreign institution
+Земль	merge:земля	the only form is землей, so it is the common noun земля
+Исаева	drop	surname
+Мути	drop	surname, no examples
+Невад	merge:Невада	cut-off place name; its nominative is Невада
+Нетаньяху	drop	surname
+Оле	drop	name or interjection, no examples
+ПСВ	drop	sports club
+Полис	merge:полис	insurance policy and ordinary word; the forms are of the common noun
+РУБ	drop	unit symbol
+Совмин	keep	council of ministers, a state body frequent in news
+Фобос	drop	club and weather-centre name in examples, a brand rather than the moon
+Шнур	merge:шнур	common noun "cord" mistaken for a name
+кайт	keep	real loan (kitesurfing), not spam
+клеений	merge:клееный	misspelt ending, forms are клееного/клееному
+ненормативний	merge:ненормативный	misspelt ending, forms are ненормативного
+полминута	keep	real word (half a minute); "полминуты" is its genitive form, which is the usual way it is written, so the nominative lemma is the standard dictionary form
+прячёт	merge:прятать	conjugated form filed as a lemma
+ГОК	drop	abbreviation of a phrase (горно-обогатительный комбинат) and mining jargon (call 6)
+Гранит	merge:гранит	common noun, lower-case forms
+Дакар	pending-names	city (also the rally)
+Даши	drop	personal name
+Дрю	drop	personal name
+Ибица	pending-names	island
+Кайрат	drop	personal name
+Лукьяненко	drop	surname
+Нахимов	drop	surname/historical figure
+Петухов	drop	surname
+Приказ	merge:приказ	common noun, forms приказа/приказов
+Саркисян	drop	surname
+Сахара	pending-names	desert/region
+Тигипко	drop	surname
+Ярко	merge:ярко	common adverb written lower case
+абинский	drop	adjective from a small town
+выдельный	merge:выделить	short participle выделен, perfective
+кавказскый	merge:кавказский	misspelt ending
+какому-нибудь	merge:какой-нибудь	dative form filed as a lemma
+карточний	merge:карточный	misspelt ending
+лофер	keep	established loan, plural use is natural
+масс-медиа	keep	real hyphenated word
+организационно-методический	keep	real hyphenated adjective
+пространственно-временный	merge:пространственно-временной	standard form of the hyphenated adjective
+ростовый	keep	real adjective (ростовые куклы)
+стусло	keep	real word (mitre box); low diversity alone does not drop a real word
+товаросопроводительный	keep	real adjective, lemma is the dictionary form
+уп	drop	abbreviation, no examples
+Аль-Каиды	merge:Аль-Каида	genitive filed as the lemma; it is an organisation, not a place
+Анализа	merge:анализ	common noun, plural анализы
+Воробьева	drop	surname
+Ворон	merge:ворон	common noun "raven"
+Джейкоб	drop	personal name
+Коломбо	pending-names	city
+Майами	pending-names	city
+Меланья	drop	person's first name
+Ноутбуки	merge:ноутбук	common noun, plural filed as a name
+Рог	merge:рог	common noun mistaken for a name
+Фонтанки	merge:Фонтанка	river name in the genitive; the names list decides it
+гениталия	keep	real word, normally plural; the lemma is the dictionary form
+зои	drop	genitive of the first name Зоя
+подскажитеь	merge:подсказать	imperative form with a stray letter
+сертифицированний	merge:сертифицированный	misspelt ending; "certified" is in everyday use as an adjective (call 13 pattern)
+Антону	drop	person's first name
+Аркан	merge:аркан	common word (lasso, tarot arcanum)
+Багратион	drop	historical person
+ДОМА	drop	all caps with no examples, and two readings (the adverb дома and forms of дом) (call 12)
+Кешер	drop	spam-like jargon, no clear real-word sense
+Ковров	pending-names	town
+Мао	drop	person's name
+Мельникова	drop	surname
+Семашко	drop	surname, also used for a street name
+Силуэт	merge:силуэт	capitalised common word used as a brand
+Сокол	drop	forms are mostly the surname Соколов; the common noun сокол is filed apart in lower case
+Харт	drop	surname
+вице-премьер-министр	keep	real hyphenated word
+гиалуроновий	merge:гиалуроновый	misspelt adjective ending
+дизайн-студия	keep	real hyphenated word
+дочёрный	merge:дочерний	standard adjective, written with е
+мотивй	merge:мотив	broken lemma
+предикат	keep	real word
+речк	merge:речка	cut-off lemma
+спиец	merge:спица	garbled lemma, forms are from спица
+черепый	merge:череп	garbled lemma, all forms are череп
+Баба	merge:баба	common noun mistaken for a name
+Валя	drop	first name
+Вложения	merge:вложение	common noun, plural filed as a name
+Гений	merge:гений	common noun mistaken for a name
+Гога	drop	first name
+Квят	drop	surname
+Максимилиан	drop	first name
+Мэрия Москвы	keep	multi-word entry, not clearly broken
+Мюррей	drop	surname
+Олланд	drop	surname (Hollande), a person
+Партизан	merge:партизан	common word "partisan", not a name
+Ржев	pending-names	city
+Розанов	drop	surname
+Серебряков	drop	surname
+Фурье	drop	surname (Fourier), a person
+Хусейн	drop	personal name
+Чацкий	drop	fictional character
+Эльзы	drop	personal name (Эльза)
+атрибутик	merge:атрибутика	the lemma is cut off
+воложинскый	drop	forms are a surname or small-town adjective, with a misspelt lemma
+кльный	merge:клён	all forms are клен, i.e. клён without the dots
+ларьк	merge:ларёк	cut-off lemma; forms are ларьков, ларька, ларьками
+лепный	merge:лепной	the stressed ending is лепной; the forms are лепной, лепные
+личик	merge:лицо	cut-off lemma of личико, a productive diminutive of лицо
+мавзоль	merge:мавзолей	cut-off lemma
+мотивированний	merge:мотивированный	misspelt ending; мотивированный is lexicalised
+набивный	merge:набивной	the stressed ending is набивной
+цервикальний	merge:цервикальный	misspelt ending
+Бари	pending-names	city (Bari)
+Боржоми	pending-names	town in Georgia (the mineral water brand shares the name)
+Брэдбери	drop	surname, a person
+Ваз	drop	ВАЗ company acronym or the genitive plural of ваза, with no examples
+Донна	drop	personal name
+Звенигород	pending-names	city
+Идлиб	pending-names	city/province in Syria
+Ки	drop	fragment, no examples
+Комарова	drop	surname
+Лебедь	merge:лебедь	common word "swan"; all forms are lower case
+Леночка	drop	personal name (diminutive)
+Метрика	merge:метрика	common word (birth record, metric)
+Мытищах	merge:Мытищи	place name under an oblique case
+О	drop	abbreviation "о.", ambiguous
+Определим	merge:определить	conjugated form of a verb
+ПИН-код	keep	real hyphenated word, ordinary in daily life
+ПРООН	drop	specialist UN agency
+Панама	pending-names	country/city, as the forms show
+Пифагор	drop	historical person
+РГГУ	drop	a university, but not at the national-fame level of the call 5 list
+Царя	merge:царь	oblique case of a common noun
+Энгельсе	merge:Энгельс	place name filed under an oblique case; the names list decides
+герметикий	merge:герметик	noun in the instrumental, filed as a broken adjective
+заездыа	merge:заезд	noun заезд, plural written, stray letter in the lemma
+носилка	merge:носилки	plural-only noun
+паренхимый	merge:паренхима	noun in the genitive, filed as a broken adjective
+реблог	drop	social-media jargon, concentrated in few documents, no examples
+Бонни	drop	personal name
+Древний	merge:древний	adjective in "в Древнем Египте", mistagged as a name
+Лель	drop	folklore and opera character; the forms леля are mostly the name Леля, not a deity of worship
+МАО	drop	pharmacology acronym (моноаминоксидаза) and also the name Мао
+Мусаев	drop	surname
+Мясников	drop	surname
+Ревизор	merge:ревизор	title that is also a common noun; file it under the common word (call 11)
+СРЕДСТВА	merge:средство	all-caps common word, plain reading
+Соколовский	drop	surname
+Стэн	drop	personal name
+Эдисон	drop	surname and a company
+калифорнийскый	merge:калифорнийский	adjective for a major region, written in oblique forms
+свинцо	merge:свинец	instrumental of свинец, cut-off lemma
+солнышкоа	merge:солнышко	stray letter; солнышко is an ordinary word with its own affectionate sense
+ушыд	merge:уйти	garbled lemma of the participle ушедший, which is not lexicalised
+чип-тюнинг	keep	real hyphenated established loan
+АСИ	drop	organisation acronym, no examples
+Виталия	drop	personal name (Виталий/Виталия)
+Гавайях	merge:Гавайи	place name filed under the locative (call 10)
+Данте	drop	historical person
+Кембридж	pending-names	city name
+МВ	drop	two-letter abbreviation, no examples
+Малфой	drop	fictional character
+Мерлен	drop	brand (Леруа Мерлен)
+ОГ	drop	two-letter abbreviation, no examples
+Пенни	drop	personal name
+Релиф	drop	brand or name, few documents
+Снежинск	pending-names	city name
+Ти	drop	fragment or name, no examples
+воротничк	merge:воротничок	cut-off lemma
+день-два	keep	real hyphenated expression
+пассажиропотка	merge:пассажиропоток	garbled lemma
+представительскый	merge:представительский	misspelt adjective ending
+топ-менеджмент	keep	established hyphenated loan
+четверенька	merge:четвереньки	plural-only idiom (на четвереньках), lemma cut wrong
+Бикини	merge:бикини	common word mistaken for a name
+Добкин	drop	person's surname
+КИА	drop	car brand
+Маэ	drop	unclear name with no examples and low diversity
+Паттайе	merge:Паттайя	place name in the locative; the names list decides
+Пришвин	drop	writer's surname
+Робинсон	drop	surname
+Того	pending-names	country Togo; all forms are lower-case "того", no examples
+Умар	drop	first name
+Флинн	drop	surname
+Южный Кавказ	pending-names	region name
+амлодипин	drop	specialist drug name found only in medical leaflets
+вобщий	merge:в общем	misspelling of the multi-word unit в общем
+гениталие	merge:гениталии	plural-only noun, wrongly cut
+пляск	merge:пляска	cut-off lemma
+поп-музыка	keep	real hyphenated word
+путевий	merge:путевой	misspelt adjective ending
+сестринскый	merge:сестринский	misspelt adjective ending
+смоченнь	merge:смочить	non-lexicalised participle, perfective verb
+хвостовый	merge:хвостовой	misspelt ending; the stressed -ой form is the one written
+Вуд	drop	surname
+Дарт	drop	name or character
+Заемщик	merge:заёмщик	common noun mistaken for a name; ё spelling
+Климент	drop	papal or first name
+МФ	drop	ambiguous abbreviation, no examples
+Мик	drop	first name
+Солнечногорск	pending-names	town name
+ФИДЕ	drop	chess federation, specialist body
+Хейли	drop	first name or surname
+блеский	merge:блеск	cut lemma, form блеском
+вверх-вниз	keep	real hyphenated adverb
+выкройк	merge:выкройка	cut-off lemma
+гн	merge:гном	forms are mostly гном (272) and the example is a gnome; abbreviation гн (господин) is the minority, logged for the lemmatiser (call 12)
+ие	drop	splitter junk
+коленк	merge:коленка	cut-off lemma
+куда-либо	keep	real hyphenated pronoun
+мало-мальски	keep	real hyphenated word
+ненамный	merge:ненамного	written only as the adverb
+переброск	merge:переброска	cut-off lemma
+сенсорний	merge:сенсорный	misspelt ending; forms are сенсорного/сенсорному of сенсорный
+Алексей Улюкаев	drop	person name (former minister)
+Архипов	drop	surname
+ВВЦ	keep	famous Moscow exhibition complex (landmark, ВДНХ's former name)
+ВКО	drop	ambiguous abbreviation, no examples (ВКО/Восточно-Казахстанская область, Воздушно-космическая оборона)
+Восток	merge:восток	common word capitalised in Дальний Восток and in headings
+ГМК	drop	company acronym (Норникель) / specialist abbreviation
+Дитрих	drop	surname
+КДК	drop	minor sports body acronym (Ukrainian football federation committee)
+Киреев	drop	surname
+Лиам	drop	first name
+Лубянка	pending-names	Moscow square and street, so a place name for the names list
+Любителей	merge:любитель	plural genitive of common noun filed as name
+Мелодрама	merge:мелодрама	common noun (genre) capitalised in headings
+Минрегион	keep	federal ministry people read about
+Мультиварка	merge:мультиварка	common appliance noun mistaken for name
+Норд	merge:норд	common word (north, nautical) / brand name; real word lower case
+Ньюкасл	pending-names	city (the club sense is in the examples, but the place name goes to the names list)
+Полюс	merge:полюс	common noun (pole) tagged as name
+Тигран	drop	first name
+иракскый	merge:иракский	misspelt ending
+мешочк	merge:мешочек	cut-off lemma, forms мешочков/мешочка of мешочек
+сам-то	keep	real hyphenated word
+финансово-экономическый	merge:финансово-экономический	misspelt ending
+Автоматическая	merge:автоматический	adjective capitalised in a bibliography title, feminine form
+ДМ	drop	two-letter abbreviation (дм unit symbol), no examples
+Камиль	drop	first name
+Карпатах	merge:Карпаты	place name filed under the locative (call 10)
+Каспия	merge:Каспий	place name filed under the genitive (call 10)
+Крейг	drop	first name
+Магнус	drop	first name
+Марфа	drop	first name
+Ми	drop	name/note fragment, no examples
+Нефтехимик	merge:нефтехимик	common noun (petrochemist) used as a club name; the real word is lower case
+Нин	drop	fragment of a first name (Нина), no examples
+Сулейманов	drop	surname
+Фрейзер	drop	surname
+Чудинов	drop	surname
+Шукшин	drop	surname of a person
+Эльба	pending-names	river
+крепежаа	merge:крепёж	genitive of крепёж (ё, extra letter garble)
+наибольшый	merge:наибольший	misspelt ending; standard adjective наибольший
+педикюраа	merge:педикюр	genitive form, garbled lemma
+полостный	keep	real adjective; lemma standard form
+приспособльный	merge:приспособленный	broken lemma; forms are приспособлен (short form of приспособленный)
+северо-Западной	merge:северо-западный	mixed case, oblique form; real hyphenated adjective
+стоп-сигнал	keep	real hyphenated word
+Арни	drop	personal name
+Березин	drop	surname
+Бритни	drop	personal name
+Дидье	drop	personal name
+Зураб	drop	personal name
+Карма	merge:карма	common word mistagged as name
+Карфаген	pending-names	ancient city; place name
+Кровля	merge:кровля	common noun mistagged as name
+Кулинария	merge:кулинария	common noun mistagged as name
+Мурашко	drop	surname (minister, person)
+Панков	drop	surname
+Ростуризм	keep	federal agency ordinary people read about
+Софт	merge:софт	common loan word mistagged as name
+Хром	merge:хром	common word (chrome/chromium; also хромой forms minority)
+Цоя	drop	surname in genitive (person)
+Щёлкунчик	drop	title of a work
+Эли	drop	personal name
+военно-спортивный	keep	real hyphenated adjective
+логистическый	merge:логистический	misspelt ending
+поберь	merge:побрать	побери is the imperative of побрать in чёрт побери
+предраковый	keep	real adjective, standard dictionary form
+Адмирала	merge:адмирал	common noun in oblique case; street name on common noun
+Артемовск	pending-names	town
+Гвинеи	merge:Гвинея	place name filed under the genitive (call 10)
+Досуг	merge:досуг	common noun mistagged as name
+Европой	merge:Европа	place name filed under the instrumental (call 10)
+Каспер	drop	personal name
+Корсаков	drop	surname
+Красноармейск	pending-names	town
+Митрохин	drop	surname
+Монумент	merge:монумент	common noun mistagged as name
+Мохаммад	drop	personal name
+Полоцк	pending-names	town
+Томь	pending-names	river name; the club is named after the river, so the names list decides
+ЭТОГО	merge:этот	capitalised form of the pronoun этого
+абатмент	keep	real dental term, spammy examples only
+водохранильищ	merge:водохранилище	misspelt lemma, forms are водохранилищ
+голышой	merge:голышом	adverb written голышом
+гражданско-правовий	merge:гражданско-правовой	misspelt adjective ending
+приписный	merge:приписной	standard masculine form is приписной
+разогрёв	keep	real noun, lemma with ё is standard and text drops the dots
+стяжный	merge:стяжной	standard masculine form is стяжной
+таможенно-тарифный	keep	real hyphenated adjective
+центризбиркий	merge:центризбирком	broken lemma, written центризбирком
+штурмовый	merge:штурмовой	standard masculine form is штурмовой
+Артуро	drop	personal name
+Ася	drop	personal name
+Аюрведа	merge:аюрведа	common word capitalised by the tagger
+БПП	drop	minor foreign party
+Владимир Кличко	drop	person
+Ворошилов	drop	person
+Джамал	drop	person
+ИЖ	drop	brand
+Инвест	drop	company or brand name
+Ирис	merge:ирис	common word (iris, sweet) used as a brand in the examples
+Лиман	pending-names	town name
+Мендес	drop	surname
+Металла	merge:металл	plural or oblique form of металл
+НКР	drop	abbreviation of a phrase, no examples
+Ренат	drop	first name
+Усманов	drop	surname
+ЭТОМ	merge:этот	capitalised form of the pronoun этом
+гемат	merge:гематома	cut-off lemma, form гематом
+жмый	merge:жмых	broken lemma, written жмых
+мы-то	keep	real hyphenated word
+нейтропение	merge:нейтропения	wrong ending, nominative is нейтропения
+сложий	merge:сложить	сложа is the gerund of сложить
+сосочк	merge:сосочек	cut-off lemma, nominative singular is сосочек
+сумерк	merge:сумерки	plural-only noun, cut-off lemma
+энергосбытовый	merge:энергосбытовой	standard masculine form is энергосбытовой
+Адыгеа	merge:Адыгея	oblique form адыгее, place decided by the names list
+Аптека	merge:аптека	common word capitalised by the tagger
+Булл	drop	surname or name, not a learner word
+Генпрокурор	merge:генпрокурор	common noun capitalised by tagger; lower-case lemma
+Гкал	drop	unit symbol
+ИЗОБРЕТЕНИЯ	merge:изобретение	all-caps plural of common noun, no examples
+Инцест	merge:инцест	common word capitalised by tagger
+Иов	drop	biblical person, not deity
+Клеопатра	drop	historical person
+Нино	drop	personal name
+Протасов	drop	surname
+Стирка	merge:стирка	common noun, laundry
+Тосно	pending-names	town
+Ухта	pending-names	city
+Холодильник	merge:холодильник	common noun capitalised
+Штайнмайер	drop	person surname
+административно-хозяйственный	keep	real hyphenated adjective
+блатный	keep	standard dictionary lemma
+внутридомовый	keep	standard adjective lemma
+газоопасный	keep	standard adjective lemma
+географическый	merge:географический	misspelt ending
+говяжьий	keep	standard dictionary lemma of говяжьего/говяжьим; the citation flag is an artefact of oblique-only use
+улучший	merge:улучшать	gerund улучшая filed under cut-off lemma; imperfective as written
+эозинофил	keep	standard noun lemma, medical but real
+Адаптер	merge:адаптер	common noun capitalised
+Богданович	pending-names	town (also surname) in examples
+Дегтярев	drop	surname
+Замки	merge:замок	plural of common noun; lock/castle majority unclear
+Зрелая	merge:зрелый	common adjective capitalised
+Ил	merge:ил	common noun silt
+Исмаил	drop	personal name
+Кабан	merge:кабан	common noun, zodiac animal
+Константиновна	drop	patronymic
+Копейск	pending-names	city
+Кулаков	drop	surname
+МСБ	drop	domain jargon acronym
+Мосфильм	keep	famous national film studio, cultural institution
+Мотивация	merge:мотивация	common noun capitalised
+Пятидесятница	keep	religious holiday
+РВ	drop	two-letter abbreviation, no examples
+Сашка	drop	personal name
+Сеченов	drop	surname
+Тирасполь	pending-names	city
+Укрзализныця	drop	foreign state company, not established in Russian and not a top foreign state institution under rule 4
+Фостер	drop	surname
+Центральный банк России	keep	famous national institution
+анимационний	merge:анимационный	misspelt adjective ending
+дочк	merge:дочка	cut-off lemma, forms are дочка
+куличиа	merge:кулич	broken lemma, forms are куличи
+лм	drop	abbreviation/unit, no examples
+многочлен	keep	real mathematical term
+перечна	merge:перечный	forms are перечной (adj.)
+уничтожий	merge:уничтожать	gerund of уничтожать
+флагманскый	merge:флагманский	misspelt adjective
+Ачинск	pending-names	city
+ВМЕСТЕ	merge:вместе	common word tagged as a name
+Воробей	merge:воробей	common noun, examples show the bird
+Двина	pending-names	river
+Единство	merge:единство	common word
+Искитим	pending-names	city
+Кей	drop	name
+Колизей	keep	famous landmark
+Кудрявцева	drop	surname
+Мальдива	pending-names	country (Мальдивы)
+Маслов	drop	surname
+Оуэн	drop	name
+Пахомов	drop	surname
+Сильвио	drop	first name
+Токарев	drop	surname
+Фирташ	drop	person
+Ху	drop	name/surname
+бачк	merge:бачок	cut-off lemma
+брюшний	merge:брюшной	misspelt adjective
+возникш	merge:возникнуть	participle of возникнуть
+грна	drop	abbreviation (грн), currency unit
+датчикий	merge:датчик	forms are датчиком
+кандидозин	merge:кандидоз	broken lemma
+наполний	merge:наполнять	gerund of наполнять
+одну-две	drop	inflected number-word compound, not a lemma
+околоносовый	keep	standard lemma of околоносовых etc.
+премьер-лиге	merge:премьер-лига	oblique case
+скобо	merge:скоба	forms скоб, скобу
+чат-бот	keep	established hyphenated loan
+Аксаков	drop	surname
+Витька	drop	personal name
+Втроем	merge:втроём	common adverb written without ё and mistaken for a name
+Гринвич	pending-names	place name
+Коннор	drop	surname/first name
+НСН	drop	minor news agency
+ОФД	drop	business/fiscal domain jargon (rule 6)
+Попова	drop	surname
+Работник	merge:работник	common noun mistaken for a name
+Термостат	merge:термостат	common noun mistaken for a name
+Финн	merge:финн	common word "Finn"; examples are mostly character names
+Щедрин	drop	surname
+договаривающейся	merge:договариваться	non-lexicalised participle in an oblique form
+единственно	keep	real adverb/particle
+камушк	merge:камушек	cut-off lemma, forms are of камушек
+кровль	merge:кровля	written form is кровля
+людишка	merge:людишки	forms are plural, pejorative plural-only word
+небоскребо	merge:небоскрёб	broken lemma from genitive небоскреба; ё written
+окончный	merge:окончить	окончен is the short passive of окончить
+пермьа	merge:Пермь	garbled place name, nominative Пермь
+тельц	merge:тельце	forms тельце/тельцами/тельца fit тельце best
+Батлер	drop	surname
+Димка	drop	personal name
+Дракула	drop	fictional figure
+Катю	drop	personal name
+Моисею	drop	legendary person, not a deity
+НЛМК	drop	company acronym
+Николя Саркози	drop	person
+ПМЭФ	drop	specialist forum acronym
+СЗФО	drop	federal district acronym, specialist jargon
+Саха	pending-names	region/republic name
+Старк	drop	surname
+Стриптиз	merge:стриптиз	common noun mistaken for a name
+Ухте	merge:Ухта	place name in oblique case
+Фиджи	pending-names	country name
+Шланг	merge:шланг	common noun mistaken for a name
+ЭС	drop	ambiguous acronym with no examples
+дизартрия	keep	real medical term
+лавочк	merge:лавочка	cut-off lemma
+многочасовый	keep	standard dictionary form of the adjective
+нервно-психический	keep	real hyphenated adjective
+по-гречески	keep	real hyphenated adverb
+А-а	drop	interjection, doubled-letter junk
+АМ	drop	no examples, ambiguous abbreviation or interjection
+Информатика	merge:информатика	common noun (school subject) tagged as a name
+ПГ	drop	two-letter abbreviation, no examples
+Подгузов	drop	surname
+Порт	merge:порт	common noun, forms are all "порт"
+СР	drop	abbreviation, no examples
+Спортинг	drop	sports club
+Товарищи	merge:товарищ	plural of a common noun
+Трансмиссия	merge:трансмиссия	common noun
+Шарон	drop	personal name
+Ярош	drop	surname
+варикоцель	merge:варикоцеле	written forms show the standard indeclinable neuter lemma варикоцеле
+выкатный	merge:выкатной	forms show the -ой adjective
+лучя	merge:луч	"лучи" is the plural of луч
+меланом	merge:меланома	cut-off lemma, forms are меланома
+поврежденний	merge:повредить	non-lexicalised participle, misspelt lemma
+фельдшерско-акушерский	keep	real hyphenated adjective
+щелевый	merge:щелевой	forms show the -ой adjective
+Алерт	drop	minor organisation (Лиза Алерт)
+Брайтон	pending-names	place name (Brighton)
+Быстров	drop	surname
+ВСН	drop	technical acronym
+Гримм	drop	surname
+Днестр	pending-names	river
+Дьяченко	drop	surname
+Инспекция	merge:инспекция	common noun tagged as a name
+Квебек	pending-names	province and city
+Кон	merge:кон	common noun (на кону), more likely than a surname
+Кор	drop	no examples, abbreviation or name, not a plain word
+Крюков	drop	surname
+ЛСД	keep	everyday acronym for a well-known drug
+Левада-центр	keep	nationally cited polling organisation
+Мартинес	drop	surname
+НГУ	drop	no examples; several universities share this acronym (Новосибирский, Нижегородский...)
+Платинум	drop	brand-like transliteration, no examples
+Реализован	merge:реализовать	short participle of реализовать, tagged as a name
+Ромашка	merge:ромашка	common noun (camomile)
+Сергеева	drop	surname
+ФП	drop	abbreviation of a phrase (фискальный признак)
+Хорватию	merge:Хорватия	place name in the accusative; the names list decides
+битин	merge:бит	written бит
+бьета	merge:бить	conjugated form бьёт written as бьет
+всеволожскый	drop	small-town adjective (Всеволожск)
+втрый	merge:втрое	forms are the adverb втрое
+грыжиа	merge:грыжа	written грыжи
+идеалама	merge:идеал	dative plural идеалам
+культурно-просветительский	keep	real hyphenated adjective
+медвежонк	merge:медвежонок	cut-off lemma
+пый	merge:пай	forms are mostly пая
+экс-чемпион	keep	real hyphenated noun
+Амура	merge:Амур	river name in an oblique case
+Ба	drop	fragment or name
+Венгер	drop	surname (Венгер, the coach)
+Диас	drop	surname
+Йоханссон	drop	surname
+Кастро	drop	surname
+Малиновский	drop	surname
+Никиту	drop	first name
+Опера	merge:опера	common noun capitalised in titles
+Осипова	drop	surname
+Парето	drop	surname, specialist eponym
+Резерв	merge:резерв	common noun tagged as a name
+СЕРГЕЙ	drop	first name
+СТОП	merge:стоп	common word in capitals
+Самант	drop	first name
+Супермен	merge:супермен	common sense in use and in the examples
+Универсал	merge:универсал	common noun
+Ханс	drop	first name
+блок-схема	keep	real hyphenated word
+веб-дизайн	keep	established loan, hyphenated
+высоцкый	drop	surname form (Высоцкий)
+диаро	merge:диарея	written диарее
+игромание	keep	real word (gambling addiction); lemma is the standard nominative of игромания/игромании, so citation flag is spurious, though the magazine name Игромания is a minor use
+мечтый	merge:мечтать	gerund мечтая
+наберета	merge:набрать	form наберёт written as наберет
+одинцовскый	drop	adjective from a satellite town, not a major city (rule 9)
+очно-заочный	keep	real hyphenated adjective
+папиный	merge:папин	possessive adjective filed under an oblique form; lemma is папин
+переправо	merge:переправа	broken lemma; forms are переправа/переправ
+полетель	merge:полететь	conjugated form полетели filed as a noun
+примерочный	merge:примерочная	forms are almost all the substantivised noun (fitting room)
+природно-климатический	keep	real hyphenated adjective
+проекцие	merge:проекция	broken lemma; oblique plural forms of проекция
+производственно-хозяйственный	keep	real hyphenated adjective
+самк	merge:самка	cut-off lemma
+стекловолокн	merge:стекловолокно	cut-off lemma
+тоннел	merge:тоннель	cut-off lemma, forms of тоннель
+Божиих	merge:божий	oblique form of the common adjective божий
+Вани	drop	first-name form (Ваня)
+Гаджет	merge:гаджет	common word mistaken for a name
+Григорян	drop	surname
+Дубаи	pending-names	place name
+Карточка	merge:карточка	common noun mistaken for a name
+Конфедераций	merge:конфедерация	common noun in a tournament name; oblique form
+Кроссовер	merge:кроссовер	common word mistaken for a name
+Мастерс	drop	foreign surname or name
+Медведица	merge:медведица	common word (she-bear, also in the constellation name)
+Руна	merge:руна	common noun mistaken for a name
+Сидней	pending-names	place name
+Синьхуа	drop	foreign news agency, not a major Russian national medium
+Тверя	merge:Тверь	place name under a wrong lemma; forms are Твери
+Тимофея	drop	first name
+Турбо	merge:турбо	the plain reading is the common loan турбо; no brand shown
+Урай	pending-names	town name
+Хаммер	drop	brand or surname
+алгоритмь	merge:алгоритм	misspelt lemma
+горелоко	merge:горелка	broken lemma; forms are горелок
+жилищно-строительный	keep	real hyphenated adjective
+красноармейец	merge:красноармеец	misspelt lemma; forms are of красноармеец
+обучающее	merge:обучающий	neuter form of a lexicalised adjective (обучающее видео)
+онлайн-чат	keep	real hyphenated compound
+покрупный	merge:крупный	comparative покрупнее goes under the positive adjective
+снижный	merge:снизить	short participle снижен filed as an adjective
+татьяний	drop	instrumental of the first name Татьяна
+АУ	merge:ау	all-caps form of the interjection ау
+Азот	merge:азот	common noun mistaken for a name
+Базилик	merge:базилик	common noun (basil), the examples also show базилика "basilica"; basil is the majority
+Валер	drop	first name (Валера)
+Вольтер	drop	historical person
+Камилла	drop	first name
+Конев	drop	surname
+Кошмар	merge:кошмар	common word mistaken for a name
+Кузьменко	drop	surname
+Мерлин	drop	legendary figure
+Мумбаи	pending-names	city
+Муратов	drop	surname
+Муссолини	drop	historical person
+Непомнящий	drop	surname
+Парфенов	drop	surname
+Рустэм	drop	first name
+СВАО	drop	regional administrative district subdivision
+СВИДЕТЕЛЬСТВУ	merge:свидетельство	common word in oblique case, all-caps mistag
+Фадеева	drop	surname
+Эдит	drop	first name
+Электросталь	pending-names	city
+конфликтующий	keep	lexicalised participle-adjective, standard dictionary form
+крест-накрест	keep	real hyphenated adverb
+машинний	merge:машинный	misspelt ending, masculine nominative
+описанна	merge:описать	non-lexicalised participle описанный, perfective as written
+паство	keep	standard dictionary form of паства; lemma is the neuter form of a real word
+потихонечка	merge:потихоньку	diminutive adverb variant of потихоньку
+разливный	keep	real adjective, standard dictionary form
+риск-менеджмент	keep	real hyphenated loan
+сложний	merge:сложный	comparative/misspelt form under positive adjective
+физико-технический	keep	real hyphenated adjective
+ща	drop	colloquial fragment of сейчас/щи, no clear lemma
+это-то	keep	real hyphenated pronoun with particle
+яровый	keep	real agricultural adjective, standard dictionary form
+Dow Jones	drop	Latin-script brand
+Адольфа	drop	first name
+Афиша	merge:афиша	common word capitalised as a media title
+ВАО	drop	regional administrative district subdivision
+Вейдер	drop	fictional figure
+ГУВМ	drop	regional/specialist agency subdivision
+Гаван	merge:Гавана	place name under oblique/cut-off lemma
+Гильдия	merge:гильдия	capitalised common word used as organisation name
+ДОД	drop	no examples, ambiguous abbreviation
+Коза	merge:коза	common noun capitalised (год Козы, zodiac), forms are the ordinary word
+Кончили	merge:кончить	finite verb form filed as lemma, perfective
+Кузьмина	drop	surname
+Купал	merge:Купала	holiday Ivan Kupala, cut-off lemma
+Линдсей	drop	person name
+Машенька	drop	personal name
+Месопотамия	pending-names	historical region name
+Милли	drop	name, no examples
+Михайловка	pending-names	settlement name
+Океания	pending-names	region name
+Победоносец	merge:победоносец	common word (epithet), capitalised
+Прополис	merge:прополис	common word mistaken for a name
+Слим	drop	brand/product name
+Эйнштейна	drop	person name
+буквица	keep	real word (drop cap)
+вдогонка	merge:вдогонку	adverb, lemma is the written form
+грибкий	merge:грибок	forms are грибком, noun
+мелодие	merge:мелодия	misspelt lemma
+песнй	merge:песня	broken lemma, forms песнях/песнями
+теоретико-методологический	keep	real hyphenated adjective
+Алжира	merge:Алжир	place name under oblique case
+Байрон	drop	person name
+Брокович	drop	surname
+Дятлов	drop	surname
+Лучшее	merge:лучший	substantivised adjective, common word
+Львова	merge:Львов	city under oblique case
+Михайлова	drop	surname
+Николаевне	drop	patronymic
+Ножница	merge:ножницы	plural-only noun filed under singular
+Нолан	drop	person name
+ОРДЛО	drop	abbreviation of a phrase, news jargon
+Сантьяго	pending-names	city name (Chile)
+Спарта	pending-names	ancient city name
+Теннесси	pending-names	US state/river name
+Хаос	merge:хаос	common word mistaken for a name
+Хомс	pending-names	city/province name
+Шахтерск	merge:Шахтёрск	town name written without ё; the names list then decides
+аллель	keep	real biology term
+батарейк	merge:батарейка	cut-off lemma
+блузк	merge:блузка	cut-off lemma
+византийскый	merge:византийский	misspelt ending of византийский
+гидруа	merge:гидра	гидру is the accusative of гидра
+кафедральний	merge:кафедральный	misspelt adjective ending
+косичк	merge:косичка	cut-off lemma of косичка (braid); plural/oblique forms
+непищевый	merge:непищевой	forms show the -ой adjective
+по-быстрому	keep	real hyphenated adverb
+подкормокы	merge:подкормка	broken lemma, genitive plural of подкормка
+ярко-желтый	merge:ярко-жёлтый	ё is always written
+Андрей Аршавин	drop	person name
+Батарея	merge:батарея	common noun mistaken for a name
+Беатрис	drop	first name
+Гнесиных	drop	surname in the genitive plural, not the institution's name
+Дженнифер Лопес	drop	person name
+Люблино	pending-names	Moscow district place name
+Манеж	merge:манеж	common noun (riding arena); capitalised venue name
+Маркете	drop	no examples; most likely the brand (Play Маркет / Яндекс.Маркет) in an oblique case
+Милф	drop	porn jargon from spam
+Пафос	merge:пафос	common word; forms are the common noun, Пафос city is minority
+Петербургу	merge:Санкт-Петербург	place name under oblique lemma
+Полян	merge:поляна	common noun forms (поляна, поляне)
+Рапунцель	drop	fictional character
+Роше	drop	surname/brand, no examples
+Сантос	drop	surname
+Северо-Западной	merge:северо-западный	adjective under oblique case, lower case
+вибрационний	merge:вибрационный	misspelt adjective ending
+демо-режим	keep	real hyphenated compound noun
+каноэа	merge:каноэ	garbled lemma, form is каноэ
+кулик	keep	common noun (sandpiper; also the proverb), already in lower case
+листый	merge:лист	majority form листа is from лист; листая (листать) is the minority, logged
+оперативно-профилактический	keep	real hyphenated adjective, standard lemma form
+просматривый	merge:просматривать	broken lemma, form is просматривая
+соберь	merge:собрать	form соберем is conjugated собрать
+Балтимор	pending-names	city
+Вега	drop	star/brand/company name, examples show company
+Гуд	drop	surname
+Заур	drop	first name
+Зимин	drop	surname
+Икеа	drop	company brand
+Ильичевск	pending-names	city
+Леонидовна	drop	patronymic
+Минцифры	keep	federal ministry that ordinary adults read about (call 3)
+Московская городская дума	drop	city/regional legislature; regional bodies drop (rule 3)
+Ниро	drop	personal name, no examples
+Панченко	drop	surname
+Пауль	drop	first name
+Рамон	drop	first name
+Рублев	drop	surname
+Спиридонов	drop	surname
+УФК	drop	regional treasury subdivision, no examples
+ФСГ	drop	medical jargon acronym (hormone)
+Филлипс	drop	surname
+Хачанов	drop	surname
+Хокинг	drop	surname
+Шредер	drop	surname in nearly all examples
+Юдин	drop	surname
+беспредело	merge:беспредел	oblique forms of беспредел
+гипоаллергенний	merge:гипоаллергенный	misspelt ending
+дистрибутивый	merge:дистрибутив	broken lemma, forms are of дистрибутив
+как-бы	merge:как бы	misspelling of the particle phrase как бы
+контрольно-ревизионный	keep	real hyphenated adjective
+по-китайски	keep	real hyphenated adverb
+по-нашему	keep	real hyphenated adverb
+сшитий	merge:сшитый	misspelt ending
+тайм-аут	keep	real hyphenated noun
+технопарок	merge:технопарк	broken lemma; forms are of технопарк
+Айдар	drop	name or battalion
+Аудитория	merge:аудитория	common word tagged PROPN
+Воркут	merge:Воркута	place name cut off, nominative Воркута
+Диабет	merge:диабет	common word tagged PROPN
+Дионис	keep	deity, religious vocabulary (call 7)
+Дрейк	drop	surname
+Желатин	merge:желатин	common word tagged PROPN
+ЗАЗ	drop	company acronym
+Йод	merge:йод	common word tagged PROPN
+Кронштейн	merge:кронштейн	common word tagged PROPN
+Курбан	drop	mostly a personal name
+Ларсен	drop	surname
+Мейер	drop	surname
+Никки	drop	first name
+Обухов	drop	surname
+Пирсинг	keep	established loan, ordinary word
+Порше	drop	car brand
+ПриватБанка	drop	ordinary bank brand (Ukrainian), oblique form
+Реформа	merge:реформа	common noun mis-tagged as name
+Ультр	merge:ультра	written ультра; common word
+Ягоед	merge:ягода	broken lemma, forms are ягоды
+бездин	merge:бездна	forms бездна/бездну
+блэкджка	merge:блэкджек	form is блэкджек
+взирой	merge:взирать	forms взирая, gerund of взирать
+воздушно-космический	keep	real hyphenated adjective
+каковыы	merge:каков	каковы is the plural short form of каков
+контент-маркетинг	keep	real hyphenated compound, in use
+косметическа	merge:косметический	form косметической
+нью-Йоркский	merge:нью-йоркский	case fix; adjective from a major city (rule 9)
+отломк	merge:отломок	forms отломков etc.
+подъий	merge:подъём	forms подъему
+порнух	merge:порнуха	nominative порнуха dominant
+причиний	merge:причинять	forms причиняя
+проведённий	merge:проводить	non-lexicalised participle, forms проведённого
+северо-Западний	merge:северо-западный	forms северо-западного
+спящой	merge:спящий	forms спящую, lexicalised adjective
+школы-интерната	merge:школа-интернат	oblique form of школа-интернат
+АЧС	keep	African swine fever, in everyday news
+Алессандро	drop	first name
+Базель	pending-names	city
+Бирма	pending-names	country
+ГУЛАГ	keep	famous historical institution
+ДИСЦИПЛИНЫ	merge:дисциплина	common noun, plural, all caps
+Дворкович	drop	surname
+Денисова	drop	surname
+Кайли	drop	first name
+Коннектикут	pending-names	US state
+Лобков	drop	surname
+Магомедов	drop	surname
+Мафия	merge:мафия	common noun mis-tagged (also the game)
+Новошахтинск	pending-names	city
+Регулируемая	merge:регулируемый	adjective, not a name
+СМР	drop	construction jargon acronym
+Сычев	drop	surname
+Шкатулка	merge:шкатулка	common noun mis-tagged
+Юнкер	drop	surname (Jean-Claude Juncker), a person
+ногтевий	merge:ногтевой	misspelt adjective ending
+обещанний	merge:обещать	non-lexicalised participle, misspelt ending
+определяемий	merge:определять	non-lexicalised participle, misspelt ending
+р-не	merge:район	abbreviation of район
+тль	merge:тля	oblique plural forms of тля
+фотообой	merge:фотообои	plural-only noun
+ярко-розовый	keep	real hyphenated adjective
+Актив	merge:актив	common noun mistagged as a name
+Амелия	drop	first name
+ВЦИК	drop	historical Soviet body, not a state itself
+Выходим	merge:выходить	verb form mistagged as a name
+Демин	drop	surname
+Дружинин	drop	surname
+Истомин	drop	surname
+КБМ	drop	insurance jargon, low diversity
+Кочетков	drop	surname
+МСС	drop	no examples, ambiguous abbreviation, low diversity
+Минстрой	keep	federal ministry
+Петре	drop	oblique form of a personal name, no examples
+Продавц	merge:продавец	cut-off lemma
+Райдер	drop	surname
+Союз писателей России	drop	minor organisation
+Станица	merge:станица	common noun (Cossack village) in place names
+Хадид	drop	surname
+Чжоу	drop	dynasty and surname
+воочиюый	merge:воочию	adverb filed under a broken lemma
+выжимный	merge:выжимной	adjective with a misspelt ending
+она-то	keep	real hyphenated particle form
+рекомендуема	merge:рекомендуемый	short form of a lexicalised participle
+саратовскый	merge:саратовский	adjective for a major city, misspelt ending
+сити-менеджер	keep	real hyphenated noun
+стенкий	merge:стенка	noun (instrumental) filed as a broken adjective
+фотообоиа	merge:фотообои	misspelt plural-only noun
+АЛЕКСАНДР	drop	first name
+Админ	merge:админ	common colloquial word mistagged as a name
+Батькивщина	drop	minor foreign party
+ГЧП	drop	technical acronym
+Геракл	drop	legendary figure, not an object of worship
+Гофман	drop	surname
+Едином	merge:единый	oblique form of the adjective единый, tagged PROPN in error
+Ефимович	drop	patronymic
+Кеннет	drop	first name
+Маслова	drop	surname
+Навител	drop	navigation software brand
+Нячанг	pending-names	city in Vietnam
+Пресли	drop	surname
+РИНЦ	drop	technical acronym only specialists use
+Рената	drop	first name
+Туб	drop	no examples, ambiguous reading, concentrated in 14 documents
+Укринформ	drop	foreign news agency, not a top institution
+Утилит	merge:утилита	forms are mostly утилита; established computing loan
+выполняема	merge:выполнять	non-lexicalised participle
+клюваа	merge:клюв	genitive form with a stray letter
+лесостепный	merge:лесостепной	forms show the -ой adjective
+лоббизм	keep	real word
+нормативый	merge:норматив	noun misfiled as an adjective
+перепускный	merge:перепускной	forms show the -ой adjective
+Абэ	drop	surname
+Арендатор	merge:арендатор	common noun tagged PROPN
+Арка	merge:арка	common noun tagged PROPN
+Артрит	merge:артрит	common noun tagged PROPN
+Г-образный	keep	real hyphenated adjective
+ДВФУ	drop	regional university
+Джуди	drop	first name
+Ишим	pending-names	town and river
+Карп	merge:карп	common noun (fish)
+Котов	drop	surname
+МУЗ	drop	abbreviation with no examples and two readings (муза/МУЗ)
+Норникель	drop	ordinary company
+Римма	drop	first name
+ТЮЗ	keep	ordinary word for a type of theatre
+Туркестан	pending-names	region and city
+Шенген	keep	everyday word for the visa zone and agreement
+Эллада	pending-names	Greece
+арт-директор	keep	real hyphenated word
+бельевый	merge:бельевой	misspelt adjective lemma; the dictionary form is бельевой
+глубинний	merge:глубинный	misspelt ending
+деньк	merge:денёк	cut-off lemma of the diminutive денёк, which has its own meaning
+дистрибутиво	merge:дистрибутив	cut-off lemma
+маникюреа	merge:маникюр	written маникюре, locative of маникюр
+межэтажный	keep	standard adjective lemma, forms are inflected
+охранний	merge:охранный	misspelt ending, forms охранного
+размещенний	merge:разместить	non-lexicalised participle размещённый, perfective
+раневский	drop	surname (Раневская), small-town/person adjective
+сарком	merge:саркома	cut-off lemma, forms саркома/саркомы
+стрия	keep	real medical/cosmetic noun (стрии, stretch marks)
+узлова	merge:узловой	adjective written узловой
+уох	drop	garbled lemma; уху could be ухо (dative) or уха (accusative), with no examples to choose; both words are on the list anyway
+фрунзе	drop	no examples; most likely the surname and streets named after Frunze; the place reading (old Bishkek) is unconfirmed
+Астрологи	merge:астролог	capitalised common plural at heading start
+Бабкин	drop	surname
+Выручка	merge:выручка	common noun mistaken for name
+Иваныч	drop	patronymic-style name
+Инесса	drop	first name
+Кельн	pending-names	city
+Короленко	drop	surname (street name built on person)
+Кэри	drop	surname
+Либерия	pending-names	country
+Лихтенштейн	pending-names	country
+Министерство культуры РФ	keep	federal ministry people read about, multi-word unit
+Самцы	merge:самец	common noun mistaken for name
+Сан-Марино	pending-names	country
+Свиньи	merge:свинья	common noun mistaken for name
+Шилов	drop	surname
+автопр	merge:автопром	cut-off lemma, almost all forms автопром
+армированний	merge:армированный	misspelt ending
+в-пятый	merge:в-пятых	real adverbial, lemma should be the written form
+вперед-назад	keep	real hyphenated adverb (вперёд-назад)
+градостроительний	merge:градостроительный	misspelt ending
+драгоценносте	merge:драгоценность	cut-off lemma, form драгоценностями
+кромкий	merge:кромка	instrumental of кромка filed as adjective
+межевый	merge:межевой	misspelt adjective lemma; the dictionary form is межевой
+расшифровкий	merge:расшифровка	instrumental of расшифровка filed as adjective
+рубецин	merge:рубец	broken lemma, form рубец
+сознательний	merge:сознательный	misspelt ending
+средин	merge:середина	cut-off lemma; средина is an obsolete variant of середина, and the example (средине турнирной таблицы) means середина
+углеродний	merge:углеродный	misspelt ending
+школа-интернат	keep	real hyphenated compound noun
+Бабенко	drop	surname
+Бабич	drop	surname
+Беспалов	drop	surname
+Брагин	drop	surname
+Волка	merge:волк	common noun "wolf" tagged as a name (Волк in a fairy tale, oblique forms)
+Воркута	pending-names	city
+Додон	drop	surname of a politician
+Евтушенко	drop	surname
+Инфосми	drop	website, 9 documents
+Кварацхелия	drop	surname of a footballer
+Кима	drop	personal name or surname
+Кортеж	merge:кортеж	common word used as a project name
+Марьино	pending-names	Moscow district
+НСО	drop	ambiguous abbreviation with no examples
+ОГПУ	keep	historical Soviet security body, like СССР or ГДР
+Росстандарт	drop	specialist standards agency, like Роспатент
+Сан-Хосе	pending-names	city
+Сильвестр	drop	personal or character name (cat Сильвестр)
+Суздаль	pending-names	city
+Уоллес	drop	surname
+Эффективен	merge:эффективный	short form of an adjective mistagged as a name
+голеностопаа	merge:голеностоп	broken lemma, the forms are голеностопа
+казахстанскый	merge:казахстанский	misspelt adjective ending
+ледниковий	merge:ледниковый	misspelt adjective ending
+многоголосыйый	merge:многоголосый	doubled ending
+параграфеа	merge:параграф	broken lemma, the form is параграфе
+поодиночка	merge:поодиночке	adverb, written поодиночке
+численний	merge:численный	misspelt adjective ending
+БСО	drop	acronym with no examples, specialist
+Брюгге	pending-names	city
+Бундеслига	drop	foreign sports league; not a national institution (sports bodies drop)
+ВИЭ	drop	technical acronym
+ВСловаре	drop	junk, a website fragment
+Верди	drop	surname of a composer
+Верна	merge:верный	mostly the short form верна; minority word верни is logged for the lemmatiser
+ГУФСИН	drop	regional subdivision
+Геродот	drop	historical person
+Голодец	drop	surname
+Губкин	pending-names	city in the examples, also a surname
+Джеффа	drop	personal name
+Заготовка	merge:заготовка	common noun tagged as a name
+Йенс Столтенберг	drop	person
+КСП	drop	specialist acronym, no examples
+Кандид	drop	personal name
+Каховка	pending-names	town
+Кидман	drop	surname
+Корфу	pending-names	island
+Куала-Лумпур	pending-names	city
+Маврикий	pending-names	country
+Майли	drop	first name
+Роя	merge:рой	oblique of рой "swarm"; a name reading is also possible
+Технопарк	merge:технопарк	common noun the tagger took for a name
+Уваров	drop	surname
+Фемида	keep	deity, also a metonym for justice ("служители Фемиды")
+Чертежи	merge:чертёж	plain plural of чертёж
+Чжао	drop	surname
+Эдвин	drop	first name
+Ясиноватой	merge:Ясиноватая	oblique of a place name, nominative to the names list
+галтель	keep	real construction term
+жимый	merge:жим	forms жима/жимы belong to жим "press"
+медикаментозний	merge:медикаментозный	misspelt ending
+органайзеро	merge:органайзер	broken lemma
+светодиодо	merge:светодиод	broken lemma, form светодиодами
+чувствительний	merge:чувствительный	misspelt ending
+шев	merge:шов	forms шву/швами belong to шов
+Абдель	drop	Arabic personal name
+Альварес	drop	surname
+ЗППП	keep	everyday medical acronym, like ВИЧ/ВПЧ
+Звездочка	merge:звёздочка	common word, ё spelling; "asterisk" is a meaning of its own
+Кнессет	keep	foreign state's top institution
+Копылов	drop	surname
+Нефтеюганск	pending-names	city
+Нью-Мексико	pending-names	US state
+Пи	merge:пи	common word (the letter/number π)
+Пятерочка	merge:пятёрка	store name built on a real word (rule 11); пятёрочка is a productive diminutive of пятёрка
+Рая	merge:рай	most likely genitive of рай; no examples
+Рейха	merge:рейх	oblique of рейх
+Сканер	merge:сканер	common word the tagger took for a name
+Таллина	merge:Таллин	oblique of a place name, nominative to the names list
+Танец	merge:танец	common noun, plural form танцы
+Тур де Франс	drop	sporting event or title, not an institution
+ЦС	drop	abbreviation, no examples, several possible readings
+Чайки	merge:чайка	the common noun (gulls) is the one real word; the surname is the oblique form of Чайка
+Чернышов	drop	surname
+Шансон	merge:шансон	music genre; a common word the tagger mistook for a name
+Шор	drop	surname
+Шостакович	drop	person
+Юнга	drop	only the form юнга occurs and the examples are the surnames Юнг/Young in the genitive; no case forms of the common noun
+прутк	merge:пруток	cut-off lemma, forms are прутков/прутками
+строевый	merge:строевой	misspelt adjective lemma; the dictionary form is строевой
+существительний	merge:существительное	misspelt lemma, substantivised adjective, forms are существительного
+церковно-приходский	merge:церковно-приходской	misspelt lemma; the dictionary form is церковно-приходской
+Ёжик	merge:ёжик	common word with a meaning of its own, capitalised as a character
+Автодор	drop	state road company, not a household name like Росатом; lower-case forms likely include regional companies
+Арго	drop	no examples, not an established Russian word
+Астелян	drop	surname, one document
+Белогорск	pending-names	town
+Богомолов	drop	surname
+Бу	drop	no examples, junk
+Голиков	drop	surname
+Захар	drop	first name
+Зигфрид	drop	person name
+ИВС	keep	acronym met in everyday news (изолятор временного содержания)
+Иннокентий	drop	first name
+КСО	drop	acronym with no examples, several readings
+Кротов	drop	surname
+Лесна	merge:лесной	forms are almost all лесной (adjective)
+Лукашевич	drop	surname
+МКОУ	keep	school-form acronym people write
+МХК	drop	company/club acronym
+Меньшиков	drop	surname
+Первозванный	drop	epithet of a historical figure (Андрей Первозванный)
+Петросян	drop	surname
+СГ	drop	two-letter abbreviation, no examples
+Серена	drop	first name
+Старец	merge:старец	common noun (elder)
+Тымчук	drop	surname
+УПД	drop	accounting-document jargon (rule 6, like УСН)
+ШИМ	drop	technical acronym
+веникий	merge:веник	broken lemma, forms are веником
+джка	drop	broken lemma; the form джек is mostly the name Jack, with no examples to show a common sense
+замруководитель	keep	standard lemma of a real news word; nominative is rare
+инвентар	merge:инвентарь	only инвентаре is written; the lemma is инвентарь
+комитент	keep	real legal term; low diversity is not a reason to drop it
+ломый	merge:ломать	majority form ломая is the gerund of ломать (ломом is the minority word лом)
+насухый	merge:насухо	the adverb насухо is the only form written
+патрульно-постовый	keep	real hyphenated adjective in the standard dictionary form
+ручейк	merge:ручеёк	cut-off lemma; all forms belong to ручеёк
+улатья	merge:улица	the abbreviation ул. is obviously улица
+холдинговый	keep	real adjective in the standard dictionary form
+Воистин	merge:воистину	the written word is the adverb воистину
+Группова	merge:групповой	the written word is групповой
+Гугла	drop	brand (Google)
+Джессик	drop	first name
+Жака	drop	first name
+Интернет-ресурс	merge:интернет-ресурс	capitalised common noun; the lower-case form is the real word
+Мороза	merge:мороз	forms are мороз and морозы; a common noun, not a surname
+Павловск	pending-names	town name
+Регистратор	merge:регистратор	common noun mistaken for a name
+Синтез	merge:синтез	common word; forms are the ordinary noun синтез
+Сьюзен	drop	first name
+Тамбова	merge:Тамбов	place name in the genitive; the names list decides
+Тамерлан	drop	historical person
+Тори	drop	no examples; a name or the party label, not clearly learnable
+Туве	merge:Тува	place name in the locative; the names list decides
+Хайнань	pending-names	island and province
+ЭДО	drop	abbreviation of a phrase (электронный документооборот)
+Элист	merge:Элиста	place name filed under a cut-off lemma
+Эталон	merge:эталон	common noun; the company use is the minority
+Ягуар	merge:ягуар	animal; the brand use is the minority
+антиблокировочный	keep	real adjective in the standard dictionary form
+выкупный	keep	real adjective in the standard dictionary form
+интернет-страница	keep	real hyphenated noun
+клеь	merge:клей	broken lemma; клея belongs to клей
+помехый	merge:помеха	the written word is the noun помеха
+рок-фестиваль	keep	real hyphenated noun
+спусковый	keep	real adjective in the standard dictionary form
+стручк	merge:стручок	cut-off lemma; forms belong to стручок
+судимий	merge:судимый	misspelt ending; судимый is the real lexicalised word
+файлова	merge:файловый	feminine form filed as lemma; the masculine is файловый
+АТОР	drop	specialist trade-association acronym, no examples
+Архимед	drop	historical figure (person)
+Бабаев	drop	surname
+Бонн	pending-names	city
+Бородино	pending-names	village/place name
+ВХЛ	drop	sports league acronym, specialist
+Внешэкономбанк	keep	state corporation people refer to by name (ВЭБ)
+Гарольд	drop	first name
+ЕЭП	drop	technical/economic acronym, specialist
+Каменских	drop	surname
+Мбайт	drop	unit symbol
+Нилов	drop	surname
+Нюша	drop	person (singer)
+ОЦЕНКА	merge:оценка	common word tagged as name
+Одри	drop	first name
+РЦ	drop	abbreviation, no examples, ambiguous
+Салтыков	drop	surname
+Сызрань	pending-names	city
+Шарм	merge:шарм	common word "charm"; the lemma is capitalised
+газгольдер	keep	real word, spread is spam-like but term is genuine
+женщин-предприниматель	merge:женщина-предприниматель	broken lemma from plural genitive
+стипендийо	merge:стипендия	broken lemma, form is genitive plural
+чему-либо	merge:что-либо	dative of что-либо
+экс-директор	keep	real hyphenated word
+ББ	drop	two-letter abbreviation, no examples
+БРСМ	drop	Belarusian youth union, minor organisation
+Бандаж	merge:бандаж	common word tagged as name
+Героиня	merge:героиня	common word tagged as name
+Джи	drop	transliterated letter/name fragment
+Игоревна	drop	patronymic
+Канзас	pending-names	US state
+Карина	drop	first name
+Кац	drop	surname
+Меркулова	drop	surname
+Мерседес-Бенц	drop	brand
+Мэдисон	pending-names	city
+Орехово-Зуево	pending-names	city
+ПАЗ	merge:паз	all-caps lemma, no examples; the plain reading паз (groove) is a real word (rule 12)
+Перекресток	merge:перекрёсток	store name built on a common word (rule 11), written with ё
+Раменское	pending-names	town
+Саун	merge:сауна	common word tagged as name, forms are mostly сауна
+Серебренников	drop	surname of a person
+Скайп	drop	app/brand
+Ставропольскый	merge:ставропольский	misspelt adjective for a major region (call 9)
+Стивена	drop	first name
+Эддикс	drop	brand/company name, 1 document
+Ява	pending-names	island name
+измеряема	merge:измерять	non-lexicalised participle, filed under a broken form
+информационно-справочный	keep	real hyphenated adjective
+мини-юбка	keep	real hyphenated noun
+снегозадержатель	keep	real roofing term despite shop text
+шайбыа	merge:шайба	garbled lemma, forms are шайбы
+Акимов	drop	surname
+Вильямс	drop	surname
+Ворд	drop	software product
+Интернационал	keep	famous historical organisation taught in school (also the anthem)
+Кустурица	drop	person
+Лола	drop	first name
+МАП	drop	ambiguous acronym with two readings (call 6)
+Мариан	drop	first name
+Милонов	drop	surname
+Монополия	merge:монополия	common word, board game title
+Наименование	merge:наименование	common word the tagger took for a name
+Ответчик	merge:ответчик	common word the tagger took for a name
+Пинск	pending-names	town name
+Рыбакин	drop	surname
+Самсонова	drop	surname
+Сев	merge:сев	common word "sowing" in the forms; the name sense is minor
+Сура	merge:сура	common religious word (Quran chapter) shown in the example; the river Сура is the minority reading
+Сью	drop	first name
+Терентьев	drop	surname
+Трактор	merge:трактор	common word the tagger took for a name
+Хопкинса	drop	surname, university of a person's name; not a famous Russian institution
+Чит	merge:чит	gaming loan "cheat", capitalised by the tagger
+видео-урок	keep	real hyphenated noun
+зачем-то	keep	real hyphenated adverb
+изготовленныь	merge:изготовить	garbled lemma, non-lexicalised participle
+крылышк	merge:крылышко	cut-off lemma, ordinary word with its own meaning
+няний	merge:няня	broken lemma, forms are няни/няней
+трудозатрата	merge:трудозатраты	usually written in the plural; the singular is the broken lemma
+чакер	merge:чакра	garbled lemma, forms are чакры
+Айзек	drop	personal name or surname
+Вайбер	drop	messaging app, a brand
+Егорьевск	pending-names	town
+Жирков	drop	surname
+Ивантеевка	pending-names	town
+Кавказских	merge:кавказский	adjective filed under a genitive plural form; Caucasus is a major region (rule 9)
+Картридж	merge:картридж	common word the tagger took for a name
+Кеплер	drop	surname, scientist or telescope
+Кливленд	pending-names	city
+Колокольцев	drop	surname
+Круглов	drop	surname
+Руперт	drop	first name
+Северск	pending-names	town
+Серафима	drop	first name
+Таран	merge:таран	forms match the common word "ram"; the example is a surname, but the lemma is mostly the common word
+Тесла	drop	person or car brand in the examples
+Томи	merge:Томь	genitive of the river Томь (rule 10)
+ФСТЭК	drop	specialist agency (rule 3)
+Шаповалов	drop	surname
+Шиллер	drop	surname
+Эра	merge:эра	common word, written in lower case
+акцепет	merge:акцепт	misspelt lemma; forms are акцепта
+врядлиа	merge:вряд ли	misspelt lemma; forms are врядли, i.e. вряд ли
+обусловлеон	merge:обусловить	misspelt lemma; form is the short participle обусловлена
+овладель	merge:овладеть	conjugated form овладели filed as a lemma
+привожа	merge:приводить	form is привожу, imperfective
+родиола	keep	real plant name; diversity 0.26 is spread over 74 documents, and the word is not spam
+соблазон	merge:соблазн	misspelt lemma; forms are соблазна
+чтеец	merge:чтец	oblique plural filed as a lemma
+шелух	merge:шелуха	cut-off lemma
+БАТЭ	drop	sports club
+Болотов	drop	surname
+Борис Джонсон	drop	person
+Бригад	merge:бригада	cut-off lemma; forms are бригада
+ВТ	drop	abbreviation with no examples and two readings (вторник, ватт)
+Ветров	drop	surname
+Витальевич	drop	patronymic
+Всеволожск	pending-names	town
+Вскрытие	merge:вскрытие	common word the tagger took for a name
+Гранада	pending-names	city
+Имхо	keep	established internet word, in everyday web use
+Инга	drop	first name
+КЛ	drop	abbreviation, no examples
+Мингорисполком	drop	local Minsk city body
+ОНР	drop	specialist abbreviation, no examples
+ПСК	drop	abbreviation, no examples
+ПТ	drop	abbreviation
+Палома	drop	first name, 13 documents
+Сабантуй	keep	traditional holiday
+Синди	drop	first name
+Сливка	merge:сливки	common word tagged as a name; plural-only noun
+Сумах	merge:Сумы	"в Сумах" is a place name in an oblique case, and most examples are the city
+Хэнк	drop	first name
+Широкино	pending-names	place name
+Эвелин	drop	first name
+агоние	merge:агония	broken lemma, forms are агония
+волго-Вятскый	merge:волго-вятский	misspelt adjective, a major region
+достигшой	merge:достичь	non-lexicalised participle
+къ	drop	pre-reform spelling, no examples
+наполнень	merge:наполнить	short participle form, verb наполнить
+плоскостный	keep	standard dictionary form of the adjective
+флэш-память	keep	real hyphenated word
+штукатуркий	merge:штукатурка	forms are the noun штукатурка
+Александр Сергеевич Пушкин	drop	person
+Ап	drop	interjection or abbreviation, no examples
+БЛА	drop	jargon abbreviation of a phrase
+Биболетов	drop	surname
+Вампилов	drop	surname
+Гоша	drop	first name
+ДАННЫЕ	merge:данные	capitalised common plural word
+Джойказино	drop	casino brand, spam
+Евролига	drop	sports competition
+Жаклин	drop	first name
+Зара	drop	first name or brand
+Ирод	drop	no examples; majority reading is biblical Herod (people drop); the colloquial "ирод" is not shown
+Кириллова	drop	surname
+Кола	merge:кола	cola is the common word; place reading is minor
+Лобод	drop	surname, singer in the examples
+Логистика	merge:логистика	common word tagged as a name
+Насир	drop	first name
+ПЭВМ	drop	acronym whose full form is a phrase; technical
+Таганка	pending-names	Moscow district
+бета-адреноблокатор	keep	real hyphenated medical noun
+вечномерзлый	keep	real adjective; the diversity flag is only technical text
+информационно-образовательный	keep	real hyphenated adjective
+свысок	merge:свысока	adverb свысока filed under a cut-off lemma
+экспресс-тест	keep	real hyphenated noun
+Аризона	pending-names	US state
+Арцах	pending-names	region name
+Бляди	drop	offensive word, spam
+Виталик	drop	first name
+Игрософт	drop	company name, casino spam
+Исаков	drop	surname
+Карлин	drop	surname
+Корр	merge:корреспондент	abbreviation of корреспондент (корр., член-корр); the full word is obvious
+Кропоткин	pending-names	town, majority of forms in the examples (кропоткине); also a surname
+Ленфильм	keep	nationally famous film studio, a cultural institution
+Людмиле	drop	first name in the dative; person names drop
+МАИ	keep	Moscow Aviation Institute, a famous university
+Майоров	drop	surname
+Макларен	drop	brand and surname
+Мостбет	drop	betting site spam
+Нарва	pending-names	town and river
+Приволжья	merge:Приволжье	region name under a genitive lemma
+Припяти	merge:Припять	river name under a genitive lemma
+Рыжков	drop	surname
+Свердлов	drop	surname
+Смоленщина	pending-names	region
+Тиффани	drop	first name and surname, adult spam
+Туапсе	pending-names	city
+Уитни	drop	first name
+Флойд	drop	first name and surname
+ЭМ	drop	no examples, letter or abbreviation with several readings
+белоярскый	drop	misspelt lemma for a small-town adjective (Белоярский)
+вегетососудистый	keep	standard dictionary form of a medical adjective, only the inflected forms are written
+вещевый	merge:вещевой	misspelt adjective lemma; the dictionary form is вещевой
+депонированный	merge:депонировать	participle that is not lexicalised
+колонии-поселение	merge:колония-поселение	broken lemma, genitive form filed as the lemma
+межличностний	merge:межличностный	misspelt ending
+нижнетагильскый	merge:нижнетагильский	misspelt ending; Nizhny Tagil is a well-known city
+рабочая	merge:рабочий	common adjective/noun mis-tagged as PROPN
+светло-коричневий	merge:светло-коричневый	misspelt ending, real hyphenated adjective
+щитовый	keep	real adjective, standard dictionary lemma
+АТП	drop	abbreviation of a phrase
+Аллея	merge:аллея	common noun mis-tagged as PROPN
+Боня	drop	personal name
+Единица	merge:единица	common noun mis-tagged as PROPN
+ИППП	drop	abbreviation of a phrase
+Лапландия	pending-names	region name
+Маугли	drop	fictional character
+Никсон	drop	surname
+Прохор	drop	first name
+Рогозина	drop	surname
+Сантехник	merge:сантехника	majority of forms is сантехника (229 vs 45)
+Сент-Луис	pending-names	city name
+Чейз	drop	surname
+Чукотки	merge:Чукотка	place name filed under an oblique form
+ЮЛ	drop	abbreviation of a phrase, no examples
+видимий	merge:видимый	misspelt ending
+еж	keep	real word, "hedgehog"
+онкобольный	merge:онкобольной	the forms follow the -ой adjective type
+онлайн-заказ	keep	real hyphenated compound
+пашка	drop	diminutive personal name, concentrated in few documents
+плющь	merge:плющ	misspelt lemma
+славянскый	merge:славянский	misspelt lemma
+файловий	merge:файловый	misspelt ending
+Альфа-банк	drop	ordinary commercial bank
+Анальные	drop	spam-driven adult word
+ЗКО	drop	regional abbreviation, no examples
+Захария	drop	personal name
+Императора	merge:император	common noun mis-tagged as PROPN
+Карлов	drop	surname or possessive name
+Мередит	drop	personal name
+Миши	drop	personal name
+Му	drop	no examples, not a word for a learner
+Окинава	pending-names	island or prefecture name
+РПК	drop	weapon jargon acronym
+Раде	merge:Рада	oblique form of Верховная Рада
+Ребе	merge:ребе	title that is also a common word (rule 11, like Папа)
+Руб	drop	unit abbreviation
+СЧ	drop	two-letter abbreviation, no examples
+Сеченова	drop	surname
+Хостел	merge:хостел	common noun mistagged as a name
+Шаблон	merge:шаблон	common noun mistagged as a name
+Шелл	drop	company brand (Shell)
+Эйр	drop	foreign name or brand fragment, no examples
+Эллис	drop	surname
+биокамин	keep	real word, spammy but ordinary
+выраженний	merge:выраженный	misspelt ending, lexicalised adjective (ярко выраженный)
+инклюзивний	merge:инклюзивный	misspelt ending
+марихуан	merge:марихуана	cut-off lemma
+остеопатие	merge:остеопатия	misspelt ending
+перешейк	merge:перешеек	broken lemma, forms are of перешеек
+пол-литр	merge:пол-литра	the real word is written пол-литра
+тоталитарний	merge:тоталитарный	misspelt ending
+Аспирин	merge:аспирин	common noun mistagged as a name
+Баттон	drop	surname
+Бердяев	drop	surname
+Вестерн	merge:вестерн	common noun mistagged as a name
+Винни-Пух	drop	fictional character
+Гончарова	drop	surname
+Гюго	drop	surname
+Исмаилов	drop	surname
+Каплан	drop	surname
+Кентукки	pending-names	US state
+Мор	merge:мор	common word (pestilence), forms мор/мора/мором
+Орджоникидзе	drop	person surname (examples show the person and a street)
+Пхенчхан	pending-names	city (Pyeongchang)
+РЭ	drop	two-letter abbreviation, no examples, low diversity
+Руденя	drop	surname
+Санта-Клаус	keep	festive figure tied to Рождество and Новый год, used like a common noun
+Столтенберг	drop	surname
+Ступино	pending-names	town
+Терехов	drop	surname
+Трейдинг	merge:трейдинг	established loan mistagged as a name
+Шар	merge:шар	common noun mistagged as a name
+Шлеменко	drop	surname, low diversity
+булочный	merge:булочная	forms and examples are the substantivised noun булочная (bakery)
+выходкиа	merge:выходка	garbled lemma
+замечный	merge:заметить	замечен is the short participle of заметить
+книза	merge:книзу	adverb книзу, lemma cut off
+колонтитул	keep	real word, a document term
+крупяный	merge:крупяной	standard masculine form is крупяной
+подвдьет	merge:подвести	misspelt form of подведёт, perfective
+профессионально-технический	keep	real hyphenated adjective
+сйна	drop	garbled, forms сен/сйн are not a word
+скотчо	merge:скотч	oblique form скотча
+ты-то	keep	real hyphenated pronoun with particle
+АППГ	drop	acronym of a phrase, jargon
+АЧХ	drop	technical acronym of a phrase
+Акунин	drop	person
+Васи	drop	first name
+Джилл	drop	first name
+Дион	drop	person name
+КМВ	pending-names	region Кавказские Минеральные Воды
+Коль	drop	surname/first name (Коль, Коля)
+Маркова	drop	surname
+Минфин США	drop	foreign ministry, not a top institution
+Пашаев	drop	surname
+Росавтодор	keep	federal agency people read about
+Рыцари	merge:рыцарь	common noun tagged as a name
+Сафин	drop	surname
+ТОМ	merge:том	plain common word, all caps with no examples
+ТУР	merge:тур	plain common word, all caps with no examples
+Торо	drop	name, no examples
+Черкасси	merge:Черкассы	place name under an oblique form
+Юсуф	drop	first name
+Якунин	drop	surname
+бесценка	merge:бесценок	written бесценок
+затирк	merge:затирка	cut-off lemma
+настойкий	merge:настойка	forms are настойкой, a noun
+научно-технологический	keep	real hyphenated adjective
+отключный	merge:отключить	short participle отключен, not lexicalised
+петропавловск-Камчатский	merge:Петропавловск-Камчатский	city name with wrong case, decided by names list
+поп-арт	keep	established hyphenated loan
+предпосевный	merge:предпосевной	standard form is предпосевной
+предприятия-изготовитель	merge:предприятие-изготовитель	genitive form filed as lemma
+ржавчиный	merge:ржавчина	misfiled form of ржавчина
+строок	merge:строка	form строку filed under wrong lemma
+субтропик	merge:субтропики	plural-only noun
+фишека	merge:фишка	nominative singular is фишка; forms are фишек/фишеки
+хет-трик	keep	real hyphenated sports loan
+хорьк	merge:хорёк	broken lemma: the dictionary nominative is хорёк, and only oblique forms are written
+чье-то	merge:чьё-то	ё is always written
+112 Украина	drop	TV channel name
+Ассоль	drop	given name/brand
+Болтон	drop	surname/fictional character
+Большаков	drop	surname
+Варн	merge:Варна	cut-off place name; nominative is Варна
+Вулф	drop	surname
+Выкс	merge:Выкса	cut-off place name; nominative is Выкса
+Гапликов	drop	politician's surname
+Крепость	merge:крепость	common noun mistaken for a name
+Лазарева	drop	surname
+Лтд	drop	foreign legal-form transliteration, not established
+Лукаш	drop	surname/first name
+МАКС	drop	name or acronym, no examples
+Макарий	drop	first name
+Манн	drop	surname
+Никитич	drop	patronymic
+Николаевны	drop	patronymic
+СУПЕР	merge:супер	common word mistaken for a name
+Сузуки	drop	brand/surname
+ТРИЗ	drop	technical acronym
+Татаринов	drop	surname
+Шу	drop	name, no examples
+Ягоды	merge:ягода	common noun mistaken for a name
+Янис	drop	first name
+всмятка	merge:всмятку	adverb is written всмятку
+корзинк	merge:корзинка	cut-off lemma
+нервно-мышечный	keep	real hyphenated adjective
+римско-католический	keep	real hyphenated adjective
+сваркий	merge:сварка	broken lemma; forms are сваркой/сварки
+телекоммуникационний	merge:телекоммуникационный	misspelt ending
+тлиа	merge:тля	garbled lemma; form is тли
+товарно-денежный	keep	real hyphenated adjective
+филиппа	drop	first name
+Балашихи	merge:Балашиха	oblique place name; nominative is Балашиха
+Баталов	drop	surname
+Брукс	drop	surname
+Джеральд	drop	person's first name
+Довлатов	drop	person (writer surname)
+Илон	drop	person's first name
+Колесов	drop	person's surname
+Мозамбик	pending-names	country
+Осень-зием	merge:осень-зима	lemma garbled; the text is осень-зима, a real hyphenated word
+Римини	pending-names	city
+Соски	merge:сосок	plural of сосок; examples missing, the common noun is the likely reading
+Спорт-Экспресс	drop	sports daily/brand, not one of the major national media in call 2
+ТНК-ВР	drop	specific company acronym
+Тренинги	merge:тренинг	common plural noun mistaken for a name
+Шуя	pending-names	town
+Юду	drop	no examples, not a known common word, likely a name or fragment
+биохимическый	merge:биохимический	misspelt adjective ending
+вологодскый	merge:вологодский	misspelt ending; Vologda is a well-known city
+губерние	merge:губерния	noun is written губерния
+заводска	merge:заводской	forms show заводской
+зы	drop	two-letter fragment
+интернет-бизнес	keep	real hyphenated compound
+курсова	merge:курсовой	broken lemma; forms are курсовой, so it goes under the masculine nominative adjective
+лицееа	merge:лицей	garbled lemma; form is лицее
+мини-гостиница	keep	real hyphenated compound
+обменниок	merge:обменник	misspelt lemma; form is обменников
+папиллий	merge:папиллома	forms папиллому/папиллом are the noun папиллома
+умысло	merge:умысел	forms умысла/умыслах belong to умысел
+щепоткий	merge:щепотка	form щепоткой is the noun щепотка
+Арсена	drop	person's first name
+Воложин	drop	person's surname
+Врангель	drop	historical person
+Вучич	drop	person (politician)
+Дзен	drop	brand/platform (Яндекс Дзен) in the examples
+КАМАЗа	drop	company brand
+Кронштадте	merge:Кронштадт	place name filed under an oblique case
+Мэриленд	pending-names	US state
+Настю	drop	person's first name in the accusative
+Обсерватория	merge:обсерватория	common noun mistaken for a name
+Оксан	drop	person's first name
+Октябрьская	merge:октябрьский	street/metro name built on an adjective; the common adjective is the base
+РНБ	drop	specific institution acronym, a minor facility
+Рихард	drop	person's first name
+Скорпион	keep	zodiac sign (rule 8)
+Сфинкс	merge:сфинкс	common noun, mythical creature, tagged PROPN by mistake
+Тарт	merge:Тарту	cut-off place name (Tartu, mostly written тарту); the names list decides it
+ФБУ	drop	federal budget institution form, jargon, local bodies in the examples
+ЦЗН	drop	local employment-centre abbreviation, its full form is a phrase
+кончикий	merge:кончик	the noun кончик, written кончиком
+морально-этический	keep	real hyphenated adjective
+пазухо	merge:пазуха	noun пазуха, forms пазухах, пазуху, пазуха
+пасхальний	merge:пасхальный	misspelt adjective ending
+предпенсионной	merge:предпенсионный	adjective filed under a feminine form, masculine nominative is the lemma
+социал-демократ	keep	real hyphenated noun
+Арбузов	drop	surname
+Артемовского	drop	small-town adjective under a genitive form, in few documents
+БА	drop	abbreviation with no examples
+Бахчисарай	pending-names	town
+Бондарев	drop	surname
+Винник	drop	surname
+Гарднер	drop	surname
+Голос Америки	drop	foreign media outlet; call 2 keeps only major national media, call 4 covers state institutions only
+Дапоксетин	drop	drug name, spam-driven
+Журавлева	drop	surname
+Ислам Каримов	drop	person
+Капустин	drop	surname
+Катунь	pending-names	river
+ЛАРИНА	drop	surname, transcript template
+Лид	merge:лид	лидом points to the masculine noun лид (sales lead); there are no examples
+Ликсутов	drop	surname
+МТК	drop	technical acronym, specialists only
+Мбаппе	drop	person
+Мезотерапия	merge:мезотерапия	common noun, tagged PROPN by mistake
+Меча	merge:меч	noun меч filed under a genitive form (меча, мечей, мечи)
+Новотроицк	pending-names	town
+Плешаков	drop	surname
+Пономарёв	drop	surname
+ПриватБанк	drop	ordinary bank
+Русаков	drop	surname
+Саяногорск	pending-names	town
+Стивенсон	drop	surname
+Фет	drop	surname, a poet
+Филиппович	drop	patronymic
+Шин	merge:шина	forms шин/шина/шином are the common noun "tyre", not a name
+Шпаргалка	merge:шпаргалка	common noun tagged PROPN
+ангел-хранитель	keep	real hyphenated word
+блочний	merge:блочный	misspelt adjective ending
+брусочк	merge:брусочек	cut-off lemma, forms are брусочек
+волго-Вятский	merge:волго-вятский	mixed case, adjective of a major region
+газообразний	merge:газообразный	misspelt adjective ending
+губкий	merge:губка	forms are the noun губка (instrumental губкой)
+депрессивний	merge:депрессивный	misspelt adjective ending
+дм	drop	unit symbol
+единичний	merge:единичный	misspelt adjective ending
+естественно-научный	keep	real hyphenated adjective
+искушенний	merge:искушённый	lexicalised adjective, ё written
+июньо	merge:июнь	forms are июнь
+культурно-досуговый	keep	real hyphenated adjective
+предпосылкий	merge:предпосылка	form предпосылкой is the noun
+симптоматическый	merge:симптоматический	misspelt adjective ending
+слипон	keep	established loan, standard singular
+судебно-психиатрический	keep	real hyphenated adjective
+татар-информ	drop	regional news agency
+чешукь	merge:чешуйка	чешуек is genitive plural of чешуйка
+эхинацеь	merge:эхинацея	cut-off lemma
+Антониу	drop	personal name
+БЮДЖЕТНОЕ	merge:бюджетный	common adjective in caps
+Гайдара	drop	surname
+Геннадие	drop	personal name
+Каин	drop	biblical person
+Касс	merge:касса	forms are the common noun касса
+Каунас	pending-names	city
+Китти	drop	personal or fictional name
+Кунилингус	drop	frequent only through porn-spam categories (and misspelt for куннилингус); not ordinary reading
+Луческу	drop	surname
+МРЭО	drop	regional subdivision
+Материя	merge:материя	common noun
+Маяковская	drop	metro station or surname
+Молодечно	pending-names	town
+Неверов	drop	surname
+Орджоникидза	drop	person or small town, mixed readings
+Павлу	drop	first name form
+Приключения	merge:приключение	common noun, plural of приключение
+Ромни	drop	person surname (Митт Ромни)
+Сазонов	drop	surname
+Силва	drop	surname
+Тереза Мэй	drop	person (politician)
+Трудов	merge:трудовой	forms are трудовым/трудову, adjective трудовой mis-tagged as name
+Федерация	merge:федерация	common noun, forms федерацией/федерацию
+Цинциннати	pending-names	city
+Яценко	drop	surname
+ангиный	merge:ангина	forms ангиной/ангины are the noun ангина
+все-же	merge:всё же	misspelt всё же (missing ё, wrong hyphen); всё-таки is a different unit
+джиу-джитсу	keep	real hyphenated word, martial art
+кэш-память	keep	real hyphenated computing term, common
+мать-одиночка	keep	real hyphenated noun
+награбленный	keep	lexicalised participle (награбленное), dictionary adjective
+трубний	merge:трубный	misspelt adjective ending
+фаленопсис	keep	real word (orchid), a plain noun despite low diversity
+швейний	merge:швейный	misspelt adjective ending
+Антонович	drop	patronymic/surname
+Арена	merge:арена	common noun, forms арены/ареной
+Беларусбанк	drop	ordinary bank, not a household-name state corporation for Russian learners
+Бриз	merge:бриз	common word used as a name (ЖК Бриз)
+Бузов	drop	surname (Ольга Бузова)
+ВМТ	drop	technical acronym
+Впереди	merge:впереди	common adverb mistaken for a name
+Глебов	drop	surname
+Городецкий	drop	surname
+Гречка	merge:гречка	common noun
+Девон	drop	first name (Девон Бостик)
+Еврозона	merge:еврозона	common noun tagged PROPN; lower-case lemma
+Кошкин	drop	surname
+Лаврентьев	drop	surname
+Макдоналдс	drop	brand
+Можайск	pending-names	town
+Нахид	drop	first name, 3 documents
+Немо	drop	name/brand
+Нонна	drop	first name
+Петух	merge:петух	common noun (rooster; zodiac sign)
+Писарев	drop	surname
+Сименс	drop	company
+Спартаку	drop	sports club, dative form
+ТЭО	drop	technical acronym (технико-экономическое обоснование), specialist use
+Тайн	merge:тайна	oblique form of common noun тайна, not a name
+Укрзализныци	drop	foreign (Ukrainian) state railway company, not a Russian household name
+Эйвон	drop	brand/company (Avon)
+бизнес-идеи	merge:бизнес-идея	plural filed as lemma; real hyphenated compound
+венчиок	merge:венчик	misspelt lemma; written венчиком (whisk)
+ветровий	merge:ветровой	misspelt ending; forms are ветрового/ветровому
+внутриигровый	keep	real adjective, standard lemma for the inflected forms
+выражный	merge:выраженный	written выражен, short form of lexicalised выраженный ("pronounced")
+голений	merge:голень	genitive plural of голень
+контроллинг	keep	established loan (controlling), real business term; spread slightly low but real word
+культурно-развлекательный	keep	real hyphenated adjective
+можный	drop	mostly Ukrainian/non-standard можна; no obvious Russian target
+мотор-редуктор	keep	real hyphenated technical noun, forms consistent with lemma
+# round 3 (cascade into the 40.5k window)
+разруший	merge:разрушать	gerund разрушая, so the verb
+стопыы	merge:стопа	doubled letter; the form is the plural of стопа "foot", not a verb
+требуемий	merge:требуемый	misspelt ending; требуемый ("required") is used as an adjective in its own right
+уггиий	merge:угги	garbled lemma; угги is an established plural-only loan
+школы-интернат	merge:школа-интернат	genitive filed as lemma, nominative is школа-интернат
+Архыз	pending-names	resort village place name
+Бал	merge:бал	common noun "ball" mistagged as PROPN
+Бердыев	drop	surname
+ВЦ	drop	abbreviation with no examples
+Венер	merge:Венера	oblique forms of Венера; planet or goddess, the names list decides
+Дант	drop	person (Данте)
+Дейл	drop	personal name
+Дженис	drop	personal name
+Джефферсон	drop	surname
+Джон Леннон	drop	person
+ЛПВП	drop	abbreviation of a phrase, medical jargon
+Молчанов	drop	surname
+ПРИЛОЖЕНИЕ	merge:приложение	all-caps plain common word
+РФПИ	drop	specialist state fund, not an everyday name
+Радченко	drop	surname
+Рейна	merge:Рейн	oblique form of the river Рейн
+Степаненко	drop	surname
+Стрельц	merge:стрелец	cut-off lemma; zodiac sign and archer, lower-case common word
+ТТН	drop	abbreviation of a phrase, trade-document jargon
+Туполев	drop	surname and company
+Тэтчер	drop	surname
+УГМК	drop	company acronym
+ХСН	drop	abbreviation of a phrase, medical, low diversity
+ЭТП	drop	abbreviation of a phrase, procurement jargon
+Элисон	drop	personal name
+Яма	merge:яма	common noun mistagged as PROPN
+алтар	merge:алтарь	prepositional form filed as lemma
+брелк	merge:брелок	cut-off lemma
+гегемоние	merge:гегемония	oblique form filed as lemma
+заполненний	merge:заполнить	misspelt participle, not lexicalised
+интереснь	merge:интересный	comparative filed under the positive adjective
+исключительний	merge:исключительный	misspelt adjective ending
+лопасте	merge:лопасть	instrumental plural filed as lemma
+многто	merge:многий	form многому of много/многий
+насадко	merge:насадка	instrumental plural filed as lemma
+петька	drop	person's name (Petka), not a learner word
+срезеа	merge:срез	broken lemma; forms are срезе, the locative of срез
+стрельец	merge:стрелец	the dictionary lemma is стрелец; forms стрельцов and стрельцам
+тинт	keep	established cosmetics loan, real word
+Брюсов	drop	surname of a person
+Глина	merge:глина	common noun that the tagger took for a name
+Дани	merge:дань	forms дани and даней are the common noun дань (tribute)
+Казакова	drop	surname
+МИРЕ	merge:мир	all-caps lemma with one plain reading, мире is the locative of мир
+Манас	drop	airport, epic hero and company name, not a place for the names list
+Мирослав	drop	first name
+Наград	merge:награда	forms are награда, награде, наградам
+Работодатель	merge:работодатель	common noun that the tagger took for a name
+СПРАВКА	merge:справка	common noun that the tagger took for a name
+Сапсан	merge:сапсан	capitalised brand-style use of a real word (the falcon), examples are the train
+Солсбери	pending-names	place name (Salisbury)
+Суркис	drop	surname
+Таймс	drop	foreign newspaper and square name
+Тоня	drop	first name
+ЦБК	drop	industry acronym for a pulp and paper mill, specialist jargon
+Шапиро	drop	surname
+байкальскый	merge:байкальский	misspelt ending; Baikal is a major place
+блесок	merge:блеск	forms блеском and блесками belong to блеск
+ортопедическый	merge:ортопедический	misspelt ending
+ребеночк	merge:ребёнок	productive diminutive ребёночек, base word ребёнок
+спатифиллум	keep	real houseplant word
+темно-серой	merge:темно-серый	adjective filed under the feminine oblique form
+формочк	merge:формочка	cut-off lemma; the forms are formochka (baking mould)
+черешк	merge:черешок	cut-off lemma, forms are oblique cases of черешок
+Алчевск	pending-names	city
+Валерие	drop	first name Валерий in the instrumental case
+Деникин	drop	historical person
+Дженнер	drop	surname
+Джованна	drop	first name
+Долгорукий	drop	nickname of a historical person (Yuri Dolgoruky) and a submarine name
+Каменк	merge:Каменка	place name filed under a cut-off lemma, nominative is Каменка
+Карелии	merge:Карелия	region name filed under the genitive
+Карпенко	drop	surname
+ЛСР	drop	specific company acronym
+Ларгус	drop	car brand model
+Лира	merge:лира	common noun (lyre/lira), forms лира/лирой
+Мартынова	drop	surname
+Мукачево	pending-names	town
+РУВД	drop	regional/local police subdivision
+Рубцов	drop	surname (also a town, but forms are the surname)
+СЗВ-М	drop	specialist reporting form jargon
+Тьма	merge:тьма	common word "darkness"
+Эбола	keep	eponym-like disease term in everyday news use
+взлый	merge:взлом	forms взлом/взлому, noun взлом
+дт	drop	abbreviation, no examples
+зайцево	pending-names	place name (village)
+зево	merge:зев	nominative зев, forms зева/зевом
+клиентскый	merge:клиентский	misspelt adjective ending
+матрасин	merge:матрас	forms are матрас
+наруший	merge:нарушать	forms нарушая, gerund of нарушать
+опухолевий	merge:опухолевый	misspelt adjective ending
+подпольё	merge:подполье	ё spelling of подполье (forms подполья)
+развель	merge:развести	forms развели, perfective развести
+санузло	merge:санузел	forms санузла, nominative санузел
+четность	merge:чётность	ё merge, same word
+Аудио	merge:аудио	common loan mistagged as a name; file under the lower-case lemma
+Буг	pending-names	river
+ВЛАДИМИР	drop	first name/city all-caps, no examples; person name reading plain
+Валера	drop	first name
+ГОСТы	merge:ГОСТ	plural of ГОСТ, everyday standard acronym
+Гра	drop	unclear, no examples
+Гребенщиков	drop	surname
+Дерипаска	drop	surname
+Джойс	drop	surname
+Дзюбы	drop	surname
+Днепропетровске	merge:Днепропетровск	oblique place name
+Дрожжи	merge:дрожжи	common plural-only noun mistagged
+Дюма	drop	surname
+Ирине	drop	first name in an oblique case; names drop
+Истра	pending-names	town/river
+Линолеум	merge:линолеум	common noun mistagged
+Лосев	drop	surname
+Лохан	drop	surname
+МУНИЦИПАЛЬНОЕ	merge:муниципальный	adjective in all caps
+Мультимедиа	merge:мультимедиа	common word mistagged
+Осборн	drop	surname
+Отели	merge:отель	plural of отель, capitalised
+Пойми	merge:понять	imperative form of понять
+Росбанк	drop	ordinary bank
+Ротор	merge:ротор	common noun; forms are all rotor (the club is a minor sense)
+Святаго	merge:святой	archaic spelling of святой
+Смита	drop	surname
+Соловей	merge:соловей	common noun (nightingale); the surname is a minor use
+Фотошоп	merge:фотошоп	common word used as a noun and verb stem, not only the brand
+Шасси	merge:шасси	common technical noun
+Шубин	drop	surname
+Юлиус	drop	first name
+автостраховщик	keep	real word; the lemma is the standard form
+амброксол	keep	real drug name word, not spam
+комфорт-класс	keep	real hyphenated word
+контр-адмирал	keep	real hyphenated word
+межсетевый	merge:межсетевой	all forms show the lemma ends in -ой (межсетевой экран)
+подъемно-транспортный	merge:подъёмно-транспортный	ё spelling
+приграничний	merge:приграничный	misspelt ending
+прижий	merge:прижим	broken lemma; forms are прижим
+унтертон	keep	real word despite low diversity
+фармацевтически	merge:фармацевтический	cut-off adjective
+цилиндрическый	merge:цилиндрический	misspelt ending
+экс-игрок	keep	real hyphenated word
+АВТОРСКОМУ	merge:авторский	oblique form of the adjective
+Батайск	pending-names	town
+Бертон	drop	surname
+Вечерний	merge:вечерний	common adjective from a newspaper title
+Ву	drop	surname, no examples
+Гилберт	drop	personal name
+Денисенко	drop	surname
+Дубровка	pending-names	place name (metro station, village)
+Камерон	drop	personal name
+Константинопол	merge:Константинополь	place name under a cut-off lemma
+Кэннон	drop	surname
+Лас	drop	name fragment (Лас-Вегас), no examples
+Лучи	merge:луч	plural of луч
+Максимович	drop	patronymic or surname
+Мегаполис	merge:мегаполис	common noun, capitalised
+Митсубиси	drop	brand
+НТС	drop	minor organisation or channel, no examples
+Тимирязев	drop	person's surname
+Тя	drop	chat-speak fragment of тебя
+Фудзи	pending-names	mountain
+Харпер	drop	surname/first name
+Хр	merge:хром	forms are mostly хром (216 of 269); хр is an abbreviation
+Шериф	merge:шериф	common noun, mostly written in lower case
+азитромицин	keep	real drug name, many documents
+антибактериальний	merge:антибактериальный	misspelt ending
+млекопитающий	keep	lexicalised participle meaning "mammal", filed in the standard masculine adjective lemma
+наименьшой	merge:наименьший	misspelt ending
+оптико-электронный	keep	real hyphenated adjective
+очерок	merge:очерк	forms очерки/очерку belong to очерк; очерок is a broken nominative
+сполный	merge:сполна	forms are the adverb сполна
+циркуляционний	merge:циркуляционный	misspelt ending
+эндотелие	merge:эндотелий	wrong nominative
+январе-феврал	drop	cut-off hyphenated date phrase
+Алены	drop	first name in genitive
+Атаман	merge:атаман	common noun
+Башинформ	drop	regional news agency
+Берг	drop	surname
+Берни	drop	person's name
+Валентиновна	drop	patronymic
+Всеволодович	drop	patronymic
+Гаррисон	drop	surname
+Гонсалес	drop	surname
+Зотов	drop	surname
+Крамер	drop	surname
+Малевич	drop	person
+Нерон	drop	historical figure
+Универ	merge:универ	colloquial common word, capitalised by the tagger
+Финам	drop	company
+Ярмоленко	drop	footballer
+алль	merge:аллея	forms are аллей, genitive plural of аллея
+антимонопольний	merge:антимонопольный	misspelt ending
+белизный	merge:белизна	forms белизной/белизны belong to the noun белизна
+ванночк	merge:ванночка	cut-off lemma, ванночка is the word
+вкладышо	merge:вкладыш	cut-off lemma
+генерал-губернатор	keep	real hyphenated word
+диван-кровать	keep	real hyphenated word
+дизель-генератор	keep	real hyphenated compound noun
+зернодробилка	keep	real word, farm equipment; spammy examples don't matter
+иеромон	merge:иеромонах	cut-off lemma, all forms are иеромонах
+отголоск	merge:отголосок	cut-off lemma, forms are отголоски etc.
+припяти	merge:Припять	river name in the genitive; the names list decides
+расчетно-кассовый	merge:расчётно-кассовый	е spelling of the ё word
+смоляный	merge:смоляной	lemma is the masculine form смоляной
+АСБ	drop	no examples, ambiguous acronym
+Агро	drop	name fragment, no examples
+Ангелой	drop	first name (Ангела Меркель), a person
+Вроцлав	pending-names	city
+Ганнибал	drop	historical and fictional person, film title
+Гладко	drop	surname or junk, no examples
+Губарев	drop	surname
+Дзагоев	drop	footballer's surname
+Дон Кихот	drop	fictional figure
+Заречный	merge:заречный	common adjective, here a settlement name built on it
+Захар Прилепин	drop	person
+Касаткин	drop	surname
+Кирсанов	drop	surname
+Коперник	drop	historical person
+Лапин	drop	surname
+Небес	merge:небеса	oblique forms of небеса ("heavens"), a plural with its own meaning
+Олимпийский комитет России	keep	nationally known institution
+Остапенко	drop	surname
+Толя	drop	first name
+Фотошопа	merge:фотошоп	established common word, used in lower case
+альман	merge:альманах	cut-off lemma
+внедрный	merge:внедрить	participle внедрён of внедрить, not lexicalised
+гетра	keep	standard dictionary lemma, usually written in the plural
+капы	drop	plural with no examples and an unclear reading
+кудрь	merge:кудри	usually used in the plural кудри
+мне-то	merge:я	form of я plus the particle -то, not a separate word
+онлайн-кинотеатр	keep	real hyphenated noun
+резнь	merge:резня	nominative резня; forms резни/резней are oblique cases of it
+телеведущй	merge:телеведущий	cut-off lemma, substantivised adjective
+туш	merge:туша	genitive plural of туша
+хо	drop	junk, no examples
+Брут	drop	historical person
+Вильгельм	drop	first name or historical person
+Галлия	pending-names	historical region name
+Григорий Лепс	drop	person (singer)
+Джуд	drop	first name
+Зари	merge:заря	genitive of заря, common word
+Зверева	drop	surname
+Игнатий	drop	first name
+Крюгер	drop	surname
+Майлз	drop	first name/surname
+Матиас	drop	first name
+Мичуринск	pending-names	town
+Молот	merge:молот	common word (hammer), tagger mistook for name
+Ниццы	merge:Ницца	place name in genitive
+ПАММ-счет	drop	specialist finance jargon
+Свекла	merge:свёкла	common noun, ё spelling
+Трасса	merge:трасса	common noun, lower case
+Худяков	drop	surname
+Чижов	drop	surname
+Щука	merge:щука	common noun (pike)
+Яковенко	drop	surname
+анализируемий	merge:анализировать	misspelt ending of a non-lexicalised passive participle ("being analysed", plain verbal meaning, no dictionary sense of its own), so it goes under its verb in the aspect written
+апарт-отель	keep	real hyphenated word, established loan
+веб-версия	keep	real hyphenated compound
+горечавка	keep	real plant word
+горно-металлургический	keep	real hyphenated adjective
+завитк	merge:завиток	cut-off lemma, forms are of завиток
+землевладельец	keep	real word, standard dictionary lemma
+знатний	merge:знатный	misspelt ending
+какъ	merge:как	pre-reform spelling
+лилейник	keep	real plant word
+лк	drop	two-letter abbreviation, no examples
+отъ	merge:от	pre-reform spelling
+подготовленн	merge:подготовить	cut-off participle form from подготовить
+раз-два	keep	real hyphenated adverb
+утюго	merge:утюг	cut-off lemma
+Wall Street Journal	drop	Latin-script foreign title
+Беркута	merge:беркут	common word used as a name (unit/club), real Russian word
+Глинка	drop	surname/composer
+Джина	drop	first name
+Димитров	drop	surname
+Заречний	merge:Заречный	place-name adjective/town in genitive, misspelt ending; town decided by names list
+Зауралья	merge:Зауралье	oblique form of a region name; the nominative goes to the names list
+ЛДНР	keep	news acronym an ordinary reader meets often
+ЛТД	drop	transliterated foreign legal form, not established in Russian
+Магомедова	drop	surname
+Мадуро	drop	person
+Медведчука	drop	person
+Несебр	pending-names	town in Bulgaria
+Олег Дерипаска	drop	person
+Раскраск	merge:раскраска	cut-off lemma; forms are раскраска
+Сухуми	pending-names	city
+УНМ	drop	no examples, unclear acronym
+Уэльсе	merge:Уэльс	place name filed under the locative form
+ХР	drop	abbreviation with no examples
+Чистяков	drop	surname
+Шепард	drop	person or fictional figure
+ЮАО	pending-names	abbreviation of a Moscow administrative district, so a place name for the names list
+аргановый	keep	real adjective, dictionary form (argan oil)
+бессознательний	merge:бессознательный	misspelt ending
+военно-медицинский	keep	real hyphenated adjective
+гемодинамик	merge:гемодинамика	cut-off lemma
+графиниь	merge:графиня	garbled lemma
+звездочк	merge:звёздочка	cut-off lemma; ё written; звёздочка ("asterisk") has its own meaning
+коренье	keep	collective noun, standard dictionary form
+леггинса	merge:леггинсы	plural-only noun filed under a cut-off lemma
+металлолый	merge:металлолом	broken lemma; forms are металлолом
+мостова	merge:мостовая	cut-off substantivised adjective
+нетекстильный	drop	shop-listing template text, low diversity
+огласк	merge:огласка	cut-off lemma
+пчело	merge:пчела	broken lemma
+собирой	merge:собирать	gerund собирая filed under a broken adjective lemma
+финансово-хозяйственной	merge:финансово-хозяйственный	adjective filed under an oblique form
+Алисия	drop	first name
+БИК	keep	bank identification code in everyday payment details
+Безос	drop	person
+Гайка	merge:гайка	common word (nut) mistaken for a name
+Грищенко	drop	surname
+Груп	drop	unestablished transliteration of "group"
+ДД	drop	two-letter abbreviation, no examples
+Деми	drop	name
+Йохан	drop	first name
+Календарь	merge:календарь	common noun mis-tagged PROPN
+Кароль	drop	person's surname (Тина Кароль)
+Кузнецова	drop	surname
+Левитан	drop	surname of a painter and a broadcaster
+ОПО	drop	technical acronym only specialists use
+Побритые	merge:побрить	non-lexicalised participle goes to its verb; fragments are merged, not dropped
+СФО	drop	acronym with no examples and several readings
+Свияжск	pending-names	town
+Строгино	pending-names	Moscow district
+Тендер	merge:тендер	common word mis-tagged PROPN
+Тищенко	drop	surname
+Торрес	drop	surname
+Факс	merge:факс	common word mis-tagged PROPN
+Федун	drop	surname
+Фьюри	drop	surname
+Хантсман	drop	surname
+Шрифт	merge:шрифт	common word mis-tagged PROPN
+взыскательний	merge:взыскательный	misspelt adjective ending
+ворсинк	merge:ворсинка	cut-off noun lemma
+гаражний	merge:гаражный	misspelt adjective ending
+е-майл	merge:имейл	unestablished spelling of an established loan
+линейкий	merge:линейка	forms are the noun линейкой
+налажный	merge:наладить	налажен is the short participle of наладить
+поставляемий	merge:поставлять	non-lexicalised participle
+сносно	keep	real adverb
+углубленний	merge:углублённый	misspelt ending, ё lemma
+физалис	keep	real word, a fruit
+экстремальний	merge:экстремальный	misspelt adjective ending
+Аномалия	merge:аномалия	common word mis-tagged PROPN
+Волыня	merge:Волынь	place name under a cut-off lemma
+Гута	drop	name or minor place, no examples
+Добролюбов	drop	surname
+Драйв	merge:драйв	established loan mis-tagged PROPN
+ЕДИНАЯ	merge:Единая Россия	fragment of the parliamentary party name, which is kept (call 2)
+Зале	merge:зал	oblique form of зал
+ИТ-компание	merge:ИТ-компания	broken lemma, forms are ИТ-компания
+ИТ-специалист	keep	real hyphenated word
+Ковчег	merge:ковчег	common word mis-tagged PROPN
+Колос	merge:колос	common word mis-tagged PROPN
+Лавр	merge:лавр	common noun (laurel), name use minor
+Маруся	drop	first name / taxi firm, not a learner word
+Мэнсон	drop	person's surname
+Нурофен	drop	brand-name drug (product)
+Оценка	merge:оценка	common noun the tagger took for a name
+Подумай	merge:подумать	imperative of perfective подумать, mistagged as a name
+Пресвятая	merge:пресвятой	feminine form of the adjective пресвятой
+Принец	merge:принц	common noun, lemma misspelt/cut off (forms принца, принцы)
+Принцесса	merge:принцесса	common noun mistaken for a name
+Пущино	pending-names	town name
+Рафаэлй	drop	broken lemma of the personal name Рафаэль (people drop)
+Риккардо	drop	first name
+Рин	drop	personal name, no examples
+Стадия	merge:стадия	common noun mistaken for a name
+Ткачук	drop	surname
+Тодд	drop	surname
+Томенко	drop	surname
+Хе	drop	no examples, name or fragment
+Чемезов	drop	surname
+Череп	merge:череп	common noun (skull) mistaken for a name
+Чертаново	pending-names	Moscow district name
+ЭД	drop	name or abbreviation, no examples, ambiguous
+абзацыа	merge:абзац	broken lemma of the plural абзацы
+далеко-далеко	drop	doubled word
+# round 4 (cascade into the 40.5k window)
+легокый	merge:лёгкий	short form легок of лёгкий
+нормативо	merge:норматив	oblique plural forms of норматив
+ополченц	merge:ополченец	cut-off stem of ополченец
+петушк	merge:петушок	cut-off stem of петушок
+сим-карт	merge:сим-карта	cut-off form of the real hyphenated word
+транспортно-экспедиционный	keep	real hyphenated adjective
+экспортно-импортный	keep	real hyphenated adjective
+АОЗТ	keep	Russian legal form, like ООО/ОАО/ЗАО
+Амулет	merge:амулет	common noun mistaken for a name
+Аркадьевич	drop	patronymic
+Гинзбург	drop	surname
+Глен	drop	personal name
+Давалка	drop	vulgar spam/jargon word
+Депардье	drop	person
+КМС	drop	abbreviation of a phrase (кандидат в мастера спорта)
+Кызыл	pending-names	city
+Мосэнерго	drop	ordinary company
+Одинцов	pending-names	town (examples show the town)
+Ош	pending-names	city
+ППР	drop	technical acronym
+РКЦ	drop	banking jargon acronym
+РУСАЛ	drop	ordinary company
+Шут	merge:шут	common noun mistaken for a name
+актинидия	keep	real plant name
+биотехнологие	merge:биотехнология	broken lemma, genitive/oblique plurals
+вечерк	merge:вечерок	broken lemma; вечерком (245 of 262) is the instrumental of вечерок, not of вечер, and the merge target must be the form's own lemma
+доктринальный	keep	real adjective
+замкомандующий	keep	real noun, dictionary form
+интернет-сообщество	keep	real hyphenated compound, ordinary word in news; lemma is nominative singular
+летательний	merge:летательный	misspelt ending
+нецелевый	keep	real adjective
+папье-маш	merge:папье-маше	cut-off lemma
+предпринимаемый	merge:предпринимать	non-lexicalised participle
+пряжк	merge:пряжка	cut-off stem
+разбирый	merge:разбирать	gerund of разбирать
+ремонтно-восстановительный	keep	real hyphenated adjective
+ультрафиолёт	merge:ультрафиолет	misplaced ё; the word is written ультрафиолет
+шашк	merge:шашка	cut-off stem of шашка (game of draughts/checkers)
+Акула	merge:акула	common noun mistaken for a name
+Банан	merge:банан	common noun mistaken for a name
+Блондинка	merge:блондинка	common noun that the tagger took for a name
+Братья-мусульмане	drop	foreign movement, not a state's top institution; call 4 covers states' institutions and call 2 drops movements
+Буланов	drop	surname
+Вик	drop	personal name
+Голливуда	merge:Голливуд	genitive of a place name; call 10 merges to the nominative, and the names list decides the place
+Договаривающихся	merge:договариваться	non-lexicalised participle; real word in treaty text, so a fragment to merge, not junk to drop
+Йоко	drop	personal name
+Марлен	drop	personal name
+Мартыненко	drop	surname
+Миротворец	merge:миротворец	common word used as a website name; call 11 merges to the lower-case word
+Мичурин	drop	surname, appears only in street names
+Муфта	merge:муфта	common noun (coupling)
+Мэтта	drop	personal name in the genitive
+Назарова	drop	surname
+Никите	drop	personal name in an oblique case
+Особняк	merge:особняк	common noun
+Памфилова	drop	surname
+СУДА	drop	all-caps with no examples and two plain readings (суд genitive / судно plural); call 12 drops it
+Симптоматик	merge:симптоматика	forms are симптоматика/симптоматику
+Тиньков	drop	surname
+Тягнибок	drop	surname
+Умка	drop	brand and toy name
+Форсаж	merge:форсаж	film title that is also a common word
+Хошимин	pending-names	city
+Эдвардс	drop	air base and surname
+бизнес-форум	keep	real hyphenated compound
+конце-конец	merge:в конце концов	broken lemma, the text writes конце-концов
+перекрестк	merge:перекрёсток	cut-off lemma, ё written
+послевузовскый	merge:послевузовский	misspelt ending
+розыскный	merge:розыскной	misspelt ending; the dictionary adjective is розыскной
+рок-музыка	keep	real hyphenated compound
+старческый	merge:старческий	misspelt ending
+э-э	drop	hesitation filler, doubled interjection
+Ашот	drop	personal name
+Вебмани	drop	payment-service brand
+Воскресенский	drop	surname, small-town adjective (Воскресенск) or village name; call 9 drops small-town adjectives, not a common word
+Грек	merge:грек	common noun (Greek man)
+Дамблдор	drop	fictional character
+Дикси	drop	company name
+Жуан	drop	fictional character (Дон Жуан)
+Зрелых	merge:зрелый	genitive plural of the adjective зрелый, mis-tagged as a name
+Игорь Додон	drop	person (politician)
+Мазда	drop	car brand
+Миядзаки	drop	surname (Хаяо Миядзаки in the example), not a place here
+НБ	drop	ambiguous abbreviation (Newcastle disease in the example)
+НТИ	drop	specialist acronym with no examples
+Негритянки	drop	offensive word, and the diversity flag points to porn-category spam
+Олейник	drop	surname
+Панфилов	drop	surname
+Пегас	keep	mythological creature, also used for poetic inspiration; a real word in Russian culture
+Призрак	merge:призрак	common noun mis-tagged as a name
+# round 5 (cascade into the 40.5k window)
+Расул	drop	person's first name
+Рош	drop	name with no examples, not a place or an institution
+Селигер	pending-names	lake (also the youth forum); place name
+Субару	drop	car brand
+Толстых	drop	surname
+Усман	drop	person's first name
+Холдем	drop	poker-game jargon that casino and web-spam text makes frequent
+Шанталь	drop	person's first name, concentrated in few documents
+Шухевич	drop	surname of a historical figure
+ведр	merge:ведро	oblique plural forms of ведро
+гурмыжский	drop	only Гурмыжская, a character in a play, in 4 documents
+дифференцированний	merge:дифференцированный	misspelt ending, genitive form
+иголк	merge:иголка	cut-off lemma
+компрессионний	merge:компрессионный	misspelt ending
+пология	merge:пологий	forms are пологий, so the lemma is wrong
+прерогативый	merge:прерогатива	wrong ending, the noun is прерогатива
+продавец-консультант	keep	real hyphenated compound noun
+промаох	merge:промах	garbled plural lemma
+профессорско-преподавательскый	merge:профессорско-преподавательский	misspelt ending
