@@ -1,0 +1,117 @@
+# Russian corpus manifest. Corpus text is never committed.
+language:
+  code: ru
+  tokenizer: spacy-ru
+  lemma_package: honeyeater_lemma_ru
+  # Cyrillic letters, either case (proper nouns keep their capital, as in de), hyphenated words one lemma
+  # (guide §9.1: какой-то, по-русски). Honeyeater has no ru Language row yet, so this is the pattern the
+  # row will carry.
+  lemma_pattern: '^[А-ЯЁа-яё]+(?:-[А-ЯЁа-яё]+)*$'
+  fold_case: false
+  lowercase_forms: true
+  readings: false
+  top_n: 40000  # provisional, as de/zh; the developer picks the cutoff from the band samples
+  forms_kept: 5
+  append_learnable_names: false  # Honeyeater has no reference/learnable-names/ru.json yet
+  # Junk rules (2026-12-02, provisional; validated on the pilot before review): diversity at de's HPLT
+  # calibration; citation with infinitives exempt (es's verb exemption); no foreign rule (the Cyrillic
+  # pattern already keeps Latin-script English out); proper nouns by the release's PROPN verdict (tag) until
+  # a ru case tally exists; ё→е accent merge at 5x (a dominant plain spelling never merges, so все/всё stay).
+  junk:
+    rules: [diversity, citation, shape, propn_band]
+    accent_ratio: 5
+    fold_maps:
+      - {ё: е, Ё: Е}
+    diversity_max_clumping: 0.3
+    verb_citation_pattern: '(ть|ти|чь)(ся|сь)?$'
+    fragment_finals: ''
+    max_length: 30
+    propn_evidence: tag
+    review_top: 40500
+    review_multi_flag: true
+    number_rule: true
+    names_final: false
+hygiene: {min_chars: 20, max_chars: 600, min_alpha_ratio: 0.6, gap_filter: true, langid_min_prob: 0.5}
+parts: 100
+checks:
+  review_top_n: 10000
+  form_ratio_threshold: 1000.0
+  plural_suffixes: [ы, и, а, я]
+  short_lemma_max_len: 2
+sources:
+  - name: tatoeba-rus
+    first: true  # counted before the web: every checkpoint holds it whole
+    kind: tsv
+    licence: CC-BY-2.0-FR
+    licence_url: https://tatoeba.org/en/terms_of_use
+    notes: >-
+      Tatoeba rus export (CC BY 2.0 FR; a subset is CC0). Attribution to Tatoeba contributors is the only
+      obligation, recorded in Honeyeater reference/licenses/ru.md. Re-generated weekly, so the sha256 is
+      recorded per run, not pinned.
+    urls:
+      - https://downloads.tatoeba.org/exports/per_language/rus/rus_sentences.tsv.bz2
+    column: 2
+    pseudo_doc_lines: 50
+    shard_chars: 5000000
+    hygiene: {min_chars: 3, max_chars: 300, min_alpha_ratio: 0.5, gap_filter: true, langid_min_prob: 0.0}
+  - name: hplt-v2-ru
+    kind: hplt
+    licence: CC0-1.0
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    notes: >-
+      HPLT v2.0 cleaned shards, rus_Cyrl (CC0 dedication over CommonCrawl / Internet Archive web text), as for
+      es, de and zh. Each of the 39 files in https://data.hplt-project.org/two/cleaned/rus_Cyrl_map.txt is
+      ~50 GB compressed, streamed and never stored; a run reads the first max_chars_per_url characters of each
+      (documents arrive grouped by crawl file, so many shallow reads beat few deep ones).
+    segment_lang: rus_Cyrl
+    urls:
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/10.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/11.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/12.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/13.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/14.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/15.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/16.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/17.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/18.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/19.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/1.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/20.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/21.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/22.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/23.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/24.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/25.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/26.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/27.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/28.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/29.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/2.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/30.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/31.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/32.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/33.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/34.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/35.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/36.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/37.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/38.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/39.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/3.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/4.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/5.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/6.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/7.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/8.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/rus_Cyrl/9.jsonl.zst
+    # The 2026-12-02 pilot (pilot/ru/): ~10.6 raw characters per counted token, ~3,300 tokens a second per
+    # worker. 39 URLs x 160M raw characters ~ 6.2B characters ~ 590M tokens at most; the split-half rule
+    # should stop it earlier (de converged at 440M, zh at 770M).
+    shard_chars: 16000000
+    max_chars_per_url: 160000000
+pilot:
+  shard_chars: 2000000
+  urls: {hplt-v2-ru: 4}
+  max_chars_per_url:
+    hplt-v2-ru: 4000000
+    tatoeba-rus: 3000000

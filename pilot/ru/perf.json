@@ -1,0 +1,168 @@
+{
+ "language": "ru",
+ "scope": "pilot",
+ "tokens": 2062831,
+ "documents": 5310,
+ "lemma_types_ranked": 92887,
+ "snapshot_entries": 40000,
+ "stages": [
+  {
+   "stage": "fetch_decode",
+   "what": "download, decompress, parse (main process)",
+   "core_seconds": 10.66,
+   "tokens_per_second": 193558
+  },
+  {
+   "stage": "hygiene",
+   "what": "length/alpha/GAP/dedup filters (main process)",
+   "core_seconds": 4.27,
+   "tokens_per_second": 483477
+  },
+  {
+   "stage": "langid",
+   "what": "py3langid (main process)",
+   "core_seconds": 11.33,
+   "tokens_per_second": 182106
+  },
+  {
+   "stage": "read_shard",
+   "what": "read the cleaned shard file (worker)",
+   "core_seconds": 0.32,
+   "tokens_per_second": 6480252
+  },
+  {
+   "stage": "segment",
+   "what": "backend sentence segmentation (worker; German: the full parse)",
+   "core_seconds": 120.04,
+   "tokens_per_second": 17185
+  },
+  {
+   "stage": "sentence_stage",
+   "what": "analyse_sentence minus the release: tokenize, candidates, numbers, unit merge (worker)",
+   "core_seconds": 295.08,
+   "tokens_per_second": 6991
+  },
+  {
+   "stage": "lemma_step",
+   "what": "the release's lemma + UPOS (model on every sentence) (worker)",
+   "core_seconds": 127.0,
+   "tokens_per_second": 16243
+  },
+  {
+   "stage": "units",
+   "what": "the release's unit step: list candidates, spancat, parts list, splitter (worker)",
+   "core_seconds": 66.41,
+   "tokens_per_second": 31062
+  },
+  {
+   "stage": "count",
+   "what": "tally lemmas, forms, POS, readings, units (worker)",
+   "core_seconds": 7.76,
+   "tokens_per_second": 265708
+  },
+  {
+   "stage": "cooc",
+   "what": "co-occurrence n-grams, pairs, marginals (worker)",
+   "core_seconds": 12.68,
+   "tokens_per_second": 162742
+  },
+  {
+   "stage": "cooc_write",
+   "what": "write the sorted co-occurrence file (worker)",
+   "core_seconds": 7.82,
+   "tokens_per_second": 263721
+  },
+  {
+   "stage": "worker_total",
+   "what": "everything a worker does per shard",
+   "core_seconds": 645.09,
+   "tokens_per_second": 3198
+  }
+ ],
+ "build_seconds": {
+  "merge": 3.79,
+  "rank": 8.42,
+  "snapshot": 1.83,
+  "cooc": 3.85,
+  "report": 92.09
+ },
+ "worker_peak_rss_mb": 858,
+ "build_process_peak_rss_mb": 1326,
+ "host_tokens": 0,
+ "occurrence_kinds": {
+  "word": 1927357,
+  "compound1": 65946,
+  "phrase": 36736,
+  "construction": 26335,
+  "compound": 6457
+ },
+ "uncounted_occurrences": 53684,
+ "sentences": 212537,
+ "units_found": 3090,
+ "cooc": {
+  "merged_rows_at_min_count": 106078,
+  "scored": 60147,
+  "by_kind": {
+   "n2": 45095,
+   "n3": 12326,
+   "n4": 2726
+  },
+  "shipped_rows": 35068,
+  "table_bytes": 624758,
+  "queue_rows": 2000
+ },
+ "checks": {
+  "form_ratio": 1,
+  "plural": 390,
+  "consistency": 652,
+  "short": 111,
+  "case": 228
+ },
+ "excluded_from_top_n": 0,
+ "proper_nouns_dropped_from_top_n": 0,
+ "count_wall_seconds": 200.3,
+ "workers": 4,
+ "main_process_peak_rss_mb": 176,
+ "urls": {
+  "tatoeba-rus.00": {
+   "url": "https://downloads.tatoeba.org/exports/per_language/rus/rus_sentences.tsv.bz2",
+   "stride_offset": 0,
+   "raw_chars": 3000215,
+   "compressed_bytes_read": 2097152,
+   "closed_by": "cap",
+   "sha256": null
+  },
+  "hplt-v2-ru.00": {
+   "url": "https://data.hplt-project.org/two/cleaned/rus_Cyrl/10.jsonl.zst",
+   "stride_offset": 0,
+   "raw_chars": 4018675,
+   "compressed_bytes_read": 3145728,
+   "closed_by": "cap",
+   "sha256": null
+  },
+  "hplt-v2-ru.01": {
+   "url": "https://data.hplt-project.org/two/cleaned/rus_Cyrl/11.jsonl.zst",
+   "stride_offset": 0,
+   "raw_chars": 4023499,
+   "compressed_bytes_read": 2097152,
+   "closed_by": "cap",
+   "sha256": null
+  },
+  "hplt-v2-ru.02": {
+   "url": "https://data.hplt-project.org/two/cleaned/rus_Cyrl/12.jsonl.zst",
+   "stride_offset": 0,
+   "raw_chars": 4000119,
+   "compressed_bytes_read": 3145728,
+   "closed_by": "cap",
+   "sha256": null
+  },
+  "hplt-v2-ru.03": {
+   "url": "https://data.hplt-project.org/two/cleaned/rus_Cyrl/13.jsonl.zst",
+   "stride_offset": 0,
+   "raw_chars": 4049550,
+   "compressed_bytes_read": 2097152,
+   "closed_by": "cap",
+   "sha256": null
+  }
+ }
+}
