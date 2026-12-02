@@ -83,3 +83,42 @@ real word (*все*/*всё*, *небо*/*нёбо*).
 - Mixed or broken case (*вЕДУЩИЙ*) and garbled letters: `merge:` the real word when it is obvious.
 
 When the rules don't settle a case, still decide, and add a line `# question <lemma>: <what is unclear>`.
+
+**Russian calls of 2026-12-03** (round-1 questions settled on the established es/de/zh rulings' pattern; binding):
+1. Household-name companies and state corporations people refer to by name `keep` (Сбербанк, Газпром, РЖД,
+   Аэрофлот, Росатом, Роскосмос, Почта России), as de kept Deutsche Bahn and Telekom; ordinary companies, banks
+   and brands `drop` (Роснефть, Яндекс, ВКонтакте, Гугл, Андроид, Инстаграм, whatever the case).
+2. Parliamentary parties and the major national media `keep` (Единая Россия, КПРФ, ЛДПР, Справедливая Россия,
+   Яблоко; ТАСС, РИА, НТВ, Первый канал); minor parties, movements and media `drop`.
+3. Federal ministries, services and agencies an ordinary adult deals with or reads about `keep` (Минздрав, ФНС,
+   ПФР, Росреестр, Роспотребнадзор, Роскомнадзор, Росстат, Роструд, ФСИН); specialist agencies `drop`
+   (Роспатент). Regional and local subdivisions `drop` (УГИБДД, ОМВД, УФСИН, ТИК, УИК).
+4. Foreign states' top institutions frequent in Russian news `keep` (Верховная Рада, Белый дом, Конгресс, Сейм,
+   Меджлис, Нацбанк as the national bank, ХАМАС, ВСУ, СНБО); their other bodies `drop`.
+5. Nationally famous universities and cultural institutions `keep` (МГУ, СПбГУ, МФТИ, МГИМО, ВШЭ, ВГИК, Эрмитаж,
+   Большой театр); famous landmarks and complexes with a Russian name `keep` (Кремль, Лувр, Капитолий, ВДНХ,
+   Колизей); other facilities `drop`.
+6. Acronyms: `keep` those an ordinary adult meets in everyday life (ЕГЭ, ОГЭ, ВИЧ, ВПЧ, СДВГ, ЖКХ, ИНН, СНИЛС,
+   ОСАГО, ЭДС from school physics, ООО, ОАО, ЗАО, ИП, МБОУ/МАОУ-type school and kindergarten forms people write);
+   `drop` domain jargon (ГРМ, УСН, ФГОС, НПФ, ВЭД, АНО, ЛДСП, СУБД, ГБУ). An abbreviation whose full form is a
+   phrase `drop` (АД, КЗ, ЦП, НПВП). An abbreviation with no examples and two readings `drop` (НАО, ЛС, ТО).
+7. Deities and objects of worship keep as religious vocabulary (Бог, Господь, Иисус, Христос, Иисус Христос,
+   Будда, Аллах); people, historical or legendary, `drop`. Scriptures `keep` (Библия, Коран, Тора, Евангелие).
+   An eponym in an everyday term `keep` (Альцгеймер, Паркинсон, Даун).
+8. Planets and zodiac signs `keep` (Юпитер, Нептун, Марс; овен, телец as written). Mythical places `keep`
+   (Атлантида). Historical states `keep` like СССР (ГДР, УССР, Российская империя).
+9. Adjectives made from place names: `keep` when the place is a country, a major region or a well-known city
+   (московский, кабардино-балкарский, волжский); `drop` small-town adjectives (брейтовский, минераловодский).
+10. A place name filed under an oblique, cut-off or abbreviated lemma: `merge:` the place's nominative (Альпах →
+   Альпы, Нила → Нил, Спб → Санкт-Петербург, харьк → Харьков); the place itself is then decided by the names
+   list. A street name built on a common noun (ул. Мира, Энтузиастов) `merge:` the common noun.
+11. A capitalised common word used as a business, venue or brand name (Караван, Теремок, Престиж, Крокус,
+   Бордо, Терек as a club) `merge:` the lower-case word when it is a real Russian word; otherwise `drop`. A
+   title that is also a common word (Папа "Pope") `merge:` the common word.
+12. A lemma holding two real words: `merge:` the majority word (decide from the forms and examples); the minority
+   word is logged for the lemmatiser. All-caps lemmas with no examples follow the same majority rule only when
+   one reading is plain (МИРА → мир); otherwise `drop`.
+13. Comparatives, по- comparatives (побыстрее), substantivised adjectives (слагаемое, числительное) and
+   participles follow the lemmatiser guide (comparatives under the positive adjective; participles under their
+   verb unless lexicalised, with terminological ones such as профилированный, истекший kept as adjectives).
+14. Currency spellings follow the dictionary: иена (`merge:иена` from йена/Йен).
