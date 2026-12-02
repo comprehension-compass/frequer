@@ -17,6 +17,10 @@ case "$LANG_CODE" in   # the lemma release each language counts with (its wheel 
       WHEEL_SHA=8adc08559c648c2e77fcc2b124ccb39252bf635b7f989e66561c2c52422fd321
       HE_COMMIT=4cd1389ef83092ce3afc46fb959e3e2d1a97a006   # Honeyeater main: zh 1.7.0 pinned (#885) with its homograph registry
       SYNC_GROUP=() ;;
+  ru) WHEEL=honeyeater_lemma_ru-1.10.0-py3-none-any.whl
+      WHEEL_SHA=9be34a66723f9679fc2b8620eee94aed399f21d4a8b239e61f612355ae7b3613
+      HE_COMMIT=6fecf5c7ee6d9be7fab58af03d3db0728830a0d3   # Honeyeater main: ru 1.10.0 pinned (#1007)
+      SYNC_GROUP=() ;;
   de) WHEEL=honeyeater_lemma_de-1.5.1-py3-none-any.whl
       WHEEL_SHA=f14d4d64be671ac155c5dc6f9c67d98e851ee9e507e27c2705ad0338c27f7822
       SYNC_GROUP=() ;;
@@ -24,6 +28,8 @@ case "$LANG_CODE" in   # the lemma release each language counts with (its wheel 
 esac
 SPACY_DE=de_core_news_sm-3.8.0-py3-none-any.whl   # the German backend's model (senter); a GitHub-release wheel
 SPACY_DE_SHA=fec69fec52b1780f2d269d5af7582a5e28028738bd3190532459aeb473bfa3e7
+SPACY_RU=ru_core_news_sm-3.8.0-py3-none-any.whl   # the Russian backend's model; installed --no-deps (pymorphy3 is never used)
+SPACY_RU_SHA=69978d47b43e2c4f329bebdb155e8e9d3861bba1a58ba25551419dae7d7e07fc
 FQ=$(cd "$(dirname "$0")/.." && pwd)
 WORK=${WORK:-$HOME/frequer-part}
 mkdir -p "$WORK"
@@ -47,6 +53,12 @@ if [ "$LANG_CODE" = de ] && ! "$PY" -c "import de_core_news_sm" 2>/dev/null; the
   git -C "$FQ" show "origin/de-shards-setup:wheels/$SPACY_DE" > "$WORK/$SPACY_DE"
   echo "$SPACY_DE_SHA  $WORK/$SPACY_DE" | sha256sum -c -
   uv pip install -q --python "$PY" "$WORK/$SPACY_DE"
+fi
+if [ "$LANG_CODE" = ru ] && ! "$PY" -c "import ru_core_news_sm" 2>/dev/null; then
+  git -C "$FQ" fetch -q origin ru-shards-setup
+  git -C "$FQ" show "origin/ru-shards-setup:wheels/$SPACY_RU" > "$WORK/$SPACY_RU"
+  echo "$SPACY_RU_SHA  $WORK/$SPACY_RU" | sha256sum -c -
+  uv pip install -q --python "$PY" --no-deps "$WORK/$SPACY_RU"
 fi
 # shards the coordinator counted before the run was distributed (deterministic names): cut past, never counted
 SKIP=()
