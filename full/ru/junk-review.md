@@ -131,3 +131,7 @@ capitalised common words 1,481; participles 1,467; cut-off lemmas 1,374; adjecti
   `b7bddfe`: 40,353 entries (the top 40,000 plus 353 learnable names appended: 229 counted, 124 bare), 1,322 unit
   headwords (26 constructions), 64 homograph keys, 403.1M tokens; sha256 `ecd626a2…`. Loader dry run: 40,353
   ranked, 0 skipped.
+- **Developer answers (2026-12-03)**: the same place guidance as the other languages (the less-known Russian
+  republics stay ignored, mid-tier US states stay out) and mid-tier US cities not learnable (Атланта, Хьюстон,
+  Даллас, Сиэтл and others set to ignore). Rebuilt: 40,351 entries (40,000 + 351 names), sha256 `9d799214…`, at
+  Honeyeater reference `4f45296`.

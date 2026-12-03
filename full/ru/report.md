@@ -1,6 +1,6 @@
 # Review report: ru (full)
 
-- Ranking score: `frequency`; 134,430 candidate lemmas ranked.
+- Ranking score: `frequency`; 134,417 candidate lemmas ranked.
 - Tokens counted: 403,109,321 in 1,024,430 documents, 269 shards, 100 dispersion parts.
 - Lemma release: `honeyeater_lemma_ru` 1.10.0 (sha256 `f6f2f0ade79ccf4e`); fallback `spacy-list`, units on; honeyeater `6fecf5c7ee6d`.
 
@@ -227,28 +227,28 @@ Lemma looks like a plural whose stripped form maps to another listed lemma.
 | 22 | `или` | 1,499,295 | `ил` lemmatises to `ил` (rank 13,228) |
 | 54 | `они` | 666,858 | `он` lemmatises to `он` (rank 32) |
 | 71 | `она` | 498,863 | `он` lemmatises to `он` (rank 32) |
-| 76 | `когда` | 474,362 | `когд` lemmatises to `когд` (rank 105,448) |
-| 83 | `Россия` | 430,724 | `Росси` lemmatises to `росси` (rank 77,328) |
-| 85 | `себя` | 426,741 | `себ` lemmatises to `себ` (rank 65,276) |
+| 76 | `когда` | 474,362 | `когд` lemmatises to `когд` (rank 105,435) |
+| 83 | `Россия` | 430,724 | `Росси` lemmatises to `росси` (rank 77,315) |
+| 85 | `себя` | 426,741 | `себ` lemmatises to `себ` (rank 65,263) |
 | 133 | `статья` | 295,466 | `стать` lemmatises to `стать` (rank 74) |
-| 143 | `информация` | 277,994 | `информаци` lemmatises to `информаци` (rank 108,401) |
-| 150 | `организация` | 265,200 | `организаци` lemmatises to `организаць` (rank 104,239) |
-| 181 | `найти` | 228,674 | `найт` lemmatises to `найт` (rank 101,403) |
-| 197 | `сегодня` | 211,701 | `сегодн` lemmatises to `сегодн` (rank 89,789) |
-| 241 | `Украина` | 182,399 | `Украин` lemmatises to `Украин` (rank 84,402) |
-| 252 | `деньги` | 178,004 | `деньг` lemmatises to `деньг` (rank 120,755) |
-| 293 | `ситуация` | 157,510 | `ситуаци` lemmatises to `ситуаць` (rank 101,705) |
-| 298 | `территория` | 155,194 | `территори` lemmatises to `территори` (rank 101,772) |
+| 143 | `информация` | 277,994 | `информаци` lemmatises to `информаци` (rank 108,388) |
+| 150 | `организация` | 265,200 | `организаци` lemmatises to `организаць` (rank 104,226) |
+| 181 | `найти` | 228,674 | `найт` lemmatises to `найт` (rank 101,390) |
+| 197 | `сегодня` | 211,701 | `сегодн` lemmatises to `сегодн` (rank 89,776) |
+| 241 | `Украина` | 182,399 | `Украин` lemmatises to `Украин` (rank 84,389) |
+| 252 | `деньги` | 178,004 | `деньг` lemmatises to `деньг` (rank 120,742) |
+| 293 | `ситуация` | 157,510 | `ситуаци` lemmatises to `ситуаць` (rank 101,692) |
+| 298 | `территория` | 155,194 | `территори` lemmatises to `территори` (rank 101,759) |
 | 303 | `имя` | 153,436 | `им` lemmatises to `им` (rank 157) |
 | 317 | `семья` | 147,091 | `семь` lemmatises to `семь` (rank 289) |
 | 340 | `тема` | 138,856 | `тем` lemmatises to `тот` (rank 43) |
-| 358 | `хотя` | 133,179 | `хот` lemmatises to `хот` (rank 43,528) |
+| 358 | `хотя` | 133,179 | `хот` lemmatises to `хот` (rank 43,515) |
 | 400 | `технология` | 125,726 | `технологи` lemmatises to `технолог` (rank 14,393) |
 | 513 | `почти` | 104,620 | `почт` lemmatises to `почта` (rank 2,044) |
-| 557 | `регистрация` | 97,728 | `регистраци` lemmatises to `регистраци` (rank 134,244) |
-| 667 | `линия` | 85,905 | `лини` lemmatises to `лини` (rank 65,133) |
-| 705 | `вести` | 81,682 | `вест` lemmatises to `весто` (rank 113,065) |
-| 729 | `серия` | 79,330 | `сери` lemmatises to `сь` (rank 44,665) |
+| 557 | `регистрация` | 97,728 | `регистраци` lemmatises to `регистраци` (rank 134,231) |
+| 667 | `линия` | 85,905 | `лини` lemmatises to `лини` (rank 65,120) |
+| 705 | `вести` | 81,682 | `вест` lemmatises to `весто` (rank 113,052) |
+| 729 | `серия` | 79,330 | `сери` lemmatises to `сь` (rank 44,652) |
 
 _176 more not shown._
 
@@ -268,18 +268,18 @@ Lemma that, met alone, lemmatises to another listed lemma (single words, so a hi
 | 1236 | `значит` | 48,655 | alone, `значит` lemmatises to `значить` (rank 2,103) |
 | 1338 | `целое` | 44,991 | alone, `целое` lemmatises to `целый` (rank 1,016) |
 | 1485 | `дома` | 40,281 | alone, `дома` lemmatises to `дом` (rank 110) |
-| 1512 | `подача` | 39,534 | alone, `подача` lemmatises to `подач#leaving` (rank 25,672) |
-| 1553 | `затрата` | 38,313 | alone, `затрата` lemmatises to `затрат` (rank 96,112) |
+| 1512 | `подача` | 39,534 | alone, `подача` lemmatises to `подач#leaving` (rank 25,662) |
+| 1553 | `затрата` | 38,313 | alone, `затрата` lemmatises to `затрат` (rank 96,099) |
 | 1557 | `окружающий` | 38,261 | alone, `окружающий` lemmatises to `окружать` (rank 4,563) |
 | 1581 | `есть` | 37,524 | alone, `есть` lemmatises to `быть` (rank 6) |
 | 1653 | `установленный` | 35,889 | alone, `установленный` lemmatises to `установить` (rank 271) |
 | 1811 | `вырасти` | 32,542 | alone, `вырасти` lemmatises to `вырастить` (rank 4,782) |
-| 1840 | `удивительный` | 31,771 | alone, `удивительный` lemmatises to `удивительныйнуть` (rank 41,900) |
+| 1840 | `удивительный` | 31,771 | alone, `удивительный` lemmatises to `удивительныйнуть` (rank 41,887) |
 | 2067 | `черта` | 27,862 | alone, `черта` lemmatises to `чёрт` (rank 6,970) |
 | 2076 | `лист` | 27,753 | alone, `лист` lemmatises to `лист#leaf` (rank 1,273) |
 | 2118 | `запас` | 27,268 | alone, `запас` lemmatises to `запасти` (rank 13,874) |
 | 2159 | `мода` | 26,718 | alone, `мода` lemmatises to `мод` (rank 6,886) |
-| 2205 | `учащийся` | 26,114 | alone, `учащийся` lemmatises to `учащиться` (rank 26,137) |
+| 2205 | `учащийся` | 26,114 | alone, `учащийся` lemmatises to `учащиться` (rank 26,127) |
 | 2233 | `село` | 25,794 | alone, `село` lemmatises to `сеть` (rank 389) |
 | 2266 | `десяток` | 25,363 | alone, `десяток` lemmatises to `десятка` (rank 5,501) |
 | 2345 | `железа` | 24,364 | alone, `железа` lemmatises to `железо` (rank 3,022) |
@@ -328,29 +328,29 @@ Non-lowercase lemmas, with the lowercase twin where one is listed.
 |---|---|---|---|
 | 83 | `Россия` | 430,724 | lowercase `россия` is rank 9,094 (3,567): merge candidate |
 | 261 | `РФ` | 171,311 | lowercase `рф` is rank 18,098 (1,038): merge candidate |
-| 985 | `Европа` | 60,653 | lowercase `европа` is rank 21,590 (728): merge candidate |
-| 1019 | `Санкт-Петербург` | 58,838 | lowercase `санкт-петербург` is rank 29,348 (370): merge candidate |
-| 1353 | `Германия` | 44,291 | lowercase `германия` is rank 33,930 (263): merge candidate |
-| 1575 | `Крым` | 37,765 | lowercase `крым` is rank 37,053 (213): merge candidate |
-| 1610 | `СССР` | 36,860 | lowercase `ссср` is rank 88,787 (64): merge candidate |
-| 1678 | `СМИ` | 35,169 | lowercase `сми` is rank 51,742 (129): merge candidate |
-| 1978 | `ОАО` | 29,462 | lowercase `оао` is rank 64,646 (97): merge candidate |
-| 2068 | `ДТП` | 27,856 | lowercase `дтп` is rank 30,991 (326): merge candidate |
-| 2331 | `Беларусь` | 24,514 | lowercase `беларусь` is rank 27,706 (422): merge candidate |
-| 2366 | `Япония` | 24,212 | lowercase `япония` is rank 48,926 (138): merge candidate |
-| 2487 | `ДНР` | 22,766 | lowercase `днр` is rank 91,518 (61): merge candidate |
-| 2593 | `ГОСТ` | 21,478 | lowercase `гост` is rank 27,805 (419): merge candidate |
-| 2768 | `Великобритания` | 19,953 | lowercase `великобритания` is rank 111,308 (46): merge candidate |
-| 2855 | `МВД` | 18,989 | lowercase `мвд` is rank 110,043 (47): merge candidate |
-| 2894 | `Польша` | 18,644 | lowercase `польша` is rank 46,677 (146): merge candidate |
+| 985 | `Европа` | 60,653 | lowercase `европа` is rank 21,583 (728): merge candidate |
+| 1019 | `Санкт-Петербург` | 58,838 | lowercase `санкт-петербург` is rank 29,335 (370): merge candidate |
+| 1353 | `Германия` | 44,291 | lowercase `германия` is rank 33,917 (263): merge candidate |
+| 1575 | `Крым` | 37,765 | lowercase `крым` is rank 37,040 (213): merge candidate |
+| 1610 | `СССР` | 36,860 | lowercase `ссср` is rank 88,774 (64): merge candidate |
+| 1678 | `СМИ` | 35,169 | lowercase `сми` is rank 51,729 (129): merge candidate |
+| 1978 | `ОАО` | 29,462 | lowercase `оао` is rank 64,633 (97): merge candidate |
+| 2068 | `ДТП` | 27,856 | lowercase `дтп` is rank 30,978 (326): merge candidate |
+| 2331 | `Беларусь` | 24,514 | lowercase `беларусь` is rank 27,695 (422): merge candidate |
+| 2366 | `Япония` | 24,212 | lowercase `япония` is rank 48,913 (138): merge candidate |
+| 2487 | `ДНР` | 22,766 | lowercase `днр` is rank 91,505 (61): merge candidate |
+| 2593 | `ГОСТ` | 21,478 | lowercase `гост` is rank 27,794 (419): merge candidate |
+| 2768 | `Великобритания` | 19,953 | lowercase `великобритания` is rank 111,295 (46): merge candidate |
+| 2855 | `МВД` | 18,989 | lowercase `мвд` is rank 110,030 (47): merge candidate |
+| 2894 | `Польша` | 18,644 | lowercase `польша` is rank 46,664 (146): merge candidate |
 | 2942 | `Екатеринбург` | 18,275 | lowercase `екатеринбург` is rank 17,973 (1,048): merge candidate |
-| 2958 | `Донбасс` | 18,160 | lowercase `донбасс` is rank 113,196 (45): merge candidate |
-| 3103 | `Испания` | 16,988 | lowercase `испания` is rank 111,570 (46): merge candidate |
-| 3283 | `МЧС` | 15,939 | lowercase `мчс` is rank 100,094 (54): merge candidate |
+| 2958 | `Донбасс` | 18,160 | lowercase `донбасс` is rank 113,183 (45): merge candidate |
+| 3103 | `Испания` | 16,988 | lowercase `испания` is rank 111,557 (46): merge candidate |
+| 3283 | `МЧС` | 15,939 | lowercase `мчс` is rank 100,081 (54): merge candidate |
 | 3404 | `Госдума` | 15,082 | lowercase `госдума` is rank 15,977 (1,327): merge candidate |
-| 3503 | `СНГ` | 14,463 | lowercase `снг` is rank 73,148 (83): merge candidate |
-| 3552 | `Англия` | 14,185 | lowercase `англия` is rank 61,561 (103): merge candidate |
-| 3557 | `Грузия` | 14,155 | lowercase `грузия` is rank 86,376 (66): merge candidate |
+| 3503 | `СНГ` | 14,463 | lowercase `снг` is rank 73,135 (83): merge candidate |
+| 3552 | `Англия` | 14,185 | lowercase `англия` is rank 61,548 (103): merge candidate |
+| 3557 | `Грузия` | 14,155 | lowercase `грузия` is rank 86,363 (66): merge candidate |
 
 _113 more not shown._
 
@@ -458,8 +458,8 @@ How each score reorders the default's top 5,000. Dispersion is over hash buckets
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
 | `разделять` | 5125 | 4953 | -172 | 8,733 | 7,687 | 0.989 | 0.042 |
-| `отличительный` | 5074 | 4903 | -171 | 8,874 | 7,803 | 0.988 | 0.045 |
 | `обеспечиваться` | 5043 | 4872 | -171 | 8,948 | 8,085 | 0.989 | 0.046 |
+| `отличительный` | 5074 | 4903 | -171 | 8,874 | 7,803 | 0.988 | 0.045 |
 | `объясняться` | 5086 | 4920 | -166 | 8,845 | 7,744 | 0.989 | 0.046 |
 | `индивидуально` | 4653 | 4490 | -163 | 9,979 | 8,651 | 0.989 | 0.044 |
 | `ФАС` | 4990 | 7217 | +2,227 | 9,095 | 2,883 | 0.781 | 0.486 |
@@ -487,7 +487,7 @@ How each score reorders the default's top 5,000. Dispersion is over hash buckets
 
 ## Junk-filter heuristics
 
-Rules on: diversity, citation, shape, propn_band; accent merges at ratio 5.0. Window: the 46,879 ranked lemmas (after the exclusion list) that fill the top 40,000. Actions: keep 27,189, place-drop 456, review-drop 6,423, review-keep 12,811.
+Rules on: diversity, citation, shape, propn_band; accent merges at ratio 5.0. Window: the 46,892 ranked lemmas (after the exclusion list) that fill the top 40,000. Actions: keep 27,202, place-drop 469, review-drop 6,423, review-keep 12,798.
 
 ### Hits and overlap (window)
 
@@ -15447,4 +15447,4 @@ Examples: `я` (29), `суд` (176), `лечение` (284), `договор` (3
 ### Single flag, not yet reviewed: 0 (kept until reviewed)
 
 
-Reviewed decisions applied in the window: 19,234 (keep 12,811, drop 6,423); review merges: 14,772.
+Reviewed decisions applied in the window: 19,221 (keep 12,798, drop 6,423); review merges: 14,772.
