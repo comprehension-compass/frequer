@@ -1,0 +1,82 @@
+# French corpus manifest. Corpus text is never committed.
+language:
+  code: fr
+  tokenizer: spacy-fr
+  lemma_package: honeyeater_lemma_fr
+  # Honeyeater's fr row pattern (lexicon.language_seed._LATIN_FR_PATTERN): lower-case Latin letters with the
+  # French accents and the ligatures, joined by a hyphen or an apostrophe (peut-être, aujourd'hui). Case is
+  # folded as for Spanish, so a proper noun's lemma is its lower-case spelling.
+  lemma_pattern: "^[a-zàâæçéèêëîïôœùûüÿ]+(?:['’-][a-zàâæçéèêëîïôœùûüÿ]+)*$"
+  fold_case: true
+  lowercase_forms: false
+  readings: false
+  forms_kept: 5
+  propn_rule: none  # proper nouns go through the junk rules' propn_band, as for es
+  junk:
+    rules: [diversity, citation, foreign, shape, propn_band]
+    accent_ratio: 5
+    verb_citation_pattern: '(er|ir|re|oir)(se)?$'
+    fragment_finals: ''
+    max_length: 30
+    diversity_max_clumping: 0.3  # HPLT documents are long (de, ru); to be validated on a sample
+    propn_drop: 0.9
+    propn_keep: 0.2
+    review_top: 40500
+    review_multi_flag: true
+    number_rule: true
+    names_final: false
+hygiene: {min_chars: 20, max_chars: 600, min_alpha_ratio: 0.6, gap_filter: true, langid_min_prob: 0.5}
+parts: 100
+checks:
+  review_top_n: 10000
+  form_ratio_threshold: 1000.0
+  plural_suffixes: [s, x]
+  short_lemma_max_len: 2
+sources:
+  - name: tatoeba-fra
+    first: true  # counted before the web: every checkpoint holds it whole
+    kind: tsv
+    licence: CC-BY-2.0-FR
+    licence_url: https://tatoeba.org/en/terms_of_use
+    notes: >-
+      Tatoeba fra export (CC BY 2.0 FR; a subset is CC0). Attribution to Tatoeba contributors is the only
+      obligation, recorded in Honeyeater reference/licenses/fr.md. Re-generated weekly, so the sha256 is
+      recorded per run, not pinned.
+    urls:
+      - https://downloads.tatoeba.org/exports/per_language/fra/fra_sentences.tsv.bz2
+    column: 2
+    pseudo_doc_lines: 50
+    shard_chars: 5000000
+    hygiene: {min_chars: 3, max_chars: 300, min_alpha_ratio: 0.5, gap_filter: true, langid_min_prob: 0.0}
+  - name: hplt-v2-fr
+    kind: hplt
+    licence: CC0-1.0
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    notes: >-
+      HPLT v2.0 cleaned shards, fra_Latn (CC0 dedication over CommonCrawl / Internet Archive web text), as for
+      es, de, zh and ru. The 14 files in https://data.hplt-project.org/two/cleaned/fra_Latn_map.txt are
+      streamed and never stored; a run reads the first max_chars_per_url characters of each.
+    segment_lang: fra_Latn
+    urls:
+      - https://data.hplt-project.org/two/cleaned/fra_Latn/10.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/fra_Latn/11.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/fra_Latn/12.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/fra_Latn/13.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/fra_Latn/14.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/fra_Latn/1.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/fra_Latn/2.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/fra_Latn/3.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/fra_Latn/4.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/fra_Latn/5.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/fra_Latn/6.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/fra_Latn/7.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/fra_Latn/8.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/fra_Latn/9.jsonl.zst
+    shard_chars: 16000000
+    max_chars_per_url: 400000000
+pilot:
+  shard_chars: 2000000
+  urls: {hplt-v2-fr: 4}
+  max_chars_per_url:
+    tatoeba-fra: 2000000
+    hplt-v2-fr: 4000000
