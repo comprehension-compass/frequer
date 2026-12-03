@@ -12,7 +12,7 @@ language:
   readings: false
   top_n: 40000  # provisional, as de/zh; the developer picks the cutoff from the band samples
   forms_kept: 5
-  append_learnable_names: false  # Honeyeater has no reference/learnable-names/ru.json yet
+  append_learnable_names: true  # Honeyeater reference/learnable-names/ru.json (reviewed 2026-12-03)
   # Junk rules (2026-12-02, provisional; validated on the pilot before review): diversity at de's HPLT
   # calibration; citation with infinitives exempt (es's verb exemption); no foreign rule (the Cyrillic
   # pattern already keeps Latin-script English out); proper nouns by the release's PROPN verdict (tag) until
@@ -30,7 +30,7 @@ language:
     review_top: 40500
     review_multi_flag: true
     number_rule: true
-    names_final: false
+    names_final: true
 hygiene: {min_chars: 20, max_chars: 600, min_alpha_ratio: 0.6, gap_filter: true, langid_min_prob: 0.5}
 parts: 100
 checks:
