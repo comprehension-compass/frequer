@@ -10,7 +10,8 @@ language:
   fold_case: false
   lowercase_forms: true
   readings: false
-  top_n: 40000  # provisional, as de/zh; the developer picks the cutoff from the band samples
+  top_n: 40000  # 2026-12-03 (developer, decision card): cutoff from full/ru/band-samples.md
+  cutoff: '2026-12-03 developer: 40k (full/ru/band-samples.md, full/ru/band-report.md)'
   forms_kept: 5
   append_learnable_names: true  # Honeyeater reference/learnable-names/ru.json (reviewed 2026-12-03)
   # Junk rules (2026-12-02, provisional; validated on the pilot before review): diversity at de's HPLT
