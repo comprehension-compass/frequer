@@ -1,4 +1,4 @@
-# Review rules (French; adapted from the developer's binding es/de/ru rules, 2026-12-04 draft for the developer)
+# Review rules (French; adapted from the developer's binding es/de/ru rules, approved by the developer 2026-12-04)
 
 Honeyeater's French frequency list (the lemmas a learner studies, counted from French web text and Tatoeba) is
 being cleaned. **The loaded list is the learnable set: anything on it is learnable, anything not on it is
