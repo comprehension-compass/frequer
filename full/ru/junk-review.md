@@ -90,3 +90,26 @@ Open questions from the round-1r adjudicator, decided by it for now (to the deve
 - обнимка: the target is the multi-word unit в обнимку; please confirm the release has it, or name the single-word lemma to use.
 - грунтова: грунтовый and грунтовой are both in dictionaries; please confirm they are one lemma (грунтовый) for this list.
 - Лаки: capitalised with no examples, so the majority reading (лак vs the brand/name Lucky) is a guess.
+
+## Cascade, triage, ё round and the window tail (2026-12-03)
+
+- Cascade rounds 2-5 (1,614, 383, 91, 19 lemmas) cleaned the flagged window.
+- **Triage** (`screen1`): two screeners over the 33,981 unflagged keeps in the window listed 7,811 suspects
+  (mostly lemmatiser residue: non-lexicalised participles, oblique forms, е-for-ё spellings, garbled lemmas);
+  full review with the unflagged rules: 5,854 merges, 792 keeps, 488 drops. 116 agreed `keep`s of е spellings
+  whose ё twin is on the list were queried and merged.
+- **ё round** (`yo1`): the release lemmatises е-spelled forms to е lemmas (легкий next to лёгкий, черный next to
+  чёрный), and web text writes е far more often than ё, so the 5x accent merge never fires. 284 е-spelled
+  lemmas in the window with a ё twin on the list were reviewed with the twin's counts: 244 merged, 39 kept
+  (different words or a garbage ё twin), 1 dropped. Logged for the lemmatiser (`yo-missing` in
+  `lemmatiser-fixes.tsv`): the release should restore ё in the lemma (guide §9.2).
+- Cascade rounds 6-11 and a loop fix: the sentence-initial *Рассмотрев* re-created *рассмотрёв* through the ё
+  accent merge after the review merges, so rounds 12-77 re-queued it; an explicit review line closes it.
+- **Window tail**: lemmas entering the window after triage were unscreened (the 39k samples showed
+  отравлить, песень). Screens of the tail (`screen2` past 33,000; `screen3`-`screen7` past 37,000/38,000,
+  each followed by the cascade) found 2,235, 753, 280, 97, 75 and 20 suspects, all reviewed; the window is
+  clean (no pending lemmas).
+
+`lemmatiser-fixes.tsv`: 14,530 merge decisions, classified (inflected or misfiled 5,767; verb forms 2,377;
+capitalised common words 1,481; participles 1,467; cut-off lemmas 1,374; adjective endings 1,211; missing ё
+767; case 86).
