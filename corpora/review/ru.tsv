@@ -20699,3 +20699,2416 @@ Visual Basic	drop	Latin-script programming language
 Шостаковича	drop	person's surname
 Штерн	drop	surname
 Элвин	drop	first name/character
+# round 8 (cascade into the 40.5k window)
+врач-педиатр	keep	real hyphenated compound
+дебютний	merge:дебютный	misspelt adjective ending
+дороговизный	merge:дороговизна	forms are the noun дороговизна
+кунг-фу	keep	established loan, hyphenated
+макроэкономик	merge:макроэкономика	cut-off noun lemma
+мотк	merge:моток	cut-off noun lemma
+навыкь	merge:навык	garbled lemma, plural навыки
+поп-культура	keep	real hyphenated noun
+поршневий	merge:поршневой	misspelt adjective ending
+пузыряа	merge:пузырь	garbled genitive пузыря
+севастопольец	keep	demonym of a well-known city
+стихие	merge:стихия	oblique plural filed as lemma
+унтер-офицер	keep	real hyphenated word
+фан-клуб	keep	real hyphenated word
+финансово-бюджетный	keep	real hyphenated adjective
+экс-начальник	keep	real hyphenated word with productive экс-
+ют	keep	real nautical noun (poop deck); the forms ютов, ютами, ютом fit ют, and the possible Юта reading is a minority (call 12)
+АСД	drop	no examples, ambiguous acronym
+Арам	drop	personal name
+Баркли	drop	company or brand name
+Барто	drop	surname of a person
+Витязево	pending-names	place name
+ГНС	drop	foreign regional tax service
+Горчаков	drop	surname
+Гуляев	drop	surname
+Данни	drop	personal name
+Джоэл	drop	personal name
+Донетчина	pending-names	region name
+Жук	merge:жук	common word (beetle) mistaken for a name
+Ива	merge:ива	common word (willow) mistaken for a name
+Илларионов	drop	surname
+Кирпич	merge:кирпич	common word mistaken for a name
+Комсомольска-на-Амуре	merge:Комсомольск-на-Амуре	genitive of a place name
+Котофей	merge:котофей	common word (tomcat)
+МХЛ	drop	minor sports league
+Матиз	drop	car brand
+Минэнерго РФ	keep	federal ministry, rule 3
+Монтаж	merge:монтаж	common word mistaken for a name
+Неаполе	merge:Неаполь	place name under oblique case
+Новоматик	drop	brand of gaming machines/casino
+ОДН	drop	abbreviation, no examples, ambiguous jargon
+Полякова	drop	surname
+РЕПО	keep	financial term "repo", ordinary loan word
+СБЕРБАНК	merge:Сбербанк	household-name state bank, case-only variant
+Санторини	pending-names	island place name
+ТВЦ	keep	major national TV channel
+Топилин	drop	surname
+Хафиз	drop	personal name, fictional character
+Юрьевича	drop	patronymic
+автоконцерно	merge:автоконцерн	oblique form of автоконцерн
+вя	merge:вена	mostly вена; вя minority form
+дискуссионний	merge:дискуссионный	misspelt adjective ending
+должниок	merge:должник	broken lemma, noun должник
+дюрация	keep	real finance term (bond duration); the diversity rule keeps real words even when they are concentrated
+заключенний	merge:заключённый	lexicalised participle/noun заключённый, ё
+карабахскый	merge:карабахский	misspelt adjective; Karabakh a well-known region
+консультативний	merge:консультативный	misspelt adjective ending
+многое-многой	merge:многое	reduplication of многое
+музее-заповедника	merge:музей-заповедник	oblique form of real hyphenated noun
+общепроизводственный	keep	real adjective, standard lemma
+по-американски	keep	real hyphenated adverb
+португальец	keep	standard lemma, citation flag only because forms are plural/oblique
+расписк	merge:расписка	cut-off lemma
+самодиагностик	merge:самодиагностика	cut-off lemma
+сандаловий	merge:сандаловый	misspelt adjective ending
+сбыот	merge:сбыт	garbled letters, form сбыта
+свёкл	merge:свёкла	cut-off lemma
+тряпк	merge:тряпка	cut-off lemma
+Амброксол	drop	drug name, specialist/brand
+Аталанта	drop	sports club
+Белль	drop	fictional character name
+Бристоль	pending-names	city name Bristol; the shop-chain and restaurant uses are brand uses, so the names list decides
+ВЛАСТИ	merge:власти	all-caps tagger error, plural-only common noun
+Гергиев	drop	surname
+Дай	merge:давать	lemma holds форма даем, verb давать
+Дайнеко	drop	surname
+Дмитровка	merge:Дмитровка	street name; see question
+Докучаев	drop	surname (street named after a person)
+Елочка	merge:ёлочка	capitalised common word, ё spelling; diminutive with own meaning
+Жогорку	keep	Жогорку Кенеш, top Kyrgyz parliament (call 4), but the lemma is a cut-off fragment
+Калужская	merge:калужский	adjective from a regional capital, filed under the feminine form (call 9)
+Киево-Печерской	merge:киево-печерский	oblique form of the adjective from Kyiv (call 9)
+Клинцевич	drop	surname of a person
+Комсомольске-на-Амуре	merge:Комсомольск-на-Амуре	oblique place name, merged to its nominative (call 10)
+Корсика	pending-names	island, place name
+Крипто	drop	prefix or jargon fragment, no examples
+Лик	merge:лик	common word (face, image) tagged PROPN
+Маркос	drop	personal name
+Меркушкин	drop	surname of a person
+Миндоход	drop	Ukrainian ministry, a foreign state's other body (call 4)
+Мираторг	drop	ordinary company
+НВФ	drop	abbreviation of a phrase (call 6)
+Найроби	pending-names	city
+Отсрочка	merge:отсрочка	common noun capitalised at the start of a sentence
+Сан-Антонио	pending-names	city
+Северо-Кавказском	merge:северо-кавказский	oblique form of a regional adjective (call 9)
+Солигорск	pending-names	town
+ТЕХНОЛОГИЯ	merge:технология	all-caps common noun
+Тоби	drop	personal name
+Тото	drop	name or brand, no examples
+Тука	drop	name, no examples
+Туманов	drop	surname of a person
+Утюг	merge:утюг	common noun
+Факела	merge:факел	plural and oblique forms of a common noun
+Шолохова	drop	surname of a writer, a person
+Эдельвейс	merge:эдельвейс	common noun (a flower), also used as a brand
+Этери	drop	first name
+ангелочк	merge:ангелочек	cut-off lemma
+анодированний	merge:анодированный	misspelt ending, a terminological adjective like профилированный (call 13)
+болгаркий	merge:болгарка	forms are the angle grinder (instrumental болгаркой), not an adjective
+желтот	merge:жёлтый	forms are жёлтой, the ё adjective
+информационно-психологический	keep	real hyphenated adjective
+канавк	merge:канавка	cut-off lemma
+канальец	merge:каналец	wrong lemma; the dictionary nominative of канальцев is каналец
+макароныа	merge:макароны	garbled lemma, plural-only noun
+микронаушник	drop	shop and spam text, narrow gadget term
+моноцит	keep	already the nominative singular dictionary form; the texts write the plural (citation rule)
+никитскый	drop	adjective from a Moscow street and a Crimean garden, not a country, region or major city (call 9)
+по-арабски	keep	real hyphenated adverb
+по-простому	keep	real hyphenated adverb, common in speech
+потоковий	merge:потоковый	misspelt ending, adjective потоковый
+правомерноа	merge:правомерно	garbled ending, adverb written правомерно
+простонародь	merge:простонародье	cut-off lemma, forms are простонародье
+разглядывой	merge:разглядывать	garbled; form is the gerund разглядывая of разглядывать
+рубц	merge:рубец	cut-off oblique stem, nominative рубец
+севка	merge:севок	oblique form; nominative singular севок (onion set)
+снежк	merge:снежок	cut-off stem, nominative снежок
+сторица	keep	standard lemma of the fixed phrase сторицей, dictionary word
+теодолит	drop	specialist surveying term, concentrated in few documents
+Андрюша	drop	personal name (diminutive)
+Анхель	drop	personal name
+Балкана	merge:Балканы	place name filed under oblique form; names list decides
+Бардо	drop	surname (Бриджит Бардо) and Tibetan term, no common use
+Бейби	drop	transliteration of foreign word, spam-like, few documents
+Буревестник	merge:буревестник	common word (storm petrel) used as a name; lower-case lemma
+Бухарин	drop	historical person
+Венди	drop	personal name
+# round 9 (cascade into the 40.5k window)
+Голованов	drop	surname
+Дейв	drop	first name
+Дика	drop	name or unclear form, no examples
+Замбия	pending-names	country
+ИР	drop	two-letter acronym, no examples
+Клиентам	merge:клиент	common noun in dative plural, mistagged PROPN
+Корчагин	drop	surname, fictional figure
+Кочетов	drop	surname
+Крузо	drop	fictional figure
+Ленорман	drop	person name
+Лофт	merge:лофт	common noun, established loan
+Майклу	drop	first name in dative
+Мани	drop	name or unestablished transliteration
+Матье	drop	first name
+Миг	merge:миг	common noun (мигом, миге), not a name
+Нуланд	drop	surname
+Печора	pending-names	town and river
+СДЮСШОР	drop	specialist sports-school acronym
+ТЕМ	drop	all caps, no examples, ambiguous reading
+Третьякова	drop	surname
+Ухты	merge:Ухта	place name in genitive
+Хоббит	drop	fictional creature and title of work
+ЦВК	drop	venue or committee acronym, ambiguous
+Целесообразно	merge:целесообразно	common word mistagged PROPN
+Ящика	merge:ящик	plural of ящик
+бифидобактерия	keep	standard lemma of the plural forms
+герметичний	merge:герметичный	misspelt ending
+надежний	merge:надёжный	comparative forms written with е, misspelt lemma
+ольгинскый	drop	small-place adjective, 11 documents, misspelt
+онлайн-консультация	keep	real hyphenated compound
+перчий	merge:перчить	form перчим, verb перчить
+# round 10 (cascade into the 40.5k window)
+полубокс	keep	real word for a common haircut; the low diversity comes from salon text but the word is genuine
+профессионально-техническый	merge:профессионально-технический	misspelt ending (-ый); forms are профессионально-технический, a real hyphenated adjective
+# round 11 (cascade into the 40.5k window)
+соковарка	keep	real kitchen appliance noun; low diversity comes from recipe pages but the word is genuine
+# orchestrator 2026-12-03: the capitalised duplicate re-created рассмотрёв through the ё accent merge after review merges (cascade loop, rounds 12-77)
+Рассмотрев	merge:рассмотреть	sentence-initial gerund of рассмотреть; same decision as рассмотрёв and рассмотрев
+# suspects 2 (screen of unflagged keeps at kept positions 33,000-40,500, incl. those new to the window)
+мытищинский	keep	Мытищи is a sizeable, well-known Moscow-region city (rule 9)
+тихвинский	drop	small-town adjective (rule 9)
+госграница	keep	established clipped compound, regular noun
+завернутый	merge:завернуть	passive participle, not lexicalised
+импортированный	merge:импортировать	passive participle
+замерший	merge:замереть	past active participle
+сопли	keep	plural-only noun; the VERB tag is wrong
+ликвидированный	merge:ликвидировать	passive participle
+погожий	keep	ordinary adjective; the NOUN tag is wrong
+госадминистрация	keep	established clipped compound, same as госграница
+сущее	keep	substantivised adjective
+заглубленный	merge:заглубить	passive participle
+госуправление	keep	established clipped compound
+помягче	merge:мягкий	по- comparative goes under the positive adjective
+прячать	keep	the lemma is correct; only the form is a gerund
+торпедо	keep	established loan (car dashboard)
+миледи	keep	established loan, form of address
+беднейший	merge:бедный	superlative goes under the positive adjective
+Данным	merge:данный	wrongly capitalised oblique form
+Предназначены	merge:предназначить	capitalised short participle
+Указанный	merge:указать	capitalised participle, not lexicalised
+Широкоформатный	merge:широкоформатный	wrongly capitalised common word
+Экстремальные	merge:экстремальный	capitalised plural form
+анестезирующий	keep	terminological medical adjective (rule 13)
+виргинский	keep	Virginia / Virgin Islands; country or major region (rule 9)
+вращающимися	merge:вращаться	participle of a -ся verb
+выполнены	merge:выполнить	short passive participle
+гагаринский	drop	small-town adjective (Гагарин, Smolensk region)
+кабачковой	merge:кабачковый	oblique form
+ледника	merge:ледник	oblique form
+метал	merge:металл	forms are a misspelling of металл
+минсельхоз	keep	federal ministry (rule 3)
+неаполитанский	keep	Naples is a well-known city (rule 9)
+неистовой	merge:неистовый	oblique form
+облепиховой	merge:облепиховый	oblique form
+осуществлённый	merge:осуществить	passive participle
+разобравшиться	merge:разобраться	gerund of a -ся verb
+разогреваеться	merge:разогреваться	misspelled lemma
+своеобразия	merge:своеобразие	oblique form
+сосудорасширяющий	keep	terminological medical adjective (rule 13)
+ухоженна	merge:ухоженный	cut-off fragment of ухоженный
+шестерню	merge:шестерня	accusative form
+шестьсота	merge:шестьсот	broken lemma, spelled number
+Ладожский	merge:ладожский	wrongly capitalised adjective from a major lake/region (rule 9); the lower-case lemma keeps it
+Ученым	merge:учёный	inflected form, missing ё
+Элегантная	merge:элегантный	wrongly capitalised, feminine form
+банер	merge:баннер	misspelling
+барр	drop	no examples, name or unit
+волокна	merge:волокно	plural/oblique form
+всяко	keep	real adverb
+госзакупок	merge:госзакупки	plural-only noun, genitive form
+группируються	merge:группироваться	misspelled lemma, -ся verb
+закрывающий	merge:закрывать	participle under its verb
+извлечить	merge:извлечь	broken lemma, forms are participles of извлечь
+колготок	merge:колготки	plural-only noun
+крюки	merge:крюк	plural
+ния	drop	cut-off fragment
+обвиненный	merge:обвинить	non-lexicalised participle goes under its verb (rule 13); spelling ё is moot
+огоньки	merge:огонёк	plural diminutive
+отстреть	merge:отстрел	broken lemma, forms are the noun отстрел
+подгрупп	merge:подгруппа	oblique plural
+предоставляемой	merge:предоставлять	participle
+применяемым	merge:применять	participle
+проигрыше	merge:проигрыш	prepositional form of the noun
+проявляющееся	merge:проявляться	participle under its -ся verb
+расчитываться	merge:рассчитываться	misspelling
+рушатся	merge:рушиться	conjugated form of a -ся verb that is its own lemma
+сугроба	merge:сугроб	oblique form
+тоб	drop	cut-off fragment
+тс	drop	abbreviation/interjection, no examples
+тэн	keep	established word (heating element)
+ускоряя	merge:ускорять	gerund under its verb
+фортун	merge:фортуна	oblique form
+яценюк	drop	surname
+Вяземский	drop	examples are the surname (poet П. А. Вяземский); otherwise a small-town adjective (Вязьма)
+Достигается	merge:достигаться	wrongly capitalised conjugated form
+Придерживаясь	merge:придерживаться	wrongly capitalised gerund
+Роскошная	merge:роскошный	wrongly capitalised feminine form
+Черниговского	merge:черниговский	genitive form of adjective from well-known city
+андреас	drop	personal name
+болеющий	merge:болеть	participle, filed under its verb
+валовать	merge:валовой	broken lemma; forms are mostly валовая (255)
+венный	drop	cut-off fragment, mixed forms with no single real word
+вила	merge:вилы	plural-only noun keeps plural lemma
+восемью	merge:восемь	instrumental of numeral
+вынесен	merge:вынести	short passive participle
+докл	drop	abbreviation of доклад
+дю	drop	fragment of a name particle
+жак	drop	personal name (Жак), not a learnable common word
+заготовлить	merge:заготовить	passive participle forms of заготовить
+именуемое	merge:именовать	participle
+коронок	merge:коронка	genitive plural, lemma is nominative
+маскирующий	merge:маскировать	participle, not lexicalised
+мастерск	merge:мастерски	cut-off form of the adverb (255 of 257)
+нюансы	merge:нюанс	plural of a regular noun
+пандора	drop	legendary figure and brand name
+пижам	merge:пижама	cut-off or genitive-plural lemma
+плеврить	merge:плеврит	all forms are the noun плеврит
+поддается	merge:поддаваться	conjugated imperfective form (поддаётся)
+полесье	pending-names	region name
+посыпьте	merge:посыпать	imperative form
+путаются	merge:путаться	conjugated -ся verb
+растолочь	keep	valid verb infinitive, wrongly tagged NOUN
+узбеки	merge:узбек	plural of ethnonym
+улучшаются	merge:улучшаться	conjugated -ся verb
+финансируемый	merge:финансировать	participle under its verb
+цист	merge:циста	genitive plural, lemma is nominative
+Ётот	merge:этот	encoding-damaged, wrongly capitalised этот
+Сало	merge:сало	wrongly capitalised common word
+автовладельца	merge:автовладелец	oblique case
+болонский	keep	adjective from the well-known city Bologna
+бомжи	merge:бомж	plural noun
+вульф	drop	personal name
+выявляется	merge:выявляться	conjugated -ся verb
+изучен	merge:изучить	short passive participle
+имплантата	merge:имплантат	genitive lemma, nominative is имплантат
+кинусть	merge:кинуть	misspelt lemma, forms are кинули
+ленный	drop	fragment of -ленный words plus лён/лены, no clear majority word
+лова	merge:лов	oblique case of лов
+нависший	merge:нависнуть	participle under its verb
+обозначающий	merge:обозначать	participle form, merge under verb
+образовавшейся	merge:образоваться	participle form of -ся verb
+очищеть	merge:очистить	broken lemma, participle of очистить
+превращить	merge:превратить	broken lemma, participle of превратить
+приветствуется	merge:приветствовать	conjugated passive form
+присыпанный	merge:присыпать	plain participle, not lexicalised; goes under its verb
+проводя	merge:проводить	gerund form
+простыню	merge:простыня	accusative form
+самонесущий	keep	technical adjective, regular
+собачьи	merge:собачий	plural form of adjective
+уберет	merge:убрать	conjugated form
+фат	merge:фата	cut-off lemma, nominative фата
+фентези	merge:фэнтези	non-dictionary spelling of an established loan
+фик	keep	established loan (fanfic), nominative lemma
+франция	merge:Франция	wrongly lowercased country name
+шелушится	merge:шелушиться	conjugated form of a -ся verb that is its own lemma
+Варшавский	merge:варшавский	wrongly capitalised; adjective from a capital city is kept lower-case
+Двигаясь	merge:двигаться	gerund of -ся verb
+Определиться	merge:определиться	wrongly capitalised -ся verb, kept as its own lemma
+Шнуровка	merge:шнуровка	wrongly capitalised common noun
+бай	keep	real word (wealthy landowner), majority nominative
+бухарский	keep	adjective from well-known city
+быстрейший	merge:быстрый	superlative under positive adjective
+бычка	merge:бычок	oblique/plural lemma, nominative бычок
+вульвы	merge:вульва	genitive form
+кофемашин	merge:кофемашина	genitive plural form
+ожидающий	merge:ожидать	participle under verb
+палантина	merge:палантин	genitive form
+перев	drop	abbreviation (перев. translated)
+подков	merge:подкова	genitive plural form
+потухший	merge:потухнуть	participle under verb
+пуховика	merge:пуховик	genitive form
+размещаемый	merge:размещать	participle under verb
+сверхновой	merge:сверхновая	oblique form; substantivised сверхновая "supernova" is the learnable word (rule 13)
+степ	keep	real word (tap dance, step aerobics)
+токовой	merge:токовый	oblique form; the dictionary adjective is токовый (токовая защита)
+учитываются	merge:учитываться	conjugated form; -ся verbs are their own lemma
+явью	merge:явь	instrumental form
+Обжариваем	merge:обжаривать	conjugated imperfective form, wrongly capitalised
+Обжарьте	merge:обжарить	imperative form
+Одевалки	merge:одевалка	plural of a countable noun (игра-одевалка), wrongly capitalised
+Оснастить	merge:оснастить	wrongly capitalised
+аще	keep	archaic Church Slavonic "if", but a real word
+брусочка	merge:брусочек	oblique form
+вдвоть	merge:вдвоём	broken lemma, missing ё
+взаимодействуть	merge:взаимодействовать	broken verb lemma
+вывезить	merge:вывезти	broken verb lemma
+вышедшего	merge:выйти	participle form
+груп	merge:группа	cut-off fragment and misspelling
+диабета	merge:диабет	oblique form
+ереванский	keep	adjective from a capital city
+заморожить	merge:заморозить	misspelled lemma
+изза	merge:из-за	missing hyphen
+иить	merge:иена	currency spelling rule 14
+кончая	merge:кончать	gerund form
+кэшбэка	merge:кэшбэк	oblique form
+нара	merge:нары	plural-only noun
+новейшие	merge:новейший	plural form
+писающий	merge:писать	participle, not lexicalised
+позднейший	merge:поздний	superlative under positive adjective
+полю	merge:поле	oblique form
+прилагательной	merge:прилагательное	substantivised adjective
+приняв	merge:принять	gerund form
+приседания	merge:приседание	plural form
+притч	merge:притча	cut-off fragment
+профайл	keep	established loan
+разл	merge:разлом	cut-off fragment
+рекомендуемой	merge:рекомендовать	participle form
+слоновой	merge:слоновый	oblique form
+уклона	merge:уклон	oblique form
+характеризующихся	merge:характеризоваться	participle of a -ся verb
+Важнейшими	merge:важный	superlative form
+Отправлить	merge:отправить	broken verb lemma
+бодибилдингу	merge:бодибилдинг	oblique form
+генуэзский	keep	adjective from a well-known city
+донбасский	keep	adjective from a major region
+житомирский	keep	adjective from a well-known city
+зайдть	merge:зайти	broken verb lemma
+зноя	merge:зной	oblique form
+игнорируться	merge:игнорироваться	broken -ся verb lemma
+иоанн	drop	personal name, a historical or biblical person
+криворожский	keep	adjective from Kryvyi Rih, a well-known city (rule 9)
+крою	merge:крой	oblique form (dative of крой); no examples to separate it from the verb кроить
+непосед	merge:непоседа	genitive plural, a cut-off lemma
+обусловлены	merge:обусловить	short participle goes under its verb
+отягчають	merge:отягчающий	broken lemma; the forms are the lexicalised adjective (отягчающие обстоятельства)
+побледнел	merge:побледнеть	past-tense verb form
+прядям	merge:прядь	dative plural
+редактируемый	merge:редактировать	participle under its verb
+режиссера	merge:режиссёр	oblique forms with ё missing
+светься	merge:свестись	forms are свелось, свелся etc., so the lemma is broken
+собереться	merge:собраться	misspelling of собраться
+ственный	drop	cut-off fragment of -ственный, no examples
+терпелив	merge:терпеливый	short adjective form
+тра	drop	mixed fragments (трах, тра, трой), no examples
+Еленый	drop	oblique of a personal name (Елена)
+Игровый	merge:игровой	wrongly capitalised
+СГУ	drop	abbreviation with no examples and several possible universities
+Щековая	merge:щёковый	feminine form, missing ё, wrongly capitalised (щёковая дробилка)
+аудиокниг	merge:аудиокнига	genitive plural, cut-off lemma
+бреда	merge:бред	oblique form
+гостинный	merge:гостиный	misspelling of гостиный
+гуашью	merge:гуашь	instrumental case
+друга	merge:друг	oblique and plural forms
+енота	merge:енот	oblique form
+жал	merge:жало	genitive plural, cut-off lemma
+игровое	merge:игровой	neuter form
+коментария	merge:комментарий	misspelling of комментарий, oblique form
+лут	keep	established gaming loan, regular forms
+мха	merge:мох	genitive case
+отключится	merge:отключиться	-ся verb in its inflected form
+пальм	merge:пальма	genitive plural, cut-off lemma
+подфорум	keep	real compound noun with regular forms
+пута	merge:путы	plural-only noun (путы)
+ремонтируемый	merge:ремонтировать	participle under its verb
+стека	merge:стек	genitive case
+устар	drop	abbreviation (dictionary label)
+формируем	merge:формировать	verb form or participle
+эстрад	merge:эстрада	genitive plural, cut-off lemma
+яичника	merge:яичник	genitive case
+Поговаривают	merge:поговаривать	conjugated form
+бицепсы	merge:бицепс	plural form
+варикозной	merge:варикозный	inflected form
+вербить	merge:вербена	broken lemma; forms are вербена
+вещиц	merge:вещица	oblique/plural form
+вордпресс	drop	ordinary brand/software name
+гемодиализе	merge:гемодиализ	oblique case
+есмь	merge:быть	archaic form of быть
+жзать	merge:жечь	broken lemma; form жжёт
+запустив	merge:запустить	gerund
+катера	merge:катер	inflected form
+нескрываемый	keep	common adjective, lexicalised
+обезьянок	merge:обезьянка	oblique/plural form
+общепить	merge:общепит	broken lemma; forms are общепит
+платинум	drop	card-tier brand word, not a Russian word
+подшипника	merge:подшипник	inflected form
+покрыты	merge:покрыть	participle under its verb
+привезить	merge:привезти	broken lemma; participles of привезти
+тель	drop	ambiguous, no examples
+химер	merge:химера	plural form
+чкаловский	drop	small-town adjective
+шеренг	merge:шеренга	plural form
+ОСК	drop	abbreviation, no examples
+Политика	merge:политика	wrongly capitalised common word
+аккуратненько	keep	real diminutive adverb, its own word
+грешат	merge:грешить	conjugated form
+даный	merge:данный	misspelling
+дольщика	merge:дольщик	oblique case
+дробильно	drop	cut-off fragment of a compound
+дубовой	merge:дубовый	inflected form
+живите	merge:жить	imperative form
+застелеть	merge:застелить	broken lemma; forms of застелить
+камеди	merge:камедь	oblique case
+краш	keep	noun forms (130) outnumber verb крашу (117); slang loan "crush"; минority красить logged
+мелочью	merge:мелочь	instrumental case
+мертвать	merge:мёртвый	broken lemma; missing ё
+недельки	merge:неделька	oblique/plural form of the diminutive, which is its own word
+обещанной	merge:обещать	participle under its verb
+подвесы	merge:подвес	plural form
+порнуху	merge:порнуха	oblique case
+предпринятый	merge:предпринять	participle, filed under its verb
+произнесить	merge:произнести	broken lemma, participle forms
+противоположно	keep	real adverb/predicative, its own lemma
+разово	keep	real adverb, its own lemma
+рассеивается	merge:рассеиваться	conjugated form
+увеличеть	merge:увеличить	broken lemma, participle forms
+шпасть	merge:шпала	broken lemma, genitive plural шпал
+Географическое	merge:географический	wrongly capitalised, inflected form
+джиг	keep	established loan (fishing jig)
+димексид	keep	common drug name, wrong tag
+елок	merge:ёлка	genitive plural, missing ё
+загрязнеть	merge:загрязнить	broken lemma, participle forms
+заточеть	merge:заточить	broken lemma, participle forms
+корректируються	merge:корректироваться	misspelling, conjugated -ся verb
+масштабируемый	keep	terminological adjective
+мирян	merge:мирянин	oblique plural
+наброски	merge:набросок	plural form
+незадач	merge:незадача	genitive plural
+обретенный	merge:обрести	participle under its verb
+обследования	merge:обследование	genitive form
+подсвеченный	merge:подсветить	participle under its verb
+приравниваються	merge:приравниваться	misspelling, conjugated -ся verb
+расширенной	merge:расширенный	oblique form, adjectival participle
+регулирующего	merge:регулировать	participle under its verb
+родивший	merge:родить	participle under its verb
+связанна	merge:связанный	short-form fragment
+урегулированный	merge:урегулировать	participle under its verb
+чебоксар	merge:Чебоксары	place name filed under an oblique form
+швабры	merge:швабра	plural form
+Данить	drop	personal name Данил/Данило
+Левитра	drop	brand name of a drug
+Накрываем	merge:накрывать	conjugated form, wrongly capitalised
+ПХГ	drop	domain jargon abbreviation
+Экспериментируйте	merge:экспериментировать	imperative, wrongly capitalised
+аннексированный	merge:аннексировать	participle under its verb
+вдохновлить	merge:вдохновить	broken lemma, participle forms
+влюбляються	merge:влюбляться	misspelling, conjugated -ся verb
+дарованный	merge:даровать	participle under its verb
+делають	merge:делать	misspelling, participle forms of делать
+затяжки	merge:затяжка	plural form
+кастрюльке	merge:кастрюлька	oblique case (dative) of кастрюлька
+контр	merge:контра	forms decline as контра (контры, контру, контре)
+кручей	merge:крутой	almost all forms are the comparative круче (rule 13)
+ламината	merge:ламинат	oblique case of ламинат
+наруть	drop	Naruto, anime name, broken lemma
+николь	drop	name Nicole (mixed with николи); not a learnable word
+обволакивающий	keep	adjective from participle, lexicalised (обволакивающее средство)
+обруча	merge:обруч	oblique case of обруч
+патруть	merge:патруль	plural патрули lemmatised wrongly as a verb
+переноски	merge:переноска	oblique/plural of переноска
+платин	merge:платина	oblique/plural form of платина
+подземелья	merge:подземелье	plural/oblique; majority forms plural but singular lemma is the word
+подтянить	merge:подтянуть	wrong lemma, forms подтяните/подтяну belong to подтянуть
+препон	merge:препона	genitive plural; препоны used as plural of препона
+проникся	merge:проникнуться	conjugated form of проникнуться
+русые	merge:русый	plural of adjective русый
+сиденьях	merge:сиденье	oblique plural
+снабжеть	merge:снабдить	broken lemma; forms are participles of снабдить, not lexicalised
+спартакиад	merge:спартакиада	oblique/plural form
+сс	drop	abbreviation/fragment (СС), no clear learnable word
+тек	drop	ambiguous fragment (тек/тека), no examples
+толково	merge:толковый	adverb/forms of толковый; wrongly tagged NOUN
+топинамбура	merge:топинамбур	oblique case of топинамбур
+траф	merge:трафик	cut-off slang fragment of трафик
+ученный	merge:учёный	missing ё; lexicalised учёный
+бойко	keep	real adverb, its own lemma
+выгрузке	merge:выгрузка	oblique case
+губк	merge:губка	cut-off lemma of губка/губки
+длинноногой	merge:длинноногий	oblique form of lemma
+долговечной	merge:долговечный	oblique form of lemma
+жоп	merge:жопа	oblique/plural form of жопа
+зудящий	merge:зудеть	transparent participle, not terminological
+легочной	merge:лёгочный	oblique form, missing ё
+моек	merge:мойка	genitive plural of мойка
+наводящий	keep	lexicalised participle in наводящий вопрос
+обнаруживаються	merge:обнаруживаться	misspelling of обнаруживаются
+общепризнать	merge:общепризнанный	forms are the adjective общепризнанный; the verb lemma is broken
+отёки	merge:отёк	plural of отёк, wrongly tagged VERB
+перелива	merge:перелив	oblique/plural form of перелив
+пикс	drop	slang fragment (пиксель/пикс), no examples
+пишущих	merge:писать	participle, inflected form of the verb
+предпринимаются	merge:предприниматься	conjugated form; -ся verbs are their own lemma
+приемке	merge:приёмка	oblique case, missing ё
+приколыть	merge:прикол	broken lemma, the written form is приколы
+принадлежащей	merge:принадлежать	participle
+разогревающий	merge:разогревать	participle
+регулируваться	merge:регулироваться	misspelling, mostly регулируются
+свода	merge:свод	oblique case
+сергей	drop	personal name
+сигарет	merge:сигарета	the forms are all сигарета
+сновидцу	merge:сновидец	oblique case
+финансируються	merge:финансироваться	misspelling, -ся verb
+Амурский	merge:амурский	wrongly capitalised adjective from a major region and river
+Воронежский	merge:воронежский	wrongly capitalised; Voronezh is a major city, so the lower-case adjective stays
+Вычет	merge:вычет	wrongly capitalised common word
+Заводском	merge:заводской	oblique case of a common adjective
+Уставом	merge:устав	oblique case
+автовладельцу	merge:автовладелец	oblique case
+авторынка	merge:авторынок	oblique case
+айвы	merge:айва	oblique case
+алиэкспресс	drop	ordinary brand
+банта	merge:бант	oblique case, plural forms
+выплачиваемый	merge:выплачивать	participle
+головой	merge:голова	oblique case, garbled forms
+доставляеться	merge:доставляться	misspelling
+дюжин	merge:дюжина	oblique case
+заканчивающиеся	merge:заканчиваться	participle of a -ся verb
+замещенный	merge:замещённый	missing ё; terminological adjective kept
+знатоки	merge:знаток	plural
+курчатовский	keep	adjective from the famous Kurchatov Institute
+лобка	merge:лобок	oblique case
+ложить	drop	substandard non-word, not a lemma to learn
+могуч	merge:могучий	short form
+отрубе	merge:отруби	plural-only noun
+пашне	merge:пашня	oblique case
+перенося	merge:переносить	gerund
+светодиодные	merge:светодиодный	plural form
+сетчать	merge:сетчатый	broken lemma, the forms are adjectives
+снята	merge:снять	participle
+уплачиваемый	merge:уплачивать	participle
+утить	merge:утёнок	broken lemma; forms are утят/утили, from утёнок (утята)
+харьковчан	merge:харьковчанин	plural/oblique form of the demonym
+щелкнать	merge:щёлкнуть	misspelled lemma with missing ё; only the imperative щелкните occurs
+экзотик	merge:экзотика	cut-off lemma; majority forms are from экзотика
+Интерьеры	merge:интерьер	capitalised plural
+Посещая	merge:посещать	gerund
+Фрунзенского	merge:фрунзенский	oblique form; the city-district adjective's fate goes to the question below
+бобруйский	keep	adjective from a well-known Belarusian city (Бобруйск)
+вельмож	merge:вельможа	oblique/plural forms of вельможа
+гэмблинг	keep	established loan
+жение	drop	cut-off fragment with no single clear lemma
+козу	merge:коза	accusative form
+координирующий	merge:координировать	participle under its verb
+кроссфит	keep	established loan
+кэшбек	merge:кэшбэк	misspelling of кэшбэк
+нарушителе	merge:нарушитель	instrumental plural of нарушитель
+отыгрыша	merge:отыгрыш	oblique form
+перекрываеться	merge:перекрываться	misspelled lemma; -ся verb
+поперечин	merge:поперечина	plural/oblique forms
+приветствуя	merge:приветствовать	gerund, mis-tagged as NOUN
+противогаза	merge:противогаз	oblique/plural forms
+скачут	merge:скакать	conjugated form
+химиотерапию	merge:химиотерапия	accusative form
+Допускаются	merge:допускаться	capitalised conjugated -ся verb
+Й	drop	single letter
+Разберем	merge:разобрать	conjugated form
+Целебной	merge:целебный	oblique form, capitalised
+банкира	merge:банкир	oblique/plural forms
+выводитсть	merge:выводиться	misspelled lemma; -ся verb
+дальние	merge:дальний	plural form
+дремлют	merge:дремать	conjugated form
+жк	drop	abbreviation with two readings (жилой комплекс/жидкокристаллический)
+заплатив	merge:заплатить	gerund
+ильдар	drop	personal name
+кодовой	merge:кодовый	oblique form
+напечатан	merge:напечатать	participle form
+нечистот	merge:нечистоты	plural-only noun, genitive form
+одобреть	merge:одобрить	broken lemma; forms are participles of одобрить
+оказываемой	merge:оказывать	participle under its verb
+павлик	drop	personal name
+подгруппе	merge:подгруппа	dative/prepositional form
+представляя	merge:представлять	gerund
+програмка	merge:программка	misspelling
+проехав	merge:проехать	gerund, wrongly tagged NOUN
+пятницкий	drop	surname/church/street name adjective
+разъясняеться	merge:разъясняться	misspelling
+разыгрывающий	keep	lexicalised basketball term (point guard)
+солнечногорский	drop	small-town adjective
+стюардесс	merge:стюардесса	genitive plural form as lemma
+тер	drop	fragment, no examples
+той	drop	junk forms (тоя, тая, тои)
+трещины	merge:трещина	plural
+упр	drop	abbreviation
+четырехколесный	merge:четырёхколёсный	missing ё
+штыри	merge:штырь	plural
+Проведем	merge:провести	capitalised verb form
+Терапевтический	merge:терапевтический	wrongly capitalised
+гамлет	drop	fictional character name
+добавляять	merge:добавлять	misspelled gerund
+доминиканский	keep	country/order adjective
+донец	pending-names	no examples; news text most likely means the river (Северский) Донец
+единообразия	merge:единообразие	genitive
+позу	merge:поза	accusative
+потеплее	merge:тёплый	по- comparative
+предгорьях	merge:предгорье	prepositional plural
+предотвращаеться	merge:предотвращаться	misspelling
+прихотлив	merge:прихотливый	short-form adjective
+растягивающий	keep	terminological participle (растягивающие напряжения/усилия), kept like профилированный
+реализующий	merge:реализовать	participle
+рояля	merge:рояль	oblique form
+рухнувший	merge:рухнуть	participle
+санПиН	drop	abbreviation, specialist jargon
+симс	drop	game brand
+смартфоть	merge:смартфон	misspelled lemma, text form is смартфон
+собачье	merge:собачий	neuter form
+спартаковский	keep	famous club adjective in common football use
+стамбульский	keep	well-known city adjective
+ступню	merge:ступня	accusative
+флейты	merge:флейта	plural/genitive
+фриролл	drop	niche poker jargon, not an established loan
+цветовое	merge:цветовой	neuter form of the adjective
+Лазерное	merge:лазерный	neuter form, wrongly capitalised
+Согните	merge:согнуть	imperative, wrongly capitalised
+Электронный	keep	ordinary adjective
+винд	merge:винда	cut-off lemma; the forms are mostly винда/винде
+винкс	drop	brand name (Winx)
+возбуждеть	merge:возбудить	misspelt lemma; the forms are participles of возбудить
+встреченный	merge:встретить	participle, not lexicalised
+геркулес	keep	common noun for rolled oats
+изумленно	merge:изумлённо	missing ё
+исправлена	merge:исправить	short participle form
+квартиросъемщик	merge:квартиросъёмщик	missing ё
+мясорубке	merge:мясорубка	oblique case
+наведенный	merge:навести	participle under its verb
+нагрееться	merge:нагреться	misspelling
+неплоха	merge:неплохой	broken lemma; the written form is неплохой
+оливк	merge:оливка	cut-off fragment
+освоены	merge:освоить	short participle form
+отложенной	merge:отложенный	oblique lemma; terminological adjective (отложенный старт, отложенный спрос)
+парника	merge:парник	oblique case
+плееры	merge:плеер	plural form
+попадвать	merge:попасть	misspelt lemma; the form is попадёте
+приора	drop	Lada Priora car brand
+просчета	merge:просчёт	plural, missing ё
+равнодушия	merge:равнодушие	oblique case
+слуцкий	drop	small-town adjective (Слуцк), also a surname
+сниппет	keep	established loan
+сохранённый	merge:сохранить	participle under its verb
+таганрогский	keep	adjective from a well-known city
+телесных	merge:телесный	oblique form, mis-tagged as a verb
+фой	merge:фойе	cut-off fragment
+хлопьев	merge:хлопья	plural-only noun, genitive form
+циолковского	drop	surname-based name (Циолковский)
+шанхайский	keep	adjective from a well-known city
+Курский	merge:курский	wrongly capitalised adjective
+ОРТ	drop	abbreviation
+Получено	merge:получить	short participle form, wrongly capitalised
+банкролл	keep	established loan
+воспроизводится	merge:воспроизводиться	-ся verb is its own lemma
+выученный	merge:выучить	participle under its verb
+гниют	merge:гнить	conjugated form
+заваленный	keep	lexicalised/adjectival participle with adjective forms
+зас	merge:засов	cut-off fragment, majority засов
+застегиваваться	merge:застегиваться	misspelled lemma
+зеленный	keep	real adjective (зелённые культуры, зеленной)
+испарится	merge:испариться	conjugated form
+касающегося	merge:касаться	participle under its verb
+керосина	merge:керосин	oblique case
+линя	merge:линь	oblique case (fish)
+лития	merge:литий	oblique case
+льет	merge:лить	conjugated form
+люберецкий	keep	adjective from a well-known city (Люберцы)
+минска	merge:Минск	oblique/lowercase place name
+обратившиться	merge:обратиться	forms are participles of обратиться
+обучающихсить	merge:обучающийся	broken lemma; lexicalised substantivised participle (обучающиеся = students)
+ожидаемой	merge:ожидаемый	oblique form, adjective lemma
+орет	merge:орать	conjugated form
+полумрака	merge:полумрак	oblique case
+представленин	merge:представленный	broken lemma, participle form (adjective)
+признанные	merge:признать	participle under its verb
+принесть	merge:принести	misspelling/conjugated forms
+приподнимить	merge:приподнять	broken lemma, imperative
+протестированный	merge:протестировать	participle under its verb
+противоречащим	merge:противоречить	participle under its verb
+пэчворк	keep	established loan
+рус	merge:русы	cut-off fragment, forms are русы/русов
+соб	drop	cut-off fragment, no clear word
+строганный	merge:строгать	participle under its verb
+стэнфордский	drop	adjective from a university name, not a country, region or major city
+таже	drop	misspelling of the two words та же, which cannot be merged into a single lemma
+тельца	merge:тельце	oblique case, common noun (not zodiac: forms tельцам, кровяным тельцам)
+ук	drop	cut-off fragment/abbreviation, ambiguous
+украдеть	merge:украсть	broken lemma, participle of украсть
+улозить	merge:уложить	broken lemma, participle form
+цезарь	keep	common word (haircut, title), lower-case lemma
+чесноком	merge:чеснок	oblique case
+Диетологи	merge:диетолог	wrongly capitalised plural
+Женевском	merge:женевский	oblique form, lower-case adjective
+Кбит	drop	unit symbol
+авторизированный	merge:авторизованный	non-standard variant of the terminological adjective авторизованный (авторизованный дилер, пользователь)
+адресата	merge:адресат	oblique case form
+амер	keep	established colloquial noun, nominative lemma
+белоснежка	drop	fictional character name
+бергамота	merge:бергамот	oblique case form
+видимая	merge:видимый	lexicalised adjective, wrongly tagged VERB
+выкройке	merge:выкройка	oblique case form
+выполняють	merge:выполнять	participle forms under their verb
+гроздья	merge:гроздь	plural; forms include singular cases
+десятилетние	merge:десятилетний	adjective, plural form
+иваново	pending-names	place name
+кальяна	merge:кальян	oblique case form
+клееной	merge:клееный	adjective in the oblique case
+кодека	merge:кодек	oblique case form
+коробки	merge:коробка	oblique case form
+ксерокопию	merge:ксерокопия	oblique case form
+лайма	merge:лайм	oblique case form
+метиза	merge:метиз	oblique case form
+настойчивой	merge:настойчивый	adjective in the oblique case
+обзаведться	merge:обзавестись	misspelled lemma
+открывшемся	merge:открыться	participle under its verb
+пантер	merge:пантера	oblique case form
+перевезить	merge:перевезти	broken lemma, participle forms of перевезти
+перстня	merge:перстень	oblique case form
+пластмассовать	merge:пластмассовый	adjective wrongly lemmatised as a verb
+приглашающий	merge:приглашать	participle under its verb
+сильнодействуть	merge:сильнодействующий	lexicalised adjective (сильнодействующие вещества), broken lemma
+сохранившийся	merge:сохраниться	participle under its verb
+тюменской	merge:тюменский	adjective in the oblique case; Tyumen is a major city
+успевший	merge:успеть	participle under its verb
+фьюжн	keep	established loan (style name)
+хну	merge:хна	oblique case form
+швабр	merge:швабра	cut-off oblique case form
+Оренбургский	merge:оренбургский	wrongly capitalised; major city/region adjective
+Патриарший	merge:патриарший	wrongly capitalised common adjective
+Смазываем	merge:смазывать	conjugated form, wrongly capitalised
+брейк	keep	established loan (break, breakdance)
+вок	keep	established loan (wok)
+волховский	drop	small-town adjective (Волхов)
+генерируются	merge:генерироваться	conjugated -ся form
+гниющий	merge:гнить	participle under its verb
+доспехах	merge:доспехи	oblique plural form; plural-only noun lemma is доспехи
+желтовать	merge:жёлтый	forms are adjective жёлтый/желтоватый, not a verb; ё missing
+журналистик	merge:журналистика	cut-off lemma; nominative is журналистика
+казачьей	merge:казачий	oblique feminine form of adjective
+канву	merge:канва	accusative form
+косая	merge:косой	feminine form of косой
+маффина	merge:маффин	plural/oblique form; established loan
+меджлис	keep	foreign state's top institution (rule 4)
+обижаються	merge:обижаться	misspelling of обижаются; -ся verb lemma
+ослабляеться	merge:ослабляться	misspelling; -ся verb lemma
+официал	keep	established colloquial noun (official dealer), all forms consistent
+переезда	merge:переезд	genitive form
+перекрыт	merge:перекрыть	short participle forms; participle under its verb
+подмить	merge:подмена	forms are подмена, not a verb
+притчу	merge:притча	accusative form
+псал	merge:псалом	cut-off fragment
+рыбинский	keep	adjective from Rybinsk, a well-known city (rule 9)
+скручиваются	merge:скручиваться	-ся verb lemma needed; form is conjugated
+соединяющать	merge:соединять	participle соединяющая under its verb; lemma is broken
+сфокусированный	merge:сфокусировать	participle under its verb
+трее	merge:трей	oblique form of the computing term (в трее)
+уда	drop	no examples; forms mix archaic уда with удой (milk yield), so there is no clear majority word
+управ	merge:управа	cut-off/genitive plural; nominative is управа
+царапаеться	merge:царапаться	misspelling; -ся verb lemma
+центробанка	merge:центробанк	genitive form
+являющийся	merge:являться	participle under its verb
+Обучающий	merge:обучающий	wrongly capitalised; lexicalised adjective (обучающий курс)
+Темный	merge:тёмный	capitalised, missing ё
+Усовершенствованная	merge:усовершенствовать	capitalised feminine participle, filed under its verb
+Устранять	merge:устранять	wrongly capitalised
+Шлейф	merge:шлейф	wrongly capitalised
+ангин	merge:ангина	genitive plural; nominative is ангина
+базилика	keep	real word; forms are mixed with basil-less sense, keep as is
+воссозданный	merge:воссоздать	participle under its verb
+выглядящий	merge:выглядеть	participle under its verb
+ебли	merge:ебля	genitive of a real (vulgar) noun
+инвестированный	merge:инвестировать	participle under its verb
+меняющихся	merge:меняться	participle under -ся verb
+метанола	merge:метанол	genitive form
+напросто	merge:просто	misspelling of the fragment "просто напросто"; fold into просто
+нац	drop	abbreviation/fragment, no examples, unclear reading
+подгузники	merge:подгузник	plural of a noun that has a singular; not plural-only
+подмечить	keep	lemma for participles/predicative forms подмечено; verb is real
+подогрева	merge:подогрев	noun forms (подогрев) majority; lemma is genitive
+практикуються	merge:практиковаться	misspelled -ся verb lemma
+превышающем	merge:превышать	participle under its verb
+пролактина	merge:пролактин	oblique case form
+пушилин	drop	surname, person
+рыси	merge:рысь	genitive/plural form of рысь
+сервиза	merge:сервиз	oblique/plural form
+следущий	merge:следующий	misspelling
+сушится	keep	-ся verb lemma (сушиться)
+техрегламент	keep	established everyday abbreviated compound noun
+фать	drop	broken lemma mixing фаст/фаны/фана, no real verb
+флешмоба	merge:флешмоб	oblique case form
+холлофайбер	keep	established loan, common product material
+шиншилл	merge:шиншилла	cut-off/genitive plural form
+ый	drop	suffix fragment
+Заливать	merge:заливать	wrongly capitalised common word
+важнейшая	merge:важный	superlative under positive adjective
+выражающий	merge:выражать	participle under its verb
+движущимся	merge:двигаться	participle form, filed under its -ся verb
+догадок	merge:догадка	oblique/plural form
+желтки	merge:желток	plural form
+имплантант	merge:имплантат	misspelling of имплантат
+использующиться	merge:использоваться	participle misfiled as a broken verb
+камыша	merge:камыш	oblique case form
+кораблика	merge:кораблик	oblique case form
+купленной	merge:купить	participle under its verb
+осяти	merge:осесть	broken lemma; forms осядет from осесть
+прислуг	merge:прислуга	cut-off form of прислуга
+продолговать	merge:продолговатый	forms are adjective продолговатый
+регламентируется	keep	-ся verb lemma (регламентироваться)
+свекровью	merge:свекровь	instrumental case form
+тетрис	keep	established loan, game name used as common noun
+тоск	merge:тоска	cut-off fragment
+трехзвездочный	merge:трёхзвёздочный	missing ё
+тупиковой	merge:тупиковый	oblique case form
+установленна	merge:установленный	misspelling; lexicalised participle
+уток	merge:утка	genitive plural form
+эпигастрия	merge:эпигастрий	oblique form of эпигастрий
+Одесский	merge:одесский	wrongly capitalised; lower-case adjective from a well-known city
+Ориентируться	merge:ориентироваться	broken lemma; forms are gerund/participle of ориентироваться
+Посланник	merge:посланник	capitalised, forms are oblique
+ат	drop	fragment with no clear reading, no examples
+братцы	merge:братец	plural of братец
+бух	drop	truncated fragment (бухгалтер/бухта), no examples
+вахт	merge:вахта	oblique/plural forms of вахта
+вдоха	merge:вдох	oblique form of вдох
+воспитательнать	merge:воспитательный	misspelled lemma
+гемангиом	merge:гемангиома	oblique form of гемангиома
+девчат	merge:девчата	plural-only noun, lemma is девчата
+заслонок	merge:заслонка	oblique form of заслонка
+избавлить	merge:избавить	broken lemma; passive participle forms of избавить
+исповедуть	merge:исповедовать	broken lemma; participle forms of исповедовать
+кыргыз	keep	ethnonym, real word
+лески	merge:леска	oblique form of леска, wrong POS
+мелодрам	merge:мелодрама	oblique form of мелодрама
+метеорита	merge:метеорит	nominative is the dominant form
+непригоден	merge:непригодный	short form of непригодный
+озвутить	merge:озвучить	broken lemma; participles of озвучить
+папул	merge:папула	oblique form of папула
+паренька	merge:паренёк	missing ё, forms are of паренёк
+показывающий	merge:показывать	active participle under its verb
+притворяеться	merge:притворяться	misspelling
+проведенной	merge:провести	participle under its verb
+прыгающий	merge:прыгать	active participle under its verb
+северо	drop	cut-off prefix fragment of compounds
+теплое	merge:тёплый	missing ё, inflected form
+целуя	merge:целовать	gerund under its verb
+Льняное	merge:льняной	capitalised inflected form
+Оформить	merge:оформить	wrongly capitalised
+Спасский	drop	small-town adjective, also a surname
+бахчисарайский	keep	adjective from a well-known town (Бахчисарайский фонтан, Crimea)
+броска	merge:бросок	majority forms are the noun бросок
+василевский	drop	surname
+видеопамятиа	merge:видеопамять	misspelled lemma, wrong POS
+вояк	merge:вояка	oblique form of вояка
+вырванный	merge:вырвать	participle under its verb
+гальку	merge:галька	accusative form of галька
+декларируемый	merge:декларировать	passive participle, goes under its verb
+задействуется	merge:задействовать	conjugated form
+закаленной	merge:закалённый	oblique form, missing ё, lexicalised participle
+заплачить	merge:заплатить	forms are the participle заплачено etc., so заплатить
+зате	merge:затея	cut-off fragment
+зеленой	merge:зелёный	oblique form, missing ё
+издаваемый	merge:издавать	passive participle
+колобка	merge:колобок	oblique case
+комки	merge:комок	plural, all forms are комок
+мандал	merge:мандала	cut-off fragment
+насыщена	merge:насыщенный	short form of the adjective
+отправленной	merge:отправить	participle under its verb
+пеппа	drop	character name (Свинка Пеппа)
+полива	merge:полив	oblique case
+предлагаемой	merge:предлагать	passive participle
+приведших	merge:привести	participle
+проросший	merge:прорасти	participle
+просвета	merge:просвет	oblique case
+психотерапевты	merge:психотерапевт	plural
+различии	merge:различие	oblique case
+размороженный	merge:разморозить	participle
+режуться	merge:резаться	misspelling of режутся, the -ся verb
+танхать	merge:тандем	forms are all тандем
+убираемть	merge:убирать	conjugated form
+хант	keep	ethnonym, a common noun; forms are plural ханты
+шкафчика	merge:шкафчик	oblique case
+шпажки	merge:шпажка	plural
+энергосберегать	merge:энергосберегающий	forms are the adjective энергосберегающий
+Сальдо	merge:сальдо	wrongly capitalised common word
+бретельки	merge:бретелька	plural
+бретесть	merge:бретель	forms are all бретели
+выжатый	merge:выжать	participle
+выплачена	merge:выплатить	participle
+высушать	merge:высушить	form высушите
+гресть	merge:грести	infinitive misfiled
+доказывающий	merge:доказывать	participle
+завуалированный	merge:завуалировать	participle
+зафиксируйте	merge:зафиксировать	imperative
+иглу	merge:игла	oblique case
+кинофильма	merge:кинофильм	oblique case
+кипятеть	merge:кипятить	broken lemma; forms кипятят/кипятите
+кобр	merge:кобра	cut-off lemma
+колею	merge:колея	accusative form
+комфорте	merge:комфорт	oblique case
+луне	merge:луна	oblique case
+мазута	merge:мазут	oblique case; majority form мазут
+мкмоль	drop	unit symbol
+неисполненный	keep	negated participle used as an ordinary adjective; there is no verb неисполнить to merge into
+облдума	keep	common news word, regular noun
+пашет	merge:пахать	conjugated form
+пересаженный	merge:пересадить	participle under its verb
+перечесть	keep	real verb (perfective), forms match
+прадо	keep	famous museum (Prado)
+рассаду	merge:рассада	accusative form
+счас	merge:сейчас	colloquial misspelling
+текстур	merge:текстура	genitive plural
+типо	merge:типа	misspelling
+торжествующий	merge:торжествовать	participle under its verb
+трехлитровой	merge:трёхлитровый	oblique form, missing ё
+трикотажной	merge:трикотажный	oblique form
+четырь	merge:четыре	oblique/cut-off numeral
+ВРП	drop	domain-jargon abbreviation
+Телеведущая	merge:телеведущая	wrongly capitalised common word
+автокрана	merge:автокран	oblique case
+безвизовой	merge:безвизовый	oblique form
+влюблить	merge:влюблённый	forms come from the lexicalised participle влюблён(ный)
+вслепуть	merge:вслепую	invented lemma; adverb вслепую
+гарема	merge:гарем	oblique case
+гитлер	drop	person name
+даруй	merge:даровать	imperative form
+ипостаси	merge:ипостась	plural/oblique
+исследуть	merge:исследовать	broken lemma, participles of исследовать
+компьютеризированный	merge:компьютеризировать	participle under its verb
+ладожский	keep	adjective from a major lake/region
+лайн	merge:лайнер	forms лайнов/лайнами belong to лайнер
+магазинчика	merge:магазинчик	oblique case
+натрия	merge:натрий	oblique case
+отдохнть	merge:отдохнуть	cut-off/misspelled lemma
+отраслевать	merge:отраслевой	invented verb; form is an adjective
+плывущий	merge:плыть	participle under its verb
+подойдть	merge:подойти	broken lemma, forms are conjugated подойти
+пох	drop	vulgar truncated slang, no examples
+предотвращающий	merge:предотвращать	participle under its verb
+пульпить	merge:пульпит	forms are the noun пульпит
+складки	merge:складка	plural of складка
+скучающий	merge:скучать	participle under its verb
+стеноза	merge:стеноз	genitive form
+странствующий	merge:странствовать	participle under its verb
+увлечёт	merge:увлечь	conjugated verb form
+хомяки	merge:хомяк	plural
+Заказывать	merge:заказывать	wrongly capitalised
+Кировский	merge:кировский	forms are lowercase, so this is a wrongly capitalised common word; the adjective is for a major city or region
+Откручивать	merge:откручивать	wrongly capitalised
+Сэкономьте	merge:сэкономить	imperative, wrongly capitalised
+Целую	merge:целый	tagged ADJ, so I take the majority reading as целый
+Янтарный	merge:янтарный	wrongly capitalised
+благоухающий	merge:благоухать	participle under its verb
+выслуг	merge:выслуга	cut-off oblique lemma
+выступы	merge:выступ	plural
+завяжить	merge:завязать	broken lemma, imperative of завязать
+карповой	merge:карповый	oblique form
+концерну	merge:концерн	dative form
+лимузина	merge:лимузин	genitive form
+наберть	merge:набрать	broken lemma, conjugated form
+накроет	merge:накрыть	conjugated verb form
+начисляемый	merge:начислять	participle under its verb
+недешевой	merge:недешёвый	missing ё, oblique form
+общеустановленный	keep	ordinary adjective used in legal texts
+ознакомлить	merge:ознакомить	broken lemma, short participles of ознакомить
+окунутся	merge:окунуться	conjugated -ся verb
+охото	merge:охота	colloquial variant of охота
+пенсионерок	merge:пенсионерка	genitive plural
+праймереть	merge:праймер	forms are the noun праймер
+прицепы	merge:прицеп	plural
+раменский	drop	small-town adjective
+свидетельствующий	merge:свидетельствовать	participle under its verb
+силиконовать	merge:силиконовый	forms are the adjective силиконовая
+склер	merge:склера	oblique form of склера
+скрипта	merge:скрипт	genitive form
+смягчають	merge:смягчать	broken lemma, participle of смягчать
+сооруженный	merge:соорудить	participle, filed under its verb
+тайгу	merge:тайга	accusative case form
+тяжб	merge:тяжба	genitive plural form
+физиотерапии	merge:физиотерапия	genitive case form
+хмельницкой	merge:хмельницкий	oblique feminine form of the oblast/city adjective
+цехи	merge:цех	plural form
+Галиция	pending-names	place name
+Готовясь	merge:готовиться	gerund, capitalised
+Общаясь	merge:общаться	gerund, capitalised
+ПТФ	drop	abbreviation, jargon
+Эстетическая	merge:эстетический	capitalised oblique form
+бердский	drop	small-town adjective (Berdsk)
+бетона	merge:бетон	oblique form
+бьющий	merge:бить	participle
+видеосъемок	merge:видеосъемка	genitive plural lemma, forms are видеосъемка
+запечить	merge:запечь	broken lemma, participles of запечь
+ильинский	drop	surname and small-place adjective
+компл	drop	abbreviation with no examples
+нанеся	merge:нанести	gerund
+нон	drop	no examples, several readings
+обновлен	merge:обновить	short participle
+перепрошить	keep	ordinary verb
+периодонтить	merge:периодонтит	broken lemma, forms are the noun периодонтит
+поглощающий	merge:поглощать	participle
+постояльца	merge:постоялец	oblique form
+придатка	merge:придаток	oblique form
+прокладываються	merge:прокладываться	misspelled lemma
+пропорции	merge:пропорция	plural form of the noun
+развязке	merge:развязка	oblique form
+свит	merge:свита	genitive plural lemma, forms are свита
+сужить	merge:сузить	broken lemma, majority forms are сужены/сужена/сужено
+указывающий	merge:указывать	participle
+чистятся	merge:чиститься	conjugated -ся form
+Обучающиеся	merge:обучающийся	capitalised plural of the lexicalised participle
+Школьница	merge:школьница	wrongly capitalised common word
+арифметик	merge:арифметика	oblique-form lemma
+атакуть	merge:атаковать	broken lemma, participles of атаковать
+бундесвер	keep	top national armed forces, institution in the news
+ввехать	merge:ввести	broken lemma, form is введем
+вогнать	keep	ordinary verb
+выкупу	merge:выкуп	dative of noun выкуп, inflected form
+добьёться	merge:добиться	missing ё/ь spelling, broken lemma; forms are future of добиться
+дошкольника	merge:дошкольник	oblique case, nominative is the lemma
+замыкающий	keep	lexicalised participle/noun-adjective (замыкающий контакт, замыкающий в строю)
+исправлено	merge:исправить	short passive participle under its verb
+капчу	merge:капча	accusative form of капча
+киото	pending-names	place name, lower-cased in text; Киото is the city
+компрометирующий	merge:компрометировать	participle under its verb
+крота	merge:крот	oblique case, nominative is крот
+наддува	merge:наддув	genitive form of наддув
+назойливой	merge:назойливый	oblique adjective form, lemma should be nominative masculine
+направивший	merge:направить	participle under its verb
+неотвратимый	keep	proper adjective, lemma form is fine (forms include adverb, still adjective)
+осетина	merge:осетин	oblique case, nominative is осетин
+открываемый	merge:открывать	passive participle under its verb
+отрешенность	keep	ordinary abstract noun in nominative
+отёка	merge:отёк	genitive form of отёк
+поводья	keep	plural-only noun, keep as plural
+подводок	merge:подводка	genitive plural, lemma is подводка
+подкрасить	keep	ordinary perfective verb in infinitive
+попати	merge:попасть	misspelt lemma; forms are попадёт of попасть
+потолще	merge:толстый	comparative under positive adjective
+предпочитающий	merge:предпочитать	participle under its verb
+прогрет	merge:прогреть	short participle forms under verb, tag NOUN is a mistake
+прочти	merge:прочесть	broken lemma; forms are прочтёт of прочесть
+утепляющий	merge:утеплять	participle under its verb
+ценообразования	merge:ценообразование	genitive form of ценообразование
+чернослива	merge:чернослив	genitive form of чернослив
+шпалера	keep	nominative noun, fine
+ялтинский	keep	adjective from a well-known city (Ялта)
+ГОСТов	merge:ГОСТ	genitive plural of abbreviation; ГОСТ is the lemma form
+Энергосберегающие	merge:энергосберегающий	wrongly capitalised plural, lemma should be lower-case masculine adjective
+видеоинструкция	keep	ordinary compound noun in nominative
+гистологической	merge:гистологический	oblique adjective form
+грозящий	merge:грозить	participle under its verb
+дрожью	merge:дрожь	instrumental form of дрожь
+завезить	merge:завезти	misspelt lemma; forms are participles of завезти
+занимающийся	merge:заниматься	participle of -ся verb under its verb
+изготовителе	merge:изготовитель	oblique case, nominative is изготовитель
+каштана	merge:каштан	oblique case, nominative is каштан
+мимик	merge:мимика	lemma is a genitive/plural form; the noun is мимика
+москвича	merge:москвич	oblique case form of москвич
+находящемуся	merge:находиться	dative participle form; not lexicalised, goes under its verb
+неразделимый	keep	regular adjective
+нерационально	keep	adverb is its own lemma
+несоленый	merge:несолёный	missing ё
+округленный	merge:округлить	participle (also missing ё), not lexicalised
+отворачиваеться	merge:отворачиваться	misspelling of the -ся verb
+отд	drop	cut-off abbreviation, no examples
+пледа	merge:плед	oblique/plural lemma form; nominative is плед
+подогревануть	merge:подогрев	only form подогрева is genitive of подогрев
+попой	merge:попа	instrumental of попа (majority forms); попоем is the minority verb form
+посл	drop	cut-off fragment, no examples
+приводящей	merge:приводить	participle form under its verb
+привязываются	merge:привязываться	-ся verb is its own lemma, lemma is a conjugated form
+просверленный	merge:просверлить	participle under its verb, not lexicalised
+профилактория	merge:профилакторий	genitive form of профилакторий
+процессоры	merge:процессор	plural form
+риэлтерский	keep	regular adjective
+роллетный	keep	regular adjective from a common loan
+саш	drop	forms are the name Саша; minority саше "sachet" logged for lemmatiser
+северокавказский	keep	adjective from a major region (rule 9)
+сжавть	merge:сжать	broken lemma; form сжав is a gerund of сжать
+снятать	merge:снять	broken lemma; form снятая is a participle of снять
+сограждан	merge:согражданин	genitive plural; the nominative singular is согражданин
+спаржу	merge:спаржа	accusative form of спаржа
+способствование	keep	verbal noun used as a legal term, with its own lemma
+технике	merge:техника	dative/locative form of техника
+уперсянуть	merge:упереться	broken lemma; form уперся is of упереться
+учтет	merge:учесть	conjugated form, perfective учесть
+фрирайд	keep	established loan
+чашу	merge:чаша	accusative form of чаша
+човать	merge:чуять	broken lemma; forms чует, чуют are of чуять
+шармануть	merge:шарм	broken lemma; form шарма is genitive of шарм
+якут	keep	ethnonym, ordinary common noun
+Лень	merge:лень	wrongly capitalised common word
+Ювелирный	merge:ювелирный	wrongly capitalised common word
+аудиогид	keep	established loan
+балийский	keep	adjective from a well-known island/region (Bali)
+воинствующий	keep	lexicalised participle adjective
+ворот	keep	real masculine noun (collar, winch); воротом is its instrumental
+всепоглощающий	keep	ordinary adjective, forms consistent
+гектор	drop	first name Hector in the example, not a common word
+госреестр	keep	established clipped compound noun, forms consistent
+дозировок	merge:дозировка	oblique plural; the nominative is дозировка
+замкнутой	merge:замкнутый	oblique feminine form of замкнутый
+запеканок	merge:запеканка	genitive plural of запеканка
+ира	drop	personal name Ира (also an acronym), no common-word reading
+лопнувший	merge:лопнуть	ordinary participle, not lexicalised
+мух	merge:муха	genitive plural of муха
+нотариата	merge:нотариат	oblique form of нотариат
+оздоравливающий	merge:оздоравливать	ordinary participle of оздоравливать
+остаеться	merge:оставаться	misspelled form; остаемся and остаетесь are imperfective, so оставаться
+отягчающий	keep	legal term (отягчающее обстоятельство), kept as an adjective per rule 13
+патчить	merge:патч	two words in one lemma; the noun патчи (197) is the majority
+поршне	merge:поршень	oblique form of поршень
+рено	drop	Renault brand, ordinary company brand
+розыгрышах	merge:розыгрыш	oblique plural of розыгрыш
+скутера	merge:скутер	oblique form; the nominative is скутер
+смок	drop	forms are mostly the makeup term смоки (smoky eyes), which doesn't fit lemma смок (tuxedo)
+снимающий	merge:снимать	ordinary participle of снимать
+сопл	merge:сопло	genitive plural of сопло
+состоятельной	merge:состоятельный	oblique form of состоятельный
+сосёт	merge:сосать	conjugated verb form
+спортплощадка	keep	common compound noun, forms consistent
+тройский	keep	adjective in the set phrase тройская унция
+умея	merge:уметь	gerund of уметь
+хранящий	merge:хранить	ordinary participle of хранить
+цельнокроеный	keep	dress-making adjective, forms consistent
+эстафет	merge:эстафета	genitive plural; all forms are эстафета
+Инфракрасные	merge:инфракрасный	wrongly capitalised plural form
+Машинка	merge:машинка	wrongly capitalised common word
+Органайзер	merge:органайзер	wrongly capitalised established loan
+Переходить	merge:переходить	wrongly capitalised; forms are mostly переходя (gerund)
+Фактора	merge:фактор	wrongly capitalised, and фактора is an oblique form
+ареол	merge:ареола	the nominative is ареола; ареолы dominates the forms
+бабье	merge:бабий	neuter form of the adjective бабий (бабье лето)
+битье	merge:битьё	missing ё
+брошюре	merge:брошюра	oblique form of брошюра
+возмещить	merge:возместить	misspelled lemma; forms are participles of возместить
+вытянуты	merge:вытянуть	short passive participle, under its verb
+гривни	merge:гривна	genitive form; dictionary lemma is гривна
+движущимися	merge:двигаться	participle under its -ся verb
+заплесть	merge:заплести	misspelling; the form is заплести
+крепнет	merge:крепнуть	conjugated form
+куриц	merge:курица	plural oblique form
+логов	merge:логово	forms are oblique cases of логово
+лоз	merge:лоза	plural genitive
+морса	merge:морс	forms are all морс
+пелить	merge:пелена	broken lemma; forms are пелена
+печеньки	merge:печенька	the forms belong to печенька
+питательной	merge:питательный	oblique form
+плова	merge:плов	oblique form
+пудру	merge:пудра	accusative
+пятиэтажной	merge:пятиэтажный	oblique form
+сео	drop	abbreviation (SEO)
+сид	drop	mixed readings (sid, Cid, abbreviation), no examples
+тампона	merge:тампон	forms are plural
+толщи	merge:толща	genitive form
+штифты	merge:штифт	plural
+Встать	merge:встать	wrongly capitalised
+Крещение	merge:крещение	capitalised common word
+Никольская	drop	adjective from a personal name (Kremlin tower or street), not a common word
+Шампиньона	merge:шампиньон	forms are plural
+акже	merge:также	cut-off fragment
+алик	drop	personal name or slang, no examples
+анальгезирующий	keep	terminological adjective
+берест	merge:береста	oblique or plural form
+бессиить	merge:бессильный	broken lemma; the form is the short adjective бессилен
+ветеринара	merge:ветеринар	oblique form
+взаимозачет	keep	real noun; lemma is the nominative
+выдвигаемый	merge:выдвигать	present passive participle, not lexicalised
+гребнем	merge:гребень	instrumental
+губ	merge:губа	genitive plural
+дива	keep	diva, majority of the forms
+доверяя	merge:доверять	gerund
+ебёт	merge:ебать	conjugated form
+засыпанный	merge:засыпать	participle under its verb
+лицензируемый	merge:лицензировать	participle under its verb
+наносящий	merge:наносить	participle under its verb
+немудрить	merge:немудрено	lemma is broken: forms are the predicative немудрено
+обстрелян	merge:обстрелять	short passive participle
+оков	merge:оковы	oblique plural; plural-only noun
+оснащена	merge:оснастить	short participle under its verb
+отжига	merge:отжиг	oblique form
+предпоследние	merge:предпоследний	plural/inflected form
+приходящие	merge:приходить	participle under its verb
+произведя	merge:произвести	gerund is the majority form; minority произведени (произведение) logged for the lemmatiser
+разглаживающий	merge:разглаживать	participle under its verb
+раскладываються	merge:раскладываться	misspelling
+расправленный	merge:расправить	participle under its verb
+растем	merge:расти	conjugated form
+римляне	merge:римлянин	plural form
+скана	merge:скан	oblique form
+смоленск	merge:Смоленск	lower-case place name; the place goes to the names list
+смятый	merge:смять	participle under its verb
+соотв	drop	abbreviation
+стельку	merge:стелька	oblique form (в стельку)
+упрощенно	merge:упрощённо	missing ё
+услышан	merge:услышать	short participle
+ДхШхВ	drop	dimension abbreviation
+Резервный	merge:резервный	wrongly capitalised
+вебкамер	merge:вебкамера	cut-off or oblique form
+велюровой	merge:велюровый	inflected adjective form
+взорвться	merge:взорваться	misspelling
+воробьи	merge:воробей	plural form
+воскресший	merge:воскреснуть	participle under its verb
+выявленной	merge:выявить	participle under its verb
+годжи	keep	established loan (goji berries)
+допрошить	merge:допросить	broken lemma; forms are short participles of допросить
+желт	merge:жёлтый	cut-off fragment
+заказывали	merge:заказывать	conjugated form
+изменяющеться	merge:изменяться	participle under its -ся verb
+казахстать	merge:Казахстан	broken lemma; forms are Казахстан
+комаровский	drop	surname-based, not a place adjective
+конюшню	merge:конюшня	oblique form
+курск	merge:Курск	lower-case place name; the place goes to the names list
+липидной	merge:липидный	inflected adjective form
+мишк	merge:мишка	cut-off or oblique form
+отличающийся	merge:отличаться	participle under its -ся verb
+офертой	merge:оферта	instrumental case of оферта
+перезагрузке	merge:перезагрузка	prepositional case
+перерасчть	merge:перерасчёт	cut-off/broken lemma; forms are перерасчете (noun, prepositional)
+прежние	merge:прежний	plural/inflected form of adjective
+прогнозируть	merge:прогнозировать	broken lemma; non-lexicalised participle forms
+разумеющейся	merge:разумеющийся	oblique form; lexicalised in само собой разумеющийся
+свиданье	merge:свидание	variant spelling (до свиданья), dictionary form свидание
+сеансы	merge:сеанс	plural of сеанс
+скомканный	merge:скомкать	participle under its verb, not lexicalised
+схватки	merge:схватка	oblique form; written only схватках (prepositional plural)
+танцора	merge:танцор	oblique form; forms are nominative plural танцоры
+тащат	merge:тащить	conjugated verb form, mis-tagged NOUN
+тающий	merge:таять	participle under its verb
+тыр	drop	fragment/interjection-like; no examples, forms тыр/тыров ambiguous
+тягой	merge:тяга	instrumental case
+увенчанный	merge:увенчать	participle under its verb
+управляять	merge:управлять	misspelled lemma; управляя is a gerund of управлять
+хрить	merge:хрен	forms хрена/хрены are from хрен, not a verb
+ценника	merge:ценник	oblique form
+Скачиваем	merge:скачивать	conjugated form, wrongly capitalised
+Убирать	merge:убирать	wrongly capitalised common word
+анапский	keep	Анапа is a well-known resort city, adjective kept per rule 9
+буксируемый	keep	terminological participle kept as adjective (rule 13)
+встретив	merge:встретить	gerund form, mis-tagged NOUN
+диппредставительство	keep	established abbreviated compound noun in news use
+добравшиться	merge:добраться	gerund; broken lemma
+желающего	merge:желающий	participle form; lexicalised noun/adjective желающий
+заглох	merge:заглохнуть	conjugated past form, mis-tagged NOUN
+закваски	merge:закваска	oblique form
+запрошить	merge:запросить	broken lemma; forms are participles of запросить
+идущую	merge:идти	participle form under its verb
+кадрово	merge:кадровый	forms кадровом/кадрово belong to adjective кадровый
+клас	merge:класс	misspelling, single с
+коммунальщика	merge:коммунальщик	oblique form
+коммутируемый	keep	terminological participle kept as adjective (rule 13)
+костеть	merge:костёл	broken lemma; forms костел, missing ё
+лермонтовский	keep	adjective from a famous poet's name, everyday literary usage
+меняющемся	merge:меняться	participle under its -ся verb
+неразъемный	merge:неразъёмный	missing ё
+обожчь	merge:обжечь	broken lemma; forms обожгла etc. are from обжечь
+поди	keep	colloquial particle "probably", a function word
+посазить	merge:посадить	broken lemma; forms are the participle посажен
+предупрежсти	merge:предупредить	misspelled lemma; participle предупреждён
+прижимая	merge:прижимать	adverbial participle
+прицепа	merge:прицеп	genitive form
+проводим	merge:проводить	participle проводимый
+прожилок	merge:прожилка	genitive plural
+пыльцой	merge:пыльца	instrumental case
+разработан	merge:разработать	short participle
+сопрязить	merge:сопряжённый	broken lemma; the forms are short "сопряжён с" (lexicalised adjective)
+спота	merge:спот	oblique form
+стручковой	merge:стручковый	oblique form
+фолиевать	merge:фолиевый	wrong POS, adjective
+эксклюзивна	merge:эксклюзивный	short form
+яблочка	merge:яблочко	oblique form
+Тормозной	merge:тормозной	wrongly capitalised
+Философская	merge:философский	inflected and wrongly capitalised
+Хирургические	merge:хирургический	inflected and wrongly capitalised
+вазовский	keep	everyday adjective from ВАЗ (вазовская «десятка»)
+враждующий	merge:враждовать	participle
+выигравший	merge:выиграть	participle
+вьющимися	merge:виться	participle
+гельминтоза	merge:гельминтоз	oblique form
+двиг	merge:двигатель	slang cut-off of двигатель
+дислоцированный	merge:дислоцировать	participle
+дюбеле	merge:дюбель	oblique form
+женственна	merge:женственный	short form
+закажть	merge:заказать	broken lemma
+кисте	merge:кисть	oblique form
+коле	merge:колея	cut-off fragment of колея
+конкурируть	merge:конкурировать	broken lemma; participle forms
+курсируть	merge:курсировать	broken lemma; participle forms
+мерил	merge:мерило	oblique form
+непревзойденно	merge:непревзойдённо	missing ё
+ноготка	merge:ноготок	oblique form
+овцу	merge:овца	accusative case
+ослаблить	merge:ослабить	misspelled lemma; participle forms
+оставлеть	merge:оставить	broken lemma; participle forms
+перейдять	merge:перейти	broken lemma; adverbial participle
+пиломатериать	merge:пиломатериал	broken lemma; wrong POS
+плавленный	merge:плавленый	standard spelling has one н
+попробывать	merge:попробовать	misspelling
+потусторонние	merge:потусторонний	plural form; forms point to the adjective
+рить	drop	cut-off fragment mixing рено and verb endings
+сашка	drop	personal name (diminutive)
+скоп	merge:скопом	mostly the adverb скопом (204 of 223)
+тамад	merge:тамада	cut-off lemma
+упоминаемый	merge:упоминать	present passive participle, not lexicalised
+Пригодится	merge:пригодиться	capitalised conjugated form
+Фенербахче	drop	football club, an ordinary brand name
+Чебоксарского	merge:чебоксарский	oblique form of the adjective
+Читать	merge:читать	capitalised, forms are conjugated or participial
+бандеровский	keep	common political adjective
+внать	merge:внаём	broken lemma; forms are the adverb внаём, ё missing
+внятной	merge:внятный	oblique form
+волять	merge:воля	forms are mainly воля
+джейлбрейк	keep	established loan
+егэ	keep	everyday acronym (rule 6)
+засоленный	keep	lexicalised adjective (засоленные грунты)
+затею	merge:затея	oblique form
+инактивированный	keep	terminological participle kept as an adjective
+кан	drop	no examples, ambiguous reading
+компенсируются	merge:компенсироваться	conjugated form of the -ся verb
+лакун	merge:лакуна	plural or oblique form
+листки	merge:листок	plural form
+озелененный	merge:озеленить	participle, not lexicalised
+окаймленный	merge:окаймлённый	terminological adjective, ё missing
+освободится	merge:освободиться	conjugated form
+отцветший	merge:отцвести	participle under its verb
+переименованный	merge:переименовать	participle under its verb
+писек	merge:писька	genitive plural
+разовьться	merge:развиться	misspelling
+разочарованно	keep	real adverb
+распишись	merge:расписаться	imperative form
+руководствуються	merge:руководствоваться	misspelling
+слабоват	merge:слабоватый	short form
+стержне	merge:стержень	oblique form
+твитер	drop	brand name (Twitter), misspelled
+фарм	keep	established gaming loan
+щей	merge:щи	genitive plural of the plural-only noun щи
+Жамбылской	merge:жамбылский	oblique, capitalised adjective form
+Касторовое	merge:касторовый	neuter form, capitalised
+Лезвие	merge:лезвие	wrongly capitalised common word
+Шипы	merge:шип	plural, capitalised
+бл	drop	fragment/filler, no real word
+вис	keep	gymnastics term, real noun
+вовек	keep	real adverb
+встречающееся	merge:встречаться	participle under its verb
+гари	merge:гарь	oblique form of гарь
+ежемесячное	merge:ежемесячный	neuter form
+енисейский	keep	adjective from a well-known river/region
+завоза	merge:завоз	oblique form
+занятым	merge:занятый	participle, lexicalised adjective
+ксерокопии	merge:ксерокопия	plural/oblique form
+ликвидируеться	merge:ликвидироваться	misspelling of the -ся verb
+межбанка	merge:межбанк	oblique form
+наброска	merge:набросок	oblique/plural forms
+направленно	keep	real adverb
+научившиться	merge:научиться	misspelled lemma, forms of научиться
+опа	drop	mixed forms/interjection, no examples
+опить	merge:опёнок	majority form опят is genitive plural of опёнок/опята
+освобождить	merge:освободить	misspelled lemma
+поверья	merge:поверье	plural/oblique form
+подлечить	keep	real verb
+поднятия	merge:поднятие	oblique form
+подошв	merge:подошва	oblique form
+поперхнуться	keep	real verb
+прийдться	merge:прийтись	misspelling
+приподнятой	merge:приподнятый	oblique form
+раздель	merge:разделить	forms mostly разделить
+розацеа	keep	common medical term
+русь	keep	historical state
+составляющего	merge:составлять	participle under its verb
+сургут	merge:Сургут	city name, lower-case; names list decides
+уник	keep	real slang noun with examples
+фаблет	keep	established loan
+ходунка	merge:ходунки	plural-only noun
+черешню	merge:черешня	oblique form
+чувака	merge:чувак	oblique form
+шероховата	merge:шероховатый	short/oblique form
+Аким	merge:аким	Forms are lowercase, so the capitalised lemma is wrong; аким is the Kazakh mayor's title
+Лечебное	merge:лечебный	Neuter form of the adjective, capitalised
+Муромский	merge:муромский	Capitalised, but the forms are lowercase; Murom is a well-known city, so the adjective is decided as муромский
+атем	merge:затем	Cut-off form of затем
+ботиночка	keep	Diminutive noun with its own forms
+вернеться	merge:вернуться	Misspelling
+виденный	merge:видеть	Participle, not lexicalised
+возят	merge:возить	Conjugated form
+г	drop	Cut-off fragment mixing unrelated endings
+глуп	merge:глупый	Short adjective form
+гривня	keep	Established loan, Ukrainian currency
+диллер	merge:дилер	Misspelling
+дублируться	keep	-ся verb is its own lemma
+заблудший	keep	Lexicalised participle (заблудшая овца)
+забудться	merge:забыться	broken lemma; forms of забыться
+завать	merge:завал	Broken lemma; завал is the majority form
+залито	merge:залить	Short participle
+комплектуються	merge:комплектоваться	Misspelling
+концепты	merge:концепт	Plural
+корью	merge:корь	Instrumental case
+меланж	keep	Established loan
+навыки	merge:навык	Plural
+нотариуса	merge:нотариус	Oblique case
+обострения	merge:обострение	Oblique case or plural
+объятье	merge:объятия	Plural-only noun
+опасно	merge:опасный	Comparative опаснее goes under the positive adjective
+останов	keep	Real noun (technical stop)
+парацетамола	merge:парацетамол	Genitive case
+пивка	merge:пивко	Genitive of the diminutive
+поступающими	merge:поступать	Participle used verbally, not lexicalised
+псков	merge:Псков	Place name in lowercase; Псков is then decided by the names list
+пут	merge:путы	Plural-only noun
+римейк	keep	Established loan
+таганский	drop	Adjective from a Moscow district, which is too small
+ублюдка	merge:ублюдок	Oblique case
+хрестоматийный	keep	Ordinary adjective
+Канье	drop	Personal name
+Одесском	merge:одесский	Oblique case of an adjective from a well-known city
+Спирт	merge:спирт	Wrongly capitalised common word
+арабик	merge:арабика	Nominative is арабика
+байонет	keep	established loan, all forms regular
+вайбер	drop	messenger brand (rule 1: brands drop)
+взревести	merge:взреветь	broken lemma, forms взревел/взревели
+воздвиг	merge:воздвигнуть	past-tense form, not a noun
+вынесеть	merge:вынести	broken lemma, participle of вынести
+грозненский	keep	adjective from well-known city Grozny
+дайкон	keep	established loan, vegetable
+дебри	keep	plural-only noun
+дискет	merge:дискета	plural/oblique stem, lemma is дискета
+доминируть	merge:доминировать	broken lemma, participle forms
+единоборств	merge:единоборство	genitive plural, lemma is единоборство
+езжать	merge:ездить	forms езжайте/езжал are of ездить (-езжать root)
+зубья	keep	plural with own form of зуб (teeth of saw/comb), distinct meaning
+иммунной	merge:иммунный	oblique form of adjective
+капец	keep	common colloquial word
+кемерово	pending-names	place name
+кларитромицин	keep	common antibiotic name, everyday drug
+компенсироваться	keep	-ся verb own lemma
+кустика	merge:кустик	oblique/misfiled form, forms are кустики
+лезгинка	keep	common noun, dance
+лечебно	keep	adverb/adjective-derived word in compounds (лечебно-), real word
+люков	merge:люк	genitive plural
+нарушается	merge:нарушаться	conjugated form of -ся verb
+недорога	merge:недорогой	forms недорогой/недороги, adjective
+недороговать	merge:недорогой	form недорогую, adjective accusative
+неконтролируть	merge:неконтролируемый	participle lexicalised as adjective
+неудаться	merge:удаться	не- prefixed forms; неудавшийся is adjective, неудалось misspelling of не удалось
+определеть	merge:определённый	forms are the adjective определённый (missing ё)
+пацана	merge:пацан	oblique case
+податливой	merge:податливый	oblique form
+покрывающий	merge:покрывать	plain participle, not lexicalised
+привезет	merge:привезти	conjugated form
+савицкий	drop	surname
+самостоятельн	merge:самостоятельный	cut-off fragment
+соцпакет	keep	common word
+сочувствуть	merge:сочувствовать	broken lemma, participle forms
+сравниваемый	merge:сравнивать	plain participle, not lexicalised
+стерв	merge:стерва	genitive plural
+суматохе	merge:суматоха	oblique case, not a verb
+творящий	merge:творить	plain participle, not lexicalised
+хрупкости	merge:хрупкость	genitive/oblique form of хрупкость
+Анный	drop	cut-off fragment of a participle (данный/анной), no examples, no clear lemma
+Казанский	keep	adjective from major city Казань (rule 9)
+НТД	drop	domain jargon abbreviation (нормативно-техническая документация, a phrase)
+ССС	drop	abbreviation, no examples, ambiguous
+битк	merge:битком	broken lemma; битком is the adverb/main form (183 of 218)
+востребованное	merge:востребованный	participle-derived adjective, plural form in text; lemma should be востребованный
+вставляеться	merge:вставляться	misspelled lemma of -ся verb (вставляется)
+всяк	keep	archaic pronoun всяк, own lemma like function words
+вяжем	merge:вязать	conjugated form, no examples
+демонтируться	keep	-ся verb lemma, own lemma by convention (демонтируется)
+зиждеться	merge:зиждиться	misspelling of зиждиться
+летопиться	merge:летопись	broken lemma; forms are all летопись
+мячика	merge:мячик	oblique form, plural-dominant, lemma should be nominative singular
+най	merge:наем	наем (129) majority word
+наружний	merge:наружный	nonstandard spelling of наружный
+неуметь	merge:неумело	majority of forms are неумело (200)
+обс	drop	cut-off fragment, no examples, unclear
+омичи	merge:омич	plural of омич, no separate meaning
+осуществляемая	merge:осуществлять	participle form under its verb
+папулы	merge:папула	plural form of папула
+перевёрнутый	merge:перевернуть	participle under its verb, not lexicalised
+пиал	merge:пиала	genitive plural of пиала
+пинк	merge:пинок	oblique forms of пинок
+пластилиновый	keep	real adjective from пластилин
+поддать	drop	lemma mixes поддать, подданный, подданных, поддатый; no clear majority word, no examples
+поймы	merge:пойма	plural/genitive form of пойма
+применяема	merge:применять	participle forms under their verb
+прорезе	merge:прорезь	forms are прорезями, lemma is oblique/broken
+размеченный	merge:разметить	perfective participle, not lexicalised
+сжат	merge:сжатый	short form of the adjective сжатый
+сохраняющий	merge:сохранять	participle under its verb
+съезжаются	merge:съезжаться	conjugated form, -ся verb lemma
+трехуровневый	keep	real adjective (спелл без ё не требуется)
+устремляются	merge:устремляться	conjugated form, -ся verb lemma
+чение	drop	cut-off fragment (течение/значение etc.), no examples
+Ежемесячные	merge:ежемесячный	plural form, wrongly capitalised
+Исследуя	merge:исследовать	gerund, wrongly capitalised, belongs under verb
+ПЛК	drop	abbreviation, domain jargon (программируемый логический контроллер)
+Таможенной	merge:таможенный	oblique form, wrongly capitalised
+Твердая	merge:твердый	capitalised inflected form
+Херсонская	merge:херсонский	feminine form, capitalised; lemma is херсонский
+барать	merge:баран	broken lemma, form is баран
+бутыть	merge:бутыль	broken lemma, form is бутыли
+вазона	merge:вазон	oblique/plural form
+возложен	merge:возложить	participle, not lexicalised
+гай	keep	real word (grove)
+горошин	merge:горошина	oblique forms
+дермы	merge:дерма	genitive form
+домбай	pending-names	place name, resort
+доходной	merge:доходный	oblique form
+замковой	merge:замковый	oblique form
+кабеле	merge:кабель	oblique case
+коптильни	merge:коптильня	genitive form
+кразать	merge:кража	broken lemma, form is кражу
+кристалле	merge:кристалл	oblique case
+наложеть	merge:наложить	broken lemma, participles
+обдува	merge:обдув	genitive form
+освестить	merge:осветить	broken lemma, participles
+переброшить	merge:перебросить	broken lemma, participles
+пороговой	merge:пороговый	oblique form
+предпочтения	merge:предпочтение	plural/oblique form
+преследуемый	merge:преследовать	participle under its verb
+прояснится	merge:проясниться	conjugated form of -ся verb
+прядки	merge:прядка	plural form
+пу	drop	fragment, no examples
+рамблер	drop	brand name
+смель	merge:смести	majority form смели (смести per example)
+спеца	merge:спец	oblique/plural form
+столкновения	merge:столкновение	plural/oblique form
+сэкономитть	merge:сэкономить	broken lemma, conjugated form
+територия	merge:территория	misspelling
+трахаются	merge:трахаться	conjugated form of -ся verb
+флегмон	merge:флегмона	oblique/plural form
+характеризующийся	merge:характеризоваться	participle of -ся verb
+Каблук	merge:каблук	wrongly capitalised common word
+УрФУ	keep	nationally known federal university
+адм	drop	abbreviation, no examples
+вахту	merge:вахта	accusative form
+вдыхаемый	merge:вдыхать	participle under its verb
+восхитительной	merge:восхитительный	lemma is an oblique form
+гжель	keep	common noun for the ceramic style, forms are consistent
+ежемесячная	merge:ежемесячный	feminine form, not the lemma
+зашел	merge:зайти	past-tense form (missing ё in зашёл)
+кКал	drop	unit symbol
+криптовалюте	merge:криптовалюта	oblique case
+крича	merge:кричать	gerund
+лежачем	merge:лежачий	oblique case
+магаз	keep	established colloquial noun with its own forms (магазе, магазах)
+мультиварок	merge:мультиварка	genitive plural
+опробованный	merge:опробовать	participle under its verb
+платной	merge:платный	oblique form
+получена	merge:получить	short passive participle
+понесло	merge:понести	finite verb form
+противопоказано	keep	predicative word like можно, нужно
+публикуя	merge:публиковать	gerund
+семьсота	merge:семьсот	misspelled lemma
+смотровать	merge:смотровой	forms are смотровая, adjective or noun from смотровой
+тяжел	merge:тяжёлый	form тяжелом, missing ё
+удаленной	merge:удалённый	oblique form, missing ё
+умножеть	merge:умножить	broken lemma, participles of умножить
+употреблить	merge:употребить	broken lemma, participles of употребить
+устроившись	merge:устроиться	gerund of the -ся verb
+фотки	merge:фотка	plural of the colloquial noun
+Арбитражным	merge:арбитражный	capitalised oblique form
+Вливаем	merge:вливать	conjugated form
+Осн	merge:основа	cut-off form, text has основ
+Хрустальный	merge:хрустальный	wrongly capitalised common word
+агрон	merge:агроном	cut-off fragment
+бизнесы	merge:бизнес	plural
+вре	drop	cut-off fragment, no clear word
+вручены	merge:вручить	short passive participle
+вуать	merge:вуаль	broken lemma, form вуали
+ждущий	merge:ждать	participle under its verb
+загружаемый	merge:загружать	participle under its verb
+замененный	merge:заменить	participle under its verb
+звенящий	merge:звенеть	participle under its verb
+клатчи	merge:клатч	plural
+крабовой	merge:крабовый	oblique form
+ленский	keep	adjective from the Lena, a major river
+лонг	keep	established finance loan (long position)
+обжигающий	keep	adjectival use ("scalding wind", "burning period")
+останкинский	keep	Останкино, a well-known Moscow district (Останкинская башня)
+офиц	drop	cut-off abbreviation, no examples, readings unclear
+плазмолифтинг	keep	established cosmetic-medical term
+припуски	merge:припуск	plural of припуск, same meaning
+прироста	merge:прирост	oblique form; the lemma is mostly прирост
+пропорционаить	merge:пропорциональный	broken lemma, short adjective пропорционален
+противопоказанть	merge:противопоказанный	broken lemma, short form противопоказан
+салавата	drop	club Салават Юлаев, named after a person
+сидений	merge:сиденье	genitive plural; the forms mean "seat", dictionary spelling сиденье
+слыша	merge:слышать	gerund
+совпадающий	merge:совпадать	participle under its verb
+страйк	keep	established loan (bowling, trading)
+тонизируть	merge:тонизирующий	broken lemma; lexicalised adjective (тонизирующий напиток)
+турникета	merge:турникет	oblique form
+устремлить	merge:устремить	broken lemma, participle forms
+Достаем	merge:доставать	capitalised inflected form
+Избыточное	merge:избыточный	capitalised inflected form
+Логопед	merge:логопед	wrongly capitalised common word
+Скрипт	merge:скрипт	wrongly capitalised common word
+Харьковском	merge:харьковский	inflected form; Харьков is a major city
+ава	keep	colloquial noun "avatar", nominative lemma with its own forms
+водонепроницать	merge:водонепроницаемый	broken lemma
+восприимчить	merge:восприимчивый	broken lemma
+геополитической	merge:геополитический	inflected form
+дробильной	merge:дробильный	inflected form
+икр	merge:икра	genitive plural
+межрегионгаз	drop	regional gas-company subdivisions (Газпром межрегионгаз X)
+нова	merge:новый	cut-off short forms
+обратившийся	merge:обратиться	participle under its verb
+опциона	merge:опцион	oblique form
+освещаемый	merge:освещать	passive participle under its verb
+отдыхая	merge:отдыхать	gerund
+офицальный	merge:официальный	misspelling
+пересекться	merge:пересечься	misspelled lemma
+подумавть	merge:подумать	misspelling and gerund
+порождить	merge:породить	broken lemma, participle forms
+порочащий	merge:порочить	participle taking an object (порочащий честь)
+притягиваються	merge:притягиваться	misspelling
+протеинть	merge:протеин	broken lemma; the only form is the noun протеин
+рубцовой	merge:рубцовый	oblique form of the adjective
+синтезируется	merge:синтезироваться	conjugated form; -ся verb keeps its own lemma
+стрельб	merge:стрельба	oblique/plural form
+тапки	merge:тапок	plural with no separate meaning
+телеведущей	merge:телеведущая	oblique form of the feminine noun, which is its own lemma
+тонзиллита	merge:тонзиллит	oblique form; the nominative is the majority form
+трехточечный	merge:трёхточечный	missing ё
+фреш	keep	established loan word
+хитрости	merge:хитрость	plural form; singular has the same "trick" sense
+чипсета	merge:чипсет	oblique form
+щипец	merge:щипцы	plural-only noun
+ящериц	merge:ящерица	oblique plural form
+Ввоз	merge:ввоз	wrongly capitalised common noun
+Швейная	merge:швейный	wrongly capitalised, inflected form
+беспредеть	merge:беспредел	invented verb lemma; the noun is the real word
+богоявленский	keep	ordinary adjective from Богоявление (богоявленская вода)
+выращить	merge:вырастить	participle forms of вырастить; выращенный is not lexicalised
+вэй	drop	Chinese personal name
+гОСТам	merge:ГОСТ	oblique, miscased form of the everyday abbreviation ГОСТ (rule 6)
+запоминающимися	merge:запоминающийся	inflected form of a lexicalised adjective
+зените	merge:зенит	club name in an oblique case; зенит is a real lower-case word (rule 11)
+интересующему	merge:интересовать	participle of интересовать ("the question that interests you"), not интересоваться; not lexicalised
+когорт	merge:когорта	oblique plural form
+косовский	keep	adjective from a well-known region
+обычать	merge:обычай	oblique forms of обычай
+очистите	merge:очистить	imperative form
+паи	merge:пай	plural form
+перекрыто	merge:перекрыть	short participle
+порочать	keep	real verb; forms are participles and present-tense forms of it
+присутствуть	merge:присутствовать	participle and gerund forms of the verb; broken lemma
+ревеня	merge:ревень	oblique form
+самовлюбленный	merge:самовлюблённый	missing ё
+связующее	merge:связующий	neuter form; participial adjective
+сло	merge:слой	majority form is слои
+сособственник	keep	legitimate legal noun
+сосредотачиваеться	merge:сосредотачиваться	misspelled lemma
+сретенский	drop	adjective from a Moscow street or monastery name, not a country, region or city (rule 9)
+срубленный	merge:срубить	participle under its verb
+тычинок	merge:тычинка	oblique plural form
+Кончать	keep	real imperfective verb, own lemma
+Шейка	keep	ordinary noun, the ADV tag is a lemmatiser error
+Экзотические	merge:экзотический	plural form of the adjective
+барж	merge:баржа	genitive plural
+внутр	drop	cut-off abbreviation with no usable examples
+еблю	merge:ебля	tagged NOUN; accusative of ебля; the standard verb form is ебу, not еблю
+жарим	merge:жарить	conjugated form
+желатиновой	merge:желатиновый	oblique form of the adjective
+закупоренный	merge:закупорить	participle, not lexicalised
+изгороди	merge:изгородь	oblique form
+клавишам	merge:клавиша	dative plural
+клещом	merge:клещ	instrumental form
+обижайться	merge:обижаться	imperative form; the lemma is the -ся verb
+отжатый	merge:отжать	participle under its verb
+открывающеться	merge:открываться	misspelled participle of the -ся verb
+перевезнуть	merge:перевезти	broken lemma, forms are перевезли/перевезло
+переключаються	merge:переключаться	misspelling
+позволяющем	merge:позволять	participle
+посвящается	merge:посвящаться	conjugated form of the -ся verb
+растущая	merge:расти	participle
+рецептур	merge:рецептура	genitive plural
+серебрянный	merge:серебряный	misspelling
+сжимающий	merge:сжимать	participle
+слайде	merge:слайд	oblique form, wrongly tagged VERB
+соблазну	merge:соблазн	dative form
+совмещаються	merge:совмещаться	misspelling
+сокрастить	merge:сократить	broken lemma, the forms are the short participle сокращён
+сссра	merge:СССР	lower-case oblique form of the historical state
+существующее	merge:существовать	substantivised participle under its verb
+термостата	merge:термостат	oblique form
+угасти	merge:угаснуть	broken lemma, forms угасла/угасли
+хранящийся	merge:храниться	participle of the -ся verb
+Болты	merge:болт	capitalised plural
+Расширенная	merge:расширить	capitalised participle form
+Учредительный	merge:учредительный	wrongly capitalised adjective
+Щелкнить	merge:щёлкнуть	imperative of щёлкнуть; broken lemma, missing ё and wrongly capitalised
+Эффектные	merge:эффектный	capitalised plural adjective
+восковать	merge:восковой	majority forms are восковая
+враз	keep	real adverb, the plural forms are noise
+вымысесть	merge:вымысел	broken lemma, the form is the noun вымысел
+выпущенной	merge:выпустить	participle under its verb
+демонтированный	merge:демонтировать	participle under its verb
+екатерининский	keep	common adjective of an era (Екатерининский дворец)
+заказываемый	merge:заказывать	participle under its verb
+ивать	drop	cut-off fragment, forms are mostly the name Иван
+камаз	drop	brand name
+карпатский	keep	adjective from a major region (Carpathians)
+крут	merge:крутой	short form of the adjective
+линзы	merge:линза	plural/oblique form
+липецк	pending-names	place name
+марж	merge:маржа	oblique form, nominative is маржа
+маунт	drop	gaming jargon, not an established loan, no examples
+мечтаний	merge:мечтание	genitive plural
+одинцовский	drop	adjective from a small-town name, address use only
+окунться	merge:окунуться	cut-off, misspelled lemma
+определен	merge:определённый	short form with missing ё
+паркер	drop	surname or brand
+подъемы	merge:подъём	plural with missing ё
+постной	merge:постный	oblique form
+потуг	merge:потуга	genitive plural
+преград	merge:преграда	genitive plural
+прилежащий	keep	lexicalised anatomical adjective
+пришедшать	merge:прийти	broken lemma, participle of прийти
+проложена	merge:проложить	participle under its verb
+разрушая	merge:разрушать	gerund under its verb
+рапунцель	drop	fictional character name
+растущать	merge:расти	broken lemma, participle of расти
+резца	merge:резец	oblique form
+роб	merge:роба	forms are of роба (work clothes)
+садка	keep	real noun, majority of forms fit садка
+согнут	merge:согнуть	participle under its verb
+сочетающийся	merge:сочетаться	participle under its verb
+таверны	merge:таверна	plural/oblique form
+тюленя	merge:тюлень	oblique form
+усилитеть	merge:усилитель	broken lemma
+утех	merge:утеха	genitive plural
+флопа	merge:флоп	oblique form
+хлебцы	keep	used almost only in the plural, with its own meaning (crispbread)
+щепки	merge:щепка	plural of a common singular
+ШхВхГ	drop	abbreviation
+Якутский	merge:якутский	wrongly capitalised; the lower-case adjective is kept under rule 9
+басы	merge:бас	plural of бас with no separate meaning
+вибрирующий	merge:вибрировать	participle, not lexicalised
+выведеть	merge:вывести	broken lemma, participle forms of вывести
+графики	merge:график	oblique plural form
+гусев	drop	surname, per the other-names rule
+задвижки	merge:задвижка	plural and oblique forms
+запыленный	merge:запылённый	missing ё
+зараженность	merge:заражённость	missing ё
+затрачеть	merge:затратить	broken lemma, participle of затратить
+изменяема	merge:изменяемый	short and oblique forms of the terminological adjective (rule 13)
+какойто	merge:какой-то	misspelling
+кисеть	merge:кисть	majority word (кистями 207 vs кисею 3)
+лисиц	merge:лисица	genitive plural of лисица
+майл	drop	brand-like slang for Mail.ru, not a real Russian word
+машут	merge:махать	conjugated form
+обижить	merge:обидеть	broken lemma, participle forms of обидеть
+обрамленный	merge:обрамить	participle, under its verb
+оферты	merge:оферта	plural form
+педофить	merge:педофил	broken lemma, form is педофила
+платочка	merge:платочек	oblique and plural forms
+полтретьего	keep	colloquial adverb of time, used as one word
+посчитав	merge:посчитать	gerund
+потек	merge:потёк	missing ё, noun forms
+потребляемать	merge:потреблять	participle, under the verb
+рассеться	merge:рассесться	broken lemma, forms of рассесться
+снутри	merge:изнутри	misspelling or colloquial form of изнутри
+солидарно	merge:солидарный	short or adverb form of the adjective
+стока	merge:сток	oblique forms
+удаляемый	merge:удалять	participle, under the verb
+устремленный	merge:устремить	participle, under the verb
+участвуя	merge:участвовать	gerund
+харизмы	merge:харизма	genitive of a noun, wrongly tagged VERB
+чернозема	merge:чернозём	missing ё
+экземпляру	merge:экземпляр	oblique form
+Выдается	merge:выдаваться	capitalised, conjugated -ся verb form
+Ленточные	merge:ленточный	capitalised plural adjective
+Оставаясь	merge:оставаться	capitalised gerund of a -ся verb
+Собрал	merge:собрать	capitalised past form
+Хозяйственное	merge:хозяйственный	capitalised neuter adjective
+аристотель	drop	historical person, not a deity
+барист	merge:бариста	lemma is cut off; the main form is бариста
+беспокоящий	merge:беспокоить	participle under its verb
+вакуумной	merge:вакуумный	oblique form of the adjective
+вывозимый	merge:вывозить	passive participle under its verb
+вырубленный	merge:вырубить	participle under its verb
+вышестоять	merge:вышестоящий	forms are the lexicalised adjective вышестоящий
+доставлено	merge:доставить	short participle under its verb
+дубайский	keep	adjective from a well-known city
+занижить	merge:занизить	broken lemma; the forms belong to занизить
+картофелин	merge:картофелина	genitive plural filed as the lemma
+койра	keep	real word (coir), common in product texts
+лечу	merge:лечить	the example is "лечу словом", so лечить
+нарушивший	merge:нарушить	participle under its verb
+насаждения	merge:насаждение	plural form of насаждение
+няню	merge:няня	accusative form
+обесцвеченный	merge:обесцветить	participle under its verb
+обсуждить	merge:обсудить	broken lemma
+оккупированной	merge:оккупировать	participle under its verb
+очаги	merge:очаг	plural form
+паутинной	merge:паутинный	oblique form of the adjective
+паша	drop	name Паша, pasha and пашу (from пахать) mixed, no examples
+пижмы	merge:пижма	genitive form
+пищить	merge:пищать	broken lemma
+порожденный	merge:породить	participle under its verb
+предо	keep	real archaic preposition variant of перед
+предохранитеть	merge:предохранитель	broken lemma; the forms are предохранители
+проводимая	merge:проводить	participle under its verb
+простат	merge:простата	cut-off lemma; the main form is простата
+пытающиться	merge:пытаться	participle under its verb
+разлук	merge:разлука	genitive plural form filed as the lemma
+рассчитанна	merge:рассчитать	participle under its verb
+родовать	merge:родовой	forms are the adjective родовая
+русл	merge:русло	cut-off lemma
+серьезнейший	merge:серьёзный	superlative under the positive adjective, with ё restored
+снижена	merge:снизить	short participle under its verb
+срываются	merge:срываться	conjugated form of the -ся verb
+существующать	merge:существующий	lexicalised participle meaning "existing"
+сшито	merge:сшить	short participle, wrongly tagged ADV
+трескаеться	merge:трескаться	misspelling
+трехсекционный	merge:трёхсекционный	missing ё
+усл	drop	abbreviation fragment, mixed readings, no examples
+утрамбованный	merge:утрамбовать	participle, not lexicalised
+фак	drop	abbreviation or slang fragment, no examples
+чьем	merge:чей	oblique form of pronoun
+Каспийский	merge:каспийский	wrongly capitalised; most forms are lower case
+Разобравшись	merge:разобраться	capitalised gerund of -ся verb
+Росимущества	merge:Росимущество	oblique form; agency decided under nominative
+болта	merge:болт	lemma is an oblique form
+ворошиловский	drop	adjective from a district name, small place
+гарвардский	keep	adjective from a famous university
+горилл	merge:горилла	plural/genitive form
+должностная	merge:должностной	inflected form
+емейл	merge:имейл	variant spelling of the dictionary form имейл
+завистливой	merge:завистливый	inflected form
+замыкаются	merge:замыкаться	conjugated form
+застою	merge:застой	oblique form
+иммуномодулируть	merge:иммуномодулирующий	terminological participle kept as adjective
+кинетик	merge:кинетика	oblique form
+крупинки	merge:крупинка	plural form
+лежавший	merge:лежать	participle
+лошадки	merge:лошадка	plural form
+мал	merge:малый	short form
+навязчивой	merge:навязчивый	inflected form
+напавший	merge:напасть	participle
+нянь	merge:няня	plural/genitive form
+обогащеть	merge:обогатить	participle, broken lemma
+ординат	merge:ордината	plural/genitive form
+отфильтрованный	merge:отфильтровать	participle
+пагод	merge:пагода	plural/genitive form
+плевка	merge:плевок	lemma is an oblique form
+пляски	merge:пляска	plural of regular noun
+поготь	merge:погонный	forms are all погонный
+полученн	merge:получить	participle, cut-off lemma
+попавший	merge:попасть	participle
+превращенный	merge:превратить	participle
+программируть	merge:программируемый	most forms are the terminological adjective (rule 12, rule 13)
+произ	drop	cut-off fragment, no examples
+прячась	merge:прятаться	gerund of -ся verb
+психотерапию	merge:психотерапия	accusative form
+пурпура	keep	real medical/everyday noun, forms all consistent
+раздробленный	keep	adjective, lexicalised participle
+разъе	merge:разъем	cut-off fragment of разъем
+спартаковец	keep	fan/player of Спартак, regular derived noun
+твистер	keep	established loan (game/tornado)
+тикет	keep	established loan
+трехступенчатый	merge:трёхступенчатый	missing ё
+фарма	keep	established colloquial loan
+чужака	merge:чужак	oblique form as lemma
+Информационный	merge:информационный	wrongly capitalised common word
+Использованный	merge:использовать	non-lexicalised participle, capitalised at sentence start
+Мат	merge:мат	wrongly capitalised common word
+Мед	merge:мёд	wrongly capitalised, missing ё
+Смочите	merge:смочить	imperative, capitalised; lemma is смочить
+Томская	merge:томский	feminine form; adjective from major region/city Томск
+Шикарный	merge:шикарный	wrongly capitalised common word
+бархатцы	keep	plural-only plant name
+белорецкий	drop	small-town adjective
+ввозимых	merge:ввозить	participle form under its verb
+водорасти	merge:водоросль	broken lemma; forms are водоросли
+военнослужащему	merge:военнослужащий	oblique form of substantivised adjective
+восхищенно	merge:восхищённо	missing ё
+даугавпилсский	drop	adjective from a minor foreign town; no examples (rule 9)
+двичь	merge:двигать	broken lemma; forms of двигать/движить
+делться	merge:делиться	broken lemma; forms делясь, делется
+диверсифицированный	keep	terminological adjective in economics (rule 13)
+доведться	merge:довестись	future form доведётся of довестись
+дорам	merge:дорама	oblique/cut-off form
+достигнутой	merge:достичь	non-lexicalised participle, mostly substantivised достигнутое
+едущий	merge:ехать	participle under its verb
+зигмунд	drop	personal name
+искалеченный	merge:искалечить	participle under its verb, not lexicalised
+кокосовое	merge:кокосовый	neuter form as lemma
+колон	merge:колонна	forms колоны/колона are cut-off, majority is колонна
+лапти	keep	plural-only noun
+лейбле	merge:лейбл	oblique form
+мангу	merge:манга	oblique form
+мгле	merge:мгла	oblique form
+мен	drop	no examples; forms mix мена and masculine мен, no clear majority
+навитеть	drop	forms навител are the Navitel brand; ordinary brand (call 1)
+окопах	merge:окоп	oblique plural of окоп
+орел	merge:орёл	missing ё
+остриц	merge:острица	plural/genitive forms of острица
+отзываются	merge:отзываться	conjugated -ся verb form
+патча	merge:патч	oblique case of патч
+пенициллина	merge:пенициллин	oblique case of пенициллин
+пересохший	merge:пересохнуть	participle under its verb
+проложены	merge:проложить	passive participle under its verb
+простерилизованный	merge:простерилизовать	participle under its verb
+разыгрываются	merge:разыгрываться	conjugated -ся verb form
+ребристь	merge:ребристый	broken lemma, forms are of ребристый
+рельефы	merge:рельеф	plural of рельеф
+рубина	merge:рубин	oblique case of рубин
+саундтрека	merge:саундтрек	oblique case of саундтрек
+седла	merge:седло	oblique case of седло
+сосущий	merge:сосать	participle under its verb
+стата	keep	regular feminine noun (статы, стату, стат is its genitive plural); informal gaming word
+токсичной	merge:токсичный	inflected adjective form
+удушья	merge:удушье	genitive of удушье
+узаконенный	merge:узаконить	participle under its verb
+Заводского	merge:заводской	capitalised oblique adjective form
+Курильский	merge:курильский	wrongly capitalised; the lower-case adjective is kept under rule 9
+Мягкий	merge:мягкий	wrongly capitalised common word
+Натрий	merge:натрий	wrongly capitalised common word
+Педагогический	merge:педагогический	wrongly capitalised common word
+Четкое	merge:чёткий	missing ё and neuter form
+Чугунные	merge:чугунный	wrongly capitalised plural form
+анный	drop	fragment of the name Анна
+афишу	merge:афиша	accusative of афиша
+берущий	merge:брать	participle under its verb
+бронхолегочный	merge:бронхолёгочный	missing ё
+великолукский	drop	Великие Луки is a small city; small-town adjective (call 9)
+возр	drop	abbreviation
+воспроизведенный	merge:воспроизвести	participle under its verb
+врожденной	merge:врождённый	missing ё, inflected form
+встряхнить	merge:встряхнуть	imperative filed as a broken lemma
+зажав	merge:зажать	gerund under its verb
+инкрустированный	merge:инкрустировать	participle under its verb
+камышинский	drop	small-town adjective
+краже	merge:кража	oblique case of кража
+купоны	merge:купон	plural form
+лимфоцита	merge:лимфоцит	oblique/plural form
+незащищенность	merge:незащищённость	missing ё
+неск	drop	written abbreviation неск. for несколько; abbreviations drop
+опек	merge:опека	cut-off fragment
+опорной	merge:опорный	oblique adjective form
+отзывчивать	merge:отзывчивый	broken lemma; forms are the adjective
+примеч	drop	abbreviation of примечание
+принявший	merge:принять	participle under its verb
+прозванный	merge:прозвать	participle under its verb
+происходящими	merge:происходить	participle form
+развертывать	merge:развёртывать	missing ё
+разделён	merge:разделить	short participle
+секретарши	merge:секретарша	genitive form of feminine noun
+слабосоленый	keep	real adjective, correct lemma
+стим	drop	Steam brand transliteration
+стойк	merge:стойка	cut-off fragment
+съедаеться	merge:съедаться	misspelled lemma; -ся verb
+тО	merge:то	wrong capitalisation
+утверждена	merge:утвердить	short participle
+цедру	merge:цедра	accusative form
+четкой	merge:чёткий	missing ё, oblique form
+шокирующее	merge:шокирующий	neuter form; evaluative "shocking" is lexicalised
+эндуро	keep	established loan
+Раменского	drop	oblique form of the adjective раменский, from a district or town; small-town adjective (call 9)
+анать	merge:анал	broken lemma; forms are анал
+веточек	merge:веточка	genitive plural
+втор	merge:второй	cut-off fragment
+высохли	merge:высохнуть	past verb form
+гурмана	merge:гурман	plural/oblique form
+джойстика	merge:джойстик	oblique form
+едить	merge:ехать	nonstandard forms of ехать (едит, едьте, едишь)
+идеалы	merge:идеал	plural form
+кортикостероида	merge:кортикостероид	plural/oblique form
+кошачье	merge:кошачий	neuter/oblique adjective form
+неполноцённость	merge:неполноценность	misspelling
+окорочка	merge:окорочок	plural/oblique form
+онлайновой	merge:онлайновый	oblique adjective form
+осуществляющему	merge:осуществлять	participle under its verb
+паш	drop	name Паша or title паша, no clear common word
+плетут	merge:плести	conjugated form
+рвётся	merge:рваться	conjugated form of the -ся verb
+реконструируемый	merge:реконструировать	present passive participle, not lexicalised
+релизу	merge:релиз	dative form
+состоявшиться	merge:состояться	broken lemma, participle forms
+сохранившимся	merge:сохраниться	participle of a -ся verb
+тли	merge:тля	genitive form
+точь	drop	fragment of точь-в-точь mixed with typos (тогла, точи, тожет)
+трансакция	merge:транзакция	variant spelling of the standard транзакция
+фурункуть	merge:фурункул	broken lemma, genitive form
+хором	merge:хоромы	plural-only noun, forms are all хоромы
+Итоговые	merge:итоговый	capitalised plural form
+Многофункциональный	merge:многофункциональный	capitalised
+Наткнуться	merge:наткнуться	capitalised
+Стать	merge:стать	capitalised, forms of стать
+Употреблять	merge:употреблять	capitalised
+банкрота	merge:банкрот	oblique form
+батута	merge:батут	oblique form
+весла	merge:весло	plural form
+вложти	merge:вложить	misspelled lemma, participle forms
+водосчетчик	merge:водосчётчик	missing ё
+воском	merge:воск	instrumental form
+вощеный	merge:вощёный	missing ё
+гада	merge:гад	plural/oblique form
+доводяться	merge:доводиться	broken lemma, -ся verb
+дрочат	merge:дрочить	conjugated form
+ес	drop	cut-off fragment with no examples, no clear reading
+живее	merge:живой	comparative under the positive adjective
+жит	merge:жито	cut-off form, forms жита/житом
+зай	merge:заём	missing ё, forms заем/зай
+залома	merge:залом	plural form
+иголок	merge:иголка	genitive plural
+куртк	merge:куртка	cut-off fragment
+лэптопа	merge:лэптоп	oblique form
+медвежья	merge:медвежий	adjective forms
+могущих	merge:мочь	participle under its verb
+монолить	merge:монолит	broken lemma, noun forms
+наемника	merge:наёмник	oblique form, missing ё
+нод	merge:нода	forms of the loan нода (node)
+обезврежить	merge:обезвредить	misspelled lemma, participle forms
+откликнться	merge:откликнуться	misspelled/broken lemma, conjugated forms of откликнуться
+плача	merge:плач	oblique/plural forms filed under a broken lemma
+поймав	merge:поймать	gerund, goes under its verb
+пок	drop	unclear fragment, forms fit no single clear word
+полюбившейся	merge:полюбиться	-ся participle forms belong to полюбиться, not lexicalised
+попадете	merge:попасть	conjugated form
+поселяеться	merge:поселяться	misspelling of the -ся verb
+приемлет	merge:приемлить	conjugated form
+пробеть	merge:пробел	forms are пробел, so the lemma is broken
+смолян	merge:смолянин	plural/oblique forms of resident of Smolensk
+составляется	merge:составляться	conjugated form of the -ся verb
+умудренный	merge:умудрённый	missing ё; lexicalised adjective (умудрённый опытом)
+хуе	merge:хуй	oblique/plural forms of the obscene noun
+Вынимаем	merge:вынимать	wrongly capitalised conjugated form
+Днепропетровский	merge:днепропетровский	wrongly capitalised; major-city adjective (call 9)
+Сочетать	merge:сочетать	wrongly capitalised common verb
+Триумфальный	merge:триумфальный	wrongly capitalised common adjective
+выехав	merge:выехать	gerund, goes under its verb
+высочайшие	merge:высокий	plural superlative forms; filed under the positive adjective like comparatives (call 13)
+дверок	merge:дверка	genitive plural
+дортмундский	keep	adjective from a well-known city (rule 9)
+досад	merge:досада	oblique form
+жаждущих	merge:жаждать	participle, goes under its verb
+запрестить	merge:запретить	broken lemma, forms are запрещена
+итп	drop	abbreviation
+клоуна	merge:клоун	oblique/plural forms
+конюшне	merge:конюшня	oblique case
+лег	drop	no examples; ambiguous between лёг and slang noun forms (лега, легов)
+льётся	merge:литься	conjugated form of the -ся verb
+моск	merge:Москва	cut-off place name (rule 10)
+объединяющать	merge:объединять	broken lemma, participle goes under its verb
+пикапы	merge:пикап	plural of an established loan
+пинский	drop	small-town adjective (rule 9)
+подсчеты	merge:подсчёт	plural, missing ё
+послевкусия	merge:послевкусие	oblique form
+поттер	drop	personal name (Harry Potter)
+проделанной	merge:проделать	participle, goes under its verb
+процес	merge:процесс	misspelling
+расходуемый	merge:расходовать	participle, goes under its verb
+семгу	merge:семга	accusative form
+спенсер	drop	surname in all examples (Герберт Спенсер, Маркс и Спенсер); other names drop
+спрайт	keep	established loan (graphics sprite)
+сшита	merge:сшить	short passive participle forms
+тица	drop	abbreviation ТИЦ, domain jargon
+упрочненный	merge:упрочнённый	missing ё
+фид	keep	established loan (feed)
+фитболе	merge:фитбол	oblique form
+четырехугольник	merge:четырёхугольник	missing ё
+чужд	merge:чужой	short adjective form
+Болевой	merge:болевой	wrongly capitalised
+Дидактический	merge:дидактический	wrongly capitalised
+Ильичевский	drop	small-town adjective
+Перейти	merge:перейти	wrongly capitalised; form is the gerund перейдя
+Фармацевтическая	merge:фармацевтический	wrongly capitalised, feminine form
+америк	merge:Америка	cut-off or oblique place-name lemma
+атласной	merge:атласный	oblique form
+бегающий	merge:бегать	participle under its verb
+возд	drop	cut-off fragment with two readings (возд. abbreviation, воздам) and no examples
+въезжающий	merge:въезжать	participle under its verb
+гипермаркета	merge:гипермаркет	oblique form
+грантовой	merge:грантовый	oblique form
+дезодорирующий	keep	terminological adjective (дезодорирующее средство), like профилированный (call 13)
+демисезонть	merge:демисезон	broken lemma
+домодедовский	keep	adjective from a well-known town and airport
+достопримечательный	keep	real adjective
+забоя	merge:забой	oblique form
+зерна	merge:зерно	plural oblique forms
+капри	keep	indeclinable loan (брюки капри)
+мажущий	merge:мазать	participle under its verb
+навальный	drop	surname (Навальный)
+нагреваемый	merge:нагревать	participle under its verb
+наклоненный	merge:наклонить	participle under its verb
+отпущить	merge:отпустить	broken lemma
+отрекся	merge:отречься	missing ё, -ся verb lemma
+отрицая	merge:отрицать	gerund
+постигть	merge:постичь	broken lemma
+пробега	merge:пробег	oblique form
+ран	merge:рана	cut-off lemma, majority form рана
+резче	merge:резкий	comparative under the positive adjective
+ростуризм	keep	federal agency people read about
+садика	merge:садик	oblique form, lemma is садик
+трезв	merge:трезвый	short form of the adjective
+трёхсот	merge:триста	genitive of the numeral
+тть	drop	cut-off fragment with no clear word
+тюркской	merge:тюркский	oblique feminine form, lemma is the masculine nominative
+умноженный	merge:умножить	participle in a non-lexicalised use ("умноженный на")
+управомоченный	keep	legal term, an adjective in its own right
+шоковой	merge:шоковый	oblique form, lemma is шоковый
+Бонуса	merge:бонус	wrongly capitalised oblique form
+Компактные	merge:компактный	capitalised plural form
+Найдем	merge:найти	capitalised conjugated form
+Ручное	merge:ручной	capitalised neuter form
+СПД	drop	domain-jargon abbreviation
+Стихия	merge:стихия	wrongly capitalised common word
+амстердамский	keep	adjective from a major city
+архангельск	merge:Архангельск	lower-case place name, decided by the names list
+барышне	merge:барышня	oblique form, lemma is барышня
+бензиновые	merge:бензиновый	plural form
+борисоглебский	drop	adjective from a small town
+вовлечеть	merge:вовлечь	broken lemma; past passive participle forms (missing ё), not lexicalised
+встраиваються	merge:встраиваться	misspelling
+греющего	merge:греть	participle filed under its verb
+грыжу	merge:грыжа	accusative form
+двойника	merge:двойник	oblique form, lemma is двойник
+дружин	merge:дружина	genitive plural, lemma is дружина
+жажсти	merge:жаждать	broken lemma, form is жаждет
+затаив	merge:затаить	gerund filed under its verb
+игривой	merge:игривый	oblique form
+кинозвезд	merge:кинозвезда	genitive plural
+конаковский	drop	adjective from a small town
+конфига	merge:конфиг	oblique form
+лососем	merge:лосось	instrumental form
+люльке	merge:люлька	oblique form
+меняющийся	merge:меняться	participle forms, mostly of меняться
+насыпей	merge:насыпь	genitive plural
+находившаяся	merge:находиться	participle filed under its verb
+недостають	merge:недоставать	broken lemma; transparent participle forms of недоставать
+остановленный	merge:остановить	participle filed under its verb
+перемещенный	merge:перемещённый	missing ё; terminological adjective ("перемещённые лица")
+плитку	merge:плитка	accusative form
+посеть	merge:посеять	broken lemma; forms are посеешь, посейте and so on
+предоплату	merge:предоплата	accusative form
+приближающегосить	merge:приближаться	broken lemma; genitive participle of a -ся verb
+присужденный	merge:присудить	participle, not lexicalised
+проведёть	merge:провести	broken lemma; participle forms
+произошедший	merge:произойти	participle under its verb
+противогололедный	merge:противогололёдный	missing ё
+пулковский	drop	adjective from a district or airport name, not a major place
+разделив	merge:разделить	gerund
+разобщенность	keep	ordinary abstract noun
+рть	merge:рвать	cut-off fragment; forms are рвут, рвёт
+свата	merge:сват	plural or oblique form
+сгруппированный	merge:сгруппировать	participle under its verb
+серба	merge:серб	oblique form
+сменяються	merge:сменяться	misspelling
+сокращённый	merge:сократить	participle under its verb
+торент	merge:торрент	misspelling
+употребляйтеть	merge:употреблять	broken lemma; imperative form
+шение	drop	cut-off fragment with many possible sources (решение, нарушение, отношение...) and no examples
+Используемая	merge:использовать	wrongly capitalised participle
+Красногорский	merge:красногорский	wrongly capitalised; Красногорск is the Moscow Oblast centre, well-known city (call 9)
+бездну	merge:бездна	accusative form
+билайн	drop	ordinary company brand
+бородавки	merge:бородавка	plural of an ordinary noun with no separate meaning
+бундестаг	keep	foreign state's top institution
+вертикальное	merge:вертикальный	neuter form of the adjective
+всеравно	merge:всё равно	misspelling
+зависший	merge:зависнуть	participle under its verb
+задатк	merge:задаток	cut-off lemma
+застрявший	merge:застрять	participle under its verb
+заявляемый	merge:заявлять	participle under its verb
+излучаемый	merge:излучать	participle under its verb
+ик	drop	fragment or abbreviation with no examples
+инт	drop	fragment with no examples
+косым	merge:косой	instrumental form
+машет	merge:махать	conjugated form
+многому	merge:многий	oblique form of a pronoun
+освобождеть	merge:освободить	broken lemma; participle forms
+отброшить	merge:отбросить	broken lemma; short participle forms
+отделённый	merge:отделить	participle under its verb
+отравлить	merge:отравить	misspelled/broken lemma; forms are participles of отравить
+перех	drop	cut-off fragment, no examples
+песень	merge:песня	plural/oblique forms (песнях) of песня
+подключённый	merge:подключить	participle, not lexicalised (call 13)
+похороненный	merge:похоронить	participle under its verb, not lexicalised
+праститутка	merge:проститутка	misspelling
+предвзять	merge:предвзятый	forms are adjective/adverb предвзято, предвзятые; broken verb lemma
+привязанности	merge:привязанность	genitive/plural form of привязанность
+распри	merge:распря	plural form of распря, wrongly tagged ADJ
+рассасываеться	merge:рассасываться	misspelling, -ся verb
+сапонина	merge:сапонин	oblique lemma; forms are plural сапонины
+сертифицирован	merge:сертифицировать	short participle forms, under the verb (call 13)
+скоропортящихся	merge:скоропортящийся	genitive plural of adjective-like participle
+сократ	drop	historical person
+состоявшаяся	merge:состояться	participle under its verb
+способствующее	merge:способствовать	participle under its verb
+стройнить	keep	real verb (стройнить), forms consistent
+супруги	keep	plural-only/own meaning, also commonly used as 'spouses'
+танцовщиц	merge:танцовщица	genitive plural of танцовщица
+текуч	merge:текучий	short/oblique form of adjective
+удачливой	merge:удачливый	oblique form lemma
+уренгой	merge:Уренгой	place name filed lower-case; nominative Уренгой goes to the names list (call 10)
+устраняетть	merge:устранять	misspelling of lemma, form устраняет
+фиброза	merge:фиброз	oblique lemma, nominative фиброз
+фотосинтеза	merge:фотосинтез	oblique lemma
+чуждо	merge:чуждый	predicative form of чуждый
+шенгенской	merge:шенгенский	oblique form of adjective
+шпильку	merge:шпилька	accusative form
+щеточный	merge:щёточный	missing ё
+Дени	drop	name, no examples, lower-case in text
+Манипуляция	merge:манипуляция	wrongly capitalised common word
+выдавший	merge:выдать	participle under its verb
+демпфирующий	merge:демпфировать	participle under its verb
+закруглённый	merge:закруглить	participle under its verb
+изготовляеться	merge:изготовляться	misspelling, -ся verb
+както	merge:как-то	missing hyphen
+китать	merge:Китай	forms are Китай; broken lemma, place decided by names list
+микротравмы	merge:микротравма	plural form of микротравма
+мон	drop	ambiguous fragment, no examples
+налоговика	merge:налоговик	oblique lemma, forms mostly plural
+намотанный	merge:намотать	participle, not lexicalised
+нение	drop	cut-off fragment with no examples; source word unclear
+новейш	merge:новейший	cut-off fragment
+оказывающать	merge:оказывать	broken participle lemma
+оки	drop	fragment with no examples
+платится	merge:платиться	conjugated -ся form; -ся verbs are their own lemma
+покрашенный	merge:покрасить	participle, not lexicalised
+последовавший	merge:последовать	participle
+приближающеться	merge:приближаться	participle of the -ся verb
+приемлимый	merge:приемлемый	misspelling
+прикамья	merge:Прикамье	oblique case of a place name
+сикветь	merge:сиквел	broken lemma; forms are сиквела
+соловье	merge:соловей	oblique case
+тамошние	merge:тамошний	plural form
+телятин	merge:телятина	cut-off fragment
+терма	merge:термы	majority forms are термы (ancient baths), plural-only
+удерживаемый	merge:удерживать	participle
+управляющать	merge:управлять	broken participle lemma
+хуи	merge:хуй	plural form
+Инструментальные	merge:инструментальный	plural form, wrongly capitalised
+Настенные	merge:настенный	plural form, wrongly capitalised
+Челябинская	merge:челябинский	feminine form, wrongly capitalised
+Электрооборудование	merge:электрооборудование	wrongly capitalised common word
+абсцисс	merge:абсцисса	genitive plural
+азиатки	merge:азиатка	plural form
+берета	merge:берет	oblique form
+буш	drop	name or rare word; no examples
+вращающихся	merge:вращаться	participle of the -ся verb
+вышеднуть	merge:выйти	broken lemma; forms are вышедших
+гамбургский	keep	adjective from a major city
+дарящий	merge:дарить	participle
+донес	merge:донести	verb forms, missing ё
+интригуть	merge:интриговать	broken participle lemma
+кабеля	merge:кабель	oblique case
+кавказцы	merge:кавказец	plural form
+крестина	merge:крестины	plural-only noun
+маслят	merge:маслёнок	plural of the mushroom name
+матер	drop	ambiguous forms, no examples
+матрасо	merge:матрас	cut-off fragment
+накрыв	merge:накрыть	gerund
+начнет	merge:начать	form of начать (future 2sg/3sg "начнёт", written начнете); broken lemma
+недорог	merge:недорогой	short form of недорогой
+неприватизированный	keep	terminological adjective (неприватизированная квартира); no verb неприватизировать
+нимать	merge:нимало	majority form is the adverb нимало (150); other forms are fragments (call 12)
+норить	merge:нори	majority form нори (193) is the established loan for seaweed; норить is not a real verb
+освещены	merge:освещать	short passive participle under verb
+отпишитесь	merge:отписаться	imperative of -ся verb
+подогретой	merge:подогреть	participle under its verb
+поросший	merge:порасти	participle under its verb
+привлетать	merge:привлечь	misspelled lemma; forms are привлечет
+приспособлеть	merge:приспособить	broken lemma; participle приспособленный under verb
+промсвязьбанка	drop	ordinary bank, oblique
+прополощить	merge:прополоскать	misspelled lemma; imperative прополощите
+пуз	merge:пузо	cut-off oblique form
+раздеваются	merge:раздеваться	conjugated form of -ся verb
+сд	drop	abbreviation, no examples
+собираясь	merge:собираться	gerund of -ся verb
+сплеться	merge:сплестись	misspelled lemma; forms сплелись
+трехгранный	merge:трёхгранный	missing ё
+утеряна	merge:утерять	short participle under verb
+учитываемый	merge:учитывать	participle under its verb
+хинкать	merge:хинкали	wrong lemma; forms хинкали/хинкал, loan dish
+хоз	drop	clipped abbreviation/jargon, no examples
+чтоли	merge:что ли	misspelling of particle "что ли"
+чуйский	drop	small-place adjective (Чуйский тракт, Чуя river)
+штампа	merge:штамп	oblique form of noun
+Дмитровский	drop	small-town adjective
+бобровский	drop	small-town adjective / surname
+боинг	keep	established loan (Boeing aircraft, common noun)
+быв	drop	no examples and two readings (abbreviation "быв." of бывший, or the archaic gerund of быть)
+вооружившись	merge:вооружиться	gerund of -ся verb
+воспринить	merge:воспринять	misspelled lemma; воспринят
+датируемый	merge:датировать	participle under its verb
+дисбактериоза	merge:дисбактериоз	oblique form
+жженый	merge:жжёный	missing ё
+занимаемое	merge:занимать	participle under its verb
+запорожье	merge:Запорожье	wrongly lowercased place name; names list decides
+извлекаемый	keep	terminological participle (извлекаемые запасы, "recoverable reserves"), rule 13
+изъ	drop	no examples; could be pre-reform из or a cut-off изъ- fragment
+исключён	merge:исключить	short passive participle under verb
+кандид	merge:кандидат	cut-off fragment; forms кандида/кандиды/кандидов are кандидат
+коррупционной	merge:коррупционный	oblique form of the adjective
+наплавляемый	keep	technical but real adjective/participle used as term (наплавляемые материалы)
+обработан	merge:обработать	short participle form
+обучаять	merge:обучать	misspelled lemma; деепричастие обучая
+орошаемый	keep	lexicalised/terminological adjective (орошаемые земли)
+пазла	merge:пазл	oblique form
+перфоманс	keep	established loan
+пиренейский	keep	adjective from major region (Пиренеи)
+покера	merge:покер	oblique form
+полуприцепы	merge:полуприцеп	plural noun mis-tagged as verb
+понить	merge:понять	broken lemma; forms понят, понил are from понять
+похоронний	merge:похоронный	misspelling/oblique
+предпосылк	merge:предпосылка	cut-off fragment
+проставляються	merge:проставляться	misspelling of -ся verb
+разносяться	merge:разноситься	misspelling
+разобьться	merge:разбиться	misspelling
+расчть	merge:расчёт	cut-off fragment; form расчете
+резервное	merge:резервный	neuter form of adjective
+скил	keep	established gaming loan, with forms and examples
+трать	merge:трал	majority forms трала/трал (138) are трал; minority тран logged for the lemmatiser
+трофик	merge:трофика	forms трофики/трофика are the noun трофика
+уплачиваваться	merge:уплачиваться	misspelling
+фитнесс	merge:фитнес	misspelling of фитнес
+чер	drop	cut-off fragment, forms чер/чере/чера ambiguous, no examples
+чистящие	merge:чистящий	plural form of adjective
+шелкопряд	keep	real noun
+Выдать	merge:выдать	wrongly capitalised
+Коллекция	merge:коллекция	wrongly capitalised
+Обрезка	merge:обрезка	wrongly capitalised; noun not verb
+Отключать	merge:отключать	wrongly capitalised
+Экскурсионные	merge:экскурсионный	capitalised plural form
+апостола	merge:апостол	oblique form
+бездно	merge:бездна	cut-off/oblique form
+бременский	keep	adjective from well-known city (Бремен)
+былин	merge:былина	oblique plural form
+гдето	merge:где-то	missing hyphen
+детальний	merge:детальный	misspelling; comparative under positive adjective
+диам	drop	abbreviation/fragment (диаметр), no examples
+дуго	merge:дуга	misspelled/oblique form
+дыр	merge:дыра	oblique plural genitive form of дыра
+закажи	merge:заказать	imperative of заказать
+зимуть	merge:зимовать	broken lemma; forms are participles of зимовать (зимующий)
+инд	pending-names	forms инд/инда/инде/инду fit the river Инд; the names list decides
+йоркширский	keep	adjective from well-known region (Yorkshire), rule 9
+каблучка	merge:каблучок	oblique form; lemma is каблучок
+ключевский	drop	small-place adjective (Ключи/Ключевская Сопка), not a major place
+козлов	merge:козёл	surname-like form; majority forms are genitive plural of козёл
+кокаина	merge:кокаин	oblique case
+корзинки	merge:корзинка	plural/genitive form
+кременчугский	keep	Кременчуг is a sizeable, well-known Ukrainian city, not a small town (rule 9)
+куршский	keep	Куршская коса / Куршский залив is a well-known region and landmark
+монитора	merge:монитор	oblique case
+оберточный	merge:обёрточный	missing ё
+обидится	merge:обидеться	conjugated form of -ся verb
+обособлить	merge:обособленный	broken lemma; forms are the lexicalised, terminological adjective (обособленное подразделение)
+онтогенезе	merge:онтогенез	oblique case, wrong tag
+отлит	merge:отлить	short participle forms under verb
+перекошенный	merge:перекосить	ordinary participle (перекошенное от злобы лицо), not lexicalised
+перечисить	merge:перечислить	misspelled/broken lemma, passive participle forms
+письмен	merge:письмена	plural-only noun, lemma should be письмена
+поебаться	keep	real -ся verb, vulgar but legitimate vocabulary
+полуобнаженный	merge:полуобнажённый	missing ё
+посеребренный	merge:посеребрённый	missing ё
+простуд	merge:простуда	truncated lemma
+профиля	merge:профиль	oblique case
+разгромлить	merge:разгромить	broken lemma, participle forms of разгромить
+разогретой	merge:разогреть	oblique case of the non-lexicalised participle разогретый, filed under its verb
+самбоеть	merge:самбо	broken lemma; form is самбо
+свежеиспеченный	merge:свежеиспечённый	missing ё
+серной	merge:серный	oblique case
+смочеть	merge:смочить	participles of смочить
+снорклинг	keep	established loan word
+согдийский	keep	Согдийская область is a major region of Tajikistan (and historical Sogdiana)
+соответсвенно	merge:соответственно	misspelling
