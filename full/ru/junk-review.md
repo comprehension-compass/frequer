@@ -113,3 +113,21 @@ Open questions from the round-1r adjudicator, decided by it for now (to the deve
 `lemmatiser-fixes.tsv`: 14,530 merge decisions, classified (inflected or misfiled 5,767; verb forms 2,377;
 capitalised common words 1,481; participles 1,467; cut-off lemmas 1,374; adjective endings 1,211; missing ё
 767; case 86).
+
+## Place names and the final build (2026-12-03)
+
+- **Learnable place names.** The trial build kept 1,051 `pending-names` places in the window, because Russian had no
+  learnable-names list. Built Honeyeater `reference/learnable-names/ru.json` the es/de/ja way
+  (`scripts/build_learnable_names.py`: CLDR 46.0.0 territories, GeoNames cities, first-level divisions and features,
+  Wikidata features; target countries RU, BY, KZ, KG; 3,691 candidates), plus the 758 places the frequency list
+  held (`list:` rows: Белоруссия, Петербург, Сибирь, Ленинград and other names a gazetteer misses). Two Sonnet
+  reviewers and an Opus adjudicator per row (`names-review/`): 1,096 places learnable, 1,281 names with CLDR's
+  language names. 123 oblique or cut place forms the reviewers named (Саратова, Ярославле, Египт) were merged into
+  their nominative in `corpora/review/ru.tsv`. Questions to the developer: Honeyeater
+  `reference/learnable-names/review/ru.questions.txt` (Russia's lesser-known republics, mid-tier US states, nine
+  minor ones). `names_final` and `append_learnable_names` are now on.
+- **Cascade rounds 33-38** reviewed the lemmas the names step pulled into the window.
+- **Cutoff 40k** (developer, 2026-12-03, decision card). Final build at frequer `b7d2797`, Honeyeater reference
+  `b7bddfe`: 40,353 entries (the top 40,000 plus 353 learnable names appended: 229 counted, 124 bare), 1,322 unit
+  headwords (26 constructions), 64 homograph keys, 403.1M tokens; sha256 `ecd626a2…`. Loader dry run: 40,353
+  ranked, 0 skipped.
