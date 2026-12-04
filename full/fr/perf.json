@@ -1,0 +1,124 @@
+{
+ "language": "fr",
+ "scope": "full",
+ "tokens": 315185065,
+ "documents": 933888,
+ "lemma_types_ranked": 120893,
+ "snapshot_entries": 50000,
+ "stages": [
+  {
+   "stage": "fetch_decode",
+   "what": "download, decompress, parse (main process)",
+   "core_seconds": 211.88,
+   "tokens_per_second": 1487550
+  },
+  {
+   "stage": "hygiene",
+   "what": "length/alpha/GAP/dedup filters (main process)",
+   "core_seconds": 604.82,
+   "tokens_per_second": 521123
+  },
+  {
+   "stage": "langid",
+   "what": "py3langid (main process)",
+   "core_seconds": 1365.69,
+   "tokens_per_second": 230789
+  },
+  {
+   "stage": "read_shard",
+   "what": "read the cleaned shard file (worker)",
+   "core_seconds": 33.22,
+   "tokens_per_second": 9487461
+  },
+  {
+   "stage": "segment",
+   "what": "backend sentence segmentation (worker; German: the full parse)",
+   "core_seconds": 4589.86,
+   "tokens_per_second": 68670
+  },
+  {
+   "stage": "sentence_stage",
+   "what": "analyse_sentence minus the release: tokenize, candidates, numbers, unit merge (worker)",
+   "core_seconds": 16122.88,
+   "tokens_per_second": 19549
+  },
+  {
+   "stage": "lemma_step",
+   "what": "the release's lemma + UPOS (model on every sentence) (worker)",
+   "core_seconds": 13789.37,
+   "tokens_per_second": 22857
+  },
+  {
+   "stage": "units",
+   "what": "the release's unit step: list candidates, spancat, parts list, splitter (worker)",
+   "core_seconds": 14935.77,
+   "tokens_per_second": 21103
+  },
+  {
+   "stage": "count",
+   "what": "tally lemmas, forms, POS, readings, units (worker)",
+   "core_seconds": 1033.7,
+   "tokens_per_second": 304911
+  },
+  {
+   "stage": "cooc",
+   "what": "co-occurrence n-grams, pairs, marginals (worker)",
+   "core_seconds": 152.21,
+   "tokens_per_second": 2070661
+  },
+  {
+   "stage": "cooc_write",
+   "what": "write the sorted co-occurrence file (worker)",
+   "core_seconds": 58.62,
+   "tokens_per_second": 5376923
+  },
+  {
+   "stage": "worker_total",
+   "what": "everything a worker does per shard",
+   "core_seconds": 51221.52,
+   "tokens_per_second": 6153
+  }
+ ],
+ "build_seconds": {
+  "merge": 226.35,
+  "rank": 22.71,
+  "snapshot": 2.52,
+  "cooc": 59.99,
+  "report": 38.24
+ },
+ "worker_peak_rss_mb": 1243,
+ "build_process_peak_rss_mb": 1625,
+ "host_tokens": 0,
+ "occurrence_kinds": {
+  "word": 294127982,
+  "phrase": 6219111,
+  "compound": 2271790,
+  "construction": 9624277,
+  "compound1": 2941905
+ },
+ "uncounted_occurrences": 4800490,
+ "sentences": 19506294,
+ "units_found": 8181,
+ "cooc": {
+  "merged_rows_at_min_count": 1207674,
+  "scored": 1066617,
+  "by_kind": {
+   "n2": 318913,
+   "n3": 477840,
+   "n4": 268084,
+   "p2": 1780
+  },
+  "shipped_rows": 400000,
+  "table_bytes": 7382859,
+  "queue_rows": 2000
+ },
+ "checks": {
+  "form_ratio": 640,
+  "plural": 247,
+  "consistency": 488,
+  "short": 201,
+  "case": 1
+ },
+ "excluded_from_top_n": 0,
+ "proper_nouns_dropped_from_top_n": 0
+}
