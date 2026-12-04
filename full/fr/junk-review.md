@@ -85,3 +85,19 @@ Rounds 5-8 took the lemmas that moved into the window as earlier drops and merge
 after round 8 nothing in the window is pending. One chained merge needed a hand fix: the automatic accent merge
 *pedal* → *pédal* re-created *pédal* after its review merge into *pédale*, so the reviewers' decision is also
 written for *pedal* (a frequer bug: accent merges should follow review merges' targets).
+
+## Institutions, triage and place names (2026-12-05)
+
+- **Institutions**: `screen.py --pool drops` over the window's 24,206 review and proper-noun drops picked 2,742;
+  full review (keep/drop) kept 523 (492 agreed, 31 adjudicated), applied with `--redecide` (348 earlier drops
+  changed). The French institutions prompts were fixed first: the screen's text was garbled, and the review
+  prompt dropped parties and leagues, against calls 1 and 16. Open questions the adjudicator raised for the
+  developer: foreign bodies French news names constantly (Bundestag, Kremlin, FBI, NYT), major NGOs (Oxfam,
+  Greenpeace), category acronyms used as common nouns (EPCI, OPCO). Decided for now as the reviewers did.
+- **Unflagged triage**: 32,184 unflagged keeps screened, 8,362 suspects (more than es's 3,253: accentless and
+  misspelt forms, feminine and participle forms, glued web text), reviewed with the unflagged rules: merge 4,112,
+  keep 2,440, drop 1,533, pending-names 277.
+- **Place names**: Honeyeater `reference/learnable-names/fr.json` built the ru way, with the 710 pending-names
+  lemmas plus 4,729 lemmas a places screen picked from the drops as `list:` rows (a famous place the propn rule
+  dropped, such as *Alsace* or *Picardie*, is otherwise not on the gazetteer). 1,245 learnable names, 1,058 of
+  them places. `names_final` and `append_learnable_names` are on.
