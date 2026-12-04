@@ -10,6 +10,8 @@ language:
   fold_case: true
   lowercase_forms: false
   readings: false
+  top_n: 40000  # 2026-12-05 (developer): 40k, as every language
+  cutoff: '2026-12-05 developer: 40k for all languages (full/fr/band-samples.md, full/fr/band-report.md)'
   forms_kept: 5
   append_learnable_names: true  # Honeyeater reference/learnable-names/fr.json (reviewed 2026-12-05)
   propn_rule: none  # proper nouns go through the junk rules' propn_band, as for es

@@ -192,7 +192,7 @@ A round: `route.py` → `examples.py` (check that ~85 %+ of lemmas got an exampl
 it stops) → **your check**: read `agreed.tsv` (every merge, a sample of drops) and `accent-merges.txt` (a merge
 can hide a second real word: es *comisaria*/*comisaría*, *clara*, *vaya*), write `queries.tsv` → `review.py
 --adjudicate --queries` → `collect.py` → send the questions → `route.py` again. Drops pull new lemmas into the
-window, so review with a margin (es reviewed to 31.5k for a 30k list) and repeat until nothing is pending.
+window, so review with a margin (fr reviewed to 40.5k for a 40k list) and repeat until nothing is pending.
 
 **Look at:** the agreement rate (es and ja: ~95 %; much lower means the rules are unclear), the decision mix per
 flag, the questions. **Stop and ask** on any new class of question; a ruling becomes an edit to the rules file,
@@ -222,8 +222,8 @@ of junk you can see, fix the screener prompt (a ruling) and rescreen.
   glosses, the words just above the cut, what a deeper cut adds, and the same positions side by side across
   languages.
 * **The developer picks the cutoff from the word samples and the cross-language comparison**, not from the
-  real-word percentage, which matters less because the list is filtered anyway (ruling 2026-11-02; es and ja:
-  30k; de pending). Record it as `language.top_n` and `language.cutoff` (the ruling) in the manifest. There is
+  real-word percentage, which matters less because the list is filtered anyway (ruling 2026-11-02; every
+  language so far is cut at 40k: es, de, ja, zh, ru, fr; developer 2026-12-05: "40k for all languages"). Record it as `language.top_n` and `language.cutoff` (the ruling) in the manifest. There is
   no separate depth band: the loaded list is the learnable set.
 
 ## 8. Place names and institutions
