@@ -48,3 +48,40 @@ pattern, and added to both rules files; the 349 lemmas they touch were re-decide
    in its Belgian and Swiss sense).
 13. A real word whose count is inflated by other tokens (*centième* from *Ce*, *huer* from *Hue*) is judged as
    the word: `keep`; the inflation is logged for the lemmatiser, not fixed by review.
+
+## Round 2 (window to 40.5k)
+
+3,112 lemmas: 94.8 % agreement, 165 adjudicated (4 queried). Its questions became calls 14-18 (rounds 3 on read them):
+
+14. Demonyms and adjectives from place names follow ru call 9: `keep` for countries, major regions and
+   well-known cities (*lyonnais*, *nantais*, *gantois*, *breton*); `drop` small-town ones (*villeneuvois*).
+15. A foreign endonym of a place with a French name (*Sevilla*/Séville) `merge:` the French name; a token that is
+   only part of a multi-word place name (*Nga*, *Dié*, *Wight*) `merge:` the full name when obvious, otherwise
+   `drop`.
+16. National sports federations and leagues people name (FFF, LFP, LNR) `keep` as famous bodies; clubs `drop`.
+17. Everyday medicines (*aspirine*, *paracétamol*, *ibuprofène*) `keep`; specialist drug names `drop`.
+18. A glued or garbled token holding two words `merge:` the content word when one is obvious, otherwise `drop`.
+
+## Rounds 3 and 4 (window to 40.5k)
+
+Round 3: 1,030 lemmas, 978 agreed, 52 adjudicated (drop 690, keep 190, merge 115, pending-names 35).
+Round 4: 350 lemmas, 335 agreed, 15 adjudicated (drop 222, keep 71, merge 41, pending-names 16).
+Their adjudicator questions became calls 19-23, read by every later round and by the unflagged triage:
+
+19. National employers' organisations (MEDEF, CPME, U2P) `keep`, like the unions in call 1.
+20. A brand used as a common noun in one French-speaking region (*un bixi* in Quebec) `keep` under call 12 when
+   the examples show the generic use; otherwise `drop` as a brand.
+21. A hyphenated spelling of a multi-word unit (*sac-à-dos*, *alter-ego*, *directeur-général*) `merge:` the spaced
+   form when that is a release unit already on the list (call 9). Otherwise `keep` it when the hyphen is a
+   standard spelling, and `drop` it when it only glues two words that are each on the list.
+22. A lemma that is both a small town and a surname `pending-names`, whatever the examples show; the names list
+   decides it.
+23. For call 14, a well-known city is one of roughly 100,000 people or more, or a suburb French news names
+   routinely (Montreuil, Saint-Denis, Boulogne): its demonym `keep`.
+
+## Rounds 5-8 and the end of the flagged review
+
+Rounds 5-8 took the lemmas that moved into the window as earlier drops and merges left it (111, 31, 12 and 3);
+after round 8 nothing in the window is pending. One chained merge needed a hand fix: the automatic accent merge
+*pedal* → *pédal* re-created *pédal* after its review merge into *pédale*, so the reviewers' decision is also
+written for *pedal* (a frequer bug: accent merges should follow review merges' targets).
