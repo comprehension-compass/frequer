@@ -21033,7 +21033,7 @@ régalienne	merge:régalien	feminine form
 transferer	merge:transférer	missing accent
 dutiliser	merge:utiliser	elided fragment d'utiliser
 jumelé	keep	lexicalised participle (jumelé, jumelés), tagged PROPN by error
-pinata	merge:piñata	missing tilde of Spanish loan
+pinata	keep	Spanish loan written without its tilde, as French texts write it; ñ is outside the fr lemma pattern (coordinator fix: was merge:piñata, which the loader would skip)
 shaper	drop	surf-board jargon, not an established French loan
 végétalienne	merge:végétalien	feminine adjective filed as lemma
 bastiais	drop	Bastia is about 48,000 people, well under the call 23 threshold
@@ -32733,3 +32733,2054 @@ souffelweyersheim	pending-names	Commune in Alsace
 somali	keep	Language/nationality noun (somali, Somalis) is a common word in French
 sous-représentation	keep	Real standard hyphenated noun
 songeux	keep	Standard masculine dictionary form seen only as feminine
+# triage 3 (unflagged keeps past 36k after the cascade)
+sulpicien	keep	demonym-like common noun/adjective for Saint-Sulpice priests; lowercase usage, standard word
+collapsus	keep	real medical noun; POS tag wrong only
+ente	drop	rare/ambiguous fragment (ente grafting term, also German/Italian "Ente", acronym ENTE); no usable evidence
+lipdub	keep	established loan for the video genre, lowercase and plural usage
+superutilisateur	keep	standard French computing term (superuser), not shop text (call 6)
+cyberintimidation	keep	standard Quebec term for cyberbullying (call 12)
+réductase	keep	real noun (enzyme); POS tag wrong only
+ghat	keep	call 8: a common noun mostly seen inside place names is judged as the common word; lower-case "ghats" shows the generic use
+hydrospeed	keep	established sport name, common noun in French
+lozérien	keep	demonym of a department (major region level), call 14
+optimalisation	merge:optimisation	non-standard spelling variant
+importatrice	keep	feminine noun for people kept by convention
+roué	keep	lexicalised participle/noun (roué, roués de coups)
+comore	pending-names	place name (Comores) singularised by the lemmatiser; the names list decides
+couchet	merge:couchette	form from couchette; lemma is broken
+dedicace	merge:dédicace	missing accent
+débène	drop	not a word, no evidence
+edifiée	merge:édifier	missing accent and inflected participle form
+escroquerir	merge:escroquerie	filed from plural escroqueries, not a verb
+extrêmiste	merge:extrémiste	misspelling
+fouette	merge:fouetter	conjugated form
+gda	drop	abbreviation
+hopkin	drop	surname (Hopkins); not a French town, so call 22 does not apply
+interêt	merge:intérêt	missing accent
+lapprentissage	merge:apprentissage	elided fragment, l'apprentissage
+magrets	merge:magret	plural
+modificatives	merge:modificatif	feminine plural adjective form
+mwe	drop	unit symbol/abbreviation
+nourissent	merge:nourrir	misspelt conjugated form
+optant	merge:opter	present participle, non-lexicalised
+passéer	merge:passer	invalid verb from passée; form of passer
+precedemment	merge:précédemment	missing accents
+pâlit	merge:pâlir	conjugated verb form
+repeter	merge:répéter	missing accent
+régio	drop	doubtful brand/clipping appearing in brand names, no evidence
+songes	merge:songe	plural
+tablent	merge:tabler	conjugated form
+trai	drop	fragment (traine), unclear
+veus	merge:vouloir	misspelt conjugated form (veux)
+écraître	merge:écru	non-word verb; forms are the adjective écrue
+arriv	drop	cut-off token with no examples; arriver and arrivée are both possible, so no merge target is obvious
+beaconsfield	pending-names	place name (Beaconsfield, Quebec/UK town)
+bourriner	keep	real slang verb (bourriner, to be a brute/to bonk), established word
+cambrien	keep	standard geological term, adjective with forms
+cliquerez	merge:cliquer	conjugated future form
+curiae	drop	Latin fragment (Amicus Curiae), not a French word; no multi-word target on the list
+domaineplus	drop	web artefact/brand
+dévisageer	merge:dévisager	malformed lemma, forms are of dévisager
+evangélique	merge:évangélique	missing accent
+flemmarde	keep	feminine noun for a person ("Je suis une flemmarde")
+gnan	merge:gnangnan	fragment of gnangnan
+houleuser	merge:houleux	malformed lemma, forms are houleuse
+kiffent	merge:kiffer	conjugated form
+louerer	merge:louer	malformed lemma, conditional/future forms of louer
+meltyfashion	drop	brand/blog name
+neerlandais	merge:néerlandais	missing accent
+paillade	pending-names	Montpellier district name, also common word paillade not shown in examples
+phosphorescente	merge:phosphorescent	feminine adjective form
+prépeint	drop	ad-hoc shop-text prefixed compound (pre-painted steel)
+redimensionne	merge:redimensionner	conjugated form
+roule	merge:roulette	forms all show roulette; lemma broken
+sexuée	merge:sexué	feminine adjective form
+soustractive	merge:soustractif	feminine adjective form
+supris	merge:surpris	misspelling of surpris
+tapin	keep	established slang noun (faire le tapin)
+touchandre	merge:touchant	bogus lemma, forms are touchant
+uclouvain	keep	Belgian national university, nationally famous (call 2/3)
+youngtimer	drop	English/German collector-car jargon, not established in French
+antispéciste	keep	standard French word (antispécisme), adjective/noun; tag wrong
+bitstream	drop	English technical term, not established
+béarnaise	keep	sauce béarnaise, common noun for the sauce and adjective
+chuis	merge:être	spoken contraction of je suis, elided fragment
+cousaître	merge:coudre	bogus lemma, form is cousue of coudre
+decore	merge:décorer	accentless décore, a form of décorer; the spelling does not fit décor
+dilemne	merge:dilemme	misspelling
+ecrase	merge:écraser	missing accent, conjugated form
+figent	merge:figer	conjugated form
+genu	drop	Latin fragment (genu/genus), no release unit target
+héthien	keep	standard historical demonym adjective/noun (Hittite)
+intervertie	merge:intervertir	participle that is not lexicalised
+laffaire	merge:affaire	elided fragment l'+affaire
+lls	merge:ils	typo of ils
+marcellus	pending-names	small commune and Roman name/surname (call 22)
+mulch	keep	established loan (gardening)
+noblement	keep	-ment adverb, wrong POS tag only
+oïl	keep	real word (langue d'oïl), judged as the word
+polemique	merge:polémique	missing accent
+prosternèrer	merge:prosterner	malformed lemma; pronominal filed under plain infinitive
+purpurea	drop	Latin species name
+revoilou	merge:revoilà	playful deformation of revoilà, same word and meaning
+réservéshaut	drop	web artefact, glued tokens with no obvious content word
+sied	merge:seoir	conjugated form
+surgrip	keep	ordinary tennis term, used generically in the examples
+tertullien	drop	name of a Church Father, not a common word
+téléphoneplus	merge:téléphone	glued token; the content word is obvious (call 18)
+viennoise	keep	feminine noun (viennoiserie sense) and demonym of Vienna, lexicalised
+éxiste	merge:exister	misspelt conjugated form
+allu	drop	fragment
+artcile	merge:article	misspelling
+bohneur	merge:bonheur	misspelling
+cailer	merge:cailler	conjugated form of caille filed wrongly; lemma is cailler
+cedexplus	merge:cedex	glued token; the content word is obvious (call 18)
+chosir	merge:choisir	misspelling
+consomateur	merge:consommateur	misspelling
+declaré	merge:déclarer	missing accent, participle form
+dtre	merge:être	fragment of être
+déscription	merge:description	misspelling
+enchainés	merge:enchaîner	inflected participle, reform spelling
+etirements	merge:étirement	plural, missing accent
+fabacée	keep	real botanical family term, lexical
+fourchus	merge:fourchu	plural form
+gelatine	merge:gélatine	missing accent
+gémissant	keep	lexicalised adjective (voix gémissante)
+immortalisez	merge:immortaliser	conjugated form
+jetté	merge:jeter	misspelling of jeté; examples show surname Jetté
+kips	merge:kip	plural
+livré	merge:livrer	feminine/inclusive participle form
+malussé	drop	not a word
+mière	drop	fragment
+nettoyandre	merge:nettoyant	garbled form; forms are nettoyants
+pardonneur	drop	rare, capitalised mostly, likely name/title not a learner word
+pleureux	keep	real adjective; feminine forms are inflections but lemma pleureux is correct
+proactive	merge:proactif	feminine adjective form
+quâun	merge:un	encoding-garbled elided qu'un; no lemma qu' on list, content is un
+ritournel	merge:ritournelle	truncated form of ritournelle
+seum	keep	established slang loan from Arabic in French usage
+surcomplémentaire	drop	technical coinage, rare
+continûment	keep	real -ment-type adverb with circumflex spelling; tag is wrong but word is fine
+entrefaite	keep	standard lemma of sur ces entrefaites, plural-mostly noun
+marquisien	keep	demonym of Marquesas, a major region of French Polynesia
+taud	keep	real nautical word, a ship's awning
+quartette	merge:quartet	spelling variant of quartet
+saigneur	keep	real noun, one who bleeds/slaughters; common word
+hypotoxique	drop	doubtful ad-hoc formation
+oenotouristique	merge:œnotouristique	ligature missing spelling
+mosan	keep	adjective of the Meuse region, well-known regional adjective in Belgium and France
+ferroferrite	drop	specialist chemical term
+muserolle	keep	real noun, noseband of a bridle
+soufflante	keep	real noun, informal telling-off, also fan
+compatibilé	drop	non-word with no obvious target
+couin	keep	onomatopoeia and noun couin, with couiner forms
+desenvoutement	merge:désenvoûtement	missing accents
+déca	keep	everyday clipping of décaféiné
+educ’action	drop	union/brand name, minor
+espèrer	merge:espérer	misspelt infinitive
+fachosphère	keep	established neologism in French usage
+fournais	merge:fournaise	fragment of fournaise
+googler	keep	established verb in French usage
+hre	merge:heure	"hres" is the common abbreviation of heures
+jihadisme	keep	real word
+laventure	merge:aventure	elided fragment l'aventure
+manœuvré	merge:manœuvrer	participle form
+mohican	keep	common noun and ethnonym, established French word
+mélant	merge:mêler	present participle form with missing circumflex
+numro	merge:numéro	missing letters
+o’neil	drop	surname
+pedagogie	merge:pédagogie	missing accent
+premirement	merge:premièrement	missing letters
+pétrissdre	merge:pétrir	garbled form of pétrir, forms are Pétrissez
+resser	merge:resserrer	truncated verb forms of resserrer
+saumoné	keep	masculine adjective is the lemma form
+stabilisir	merge:stabiliser	broken verb lemma
+tappe	merge:taper	misspelt/conjugated form
+transceiver	drop	foreign technical term in shop text, not an established loan
+videmment	merge:évidemment	missing letter
+électrer	merge:électron	broken lemma from électrons
+articule	merge:articuler	conjugated form
+benoîtement	keep	-ment adverb, real word
+bout'chou	keep	affectionate noun, standard variant spelling of bout de chou
+catherin	drop	name fragment
+clodo	keep	everyday clipping
+cuves	merge:cuve	plural
+dronne	pending-names	river name
+ecoutant	merge:écouter	missing accent, participle
+exaltante	merge:exaltant	feminine form
+flocons	merge:flocon	plural
+goulue	merge:goulu	feminine form
+humouristique	merge:humoristique	misspelling
+kuduro	drop	foreign music genre, not established
+luthérienne	merge:luthérien	feminine form
+millimétrée	merge:millimétré	feminine form
+neste	pending-names	river/place name
+papatte	merge:patte	misspelling
+piscinable	drop	real-estate ad jargon, not established
+publicplus	drop	web artefact
+regleur	merge:régleur	missing accent
+réhaussée	merge:rehausser	misspelt participle
+shmup	drop	English gamer jargon
+spoile	merge:spoiler	conjugated form
+surplomboir	merge:surplomber	wrong lemma
+tarp	drop	English word/acronym
+transmuer	keep	real verb
+uhp	drop	abbreviation
+étudesplus	drop	web/brand artefact
+appairé	merge:appairer	non-lexicalised participle
+boardshort	drop	English shop term
+camarde	keep	real literary noun (la Camarde)
+chèr	merge:cher	misspelling/inclusive fragment
+cramique	keep	Belgian word, call 12
+defile	merge:défiler	missing accent; example shows the verb
+dimmer	keep	established loan (variateur de lumière), common in French shop/tech use
+elevés	merge:élevé	missing accent, inflected form
+flebologii	drop	Romanian, not French
+gique	drop	fragment
+illet	merge:œillet	fragment of œillet (missing œ)
+intérressant	merge:intéressant	misspelling
+lagriculture	merge:agriculture	elided l' + agriculture
+loafer	keep	established loan for the shoe
+marde	keep	Quebec vulgar variant, established in one French-speaking country (call 12)
+muleta	keep	bullfighting term, used in French context (peña, corrida)
+noindex	drop	web/SEO artefact
+parcequ’il	merge:parce que	glued token; parce que is a release unit on the list
+popups	merge:pop-up	English plural of the established loan; pop-up is the standard French spelling
+précarisé	keep	lexicalised participle (très précarisés)
+qqes	drop	abbreviation
+rgime	merge:régime	missing letter misspelling
+rétrospectiver	merge:rétrospectif	malformed lemma; forms are rétrospective (adjective)
+siglés	merge:siglé	lexicalised adjective (sac siglé) filed under its masculine plural
+surjoue	merge:surjouer	conjugated form
+timbré	keep	lexicalised adjective (timbré, "crazy"), lemma fine
+ugni	keep	grape variety, common noun, example shows the wine context
+viewport	keep	established tech loan
+absorbtion	merge:absorption	misspelling
+améliorationplus	merge:amélioration	glued web artefact, content word obvious
+assidue	merge:assidu	feminine adjective form
+bolée	keep	real word, bowl of cider, regional but standard
+callebaut	drop	brand name
+celer	keep	real verb (celer), forms mixed but lemma valid
+chouf	drop	Arabic slang transliteration, not established
+courroi	merge:courroie	truncated form, forms are courroie(s)
+deion	drop	name, not a word
+durante	drop	name/Italian
+désoeuvré	merge:désœuvré	reform/ligature spelling variant
+endolorie	merge:endolori	feminine form
+etread	drop	web artefact
+faitplus	drop	web artefact, two words glued with no obvious content word
+frança	merge:français	Portuguese form França, fragment; rules call 15 would map to France, but token is ambiguous
+gomment	merge:gommer	conjugated form
+généralistes	merge:généraliste	plural form
+immériter	merge:immérité	nonexistent infinitive, forms are imméritée
+jitter	drop	English technical term, not an established French loan
+koan	keep	established loan in French (zen), examples absent but standard word
+livèche	keep	real French herb name
+maniéré	keep	lexicalised participle adjective
+molo	drop	not a standard word; slang/unclear
+noiraud	keep	real adjective/noun; forms are its own inflections
+parfume	merge:parfumer	conjugated verb form of parfumer
+ploucs	merge:plouc	plural form
+projetsplus	drop	web artefact
+recher	drop	truncated fragment, no obvious single target
+rsistance	merge:résistance	missing accent/truncated spelling
+shériff	merge:shérif	misspelling of shérif
+usiné	keep	lexicalised participle adjective (usiné, usinée) used as technical adjective
+crevasser	keep	real verb crevasser and a standard dictionary form; participle forms fall under it
+escrimer	keep	pronominal verb s'escrimer, with escrime forms from the noun inflating count
+monobrosse	keep	real word (machine), POS tag error only
+terrazzo	keep	established loan for the flooring
+rosbif	keep	established French word
+multidirectionnelle	merge:multidirectionnel	feminine adjective filed as lemma
+chahid	drop	Arabic word, not established French loan
+panacotta	merge:panna cotta	variant spelling of panna cotta
+salafi	merge:salafiste	variant form of salafiste
+goudou	drop	slang, non-standard
+médiat	pending-names	possibly a surname, fragment otherwise
+apprenante	keep	feminine noun for people, lemmatiser convention
+cond	drop	fragment, not a word
+courrent	merge:courir	misspelt conjugation of courir
+diabase	keep	real noun (rock), POS tag error only
+déchainés	merge:déchaîné	reform spelling, plural of the lexicalised adjective (flots déchaînés)
+effectuéessi	merge:effectuer	glued web artefact, content word effectuer
+estadio	drop	Spanish word, only in stadium names
+facturerer	merge:facturer	conjugated forms of facturer
+freerider	drop	English sports term, not established enough for a learner
+gourous	merge:gourou	plural form
+hydrocureur	keep	real technical noun, tag error only
+jobber	drop	English word, brand-specific use
+leggin	merge:legging	variant spelling of legging
+maraichers	merge:maraîcher	plural and missing accent
+monito	keep	French medical clipping for monitoring
+métallo	keep	everyday clipping
+nzz	drop	German-language Swiss paper, not named routinely in French-language news
+papayes	merge:papaye	plural
+perfecteur	drop	cosmetics shop-text term, not standard French
+prparation	merge:préparation	missing letter
+qed	drop	abbreviation
+retravail	merge:retravailler	forms are mostly the verb retravaille
+secondé	merge:seconder	non-lexicalised participle
+stockajouter	drop	web artefact
+tatare	keep	ethnonym/adjective, a real word
+travaill	merge:travailler	truncated form
+vodou	merge:vaudou	variant spelling of vaudou
+éthnique	merge:ethnique	misspelling
+assuree	merge:assuré	missing accent, feminine participle
+beucoup	merge:beaucoup	misspelling
+boxspring	keep	established loan for a type of bed
+chamb	drop	fragment, no obvious single target
+clée	merge:clé	misspelling
+cuy	pending-names	example shows only the commune; no common-word use (call 8)
+duveteuse	merge:duveteux	feminine adjective
+engageante	merge:engageant	feminine adjective
+exclus	merge:exclu	plural
+forfour	drop	car model name
+grandeplus	merge:grand	glued "grande"+"Plus"; the content word is obvious (call 18)
+igr	drop	abbreviation
+larynger	merge:laryngé	malformed lemma
+lèse	merge:léser	example shows the verb léser; the lèse-majesté fragment reading is not shown
+mobileplus	drop	web artefact
+normée	merge:normer	participle meaning "complying with a standard", not lexicalised here
+parechoc	merge:pare-chocs	misspelling
+polynésienne	merge:polynésien	feminine adjective
+quadricœur	drop	not an established word
+ressant	drop	fragment
+révèlerait	merge:révéler	conjugated form
+signife	merge:signifier	misspelt verb form
+stap	drop	acronym (STAPS)
+surrénalien	keep	standard anatomical adjective
+tarteletre	merge:tartelette	bogus lemma
+transpirant	merge:transpirer	participle that is not lexicalised; no examples show an adjective sense
+valorisanre	merge:valorisant	malformed lemma
+accompagnante	keep	feminine noun for a person
+apparaîssent	merge:apparaître	misspelt conjugated form (accent error)
+bombilla	drop	Spanish word, not established French loan
+caractristique	merge:caractéristique	misspelling, missing accent letter
+cidessous	merge:ci-dessous	missing hyphen misspelling
+cronut	drop	brand name
+delphe	pending-names	place name (Delphes)
+diteur	merge:éditeur	fragment with lost accented letter
+empreenir	merge:empreint	bogus lemma; empreint is a lexicalised adjective (empreint de)
+fonçé	merge:foncé	misspelling of foncé, a lexicalised adjective ("dark")
+gobs	drop	English/fragment, no French word
+imag	drop	acronym/name, not a word
+jardi	drop	fragment (jardin/Jardi brand)
+lardenne	pending-names	place name/surname
+ltr	drop	abbreviation
+marqu	drop	truncated fragment with no examples; marque, marquer and marqué are all possible, so no obvious target
+muscs	merge:musc	plural of musc
+nombreusesplus	merge:nombreux	glued web artefact, content word nombreuses
+pataugeer	merge:patauger	malformed lemma
+pors	pending-names	place name fragment (Pors Ar Goff), also surname; names list decides
+prédécoupés	merge:prédécouper	non-lexicalised participle; the example is a passive verb use
+quau	drop	fragment
+rhoooo	drop	interjection, ad-hoc elongated spelling
+rétrécie	merge:rétrécir	feminine participle form of the verb
+soufrer	merge:soufrer	lemma is a real verb (soufrer, to sulphur); forms soufrant/soufrées are inflections, keep as filed
+séparatrice	merge:séparateur	feminine adjective form
+tition	merge:partition	fragment, lost letters; majority likely partition/répétition
+undisputable	drop	English word
+villeurbannais	keep	demonym of Villeurbanne (>100,000)
+acharnée	merge:acharné	feminine of an adjective used as a noun, not a separate person-noun like étudiante
+anesthésié	keep	lexicalised adjective participle
+assourdi	keep	lexicalised participle adjective
+bouilli	keep	lexicalised noun/participle (boeuf bouilli)
+calopsitte	keep	correct spelling of the bird (calopsitte)
+certifer	merge:certifier	misspelling
+chtit	drop	dialect fragment, ch'ti
+coïter	keep	real French verb
+deuz	drop	colloquial spelling, not a word
+déambule	merge:déambuler	conjugated form
+déstructuré	keep	lexicalised participle adjective
+endossement	keep	real word
+evenko	drop	company name (Quebec promoter), not nationally famous body
+fasc	drop	abbreviation of fascicule
+françaiseplus	drop	web artefact
+goril	merge:gorille	fragment; forms are gorille
+habanero	keep	established loan (chili pepper) used in French cooking
+incréé	keep	lexicalised participle/adjective (theology), examples show adjective and noun
+joailler	merge:joaillier	variant spelling of joaillier
+kosovare	keep	demonym for a country
+loignon	merge:oignon	elided fragment l'oignon
+marchant	merge:marchand	plural marchants of marchand, lemma broken
+momox	drop	company name
+nétait	merge:être	elided fragment n'était, missing apostrophe
+pariez	merge:parier	conjugated form
+pochez	merge:pocher	conjugated form
+propositionplus	drop	web artefact
+redemarre	merge:redémarrer	missing accents, conjugated form
+rugit	merge:rugir	conjugated form
+soud	merge:soude	forms are mostly soude
+arçon	keep	real word (saddle bow), noun
+cumbia	keep	established loan (dance), POS tag error only
+fichtrement	keep	-ment adverb, real word
+neutralisant	keep	lexicalised participle/adjective
+téréphtalate	keep	real chemistry word inside common term polyéthylène téréphtalate, widely used (PET)
+cornouiller	keep	real word (dogwood tree)
+ressaisisser	merge:ressaisir	wrong lemma, forms of ressaisir
+conjugueur	drop	web tool name, not lexical
+privateur	drop	barely attested word
+tadelakt	keep	the only French name for this Moroccan plaster in building and decoration texts
+micropolaire	drop	fabric/shop-text compound
+obliquement	keep	-ment adverb, real word
+carangue	keep	real word (fish), used in French cooking
+condi	drop	fragment of condi-
+courroucé	keep	lexicalised participle
+diffèrent	merge:différent	misspelt/inflected forms of différent
+décretplus	drop	web artefact
+elc	drop	abbreviation
+etuis	merge:étui	missing accent and plural
+fenice	drop	Italian name of an opera house/theatre, other name
+ftour	keep	everyday word for the Ramadan meal in Maghreb French (call 12)
+graduat	keep	Belgian-established word, call 12
+importantplus	drop	web artefact (glued "Plus" from site UI)
+keffieh	keep	real word, everyday noun
+lesquel	merge:lequel	misspelt/inflected form of lequel
+marrier	merge:marier	malformed lemma; forms are of marier
+monosplit	drop	technical/shop term
+naire	drop	suffix fragment
+nécéssité	merge:nécessité	misspelling
+paramédic	keep	Quebec established term (call 12)
+peule	merge:peul	feminine form of the ethnonym adjective
+prèt	merge:prêt	missing/wrong accent misspelling
+qqu	merge:quelque	obvious abbreviation of quelque(s)
+revermont	pending-names	place name (region)
+seur	merge:sûr	archaic/misspelt form of sûr
+succeptible	merge:susceptible	misspelling
+tatas	merge:tata	plural form
+triclosan	drop	specialist chemical name
+vttiste	keep	standard French word derived from VTT (vététiste variant)
+œuvrant	merge:œuvrer	present participle, non-lexicalised
+atraveo	drop	brand name
+bizoux	merge:bijoux	slang misspelling of bijoux
+brisant	keep	real noun (reef/breaker), forms are of brisant
+chaqueplus	drop	web artefact
+clémentin	merge:clémentine	majority form is clémentine (the fruit)
+cyberpresse	drop	minor media brand
+déboite	merge:déboîter	conjugated form, missing accent
+enlaçer	merge:enlacer	malformed lemma
+exerciceplus	drop	web artefact
+foux	merge:fou	inflected/misspelt form of fou
+grat	drop	fragment
+ininterrompus	merge:ininterrompu	inflected form
+lassocié	merge:associé	elided fragment l'associé
+léopoldville	pending-names	historical place name; the names list decides
+mobili	drop	fragment
+nosplus	drop	web artefact
+pastelle	merge:pastel	feminine form of pastel
+possib	drop	truncated fragment
+quatar	merge:qatar	misspelling of Qatar
+retravaillé	merge:retravailler	non-lexicalised participle
+sadresser	merge:adresser	elided fragment s'adresser
+sité	drop	fragment
+stor	drop	fragment/Scandinavian, not French
+sylvestris	drop	Latin taxonomic word
+tempsplus	merge:temps	glued "Plus" link artefact; content word temps (call 18)
+trotte	keep	real noun (trotte, "a long walk") and verb form; lemma is fine
+vascularite	keep	real feminine noun, POS tag wrong only
+actionplus	merge:action	glued "Plus" link artefact; content word action (call 18)
+astreigner	merge:astreindre	misspelt lemma
+booknode	drop	website brand
+castratrice	keep	feminine noun/adjective for people, lexicalised, per conventions
+cnim	drop	company acronym
+cuillérées	merge:cuillerée	plural of cuillerée
+destinee	drop	English spelling/name, not French
+débout	merge:debout	missing accent
+enduropale	drop	event name, not nationally a common word
+footix	keep	established French slang word
+grèver	keep	real verb (grever), reform spelling of grever
+inche	drop	English loan fragment (inches)
+journ	drop	fragment
+lautorité	merge:autorité	elided fragment
+luminescente	merge:luminescent	feminine adjective form
+mervent	pending-names	place name
+musicos	keep	established French slang for musicians
+notr	drop	truncated fragment
+peille	pending-names	place name and surname
+poèle	merge:poêle	misspelling
+préfèreraient	merge:préférer	conjugated form
+rallongé	keep	lexicalised participle/adjective
+roadie	keep	established loan
+s'acoquiner	merge:acoquiner	pronominal verb filed under plain infinitive
+spinalien	keep	demonym of Épinal (over 100,000? no, but well-known city demonym)
+tablir	merge:établir	truncated fragment
+tlcharger	merge:télécharger	missing letters
+univer	drop	fragment, no obvious single target
+vité	drop	fragment, no obvious single target
+adventist	merge:adventiste	English form mixed with French plural, majority adventistes
+angustifolia	drop	Latin species name
+atte	drop	fragment
+brade	merge:brader	inflected verb form; the example shows brader
+calori	merge:calorie	fragment of calories
+cervarix	drop	specialist drug/brand name
+ciabatta	keep	established Italian loan (bread), in French sandwich text
+crevant	keep	lexicalised adjective (tiring), forms crevante/crevants
+dimensionnées	merge:dimensionner	inflected participle form
+déchainement	merge:déchaînement	reform spelling missing circumflex
+dévelloper	merge:développer	misspelling
+enfariné	keep	lexicalised participle-adjective (enfariné, floured/faced)
+excés	merge:excès	missing accent misspelling
+feuiller	merge:feuillée	most forms (feuillée/feuillées) are the noun feuillée (call 11)
+fta	drop	abbreviation
+goupe	merge:groupe	misspelling (examples show groupes)
+hachémite	keep	real adjective (Hashemite), mis-tagged only
+influenzae	drop	Latin species epithet, specialist
+jsais	merge:savoir	elided fragment j'sais
+lacun	merge:lacune	fragment of lacune
+lookup	drop	English technical term, not established loan
+maritalement	keep	real -ment adverb (vivre maritalement), POS mis-tag only
+mondeuse	keep	grape variety used as common noun for the vine/wine
+opration	merge:opération	missing accent/letter misspelling
+parqueter	merge:parqueter	lemma form mismatch is unclear; see question
+poolish	keep	baking term established in French bakery usage
+prsence	merge:présence	missing letter misspelling
+regulièrement	merge:régulièrement	missing accent
+sambal	drop	Indonesian food term not established in French; no examples
+sournoise	merge:sournois	feminine adjective form
+attendrissement	keep	real noun, tag error only
+cyclage	keep	real technical noun (cycling of batteries, etc.)
+grandissime	keep	real adjective, tag error only
+nivôse	keep	real month name of the revolutionary calendar, common word
+agente	merge:agent	feminine/plural-only form of agent
+gattilier	keep	real botanical common noun (chaste tree)
+séculariser	keep	real verb, forms include participles and finite
+constantinois	keep	demonym of Constantine, a major city
+flammekueche	keep	established Alsatian dish name
+budjet	merge:budget	misspelling
+radié	keep	lexicalised participle-adjective
+oulipien	keep	real adjective derived from Oulipo, a common literary term
+cartoonesque	keep	real derived adjective
+conduiter	merge:conduite	filed from noun conduite, not a verb
+cpasbien	drop	website name
+différentsplus	merge:différent	glued web artefact, content word is différent
+décés	merge:décès	missing accent
+elektronicker	drop	German word
+evitons	merge:éviter	conjugated form, missing accent
+fitna	drop	Arabic term not established in French; capitalised uses suggest the film title
+gabarre	keep	real word (a boat), example shows it
+grolandais	drop	demonym of a fictional place
+inlay	drop	English word
+labradors	merge:labrador	plural
+lgdc	drop	abbreviation
+mazouter	keep	real verb; the forms are its participles
+monotrace	keep	standard technical term for single-track vehicles
+natter	merge:natte	majority word is natte; natter is the minority verb
+néouvielle	pending-names	place name
+parcequ'on	drop	misspelt elided two-word fragment; the multi-word target isn't a confirmed release unit
+piafs	merge:piaf	plural
+présentéisme	keep	real word
+quelquepart	merge:quelque part	misspelling of the spaced unit quelque part (call 9)
+roubaisien	keep	demonym of Roubaix, roughly 100,000 people
+shortbread	keep	established loan
+supe	drop	fragment, unclear
+territoireplus	merge:territoire	glued "Plus" link artefact; content word territoire (call 18)
+tristounette	merge:tristounet	feminine form of the adjective
+xlsx	drop	file extension
+accèsdisent	merge:accès	glued token, content word is accès
+attrapper	merge:attraper	misspelling
+bizrépondresupprimer	drop	web artefact
+broil	drop	English word
+cheminé	merge:cheminée	broken lemma, missing -e
+coliposte	drop	brand name
+detecte	merge:détecter	missing accent, conjugated form
+décongestion	merge:décongestionner	majority forms are the verb; noun is the minority word
+epingle	merge:épingle	missing accent
+exploitante	keep	feminine noun for a person
+fusionnant	merge:fusionner	non-lexicalised participle
+habeas	drop	Latin fragment, not a word on its own
+intiment	merge:intimer	example shows conjugated intimer; minority is a misspelling of intimement
+lirer	merge:lire	broken lemma, forms are lirons
+lépaule	merge:épaule	elided fragment
+motardinn	drop	brand name
+nymphoman	merge:nymphomane	truncated form
+perfectionndre	merge:perfectionner	misspelt lemma from "Perfectionnez", conjugated form
+poue	drop	fragment/misspelling of pour, not a word
+rafraichissez	merge:rafraîchir	conjugated form, 1990 spelling
+rhoo	drop	interjection variant, not a lemma
+salluste	drop	person name (Roman historian)
+sjour	merge:séjour	truncated misspelling of séjour
+stylistiquement	keep	real -ment adverb, POS tag wrong only
+séléctionnez	merge:sélectionner	misspelt conjugated form
+textarea	drop	HTML/code artefact
+trépassé	keep	lexicalised participle/noun (baie des trépassés, les trépassés)
+wombat	keep	established loan for an animal, used in French text
+affleurant	keep	lexicalised participle/adjective
+attèlent	merge:atteler	conjugated form
+borinage	pending-names	Belgian region place name, no common-word use
+cbox	drop	web artefact
+confo	drop	clipping appearing only as shop/web fragment, no examples showing everyday use
+cwape	drop	regional specialist regulator (call 2)
+determiné	merge:déterminé	missing accent
+déconditionnement	keep	real noun, only POS tag wrong
+entremetteuse	keep	feminine noun for a person
+freudienne	merge:freudien	feminine adjective form
+guibolle	merge:guibole	variant spelling of guibole
+innatendu	merge:inattendu	misspelling
+jouxte	merge:jouxter	conjugated form
+lenseignant	merge:enseignant	elided fragment l'enseignant
+mailivraison	drop	web artefact, glued token with no obvious content word
+milkshakes	merge:milkshake	English plural of an established loan
+médieval	merge:médiéval	misspelling
+nouriture	merge:nourriture	misspelling
+perlier	keep	real adjective (huître perlière); correct masculine lemma
+premièr	merge:premier	truncated form
+préjuge	merge:préjuger	conjugated verb form (example shows verb)
+raper	merge:râper	misspelling, no examples; râper is the majority reading
+râter	merge:rater	misspelling of rater
+scne	merge:scène	missing letters
+squales	merge:squale	plural filed as lemma
+tabulair	merge:tabulaire	truncated fragment, forms are tabulaires
+tont	merge:tonte	fragment/misparse, tonte is the noun
+vaiselle	merge:vaisselle	misspelling
+voierie	merge:voirie	misspelling
+affutée	merge:affûté	missing circumflex, feminine of the participial adjective
+annonc	merge:annoncer	truncated fragment of annoncer/annonçais
+avaleuse	keep	feminine noun for a person, kept under the lemmatiser's conventions
+brunchs	merge:brunch	plural
+camber	drop	English technical word, not established in French
+champardennais	keep	demonym of a major (former) region, correctly spelt (call 14)
+colloquer	merge:colloque	noun colloque is the majority word (call 11); the verb colloquer is logged for the lemmatiser
+critiquéepar	merge:critiquer	glued token; the content word is critiquer
+dispositionsplus	merge:disposition	glued "Plus" link artefact; content word disposition (call 18)
+déjeunatoire	keep	real French adjective, as in cocktail déjeunatoire
+ecirc	drop	HTML entity artefact
+engrosser	keep	real verb, attested in the examples
+exelent	merge:excellent	misspelling
+filloniste	keep	common noun for a political supporter, like gaulliste
+ftus	merge:fœtus	fragment of fœtus
+gracieuser	merge:gracieux	forms are the feminine adjective gracieuse
+halakha	keep	established loan word for Jewish law
+inquieter	merge:inquiéter	missing accent
+jual	drop	not a word
+lambdas	merge:lambda	plural
+lotie	merge:loti	feminine form
+membraneux	keep	real adjective, standard in medicine and biology
+mourenx	pending-names	small town, to be decided by the names list
+opérative	merge:opératif	feminine adjective
+passées	merge:passé	feminine plural of the lexicalised adjective passé (mostly headings)
+portableordinateur	drop	glued token with no examples; portable and ordinateur are both nouns, so no obvious content word
+préferez	merge:préférer	misspelt conjugated form
+rencensé	merge:recenser	misspelt, non-lexicalised participle
+scoubidous	merge:scoubidou	plural
+bortsch	keep	established French spelling of the Russian soup; examples are food
+darse	keep	real French word for a dock basin in a port
+hodgkinien	drop	specialist eponymous medical adjective
+omanais	keep	demonym of a country (call 14)
+amortissant	keep	lexicalised adjective
+ignifugé	keep	lexicalised participial adjective
+thématisé	merge:thématiser	non-lexicalised participle
+couturesque	drop	not an established word
+gazonner	keep	real verb; gazonné is not lexicalised, so its participle forms belong under the verb
+dissèquer	merge:disséquer	misspelt lemma
+tors	keep	real adjective (masculine of torse), with a wrong POS tag only
+picole	keep	everyday slang noun (picole = booze), real word
+chieur	keep	real slang noun, plural/feminine forms fold in
+confettir	merge:confetti	plural confettis wrongly filed as verb; confetti is the lemma
+craqueller	merge:craqueler	misspelt lemma, forms craquelle belong to craqueler
+dinghy	keep	established nautical loan
+déhanchement	keep	real noun
+enfantsplus	drop	web artefact
+exigencesplus	drop	web artefact
+flashe	merge:flasher	the example shows the verb (radar flashe); the paint brand is not the use here
+gangréné	merge:gangrener	participle of gangrener, not lexicalised
+grêve	merge:grève	misspelling
+insatisfaisante	merge:insatisfaisant	feminine adjective form
+lail	merge:ail	elided fragment l'ail
+linstruction	merge:instruction	elided fragment l'instruction
+maïzéna	merge:maïzena	used as the ordinary word for cornstarch; accented é is a misspelling of maïzena
+moonwalk	keep	established loan (dance move)
+neurofeedback	keep	established technical term used in French
+néozélandais	merge:néo-zélandais	spelling variant of the standard hyphenated form
+partanter	merge:partant	bogus verb, forms are partante/partantes of partant
+piner	drop	vulgar slang with no examples; at this count it is likely adult spam
+psychologi	merge:psychologie	truncated fragment of psychologie
+raliser	merge:réaliser	missing accent/letters
+rueplus	drop	web artefact
+sociabilisé	merge:sociabiliser	participle of sociabiliser, not lexicalised
+surkiffe	merge:surkiffer	conjugated form
+teube	keep	verlan slang noun (teub), real word
+unicentre	drop	brand/web artefact
+xvie	drop	Roman numeral ordinal, shape
+acorelle	drop	brand name
+ature	drop	fragment, not a word
+bloganniversaire	drop	web compound, ad hoc
+bronzante	merge:bronzant	feminine adjective form
+chéto	drop	not a word
+collègien	merge:collégien	missing accent
+devien	merge:devenir	truncated verb form
+dégradante	merge:dégradant	feminine adjective form
+epuisé	merge:épuisé	missing accent
+fastoch	merge:fastoche	truncated variant of fastoche
+fœtale	merge:fœtal	feminine adjective form
+hardie	merge:hardi	feminine adjective form; Hardie surname minority use
+jolien	drop	community demonym for site members (JeuxOnLine), not a place
+lisboète	keep	demonym of Lisbonne, a major city (call 14)
+manege	merge:manège	missing accent
+moudjahidin	keep	established loan in French news (moudjahidine)
+odorante	merge:odorant	feminine adjective form
+perfomance	merge:performance	misspelling
+priode	merge:période	misspelling
+rallongeer	merge:rallonger	malformed lemma, forms of rallonger
+riode	merge:période	fragment of période
+salvetat	pending-names	place name / surname (La Salvetat)
+slicer	drop	English/technical foreign word
+suintant	keep	lexicalised participial adjective
+sérigraphiée	merge:sérigraphier	feminine participle form
+thermoformée	merge:thermoformer	feminine participle form
+twerk	keep	established recent loan
+xvideo	drop	brand/web artefact
+aguichant	keep	lexicalised participial adjective
+autoportées	merge:autoporté	inflected feminine plural
+boulo	drop	not a word
+centralisatrice	merge:centralisateur	feminine form of adjective/noun
+coréalisé	merge:coréaliser	participle form
+côtoyaier	merge:côtoyer	misspelt lemma, forms are côtoyaient
+devan	drop	fragment/not a word
+démographiquement	keep	-ment adverb, POS tag wrong
+envahissante	merge:envahissant	feminine of the lexicalised adjective envahissant
+fruitière	keep	real feminine noun (fruitière, cheese cooperative/fruit seller)
+hanami	keep	established Japanese loan in French
+instaler	merge:installer	misspelling
+kigurumi	drop	niche Japanese word
+lexistence	merge:existence	elided fragment l'existence
+maintenan	merge:maintenant	truncated misspelling
+momment	merge:moment	misspelling
+médocain	keep	demonym of Médoc, major wine region
+nutz	drop	not French
+peshmerga	keep	established loan in French news
+principalesplus	drop	web artefact
+préssé	merge:pressé	misspelling
+rateur	drop	fragment
+règlementés	merge:réglementer	reform spelling, inflected participle
+scubastore	drop	brand name
+sulfater	keep	real verb; sulfaté is a participle of sulfater, lemma sound
+tarabiscoter	keep	lexicalised participle adjective (tarabiscoté), as fatigué/connu
+tourel	merge:tourelle	fragment of tourelle, lemma broken
+valeure	merge:valeur	misspelling of valeur
+zener	drop	eponym (Zener diode), name/specialist term
+aigü	merge:aigu	1990-reform spelling of aigu
+antigouvernemental	keep	standard prefixed adjective (call 6)
+beffrois	merge:beffroi	plural form
+busserole	keep	real common plant noun (bearberry), used in products
+capacitive	merge:capacitif	feminine adjective form
+charmette	pending-names	place name spelt like a diminutive; examples show only the col
+colorway	drop	English word, not established loan
+crural	keep	real anatomical adjective, standard French
+ditte	drop	not a word, name/misspelling
+démangeer	merge:démanger	wrong infinitive, forms of démanger
+efficacitéplus	merge:efficacité	glued menu token; the content word is obvious (call 18)
+entirement	merge:entièrement	misspelling (missing accent)
+externalisant	merge:externaliser	conjugated participle form
+flins	pending-names	place name (Flins-sur-Seine)
+fust	drop	archaic verb form, not a lemma and also a name
+grangette	pending-names	place name/surname-like, examples show only the place
+hoisin	keep	established culinary loan for a sauce
+insouciante	merge:insouciant	feminine/plural form
+khol	merge:khôl	variant spelling of khôl
+lambrisser	keep	verb lemma with lexicalised participle lambrissé
+louaier	merge:louer	misspelt lemma from louaient (louer)
+merceriser	keep	lexicalised participle (mercerisé), textile term
+mulatière	pending-names	place name (La Mulatière)
+orie	drop	fragment, not a word
+pelotes	merge:pelote	plural form
+postgrade	keep	established in Swiss French (formation postgrade, call 12)
+préfèré	merge:préféré	misspelling (accent)
+renseignementsplus	merge:renseignement	glued menu token; the content word is obvious (call 18)
+secrétion	merge:sécrétion	old spelling of sécrétion
+cacaoyer	keep	real word (cacaoyer, cacao tree), noun mis-tagged
+distancié	keep	lexicalised participle adjective (distancié)
+howlite	keep	mineral name, common noun, sold as gemstone
+recherchiste	keep	established Quebec word (call 12)
+bizuth	merge:bizut	variant spelling of bizut
+lapon	keep	demonym/ethnonym of a region, major region (call 14)
+antihéros	merge:anti-héros	1990-reform spelling of anti-héros
+essonnien	keep	demonym of a well-known département (Essonne), widely named in French news
+grand’place	pending-names	Brussels Grand-Place or a place name; names list decides
+farfouille	merge:farfouiller	conjugated form
+électrifié	keep	lexicalised adjective (moteurs électrifiés)
+poilade	keep	real informal noun (from se poiler, "fit of laughter")
+colisé	merge:colisée	fragment of Colisée
+connai	merge:connaître	truncated form
+cristelle	drop	given name
+dique	merge:digue	misspelling
+dépressive	merge:dépressif	feminine/plural form
+enrouer	merge:enroué	the forms are the lexicalised adjective enroué (call 11 majority word)
+extirpe	merge:extirper	conjugated form
+fnaut	drop	specialist association acronym
+gank	drop	English gaming slang
+historie	merge:histoire	misspelling
+interco	drop	abbreviation, not an everyday clipping
+lanc	drop	fragment with no examples; the target is not obvious
+lungo	keep	established coffee loan
+mek	merge:meknès	fragment of Meknès (place name)
+movi	drop	English "movie", not established in French
+nominée	merge:nominé	the example shows adjectival or participial use (nominée aux Césars), not a feminine noun lemma
+occulaire	merge:oculaire	misspelling
+passepartout	merge:passe-partout	hyphen missing; variant spelling
+pipérine	drop	specialist chemical name
+puericultrice	merge:puéricultrice	missing accent
+rappellez	merge:rappeler	misspelt conjugated form
+règlementer	merge:réglementer	reform/variant spelling
+soiré	merge:soirée	truncated misspelling
+sutout	merge:surtout	misspelling
+touver	merge:trouver	misspelling
+vail	pending-names	place name (Vail) and surname
+yeshiva	keep	established loan
+affectiver	merge:affectif	form of affectif
+autoplus	drop	web artefact/brand
+bléssé	merge:blessé	misspelling
+bulleuse	merge:bulleux	feminine adjective form
+clapoti	merge:clapotis	form of clapotis
+communicationsplus	drop	web artefact/brand
+dificile	merge:difficile	misspelling
+désimlocké	drop	non-lexicalised participle, slang/ad-hoc tech term
+equité	merge:équité	missing accent
+filetype	drop	web artefact (search operator)
+gatée	merge:gâter	misspelt participle of gâter (gâtée)
+herne	pending-names	place name (German city)
+katangais	keep	demonym of Katanga, major region
+loiplus	drop	web artefact glued from site name
+mappelle	merge:appeler	elided fragment (m'appelle)
+mtier	merge:métier	truncated form of métier
+olim	drop	Hebrew word, not an established French loan
+performent	merge:performer	conjugated form
+préempté	merge:préempter	non-lexicalised participle
+randonné	merge:randonnée	participle/misspelling of randonnée, noun sense
+robur	drop	Latin fragment, not a word in French
+savoisien	keep	demonym of Savoie, major region
+snifff	drop	onomatopoeia spelling variant, not a word
+sulky	keep	established loan in horse racing
+tabla	keep	established loan for the instrument
+tinctoriale	merge:tinctorial	feminine adjective form
+télespectateur	merge:téléspectateur	missing accent
+xviè	drop	abbreviation of ordinal (XVIe)
+aigües	merge:aigu	reform spelling variant of aiguë, feminine plural
+baou	pending-names	Occitan word mostly inside place names; examples show place name
+bruiter	keep	real verb (bruiter), lemma is the infinitive
+checkbox	keep	established web loan
+costé	merge:côté	archaic misspelling of côté
+datawarehouse	drop	ad-hoc English compound, not established
+diaph	merge:diaphragme	photographers' jargon, not an everyday clipping; abbreviation of diaphragme
+dérape	merge:déraper	conjugated form
+fastueuse	merge:fastueux	feminine adjective form
+galèrent	merge:galérer	conjugated form
+homestay	drop	foreign English word
+intermunicipal	keep	standard adjective in Quebec/French administrative usage
+klong	drop	foreign word, Thai canal
+lignières	pending-names	small town and surname
+maintenent	merge:maintenant	misspelling
+mouahaha	drop	interjection, not a word
+namoureux	merge:amoureux	elided fragment n'amoureux, content word amoureux
+oplus	drop	web artefact glued from site name
+pimper	keep	established slang verb in French usage
+principauxplus	drop	web artefact (glued principaux + Plus); no obvious content word to merge under call 18... "principaux" is a plural adjective, not a lemma target
+psychosociale	merge:psychosocial	feminine adjective form
+remasterisée	merge:remasteriser	non-lexicalised feminine participle
+réapparut	merge:réapparaître	conjugated form (passé simple)
+secrete	merge:secret	inflected/misspelt form; majority forms secrete/secretes, adjective secret
+sulfurisée	merge:sulfurisé	feminine of the lexicalised sulfurisé (papier sulfurisé)
+tendence	merge:tendance	misspelling
+tradez	merge:trader	conjugated form
+vermin	merge:vermine	English-looking form; vermine is the French word in examples
+épic	drop	English/fragment
+alcalins	merge:alcalin	plural
+apnées	merge:apnée	plural
+beu	drop	fragment, not a word
+bâteaux	merge:bateau	misspelling/plural
+carrouf	drop	brand variant (Carrefour), not a generic use
+chast	merge:chaste	fragment/inflected form of chaste
+concurremment	keep	real -ment adverb
+céram	merge:cérame	fragment of cérame
+dobjet	merge:objet	elided fragment d'objet
+dénichez	merge:dénicher	conjugated form
+effronter	merge:effronté	wrong lemma; lexicalised adjective effronté
+entrainées	merge:entraîner	inflected form, reform spelling
+externalisées	merge:externaliser	inflected participle
+forcèment	merge:forcément	misspelling
+fém	drop	abbreviation
+gravitationnelle	merge:gravitationnel	feminine form
+hypothese	merge:hypothèse	missing accent
+isme	drop	fragment (suffix)
+kinés	merge:kiné	plural of everyday clipping
+lexpression	merge:expression	elided fragment
+lsg	drop	abbreviation
+meze	merge:mezze	foreign variant; no mezze entry confirmed
+multipage	drop	web/technical ad-hoc compound
+orientationplus	merge:orientation	glued token "orientation" + "Plus en détail" link text (call 18); content word is obvious from the example
+penthièvre	pending-names	place name
+pourr	drop	truncated fragment
+quer	drop	fragment
+rigel	pending-names	star name, proper noun
+sedum	keep	common botanical noun for the plant (stonecrop), used in French gardening
+camisard	keep	historical common noun, French history term
+déferlant	merge:déferler	participle form (déferlante is a wave noun, but forms are participle/adjective)
+inverti	keep	lexicalised participle/noun, attested in examples
+sitar	keep	established loan, musical instrument
+coltan	keep	established technical loan, in news
+pipeuse	drop	rare feminine of pipeur, doubtful and slangy
+damasser	merge:damassé	forms are the adjective damassé, not a verb
+gardiste	drop	ad hoc form; example is avant-gardiste fragment
+gustavien	keep	standard style adjective from a royal name
+imprésario	merge:impresario	variant spelling of impresario
+épilé	merge:épiler	non-lexicalised participle
+poquet	keep	agricultural term attested in examples (semis en poquet)
+commmentaire	merge:commentaire	misspelling
+coolitude	keep	neologism established in press usage
+crumpet	drop	English word, foreign
+ducation	merge:éducation	truncated fragment, missing accent
+détablissement	merge:établissement	elided fragment of d'établissement
+entêté	keep	lexicalised participle adjective/noun
+extravertir	merge:extraverti	forms are adjective extraverti, not a verb
+foldingue	keep	established slang word
+gaspi	keep	everyday clipping (gaspillage)
+historiqueplus	drop	web artefact
+interwiki	drop	wiki jargon, specialist
+lanyard	drop	English word, foreign
+légéreté	merge:légèreté	misspelling, wrong accent
+mobicarte	drop	brand name
+multifactorielle	merge:multifactoriel	feminine adjective form
+nonplus	drop	web artefact (non plus glued)
+ontplus	drop	web artefact (ont + Plus en détail)
+passiondre	merge:passionner	broken lemma, form is passionne
+polyligne	keep	standard technical term (geometry/CAD)
+purist	merge:puriste	English-looking form, forms are puristes
+relookez	merge:relooker	conjugated form
+réferencement	merge:référencement	misspelling, wrong accent
+sommative	merge:sommatif	feminine adjective form
+sélectiontout	drop	web artefact (sélection tout glued)
+toé	drop	non-standard slang spelling of toi
+velutina	drop	Latin species name
+zamac	merge:zamak	spelling variant of the alloy name
+anglois	merge:anglais	archaic spelling
+autunois	keep	demonym of Autun (about 13,000 people, small town); see question
+boléros	merge:boléro	plural
+bêbête	merge:bébête	variant spelling
+clicher	keep	real printing verb; clichée is its participle
+contôle	merge:contrôle	misspelling
+dojos	merge:dojo	plural
+désinfecte	merge:désinfecter	conjugated form
+estampé	merge:estamper	non-lexicalised participle
+filigran	merge:filigrane	truncated form
+gazés	merge:gazer	inflected participle
+houblonner	merge:houblonné	forms are the adjective houblonné, not an infinitive
+kiffant	keep	lexicalised adjective
+lomagne	pending-names	place name
+marqueurs	merge:marqueur	plural
+narrive	merge:arriver	elided fragment (n'arrive)
+p'tet	merge:peut-être	colloquial contraction of peut-être
+permetant	merge:permettre	misspelling of permettant
+préfére	merge:préférer	accent error, conjugated form
+rappe	merge:râpe	misspelling of râpe
+rollback	keep	established IT loan
+secour	merge:secours	misspelling
+soissonnais	pending-names	the example shows the region (le Soissonnais); Soissons is too small for its demonym (call 23)
+superposez	merge:superposer	imperative form
+tanpis	merge:tant pis	misspelling
+tisseuse	keep	feminine noun for a person
+tétra	keep	real word (the aquarium fish)
+xxième	drop	non-standard ordinal
+ajourd'hui	merge:aujourd'hui	misspelling
+barbue	keep	noun for the fish (brill)
+bulbeuse	merge:bulbeux	feminine adjective
+chocolatière	keep	feminine noun for a person (also the pot)
+cotoie	merge:côtoyer	missing accent, conjugated form
+dateplus	drop	web artefact
+diférent	merge:différent	misspelling
+ebooker	drop	brand
+ferrique	keep	real chemistry adjective
+ganges	pending-names	small town and river name
+hâchée	merge:hacher	misspelt participle
+internationalist	merge:internationaliste	inflected form (plural internationalistes dominates)
+labouré	merge:labourer	participle; the surname Labouré is a minority
+liposomal	keep	real technical adjective in use
+mandale	keep	real familiar noun ("a slap"), in dictionaries
+moëlleux	merge:moelleux	1990 spelling variant/diaeresis variant of moelleux
+nne	drop	abbreviation (nord-nord-est)
+organi	drop	truncated fragment, no clear target
+plongées	merge:plongée	inflected plural of plongée
+processusplus	merge:processus	glued token: processus + Plus (web artefact)
+pucée	merge:pucer	feminine participle of pucer
+resserver	merge:resservir	wrong infinitive; forms and examples are resservir
+rénos	merge:réno	plural of the everyday Quebec clipping réno (call 5, call 12)
+seysse	pending-names	small town Seysses, place name
+supernovae	merge:supernova	Latin plural of supernova
+territorialisées	merge:territorialiser	inflected participle, non-lexicalised
+télephone	merge:téléphone	missing accent
+vervier	pending-names	Verviers, Belgian city name
+éspere	merge:espérer	misspelt conjugated form
+allobroge	drop	ancient people name / proper noun
+arnacoeur	drop	film title, proper noun
+bizarroïde	keep	real colloquial adjective, standard word
+cach	drop	fragment/name
+cartables	merge:cartable	plural form
+chinensis	drop	Latin species epithet, foreign
+connaitrait	merge:connaître	conjugated form, reform spelling
+dcembre	merge:décembre	elided fragment missing accent
+douée	merge:doué	feminine of the lexicalised adjective doué
+dénigrant	keep	lexicalised participle adjective
+emmenthal	keep	mostly written in lower case, which points to the cheese (call 4); a recognised spelling
+equideow	drop	brand/web artefact
+f	drop	abbreviation
+fortuire	merge:fortuit	wrong lemma, adjective fortuit
+garen	merge:garenne	fragment of garenne
+guili	keep	real word (guili-guili, des guilis), examples show use
+hypra	keep	colloquial intensifier in its own right, not a misspelling of hyper
+jaurais	merge:avoir	elided fragment j'aurais
+kiosquier	keep	real word for newsagent
+livresse	merge:ivresse	elided fragment l'ivresse
+léquilibre	merge:équilibre	elided fragment l'équilibre
+minutier	keep	real noun (notarial register)
+murette	keep	real diminutive noun
+parahydroxybenzoate	drop	specialist chemical name
+petitement	keep	-ment adverb, tag is a lemmatiser issue
+prennant	merge:prendre	non-lexicalised participle form; misspelling of prenant, which belongs under prendre
+qur	drop	fragment (Qur'an/qu'ur), no standalone French word
+ringuette	keep	real word: Quebec sport (ringuette), established regionalism per call 12
+sentimen	merge:sentiment	old spelling (sentimens) of sentiment
+# round 26 (cascade)
+stras	merge:strasbourg	clipping of place name (call 7)
+superposab	merge:superposable	cut-off lemma, forms superposables
+tassé	drop	counts are mostly the surname Tassé; only 6 of 35 are lowercase participle uses
+tenax	drop	plant/brand name
+trainspotting	drop	title of work
+tspt	drop	specialist acronym
+uninstall	drop	English, not established in French
+valacyclovir	drop	specialist drug name, few documents
+vidéo-clip	keep	real hyphenated word
+vixen	drop	English/brand name
+wbt	drop	unknown acronym
+wsws	drop	website/organisation
+zephyrus	drop	low diversity, Latin/brand name
+zo#Mauc	drop	forms "zou", not a learnable lemma
+ï	drop	single letter
+accroche-regard	drop	shop-text compound
+admissibl	merge:admissible	cut-off lemma, forms admissibles
+afje	drop	minor organisation
+aissell	merge:aisselle	cut-off lemma, forms aisselles
+anpaa	drop	minor organisation
+anti-rougeurs	drop	shop-text compound
+aract	drop	specialist agency
+assurance-automobile	drop	hyphenated web compound, low diversity
+atcd	drop	specialist medical abbreviation
+aurea	drop	name/brand
+axo	drop	brand name
+bande-dessiné	merge:bande dessinée	hyphenated variant of release unit (call 21)
+baux-de-provence	pending-names	place name
+bien-entendu	merge:bien entendu	hyphenated variant of multi-word unit
+bipartisan	keep	established loan in political French
+blondine	keep	common word (blonde girl), plural forms show common use
+brew	drop	English, not established
+btm	drop	unknown acronym
+bérurier	drop	fictional character/band name
+candidat-e	merge:candidat	inclusive spelling of candidat
+cardio-fréquencemètre	keep	real hyphenated compound noun
+cerclefinance	drop	website/company name
+chanteloup-les-vig	pending-names	cut-off town name Chanteloup-les-Vignes
+cipc	drop	unknown acronym, low diversity
+colle-sur-loup	pending-names	town in Alpes-Maritimes
+contre-réformes	merge:contre-réforme	plural of a real compound; singular standard spelling
+correctionnell	merge:correctionnel	broken lemma, masculine adjective correctionnel
+coût-bénéfice	keep	standard hyphenated economics term
+cryptocurrency	drop	English, not established in French
+cvv	drop	payment-card jargon acronym
+degrees	drop	English word, not French
+denios	drop	company name
+deviant	drop	English token, minority French reading
+dormeux	merge:dormeur	feminine forms dormeuse; masculine dormeur
+e-detailing	drop	English jargon, two documents
+efz	drop	unknown acronym, few documents
+elantra	drop	car brand model
+eprus	drop	specialist public agency, defunct
+euro-atlantique	keep	standard political adjective
+ex-responsable	keep	standard ex- compound
+fatbike	keep	the example shows established generic use as a common noun for a type of bike
+filles-garçons	drop	ad-hoc hyphen glue of two listed words
+fnlo	drop	minor organisation, one document
+fru	drop	unclear token, names/acronyms
+gbs	drop	brand or technical acronym
+grand-tante	keep	real hyphenated word
+guiche	keep	common noun (guichet-type counter) vs. name; questionable
+hike	drop	English word
+houba	drop	cartoon cry/title, not a common word
+hôtel-club	drop	travel shop text compound
+idia	drop	minor organisation or name
+inject	merge:injecter	conjugated forms of injecter
+ipb	drop	diploma acronym of narrow use
+jsm	drop	unknown acronym
+kap	drop	name, not common word
+kesako	keep	everyday Occitan-origin French expression
+kress	drop	surname
+lav	drop	company/brand name
+libres-penseur	merge:libre-penseur	broken lemma; the standard singular is libre-penseur (plural libres-penseurs)
+livre-cd	drop	shop and publisher compound that only glues livre and CD (call 21)
+lok	drop	name or fragment
+lppr	drop	specialist law acronym
+mahou	drop	brand/name
+marae	keep	Polynesian common noun, in French use
+measure	drop	English word, not established in French
+mexicana	drop	Spanish/brand name, not French
+mignovillard	pending-names	small commune in Jura (postcode 39250)
+mode-in-motion	drop	app/brand name
+multi-agent	keep	standard technical compound (systèmes multi-agents)
+mémorisabl	merge:mémorisable	cut-off lemma; forms are mémorisables
+nez-à-nez	keep	real French hyphenated adverb (nez à nez)
+nozzle	drop	English word, not established
+occe	drop	minor organisation (school cooperative office)
+omeprazole	drop	English spelling of specialist drug name, spammy
+outstanding	drop	English word, examples are an award title
+palmetto	drop	English plant/brand name, not French
+parce-qu'il	merge:parce que	glued web form of parce que + il
+stamps	drop	English word, not established
+stylo-plume	keep	real French hyphenated noun, examples show it
+taher	drop	surname/first name
+tcsl	drop	minor organisation acronym
+thibet	merge:tibet	variant spelling of Tibet, names list decides
+trilport	pending-names	commune in Seine-et-Marne
+twine	drop	English word/brand, not French
+unplu	drop	software brand token
+vava	drop	name/ambiguous junk, no common sense
+vigneux-sur-seine	pending-names	town in Essonne
+vls-ts	drop	technical administrative acronym, specialists only
+weapons	drop	English word, not established
+yay	drop	English interjection, not established
+zerg	drop	game faction name
+zsa	drop	name/company token
+aag	drop	unknown acronym
+additional	drop	English word, not established
+adra	drop	minor organisation or name
+africana	drop	foreign/brand name, not French
+americano	drop	foreign word/brand, not established in French
+antenna	drop	English/Italian word, examples are band names
+anzac	drop	specialist/historical acronym, minor
+aspas	drop	minor organisation or name
+assurance-vieillesse	keep	standard French hyphenated term
+atk	drop	unknown acronym
+auto-portrait	merge:autoportrait	variant spelling of the traditional autoportrait
+babor	drop	brand name
+barri	pending-names	Barcelona district/place name (Barri gòtic)
+beginning	drop	English word, not established in French
+biguine	keep	Caribbean dance/music, common noun
+bipédie	keep	real French word (bipedalism)
+boitsfort	pending-names	Brussels commune Watermael-Boitsfort
+browsing	drop	English, only in Google Safe Browsing
+bugzilla	drop	software/brand name
+c-hr	drop	car model name
+cap-verdien	keep	demonym/adjective for Cape Verde, standard hyphenated spelling
+cba	drop	minor organisation acronym (Barreau/other), specialist
+cfvu	drop	university-internal council acronym, specialists only
+chaser	drop	English word/manga title, not French
+clipsabl	merge:clipsable	adjective filed under cut-off lemma; clipsable is the form
+commençant	keep	lexicalised noun/adjective (beginner), as in examples
+convenience	drop	English, not established in French
+coso	drop	minor acronym, specialist
+cpsc	drop	US agency acronym, specialist
+csio	drop	event name (horse show)
+ddtefp	drop	defunct regional administration acronym, specialists only
+demi-cuillère	keep	standard hyphenated word, common in recipes
+descargar	drop	Spanish word, not French
+dhtml	drop	technical acronym, specialists only
+dual-sim	drop	hyphenated web/shop compound, English
+e-nable	drop	project/brand name
+ege	drop	minor acronym/name, no common sense in examples
+elysee	merge:élysée	unaccented spelling of Élysée
+equipex	drop	specialist research-funding acronym
+ex-dictateur	drop	ad-hoc ex- compound of a listed word (pattern of call 6)
+expert-conseil	keep	standard (Quebec) hyphenated noun
+fert	drop	surname, no common word
+fixture	keep	Quebec real-estate loan in regional use (call 12)
+fondamentalist	merge:fondamentaliste	cut-off lemma, forms are fondamentalistes
+fullerène	keep	real scientific noun
+gesture	drop	English word, not established in French
+gratouil	merge:gratouiller	verb gratouiller filed under cut-off lemma
+gyms	merge:gym	plural of the established clipping gym
+hna	drop	acronym of company/specialist
+hulotte	keep	common noun (tawny owl), examples show the bird
+ibo	drop	boxing federation acronym/ethnonym, minor
+ifb	drop	minor institute acronym (Institut Français de Budapest)
+inquiry	drop	English word not established in French
+ipd	drop	technical/minor acronym
+julievillois	drop	small-town demonym, single document
+kassav	drop	band name
+khal	drop	fictional title (Game of Thrones), not established
+kuka	drop	company brand
+lds	drop	technical acronym
+ligur	merge:ligure	adjective filed under cut-off lemma, forms show ligure
+livre-disque	keep	real hyphenated French compound
+longuenesse	pending-names	small town
+lqayed	pending-names	place name (Ighil Lqayed)
+maison-dieu	pending-names	mostly a place or proper name; the historic common sense is rare
+mash-up	keep	established loan
+medersa	keep	common noun for Islamic school, shown in examples
+meyrargue	pending-names	town Meyrargues, cut-off lemma
+mild	drop	English word, not established
+montrichard	pending-names	town
+musique-radio	drop	web/menu compound
+names	drop	English word
+nif	drop	specialist acronym
+nro	drop	specialist acronym
+odas	drop	minor organisation
+orangis	pending-names	place name (Orangis, Évry-Courcouronnes area)
+overall	drop	English word not established
+papouil	merge:papouille	noun filed under cut-off lemma, forms papouille(s)
+stiff	drop	English word/album title
+subscribe	drop	English UI word
+takchita	keep	common noun for Moroccan dress
+teintur	merge:teinture	noun filed under cut-off lemma
+tokamak	keep	real word for fusion device, used in news
+trivago	drop	brand
+uec	drop	minor acronym
+upjv	drop	university, regional and not nationally famous
+vdlv	drop	brand acronym
+viméo	drop	website/brand
+véficule	merge:véhicule	garbled spelling of véhicule
+wookie	drop	fictional creature/name
+zaful	drop	brand
+zfs	drop	technical acronym
+à-côté	keep	real hyphenated noun (à-côté)
+abilify	drop	brand drug name, specialist
+adept	merge:adepte	French adepte; adept is the minority English
+adri	drop	first name/surname
+aftermarket	drop	English, not established in French
+amphitheatre	merge:amphithéâtre	English/unaccented spelling of amphithéâtre
+anti-fasciste	keep	standard prefixed compound, real political word
+apur	drop	Paris urban planning agency, specialist/regional
+aspergillus	drop	specialist mould genus
+asvp	drop	specialist acronym, mostly shop text
+auban	drop	surname/name
+autobahn	keep	established loan for German motorway
+backside	drop	English, not established
+batibox	drop	brand
+beti	drop	name/ethnic group, rare common sense
+bintje	keep	common potato variety name used as a common noun
+bittorent	drop	misspelt brand/software name
+botton	drop	surname
+brugel	drop	regional regulator, minor body
+built-in	drop	English, shop text
+caarud	drop	specialist acronym
+capex	drop	technical finance jargon
+ccj	drop	unknown acronym
+chaker	drop	surname
+chaud-froid	keep	real culinary term, standard hyphenated spelling
+clu	drop	name/fragment, no clear word
+confettis	merge:confetti	plural of confetti
+copy-top	drop	English hyphenated shop term
+courreau	pending-names	street name (Faubourg du Courreau); the names list decides
+crafting	drop	English gaming term, not established
+cssct	drop	specialist workplace acronym
+deathmatch	drop	English gaming jargon
+demi-masque	keep	real hyphenated compound noun
+detec	drop	brand/acronym
+dmpa	drop	specialist acronym
+duralex	keep	genericised brand used for the ordinary glass tableware
+eafit	drop	foreign university, not famous in French world
+eim	drop	unknown acronym
+ensci	drop	minor school acronym
+esme	drop	first name/minor school
+ex-détenu	keep	real hyphenated word, examples show it
+f-pace	drop	car model name (Jaguar), brand
+feuq	drop	Quebec student federation, minor organisation
+flécaïnide	drop	specialist drug name, few documents
+fqm	drop	unclear acronym, no evidence
+fullstack	drop	English tech jargon used only in specialist job text
+gilac	drop	brand/minor name, single document
+griffonia	drop	plant/supplement name, specialist
+hcfc	drop	technical acronym, specialists only
+home-studio	keep	established loan, real hyphenated compound
+héloise	drop	first name
+iboga	drop	specialist plant name, few documents
+ilga	drop	minor international organisation
+intent	drop	English word not established in French
+isol	drop	brand/name, no common sense
+juri	drop	name or EU committee code, not a common word
+kda	drop	unit symbol (kilodalton), specialist
+knitting	drop	English word not established in French
+l-glutamine	drop	hyphenated supplement term, specialist
+legolas	drop	fictional character
+lipitor	drop	brand drug name
+located	drop	English word, spam text
+loro	drop	brand name (Loro Piana)
+ltte	drop	Sri Lankan militant group, minor organisation
+maladie-maternité	drop	hyphenated administrative glue of two words
+mbo	drop	technical acronym/name, specialists only
+memri	drop	minor organisation
+micro-projet	drop	ad-hoc prefixed compound
+minevik	drop	name, no common sense
+mot-croisé	merge:mots croisés	non-standard hyphenated, singularised spelling of the unit mots croisés (call 21)
+myposeo	drop	brand/website
+natu	drop	name/acronym, no clear common word
+nobis	drop	Latin fragment/name, not a learner word
+nye	drop	name/English token
+ofrou	drop	Swiss federal roads office, specialist agency
+organ	drop	English word, not established in French
+oxide	drop	English or brand token; the one French-looking use is a misspelling of oxyder, a minority
+par-derrière	keep	real hyphenated adverb, in examples
+storia	drop	Italian word/title of work
+suitelire	drop	template text fragment ("suite Lire")
+tascam	drop	brand name
+temis	drop	company/brand name
+tol	drop	name/minor; toles is a different word (tôle) but counts mixed; no clear merge
+trompe-l’oeil	merge:trompe-l'œil	oe/œ and apostrophe variant of the standard word
+ugap	drop	public purchasing agency, specialist; not household name
+upskirt	drop	adult spam jargon, foreign
+verviétois	keep	demonym of Verviers (Belgian city ~55k, but well-known); common demonym
+vitole	drop	cigar-shop jargon from 5 documents; not a word a learner would want
+wabi	drop	foreign term, mostly name/brand; only in wabi-sabi
+wsp	drop	company acronym
+zaghouan	pending-names	Tunisian town/governorate
+zim	drop	brand/name, minor
+éco-responsab	merge:éco-responsable	cut-off lemma of éco-responsables
+acceo	drop	company name
+administrabl	merge:administrable	cut-off lemma
+af-s	drop	camera lens code
+agt	drop	acronym, minor
+ampli-tuner	keep	standard dictionary hi-fi noun
+anti-parasitaire	keep	standard French compound outside shop text
+arabic	drop	English word, not established
+assembvolr	merge:assembler	garbled lemma; form assemblent is assembler
+asx	drop	stock exchange code
+audemer	merge:pont-audemer	only part of the place name Pont-Audemer (call 15)
+auxdite	merge:auxdit	"auxdites" is the feminine plural of the legal contraction "auxdit" (à + ledit), so it belongs under the masculine singular.
+bahamut	drop	fictional figure/game name
+bauche	drop	surname, minor name
+bi-xénon	drop	shop-text compound
+bio-diversité	merge:biodiversité	variant spelling of standard word
+bleu-violet	keep	real hyphenated colour adjective
+branca	drop	surname/brand
+bré	drop	name fragment
+bénédict	drop	first name
+cabs	drop	English word, not established
+caracol	merge:caracoler	examples show verb caracole
+celin	drop	forename Céline, broken lemma
+chamberland	drop	surname (commission name)
+chim	drop	minor name/acronym
+co-contractant	keep	legal term, standard hyphenated noun
+contre-poids	merge:contrepoids	variant spelling of standard word
+cornish	drop	English word, not established
+court-courrier	keep	real hyphenated term (aviation)
+critiquabl	merge:critiquable	adjective stem cut off; forms are critiquables
+cueva	pending-names	Spanish place name (Cueva de los Peces); not a French common word
+defined	drop	English word, not established in French
+demi-teintes	keep	real hyphenated word (demi-teinte), standard spelling
+deux-pièces	keep	real hyphenated noun (apartment type)
+dolo	drop	no clear French word; name or jargon
+dzd	drop	currency code, not a word
+ees	drop	technical acronym (EU entry/exit system), specialist
+eine	drop	German word / Dutch name fragment
+enviabl	merge:enviable	adjective stem cut off; forms are enviables
+esti	drop	Quebec swear/fragment, mixed tokens, no clear learnable word
+ex-partenaire	keep	standard prefixed compound
+fase	drop	acronym/name, not French word
+fieec	drop	minor trade federation acronym
+fndc	drop	minor organisation acronym
+fria	pending-names	town in Guinea
+funcom	drop	company name
+globe-trotteur	keep	real hyphenated word (variant globe-trotter)
+gros-oeuvre	merge:gros-œuvre	ligature variant spelling of the building term
+hellp	drop	specialist medical acronym
+homme-orchestre	keep	real hyphenated noun
+hémato-encéphalique	keep	standard adjective in general science writing (barrière hémato-encéphalique)
+icg	drop	technical acronym
+incoterms	drop	specialist trade term
+intra-européen	keep	standard prefixed adjective
+jcvd	drop	nickname of a person
+kalouga	pending-names	Russian city (Kaluga)
+kembo	drop	name, minority common sense
+koa	drop	software framework name
+laeti	drop	first name nickname
+lemongrass	drop	English word, not established (French: citronnelle)
+livejasmin	drop	adult website brand, spam
+loi-programme	keep	real hyphenated legal noun
+lottery	drop	English word not established in French
+madhya	pending-names	Indian state (Madhya Pradesh) fragment
+manganese	merge:manganèse	accent variant of manganèse
+mdrrrrr	drop	stretched chat interjection
+merk	drop	Dutch word/name, not French
+midgard	drop	mythological place name from fiction
+miou	drop	onomatopoeia/name, not a learnable word
+moto-école	keep	real compound, standard spelling of driving school for motorbikes
+mè	drop	meaningless fragment, no examples
+nbs	drop	unknown acronym or token, no evidence of a word
+non-gage	keep	standard administrative term (certificat de non-gage), non- compound
+obli	drop	fragment or clipping with no clear word, name-like counts
+oibt	drop	specialist acronym
+osp	drop	unknown acronym, no evidence
+pagev	drop	template/spam token, only 2 documents
+parametres	merge:paramètre	accentless spelling of paramètre (plural), examples show the word in caps
+# round 27 (cascade)
+pgs	drop	unclear acronym, specialist/company
+piplette	drop	slang/blog-specific, low diversity
+ppmc	drop	specialist acronym
+prostitute	drop	English word, not established in French
+précomposition	drop	technical, low diversity
+pudc	drop	Togolese programme, minor body
+quasi-identique	drop	ad-hoc prefixed compound
+queries	drop	English word
+rcm	drop	minor radio/company acronym
+reliques	merge:relique	plural filed as lemma; common word relique
+retirement	drop	English word
+roussanne	keep	grape variety/common noun and first name; wine grape is a real common word
+réservist	merge:réserviste	citation: truncated lemma, forms are réservistes
+sanef	drop	motorway company brand
+scenari	merge:scénario	variant plural/spelling of scénario
+semi-épaisse	drop	ad-hoc compound, shop/recipe text
+sider	drop	mostly part of place name Ait Sider, no common sense
+siu	drop	unclear acronym/name
+soft-tampon	drop	shop text, one document
+soyeus	merge:soyeux	feminine plural filed under cut lemma
+super-marché	merge:supermarché	hyphenated variant of standard spelling
+swirl	drop	English word, not established
+taiko	keep	Japanese drum, established loan used in examples
+terre-net	drop	website name
+tnd	drop	currency code/acronym, specialist
+tvm	drop	minor channel/company acronym
+ultra-plat	drop	ad-hoc shop-text compound
+uq	drop	code/fragment
+uz	drop	code/fragment
+vbs	drop	company/brand acronym
+victims	drop	English word, title of work
+wasselon	pending-names	demonym of small town Wasselonne, which is also a town name (call 22)
+xfx	drop	brand
+éco-mobilier	drop	brand/organisation name, ad-hoc compound
+perindopril	drop	specialist drug name (call 17)
+phenomena	drop	English word, title of work
+pkd	drop	unclear acronym/name
+ppo	drop	specialist acronym
+provencale	merge:provençal	feminine/accent-less variant of provençal, demonym of major region
+préma	keep	everyday clipping of prématuré (call 5), examples show the common sense
+puericultur	merge:puériculture	accentless broken lemma of puériculture
+quatre-vingt-dix-huitième	drop	higher compound ordinal
+ramm	drop	unknown acronym/name, low diversity
+reb	drop	name/fragment, no common sense
+renolit	drop	company brand
+rga	drop	specialist acronym
+runway	drop	English word not established in French
+sacher	drop	name/brand (cake name rare as common word)
+saute-mouton	keep	real hyphenated noun (leapfrog)
+seascape	drop	English word, low diversity
+sge	drop	technical acronym
+simplicity	drop	English word/brand
+skirt	drop	English word
+soignant-soigné	drop	ad-hoc hyphenated compound of two listed words
+statistic	drop	English word
+surgeon	drop	English word
+synergiste	drop	specialist term, concentrated in 3 documents
+tartas	pending-names	small town and surname (call 22)
+thaon	pending-names	small town (Thaon-les-Vosges) and surname (call 22)
+tpa	drop	specialist acronym
+ugta	drop	Algerian union acronym, minor/foreign body
+ume	drop	typo for une, name token
+uqat	drop	abbreviation of a regional Université du Québec branch; the full name is not a release unit (call 9), and regional branches drop (call 2)
+valaisann	merge:valaisan	broken lemma, adjective valaisan (Valais demonym, canton)
+vento	drop	brand/place-name fragment, foreign word
+vimple	drop	brand/name
+wildcard	drop	English technical term not established in French
+xwb	drop	code/acronym
+école-collège	drop	glues two listed words
+peu-être	merge:peut-être	typo missing t of peut-être
+phpboost	drop	software brand
+poel	drop	surname (Poel/Poels, e.g. van der Poel); no common sense and no evidence of a place
+practical	drop	English word
+pré-découpé	drop	shop-text compound
+psycho-émotionnel	drop	ad-hoc compound
+pévèle	pending-names	region name
+quatrésien	drop	small-town demonym from a single document (call 14)
+rapa	pending-names	place name (Rapa Nui), no common word shown
+redirect	drop	English technical term
+reptincel	drop	unclear fragment, brand/ad text, low diversity
+rhea	drop	name/company (recruitment agency), not common word
+ré-enchanter	merge:réenchanter	traditional spelling without hyphen
+sah	drop	acronym/name, no common word
+scat	drop	jargon/adult term, no examples
+semen	drop	Latin/English word not established in French (sperme)
+shale	drop	English word, not established in French
+singing	drop	English word, not established
+slurp	drop	English/brand token
+sona	drop	name/brand
+stilton	keep	cheese named after place, used as common noun for the product
+suspectr	merge:suspecter	conjugated forms of suspecter; the example is actually adjective suspect, but the forms are 'suspecte'
+synéphrine	drop	specialist supplement term, low diversity
+tartufe	keep	common noun (hypocrite) shown in examples
+throttle	drop	English word not established
+transworld	drop	company name
+uha	drop	minor organisation (university acronym), not famous
+uncam	drop	specialist health-insurance body known mainly to insiders, not a household-name institution (call 2)
+ursus	drop	name/brand, common sense rare
+vaping	drop	English word not established (vapotage)
+veo	drop	brand/name token
+visor	drop	English/brand token
+wot	drop	web service name (Web of Trust)
+yume	drop	Japanese word/name, brand in examples
+édict	merge:édicter	forms 'édicte' belong to verb édicter
+peut-tre	merge:peut-être	garbled, accent lost
+pinup	keep	established loan (pin-up), plural pinups in forms
+pop-into	drop	garbled English web fragment
+problems	drop	English word not established
+pré-saint-gervais	pending-names	place name (commune)
+puama	drop	only in muira puama, specialist herb name
+qsl	drop	specialist ham radio acronym
+queen-size	drop	English, shop text
+rcb	drop	brand acronym
+redmine	drop	software product name
+restaurant-bar	drop	hyphenated web compound of two listed words
+riffx	drop	brand, low diversity
+ré-écouter	merge:réécouter	traditional spelling without hyphen
+sahélo-saharien	keep	real hyphenated adjective, feminine forms dominate; masculine is the standard lemma
+scee	drop	Canadian savings program acronym, minor
+semi-public	drop	ad-hoc hyphenated compound, not standard French
+shank	drop	English word, not established in French
+sister-ship	drop	English hyphenated loan, nautical jargon
+smcc	drop	technical acronym, specialists only
+sophistiquée	merge:sophistiqué	feminine adjective filed under feminine form
+summertime	drop	English word/title of work
+sva	drop	minor organisation acronym
+tabeks	drop	junk token, spam-like low diversity
+tauzin	drop	surname
+ti-nspire	drop	brand/product name
+turbos	merge:turbo	plural of the common noun turbo; the capitals look like shop/heading text, with no sign of a brand
+ultimo	drop	brand/product name (mobile plan)
+upfront	drop	English word not established in French
+usn	drop	acronym, minor organisation
+various	drop	English word, not French
+viaur	pending-names	river name
+visualization	drop	English word, not French
+wrapping	drop	English word, not established in French
+zb	drop	two-letter code, no real word
+# round 28 (cascade)
+acbb	drop	minor organisation/club acronym
+adénosin	merge:adénosine	citation, noun adénosine cut off
+agro-environnementale	merge:agro-environnemental	feminine plural of a standard adjective (mesures agro-environnementales); file under the masculine singular
+althéa	drop	first name, common sense (althéa/guimauve) rare
+anel	drop	person name
+anti-cholestérol	drop	ad-hoc/shop-type anti- compound
+appaloosa	keep	horse breed, common noun
+armees	merge:armée	unaccented spelling of armée
+au-moin	merge:au moins	broken lemma of au-moins; au moins is a spelled unit
+australis	drop	Latin species/brand name
+bail-in	keep	established financial loan term in French news
+bgr	drop	unclear acronym
+bigorneal	merge:bigorneau	citation, plural bigorneaux
+bombasx	merge:bombasse	garbled lemma of bombasses (slang noun)
+bridgeport	pending-names	US city
+épinay	pending-names	small town/surname (call 22)
+accourur	merge:accourir	conjugated forms of accourir
+afic	drop	minor organisation
+ahava	drop	brand
+ameur	drop	person name
+anonymou	drop	cut-off English token "anonymous" (the Anonymous group or English text); not French, and it is a different token from anonyme
+anti-régime	drop	ad-hoc anti- compound
+appearance	drop	English word not established in French
+arto	drop	person name
+au-traver	merge:au travers	broken lemma of au-travers; unit
+authentication	drop	English
+bandes-son	merge:bande-son	plural of hyphenated noun bande-son
+bhd	drop	unclear acronym
+biss	drop	technical acronym
+bouffier	drop	surname
+brindacier	drop	fictional character name (Fifi Brindacier)
+étudiant-entrepreneur	keep	standard official status term, hyphen standard
+actor	drop	English
+agefice	drop	minor organisation
+alicebox	drop	brand
+amistad	drop	name/title, not French
+ansp	drop	minor organisation
+anti-sioniste	keep	standard French political adjective
+arcan	merge:arcane	majority forms arcane(s) are the common word in forms (26 vs 18 name) — actually name majority; see question
+aspc	drop	minor association acronym
+aul	drop	name/acronym; aulne is a different word, counts mostly AUL
+auto-complétion	keep	standard tech noun, real hyphenated word
+bate	drop	name/acronym, no common sense in use
+bi-ton	drop	ad-hoc bi- compound, shop text
+bna	drop	bank/company acronym
+boureau	drop	surname; bourreau misspelling rare
+a-line	drop	English fashion shop term
+adhere	drop	English verb, not French
+aggressive	merge:agressif	feminine of agressif, spelt with English double g
+allergan	drop	company brand
+ammo	drop	English word/name, not established
+anti-char	keep	standard French military compound (anti-char)
+aod	drop	technical acronym, specialists only
+argane	keep	call 8: the common word (huile d'argane, at the hammam) shows in the examples alongside the place name Ath Argane
+atem	drop	name/acronym
+auriga	drop	name/company, Latin constellation rare
+avit	drop	surname
+beo	drop	technical acronym, specialists only
+bibl	drop	abbreviation with no obvious full word
+boing	drop	TV channel name/interjection, not a learner word
+breuillet	pending-names	small town and surname (call 22)
+# round 29 (cascade)
+caleta	pending-names	place name (Caleta Buena, Sa Caleta)
+charcoal	drop	English colour word, not established in French
+christiana	drop	first name / person name
+cimr	drop	minor pension fund acronym
+bspp	keep	Brigade de sapeurs-pompiers de Paris, famous national-level body (Paris firefighters)
+cayeux-sur-mer	pending-names	town name
+chauffe-main	keep	real hyphenated compound (poches chauffe-mains)
+cigref	drop	specialist IT association
+cleanup	drop	English word not established in French
+buon	drop	Italian word, examples are Italian
+challah	keep	established loan for the Jewish bread, examples show the bread
+choker	keep	established loan for the necklace, used in French fashion text
+ciirpo	drop	minor agricultural body
+cadène	drop	mostly the surname Cadène (77% capitalised); the common sense "convicts' chain" is archaic and rare, so the counts are a name
+champion's	drop	brand name
+chow-chow	keep	dog breed, standard hyphenated noun
+cimi	drop	minor acronym, no examples
+# round 30 (cascade)
+clusif	drop	minor association (Club de la sécurité de l'information français), specialist body
+closure	drop	English word not established in French
+co-édition	keep	real French word, standard hyphenated spelling
+clothe	drop	English "clothes" in English text, not French
+comercial	merge:commercial	misspelt (Spanish/Portuguese-style) form of commercial; example is French with a typo
+clothes	drop	English word not established in French
+# triage 4 (unflagged keeps past 38.5k)
+panarabe	keep	standard political adjective, plural forms are same lemma
+scouter	keep	real verb (to scout/ scouter = look at, Quebec/French slang); forms fit
+incurvé	keep	lexicalised participle adjective
+resplendissante	merge:resplendissant	feminine adjective form filed as lemma
+alphabétiser	keep	real verb, infinitive attested
+dérivatif	keep	real noun/adj, feminine form minor variant
+enivré	merge:enivrer	participle form, not lexicalised as lemma
+placébo	merge:placebo	accented spelling variant
+tonaliter	merge:tonalité	garbled lemma from tonalités
+verture	merge:ouverture	truncated fragment of ouverture
+étudiandre	merge:étudiante	broken lemma; every form is étudiante, a feminine person noun that is its own lemma
+aggravanter	merge:aggravant	invented lemma from feminine aggravante
+apparié	keep	lexicalised participle adjective
+autreplus	drop	web artefact (autre + "Plus" button)
+béniter	merge:bénit	broken lemma from bénite (eau bénite), the lexicalised adjective bénit
+celiane	drop	brand/name
+chroniquement	keep	real -ment adverb, only POS tag wrong
+colecovision	drop	brand name
+courroir	merge:courroie	garbled lemma from courroies
+diarie	drop	English plural from a series title
+détartrir	merge:détartrant	invented verb from détartrant, a real noun/adjective
+evacuer	merge:évacuer	missing accent
+fonctionel	merge:fonctionnel	misspelling
+gener	merge:gêner	missing accent
+gémissent	merge:gémir	conjugated form
+icitte	keep	Quebec regionalism, established in one French-speaking country
+intercontemporain	drop	ensemble name, not a common word
+jesuischarlie	drop	hashtag
+lentrée	merge:entrée	elided fragment of l'entrée
+lucque	pending-names	place name Lucques
+maternit	merge:maternité	truncated fragment
+moité	merge:moitié	misspelling
+nailart	keep	established loan, nail art
+orléaniste	keep	real political term, adjective/noun
+pedestre	merge:pédestre	missing accent
+planing	drop	English word, not an established French loan
+precedente	merge:précédent	missing accent, feminine form
+présenterplus	merge:présenter	glued web artefact, content word présenter
+quavec	merge:avec	glued elided fragment qu'avec, content word avec
+raudière	pending-names	surname/place name La Raudière
+rhéto	keep	everyday clipping (rhétorique), call 5
+sadresse	merge:adresser	elided fragment s'adresse; pronominal filed under plain infinitive
+smen	keep	established North African food term used in French cooking
+sylphe	keep	real literary word, plural forms lemmatised to singular
+tetri	drop	brand/game name Tetris, other name
+vaporeuse	merge:vaporeux	feminine adjective
+wallah	keep	established colloquial interjection in French usage
+électriqueplus	drop	web artefact, glued token; no obvious content word beyond site label
+éto	drop	not a word
+actuateur	keep	real technical French word (actuator sense), standard in engineering
+antivax	keep	everyday clipping/prefixed compound, standard in current French
+assourdissante	merge:assourdissant	feminine adjective form
+avisavant	merge:avis	glued token (call 18); avis is the one content word, avant is a function word
+caractèristique	merge:caractéristique	wrong accent
+chemtrails	drop	English term, not established loan
+clareté	merge:clarté	misspelling
+concernantplus	merge:concernant	glued web artefact, content word concernant
+phalangiste	keep	common noun for member of the Phalange, plural forms normalised
+seldjoukide	keep	historical ethnonym/adjective, common word in French history
+inforoute	keep	established Quebec word, call 12
+scoreur	keep	real French word (sport/gaming scorer), plural merged
+bigote	merge:bigot	feminine form
+désirabilité	keep	real abstract noun (psychology, social désirabilité)
+macronisme	keep	common noun derived from a name, widely used in French news
+pèter	merge:péter	wrong accent
+tond	merge:tondre	conjugated form
+vicelarde	merge:vicelard	feminine form
+accelerer	merge:accélérer	missing accent
+albopictus	drop	Latin species epithet, not a word
+apris	merge:appris	missing accent
+avoirplus	merge:avoir	glued token, content word avoir
+bépo	drop	keyboard layout name, other name
+celon	merge:selon	misspelling
+cifique	merge:spécifique	fragment of spécifique
+complte	merge:complet	fragment of complète, missing letters; base adjective complet
+cymbal	merge:cymbale	forms are cymbale; bad lemma
+dinteret	merge:intérêt	elided fragment d'intérêt
+dévissage	keep	real noun, standard
+evangelique	merge:évangélique	missing accent
+fontion	merge:fonction	misspelling
+getsmill	drop	not a word; product/garbled text
+gére	merge:gérer	missing accent, conjugated form of gérer
+iie	drop	code/abbreviation
+interpelée	merge:interpeller	misspelling of interpellée, participle form
+jip	drop	name/not a French word
+lettrer	merge:lettré	participle lemma wrongly an infinitive; lexicalised adjective lettré
+lutteuse	keep	feminine noun for people
+mdecin	merge:médecin	missing accent/truncated
+mondeplus	drop	web artefact
+naisseur	keep	real livestock term (naisseur-engraisseur), standard French in farming
+ouïghoure	merge:ouïghour	feminine adjective form
+pelleter	keep	real verb, Quebec usage shown in examples
+plip	drop	car-ad shop jargon from a brand name; not the ordinary French word for a key fob
+prefère	merge:préférer	missing accent, conjugated form
+ptete	merge:peut-être	SMS contraction of a release unit
+quinquas	keep	everyday clipping (quinquagénaire), established word
+rcx	drop	code/model name
+ribière	drop	surname; no evidence of a place
+salari	merge:salarié	truncated form of salarié
+sociofinancement	keep	established Quebec word for crowdfunding
+syncro	merge:synchro	misspelling of synchro
+thouarsais	drop	demonym of Thouars, a small town well under 100,000 people (calls 14, 23)
+vardenafil	drop	specialist drug name
+winglet	keep	established aeronautics loan
+épeller	keep	real verb
+étourdissanter	merge:étourdissant	garbled lemma, lexicalised participle étourdissant
+additionnent	merge:additionner	conjugated form
+apareil	merge:appareil	misspelling
+assouvie	merge:assouvir	feminine participle, not lexicalised
+aïl	merge:ail	wrong accent misspelling
+celèbre	merge:célèbre	wrong accent misspelling
+chiffonnette	keep	common noun for a cleaning cloth (Quebec/French)
+closeup	drop	English word/brand, foreign
+concélébrer	keep	real liturgical verb
+plombé	keep	lexicalised participle adjective
+badgeuse	keep	established word for badge reader
+infotourisme	drop	site/brand name
+suractivité	keep	standard prefixed compound
+binoclard	keep	established slang word
+monocomposant	keep	standard technical adjective
+transcanadien	keep	demonym-like adjective for country-wide Transcanadienne; standard word
+ratelier	merge:râtelier	missing circumflex; râtelier presumably on list
+toulousainer	merge:toulousain	bad verb lemma from toulousaine; Toulouse demonym (call 14)
+vineuse	merge:vineux	feminine adjective
+acceuilli	merge:accueillir	misspelling of participle; target the infinitive lemma
+alsacienner	merge:alsacien	bad verb lemma from alsacienne; region demonym
+arive	merge:arriver	misspelling of conjugated form
+avou	drop	garbled token with no obvious target (avous may be à vous)
+cacas	merge:caca	plural
+chaprais	pending-names	Besançon neighbourhood/place name
+cise	drop	fragment, no clear word
+condoleance	merge:condoléance	missing accent
+célèbe	merge:célèbes	fragment of place name Célèbes (call 15)
+discretement	merge:discrètement	missing accent
+dôté	merge:doté	misspelling
+exiguës	merge:exigu	feminine plural adjective
+freebie	drop	English, not established in French
+girlz	drop	English slang
+harmonise	merge:harmoniser	conjugated form
+incha'allah	keep	established interjection in French use; variant spellings only
+interprête	merge:interprète	misspelling
+jtrouve	merge:trouver	elided fragment (je trouve)
+lhumanité	merge:humanité	elided fragment (l'humanité); examples show common noun
+maffieux	merge:mafieux	misspelling
+mixette	keep	Quebec word for hand mixer, generic use in example (call 12)
+moocs	drop	abbreviation/acronym
+nase	keep	French slang adjective (nase, hors service); established word
+pager	drop	English computing term (Unix pager), not established in French
+peyrepertuse	pending-names	place name (Cathar castle)
+poete	merge:poète	missing accent
+printf	drop	code token
+pyjashort	drop	shop-text compound/brand
+rackable	drop	ad-hoc English-derived technical term
+rediff	keep	everyday clipping of rediffusion (call 5)
+ristretto	keep	established Italian loan for coffee
+saquer	keep	real slang verb (ne pas pouvoir saquer)
+souventplus	drop	web artefact; two glued words, no obvious content word (call 18)
+sérigraphiées	merge:sérigraphier	inflected participle
+toril	keep	French dictionary word for the bull pen in bullfighting; the lowercase forms show the common noun
+va’a	keep	Polynesian outrigger canoe, established in French Polynesia (call 12)
+zom	drop	not a word; slang/garbled token
+épie	merge:épier	conjugated form of épier
+évèque	merge:évêque	wrong accent
+addons	drop	English word, plural; shop/software text, not established French
+appercevoir	merge:apercevoir	misspelling
+attelé	keep	lexicalised participle (à l'attelé, chevaux attelés)
+bamboula	keep	established French slang noun (faire la bamboula)
+centr	drop	truncated fragment
+cholédoque	keep	anatomical term but standard French dictionary word (canal cholédoque)
+cobot	keep	real French technical noun (collaborative robot), used in French press
+plâtré	keep	lexicalised participle adjective
+computationnel	keep	real French adjective (linguistique computationnelle)
+multisensoriel	keep	standard prefixed adjective outside shop text (call 6)
+surbooking	keep	established loan in French usage
+biométhanisation	keep	real standard word, transparent technical noun in use in French/Belgian news
+serif	keep	established typographic term, used in French texts
+darknet	keep	established loan
+redimensionné	merge:redimensionner	non-lexicalised participle
+tournaisien	keep	demonym of Tournai (~70k people, but Belgian well-known city, per call 14)
+webtoon	keep	loan in current French use alongside BD and manga
+accourut	merge:accourir	conjugated form
+amadeu	drop	name
+arrivante	keep	feminine noun for people, lemmatiser convention
+barraque	merge:baraque	misspelling
+cakephp	drop	software brand name
+charnir	merge:charnu	bad lemma from charnue/charnus
+citronelle	merge:citronnelle	misspelling
+connote	merge:connoter	conjugated form
+dand	drop	not a word; misspelling of dans
+donon	pending-names	place name (mountain in Vosges)
+ecclésiale	merge:ecclésial	feminine form
+fde	drop	abbreviation
+frêre	merge:frère	misspelling
+globetrotter	keep	established loan
+hippy	merge:hippie	spelling variant
+incitative	merge:incitatif	feminine form
+intras	drop	unclear fragment
+jungles	merge:jungle	plural
+lign	drop	truncated fragment
+malamute	keep	dog breed common noun
+mmofps	drop	abbreviation
+mouline	pending-names	surname Mouline and town Moulines (call 22)
+nasopharynx	keep	standard French anatomical term
+pasino	drop	brand name
+phonie	keep	real word (radio voice transmission), tag is wrong
+portemanteau	merge:porte-manteau	reform spelling variant
+progamme	merge:programme	misspelling
+pâlisser	merge:pâlir	broken lemma, conjugated forms of pâlir
+ramollisseir	merge:ramollir	garbled lemma, form is subjunctive of ramollir
+redige	merge:rédiger	missing accent
+rituximab	drop	specialist drug name
+schizo	keep	everyday clipping
+sovietique	merge:soviétique	missing accent
+tabl	drop	truncated fragment
+tousanticovid	drop	app name
+venis	merge:venise	forms are Venise, place name decided by names list
+zot	drop	Creole pronoun, not French
+épinéphrine	keep	real medical word (Canadian French for adrenaline)
+accomode	merge:accommoder	misspelling, conjugated form
+agrigente	pending-names	place name
+arborio	pending-names	rice named after a place, no examples showing the product
+attrocement	merge:atrocement	misspelling
+bancher	keep	real technical verb (construction)
+cerné	keep	lexicalised adjective (yeux cernés)
+chélateur	keep	real technical noun
+coffeeshop	keep	established loan for Dutch cannabis cafés
+présélectionné	merge:présélectionner	non-lexicalised participle
+défragmenteur	keep	real derived computing noun
+pouillot	keep	bird, common noun
+tournoyant	keep	lexicalised participial adjective
+cambré	keep	lexicalised adjective
+éparse	merge:épars	feminine adjective as lemma
+débugger	keep	established computing loan verb, not a misspelling of déboguer
+staking	drop	English crypto jargon, not established
+transgressive	merge:transgressif	feminine adjective
+zozio	drop	Creole slang, no evidence of established generic use
+adoore	merge:adorer	elongated misspelling
+amalgamé	merge:amalgamer	non-lexicalised participle
+asséchant	keep	lexicalised participial adjective
+benzyle	keep	standard chemistry term
+canter	drop	English/Spanish forms (canta, cante, cantera), not a French word
+chevalement	keep	real noun (mine headframe), tagged ADV wrongly; example shows the noun
+claration	merge:déclaration	truncated fragment of déclaration
+contruire	merge:construire	misspelling of construire
+delivre	merge:délivrer	missing accent, conjugated form of délivrer
+downsizing	drop	English business term, not an established loan
+eclairé	merge:éclairer	missing accent, participle form
+fesais	merge:faire	misspelling of faisais, inflected form of faire
+féminisé	keep	lexicalised participle/adjective
+globish	keep	established French word for global English
+hissez	merge:hisser	conjugated form of hisser
+indifférencier	merge:indifférencié	broken lemma, forms are participle adjective indifférencié
+intrt	merge:intérêt	truncated fragment of intérêt
+lanciers	merge:lancier	plural form
+limette	keep	real word (lime fruit), example shows the fruit
+mappe	drop	English-like/dubious, no French use evidenced
+mmoire	merge:mémoire	truncated, missing accent
+moulurer	merge:mouluré	forms are mostly the adjective mouluré
+nationnal	merge:national	misspelling of national
+passionée	merge:passionné	misspelling, missing n
+phénobarbital	drop	specialist drug name
+portemonnaie	merge:porte-monnaie	variant spelling, missing hyphen
+proprit	merge:propriété	truncated fragment of propriété
+péda	drop	mixed fragment/clipping, forms mostly pédales; not a standalone word
+rampre	merge:ramper	garbled lemma, forms are rampant
+refermerer	merge:refermer	garbled lemma, forms of refermer
+rosbeef	merge:rosbif	variant spelling
+selonplus	drop	glued web artefact of two function words, no content word (call 18)
+strech	merge:stretch	English misspelling of stretch; stretch is kept as established loan
+taggé	merge:tagger	participle of tagger
+trange	merge:étrange	truncated fragment of étrange
+verisure	drop	brand name
+zouzous	keep	established colloquial word (children), example shows generic use
+éprettre	merge:épris	garbled lemma, forms are éprise
+accouraître	merge:accourir	garbled lemma, forms of accourir
+alisation	drop	fragment with no obvious single target
+articulatier	merge:articulation	garbled lemma, forms are articulations
+autocopiant	keep	standard technical adjective (autocopying paper)
+bretel	merge:bretelle	truncated form of bretelle
+cettte	merge:ce	typo of cette, which is filed under the determiner lemma ce
+cien	drop	suffix fragment of -cien/-cienne, not a word
+colerette	merge:collerette	misspelling
+ramifié	keep	lexicalised adjective (ramifié, branched)
+exerciseur	drop	ad-hoc anglicism-derived neologism, shop text
+poujadiste	keep	standard French political term with dictionary entry
+translationnel	keep	established scientific adjective (recherche translationnelle)
+chartiste	keep	common word (École des chartes archivist; Chartism)
+coaxiale	merge:coaxial	feminine adjective form
+gamut	keep	established colour-science term in French (Gamut in examples)
+sudokus	merge:sudoku	plural form
+ugs	drop	abbreviation (unité de gestion de stock)
+épate	keep	noun in faire de l'épate, lexicalised; example is odd verb form but word is real
+affermi	merge:affermir	participle that is not lexicalised
+amphibir	merge:amphibie	bad lemma from amphibies
+athen	drop	English exonym Athens (call 7)
+bouffire	merge:bouffi	bad lemma from bouffi, lexicalised adjective
+capitalplus	drop	web artefact
+chianter	merge:chiant	bad lemma from chiante
+clignos	keep	everyday clipping of clignotants
+copal	keep	real common noun (resin)
+demonte	merge:démonter	missing accent, conjugated form
+décarbonisation	merge:décarbonation	variant spelling
+emblême	merge:emblème	misspelling
+finobuzz	drop	brand name
+férie	merge:férié	feminine/plural form of férié (misspelt féries)
+gral	drop	fragment/abbreviation
+histoir	merge:histoire	truncated fragment
+inlibroveritas	drop	brand name
+intuitu	drop	Latin fragment of intuitu personae, not a word alone
+laqu	merge:laqué	truncated fragment
+longueau	pending-names	place name (small town, also surname)
+marchéplus	drop	web artefact
+modalitésplus	drop	web artefact
+mycénien	keep	proper adjective for a major ancient civilisation, lexicalised
+niveauplus	drop	web artefact
+pasteure	keep	feminine noun for people, kept by convention
+pifomètre	keep	established colloquial word (au pifomètre)
+pouaait	drop	not a word
+propriétéplus	drop	web artefact
+pêle	drop	fragment of pêle-mêle; the other use is slang pêler, not merging
+randonne	merge:randonnée	missing accent (randonnée); noun spelling
+requi	merge:requis	cut-off form of requis, a lexicalised adjective (documents requis)
+réplicateur	keep	real word (fiction term, but a genuine noun)
+simflouz	drop	not a word
+stupas	merge:stupa	plural
+telement	merge:tellement	misspelling
+tremblante	merge:tremblant	feminine adjective form
+vestas	drop	company name
+échelondre	merge:échelonner	garbled lemma
+épépinez	merge:épépiner	conjugated form
+accèpte	merge:accepter	misspelling of conjugated form
+allotissement	keep	real technical term
+aspartam	merge:aspartame	missing e
+autoréglementation	keep	real word, distinct from autorégulation
+bso	drop	abbreviation
+charbonner	keep	real verb (charbonner); forms fit
+ciselée	merge:ciselé	feminine form
+collectrice	keep	feminine noun for people, a lemmatiser convention
+reminéralisation	keep	real word
+fatigabilité	keep	real word
+reconstructive	merge:reconstructif	feminine adjective
+vectorisé	merge:vectoriser	non-lexicalised participle
+coleslaw	keep	established loan in French menus
+communicationnelle	merge:communicationnel	feminine adjective
+narré	merge:narrer	non-lexicalised participle
+sukuk	keep	established financial term in French news
+utiliss	merge:utiliser	truncated fragment
+éprise	merge:épris	feminine adjective
+agencé	merge:agencer	non-lexicalised participle
+ansje	merge:an	glued "ans"+"Je"; content word is an
+atten	drop	line-break fragment (atten-) that could be attendre, attention or attentif
+buttermilk	drop	English word, not established in French
+cappucino	merge:cappuccino	misspelling
+chorégraphir	merge:chorégraphie	bad lemma from chorégraphies
+codeplus	merge:code	glued token; content word is code
+copropriéter	merge:copropriété	bad lemma from copropriétés
+dernièresplus	merge:dernier	glued menu token (call 18); dernier is the content word
+démonte	merge:démonter	conjugated form
+empoche	merge:empocher	conjugated form
+fiscalisé	merge:fiscaliser	non-lexicalised participle
+gation	drop	fragment of a longer word (e.g. -gation), not a word
+guinguett	merge:guinguette	truncated form of guinguette
+hitchcockien	keep	adjective in common use in French film writing; see question
+insaisissables	merge:insaisissable	plural adjective form
+jacente	drop	Latin-derived fragment (jacent/adjacent), not a standalone French word here
+lastname	drop	code variable name
+lorgue	pending-names	small town Lorgues, place name
+margoulin	keep	real informal word
+modélisant	merge:modéliser	non-lexicalised present participle
+mâtiné	keep	lexicalised participle/adjective (mâtiné de); mâtinée also a noun (morning)
+nourissant	merge:nourrissant	misspelling
+patisseries	merge:pâtisserie	missing accent and plural
+più	drop	Italian word, not an established loan
+poéme	merge:poème	misspelling
+prosternent	merge:prosterner	conjugated verb form
+pête	drop	not a word, no clear target
+rappellant	merge:rappeler	misspelled participle of rappeler
+reussie	merge:réussir	missing accent, participle form
+résultatsplus	merge:résultat	glued web artefact, content word résultats
+sino	drop	prefix fragment (sino-)
+succursales	merge:succursale	plural
+tenacité	merge:ténacité	missing accent
+télecharger	merge:télécharger	missing accent
+vélostation	drop	brand/service name, no generic use shown
+économieplus	merge:économie	glued web artefact, content word économie
+équiner	merge:équin	garbled lemma; forms are équine, feminine of équin
+acfc	drop	abbreviation
+amnagement	merge:aménagement	missing accent (lost character)
+assitante	merge:assistante	misspelling
+autostart	drop	English/brand term, not an established loan
+bufflon	merge:buffle	forms are bufflonne, female buffalo; not a separate lemma
+chateaurenard	merge:châteaurenard	missing accents, place name
+citrulline	drop	specialist biochemical or supplement term, not an everyday medicine (call 17)
+communautée	merge:communauté	misspelling
+résolveur	keep	real word, used in DNS and maths
+hydrofugation	keep	real technical noun
+renaturation	keep	real word
+agnelle	keep	real word, female lamb
+cordonnet	keep	real word, hyphen variant is an artefact
+démocratisé	merge:démocratiser	non-lexicalised participle
+paillarde	merge:paillard	feminine adjective form
+théatral	merge:théâtral	missing accent
+vermifugé	merge:vermifuger	participle of vermifuger, non-lexicalised
+équ	drop	fragment
+aggrandir	merge:agrandir	misspelling
+apli	drop	brand/misspelling of appli, not a word
+auprèsplus	drop	web artefact
+bâtarde	merge:bâtard	feminine form
+cazier	pending-names	surname/place (Bois du Cazier); examples show place name, not casier
+choy	drop	fragment of the multi-word loan pak choy or bok choy, which is not a release unit
+codifié	merge:codifier	participle with no separate dictionary meaning
+coté	keep	lexicalised participle (coté), count inflated by artefacts
+deutsches	drop	German word
+désappointement	keep	real noun, POS tag wrong only
+estun	drop	glued web artefact
+fluviale	merge:fluvial	feminine adjective form
+gazoil	merge:gazole	misspelling
+gustativer	merge:gustatif	bad lemma from gustative
+hks	drop	abbreviation
+instrumentalisés	merge:instrumentaliser	inflected participle
+jaillirent	merge:jaillir	conjugated form
+latelier	merge:atelier	elided fragment l'atelier
+losque	merge:lorsque	misspelling
+masamune	drop	name
+moindrement	keep	real adverb (le moindrement), POS tag wrong
+méthodo	keep	everyday clipping (call 5)
+occurence	merge:occurrence	misspelling
+paumés	merge:paumé	plural of paumé, a lexicalised informal adjective and noun
+plandre	merge:plant	garbled lemma, forms are plants
+praille	pending-names	place name (La Praille, Geneva)
+prémonté	drop	shop-text participle compound (call 6)
+q'une	merge:une	elided misspelling of qu'une
+rastaquouère	keep	real, if rare, French word
+rhodésie	pending-names	place name
+s'amouracher	merge:amouracher	pronominal verb filed under plain infinitive
+siteduskate	drop	web artefact
+surdouée	keep	feminine noun for people (convention)
+tendancieuse	merge:tendancieux	feminine adjective form
+téléphoniquement	keep	-ment adverb, POS tag wrong
+vétement	merge:vêtement	missing accent
+économiquesplus	merge:économique	glued token "économiques"+"Plus"; content word économique is obvious (call 18)
+érasme	drop	person name (the humanist); not a place, so not pending-names; programme is usually written Erasmus
+acord	merge:accord	misspelling of accord
+anderlechtois	keep	demonym of Anderlecht, Brussels municipality over 100,000 (call 14, 23)
+assoce	keep	everyday clipping of association (call 5)
+aveuglante	merge:aveuglant	feminine adjective form
+burgonde	keep	common historical ethnonym, ordinary word like "wisigoth"
+chaviste	keep	established political adjective/noun in French news
+citytrip	keep	loan established in Belgian French (call 12)
+conaissance	merge:connaissance	misspelling

@@ -101,3 +101,11 @@ written for *pedal* (a frequer bug: accent merges should follow review merges' t
   lemmas plus 4,729 lemmas a places screen picked from the drops as `list:` rows (a famous place the propn rule
   dropped, such as *Alsace* or *Picardie*, is otherwise not on the gazetteer). 1,245 learnable names, 1,058 of
   them places. `names_final` and `append_learnable_names` are on.
+
+## The 40k cut and the last triage (2026-12-05)
+
+The developer cut French at 40k, as every language ("40k for all languages"). A first build showed unscreened
+junk at the very bottom (*vaiselle*, *valeure*, *univer*): unflagged keeps that entered the window after the second
+triage. Two targeted screens of the bottom of the list (past 36k: 3,115 screened, 1,004 reviewed; past 38.5k:
+1,339 screened, 450 reviewed) and cascade rounds 19-31 followed. Two loader skips were fixed by hand:
+*pinata* keeps its untilded spelling (ñ is outside the fr lemma pattern), and Göteborg is ignored on the names list.
