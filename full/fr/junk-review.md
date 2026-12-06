@@ -109,3 +109,19 @@ junk at the very bottom (*vaiselle*, *valeure*, *univer*): unflagged keeps that 
 triage. Two targeted screens of the bottom of the list (past 36k: 3,115 screened, 1,004 reviewed; past 38.5k:
 1,339 screened, 450 reviewed) and cascade rounds 19-31 followed. Two loader skips were fixed by hand:
 *pinata* keeps its untilded spelling (ñ is outside the fr lemma pattern), and Göteborg is ignored on the names list.
+
+## Definitions cleanup (2026-12-06)
+
+Honeyeater's definitions model, asked for the French senses of every learnable word, answered `{"senses": []}`
+twice for 373 kept lemmas (21 more failed only on over-long notes and are real words). The developer asked for
+the list to be cleaned on that evidence. Round `defs1` reviewed the 373 under
+`scripts/review/prompts/fr/rules-defs-cleanup.md`, whose calls A-D override the institution calls for this list:
+acronyms drop whatever they name, foreign words keep only when French uses them as French, real French keeps
+however informal, misspellings merge. Reviewers: 306 drop, 58 keep, 8 merge; the orchestrator overrode 11 English
+keeps (*registration*, *matter*, *fixture* ...) and 4 wrong merges (*latter*, *fritter*, *discu*, *sixtie*) to
+drop, and dropped *roundi* (no examples). Applied with `--redecide`.
+
+The drops pulled newcomers into the window: cascade rounds 31-48 reviewed the flagged ones, and rounds
+`defs2`-`defs7` reviewed every newcomer no review had seen (234, 53, 21, 11, 4), collected append-only. Two
+accent-merge chains re-created merged-away lemmas (*lecole* → *lécole*, *il-vous-plait* → *il-vous-plaît*), fixed
+by review lines as *pédal*. Result: 323 lemmas out, 323 in, still 40,120 entries.
