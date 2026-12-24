@@ -35,9 +35,9 @@ a lemma. Nothing is reduced to a root for its own sake.
   *Maße*, *zahlen* is not *zählen*): in that case `keep`.
 **Proper nouns** (flag `propn_usage`; the percentage is how often the word follows *ein/kein* or an
 adjective, which names rarely do: under 3 % reads as a name):
-- Place names: the learnable ones (countries, continents, oceans, major regions, well-known cities) are on a
-  separate reviewed list and have already been taken out of your batch. **Any place name you still see is not
-  on that list: `drop`** (towns, villages, districts, streets, minor rivers, foreign cities).
+- Place names (countries, regions, cities, towns, rivers, mountains, streets): answer **`pending-names`**. Honeyeater's
+  reviewed list of learnable places decides them, keeping the listed ones and dropping the rest, so never `drop` or
+  `keep` a place yourself. A common word that is also a place keeps its own decision (Bank, Alm).
 - Languages and nationalities are ordinary words in German (Deutsch, Englisch, Franzose): `keep`.
 - The developer added Atlantik, Pazifik, Arktis, Sibirien, Sahara, Skandinavien, Korea, Weißrussland, Mazedonien,
   Westdeutschland, Dublin and Seoul to the learnable places (2026-11-02).
