@@ -56,6 +56,8 @@ language's `full/<lang>/junk-review.md`, in the same commit. The es, de and ja f
 * **Unflagged triage.** `screen.py` sends the unflagged keeps (batches of 250, no examples) to two screeners;
   anything either lists is a candidate, except the release's own entries (units, homograph keys, learnable names).
   Candidates then go through the full protocol with the unflagged rules.
+* **Reading the whole list** (`docs/JUNK-CHECK.md`). `screen.py --pool every` over every entry, then `--pool removed`
+  over `removed.tsv`; suspects go through the full protocol with `--redecide`.
 * **Institutions** (positive selection). `screen.py --pool drops` over the review and proper-noun drops in the
   window with the institutions screen; picks go through review with `--decisions keep,drop --redecide`.
 * **Audit** (an estimate, never applied). `audit.py` samples keeps and drops per band; they go through the full
@@ -89,7 +91,7 @@ prompts/<lang>/rules-unflagged.md`. Audit: `audit.py $C a1`, then `examples.py -
 
 | script | reads | writes |
 |---|---|---|
-| `route.py` | counts (merged once, cached `merged.pkl`), manifest, review file, reference checkout | `routed.tsv` |
+| `route.py` | counts (merged once, cached `merged.pkl`), manifest, review file, reference checkout | `routed.tsv`, `removed.tsv` |
 | `sample.py` | manifest, config `sample` | `sample/work/*.tsv.gz` (cleaned lines) |
 | `examples.py` | `routed.tsv`, the sample | a queue TSV (`common.QUEUE_COLUMNS`) |
 | `review.py` | rules, a queue | `review/<round>/{A,B}/`, `A.tsv`, `B.tsv`, `agreed.tsv`, `disagreements.tsv`, `accent-merges.txt`, `questions.txt`; with `--adjudicate`: `adjudication/`, `decisions.tsv` |

@@ -210,6 +210,9 @@ homograph keys, learnable names) are left out. es: 28,282 screened, 3,253 review
 **Look at:** the suspect rate per band, and 30 suspects and 30 non-suspects by eye. If the screeners miss a class
 of junk you can see, fix the screener prompt (a ruling) and rescreen.
 
+**Then read the whole list** (developer, 2026-12-24): once nothing is pending, every entry is read, flagged or not,
+reviewed before or not, and every removal is recorded and read back: [JUNK-CHECK.md](JUNK-CHECK.md).
+
 ## 7. Audit, the per-band report and the cutoff
 
 * **Spot audit** (`audit.py`): random keeps and drops per band through the full protocol as an `audit-*` round.

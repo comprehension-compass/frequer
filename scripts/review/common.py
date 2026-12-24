@@ -33,6 +33,8 @@ DECISIONS = ("keep", "drop", "pending-names", "merge")
 QUEUE_COLUMNS = ("rank", "lemma", "freq", "pos", "forms", "flags", "action", "examples")
 #: routed.tsv's columns (``route.py``).
 ROUTED_COLUMNS = ("rank", "lemma", "action", "freq", "pos", "forms", "flags", "kept")
+#: removed.tsv's columns (``route.py``): what left the list, committed as ``full/<lang>/removed.tsv``.
+REMOVED_COLUMNS = ("lemma", "freq", "pos", "how", "into", "reason", "forms")
 #: Actions that keep a lemma on the list.
 KEPT = ("keep", "review-keep", "pending", "pending-names")
 
