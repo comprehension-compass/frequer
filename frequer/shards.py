@@ -19,7 +19,7 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 from frequer.config import Hygiene, SourceConfig
-from frequer.hygiene import LATE_DEFAULTS, Classifier, LineFilter
+from frequer.hygiene import LATE_DEFAULTS, Classifier, LineFilter, is_spam_doc
 from frequer.sources import RawDoc, decompress, iter_docs, open_raw
 
 FORMAT = 1
@@ -178,6 +178,9 @@ class _UrlCutter:
         part = self.mode.tag(doc) if self.mode.tag else part_of(doc.doc_id, self.parts)
         # The inventory counts a line once per document; counting dedups the whole shard instead.
         lines = doc.lines if self.mode.dedup else list(dict.fromkeys(doc.lines))
+        if is_spam_doc(self.hygiene, lines):
+            self.line_filter.dropped["spam_doc"] += len(lines)
+            lines = []
         kept: list[str] = []
         traditional = 0
         for line in lines:
