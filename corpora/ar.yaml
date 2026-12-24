@@ -1,0 +1,89 @@
+# Arabic (Modern Standard) corpus manifest. Corpus text is never committed.
+language:
+  code: ar
+  tokenizer: rules-ar
+  lemma_package: honeyeater_lemma_ar
+  # Arabic letters with the vowel marks lemmas carry (the text leaves them out), and the letters loans add (پ چ ژ ڤ گ).
+  # Latin-script tokens are never counted. A word with a pronoun ending (كتابهم) counts as its base word (كِتَاب):
+  # frequer/runtime.py. Honeyeater has no ar Language row yet, so this is the pattern the row will carry.
+  lemma_pattern: "^[\u0621-\u063A\u0641-\u0652\u0670\u0671\u067E\u0686\u0698\u06A4\u06AF]+$"
+  fold_case: false
+  lowercase_forms: false
+  readings: false
+  # Every real word counted 20 times or more. The 40,000 of the other languages (developer, 2026-12-05) is out of
+  # reach here: below this, nine in ten entries are a rare word under vowels the lemmatiser guessed wrong.
+  top_n: 29642
+  cutoff: '2026-12-24: every entry read, frequency 20 and up; short of the developer''s 40k for want of real words'
+  forms_kept: 5
+  append_learnable_names: false  # names are decided in review (scripts/review/prompts/ar)
+  # Junk rules: zh's set for a script without case, less citation (a lemma is written with vowels, so its own
+  # spelling is almost never in the text), plus respelled: a rare vowelling of the letters of a frequent lemma.
+  junk:
+    rules: [diversity, shape, propn_band, respelled]
+    diversity_max_clumping: 0.3
+    fold_maps:  # the careless web spellings the respelled rule sees through (hamzas it strips itself)
+      - {ى: ي, ة: ه}
+    respelled_ratio: 10
+    propn_evidence: tag
+    short_max_length: 4  # two letters and their marks
+    short_zipf_min: 3.5
+    max_length: 26
+    review_top: 40500
+    review_multi_flag: true
+    number_rule: true
+hygiene:
+  min_chars: 20
+  max_chars: 600
+  min_alpha_ratio: 0.6
+  gap_filter: true
+  langid_min_prob: 0.5
+  # Advertising pages of cleaning, removal and pest-control companies, one to three percent of the web text (13,500
+  # documents read on 2026-12-24): they put company, cleaning and insect among the first 200 words.
+  spam_doc_pattern: 'شرك(?:[ةه]|ات) (?:ال|لل)?(?:تنظيف|نظافة|نقل|رش|مكافحة|كشف|عزل|تسليك|غسيل)|نقل (?:ال)?(?:عفش|[أا]ثاث)|مكافحة (?:ال)?حشرات|كشف (?:ال)?تسربات'
+parts: 100
+checks:
+  review_top_n: 10000
+  form_ratio_threshold: 1000.0
+  plural_suffixes: []
+  short_lemma_max_len: 2
+sources:
+  - name: tatoeba-ara
+    first: true  # counted before the web: every checkpoint holds it whole
+    kind: tsv
+    licence: CC-BY-2.0-FR
+    licence_url: https://tatoeba.org/en/terms_of_use
+    notes: >-
+      Tatoeba ara export (CC BY 2.0 FR; a subset is CC0). Attribution to Tatoeba contributors is the only
+      obligation, recorded in Honeyeater reference/licenses/ar.md. Re-generated weekly, so the sha256 is recorded
+      per run, not pinned.
+    urls:
+      - https://downloads.tatoeba.org/exports/per_language/ara/ara_sentences.tsv.bz2
+    column: 2
+    pseudo_doc_lines: 50
+    shard_chars: 3000000
+    hygiene: {min_chars: 3, max_chars: 300, min_alpha_ratio: 0.5, gap_filter: true, langid_min_prob: 0.0}
+  - name: hplt-v2-ar
+    kind: hplt
+    licence: CC0-1.0
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    notes: >-
+      HPLT v2.0 cleaned, ara_Arab (CC0 dedication over CommonCrawl / Internet Archive web text), all five files
+      (14 to 44 GB compressed). Streamed and never stored. Documents arrive grouped by crawl, so the files are read at
+      a stride.
+    segment_lang: ara_Arab
+    urls:
+      - https://data.hplt-project.org/two/cleaned/ara_Arab/1.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/ara_Arab/2.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/ara_Arab/3.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/ara_Arab/4.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/ara_Arab/5.jsonl.zst
+    shard_chars: 16000000
+    stride: 40  # a file arrives at 1.4 to 3 MB a second, so a wider stride would starve the counters
+    max_chars_per_url: 1500000000  # the count stops on convergence well before this
+pilot:
+  shard_chars: 2000000
+  urls: {hplt-v2-ar: 5}
+  max_chars_per_url:
+    tatoeba-ara: 3000000
+    hplt-v2-ar: 2000000
+observed: {}
