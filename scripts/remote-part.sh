@@ -2,6 +2,8 @@
 # Count one part of a distributed frequer run on a fresh machine and ship its shard counts home.
 # README §Distributed counting. Usage:
 #   HONEYEATER=/path/to/honeyeater-clone scripts/remote-part.sh <lang> <i/N> <workers>
+# With SHARE=<folder every part can reach> the wheel comes from $SHARE/wheels and the counts go to $SHARE/shards,
+# with no git branches; otherwise both go through this repository's <lang>-shards-* branches.
 # Needs: a clone of honeyeater (any branch; it is pinned below), uv, git push access to this repository.
 set -euo pipefail
 LANG_CODE=$1; PART=$2; WORKERS=${3:-4}
@@ -45,6 +47,7 @@ git -C "$HONEYEATER" fetch -q origin "$HE_COMMIT" || git -C "$HONEYEATER" fetch 
 PY=$WORK/he/backend/.venv/bin/python
 
 # 2. the lemma release (not in R2): from this repository's setup branch, checked against its sha256
+if [ -n "${SHARE:-}" ] && [ ! -f "$WORK/$WHEEL" ]; then cp "$SHARE/wheels/$WHEEL" "$WORK/$WHEEL"; fi
 if [ ! -f "$WORK/$WHEEL" ]; then
   git -C "$FQ" fetch -q origin "${LANG_CODE}-shards-setup"
   git -C "$FQ" show "origin/${LANG_CODE}-shards-setup:wheels/$WHEEL" > "$WORK/$WHEEL"
@@ -66,7 +69,7 @@ if [ "$LANG_CODE" = ru ] && ! "$PY" -c "import ru_core_news_sm" 2>/dev/null; the
 fi
 # shards the coordinator counted before the run was distributed (deterministic names): cut past, never counted
 SKIP=()
-if git -C "$FQ" show "origin/${LANG_CODE}-shards-setup:skip/${SKIP_NAME:-$LANG_CODE}.txt" > "$WORK/skip.txt" 2>/dev/null; then
+if [ -z "${SHARE:-}" ] && git -C "$FQ" show "origin/${LANG_CODE}-shards-setup:skip/${SKIP_NAME:-$LANG_CODE}.txt" > "$WORK/skip.txt" 2>/dev/null; then
   SKIP=(--skip-file "$WORK/skip.txt")
 fi
 [ -d "$WORK/deps/zstandard" ] || uv pip install -q --python "$PY" --target "$WORK/deps" zstandard
@@ -78,5 +81,5 @@ setsid "$PY" -m frequer count "$LANG_CODE" --data-dir "$WORK/data" --workers "$W
   --lemma-dir "$WORK/site/honeyeater_lemma_$LANG_CODE" --wheel "$WORK/$WHEEL" >> "$WORK/count.log" 2>> "$WORK/count.err" &
 COUNT_PID=$!
 echo "count pid $COUNT_PID; log $WORK/count.log"
-"$PY" -m frequer ship "$LANG_CODE" --data-dir "$WORK/data" --repo "$WORK/shiprepo" --part "$PART" --count-pid "$COUNT_PID" \
-  --prefix "${SHIP_PREFIX:-${LANG_CODE}-shards-}"
+if [ -n "${SHARE:-}" ]; then DEST=(--folder "$SHARE"); else DEST=(--repo "$WORK/shiprepo" --prefix "${SHIP_PREFIX:-${LANG_CODE}-shards-}"); fi
+"$PY" -m frequer ship "$LANG_CODE" --data-dir "$WORK/data" --part "$PART" --count-pid "$COUNT_PID" "${DEST[@]}"

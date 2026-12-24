@@ -197,6 +197,10 @@ frequer manifests (the merge refuses shards whose runtime or hygiene configurati
   is done. Then `build` as usual, and `coordinate --cleanup` deletes the shard branches (a git proxy may refuse;
   the result lists what is left to delete by hand).
 
+**Without branches** (2026-12-24): when every machine can reach one folder, set `SHARE=<folder>` for
+`remote-part.sh` and give `coordinate --folder <folder>`. The wheel is read from `<folder>/wheels/`, counts files go
+to `<folder>/shards/`, and `DONE-p<i>` and `STOP` are files there.
+
 **Checkpoint order.** A shard enters the checkpoints when it reaches the coordinator's counts directory (its
 arrival time); each checkpoint is a prefix of that arrival order, recorded in `checkpoints/<tokens>.json.gz`.
 Shards that arrive together (one fetch from several parts) make one checkpoint, the newest prefix, so a row

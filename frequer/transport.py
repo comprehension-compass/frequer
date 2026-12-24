@@ -13,6 +13,10 @@ are deleted after the build (``frequer receive --cleanup``).
 
 Co-occurrence files stay home: they are tens of MB per shard, so the table is
 counted on the coordinator's own part only (remote parts run ``--no-cooc``).
+
+Machines that share a folder need no branches (``--folder``, 2026-12-24): each part copies its counts files to
+``<folder>/shards/``, writes ``<folder>/DONE-p<i>`` when its pass completes, and stops when ``<folder>/STOP``
+appears.
 """
 
 from __future__ import annotations
@@ -99,13 +103,58 @@ def ship_once(lang: str, counts_dir: Path, repo: Path, branch: str, part: int, d
     return len(new)
 
 
-def ship(lang: str, counts_dir: Path, repo: Path, *, prefix: str, part: int, count_pid: int | None,
-         interval: int = 120, log: Callable[[str], None] = print) -> None:
+def ship_to_folder(counts_dir: Path, folder: Path, part: int, done: bool) -> int:
+    """Copy new counts files into the shared folder (complete under their final name only); how many were new."""
+    dest = folder / "shards"
+    dest.mkdir(parents=True, exist_ok=True)
+    there = {p.name for p in dest.iterdir()}
+    new = [p for p in sorted(counts_dir.glob("*.json.gz")) if p.name not in there]
+    for path in new:
+        tmp = dest / f".{path.name}.p{part}"
+        shutil.copyfile(path, tmp)
+        tmp.replace(dest / path.name)
+    if done:
+        (folder / f"DONE-p{part}").write_text("done\n", encoding="utf-8")
+    return len(new)
+
+
+def receive_from_folder(counts_dir: Path, folder: Path) -> tuple[int, set[str]]:
+    """New shard files from the shared folder, and the parts that marked themselves done. The markers are read
+    first, so a done part's last files are always received with (or before) its marker."""
+    done = {p.name.removeprefix("DONE-") for p in folder.glob("DONE-p*")}
+    counts_dir.mkdir(parents=True, exist_ok=True)
+    new = 0
+    for path in sorted((folder / "shards").glob("*.json.gz")):
+        target = counts_dir / path.name
+        if target.exists():
+            continue
+        tmp = counts_dir / (path.name + ".part")
+        shutil.copyfile(path, tmp)
+        try:
+            read_shard(tmp)
+        except (EOFError, OSError, ValueError):  # not fully synced yet: next round
+            tmp.unlink()
+            done = set()
+            continue
+        tmp.replace(target)
+        new += 1
+    return new, done
+
+
+def ship(lang: str, counts_dir: Path, repo: Path | None, *, prefix: str, part: int, count_pid: int | None,
+         interval: int = 120, folder: Path | None = None, log: Callable[[str], None] = print) -> None:
     """Ship until the count finishes (then mark the part done) or the coordinator says stop.
 
     The part is done only when its count exited normally: ``count`` writes ``run-<ts>.json``
     beside the counts directory at the end of a complete pass.
     """
+    if folder is not None:
+        (folder / f"DONE-p{part}").unlink(missing_ok=True)
+        _ship_loop(counts_dir, count_pid, interval, log, str(folder),
+                   lambda finished: ship_to_folder(counts_dir, folder, part, finished),
+                   lambda: (folder / "STOP").exists())
+        return
+    assert repo is not None, "ship needs --repo or --folder"
     branch = f"{prefix}p{part}"
     open_branch(repo, branch, origin_url())
     stale = repo / "shards" / lang / f"DONE-p{part}"
@@ -114,14 +163,21 @@ def ship(lang: str, counts_dir: Path, repo: Path, *, prefix: str, part: int, cou
         git(repo, "rm", "-q", str(stale.relative_to(repo)))
         git(repo, "commit", "-q", "-m", f"{lang} part {part}: running again{TRAILER}")
         push(repo, branch)
+    _ship_loop(counts_dir, count_pid, interval, log, branch,
+               lambda finished: ship_once(lang, counts_dir, repo, branch, part, done=finished),
+               lambda: remote_has(repo, f"{prefix}stop"))
+
+
+def _ship_loop(counts_dir: Path, count_pid: int | None, interval: int, log: Callable[[str], None], where: str,
+               send: Callable[[bool], int], stopped: Callable[[], bool]) -> None:
     started = time.time()
     while True:
         alive = count_pid is not None and _alive(count_pid)
         finished = not alive and any(p.stat().st_mtime >= started for p in counts_dir.parent.glob("run-*.json"))
-        n = ship_once(lang, counts_dir, repo, branch, part, done=finished)
+        n = send(finished)
         if n:
-            log(f"shipped {n} file(s) to {branch}")
-        if remote_has(repo, f"{prefix}stop"):
+            log(f"shipped {n} file(s) to {where}")
+        if stopped():
             log("the coordinator says stop")
             if alive and count_pid is not None:
                 os.killpg(os.getpgid(count_pid), signal.SIGTERM)
@@ -193,8 +249,8 @@ def cleanup(repo: Path, prefix: str) -> dict[str, list[str]]:
     return out
 
 
-def coordinate(lang: str, counts_dir: Path, repo: Path, *, prefix: str, parts: int, local_pid: int | None,
-               checkpoint: Callable[[], str], interval: int = 180, log: Callable[[str], None] = print) -> str:
+def coordinate(lang: str, counts_dir: Path, repo: Path | None, *, prefix: str, parts: int, local_pid: int | None,
+               checkpoint: Callable[[], str], interval: int = 180, folder: Path | None = None, log: Callable[[str], None] = print) -> str:
     """Receive, checkpoint, and stop everything on convergence; returns why it ended.
 
     ``checkpoint`` takes the due checkpoints and returns the decision (``stop`` or not).
@@ -202,13 +258,21 @@ def coordinate(lang: str, counts_dir: Path, repo: Path, *, prefix: str, parts: i
     remote part has marked itself done (``exhausted``).
     """
     while True:
-        new, done = receive(lang, counts_dir, repo, prefix=prefix)
+        if folder is not None:
+            new, done = receive_from_folder(counts_dir, folder)
+        else:
+            assert repo is not None, "coordinate needs --repo or --folder"
+            new, done = receive(lang, counts_dir, repo, prefix=prefix)
         if new:
             log(f"received {new} shard file(s); remote parts done: {sorted(done) or 'none'}")
         decision = checkpoint()
         local_alive = local_pid is not None and _alive(local_pid)
         if decision == "stop":
-            signal_stop(repo, prefix)
+            if folder is not None:
+                (folder / "STOP").write_text("converged\n", encoding="utf-8")
+            else:
+                assert repo is not None
+                signal_stop(repo, prefix)
             if local_alive and local_pid is not None:
                 os.killpg(os.getpgid(local_pid), signal.SIGTERM)
             log("converged: stop signalled to every part")
