@@ -347,6 +347,11 @@ class Runtime:
         # adds a second occurrence of the host's lemma.
         endings = bool(self.units_release and self.units_release.settings.candidates.host_keys)
 
+        # A release that lists endings (Indonesian -nya, Finnish -ni; Honeyeater ``nlp/unit_endings.py``) makes
+        # any word that carries one a one-token compound. That compound is not a word to rank: it counts as
+        # the word the ending is written on (bukunya -> buku), which is the token's own lemma.
+        suffixes = {e.part for e in getattr(getattr(self.units_release, "settings", None), "endings", ())}
+
         def is_ending(k: int) -> bool:
             return endings and k > 0 and lemmas[k] == lemmas[k - 1] and words[k] != lemmas[k]
         for (_p, _s, offset), lemma in sorted(keys.items(), key=lambda kv: index[kv[0][2]]):
@@ -361,10 +366,14 @@ class Runtime:
                 kind = "compound1" if len(unit.tokens) == 1 else "compound"
             else:
                 kind = unit.type
+            k = idx[0]
+            if kind == "compound1" and unit is not None and unit.parts and unit.parts[-1] in suffixes:
+                if split_key(lemmas[k])[0] in SKIP_LEMMAS:
+                    continue
+                kind, lemma = "word", lemmas[k]
             entry = inventory.get(lemma)
             reading = str(getattr(entry, "reading", "") or "")
             source = getattr(entry, "reading_source", "")
-            k = idx[0]
             host = len(idx) == 1 and lemma == lemmas[k] and is_ending(k)
             sent.occurrences.append(Occurrence(
                 lemma=lemma, kind=kind, surface=" ".join(words[i] for i in idx), pos=pos_of[offset],
