@@ -27,9 +27,9 @@ case "$LANG_CODE" in   # the lemma release each language counts with (its wheel 
       WHEEL_SHA=7bbef19e0d1b4da6d9f10dfccbe7da4aebe65724f15b0aefdd3b76d22e910151
       HE_COMMIT=bf46e81a51885f4e989348d81bf533d83d229e12   # Honeyeater main: fr 1.13.0 pinned (#1077); blank spaCy, no model
       SYNC_GROUP=() ;;
-  fi) WHEEL=honeyeater_lemma_fi-1.23.0-py3-none-any.whl
-      WHEEL_SHA=afd75e3179803adc0fcf981d5e277ff6f958373edc44fffc7e19486bd3ce9702
-      HE_COMMIT=d649ea22804a5fb09ff9bcb230d6360f3ca71702   # Honeyeater main: the paradigm rule (#1271), words with endings (#1270); blank spaCy, no model
+  fi) WHEEL=honeyeater_lemma_fi-1.26.0-py3-none-any.whl
+      WHEEL_SHA=72968c816dfef54a45963af102939b57ed23125c03df88236cc293a972d4d2f7
+      HE_COMMIT=affa798a1a0d640242fa3f09bede4215441b3fa6   # Honeyeater claude/project-thread-vv2jwk: the listed rule, the longer tail ending; blank spaCy, no model
       SYNC_GROUP=() ;;
   id) WHEEL=honeyeater_lemma_id-1.22.0-py3-none-any.whl
       WHEEL_SHA=0eedfe93435e62c1c1325ed0c5568c003dc3da8038764e2112b0a3ef56b62066
