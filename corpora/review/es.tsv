@@ -23683,7 +23683,7 @@ une-en-iso	drop	Hyphenated standards code [s6-flagged]
 aprecio	keep	Real Spanish noun (esteem) [s6-flagged]
 basse	drop	French word or name [s6-flagged]
 iuf	drop	Specialist organisation acronym [s6-flagged]
-maitre	merge:maître	Established restaurant loan filed without its accent; some uses are surnames (was drop: French token; most uses are names (Maître Gims, Maitre Charcot), and the restaurant-term reading is a minority [s6-flagged])
+maitre	keep	established restaurant loan, in the spelling the app can load
 panna	merge:panna cotta	split loan, the other half is "cotta" [s6-flagged]
 rayne	drop	personal name or brand [s6-flagged]
 curves	drop	brand [s6-flagged]
@@ -46915,7 +46915,7 @@ examiner	drop	English word in newspaper and site names
 mauri	drop	personal name
 zou	drop	fictional or personal name
 aquatica	drop	water park name
-maître	keep	established loan in its usual written form
+maître	merge:maitre	the language pattern has no î, so the app could not load it; Spanish menus write maitre
 moli	drop	name or fragment
 antihuellas	keep	real adjective, correctly written without the hyphen
 prosper	drop	personal and place name, or English
@@ -47485,3 +47485,4 @@ matamoros	pending-names	mostly the Mexican city in the examples, also a surname
 eolias	pending-names	mostly the Eolian Islands (Islas Eolias)
 ampurias	pending-names	town and ancient site (Empúries)
 hurdes	pending-names	region of Las Hurdes
+maître	merge:maitre	the language pattern has no î, so the app could not load it; Spanish menus write maitre
