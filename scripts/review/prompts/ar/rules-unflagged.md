@@ -50,6 +50,8 @@ Give a merge target fully vowelled, in the spelling above. **Do not merge two di
 - **A lemma that is itself an everyday word stays**, even when most of its written forms belong to another word (لِمَ "why"
   among forms of لَمْ, قَبَّلَ "to kiss" among forms of قَبِلَ, أَمَّنَ "to secure" among forms of آمَنَ): `keep`. Merge only when the
   lemma is no word, or one a learner would not study.
+- **A wrong POS tag alone is no fault**: a real word with right vowels stays whatever its tag (الهِبَة tagged PROPN, تَفْخِيخ
+  tagged VERB). A participle or noun with a verb's final fatḥa (مُنْتَظَرَ) is `merge:` the word without it (مُنْتَظَر).
 - **Loans keep the guide's vowelling**: the vowels people say, a sukūn on a first consonant said without a vowel (بْلَاسْتِيك,
   نْيُويُورْك, سْوِيسْرَا, دْرَامَا, بْرُوتُوكُول). Never `merge:` such a lemma into one with a helping vowel.
 - Two spellings of one name or word (سُورِيَة and سُورِيَا, أَبُوظَبْي and أَبُو ظَبْي, دَاوُود and دَاوُد): `merge:` the less usual one.
