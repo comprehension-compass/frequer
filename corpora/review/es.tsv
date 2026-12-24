@@ -920,7 +920,7 @@ benchmark	drop	specialist English word [both reviewers; flag: foreign]
 heat	drop	English word [both reviewers; flag: foreign]
 osd	drop	technical acronym [both reviewers; flag: shape]
 outdoor	drop	English word [both reviewers; flag: foreign]
-runner	keep	Established loan for a recreational runner; lowercase and plural uses are near a third (was drop: English word [both reviewers; flag: propn_band])
+runner	drop	mostly film titles (Blade Runner, Maze Runner) (was keep: Established loan for a recreational runner; lowercase and plural uses are near a third (was drop: English word [both reviewers; flag: propn_band]))
 shuttle	drop	English word [both reviewers; flag: foreign]
 ua	drop	abbreviation [both reviewers; flag: shape]
 upper	drop	English word [both reviewers; flag: foreign]
@@ -2034,7 +2034,7 @@ wika	drop	brand [both reviewers; flag: propn_band]
 amb	drop	acronym [both reviewers; flag: propn_band]
 bg	drop	country code [both reviewers; flag: shape]
 bimba	drop	brand/name [both reviewers; flag: propn_band]
-camper	keep	Lowercase uses are about 32%, roughly a third, and the camper van loan is established; the rest are brand and surname (was drop: English [both reviewers; flag: foreign])
+camper	merge:cámper	adapted spelling takes the accent; many uses are the Camper brand (was keep: Lowercase uses are about 32%, roughly a third, and the camper van loan is established; the rest are brand and surname (was drop: English [both reviewers; flag: foreign]))
 ctr	drop	abbreviation [both reviewers; flag: shape]
 ent	drop	acronym [both reviewers; flag: propn_band]
 esfinge	keep	real noun [both reviewers; flag: propn_band]
@@ -9594,7 +9594,7 @@ busca	keep	Noun in its own right ("en busca de"), which is what the examples sho
 descargue	merge:descargar	conjugated form
 novia	keep	own feminine entry
 phpbb	drop	software name
-clara	keep	Noun "clara" (egg white) stands on its own; counted forms are mostly the adjective or the name. (was merge:claro: every example and plural form is the feminine adjective (evidencias claras, información clara); egg-white noun not attested)
+clara	drop	mostly the name (Santa Clara, titles); lowercase "claras" is only about a tenth (was keep: Noun "clara" (egg white) stands on its own; counted forms are mostly the adjective or the name. (was merge:claro: every example and plural form is the feminine adjective (evidencias claras, información clara); egg-white noun not attested))
 directora	keep	own feminine entry
 iva	keep	ordinary acronym
 súper	keep	real colloquial word (supermarket, intensifier)
@@ -9749,7 +9749,7 @@ mantente	merge:mantenerse	imperative with clitic
 azufrar	merge:azufrado	Only the adjective azufrado occurs, which gets its own entry. (was merge:azufre: forms are azufre)
 snack	keep	established loan
 guión	merge:guion	outdated accented spelling
-seguida	keep	Dictionary noun met in "en seguida"; participle forms of seguir are misfiled here (was merge:seguir: feminine participle filed as lemma (seguida por...; en seguida = enseguida), same treatment as visto→ver)
+seguida	merge:enseguida	mostly the split spelling "en seguida"; the "seguida de" uses belong to seguir (was keep: Dictionary noun met in "en seguida"; participle forms of seguir are misfiled here (was merge:seguir: feminine participle filed as lemma (seguida por...; en seguida = enseguida), same treatment as visto→ver))
 portfolio	keep	established loan
 electrolux	drop	brand
 sobretodo	merge:sobre todo	every example is the misspelling of sobre todo; the overcoat noun is not attested
@@ -10044,7 +10044,7 @@ pineda	drop	place not in the learnable-names list, Honeyeater #766 1bf77f0; was 
 cadmiar	merge:cadmio	wrong lemma
 quo	drop	Latin
 opus	drop	Latin
-facto	keep	Established Latin loan in "de facto" and "ipso facto" (was drop: Latin fragment)
+facto	merge:de facto	fragment of "de facto" (was keep: Established Latin loan in "de facto" and "ipso facto" (was drop: Latin fragment))
 rin	keep	place in the learnable-names list, Honeyeater #766 1bf77f0; was pending-names: river
 totál	merge:total	misspelt
 fotógrafa	keep	feminine entry
@@ -10140,7 +10140,7 @@ suramérica	pending-names	Continent region, a place name (was drop: place not in
 afiliada	keep	feminine entry
 bug	keep	established loan
 empiece	merge:empezar	conjugated form
-queer	keep	"Queer" forms are about 39% of uses, over a third, and it is an established loan; the "queen" forms are misfiled English (was drop: English; examples mostly queen)
+queer	drop	most forms are English "queen" (size); "queer" is a minority (was keep: "Queer" forms are about 39% of uses, over a third, and it is an established loan; the "queen" forms are misfiled English (was drop: English; examples mostly queen))
 embudar	merge:embudo	wrong lemma
 percy	drop	personal name
 resor	merge:resorte	fragment
@@ -10413,7 +10413,7 @@ lavada	merge:lavar	inflected participle
 lazar	merge:lazada	wrong lemma
 torna	keep	Real noun, as in "cambiar las tornas". (was merge:tornar: conjugated form)
 chatbot	keep	established loan
-parafinar	keep	Real verb; parafinado/parafinadas are its participle, and parafinas is misfiled here (was merge:parafina: wrong lemma)
+parafinar	merge:parafinado	The verb hardly exists on its own; the main use is the adjective, and parafinas forms are misfiled (was keep: Real verb; parafinado/parafinadas are its participle, and parafinas is misfiled here (was merge:parafina: wrong lemma))
 pona	drop	not a word
 querellar	merge:querellarse	The verb is pronominal in use and in dictionaries (querellarse con/contra) (was merge:querella: wrong lemma)
 reg	drop	name fragment
@@ -10770,7 +10770,7 @@ luchadora	merge:luchador	Regular feminine of a person noun (ruling 1), with no s
 oneworld	drop	brand
 picking	keep	Logistics loan used as a Spanish common noun; lowercase uses are about 88% (was drop: specialist English)
 pizarro	drop	surname
-plotter	keep	Established computing loan in the spelling people write (was drop: specialist English)
+plotter	merge:plóter	English spelling of an adapted word (was keep: Established computing loan in the spelling people write (was drop: specialist English))
 roqueta	drop	place not in the learnable-names list, Honeyeater #766 1bf77f0; was pending-names: place
 samaría	drop	place not in the learnable-names list, Honeyeater #766 1bf77f0; was pending-names: place
 valiéndose	merge:valerse	gerund with clitic
@@ -11581,7 +11581,7 @@ ammonita	merge:amonita	misspelt
 aparatohp	drop	web artefact
 campillo	drop	place not in the learnable-names list, Honeyeater #766 1bf77f0; was pending-names: town
 centellar	merge:centella	forms
-chaise	keep	Established in Spain for chaise longue, also used on its own (was drop: French)
+chaise	merge:chaise longue	Cut-off fragment of "chaise longue" (was keep: Established in Spain for chaise longue, also used on its own (was drop: French))
 chlorpheniramine	drop	English drug name
 dtv	drop	abbreviation
 emv	drop	abbreviation
@@ -19122,7 +19122,7 @@ beluga	keep	Real Spanish word for the whale. [s3-unflagged]
 levodopa	keep	Generic medical noun, not a brand. [s3-unflagged]
 colocón	keep	Real slang noun. [s3-unflagged]
 cabrear	keep	Real verb. [s3-unflagged]
-best-seller	merge:bestséller	hyphenated English spelling; the Spanish adapted form is bestséller [s3-unflagged]
+best-seller	merge:bestseller	one entry for the loan, in the spelling the list already keeps (orchestrator, 2026-12-24)
 hacendar	merge:hacendado	Forms are almost all hacendado, so the verb lemma is broken. [s3-unflagged]
 espacialmente	keep	Real adverb. [s3-unflagged]
 ganglionar	keep	Real adjective. [s3-unflagged]
@@ -19301,7 +19301,7 @@ enmedio	merge:en medio	Variant of the phrase en medio. [s3-unflagged]
 hogaralmacenarpunto	drop	Web artefact from scraped text. [s3-unflagged]
 graciosamente	keep	Real adverb, wrongly tagged noun. [s3-unflagged]
 multirresistente	keep	Real adjective. [s3-unflagged]
-innovativo	keep	Distinct adjective in real use with full Spanish inflection, not a misspelling of innovador (was drop: non-standard calque, a distinct word rather than a misspelling of innovador [s3-unflagged])
+innovativo	merge:innovador	Nonstandard calque of innovador (was keep: Distinct adjective in real use with full Spanish inflection, not a misspelling of innovador (was drop: non-standard calque, a distinct word rather than a misspelling of innovador [s3-unflagged]))
 castillejo	pending-names	mostly place names (Castillejos, Villanueva de los Castillejos) (was keep: real common noun; it stays even though many occurrences are place names [s3-unflagged])
 matificante	keep	Real cosmetic adjective. [s3-unflagged]
 asustadizo	keep	Real adjective. [s3-unflagged]
@@ -21672,7 +21672,7 @@ hongkong	drop	place name [s5-flagged]
 kora	drop	mostly a name or place; the instrument is a niche term [s5-flagged]
 spongebob	drop	brand and character name [s5-flagged]
 trabuco	keep	real Spanish word for blunderbuss, despite the place-name uses [s5-flagged]
-boxers	keep	established loan for underwear [s5-flagged]
+boxers	merge:bóxer	English plural of the adapted word (underwear and dog) (was keep: established loan for underwear [s5-flagged])
 watchdog	drop	English technical term and a name [s5-flagged]
 glimmer	drop	English word, character and brand name [s5-flagged]
 ohadac	drop	specialist organisation acronym [s5-flagged]
@@ -24634,7 +24634,7 @@ dorrego	drop	place or surname [s6-unflagged]
 robespierre	drop	person name [s6-unflagged]
 infosida	drop	website or brand [s6-unflagged]
 abollar	keep	real verb [s6-unflagged]
-meteo	keep	Colloquial "la meteo"; lowercase use is about a third despite the brand names (was drop: clipping used mostly in brand/site names (Meteo France etc.) [s6-unflagged])
+meteo	merge:meteorología	Clipped abbreviation of a listed word (was keep: Colloquial "la meteo"; lowercase use is about a third despite the brand names (was drop: clipping used mostly in brand/site names (Meteo France etc.) [s6-unflagged]))
 zalmuna	drop	biblical person name [s6-unflagged]
 escencial	merge:esencial	misspelling [s6-unflagged]
 lire	drop	French word [s6-unflagged]
@@ -25497,7 +25497,7 @@ rnm	drop	specialist clinical acronym (variant of RMN); lay speakers say "resonan
 solaire	drop	French brand [s10-flagged]
 ulldecona	drop	place name [s10-flagged]
 wkt	drop	product code [s10-flagged]
-aicd	keep	inter-American regional body [s10-flagged]
+aicd	drop	Acronym of a minor agency (was keep: inter-American regional body [s10-flagged])
 anti-reflectante	merge:antirreflectante	hyphenated spelling of a prefixed adjective Spanish writes joined [s10-flagged]
 ayana	drop	hotel or brand name [s10-flagged]
 beeline	drop	company name [s10-flagged]
@@ -26066,7 +26066,7 @@ sdlc	drop	technical acronym [s10-flagged]
 sinner	drop	brand/English word [s10-flagged]
 teleport	drop	English word, not established [s10-flagged]
 tiempo-real	merge:tiempo real	hyphenated variant of a multi-word unit [s10-flagged]
-unifil	keep	UN peacekeeping force in Lebanon; international body, not a place [s10-flagged]
+unifil	drop	Acronym of a single UN mission, not a household international body like OTAN or OEA (was keep: UN peacekeeping force in Lebanon; international body, not a place [s10-flagged])
 vacaciónarte	drop	brand/product name in a web listing, not a real word [s10-flagged]
 potential	drop	English word, not established in Spanish [s10-unflagged]
 alojamento	drop	Portuguese word [s10-unflagged]
@@ -26394,7 +26394,7 @@ ragtime	keep	established music-genre loan [s10-unflagged]
 receber	drop	Portuguese, not Spanish [s10-unflagged]
 reseguir	keep	Dictionary verb used in Spanish text, here in the sense of following a contour or course (was drop: Catalan verb, not Spanish [s10-unflagged])
 rumorar	merge:rumorear	Spanish verb is rumorear [s10-unflagged]
-trasuntar	keep	Real dictionary verb, separate from "trasunto". (was split:trasuntar|trasunto=trasunto,Trasunto,trasuntos: two words by form (developer ruling 2026-11-02 (second set, 2); was keep: trasunta/trasuntan show the real verb; the trasunto forms split off by form [s10-unflagged])
+trasuntar	merge:trasunto	forms are mostly the noun «trasunto»; the verb hardly exists on its own (was keep: Real dictionary verb, separate from "trasunto". (was split:trasuntar|trasunto=trasunto,Trasunto,trasuntos: two words by form (developer ruling 2026-11-02 (second set, 2); was keep: trasunta/trasuntan show the real verb; the trasunto forms split off by form [s10-unflagged]))
 tímbrico	keep	real adjective (of timbre) [s10-unflagged]
 vitrocerámicas	merge:vitrocerámica	feminine plural filed as lemma [s10-unflagged]
 benjamita	keep	real gentilic (DLE), biblical tribe member [s10-unflagged]
@@ -27114,7 +27114,7 @@ bothan	drop	fictional species name [s7-flagged]
 e-cigarette	drop	English phrase, not established in Spanish [s7-flagged]
 eximirno	merge:eximir	clitic fragment of eximirnos [s7-flagged]
 fbl	drop	company acronym [s7-flagged]
-gallero	keep	real Latin American word; the lowercase and cockfighting uses reach about a third (was drop: mostly a surname; the common-word reading is under a third [s7-flagged])
+gallero	drop	mostly a forum's name; other uses are only about a quarter (was keep: real Latin American word; the lowercase and cockfighting uses reach about a third (was drop: mostly a surname; the common-word reading is under a third [s7-flagged]))
 grandeur	drop	French word, not established in Spanish [s7-flagged]
 hermanohermano	merge:hermano	doubled web artefact of hermano [s7-flagged]
 icab	drop	browser/product name [s7-flagged]
@@ -30923,7 +30923,7 @@ psyche	drop	mostly titles/names; the Spanish word is psique and this token is ra
 razo	drop	place name [s11-flagged]
 regulator	drop	English word or brand [s11-flagged]
 sacd	drop	organisation acronym [s11-flagged]
-scrolling	keep	established tech loan [s11-flagged]
+scrolling	drop	English web-design jargon, not well established in Spanish (was keep: established tech loan [s11-flagged])
 siea	drop	company acronym [s11-flagged]
 smw	drop	technical acronym or file extension [s11-flagged]
 syndication	drop	English word, not established [s11-flagged]
@@ -32225,7 +32225,7 @@ edítalo	merge:editar	imperative with clitic [s12-unflagged]
 ernestina	drop	personal name [s12-unflagged]
 escalación	drop	doubtful calque of "escalation"; Spanish uses escalada/escalamiento [s12-unflagged]
 gengibre	merge:jengibre	variant spelling [s12-unflagged]
-goulash	keep	established food loan [s12-unflagged]
+goulash	merge:gulasch	variant foreign spelling of the adapted gulasch (was keep: established food loan [s12-unflagged])
 hemodinámicas	merge:hemodinámico	feminine plural form [s12-unflagged]
 idirano	drop	fictional ethnonym [s12-unflagged]
 leit	merge:leitmotiv	first half of the split loan leit motiv [s12-unflagged]
@@ -32976,7 +32976,7 @@ buckets	drop	English word, not established in Spanish [s13-unflagged]
 canadensis	drop	raw Latin taxon epithet [s13-unflagged]
 cochespunto	drop	web artefact [s13-unflagged]
 creisteis	merge:creer	conjugated form filed as lemma [s13-unflagged]
-cubicar	keep	Real verb, separate from "cúbico". (was split:cubicar|cúbico=cubico,cubicas,cubica,cubicos: two words by form (developer ruling 2026-11-02, second set, 2; requested by shard 13; unaccented cúbico); was keep: the lemma's own reading is the real verb cubicar (cubicar, cubicaron, Cubique); the cúbico forms split off [s13-unflagged])
+cubicar	merge:cúbico	Forms are mostly unaccented cúbico or cúbicas; the verb (cubican, cubicar) is rare and technical (was keep: Real verb, separate from "cúbico". (was split:cubicar|cúbico=cubico,cubicas,cubica,cubicos: two words by form (developer ruling 2026-11-02, second set, 2; requested by shard 13; unaccented cúbico); was keep: the lemma's own reading is the real verb cubicar (cubicar, cubicaron, Cubique); the cúbico forms split off [s13-unflagged]))
 davro	drop	fictional character name [s13-unflagged]
 descriptive	drop	English word [s13-unflagged]
 hipocalórica	merge:hipocalórico	feminine form filed as lemma [s13-unflagged]
@@ -33112,7 +33112,7 @@ techneb	drop	brand or web artefact [s13-unflagged]
 asturie	drop	Asturian place name (Asturies) [s13-unflagged]
 autoritativa	merge:autoritativo	feminine form of the adjective [s13-unflagged]
 canneto	drop	Italian place name [s13-unflagged]
-coatita	keep	lowercase ethnonym (Kohathites) [s13-unflagged]
+coatita	drop	biblical clan name (Kohathites), not a diminutive and of no use to a learner (was keep: lowercase ethnonym (Kohathites) [s13-unflagged])
 comple	drop	cut-off fragment [s13-unflagged]
 deselecciona	merge:deseleccionar	conjugated verb [s13-unflagged]
 elementar	drop	odd and inflected forms (elementes, Elementaría), not a Spanish lemma [s13-unflagged]
@@ -33551,7 +33551,7 @@ qcpr	drop	Product acronym [s14-flagged]
 rawa	drop	Name or acronym [s14-flagged]
 ready-made	keep	established art-term loan, usually written hyphenated in Spanish; its halves are not listed words [s14-flagged]
 repost	drop	Social media English [s14-flagged]
-smartband	keep	Established loan for a fitness wristband, not only a product name. (was drop: Brand or product name [s14-flagged])
+smartband	drop	English tech term, largely a product name (was keep: Established loan for a fitness wristband, not only a product name. (was drop: Brand or product name [s14-flagged]))
 supremacy	drop	English word in product names [s14-flagged]
 tenozek	drop	brand name [s14-flagged]
 therm	drop	foreign word or brand, not established in Spanish [s14-flagged]
@@ -33617,7 +33617,7 @@ effort	drop	English word not established in Spanish [s14-flagged]
 erra	drop	mostly a name; examples are fiction [s14-flagged]
 etsab	drop	single school, not a nationally famous body [s14-flagged]
 farnals	drop	place name [s14-flagged]
-fomo	keep	acronym in common use in Spanish [s14-flagged]
+fomo	drop	English acronym, mainly marketing jargon (was keep: acronym in common use in Spanish [s14-flagged])
 gaol	drop	English word/place name [s14-flagged]
 halston	drop	brand name [s14-flagged]
 inumerabl	merge:inumerable	cut-off fragment of inumerables [s14-flagged]
@@ -33785,7 +33785,7 @@ x-fil	drop	TV series title [s14-flagged]
 yatter	drop	brand or name [s14-flagged]
 zsnes	drop	software name [s14-flagged]
 adelantándono	merge:adelantarse	clitic -nos form of a common pronominal verb [s14-flagged]
-aiib	keep	international bank (regional/international body) [s14-flagged]
+aiib	drop	Bank acronym, not a household name (was keep: international bank (regional/international body) [s14-flagged])
 anglo-estadounidense	keep	Valid compound adjective of nationality, correctly usable with a hyphen (was drop: hyphenated compound of two listed words [s14-flagged])
 archaea	merge:arquea	Latin/English spelling of the adapted organism name [s14-flagged]
 azf	drop	file-type code [s14-flagged]
@@ -34631,7 +34631,7 @@ búsque	merge:buscar	imperative with clitic [s15-unflagged]
 carbunclo	keep	valid Spanish variant of carbunco/carbúnculo [s15-unflagged]
 colónica	merge:colónico	feminine form [s15-unflagged]
 deckadrolone	drop	brand/junk [s15-unflagged]
-djing	keep	established loan [s15-unflagged]
+djing	drop	English word not established in Spanish (was keep: established loan [s15-unflagged])
 empetel	drop	company name [s15-unflagged]
 ests	drop	fragment/abbreviation [s15-unflagged]
 evocativa	merge:evocativo	feminine form [s15-unflagged]
@@ -34929,7 +34929,7 @@ seabhs	drop	organisation acronym [s16-flagged]
 senad	drop	mostly a first name or minor agency, unclear [s16-flagged]
 skl	drop	file extension code [s16-flagged]
 smokin	drop	English fragment [s16-flagged]
-spei	keep	Mexico's interbank transfer system, a household name there and used like a common noun ("hacer un SPEI") [s16-flagged]
+spei	drop	Acronym of a Mexican payment system (was keep: Mexico's interbank transfer system, a household name there and used like a common noun ("hacer un SPEI") [s16-flagged])
 sqfs	drop	code/acronym [s16-flagged]
 tck	drop	specialist acronym [s16-flagged]
 todoporsche	drop	club/brand name [s16-flagged]
@@ -35274,7 +35274,7 @@ laboratoires	drop	French word [s16-unflagged]
 numerosísima	merge:numeroso	regular -ísimo superlative [s16-unflagged]
 olegario	drop	personal name [s16-unflagged]
 palabrita	merge:palabra	regular diminutive of palabra (coordinator call 2026-11-05: regular diminutives merge into the base, by analogy with the superlative ruling); was keep: lexicalised diminutive, own lemma [s16-unflagged]
-paseíto	keep	diminutive with its own lemma [s16-unflagged]
+paseíto	merge:paseo	regular diminutive (was keep: diminutive with its own lemma [s16-unflagged])
 pemetrexed	drop	specialist drug [s16-unflagged]
 profecional	merge:profesional	misspelling [s16-unflagged]
 rims	drop	English word/acronym, not Spanish [s16-unflagged]
@@ -35336,7 +35336,7 @@ desmoralizante	keep	real adjective, ADV tag is wrong [s16-unflagged]
 domex	drop	brand name [s16-unflagged]
 enseñándoos	merge:enseñar	gerund with clitic [s16-unflagged]
 especio	merge:espacio	misspelling [s16-unflagged]
-estarcir	keep	real, if rare, verb [s16-unflagged]
+estarcir	merge:estarcido	The verb barely occurs; the forms are almost all the noun "estarcido" (was keep: real, if rare, verb [s16-unflagged])
 evy	drop	name [s16-unflagged]
 fluconazole	merge:fluconazol	English spelling of a common generic drug [s16-unflagged]
 gestionarla	merge:gestionar	infinitive with clitic [s16-unflagged]
@@ -35668,7 +35668,7 @@ teeny	drop	English word, not established in Spanish [s17-flagged]
 tillandsia	keep	adapted plant name used in Spanish [s17-flagged]
 trilby	drop	English word or name [s17-flagged]
 twrp	drop	technical software acronym [s17-flagged]
-uncitral	keep	standing UN commission; the second-set ruling keeps international bodies (OEA, CEDEAO) [s17-flagged]
+uncitral	drop	Specialist legal body known by an English acronym (was keep: standing UN commission; the second-set ruling keeps international bodies (OEA, CEDEAO) [s17-flagged])
 vietcong	keep	established Spanish noun (los vietcong) [s17-flagged]
 volarchive	drop	file-format artefact [s17-flagged]
 webquest	drop	English teaching term, specialist use (was keep: established educational loan [s17-flagged])
@@ -41923,7 +41923,7 @@ adén	pending-names	City and gulf
 chronograph	drop	English word in watch product names
 maroc	drop	French word, mostly in company names
 bascular	keep	Real verb; many counted forms are báscula without its accent
-bestséller	merge:best seller	Nonstandard adapted spelling; people write best seller
+bestséller	merge:bestseller	one entry for the loan, in the spelling the list already keeps (orchestrator, 2026-12-24)
 carihuela	pending-names	La Carihuela, a district of Torremolinos
 definition	drop	English word
 extasiar	keep	Real verb; counted forms are mostly extasiado
@@ -45802,7 +45802,7 @@ parkinson	keep	Ordinary name of the disease
 pentágono	keep	Real common noun and a famous institution
 continua	merge:continuar	Unaccented or imperative form of the verb, not a proper noun
 vela	keep	Everyday word for candle or sail
-wall street	keep	famous name used in Spanish for the US financial market, not mainly as a street
+wall street	pending-names	street name (was keep: famous name used in Spanish for the US financial market, not mainly as a street)
 campings	merge:camping	Plural of an established loan
 cobra	drop	always capitalised here, and the examples are a film, a brand and an acronym, not the snake or "cobrar"
 nobel	keep	Common noun for a laureate, also in "Premio Nobel"
@@ -45821,11 +45821,11 @@ zelanda	pending-names	Part of "Nueva Zelanda"
 amazonía	pending-names	Name of a region
 saturno	keep	Standard Spanish planet name; planets are not in the place-name categories, and a learner would want it
 óscar	keep	"Un óscar" is a dictionary word for the award
-louvre	keep	World-famous institution referred to by name
+louvre	drop	foreign museum name, not one of the Spanish-speaking institutions kept (was keep: World-famous institution referred to by name)
 kazajstán	pending-names	Country name
 kremlin	keep	Famous institution known as "el Kremlin", also an established common noun for a Russian citadel
 bungalows	merge:bungalow	Plural filed as a lemma; "bungalow" is the spelling people write
-he	keep	Separate headword in "he aquí" and "heme aquí"
+he	merge:haber	"He" is the first-person form of haber filed as a proper noun (was keep: Separate headword in "he aquí" and "heme aquí")
 malí	pending-names	Country name
 baba	drop	Mostly personal names; drool sense is a very small minority
 asa	drop	Counted uses are almost all the acronym ASA or names; the "handle" reading is far below a third
@@ -45862,7 +45862,7 @@ ventolina	keep	Real noun (light breeze), common in weather forecasts
 celsius	keep	Standard in "grados Celsius"
 bosnia	pending-names	Country
 aries	keep	Zodiac sign, also used for a person born under it
-niñera	keep	Ordinary word for nanny; the capitals come from titles and listings.
+niñera	merge:niñero	regular feminine goes to the masculine (was keep: Ordinary word for nanny; the capitals come from titles and listings.)
 buenaventura	pending-names	Overwhelmingly the Colombian city; the common noun is marginal.
 tesalónica	pending-names	City name.
 kurdistán	pending-names	Region name.
@@ -45877,7 +45877,7 @@ eurocopa	drop	Name of a sporting event, which the proper-noun rule drops
 premio nobel	keep	Unbroken unit entry for a famous prize, also used for its winners.
 versalles	pending-names	Place name.
 norte de áfrica	pending-names	Geographical region name.
-riyal	keep	Ordinary currency name.
+riyal	merge:rial	variant of the standard Spanish spelling "rial" (was keep: Ordinary currency name.)
 cura	keep	Very common word (priest; cure).
 piccolo	drop	Hotel and character names; the flute sense is marginal
 éfeso	pending-names	Ancient city
@@ -46082,7 +46082,7 @@ gofres	merge:gofre	Plural filed as a lemma
 pangea	drop	The examples are all a company or brand name; the supercontinent reading does not show.
 pita	drop	The examples are a person, a river and a brand; no clear common-noun use.
 cruzeiro	drop	Mostly the football club and a place; the currency reading is marginal.
-regalías	keep	Real noun (royalties), normally used in the plural.
+regalías	merge:regalía	Plural filed as lemma; the dictionary headword is singular (was keep: Real noun (royalties), normally used in the plural.)
 forja	keep	Ordinary noun (forge, forging).
 madrazo	drop	Almost always a surname; the colloquial "blow" reading is a tiny minority.
 crucificado	keep	Lexicalised participle, also a noun ("el Crucificado"); has its own dictionary reading
@@ -46464,7 +46464,7 @@ ceibal	keep	Plan Ceibal is a household name in Uruguay; also a real noun (ceibo 
 essalud	keep	Peru's national social health insurer, a household name
 estación de autobuses	keep	Ordinary unit for "bus station"
 gimnasios	merge:gimnasio	Plural filed as a lemma
-intermón	keep	Oxfam Intermón is a household-name organisation in Spain
+intermón	drop	NGO name (Oxfam Intermón), an ordinary organisation (was keep: Oxfam Intermón is a household-name organisation in Spain)
 macabeos	drop	Biblical family and book title, a proper name
 misioneras	merge:misionero	Feminine plural filed as a lemma
 oncopediatría	drop	Counted uses are a clinic's name (Oncopediatría López-Ibor)
@@ -46530,14 +46530,14 @@ libretas	merge:libreta	plural of a common noun
 litigios	merge:litigio	plural of a common noun
 miniaturas	merge:miniatura	plural of a common noun
 pelirroja	merge:pelirrojo	regular feminine
-pórtland	keep	"cemento pórtland" is a real dictionary use, about a third of the examples; the rest are the city
+pórtland	pending-names	Mostly the place; also used in cemento pórtland (was keep: "cemento pórtland" is a real dictionary use, about a third of the examples; the rest are the city)
 abrazaderas	merge:abrazadera	plural of a common noun
 bronceado	keep	common word (suntan, tanned)
 culos	merge:culo	plural of a common noun
 despachos	merge:despacho	plural of a common noun
 freidoras	merge:freidora	plural of a common noun
 gnósticos	merge:gnóstico	plural of a real word
-hizbulá	keep	household-name international organisation
+hizbulá	drop	name of a political and armed organisation, not a public institution or international body (was keep: household-name international organisation)
 huskies	merge:husky	plural of an established loan
 jacobea	merge:jacobeo	regular feminine of the adjective
 mazmorras	merge:mazmorra	plural of a common noun
@@ -46602,7 +46602,7 @@ lijado	keep	established noun from a verb (sanding)
 llamados	merge:llamado	plural of llamado (so-called; call)
 manantiales	merge:manantial	plural of an ordinary noun, though the examples are names
 nyala	drop	mostly names (town, lodge, character); the antelope is a tiny minority
-restó	keep	established Rioplatense word for a restaurant
+restó	drop	the examples are all one hotel's name and nearly every form is capitalised (was keep: established Rioplatense word for a restaurant)
 uvala	drop	mostly Croatian names; the karst term is specialist
 védica	merge:védico	feminine of an ordinary adjective
 zona libre de colón	keep	nationally famous Panamanian public institution
@@ -46629,7 +46629,7 @@ vendas	merge:venda	Plural of venda
 índica	merge:índico	Feminine of índico
 alhucema	pending-names	Almost all uses are the city Alhucemas; the lavender sense is marginal
 apartahoteles	merge:apartahotel	plural of a real word
-benemérita	keep	"la Benemérita" is the household name for the Guardia Civil, a meaning separate from benemérito
+benemérita	merge:benemérito	Feminine of the adjective, including the Guardia Civil nickname (was keep: "la Benemérita" is the household name for the Guardia Civil, a meaning separate from benemérito)
 biblioteca nacional de españa	keep	nationally famous public institution
 carpo	keep	real anatomical noun, about a third of the examples; the biblical name inflates the capitals
 hechicera	merge:hechicero	regular feminine of a person noun
@@ -46779,25 +46779,25 @@ do	drop	Mostly foreign particles and codes; the musical note is a tiny minority.
 open	drop	Mostly English words inside names; the sports sense is a minority.
 resorts	merge:resort	Plural of an established loan.
 light	drop	Examples are names and English titles; the "diet" sense is a minority.
-mas	keep	Literary conjunction "but", a separate word from más; many counted forms are names, acronyms or unaccented más
+mas	drop	mostly the surname Mas and the acronym MAS; lowercase "mas" is marginal (was keep: Literary conjunction "but", a separate word from más; many counted forms are names, acronyms or unaccented más)
 living	drop	Mostly English words in names; the Latin American "living room" sense is a minority.
-coach	keep	Established loan in common use.
+coach	drop	on the exclusion list (developer 2026-11-01), which stands
 gr	merge:gres	Broken lemma; most forms are "gres".
 van	drop	Mostly a foreign name particle; the vehicle sense is a minority.
-composite	keep	Established loan for the dental and construction material
-planning	keep	Loan established in Spain
-nude	keep	Established loan for the colour
+composite	drop	on the exclusion list (developer 2026-11-01), which stands
+planning	drop	on the exclusion list (developer 2026-11-01), which stands
+nude	drop	on the exclusion list (developer 2026-11-01), which stands
 estandar	merge:estandarte	Broken lemma; about 80% of the counted forms are estandarte, and a merge moves them all; the few Estandar forms belong to estándar
-won	keep	South Korean currency
+won	drop	on the exclusion list (developer 2026-11-01), which stands
 oi	drop	Mostly the brand or name Oi (Brazilian telecom, Oi Realtor); not a Spanish word here.
 silicon	drop	English word, mostly in the names Silicon Valley, Silicon Graphics and Silicon Power.
 epoxy	merge:epoxi	English variant spelling of the standard "epoxi".
 biker	drop	English word not well established; Spanish uses motero, and "biker" is mainly a fashion label.
-lunch	keep	Established loan that a learner may meet in Spanish.
+lunch	drop	on the exclusion list (developer 2026-11-01), which stands
 oyo	drop	Hotel brand (OYO Rooms) and names, not a form of oír
 vivian	drop	Personal name
-feeling	keep	Established loan ("tener feeling")
-clown	keep	Established loan in theatre and circus
+feeling	drop	on the exclusion list (developer 2026-11-01), which stands
+clown	drop	on the exclusion list (developer 2026-11-01), which stands
 lei	drop	Mostly names, an acronym and the Romanian currency plural; not leer
 cashmere	merge:cachemir	English spelling of the adapted word
 tomo	keep	Noun "volume", its own headword
@@ -46828,7 +46828,7 @@ haras	keep	Real noun (stud farm), though many counted uses are in names
 confeso	keep	Adjective with its own headword ("reo confeso")
 bhutan	pending-names	Country name
 supero	merge:súper	Forms are "super", not the verb "superar"
-best seller	keep	Established loan
+best seller	merge:bestseller	one entry for the loan, in the spelling the list already keeps (orchestrator, 2026-12-24)
 iras	drop	Mostly the acronyms IRAS (satellite) and IRAs (retirement accounts)
 encontra	merge:encontrar	Unaccented voseo imperative filed as lemma
 enterate	merge:enterarse	Unaccented imperative of the pronominal verb
@@ -46856,7 +46856,7 @@ doblo	drop	Fiat Doblò, a product name
 lloro	keep	real noun for crying, its own headword
 tabula	drop	Latin, occurring in titles such as Tabula Rasa
 abas	drop	Personal name (Mahmud Abás, Abas Kiarostami).
-gane	keep	Established regional noun (el gane), tagged as a noun; some GANE uses are probably the verb ganar
+gane	merge:ganar	mostly a conjugated form of «ganar» filed as a noun (was keep: Established regional noun (el gane), tagged as a noun; some GANE uses are probably the verb ganar)
 alerto	merge:alerta	The forms are mainly alerta, which is the headword a learner needs.
 centrica	merge:céntrico	The examples are all the adjective céntrica without its accent; the company name is secondary.
 consulto	merge:consulta	The forms are the common noun consulta, not an adjective or the verb.
@@ -46864,3 +46864,543 @@ oira	drop	Mostly OiRA, a specialist EU tool acronym.
 beneficiaria	merge:beneficiario	Regular feminine noun goes to the masculine.
 probo	keep	The adjective "honest" is over a third of uses; the proba forms are misfiled typos of probar or prueba.
 quedo	keep	The forms are the adjective quedos (quiet, still), its own headword.
+# 2026-12-24 full read: new arrivals on the final count
+limar	keep	real verb (to file); "lima" and "limo" forms are misfiled here
+acadia	pending-names	Place name (Acadia, national park)
+bachelor	drop	English degree title, not established in Spanish
+ndfeb	drop	Chemical formula code
+sensing	drop	English word found in names and titles
+banc	drop	Foreign word, mostly in names (Banc of California)
+ran	drop	Acronym, names and fragments; not a Spanish word
+sang	drop	Foreign name fragment
+siren	drop	English word in product names
+soup	drop	English word in titles and product names
+courses	drop	English word
+mong	drop	fragment of Mong Kok and of personal names, not a place name by itself
+martial	pending-names	Mainly the Martial glacier and mountain in Ushuaia
+strategies	drop	English word in names
+gotporn	drop	Website name
+mollet	pending-names	Mollet del Vallès, a town
+printemps	drop	French word, mainly the department store
+captiva	drop	Mainly a car model name
+freehold	pending-names	Mainly the town of Freehold, New Jersey
+cato	drop	Name, brand and fragments
+soro	drop	Mostly the surname Soros
+blowing	pending-names	Part of the town name Blowing Rock
+hairfinity	drop	Brand
+huis	drop	Dutch word in names
+turquoise	drop	English/French word in company names
+digna	drop	Mostly a personal name; the adjective reading is a small minority
+orix	drop	Mainly the ORIX rental company; the animal is a minority reading
+corfo	keep	Chilean national development agency, a household name there
+forli	pending-names	Italian city (Forlì)
+catón	drop	Personal name (Cato)
+tenax	drop	Brand
+walks	drop	English word, mostly in names
+ingredion	drop	company name
+nigrán	pending-names	Galician municipality
+truetype	drop	font technology brand
+fortalece	merge:fortalecer	conjugated form of the verb
+panem	drop	fictional country from a book series, otherwise Latin
+cosco	drop	company name
+dyna	drop	brand and model name
+ecce	drop	Latin, only in the phrase "ecce homo"
+replico	merge:réplica	no such adjective; forms are "replica", apparently réplica without its accent
+keira	drop	personal name
+oscommerce	drop	software product name
+kalásnikov	keep	brand used as a common noun for the rifle, under its adapted spelling
+boucher	drop	surname
+enviados	merge:enviar	plural participle that only says what was done (sent items, sent materials)
+examiner	drop	English word in newspaper and site names
+mauri	drop	personal name
+zou	drop	fictional or personal name
+aquatica	drop	water park name
+maître	keep	established loan in its usual written form
+moli	drop	name or fragment
+antihuellas	keep	real adjective, correctly written without the hyphen
+prosper	drop	personal and place name, or English
+manic	drop	English word, mostly in titles and names
+fiorella	drop	Person name
+sope	keep	Real Mexican dish (sopes); the Sopas, sopo and Sopar forms are misfiled
+golfe	drop	French or Portuguese word, mostly in names
+seafront	drop	English word, used in names
+kien	drop	Product and personal names; any misspelling of quien is not shown in the examples
+comptoir	drop	French word, mostly a brand
+roar	drop	English word, used in names
+ignition	drop	English word, used in names
+picardie	pending-names	French region name
+conqueror	drop	English word, used as a name or brand
+mallín	keep	Real regional word (Argentina and Chile) for a wet meadow
+northwave	drop	Brand
+statesville	pending-names	US city
+recep	drop	Cut-off fragment and Turkish personal name
+vigne	drop	French word and surname
+ostello	drop	Italian word
+reptile	drop	English word in product text, not a Spanish use of reptil
+velde	drop	Surname
+currículum vítae	keep	Established Latin expression used in Spanish
+saft	drop	Company name (Saft batteries); the SAFT test tool is an incidental use
+freda	drop	Personal or brand name
+piro	drop	Personal and ethnic names or prefix fragment; no common-word use in the examples
+faircoin	drop	Cryptocurrency brand
+idóneamente	keep	Real -mente adverb, often written without its accent
+chateaubriand	drop	Mostly the writer or other names; the steak cut is a minority use
+mirren	drop	Surname
+priceless	drop	English word in a MasterCard campaign name
+firga	pending-names	The town Firgas with its final s wrongly cut
+gruppe	drop	German word
+nightfall	drop	English word in game titles
+snug	drop	English word or name
+literary	drop	English word in titles
+baofeng	drop	Brand name
+starship	drop	English word in band and product names
+appetite	drop	English word in titles and product names
+recibid	merge:recibir	Imperative form filed as a lemma
+grenade	drop	English word
+streetview	drop	Product name
+anjo	drop	Portuguese word or surname
+chucky	drop	Character name or nickname
+incógnita	keep	Real common noun (unknown, mystery)
+insect	drop	English word
+machín	drop	mostly a surname; the slang common word is a small minority
+magaly	drop	personal name
+xingtai	pending-names	Chinese city
+gardener	drop	English word, used here in names
+norske	drop	Norwegian word in company names
+tabitha	drop	personal name
+varador	drop	examples and capitalisation show business names; the common word is marginal
+antiacné	keep	real adjective (anti-acne)
+hellen	drop	personal name
+adelita	drop	mostly a name or title; the Revolution soldadera sense is a small minority
+cardias	keep	real anatomical noun
+eternit	drop	company and brand name
+onil	pending-names	town in Alicante
+deza	pending-names	municipality and district name, also a surname
+venda	keep	real common noun (bandage)
+alpamayo	pending-names	Peruvian mountain
+antiultravioleta	keep	real adjective (anti-UV)
+ashi	pending-names	mainly Lake Ashi in Japan
+collegio	drop	Italian word in names
+mccray	drop	surname
+sancerre	pending-names	French town, also its wine appellation
+arlen	drop	personal name
+connective	drop	English word, a company name
+fathers	drop	English word
+guane	pending-names	Place name (town in Cuba and Colombia)
+segwit	drop	Specialist cryptocurrency protocol name
+variations	drop	English word, mostly from product names
+wedo	drop	Lego product name
+encuéntrenos	merge:encontrar	Verb with clitic, goes to the plain verb
+kultur	drop	German or Basque word inside organisation names
+budge	drop	Company and brand name
+davina	drop	Person name
+dostinex	drop	Drug brand
+imanol	drop	Person name
+mey	drop	Name
+milka	drop	Brand and person name
+espadán	pending-names	Place name (Sierra de Espadán)
+grail	drop	English word in titles and names
+mesestatuaje	drop	Web artefact of two words run together
+aquas	drop	Acronym of a regional agency
+asustek	drop	Company name
+atomizer	drop	English word; Spanish uses atomizador
+mecalac	drop	Company brand
+mehari	drop	Car model and person name
+missha	drop	Cosmetics brand
+rodalquilar	pending-names	Place name
+tash	drop	Person name or part of a place name
+ciud	merge:ciudad	Cut-off fragment of ciudad
+elgordo	drop	Web artefact of two words run together
+ilave	merge:llave	Misreading of llave with a capital I for l
+scud	drop	Missile designation used as a name (misil Scud)
+sliver	drop	English word, here an eyewear model name
+baglio	drop	Italian word found only in hotel and property names
+confesaos	merge:confesarse	Imperative with clitic of the pronominal verb
+curtiss	drop	Surname and brand or aircraft name
+goiana	pending-names	Brazilian city
+habiéndola	merge:haber	Gerund of haber with a clitic
+piloña	pending-names	Municipality in Asturias
+safena	keep	Real word (vena safena), used mainly in the feminine
+sorbet	merge:sorbete	Foreign spelling of sorbete, partly used in product names
+timers	drop	English plural, not established in Spanish
+uddevalla	pending-names	Swedish city
+buscamina	merge:buscaminas	Wrong singular of the invariable buscaminas
+buylevard	drop	Company or website name
+chupando	merge:chupar	Gerund filed as a lemma
+clíck	merge:clic	Misspelt English form of the adapted clic
+estanzuela	pending-names	Place name (Mexico, Argentina and elsewhere)
+freespace	drop	English product name
+junkies	drop	English plural, mostly in titles and site names
+razlog	pending-names	Bulgarian town
+sigur	drop	Name (Sigur Rós) or stray fragment
+arbutus	drop	Latin genus name
+cuadrícul	merge:cuadrícula	Truncated form of cuadrícula
+favoritosañadir	drop	Web artefact of glued words
+franco-española	merge:franco-español	Feminine form of the adjective
+hatcher	drop	Surname or English word
+intcomex	drop	Company name
+los rastrojos	drop	Name of a criminal group
+mayr	drop	Surname
+nibbana	drop	Pali word, not established in Spanish (nirvana is)
+nuea	drop	Fragment of Thai place names
+paygol	drop	Company name
+realme	drop	Phone brand
+sonrío	merge:sonreír	Conjugated form filed as a lemma
+terminado	keep	Real noun meaning a finish, seen mostly as the heading "Terminados"
+womensecret	drop	clothing brand
+arafo	pending-names	town in Tenerife
+comms	drop	English abbreviation, mostly in names
+correze	pending-names	French department (Corrèze)
+gioiosa	drop	Italian word appearing only in names
+hyaluronate	merge:hialuronato	English spelling of an adapted word
+malaysian	drop	English word, mostly in airline and blog names
+metronome	drop	English word in product and app names
+purr	drop	English word used as a name
+rancor	drop	mainly the Star Wars creature, not established Spanish
+rubéol	merge:rubéola	truncated lemma; the text reads rubéola
+salceda	pending-names	place name (Salceda de Caselas and others)
+senesi	drop	Italian adjective ("of Siena"), only a fragment of the area name Crete Senesi and not a place name by itself; otherwise a surname
+socs	drop	specialist technical acronym (SoC, SOC)
+teilhard	drop	surname (Teilhard de Chardin)
+transactional	drop	English word in names
+viridiana	drop	person name or film title
+axio	drop	brand or media name (Axios, AXIO)
+catllar	pending-names	town in Tarragona
+chilón	pending-names	municipality in Chiapas
+comapedrosa	pending-names	mountain and natural park in Andorra
+figuras	merge:figura	plural filed as a lemma
+finísimas	merge:fino	regular superlative, feminine plural
+herrojo	pending-names	El Herrojo, a residential area near Marbella
+iterm	drop	software name
+jubrique	pending-names	village in Málaga
+nanoestructurados	merge:nanoestructurado	plural filed as a lemma
+pre-pagado	merge:prepagado	nonstandard hyphenated spelling
+relacionándola	merge:relacionar	gerund with clitic
+semiuniversale	merge:semiuniversal	broken lemma made from the plural semiuniversales
+teleco	keep	established colloquial clipping (telecos)
+tubemate	drop	app name
+vinuesa	pending-names	town in Soria
+ítems	merge:ítem	Plural filed as a lemma
+acure	drop	Cosmetics brand
+aguilares	pending-names	Town name (Aguilares)
+benaocaz	pending-names	Town in Cádiz
+chimbo	pending-names	Mostly place names (Chimbo, Chimbas, La Chimba); slang use is marginal
+confride	pending-names	Village of Confrides in Alicante
+coolsculpting	drop	Brand of cosmetic procedure
+cruci	merge:viacrucis	cut-off fragment of "vía crucis"; viacrucis is the one-word standard form
+cúllar	pending-names	Town in Granada
+dalamatia	pending-names	Name of a city, a mythical one from the Urantia texts
+damnoen	pending-names	Part of the Thai place name Damnoen Saduak
+fazana	pending-names	Town in Croatia (Fažana)
+gitlab	drop	Software brand
+iniciotraslado	drop	Web breadcrumb artefact (Inicio + Traslados)
+jynx	drop	Personal name or Latin genus
+lubriderm	drop	Cosmetics brand
+morea	pending-names	Mainly a place name (the Peloponnese); also a restaurant name
+netherland	pending-names	English form of a place name, also in a hotel name
+obvia	merge:obvio	Feminine of the adjective obvio
+pkzip	drop	Software name
+pre-ensamblado	merge:preensamblado	Hyphenated variant of the standard spelling
+quir	drop	Fragment, typo (quire) or obscure biblical name
+staci	drop	Personal name
+tead	drop	Company name (Teads)
+agaricus	drop	Raw Latin genus name
+alberche	pending-names	River name
+bergantiño	pending-names	From the place name Malpica de Bergantiños
+chb	drop	Code or model designation
+fanless	drop	English technical word, not established
+fncs	drop	Gaming tournament acronym
+fragile	merge:frágil	The Spanish uses are frágil(es) without the accent; the rest are English titles
+ganaderia	merge:ganadería	Missing accent
+kapla	drop	Toy brand
+laghouat	pending-names	City in Algeria
+lambro	pending-names	Mainly the Italian river Lambro; also a personal name
+mukhtar	drop	Mostly a personal name; the foreign common noun is a minority use
+munda	pending-names	Mainly the town in the Solomon Islands; also an ethnic group name
+pappa	drop	Surname or Italian word
+pruriens	drop	Latin species epithet (Mucuna pruriens)
+quad-cores	merge:quad-core	Plural of the tech loan filed as a lemma
+recom	drop	Company or product name
+simr	drop	Mix of Sikh term "simran" and a programme acronym, not a verb
+vallecitos	pending-names	Place in Mendoza
+veneziano	drop	Painters' names in Italian spelling
+aorus	drop	Brand
+bonneval	pending-names	French place name
+cessnock	pending-names	Australian town
+clamav	drop	Software name
+climate-kic	drop	Organisation name
+coordination	drop	English or French word, partly in an organisation name
+covas	pending-names	Mainly a Galician or Portuguese place, sometimes a surname
+demetra	drop	Personal and hotel name
+denisova	pending-names	cave and place name; the denisovano forms are misfiled here
+disputándose	merge:disputar	Gerund with clitic
+fnsp	drop	Virus code
+grandvalira-pas	drop	Cut-off ski resort name
+gráficar	merge:gráfico	Misaccented lemma; the forms are mostly "gráfica(s)"
+hwan	drop	Personal name
+inexcusables	merge:inexcusable	Plural filed as a lemma
+investigativa	merge:investigativo	Feminine adjective form filed as a lemma
+maldiv	pending-names	Fragment of the English "Maldives" (Maldivas)
+motoguadañas	merge:motoguadaña	Plural filed as a lemma
+partido liberal democrático	drop	Proper name of a political party
+penicillamine	drop	Specialist drug in English spelling
+pre-estreno	merge:preestreno	Non-standard hyphenated spelling
+quirúrgicas	merge:quirúrgico	Feminine plural filed as a lemma
+reemplazándo	merge:reemplazar	Misaccented gerund with clitic
+rupp	drop	Surname
+sait	drop	Name or acronym; also a form of French "savoir"
+seabreeze	drop	English business name
+seventy	drop	English word in hotel and product names
+sucina	pending-names	Town in Murcia
+tebi	drop	Mostly "Tebis", a software brand
+vitalgrana	drop	Company name
+viviscal	drop	Brand of hair supplement, not used as a common noun
+yuu	drop	Personal name
+a.m	keep	Standard Spanish time abbreviation "a. m.", which a learner needs
+aignan	pending-names	French town
+albons	pending-names	Town in Girona
+armie	drop	Personal name (Armie Hammer)
+asesorarl	merge:asesorar	Verb with clitic "asesorarles", cut off in the lemma
+bigorre	pending-names	French region, also in St-Pé-de-Bigorre
+cani	drop	Mix of names and foreign or unclear uses; slang "cani" is not shown to be the main reading
+cariprazine	drop	Specialist drug, in its English spelling
+carma	drop	Mostly a name; the "karma" variant is a small share of uses
+chilche	pending-names	Chilches, town in Castellón
+codi	drop	Brand, acronym or Catalan word
+codirectora	merge:codirector	Regular feminine noun for a person
+cross-platform	drop	English, not established in Spanish
+cseries	drop	Aircraft product name
+d-air	drop	Product name
+ductu	merge:ductus	Broken lemma of "ductus" (ductus arterioso)
+dywidag-systems	drop	Company name
+escullo	pending-names	Los Escullos, locality in Almería
+ferihegy	pending-names	Budapest locality that names the airport
+flippy	drop	Product and game name
+fotometr	merge:fotometría	Truncated lemma; every form is "fotometría"
+gádor	pending-names	Town in Almería
+hijahijo	drop	Doubled-word web artefact ("hijahija")
+hourglass	drop	English word in names and titles
+incanto	drop	Brand, venue or Italian word
+integrándo	merge:integrar	Gerund with clitics filed as its own lemma
+intersectoriale	merge:intersectorial	Plural filed as a lemma
+inumerable	merge:innumerable	Misspelling
+invíte	merge:invitar	Imperative with clitic filed as a lemma
+labores	merge:labor	Plural of "labor", including the needlework category
+lcis	drop	Specialist medical acronym
+lisastarx	drop	Web username
+manis	drop	Names (Manis, Manises) with no clear common-word reading
+montefeltro	pending-names	Italian historical region, also used as a family name
+novosti	drop	Name of a Russian news agency
+orcs	drop	English plural, seen in game titles and names
+orma	drop	mostly the ORMA brand; occasional misspelling of "horma"
+paladins	drop	English game title
+pesco	merge:pesca	forms are almost all "pesca", filed under a broken lemma
+piney	drop	nickname and part of English names
+pro-social	merge:prosocial	hyphenated misspelling of "prosocial"
+pruébame	merge:probar	imperative with clitic
+qxp	drop	file format code
+reservadar	merge:reservado	non-existent verb; every form is "Reservado"
+saciao	merge:saciar	"saciaos" is the imperative of saciar(se) with clitic, not a noun
+segob	keep	Mexican interior ministry, a household name
+socio-histórico	merge:sociohistórico	hyphenated spelling of "sociohistórico"
+sped	drop	abbreviation or English
+strictly	drop	English, in titles and names
+tomándo	merge:tomar	gerund with clitic
+trimipramine	drop	specialist drug in English spelling
+untold	drop	English, in titles
+x-none	drop	web artefact
+aluminio-madera	drop	ad hoc hyphenated compound
+andalou	drop	French word, in names
+anti-oxidación	merge:antioxidación	hyphenated misspelling of "antioxidación"
+aure	pending-names	mainly the Aure valley and Vielle-Aure; some hashtag noise
+banyere	pending-names	town of Banyeres
+bitoni	drop	proper name
+cabranes	pending-names	municipality in Asturias
+cartoons	drop	English plural; Spanish uses "dibujos animados"
+caxia	pending-names	Duque de Caxias, a Brazilian city
+chapingo	pending-names	Mexican town
+clarinex	drop	drug brand
+conocerl	merge:conocer	truncated verb with clitic ("conocerles")
+disfor	merge:disforia	truncated "disforia"
+disto	drop	product name (Leica Disto)
+diversified	drop	English, in company names
+dunning	drop	surname
+eberswalde	pending-names	German town
+educator	drop	English or Latin, in titles
+engrandeciéndose	merge:engrandecer	gerund with clitic
+gando	pending-names	place name (Gando airport and locality)
+gvn	drop	file-format code
+haciendolo	merge:hacer	gerund with clitic, missing accent
+indivi	drop	furniture product name
+jaculatorio	merge:jaculatoria	every form is the noun jaculatoria
+kois	merge:koi	plural of koi
+kyr	drop	product code
+linalool	merge:linalol	English spelling of linalol
+logista	drop	mostly the company Logista; the common noun is a small minority
+makemake	drop	proper name of a dwarf planet (and a deity)
+monselice	pending-names	Italian town
+nctn	drop	specialist acronym of an organisation network
+ofrécele	merge:ofrecer	verb with clitic
+olocau	pending-names	Spanish village
+orko	drop	name
+pedr	drop	mix of cut-off fragments and names, with no single clear lemma
+peloso	drop	mostly Italian names (La Pelosa)
+pinell	pending-names	place name (El Pinell de Brai)
+planetatecnico	drop	site name
+plist	drop	file extension
+pre-cargado	merge:precargar	hyphenated participle that only says what was done
+regulations	drop	English word
+rotas	merge:roto	feminine plural of roto filed as a lemma; no example shows a name use
+rows	drop	English word
+sixx	drop	surname or stage name
+squares	drop	English word
+thermoforming	drop	English word
+trolle	merge:trol	misfiled plural trolles of trol
+umwelt	drop	German word
+weka	drop	mostly the software name; the bird is a minority use
+wuzhou	pending-names	Chinese city
+acua	drop	part of brand and water park names, or a prefix fragment
+aimplas	drop	minor organisation
+alarico	drop	person name (also a mountain in one example)
+alfano	drop	surname and brand
+amplitude	drop	mostly names; non-Spanish form
+applicator	drop	English word in product names
+bans	drop	English plural or part of French names
+bila	pending-names	mainly part of the place name Bila Tserkva
+buzita	drop	Obscure biblical gentilic (Elihu "el buzita", Job), mis-tagged as a verb and of no use to a learner
+# 2026-12-24 flagged: new arrivals on the final count
+cándido	keep	Real adjective (naive); the lowercase uses meet the one-third bar despite the name Cándido; some forms are the fungus cándida
+albufera	pending-names	Mostly the Albufera of Valencia; the common noun (lagoon) is only about 14% of written forms
+pira	keep	Real noun (pyre); counted forms are names plus misfiled pirita, and merging would remove pira
+cornucopia	keep	Real noun (horn of plenty), mistaken for a name
+cadalso	keep	Real noun (scaffold), with a large share of lowercase uses
+quichua	keep	Language and people name, a common word in Spanish
+tibor	drop	Almost all the personal name Tibor; the jar sense is marginal
+posclásico	keep	Real adjective and period term
+fansub	drop	Niche anime-community English loan, not established for learners
+ecotasa	keep	Real noun (eco-tax), mistaken for a name
+liberado	merge:liberar	Participle that only says what was done
+tranco	pending-names	Mostly the place Tranco (de Beas), 37 of 44 forms capitalised; the common noun (long stride) is well under a third of uses, and some lowercase "trancos" are a Star Wars species
+trapisonda	keep	Real noun (brawl, scheme); lowercase uses reach about a third, the rest mostly Trebizond
+warao	keep	People and language name, a common word in Spanish
+despaletizador	keep	Real technical noun (depalletiser), not brand or template text
+ponceño	keep	Place adjective (from Ponce), which keeps its own entry
+telecargar	drop	Gallicism for descargar, mostly from repeated template text on translated sites
+# 2026-12-24 full read: fifth pass
+gulasch	merge:gulash	German spelling filed as lemma (text writes "goulash"); Spanish adapted form is gulash
+chaquetita	merge:chaqueta	regular diminutive
+chinar	merge:chino	broken verb lemma; mostly lowercase "china", read as the feminine of chino
+colaías	drop	biblical personal name
+conestoga	drop	English proper name
+criminar	merge:crimen	forms are mostly "crimines", a misspelt plural of crimen
+crouzet	drop	brand
+dass	drop	personal name
+decleor	drop	cosmetics brand
+densitometr	merge:densitometría	cut-off fragment with an obvious full word
+dialers	drop	English plural, technical
+e-mailing	drop	English marketing jargon, not established like email
+engruesar	merge:engrosar	wrong infinitive built from the stem-changed forms of engrosar
+estados-unidos	pending-names	country name, hyphenated
+forzieri	drop	retail brand
+frente farabundo martí para la liberación nacional	drop	name of a political party, not a public institution
+hispacold	drop	company
+igd	drop	specialist abbreviation with mixed meanings
+iisd	drop	minor organisation acronym
+isro	drop	foreign agency acronym
+jaimas	merge:jaima	plural filed as lemma
+jfi	drop	file extension code
+kinloch	pending-names	mostly a place name (Kinloch, Kinloch Rannoch)
+landmarks	drop	English plural
+leguizamo	drop	surname
+ligerísimo	merge:ligero	regular superlative
+metamorphosis	drop	English/Latin spelling, mostly in names
+moffs	drop	fictional Star Wars title
+mseg	merge:milisegundo	abbreviation of a listed word
+multirotor	merge:multirrotor	misspelling with a single r
+muting	drop	English technical word
+niggas	drop	English slur
+nolo	drop	name or Latin fragment (nolo contendere)
+normand	drop	French word or surname
+orchidea	drop	Italian word, mostly in hotel names
+otros	merge:otro	inflected form with a stray hyphen
+oyonnax	pending-names	French town
+pancito	merge:pan	regular diminutive
+permanence	merge:permanecer	Examples are a misspelling of "permanece"
+photorec	drop	Software name
+printf	drop	Programming function
+propdfelement	drop	Product name
+purolator	drop	Brand name
+qcc	drop	Unexplained abbreviation with no examples
+quedémo	merge:quedarse	Cut fragment of "quedémonos" (quedarse con)
+receipt	drop	English word not established in Spanish
+restoranes	merge:restorán	Plural filed as a lemma
+rlh	drop	Company abbreviation
+roamer	drop	English word or product name, not established
+sandspit	pending-names	Place name (town, islands)
+saveurs	drop	French word in company names
+siddhi	drop	Specialist Sanskrit term, not established in Spanish
+sisnet	drop	Product name
+skorpio	drop	Mostly a cruise-ship or brand name (M/N Skorpios III, Skorpio, SKORPIO); the Greek island Skorpios is only part of the uses and is not the lemma's form
+slagelse	pending-names	Danish town
+sujetalibro	merge:sujetalibros	Established form is the invariable "sujetalibros"
+tagger	drop	English word or software name
+terrestrial	drop	English word
+trabajos	merge:trabajo	Plural with a stray hyphen
+tratados	merge:tratado	Plural filed as a lemma
+trigonometr	merge:trigonometría	Truncated fragment with an obvious target
+tripura	pending-names	Indian state
+truconnect	drop	Company service name
+usdirectory	drop	Website name
+varenne	pending-names	Mostly French place (La Varenne), also in hotel names
+wetrans	drop	Product name
+zurito	drop	Mostly the surname Zurita; the drink sense is under a third
+adaptogénica	merge:adaptogénico	Regular feminine or plural of an adjective
+akk	drop	Unexplained abbreviation
+alguaire	pending-names	Catalan town
+aliarno	merge:aliarse	Fragment of "aliarnos"
+aléjense	merge:alejarse	Imperative with clitic
+antolin	drop	Surname and company name
+autoajustabl	merge:autoajustable	Truncated fragment
+avar	merge:ávaro	Mostly "ávaros" (Avars); "AVAR" company uses are misfiled
+bangl	drop	Band name (The Bangles) or English word
+beagl	merge:beagle	cut-off form of the breed name, counted from "beagles"
+binar	drop	broken lemma from a mix of "bines", "bina" and "BINA", with no clear real word
+bolvir	pending-names	Catalan town
+cabinada	merge:cabinado	regular feminine of the adjective
+capucine	drop	French name (Boulevard des Capucines, Louis Vuitton bag)
+caslano	pending-names	Swiss town
+chancery	drop	English word in names (Chancery Lane, Apple Chancery)
+choapa	pending-names	Las Choapas and the Choapa valley
+cietac	drop	specialist arbitration body acronym
+cocalera	merge:cocalero	regular feminine of the adjective
+comunicarl	merge:comunicar	verb with clitic ("comunicarles"), cut off
+coombe	drop	proper name
+cossio	drop	surname
+cptcam	drop	brand name
+cror	merge:crore	clipped form of the Indian unit "crore"
+dayspirit	drop	brand name
+dbus	drop	software name and a city bus company
+ddpc	drop	specialist chemical abbreviation
+decléor	drop	cosmetics brand
+dedicándo	merge:dedicarse	gerund with clitic and a stray accent
+deputy	drop	English word in job titles
+desarrolar	merge:desarrollar	misspelling
+desmotar	keep	real verb (to gin cotton), mostly seen as "desmotado" and "desmote"
+dimetil	drop	chemical name element used only in specialist compound names
+discontinued	drop	English word
+eligibility	drop	English word
+elven	drop	English word or a French town name in product and listing text
+envíenoslo	merge:enviar	verb with clitics
+espóradas	pending-names	the Sporades islands
+established	drop	English word
+estétíca	merge:estética	misplaced accent
+etoil	drop	French fragment in names
+feromonas	merge:feromona	plural filed as a lemma
+fired	drop	English word
+formas-de-vida	drop	Hyphenated plural phrase, a stylised spelling from philosophical texts; not a word, and "forma de vida" is a transparent phrase rather than a clear unit entry to merge into
+francesinha	drop	Portuguese dish name not established in Spanish
+fuensaldaña	pending-names	Place name (municipality in Valladolid), left to the reviewed place-name list
+# 2026-12-24 flagged: fifth pass
+bunraku	keep	Common noun for Japanese puppet theatre, an established loan mistaken for a name
+chino-inglés	drop	Hyphenated compound, here from a dictionary title (Chino-Inglés)
+copaiba	keep	Real Spanish word (tree and its balsam oil), mistaken for a name
