@@ -11365,7 +11365,7 @@ Wall Street Journal	drop	Latin-script foreign title
 ь	drop	single letter fragment
 грудничка	merge:грудничок	oblique case
 возьметнуть	merge:взять	broken lemma; form возьмет
-ведом	keep	correct nominative of the noun in с ведома / без ведома; ведома is an oblique form, so it can't be the merge target
+ведом	merge:ведомый	Two words mixed; forms other than «ведома» appear to be the majority and belong to ведомый (was keep: correct nominative of the noun in с ведома / без ведома; ведома is an oblique form, so it can't be the merge target)
 сосудистой	merge:сосудистый	oblique form of adjective
 макс	drop	short name/abbreviation with no examples and several readings
 приобретаемый	merge:приобретать	participle under its verb
@@ -29628,3 +29628,12 @@ Audi A6	drop	car brand and model in Latin script
 волнуться	merge:волноваться	broken infinitive
 отгороженный	merge:отгородить	participle that only says what was done
 учтём	merge:учесть	conjugated form
+# 2026-12-24 recount with lemma release 1.25.0: older merges that now ran against a later one (the later decision stands)
+дак	merge:так	314 of 340 forms and all the examples are the colloquial particle «дак», a nonstandard variant of «так» ("so, then"); the Dacian ethnonym is a small minority (rule 12), to be logged for the lemmatiser (was keep: particle; даки (nearly all forms дак) merges here (was merge:даки))
+бустер	keep	standard spelling; бустёр merges here (was merge:бустёр)
+компьютеризированный	keep	names a quality, and only the participle occurs; компьютеризировать merges here (was merge:компьютеризировать)
+# 2026-12-24 recount with lemma release 1.25.0: last arrivals
+скачущий	merge:скакать	Ordinary participle that only describes the action
+холти	merge:холдем	Broken lemma; nearly all occurrences are the established loan холдем
+# 2026-12-24 recount with lemma release 1.25.0: ведом and ведомый pointed at each other
+ведомый	keep	forms of ведомый (about 2,000 of 3,264) outnumber ведома (1,222); ведом merges here, ведома is logged for the lemmatiser (was merge:ведом)
