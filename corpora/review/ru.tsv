@@ -9,7 +9,7 @@
 Москва	pending-names	city
 Украина	pending-names	country
 Том	merge:тот	most forms are the pronoun in в том / к тому (тот, neuter то); the noun том "volume" and the name Tom are the minority, logged (was drop: first name; examples absent, forms том/тома are mostly the common noun "volume" but the lemma as written is the name)
-РФ	merge:Россия	abbreviated place name goes to the place's nominative (rule 10); the names list then decides Россия (was keep: national institution/state name in Russian form)
+РФ	keep	everyday acronym, kept like США and СНГ (was merge:Россия: abbreviated place name goes to the place's nominative (rule 10); the names list then decides Россия (was keep: national institution/state name in Russian form))
 лечение	keep	real word
 договор	keep	real word
 из-за	keep	real hyphenated preposition
@@ -9853,7 +9853,7 @@ Wall Street Journal	drop	Latin-script foreign title
 полученный	merge:получить	participle, not lexicalised
 производится	merge:производиться	conjugated form of the -ся verb
 согласен	keep	learner form listed in the guide (was merge:согласный: short forms of согласный)
-флеш	drop	mainly the Flash product name in "флеш игры", not a standalone study word (was keep: established loan (флеш-память))
+флеш	keep	established loan for Flash (флеш-игры, флеш-плеер); флэш is a spelling variant (was drop: mainly the Flash product name in "флеш игры", not a standalone study word (was keep: established loan (флеш-память)))
 распространенный	merge:распространённый	е spelling of распространённый
 емкость	merge:ёмкость	е spelling of ёмкость
 мед	merge:мёд	е spelling of мёд
@@ -27999,7 +27999,7 @@ The Washington Post	drop	Latin-script foreign newspaper title
 газель	keep	real noun (animal, also the everyday van)
 мегафон	keep	real common noun (megaphone), also used as a brand
 ось	keep	ordinary noun; only the tag is wrong
-Минеральные Воды	merge:вода	forms and examples are the common phrase "mineral water", not the town
+Минеральные Воды	merge:минеральная вода	most listed forms (минеральной воды, минеральная вода) are the drink, a set phrase learners meet; plain вода loses the meaning, and the town is the minority (rule 12) (was merge:вода: forms and examples are the common phrase "mineral water", not the town)
 горючий	keep	real adjective; most forms are adjectival, though some may be the noun горючее
 все	merge:весь	все/всем are forms of the pronoun, wrongly tagged as a proper noun
 Блок	merge:блок	wrongly capitalised common word
@@ -28037,13 +28037,13 @@ The Washington Post	drop	Latin-script foreign newspaper title
 трус	keep	common noun (coward) with clear uses of its own (трус, трусом); the трусы forms are logged
 цитрусовые	keep	Substantivised plural with its own meaning (citrus fruits)
 мамин	keep	Possessive adjective, a normal learner word
-гост	drop	Abbreviation ГОСТ written in lower case
+гост	keep	ГОСТ, the state standard, is an acronym adults meet in everyday life (was drop: Abbreviation ГОСТ written in lower case)
 контрольная	merge:контрольный	Majority form контрольной in the examples is adjectival
 верста	keep	dictionary noun with its own forms (верст, верстах); the вёрстка forms are logged
 суставный	merge:суставной	Standard dictionary form is суставной
 беспрепятственный	merge:беспрепятственно	Majority form is the adverb, which is its own lemma
 органичный	merge:органично	Majority form is the adverb, which is its own lemma
-кий	drop	Forms mostly киев, кой, кими are other words or names, so the entry is junk
+кий	merge:Киев	largest form киев (941) is the city; cue forms кий/кия are only about 430 of 2,922, the rest is кой/кими noise (rules 10, 12) (was drop: Forms mostly киев, кой, кими are other words or names, so the entry is junk)
 мена	drop	Mostly fragments (ме, мен); the real noun мена is a tiny share
 эконом	keep	Colloquial word for economy class or an economy category, used on its own
 авангард	keep	Common noun (vanguard, avant-garde)
@@ -28289,7 +28289,7 @@ The Washington Post	drop	Latin-script foreign newspaper title
 приват	drop	Slang clipping or bank-name fragment
 шампанский	merge:шампанское	Forms are inflections of the noun
 нижневартовский	merge:Нижневартовск	Mostly forms of the city name
-свить	drop	Forms are mostly garbled or belong to other words
+свить	merge:свита	the forms and examples are mainly свита (в свите); the rest is a brand and fragments (was drop: Forms are mostly garbled or belong to other words)
 глубь	keep	Ordinary noun
 обязание	keep	Real legal noun, used as such in the examples
 беркут	keep	Ordinary bird name
@@ -29734,3 +29734,4 @@ Audi A6	drop	car brand and model in Latin script
 днепропетровск	merge:Днепропетровск	place name written in lower case
 заполярье	merge:Заполярье	place name written in lower case
 Терек	pending-names	river, on the names list (was merge:терек)
+гост	merge:ГОСТ	one word in two spellings; kept as the lemmatiser writes it most often (was keep)
