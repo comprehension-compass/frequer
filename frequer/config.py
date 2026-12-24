@@ -56,7 +56,8 @@ class Hygiene(Strict):
 class JunkConfig(Strict):
     """The junk-filter heuristics (``frequer/junk.py``); a rule runs only when listed in ``rules``."""
 
-    rules: list[Literal["diversity", "citation", "foreign", "shape", "propn_band", "propn_usage"]] = Field(
+    rules: list[Literal["diversity", "citation", "foreign", "shape", "propn_band", "propn_usage",
+                        "respelled"]] = Field(
         default_factory=list)
     #: Merge an unaccented spelling into the lemma owning its accented spelling when that is this many
     #: times as frequent (None: no accent merges; languages without accents leave it off).
@@ -84,6 +85,8 @@ class JunkConfig(Strict):
     #: where two kanji is an ordinary word, one character).
     short_max_length: int = 2
     short_zipf_min: float = 3.5
+    #: Flag a lemma when another with the same letters, marks aside, is this many times as frequent (the respelled rule).
+    respelled_ratio: float = 10
     propn_drop: float = 0.9
     propn_keep: float = 0.2
     #: Where ``propn_band`` takes its evidence: ``case`` (capitalisation in running text, the case tally) or

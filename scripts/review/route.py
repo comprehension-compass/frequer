@@ -1,4 +1,4 @@
-"""Merge the counts once (cached), apply frequer's filters, write routed.tsv and removed.tsv (no snapshot).
+"""Merge the counts once (cached), apply frequer's filters, write routed.tsv, units.txt and removed.tsv (no snapshot).
 
 removed.tsv holds every lemma the model wrote that is not on the list and is at least as frequent as the last word
 on it: what happened to it, where its count went and why. Copy the final one to ``full/<lang>/removed.tsv``.
@@ -45,6 +45,9 @@ with (work / "routed.tsv").open("w", encoding="utf-8") as fp:
         fp.write(f"{r.rank}\t{r.lemma}\t{r.action}\t{st.freq}\t{snapshot.majority(st.pos, 'X')}\t"
                  f"{json.dumps(dict(st.forms.most_common(5)), ensure_ascii=False)}\t"
                  + "; ".join(f"{a}: {b}" for a, b in r.flags) + f"\t{kept}\n")
+(work / "units.txt").write_text("".join(
+    f"{r.lemma}\n" for r in flt.routed if " " not in r.lemma and snapshot.unit_kind(merged.lemmas[r.lemma].kinds)),
+    encoding="utf-8")
 window = []
 for r in flt.routed:
     if sum(x.action in KEPT for x in window) >= cfg["window"]:
