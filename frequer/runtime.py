@@ -350,7 +350,11 @@ class Runtime:
         # A release that lists endings (Indonesian -nya, Finnish -ni; Honeyeater ``nlp/unit_endings.py``) makes
         # any word that carries one a one-token compound. That compound is not a word to rank: it counts as
         # the word the ending is written on (bukunya -> buku), which is the token's own lemma.
+        # Arabic's come from its word speller (``nlp/word_speller.py``: كتابها -> كِتَاب).
         suffixes = {e.part for e in getattr(getattr(self.units_release, "settings", None), "endings", ())}
+        speller = getattr(self.lemmatiser.release, "speller", None)
+        if speller is not None:
+            suffixes |= set(speller.rules.endings)
 
         def is_ending(k: int) -> bool:
             return endings and k > 0 and lemmas[k] == lemmas[k - 1] and words[k] != lemmas[k]
@@ -367,16 +371,18 @@ class Runtime:
             else:
                 kind = unit.type
             k = idx[0]
+            pos = pos_of[offset]
             if kind == "compound1" and unit is not None and unit.parts and unit.parts[-1] in suffixes:
                 if split_key(lemmas[k])[0] in SKIP_LEMMAS:
                     continue
-                kind, lemma = "word", lemmas[k]
+                # The word's own tag, not the compound's (ضربها "he hit her" is a VERB).
+                kind, lemma, pos = "word", lemmas[k], upos[k]
             entry = inventory.get(lemma)
             reading = str(getattr(entry, "reading", "") or "")
             source = getattr(entry, "reading_source", "")
             host = len(idx) == 1 and lemma == lemmas[k] and is_ending(k)
             sent.occurrences.append(Occurrence(
-                lemma=lemma, kind=kind, surface=" ".join(words[i] for i in idx), pos=pos_of[offset],
+                lemma=lemma, kind=kind, surface=" ".join(words[i] for i in idx), pos=pos,
                 tokens=idx, reading=reading, reading_source=str(getattr(source, "value", source) or ""),
                 host=host,
             ))

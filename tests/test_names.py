@@ -29,3 +29,10 @@ def test_a_name_cut_into_tokens_no_unit_covers_is_multiword() -> None:
     spellings = {"近畿地方": "近畿地方", "京都": "京都"}
     p = names.plan(spellings, [], [], {"京都": "京都"}.get, fold_case=False, split={"近畿地方"}.__contains__)
     assert p.multiword == ["近畿地方"] and p.bare == ["京都"]
+
+
+def test_a_filed_under_lemma_the_review_rejected_never_returns_through_a_name() -> None:
+    spellings = {"po": "Po", "abidjan": "Abidjan"}
+    p = names.plan(spellings, [], ["p"], {"Po": "p", "Abidjan": "abidja"}.get, fold_case=False,
+                   rejected={"p", "abidja"})
+    assert p.filed == [] and p.appended() == ["Abidjan", "Po"]

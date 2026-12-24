@@ -69,8 +69,8 @@ def apply(manifest: Manifest, merged: Merged, weights: Mapping[str, float], scor
     if jc.accent_ratio:
         taken = {m.source for m in merges}
         vetoed = {k for k, (d, _r) in out.review.decisions.items() if d == "keep"} if out.review else set()
-        merges += [m for m in junk.accent_merges(merged.lemmas, jc.accent_ratio, jc.fold_maps)
-                   if m.source not in taken and m.source not in vetoed]
+        merges += junk.retarget([m for m in junk.accent_merges(merged.lemmas, jc.accent_ratio, jc.fold_maps)
+                                 if m.source not in taken and m.source not in vetoed], reviewed)
     out.merges = splits + junk.apply_merges(merged, merges)
 
     ranked = rank_rows(build_rows(merged, weights), score)

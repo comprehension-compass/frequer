@@ -54,7 +54,8 @@ language's `full/<lang>/junk-review.md`, in the same commit. The es, de and ja f
   earlier decision stands unless the round is a re-decision under a new ruling (`--redecide`, which keeps the old
   decision in the reason). A round with an undecided lemma is refused.
 * **Unflagged triage.** `screen.py` sends the unflagged keeps (batches of 250, no examples) to two screeners;
-  anything either lists is a candidate, except the release's own entries (units, homograph keys, learnable names).
+  anything either lists is a candidate, except the release's own entries (units, homograph keys, learnable names;
+  `route.py` lists the units written without a space, Arabic بِسُرْعَة, in `units.txt`).
   Candidates then go through the full protocol with the unflagged rules.
 * **Reading the whole list** (`docs/JUNK-CHECK.md`). `screen.py --pool every` over every entry, then `--pool removed`
   over `removed.tsv`; suspects go through the full protocol with `--redecide`.
