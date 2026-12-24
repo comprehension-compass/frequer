@@ -5,6 +5,27 @@ text and Tatoeba) is being cleaned. **The loaded list is the learnable set: anyt
 anything not on it is ignored by the app.** Each lemma below was flagged by an automatic heuristic. You
 decide what happens to it. The flag says why it was sent; it is evidence, not a verdict.
 
+**What the lemmatiser guide gives its own lemma** (guide v3.99, 2026-12-24; it wins over any older example or
+ruling below). The test: a word that dictionaries list as its own headword and learners learn as a separate word is
+a lemma. Nothing is reduced to a root for its own sake.
+- **Feminine nouns for people and animals take the masculine** when they follow the regular pattern (an added *-in*,
+  with or without an umlaut, dropping the masculine's final *-e* or *-er*): *Lehrerin*, *Ärztin*, *Köchin*,
+  *Kollegin*, *Französin*, *Freundin*, *Königin*, *Hündin*, *Bundeskanzlerin*, *Herstellerin* are `merge:` the
+  masculine (Lehrer, Arzt, Koch, Kollege, Franzose, Freund, König, Hund, Bundeskanzler, Hersteller). Their own
+  lemma, `keep`: *-essin* words (Prinzessin, Äbtissin), words whose masculine is rare or means something else
+  (Näherin, Schneekönigin), and feminines not made with *-in* (Frau, Mutter, Schwester, Tochter, Witwe, Hebamme).
+- **Participles with their own lemma** as adjectives or adverbs, `keep`: those dictionaries list with a meaning of
+  their own (bekannt, verheiratet, ausgezeichnet, hervorragend, grundlegend, überragend, naheliegend, umliegend,
+  verheerend, aufgeweckt, ausverkauft, begabt, beleidigt, bewaffnet, eingebildet, entschlossen, entsetzt, erstaunt,
+  gelangweilt, gewohnt, renommiert, überfüllt, übertrieben, verborgen, verliebt, vertraut, verwirrt, vorbestraft).
+  A transparent participle that only says what was done stays with its verb, `merge:` the verb (umgerechnet →
+  umrechnen, getrennt → trennen, gelagert → lagern).
+- **Nominalised infinitives** name the activity and take the verb (das Fahren, Eintreffen, Einschreiten → `merge:`
+  the verb); lexicalised ones keep their own entry (Essen, Leben, Vermögen).
+- *welch-* forms → welcher. Names of one particular body (Bundestag, Bundesrat) are names; nouns any state can have
+  (Bundesregierung, Landtag, Regierung) are ordinary nouns, `keep`.
+- Multi-word entries and prefixed lemmas from the release are its units and are right as they stand.
+
 **Decisions** (exactly one per lemma):
 - `keep`: a real German word (or an established loan) a learner would want on the list.
 - `drop`: junk for a learner's list (see below).
