@@ -6,7 +6,9 @@ Below are lemmas (lemma, POS tag, how it is written in text). Most are fine. Lis
 - a foreign word (English, Swedish, other) that is not an established loan in Finnish;
 - an inflected or broken form filed as a lemma, when the dictionary form differs: a case, plural or possessive form of a
   noun or adjective (talossa, lapsien, kotimaamme), a wrong stem (käde for käsi, kaduu for katu, työpaikko for työpaikka), a
-  conjugated verb (tehdään, sanoisi), a verb that does not exist, a participle that only says what was done (tehty, käytettävä);
+  conjugated verb (tehdään, sanoisi), a verb that does not exist, a participle that only says what was done (tehty,
+  käytettävä), a noun in -minen that is just the verb (tekeminen, laulaminen; not osaaminen, asuminen, tapaaminen);
+- a word that still holds a possessive ending or an add-on (oppaamme, käytössänne, mietitkö), a comparative or superlative (suurin, useampi);
 - a misspelling, missing dots (paiva, tyo), wrong vowel harmony, a wrongly capitalised common word (Kauppa), a spoken spelling of a
   standard word (mä, oon, sit);
 - pieces of longer words cut off or run together, garbled text;

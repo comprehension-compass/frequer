@@ -11,22 +11,31 @@ clitics (-kin, -kaan, -ko, -han, -pa) taken off. Proper nouns keep their capital
 `#` tells two words apart (tavata#meet). Multi-word entries (`olla pakko`, `saada + infinitiivi`) are the
 release's units: `keep` unless clearly broken.
 
-**What the lemmatiser guide gives its own lemma** (guide v3.94 §13, 2026-12-24; it wins over any older example or
+**What the lemmatiser guide gives its own lemma** (guide v3.99 §13, 2026-12-24; it wins over any older example or
 decision). The test: a word that dictionaries list as its own headword and learners learn as a separate word is a
 lemma. Nothing is reduced to a root. So these are right as they stand, `keep`:
 - **Compound words**, however transparent, when Finnish really uses them (työpaikka, jalkapallo, kirjastokortti,
   hyvinvointivaltio), and words built with an ending (ystävyys, kirjasto, opettaja, suomalainen, työtön, nopeasti,
-  tutkimus, laulaminen where it is a noun such as osaaminen, asuminen).
+  tutkimus).
 - **Verbs with their own ending**: puhua, puhella, puhuttaa, istahtaa and muuttua/muuttaa are all separate verbs.
+- **Nouns in -minen only when they have a sense of their own**: tapaaminen "appointment", syöminen "food", juominen "drink",
+  kuuleminen "hearing", osaaminen "know-how", asuminen "housing". Any other is the verb: `merge:` it (tekeminen → tehdä,
+  laulaminen → laulaa, vuokraaminen → vuokrata). Inside a compound it stays (vuoroasuminen).
 - **Participles that name a quality or a person**: kiinnostava, väsynyt, tunnettu, luotettava, suosittu, johtava,
-  kestävä, seuraava, viimeinen, kuollut, syytetty, tehtävä. A participle that only says what was done merges into its
+  kestävä, seuraava, sopiva, riittävä, merkittävä, huomattava, yllättävä, toimiva, vaativa, suljettu, sallittu, kielletty,
+  kokenut, huolestunut, kuollut, syytetty, epäilty, tehtävä. A participle that only says what was done merges into its
   verb (tehty → tehdä, käytettävä → käyttää, olleet → olla).
-- **Fixed adverb and postposition forms** dictionaries list: kotona, ulkona, mukana, lopulta, aikana, jälkeen,
-  mielestä, takia, käynnissä, kunnossa, voimassa, itse asiassa.
-- **Every personal, demonstrative and question pronoun** in its basic form, and the question forms ollako, onko if the release files
-  them so. *en, et, ei, emme, ette, eivät* are all ei.
-- **Comparatives and superlatives** merge into the basic adjective or adverb, except parempi, paras, enemmän, eniten, vähemmän, vähiten,
-  useampi, useimmat, mieluummin, viimeistään, ensimmäinen and forms with a meaning of their own.
+- **Fixed adverb and postposition forms** dictionaries list: kotona, kotiin, kotoa, ulkona, ulos, mukana, lopulta, aikana,
+  jälkeen, mielestä, takia, käynnissä, kunnossa, voimassa, raskaana, vahingossa, liikkeellä, esillä, saataville, samalla, oikealle, ilmaiseksi,
+  yhteydessä, perusteella. (*menossa, tulossa* are the nouns meno, tulo.)
+- **Every personal, demonstrative and question pronoun** in its basic form. *en, et, ei, emme, ette, eivät* are all ei;
+  the command *älä, älkää* is älä.
+- **A word with a possessive ending or an add-on counts as its base word**: *oppaamme* → opas, *käytössänne* → käytössä,
+  *mietitkö* → miettiä, *minäkin* → minä. Words with a meaning of their own keep the ending: kuitenkin, ainakin, tietenkin,
+  jokin, kukaan, myöskään, yhteensä, yleensä, puolestaan, kokonaan, oikeastaan, enintään, huolissaan, keskenään.
+- **Comparatives and superlatives** merge into the basic adjective or adverb (suurin → suuri, useampi and useimmat →
+  usea, nopeammin → nopeasti, useammin → usein), except parempi, paras, enemmän, eniten, vähemmän, vähiten, paremmin, parhaiten,
+  myöhemmin, aikaisemmin, aiemmin, mieluummin, mieluiten, pikemmin, viimeistään, ensimmäinen, viimeinen and forms with a meaning of their own.
 - **Plural-only words** and plurals with their own meaning: housut, sakset, häät, hautajaiset, kasvot, varat, työolot, olympialaiset,
   aivot, markkinat, vaalit, tiedot stays under tieto.
 
@@ -65,8 +74,7 @@ loans, in the way Finnish writes them (blogi, treenata, brändi, show, design, o
 obvious (minä, sinä, olla, kanssa, sitten, tämä, nuo → tuo). Colloquial words with no standard twin `keep` (kännykkä, leffa,
 fiilis, kiva, tyyppi, duuni). Older spellings merge into today's word (*tahi* → tai, *kaikki* stays).
 
-**Abbreviations**: `merge:` into the full word when it is obvious (*esim* → esimerkiksi, *mm* → muun muassa only if the release
-lists it, otherwise `drop`), otherwise `drop`. Unit symbols (kg, km, cm, kpl, eur) `drop`.
+**Abbreviations**: `merge:` into the full word when it is obvious (*esim* → esimerkiksi, *mm* → muun muassa, *n* → noin), otherwise `drop`. Unit symbols (kg, km, cm, kpl, eur) `drop`.
 
 **Adult and sex-industry words**: keep the ones a learner meets in ordinary reading (seksi, porno); drop spam and jargon that only web
 spam makes frequent. Slurs `drop` as a class; everyday swear words (vittu, perkele, paska) `keep`.
@@ -81,14 +89,14 @@ its basic form. `keep` when dictionaries list exactly that form; `merge:` when t
 **Low diversity** (flag `diversity`: concentrated in few documents): `drop` template, shop, spam or casino text; `keep` real words even when the
 examples are spammy.
 
-**Spelled numbers**: a lemma made only of number words is `drop` unless it is one of 0-30, the tens, sata, the hundreds, tuhat, miljoona, miljardi;
+**Spelled numbers**: a lemma made only of number words is `drop` unless it is one of 0-30, the tens, sata, tuhat, miljoona, miljardi, biljoona;
 ordinals 1-30 and number-derived ordinary words (puoli, kaksikko, kymmenkunta, kolmasosa) decide normally.
 
 **Inflected forms and broken lemmas** (fragments are merged, not dropped):
 - A noun, adjective or pronoun filed under a case, plural or possessive form (*talossa, lapsien, kotimaamme*): `merge:` the nominative singular.
 - A wrong stem, where consonant gradation or the stem vowel was undone wrongly (*kaduu* → katu, *käde* → käsi, *vesii* → vesi, *lammpu* → lamppu): `merge:` the
   right word.
-- A conjugated, passive or infinitive form filed as a lemma (*tehdään, menossa* is meno, *sanoisi*): `merge:` the verb or, for the listed fixed forms, the adverb.
+- A conjugated, passive or infinitive form filed as a lemma (*tehdään, sanoisi, lukemassa*): `merge:` the verb or, for the listed fixed forms, the adverb.
 - A compound whose last part is still inflected or wrong (*työpaikko* → työpaikka): `merge:` it.
 - Vowel harmony mistakes (*päivakoti* → päiväkoti) and missing dots (*tyo* → työ, *paiva* → päivä): `merge:`.
 - Garbled letters or a cut-off piece: `merge:` the real word when it is obvious, otherwise `drop`.

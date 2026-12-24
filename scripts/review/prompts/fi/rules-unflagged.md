@@ -7,22 +7,31 @@ decide what happens to it. The reader's note is a hint, not a verdict; most of t
 **Decisions** (exactly one per lemma): `keep`; `drop`; `merge:<lemma>` (the right lemma, as Finnish writes it); or
 `pending-names` (a place name, which a separate reviewed list decides).
 
-**What the lemmatiser guide gives its own lemma** (guide v3.94 §13, 2026-12-24; it wins over any older example or
+**What the lemmatiser guide gives its own lemma** (guide v3.99 §13, 2026-12-24; it wins over any older example or
 decision). The test: a word that dictionaries list as its own headword and learners learn as a separate word is a
 lemma. Nothing is reduced to a root. So these are right as they stand, `keep`:
 - **Compound words**, however transparent, when Finnish really uses them (työpaikka, jalkapallo, kirjastokortti,
   hyvinvointivaltio), and words built with an ending (ystävyys, kirjasto, opettaja, suomalainen, työtön, nopeasti,
-  tutkimus, laulaminen where it is a noun such as osaaminen, asuminen).
+  tutkimus).
 - **Verbs with their own ending**: puhua, puhella, puhuttaa, istahtaa and muuttua/muuttaa are all separate verbs.
+- **Nouns in -minen only when they have a sense of their own**: tapaaminen "appointment", syöminen "food", juominen "drink",
+  kuuleminen "hearing", osaaminen "know-how", asuminen "housing". Any other is the verb: `merge:` it (tekeminen → tehdä,
+  laulaminen → laulaa, vuokraaminen → vuokrata). Inside a compound it stays (vuoroasuminen).
 - **Participles that name a quality or a person**: kiinnostava, väsynyt, tunnettu, luotettava, suosittu, johtava,
-  kestävä, seuraava, viimeinen, kuollut, syytetty, tehtävä. A participle that only says what was done merges into its
+  kestävä, seuraava, sopiva, riittävä, merkittävä, huomattava, yllättävä, toimiva, vaativa, suljettu, sallittu, kielletty,
+  kokenut, huolestunut, kuollut, syytetty, epäilty, tehtävä. A participle that only says what was done merges into its
   verb (tehty → tehdä, käytettävä → käyttää, olleet → olla).
-- **Fixed adverb and postposition forms** dictionaries list: kotona, ulkona, mukana, lopulta, aikana, jälkeen,
-  mielestä, takia, käynnissä, kunnossa, voimassa, itse asiassa.
-- **Every personal, demonstrative and question pronoun** in its basic form, and the question forms ollako, onko if the release files
-  them so. *en, et, ei, emme, ette, eivät* are all ei.
-- **Comparatives and superlatives** merge into the basic adjective or adverb, except parempi, paras, enemmän, eniten, vähemmän, vähiten,
-  useampi, useimmat, mieluummin, viimeistään, ensimmäinen and forms with a meaning of their own.
+- **Fixed adverb and postposition forms** dictionaries list: kotona, kotiin, kotoa, ulkona, ulos, mukana, lopulta, aikana,
+  jälkeen, mielestä, takia, käynnissä, kunnossa, voimassa, raskaana, vahingossa, liikkeellä, esillä, saataville, samalla, oikealle, ilmaiseksi,
+  yhteydessä, perusteella. (*menossa, tulossa* are the nouns meno, tulo.)
+- **Every personal, demonstrative and question pronoun** in its basic form. *en, et, ei, emme, ette, eivät* are all ei;
+  the command *älä, älkää* is älä.
+- **A word with a possessive ending or an add-on counts as its base word**: *oppaamme* → opas, *käytössänne* → käytössä,
+  *mietitkö* → miettiä, *minäkin* → minä. Words with a meaning of their own keep the ending: kuitenkin, ainakin, tietenkin,
+  jokin, kukaan, myöskään, yhteensä, yleensä, puolestaan, kokonaan, oikeastaan, enintään, huolissaan, keskenään.
+- **Comparatives and superlatives** merge into the basic adjective or adverb (suurin → suuri, useampi and useimmat →
+  usea, nopeammin → nopeasti, useammin → usein), except parempi, paras, enemmän, eniten, vähemmän, vähiten, paremmin, parhaiten,
+  myöhemmin, aikaisemmin, aiemmin, mieluummin, mieluiten, pikemmin, viimeistään, ensimmäinen, viimeinen and forms with a meaning of their own.
 - **Plural-only words** and plurals with their own meaning: housut, sakset, häät, hautajaiset, kasvot, varat, työolot, olympialaiset,
   aivot, markkinat, vaalit, tiedot stays under tieto.
 
@@ -36,7 +45,7 @@ planets, deities, scriptures and holidays `keep`; people, other companies, brand
 **Foreign words**: English or Swedish words that are not established in Finnish `drop`; established loans `keep`.
 **Abbreviations**: everyday acronyms used as words `keep` (EU, alv, tv, bkt); others merge into an obvious full word or `drop`; unit symbols `drop`.
 **Colloquial forms** of a standard word merge into it (mä → minä, sit → sitten); colloquial words with no standard twin `keep` (leffa, fiilis).
-**Spelled numbers** other than 0-30, tens, hundreds, tuhat, miljoona, miljardi `drop`.
+**Spelled numbers** other than 0-30, tens, sata, tuhat, miljoona, miljardi, biljoona `drop`.
 **Slurs, codes, spam and template text** `drop`. Everyday swear words `keep`.
 A rare but real word or compound `keep`.
 
