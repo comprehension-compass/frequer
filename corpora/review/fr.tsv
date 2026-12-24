@@ -35744,3 +35744,1580 @@ lapa	pending-names	a place name (Lapa district), so the names list decides
 lecole	merge:école	accent merge re-created lécole after its review merge
 il-vous-plait	merge:s'il vous plaît	accent merge re-created il-vous-plaît after its review merge
 pornstars	merge:pornstar	plural of pornstar (orchestrator)
+# round 1 (1.17.0 counts, flagged, window to 40.5k)
+salope	keep	real vulgar word met in ordinary reading (call 24); spam only inflates the count
+serrure	keep	everyday noun (lock); shop text does not matter
+plusdétail	merge:détail	glued "plus Détails"; content word is détail (call 18)
+junior	keep	established noun and adjective, well attested in lower case
+pute	keep	real vulgar word, common in ordinary French (call 24)
+renaissance	keep	common noun and period name, both in everyday use
+éntreprise	merge:entreprise	wrongly accented lemma of Entreprise(s)
+raymond	drop	first name
+pyrénée	pending-names	mountain range (Pyrénées)
+ést	merge:être	examples show capitalised EST as the verb form "est"
+bond	keep	common noun (leap), well attested in lower case despite James Bond
+professionnelle	merge:professionnel	feminine form of the adjective
+corporation	keep	real French noun, attested in lower case
+mousse	keep	common noun (foam, mousse, moss)
+cookies	merge:cookie	plural of an established loan
+island	drop	English word, in titles and names
+as	drop	only all-capitals AS; no evidence of the noun "as" (ace)
+wars	drop	English, part of titles such as Star Wars
+grands-parents	keep	plural-only noun listed in the guide
+drôme	pending-names	département and river
+bosch	drop	brand and surname
+scorpion	keep	common noun and zodiac sign
+records	drop	examples are all English (record labels, Records Management); French plural is a minority
+énvie	merge:envie	wrongly accented lemma of Envie
+données	merge:donnée	plural of donnée, not a listed plural-only noun
+erotique	merge:érotique	same word written without its accent
+tache de rousseur	keep	multi-word release unit (freckle)
+éntrée	merge:entrée	wrongly accented lemma of the noun Entrée
+douglas	drop	mostly a name; the fir sense is rare
+odyssée	keep	common noun, well attested in lower case
+petits-enfants	keep	plural-only noun listed in the guide
+tagué	merge:taguer	participle with no entry of its own; count inflated by blog tag templates
+mégaoctet	keep	real word; count inflated by the symbol MB (call 13)
+tinder	drop	app name
+annonces	merge:annonce	plain plural of the noun annonce
+vegas	merge:las vegas	short form and part of the place name Las Vegas (calls 7 and 15); the names list decides
+lite	drop	English word seen in product names
+future	drop	English word in names and titles; the French feminine belongs to futur
+elements	merge:élément	plural of élément written without its accent
+comics	keep	established loan listed in French dictionaries; count inflated by publisher names (call 13)
+interpolation	keep	real technical word, concentrated but genuine
+sacha	drop	first name
+montauban	pending-names	city
+entremis	merge:entremise	all occurrences are the noun entremise
+messi	drop	surname (footballer)
+eurvendeur	drop	glued shop-template token
+angeles	merge:los angeles	part of the place name Los Angeles
+logiciell	merge:logiciel	feminine plural of the adjective logiciel
+battlefield	drop	video game title
+romeo	drop	first name and brand (Alfa Romeo)
+soupl	merge:souple	cut-off form of souples
+josiane	drop	first name
+popularity	drop	English word, app name
+vos	merge:votre	plural of the possessive votre
+belleville	pending-names	place name
+brive	pending-names	city
+mastère	keep	French diploma, common noun
+sire	keep	real word (form of address, lord)
+cancéreus	merge:cancéreux	cut-off feminine plural of cancéreux
+gray	pending-names	town and surname (call 22)
+solar	drop	foreign word in names and products
+puy-de-dôme	pending-names	département
+spike	drop	first name or English word
+pancréa	merge:pancréas	cut-off form of pancréas
+cahors	pending-names	city; examples do not show the wine
+honor	drop	brand or English word
+versaill	merge:versailles	broken lemma for Versailles
+montélimar	pending-names	city
+combe	keep	common noun (small valley), seen in lower case
+verseau	keep	zodiac sign, everyday horoscope word
+haute-vienne	pending-names	département
+august	drop	English month name
+glyphe	keep	real word
+fia	drop	international sports federation acronym, not covered by the keep rules
+cystite	keep	common medical word
+intissé	keep	real word (non-woven fabric)
+nam	drop	name or fragment with no French common use
+celle-là	keep	demonstrative pronoun
+saône-et-loire	pending-names	département
+poe	drop	surname (Edgar Poe) and technical acronym PoE
+prospects	merge:prospect	plural of the established marketing loan "prospect"
+groupon	drop	company and website name
+leila	drop	first name
+mit	drop	foreign university acronym, outside the French-speaking world
+assassin's	drop	English fragment from a game title
+paintball	keep	established loan for the game
+succéder à quelqu'un	keep	multi-word release unit, not broken
+delhi	pending-names	city
+boomerang	keep	common noun in everyday use
+september	drop	English month name
+brandon	drop	first name; the common noun is rare
+nadège	drop	first name
+close	drop	English word in titles, brands and "close up"
+keys	drop	English word or surname
+angels	drop	English word in company and product names
+ella	drop	first name
+warfare	drop	English, mostly a game title
+vega	drop	name (person, star or product)
+sectoriell	merge:sectoriel	broken lemma from the feminine plural "sectorielles"
+luz	pending-names	place-name element and also a name of its own (Luz-Saint-Sauveur, surname, first name); not safely Saint-Jean-de-Luz (call 22)
+pelliculer	keep	real verb, seen mostly as a participle
+véro	drop	first-name diminutive
+carrières	merge:carrière	plural of the common noun
+viticultur	merge:viticulture	cut-off lemma
+warriors	drop	English, in titles and team names
+fâcheur	merge:fâcheux	broken lemma from the feminine "fâcheuse"
+cadillac	drop	car brand
+thanksgiving	keep	holiday name used in French
+medicine	drop	English word in names
+arkham	drop	fictional place in game titles
+basr	merge:baser	broken lemma of the verb form "base", tagged VERB
+loir-et-cher	pending-names	département
+products	drop	English word in company names
+resources	drop	English word in names
+membra	merge:membrane	broken lemma from "membranes"
+salt	drop	English word or name
+yoyo	keep	common noun
+infinite	drop	English word in product names
+trente-troisième	drop	higher compound ordinal
+draguignan	pending-names	town
+banks	drop	surname and English word in company names
+océane	drop	first name and brand name
+creek	drop	English word seen only inside proper names
+aulnay	pending-names	town name
+modulabl	merge:modulable	cut-off lemma of the adjective
+vénissieux	pending-names	town name
+biodégradabl	merge:biodégradable	cut-off lemma of the adjective
+hétérogèn	merge:hétérogène	cut-off lemma of the adjective
+cactu	merge:cactus	final s wrongly stripped
+nos	merge:notre	plural form of the possessive notre
+buggy	keep	established loan for the vehicle and the pushchair
+amboise	pending-names	town name
+aulnay-sous-bois	pending-names	town name
+workplace	drop	English word, mostly a product name
+euromillions	drop	lottery brand
+notre-dame-des-lande	merge:notre-dame-des-landes	cut-off place name; the names list decides
+eure-et-loir	pending-names	département name
+kerry	pending-names	Irish county, also a surname and first name
+deals	merge:deal	plural of the established loan "deal"
+wings	drop	English word in team, band and title names
+common	drop	English word in technical and proper names
+mademoisel	merge:mademoiselle	cut-off lemma; every form is "mademoiselle"
+theft	drop	English word, not used in French
+aubergi	merge:aubergine	cut-off lemma; every form is "aubergines"
+sunshine	drop	English word used in names and titles
+places	merge:place	plural of the common noun, capitalised in headings
+bioware	drop	company name
+douarnenez	pending-names	town in Brittany
+horn	drop	surname or part of foreign names
+stephane	drop	first name (Stéphane) written without its accent
+gascon	keep	demonym, adjective and language of a major region
+gnostique	keep	real French adjective and noun
+ramoneur	keep	real word for a chimney sweep, despite shop text
+bongo	drop	counts are mostly the surname; the drum sense is rare
+preambule	merge:préambule	all-capitals spelling without the accent
+bosnien	keep	demonym of a country
+lamine	drop	counts are mostly the first name Lamine
+wavre	pending-names	town in Belgium
+côte-nord	pending-names	region of Quebec
+dreams	drop	English word in titles
+shawinigan	pending-names	Quebec city
+chérie	merge:chéri	feminine of the term of endearment, though many hits are the Chérie FM radio name
+podomètre	keep	real common noun
+yaz	drop	brand name
+parties	merge:partie	plural noun
+québécoi	merge:québécois	cut-off lemma
+broyeurs	merge:broyeur	plural noun, capitalised in shop text
+temperature	merge:température	missing accent in French text
+mastodont	merge:mastodonte	cut-off lemma
+aprilia	drop	motorcycle brand
+bergen	pending-names	Norwegian city
+caïman	keep	animal noun in everyday use, also in the Caïmans islands name
+bascul	merge:basculer	cut-off lemma, the example shows the verb
+ebitda	drop	specialist finance acronym
+genius	drop	English word in names and brands
+libreacce	drop	garbled token from a single document
+parks	drop	surname (Rosa Parks)
+migrai	merge:migraine	cut-off lemma
+kabbale	keep	real common noun
+metiers	merge:métier	plural without its accent
+hendaye	pending-names	town
+fournisseurwhatsapp	merge:fournisseur	glued token with one obvious content word (call 18)
+sasha	drop	first name
+vida	drop	name or foreign word
+devops	drop	specialist technical term
+hadès	drop	mythological figure's name
+phd	drop	abbreviation of a foreign academic title
+assistant dentaire	keep	multi-word job title unit
+hermine	keep	real common noun (stoat, ermine)
+topographiqu	merge:topographique	cut-off lemma
+perth	pending-names	city
+workshops	merge:workshop	plural of an anglicism used in French
+échangist	merge:échangiste	cut-off lemma
+diaries	drop	English word in titles of works
+ladies	drop	English word, mostly in names and titles
+collégia	merge:collégial	cut-off lemma
+corporat	merge:corporate	cut-off form of an established anglicism
+faith	drop	English word and names
+chad	drop	first name
+britney	drop	first name
+vantau	merge:vantail	broken singular of vantaux
+épiphanie	keep	holiday and common word
+juilletaoût	drop	hyphenated juillet-août only glues two listed words
+shop#Masc	drop	English word, not the French word for a shop
+volumineur	merge:volumineux	feminine volumineuse under a broken lemma
+cali	pending-names	city in Colombia
+lasso	keep	common noun, often written in lower case
+bowie	drop	surname (David Bowie, Bowie knife)
+cagoul	merge:cagoule	broken lemma for cagoule
+loulout	merge:loulou	majority form is loulous
+optionnell	merge:optionnel	feminine plural under a broken lemma
+macroéconomiqu	merge:macroéconomique	cut-off lemma
+bioshock	drop	video game title
+voyages	merge:voyage	plural noun in all-capitals headings
+cid	drop	name, title or acronym
+chinatown	pending-names	district name
+sélestat	pending-names	town in Alsace
+accra	pending-names	capital of Ghana; the fritter does not show in the examples
+booth	drop	surname or character name
+jong	drop	surname
+moodle	drop	software product
+verne	drop	surname (Jules Verne)
+angelina	drop	first name or business name
+florida	merge:floride	local English name of a place with a French name (call 15)
+kimi	drop	first name or title
+reno	pending-names	city that is also a surname
+riesling	keep	wine used as a common noun
+essentials	drop	English word, mostly in product names
+énseignement	merge:enseignement	wrong accent on the lemma
+jacquet	drop	mostly a surname
+schaerbeek	pending-names	Brussels municipality
+hydroxychloroquine	drop	specialist drug name, not an everyday medicine (call 17)
+haute-corse	pending-names	département
+rhone-alpes	merge:rhône-alpes	region written without its accent
+florade	drop	concentrated in a single document
+data center	keep	established loan in French
+jenna	drop	first name
+pres	merge:près	unaccented près in all-capitals text
+andrieu	drop	surname
+grimaud	pending-names	small town that is also a surname
+poséidon	drop	mythological figure's name
+decker	drop	brand (Black et Decker)
+giants	drop	English, sports club names
+rosser	keep	real verb (to thrash), count inflated by the name Rossa
+frontier	drop	mostly English or names, unaccented frontière is a minority
+fêtes	merge:fête	plural of fête
+marelle	keep	common noun (hopscotch)
+auto-immunes	merge:auto-immun	plural adjective, masculine singular
+familia	drop	Spanish, part of the Sagrada Familia name
+mata	drop	surname or part of a place name (Mata Utu)
+yoda	drop	fictional character
+edison	drop	person or company name
+onctueur	merge:onctueux	broken lemma for the adjective
+uccle	pending-names	Belgian municipality
+villers	pending-names	place name element
+vivian	drop	first name
+xonde	drop	garbled lemma from the letter X
+translucid	merge:translucide	cut-off lemma
+rei	drop	name, no French common word
+impréci	merge:imprécis	cut-off lemma
+cantat	drop	mostly a surname or event name
+légumineur	merge:légumineuse	broken lemma for légumineuse
+obliqu	merge:oblique	cut-off lemma
+torcy	pending-names	town
+guyot	drop	mostly a surname
+atoderm	drop	product line name
+camelot	keep	common noun (street vendor) in everyday use in the examples and forms
+encre de chine	keep	multi-word unit (India ink)
+infarctu	merge:infarctus	cut-off lemma
+pepsi	drop	brand
+waze	drop	app
+toul	pending-names	town
+gencif	merge:gencive	broken lemma for gencive
+sweatshirt	keep	established loan
+textuell	merge:textuel	broken lemma for textuel
+charcuteri	merge:charcuterie	cut-off lemma
+excalibur	drop	legendary sword or game name
+feb	drop	English month abbreviation
+hautboi	merge:hautbois	cut-off lemma
+macdonald	drop	surname or company
+martigny	pending-names	Swiss town
+agatha	drop	first name, brand or title
+diagonal	keep	common adjective (angle diagonal, en diagonal)
+magimix	drop	appliance brand
+sous-catégories	merge:sous-catégorie	plural filed as lemma
+biographiqu	merge:biographique	cut-off lemma
+february	drop	English month name
+bianchi	drop	surname
+bichon	keep	dog breed, common noun
+castlevania	drop	video game title
+saint-sylvestre	keep	calendar name (New Year's Eve)
+avrilplu	merge:avril	glued token "avrilPlus"
+dahlia	keep	flower, common noun in the examples
+fakovici	pending-names	village in Bosnia
+genevoi	merge:genevois	cut-off lemma; demonym of Geneva
+mh#Mazc	drop	unit symbol (MHz)
+yverdon	pending-names	Swiss town
+macadamia	keep	nut, common noun
+quarante-troisième	drop	higher compound ordinal
+rules	drop	English word
+sudbury	pending-names	Canadian city
+maël	drop	first name
+saint-sacrement	keep	religious term (the Eucharist)
+affairs	drop	English word in names
+hours	drop	English word and surname
+blacks	drop	mostly capitalised, likely the All Blacks team name
+sierre	pending-names	Swiss town
+thau	pending-names	lagoon (étang de Thau)
+toniqu	merge:tonique	cut-off lemma
+fatma	drop	first name
+hadji	drop	name
+m’r	merge:me	not a word itself, but every form is the elided "M’" of "me"
+baal	drop	name of a deity and title
+bas-saint-laurent	pending-names	Quebec region
+bulldog	keep	dog breed, common noun
+contra	drop	foreign word or name (the Contras)
+culture de masse	keep	multi-word release unit
+interculturell	merge:interculturel	cut-off lemma
+assimilabl	merge:assimilable	cut-off lemma
+jmlp	drop	initials of a person
+solidworks	drop	software product name
+almanach	keep	common noun
+annonay	pending-names	town
+bari	pending-names	city
+code-barres	keep	standard hyphenated word
+wiggle	drop	online shop name
+indy	drop	name or English nickname
+martina	drop	first name
+vallauris	pending-names	town
+baden	pending-names	town
+edith	drop	first name
+ecchymox	merge:ecchymose	broken lemma from plural "ecchymoses"
+filou	keep	common noun, shown in examples
+mahdi	drop	mostly capitalised name
+draisien	merge:draisienne	broken lemma; the noun is "draisienne"
+semi-précieus	merge:semi-précieux	broken lemma from feminine plural
+debbouze	drop	surname
+sandoz	drop	company or surname
+etoro	drop	company name
+lespac	drop	website name
+laboratory	drop	English word
+roja	drop	Spanish word, as in "salsa roja"
+trunks	drop	fictional character name
+tuilerie	keep	common noun (tile works), though often in place names
+salto	keep	established loan for a somersault
+reap	merge:siem reap	only part of the place name Siem Reap (call 15)
+ésotériqu	merge:ésotérique	broken lemma from plural
+casbah	keep	common noun
+gale	keep	common noun (scabies)
+pixma	drop	product line name
+violaine	drop	first name
+blablacar	drop	company name
+sisley	drop	brand name
+railway	drop	English word, in company names
+toucan	keep	common noun for the bird
+élèves	merge:élève	plural filed as lemma
+interarmé	merge:interarmées	standard invariable adjective is "interarmées"
+etabli	merge:établi	unaccented spelling; workbench noun is the majority in examples
+plus-valu	merge:plus-value	cut-off lemma
+updat	drop	English "update"
+bret	drop	first name, surname or brand
+documents	merge:document	plural of the common noun, capitalised in headings
+epinay	merge:épinay	place name written without its accent; the names list then decides
+gama	drop	Part of the name Vasco da Gama (explorer, football club)
+physique-chimi	merge:physique-chimie	Cut-off lemma of the school subject
+adaptab	merge:adaptable	Cut-off lemma of "adaptables"
+allergè	merge:allergène	Cut-off lemma of "allergènes"
+béa	drop	First name
+crimson	drop	English word in band and game titles
+créatinin	merge:créatinine	Cut-off lemma of "créatinine"
+indissociabl	merge:indissociable	Cut-off lemma of "indissociables"
+chronicle	drop	English word in titles
+facts	drop	English word, not established in French
+henan	pending-names	Chinese province
+santana	drop	Surname
+chung	drop	Surname
+compass	drop	English word in company and personal names
+etablissements	merge:établissement	Unaccented plural of the common noun
+lau	drop	Personal name, no common French sense
+surjeteur	merge:surjeteuse	Sewing machine, a thing with its own feminine lemma
+attique	keep	Real adjective and noun, shown in the examples ("style attique")
+veineur	merge:veineux	Feminine "veineuse" filed under a wrong masculine
+cinquante-troisième	drop	Compound ordinal above 30
+deuxiem	merge:deuxième	Unaccented "deuxieme" with a cut-off lemma
+insurmontabl	merge:insurmontable	Cut-off lemma of "insurmontables"
+piment de cayenne	keep	Multi-word release unit, common name of a spice
+t-rex	keep	Everyday French name for the dinosaur, shown in the examples
+télescopiqu	merge:télescopique	Cut-off lemma of "télescopiques"
+zadig	drop	Fictional character, title and brand name
+boulevards	merge:boulevard	Plural of the common noun
+bryant	drop	Surname
+distinctive	merge:distinctif	Feminine form of the adjective
+emilion	merge:saint-émilion	Fragment of the place name Saint-Émilion
+lattre	drop	surname (de Lattre de Tassigny)
+mimizan	pending-names	town
+prés	merge:pré	plural of pré "meadow"
+sete	pending-names	Sète written without its accent, mixed with the SETE company acronym; the names list decides
+miramas	pending-names	town
+pomerol	keep	wine used as a common noun in the examples (un pomerol), call 4
+spartan	drop	English word in product, game and brand names
+adaptee	merge:adapté	all-capitals, unaccented "adaptée", feminine of adapté
+anti-rid	merge:antirides	cut-off lemma of anti-rides, a spelling variant of the dictionary form antirides
+assisr	merge:assis	broken lemma; singular "assise" dominates (121 of 125), read as the feminine of assis, while the court noun is plural "assises" (4)
+follet	keep	real word (feu follet)
+pare-ball	merge:pare-balles	cut-off lemma of invariable "pare-balles"
+saint-gervais	pending-names	town name
+sari	keep	common garment noun, well attested in lower case
+échanges	merge:échange	plural of échange
+châlons	pending-names	city name
+inadmissibl	merge:inadmissible	cut-off lemma
+pixmania	drop	online retailer brand
+épistémologiqu	merge:épistémologique	cut-off lemma
+isuzu	drop	company brand
+joint-ventur	merge:joint-venture	cut-off lemma of an established loan
+crénage	keep	real typography term (kerning)
+multipoche	drop	prefixed shop-text compound
+weibo	drop	website name
+généralitésr	merge:généralité	broken lemma from plural "Généralités"
+rédactionneau	merge:rédactionnel	wrong lemma for "rédactionnelles"
+bage	pending-names	forms are the place name Bages
+ballerines	merge:ballerine	plural of the common noun
+bieber	drop	surname of a person
+issoudun	pending-names	town name
+bricks	merge:brick	plural of brick (feuille de brick)
+protectionnist	merge:protectionniste	cut-off lemma
+saint-jean-sur-richelieu	pending-names	city name
+soixante-troisième	drop	higher compound ordinal
+zaventem	pending-names	town name
+blondeau	drop	surname
+mandelieu	pending-names	town name
+numbers	drop	English word, here in a title
+horticol	merge:horticole	cut-off lemma
+malachite	keep	common mineral name
+aignan	pending-names	place name, but the full name is not settled (Saint-Aignan or Mont-Saint-Aignan)
+citizens	drop	English nickname of a sports club
+infamous	drop	video game title
+nami	drop	fictional character
+observabl	merge:observable	cut-off lemma
+plastifieuse	keep	real word (laminator)
+prednisone	drop	specialist drug name
+prises	merge:prise	plural or participle form in capitals, filed under the singular noun
+aménageabl	merge:aménageable	cut-off adjective
+jaquett	merge:jaquette	cut-off noun
+plymouth	pending-names	city name, also a car brand
+remington	drop	brand or surname
+vata	drop	mostly a name; the example is part of the place name Anse Vata
+wheeler	drop	surname
+itachi	drop	fictional character
+zahia	drop	first name
+asylum	drop	English word in titles
+weeks	drop	name or English word
+betis	drop	football club name
+boch	drop	brand (Villeroy & Boch)
+marley	drop	surname
+solennell	merge:solennel	cut-off feminine form of the adjective
+banyamulenge	drop	specialist ethnonym concentrated in 13 documents
+clare	drop	personal name
+fringal	merge:fringale	cut-off noun
+consommab	merge:consommable	cut-off word
+raton	keep	common noun (raton, raton laveur)
+vegeta	drop	fictional character
+injectabl	merge:injectable	cut-off adjective
+jiwok	drop	brand or website
+kern	drop	surname
+ito	drop	surname or company name
+norfolk	pending-names	place name
+psychotiqu	merge:psychotique	cut-off adjective
+rangemen#Matc	merge:rangement	cut-off noun
+bar-le-duc	pending-names	town name
+cannoi	merge:cannois	cut-off demonym adjective
+cyclamen	keep	common plant name
+nicox	drop	company name
+pocahontas	drop	historical or fictional figure
+anta	drop	name with no visible common use
+colossus	drop	English word in a game title
+manuela	drop	first name
+albigeoi	merge:albigeois	cut-off demonym
+belkin	drop	brand
+chasselas	keep	grape variety and wine used as a common noun
+déontologiqu	merge:déontologique	cut-off adjective
+physionomi	merge:physionomie	truncated lemma of physionomie
+père-lachaise	drop	named facility (Paris cemetery)
+rooms	drop	English word, in titles and site names
+sainte-an	merge:sainte-anne	broken lemma, always written Sainte-Anne; the names list then decides
+beko	drop	appliance brand
+dysphagie	keep	real French medical word
+hypertensive	merge:hypertensif	feminine adjective, take the masculine
+pacotil	merge:pacotille	truncated lemma of pacotille
+responses	drop	English word from blog comment headers
+rétrograd	merge:rétrograde	truncated lemma of rétrograde
+abrasive	merge:abrasif	feminine adjective, take the masculine
+bussy	pending-names	town name that is also a surname
+crews	drop	English word
+ferrier	drop	surname
+intersport	drop	retail brand
+schools	drop	English word
+breguet	drop	watch brand
+cosmopolitan	drop	magazine title
+léopards	merge:léopard	plural of the common noun léopard
+chèques-cadeau	merge:chèque-cadeau	plural, take the singular
+ezln	drop	foreign political organisation, not a famous body under the rules
+rings	drop	English word
+saint-rémy	pending-names	place name
+taurus	pending-names	Taurus mountain range, though also used in product names
+houmou	merge:houmous	truncated lemma of houmous
+mitterand	drop	surname (misspelt Mitterrand)
+tresses	pending-names	mostly capitalised (commune of Tresses), no example showing the common noun
+cauet	drop	media personality's surname
+erebus	drop	proper name, not a French common word
+etterbeek	pending-names	Brussels municipality
+tomy	drop	toy brand
+totoro	drop	fictional character
+voices	drop	English word, in product and title names
+articulr	merge:articuler	broken lemma of the verb articuler
+bionic	drop	English spelling in names, French word is bionique
+caraco	keep	real French garment word, shown in examples
+deutéronome	drop	title of a work (book of the Bible)
+ferrara	pending-names	Italian city and surname, call 22
+fos-sur-mer	pending-names	town name
+komodo	pending-names	island name (dragon de Komodo)
+nuno	drop	first name
+protector	drop	English word in a series title
+chabrol	drop	surname (film director)
+electra	drop	product or brand name
+lutéin	merge:lutéine	cut-off lemma of lutéine
+securitas	drop	company name
+sever	drop	name fragment with no obvious full name; unaccented "severe" is a minority
+état-membre	drop	hyphen only glues État and membre
+dépôt-vent	merge:dépôt-vente	cut-off lemma of dépôt-vente
+kooples	drop	clothing brand
+voyel	merge:voyelle	cut-off lemma of voyelle
+elastic	drop	character name or English word
+housx	merge:housse	garbled plural of housse
+joux	pending-names	place name (Jura valley, lake and fort)
+légumineus	merge:légumineuse	cut-off lemma of légumineuse
+papyru	merge:papyrus	cut-off lemma of papyrus
+react	drop	software library and product name
+roto-pinceau	drop	shop-text product compound
+communautarist	merge:communautariste	cut-off lemma of communautariste
+delromainzika	drop	username
+falun	drop	mostly names (Falun Dafa, a site name); the common noun is rare
+lyse	keep	real noun (lysis), well attested in lower case
+sous-représenter	keep	real prefixed verb
+abix	drop	company name
+babar	drop	fictional character
+botanica	drop	names of parks, products and sites
+bourquin	drop	surname
+monthey	pending-names	Swiss town
+oléagineu	merge:oléagineux	cut-off lemma of oléagineux
+québecoi	merge:québécois	misspelt and cut-off form of québécois
+rétrécri	merge:rétrécir	broken lemma of the verb rétrécir
+saint-empire	pending-names	name of a historical state
+spreads	merge:spread	plural of the established finance loan spread
+yvetot	pending-names	town
+brescia	pending-names	Italian city
+levalloi	merge:levallois	cut-off lemma; the example shows the town Levallois
+margina	merge:marginal	broken lemma of marginal
+moby	drop	title and musician name
+natixi	drop	company name
+nopal	keep	real word for the prickly pear cactus
+point-là	drop	hyphen only glues point and là, as in "à ce point-là"
+règl	merge:règlement	63 of 90 are "Règl", the abbreviation of règlement; the règle and régler forms are a minority
+alam	drop	proper name (hotel name, personal name)
+alanine	keep	real word, an amino acid
+anecdotiqu	merge:anecdotique	cut-off form of anecdotique
+asynchron	merge:asynchrone	cut-off form of asynchrone
+treille	keep	real common noun (vine arbour), often lower case
+éscarpin	merge:escarpin	wrong accent; the word is escarpin
+anthropocène	keep	established scientific and general term
+buena	drop	Spanish word inside names
+gantoise	drop	counts are the sports club La Gantoise; the demonym is not shown
+lévit	drop	mostly "Lévit", a Bible book abbreviation or name
+nau	drop	mostly a surname
+wattrelos	pending-names	town
+actionnr	merge:actionner	present participle of actionner under a broken lemma
+adamus	drop	surname (Bernard Adamus)
+beziers	merge:béziers	unaccented spelling of the city name
+boba	drop	fictional character (Boba Fett)
+chartreur	merge:chartreuse	written chartreuse throughout
+multicouch	merge:multicouche	cut-off form of multicouche
+ouled	drop	part of Arabic tribe and place names
+oyster	drop	English word, mainly a Rolex model name
+plum	merge:plume	written plume almost always
+skateboards	merge:skateboard	plural of the established loan skateboard
+trouvabl	merge:trouvable	cut-off form of trouvable
+villeneuve-d'ascq	pending-names	town
+wally	drop	first name
+wrangler	drop	brand or model name
+atalant	drop	name of a military operation (Atalante)
+basalt	merge:basalte	cut-off or English spelling of basalte
+bensimon	drop	surname and brand
+dieuze	pending-names	town
+dorcel	drop	adult-industry brand
+homes	drop	English word, mostly in names
+invitée	merge:invité	regular feminine of invité
+meccano	keep	examples show the generic figurative use (un gigantesque Meccano, le grand Meccano)
+ouaga	merge:ouagadougou	clipped form of the city name
+piana	pending-names	Corsican village that is also a surname
+brokers	merge:broker	plural of the loan broker
+cosmic	drop	English word in names
+debra	drop	first name
+defend	drop	English word
+haus	drop	German word, mostly in names
+tosca	drop	opera title and name
+gisors	pending-names	town
+ladouceur	drop	surname
+multi-sit	drop	cut-off form of multi-site(s), a prefixed compound from commercial and technical text
+presqu’îl	merge:presqu’île	cut-off lemma
+probiotiqu	merge:probiotique	cut-off lemma
+uta	drop	first name or acronym
+valoi	pending-names	Valois region, as in Crépy-en-Valois
+cyclotourist	merge:cyclotouriste	cut-off lemma
+douill	merge:douille	cut-off lemma
+kaï	drop	proper name
+medhi	drop	first name
+synergy	drop	English spelling in names and brands
+teach	drop	English word
+udinese	drop	sports club
+advicen	drop	company name (Advicenne), single document
+beuchat	drop	brand
+champix	drop	drug brand
+defin	drop	English "define", a search command
+goui	drop	slur (gouine)
+louveteal	merge:louveteau	wrong lemma for louveteaux
+mycanal	drop	app name
+nukem	drop	game title (Duke Nukem)
+varan	keep	common noun, monitor lizard
+villeparisis	pending-names	town
+archif	merge:archives	broken lemma; archives is plural-only
+bissectrice	keep	real maths term
+bumble	drop	app name
+deadly	drop	English word
+lingettes	merge:lingette	plural filed as lemma
+proxima	drop	star name
+ryo	drop	first name
+sixti	merge:sixties	cut-off lemma; established loan
+vibrations	merge:vibration	plural filed as lemma
+antwerp	drop	English exonym
+chevreal	merge:chevreau	wrong lemma for chevreaux
+dijonnai	merge:dijonnais	cut-off demonym of a well-known city
+easylunette	drop	online shop name
+francilienn	merge:francilien	cut-off lemma; feminine plural of francilien
+hayward	drop	mostly a surname (Gordon Hayward)
+insomniac	drop	company name
+lettrin	merge:lettrine	cut-off lemma
+nicotiniqu	merge:nicotinique	cut-off lemma
+panhard	drop	car brand
+quake	drop	video game title
+stomie	keep	real medical word
+ségo	drop	nickname of a person
+xmpp	drop	specialist technical acronym
+alisia	drop	name concentrated in few documents
+ardéchoi	merge:ardéchois	cut-off lemma of the demonym
+bandelett	merge:bandelette	cut-off lemma
+contagieur	merge:contagieux	broken lemma; feminine of contagieux
+développeuse	merge:développeur	regular feminine of a person noun
+féria	keep	real word for a festival
+interpersonnell	merge:interpersonnel	cut-off lemma; feminine plural
+jem	drop	name or fragment (El Jem)
+reinette	keep	apple variety, a dictionary word
+stéphanoi	merge:stéphanois	cut-off lemma of a major city's demonym
+trapp	drop	name in a product line (Tripp Trapp)
+aprf	drop	obscure acronym
+châtaign	merge:châtaigne	cut-off lemma
+determine	drop	unaccented or English token, no French evidence
+exalté	keep	real adjective, capitalised in religious formulas
+halogè	merge:halogène	broken lemma
+kelowna	pending-names	Canadian city
+sofica	drop	specialist financial acronym
+sécurisée	merge:sécurisé	feminine of a lexicalised participle
+andelys	pending-names	town (Les Andelys)
+bully	pending-names	town and surname
+ecume	merge:écume	unaccented spelling
+haÿ-les-roses	pending-names	town
+milanai	merge:milanais	cut-off lemma of the demonym
+pro-russ	merge:pro-russe	cut-off lemma of a standard compound
+reverso	drop	brand or product name
+vaise	pending-names	district of Lyon
+analyzer	drop	English word
+copies	merge:copie	plural of copie
+lfs	drop	unidentified technical acronym or name
+miséricord	merge:miséricorde	cut-off lemma, always written miséricorde
+pacino	drop	surname
+pierrefond	merge:pierrefonds	cut-off lemma, always written Pierrefonds; the names list then decides
+semi-remorques	merge:semi-remorque	plural of semi-remorque
+spaces	drop	English word, not established in French
+xho	drop	unidentified name or fragment
+bourget-du-lac	pending-names	town (Le Bourget-du-Lac)
+caldera	keep	real French word for a volcanic crater, with lower-case and plural use; name uses only inflate the count
+digoin	pending-names	town
+focaccia	keep	established food loan, mostly lower case
+invisalign	drop	brand of dental aligners
+kronos	drop	name of a figure, malware or product
+mandrake	drop	software or character name
+taverny	pending-names	town in Val-d'Oise
+volotea	drop	airline company
+énseigne	merge:enseigne	wrong accent; all forms are Enseigne
+albus	drop	fictional first name
+assos	merge:asso	plural of the everyday clipping asso
+chainsaw	drop	English word in a title
+claymore	drop	mostly a title or name, few documents
+directv	drop	company
+eurockéenne	drop	name of a music festival
+evolve	drop	English word or title
+famicom	drop	product name
+gameinformer	drop	magazine or website name
+garde-temp	merge:garde-temps	cut-off form; the singular is garde-temps
+homme-machin	merge:homme-machine	cut-off form; all forms are homme-machine(s)
+moody	drop	surname or English word
+mortifèr	merge:mortifère	cut-off form of mortifère
+netto	drop	retail brand
+nuyen	drop	fictional game currency in few documents
+pêch	merge:pêche	cut-off form of pêche
+syli	drop	mostly a team name or proper name
+zgavier	drop	name-like token from a single document
+cebu	pending-names	island and city in the Philippines
+kampot	pending-names	town in Cambodia
+onctueus	merge:onctueux	broken form; onctueuses is the feminine plural of onctueux
+vaselin	merge:vaseline	cut-off form; vaseline is an ordinary word
+aroma-zone	drop	company
+belot	merge:belote	Belote card game under a cut-off lemma; the rest is the surname Belot
+cian	drop	all-capitals acronym or name
+pez	drop	surname or brand
+ryobi	drop	brand
+socks	drop	English word or name, not established in French
+spa-francorchamps	drop	motor-racing circuit, a named facility
+utopist	merge:utopiste	cut-off lemma of utopistes
+vetements	merge:vêtement	unaccented plural of vêtement
+églantine	keep	common flower word in everyday use, also a first name
+chedid	drop	surname
+croyr	merge:croire	broken infinitive; croyant tagged as a verb is the participle of croire
+dysarthrie	keep	real medical word
+flappy	drop	game title (Flappy)
+hyponatrémie	keep	real medical word
+killers	drop	English word, mostly in names or titles
+marsh	drop	English name (Marsh Harbour, surname)
+musculo-squelettiques	merge:musculo-squelettique	plural adjective to singular
+pula	pending-names	Croatian city
+rostov	pending-names	Russian city
+tractu	merge:tractus	cut-off lemma
+atlanti	drop	name (Atlantis)
+bornand	pending-names	place (Le Grand-Bornand), also a surname
+camping-cars	merge:camping-car	plural to singular
+dicom	drop	specialist technical acronym
+déchiqueteux	merge:déchiqueteuse	broken lemma; the machine is the word written
+entretois	merge:entretoise	cut-off lemma
+féodau	merge:féodal	broken lemma from plural féodaux
+galipett	merge:galipette	cut-off lemma
+girouett	merge:girouette	cut-off lemma
+pfeiffer	drop	surname
+powerpc	drop	product name
+pétil	merge:pétiller	conjugated form of pétiller
+rafa	drop	first name
+achat-vent	merge:achat-vente	cut-off lemma; achat-vente is a standard compound whose hyphen is its normal spelling
+arnolphe	drop	fictional character or first name
+chupa	drop	brand (Chupa Chups) or name
+goths	merge:goth	plural to singular; people noun
+guayaquil	pending-names	city
+maoris	merge:maori	plural to singular; people noun
+oligo-éléments	merge:oligo-élément	plural to singular
+repose-pieds	keep	real hyphenated word (footrest)
+réductionsauvegardez	drop	two words glued from shop or menu text
+sanyo	drop	company brand
+startups	merge:start-up	plural and variant spelling of an established loan
+voluptueus	merge:voluptueux	broken lemma of the feminine plural
+auxerroi	drop	demonym of a small town (calls 14 and 23)
+cuale	drop	Spanish "cuales" in spam text
+djamena	merge:n'djamena	part of the place name N'Djamena (call 15)
+galactic	drop	English word in titles and names
+insight#flight	drop	English marketing jargon
+psychopathie	keep	real French word
+razor	drop	English word in brand and product names
+solideo	drop	specialist public agency acronym
+vitality	drop	English word used in names
+yéyé	keep	real French word (1960s pop style and its fans)
+argovie	pending-names	Swiss canton
+arrière-petit-enfant	merge:arrière-petits-enfants	plural-only noun, treated like petits-enfants in the guide; 59 of 67 are plural
+bachelors	merge:bachelor	plural of an established diploma name
+clarks	drop	shoe brand
+eliatrope	drop	invented people from the Wakfu games
+forteress	merge:forteresse	broken lemma of the plural
+o’dell	drop	surname
+paraquat	keep	real French word (herbicide)
+romanesqu	merge:romanesque	cut-off lemma
+calott	merge:calotte	cut-off lemma
+cleo	drop	name or acronym
+entraîneur-chef#theft	keep	standard Quebec term for head coach
+everglade	pending-names	Everglades, a region in Florida
+extra-larg	merge:extra-large	cut-off lemma
+halogèn	merge:halogène	cut-off lemma
+harfang	keep	real word (snowy owl)
+loterie nationale	keep	famous national public body
+mathematiques	merge:mathématique	unaccented plural spelling
+prioritaireme	merge:prioritairement	cut-off adverb
+quasimodo	drop	fictional character
+stipe	keep	real botanical word, often written in lower case
+taizé	pending-names	village in Burgundy
+yvelin	merge:yvelines	broken lemma of the département name
+étiopathie	keep	real French word (a manual therapy)
+dissemblabl	merge:dissemblable	cut-off lemma
+judi	drop	Indonesian word for gambling (web spam) or a first name
+kuala	merge:kuala lumpur	fragment of a multi-word place name
+lebron	drop	person's name
+londe	pending-names	town (La Londe-les-Maures)
+repérabl	merge:repérable	cut-off lemma
+vidéoludiqu	merge:vidéoludique	cut-off lemma
+véridiq	merge:véridique	cut-off lemma
+éparx	merge:épars	broken lemma of éparses
+anouilh	drop	author's surname
+approches	merge:approche	plural of a common noun, capitalised in headings
+benjoin	keep	common noun (benzoin resin)
+finch	drop	surname
+flanel	merge:flanelle	cut-off lemma
+gegl	drop	software library name
+gog	drop	brand (GOG store) or proper name
+gréco-romaine	merge:gréco-romain	feminine of the adjective
+hantis	merge:hantise	cut-off lemma
+inaudibl	merge:inaudible	cut-off lemma
+intra-auriculaires	merge:intra-auriculaire	plural of a standard adjective
+requip	drop	specialist drug name
+rocambolesqu	merge:rocambolesque	cut-off lemma
+staphylococcus	drop	Latin scientific name; the French word is staphylocoque
+tholdur	drop	proper name
+tod	drop	name or foreign word (German "Tod")
+tutos	merge:tuto	plural of an everyday clipping
+anulingu	drop	broken lemma of a sex term made frequent by porn spam
+arques	pending-names	town
+boîtiers	merge:boîtier	plural of a common noun
+ceph	drop	software name or acronym
+entreprisesplu	merge:entreprise	glued token; content word is entreprise
+f-type	drop	car model name
+feline	drop	English word or name, not French spelling
+frouzin	pending-names	town (Frouzins)
+goussainville	pending-names	town
+iséroi	merge:isérois	cut-off lemma of the Isère demonym
+multirisques	merge:multirisque	plural of a standard insurance term
+métonymi	merge:métonymie	cut-off lemma
+non-accessibles	drop	ad-hoc prefixed compound
+notaria	merge:notarial	broken lemma of notariales
+présidente-directeur	merge:président-directeur	feminine of a job title
+ruf	drop	name (Saint Ruf) or acronym, no common word
+swings	merge:swing	plural of the established loan swing
+themes	merge:thème	unaccented plural of thème; the example is a French site's category label
+touchwiz	drop	Samsung software name
+tuv	drop	certification company acronym
+acova	drop	radiator brand
+adaptée	merge:adapté	feminine of the lexicalised adjective adapté
+anti-oxydants	merge:antioxydant	plural of a hyphenated variant of antioxydant
+bandicoot	drop	mostly capitalised, apparently the video game name; animal sense rare
+carproof	drop	company and product name
+clementine	drop	mostly a first name or plant cultivar; the fruit sense is not shown
+deutz	drop	brand name
+digne-les-bain	merge:digne-les-bains	cut-off place name; the names list decides the full name
+décembreplu	merge:décembre	glued "décembre" + "Plus"; the content word is obvious
+kinésithérapeut	merge:kinésithérapeute	cut-off lemma of the plural
+quatre-vingt-troisième	drop	higher compound ordinal
+rahim	drop	personal name
+royce	drop	name (Rose Royce, Rolls-Royce)
+savenay	pending-names	town in Loire-Atlantique
+sélectionnabl	merge:sélectionnable	cut-off lemma of the plural
+combs	pending-names	town name (Combs-la-Ville) and surname; the names list decides
+deadlin	merge:deadline	cut-off lemma of an established loan
+ebillet	merge:e-billet	unhyphenated spelling of e-billet
+episod	merge:épisode	cut-off and unaccented spelling of épisode
+inutilisabl	merge:inutilisable	cut-off lemma of the plural
+lnt	drop	unexplained acronym concentrated in 5 documents
+lvh	drop	specialist or unknown acronym
+madrague	pending-names	examples show the Marseille place and port; common noun is rare
+moraillon	keep	real French word (hasp); capitals and low diversity fit hardware listings
+neubourg	pending-names	town name (Le Neubourg, Neubourg)
+nîmoi	merge:nîmois	cut-off demonym of a well-known city
+on-premise	drop	English IT jargon
+picards	merge:picard	plural of the regional demonym
+resolve	drop	English word or product name
+senza	drop	brand fragment (La Senza)
+super-g	keep	standard name of the skiing discipline
+swaps	merge:swap	plural of the established finance loan
+vertueus	merge:vertueux	cut-off lemma of vertueuses
+végétalienn	merge:végétalien	cut-off lemma of végétaliennes
+afriquinfo	drop	news website name
+balloon	drop	English word, mostly capitalised, not established in French
+casse-têtes	merge:casse-tête	plural of casse-tête
+cervante	drop	Cervantes, a person's name
+cosmebio	drop	organic cosmetics label, minor organisation
+crétoi	merge:crétois	cut-off form of crétois
+ecom	drop	name or web abbreviation
+greyhound	drop	English word, mostly capitalised; not established French
+génoi	merge:génois	cut-off form of génois
+indisciplin	merge:indiscipline	cut-off lemma
+intercooler	keep	established car-part loan
+perfid	merge:perfide	cut-off lemma
+railroad	drop	English word
+segal	drop	surname
+sotto	drop	name or Italian fragment
+suffolk	pending-names	English county
+tardis	drop	fictional object from Doctor Who
+yorker	drop	part of the title New Yorker
+zurichoi	merge:zurichois	cut-off form of zurichois
+éco-conçus	merge:éco-conçu	plural of éco-conçu
+anversoi	merge:anversois	cut-off form of anversois
+cracra	keep	real informal French adjective
+cybex	drop	brand
+démos	merge:démo	plural of the clipping démo
+eller	drop	name
+ex-rebelle	drop	ad-hoc prefixed compound
+grimbergen	pending-names	Belgian town, also a surname-like beer name
+hedgehog	drop	English word
+lovelace	drop	surname
+luo	drop	name, not a learner's word
+marslivraison	drop	glued template text; two content words, neither the obvious target
+meda	drop	programme acronym or name
+micro-entrepris	merge:micro-entreprise	cut-off lemma
+nausicaa	drop	fictional character
+photofrin	drop	specialist drug brand in a single document
+quinin	merge:quinine	cut-off lemma
+services-conseil	merge:service-conseil	plural of service-conseil
+sonoma	pending-names	Californian town and county
+zappiti	drop	brand
+calame	keep	real word for a reed pen, shown in examples
+chèvrerie	keep	real word for a goat shed
+dysgraphie	keep	real word for a writing disorder
+défaitist	merge:défaitiste	cut-off lemma
+escapades	merge:escapade	plural of a common noun, capitalised in headings
+massalé	keep	established spice blend word (Réunion)
+orca	drop	mostly a name or acronym; French uses "orque"
+ouvrab	merge:ouvrable	cut-off lemma
+panton	drop	designer or brand name (Panton, Pantone)
+philodendron	keep	common plant name
+polisseux	merge:polisseuse	broken lemma; polishing machine, a thing
+porte-drapeal	merge:porte-drapeau	wrong singular of porte-drapeaux
+puisaye	pending-names	French region
+rumex	keep	real plant name (dock)
+serpentine	keep	real French word, often lower case
+sinusit	merge:sinusite	cut-off lemma
+solgar	drop	brand
+utéri	merge:utérin	cut-off lemma
+éxploitant	merge:exploitant	wrong accent
+airline	drop	English word, mostly in names
+cmpoid	merge:poids	glued "cm Poids"; poids is the content word
+dampierre-les-bois	pending-names	town
+deutscher	drop	German word
+dérivés	merge:dérivé	plural of a common noun
+female	drop	English word
+footjob	drop	adult web-spam jargon
+langeais	pending-names	town
+manas	drop	mostly a name; rare otherwise
+muqueus	merge:muqueuse	cut-off lemma; mucous membrane
+ngp	drop	company acronym
+ocadeau	drop	website or shop name
+porte-jarretell	merge:porte-jarretelles	cut-off lemma; invariable noun
+quercus	drop	Latin genus name and brand
+sans-abrisme	keep	real word for homelessness
+ssangyong	drop	car brand
+tripp	drop	product or personal name
+énonciateur	keep	real linguistics term
+abruzze	pending-names	Italian region (Abruzzes)
+aquacultur	merge:aquaculture	cut-off lemma
+chauffeux	merge:chauffeur	feminine person noun (chauffeuse)
+coup-ci	drop	hyphen only joins coup and the particle -ci; not a headword
+disclosure	drop	English word
+ears	drop	English word or acronym, not used as French
+fiscalist	merge:fiscaliste	cut-off lemma; forms are fiscalistes
+galets	merge:galet	plural of the common noun galet
+icons	drop	English word, from a product title
+lahaie	drop	surname
+marignan	pending-names	place name (Marignan, Marignane)
+pym	drop	name or acronym
+veyrier	pending-names	town name that is also a surname
+aminotransféras	merge:aminotransférase	cut-off lemma
+ayants-droits	merge:ayant-droit	misspelt plural of ayant droit
+bungalows	merge:bungalow	plural of an established loan
+caceres	pending-names	city of Cáceres
+cahen	drop	surname
+cocass	merge:cocasse	cut-off lemma
+contrôles	merge:contrôle	plural of contrôle
+cunnilingu	merge:cunnilingus	cut-off lemma
+elasticsearch	drop	software product
+enchanteress	merge:enchanteur	feminine adjective filed under a cut-off lemma
+foufoun	merge:foufoune	cut-off lemma; real slang word
+judgment	drop	English word
+limitee	merge:limité	unaccented feminine of limité
+lépreu	merge:lépreux	cut-off lemma
+mauna	drop	fragment of a place name; full name not certain (Mauna Loa or Mauna Kea)
+merced	drop	mostly Mercedes (brand or first name) and the name Merced
+merise	drop	mostly a name (Merise design method); the cherry sense is rare
+mobdro	drop	app name
+nms	drop	specialist or unclear acronym
+quantifiabl	merge:quantifiable	cut-off lemma
+remue-méninge	merge:remue-méninges	traditional dictionary headword has the s
+saint-cyr-sur-mer	pending-names	town name
+sarcoïdose	keep	real medical word
+sopk	drop	specialist medical acronym
+specialized	drop	brand name
+spectra	drop	name or product, not a French word
+stacks	drop	English technical word
+tiara	drop	mostly a name; the French word is tiare
+voltaïque	keep	real adjective
+alima	drop	first name
+ardant	drop	surname
+atol	drop	ATOL/Atol is a name or brand (opticians), written only in capitals
+bien-fond	merge:bien-fonds	cut-off form of the noun bien-fonds
+ciclosporin	drop	cut-off form of ciclosporine, a specialist drug name (call 17)
+confolen	merge:confolens	cut-off town name; the names list then decides
+côtés	merge:côté	plural of côté
+escadril	merge:escadrille	cut-off lemma
+evaneos	drop	company name (travel agency)
+famciclovir	drop	specialist drug name
+jewellery	drop	English word
+lapp	drop	surname or company name
+livrab	merge:livrable	cut-off lemma
+melamine	merge:mélamine	missing accent
+metabo	drop	tool brand
+paramétrab	merge:paramétrable	cut-off lemma
+petrus	drop	name (wine estate or person)
+porte-clef	merge:porte-clés	clé spelling, with the traditional invariable form
+porte-conteneurs	keep	real compound, invariable
+protège-dent	merge:protège-dents	dictionary headword is protège-dents
+racks	merge:rack	plural of the established loan rack
+rays	drop	mostly a sports team name (Tampa Bay Rays)
+sables-d’olonne	pending-names	town name
+seinschevauchement	drop	glued junk token from a single document
+severine	drop	first name
+transférabl	merge:transférable	cut-off lemma
+truffle	drop	English spelling, mostly a company or fund name
+étami	merge:étamine	cut-off lemma
+aam	drop	unexplained capital acronym
+aldil	drop	name or acronym in capitals
+anti-gouvernemental	keep	standard prefixed adjective
+aurec-sur-loire	pending-names	town name
+auvers-sur-oise	pending-names	town name
+benefits	drop	English word
+canalplay	drop	service brand
+chemicals	drop	English word in company names
+cétoine	keep	real word (a beetle)
+durag	drop	English loan not clearly established in French
+implants	merge:implant	plural of implant
+limits	drop	English word in names and titles
+liége	merge:liège	old spelling of Liège/liège
+mixa	drop	cosmetics brand
+monte-meuble	keep	real hyphenated word (furniture hoist)
+muffins	merge:muffin	plural of an established loan
+nagy	drop	surname
+perele	drop	lingerie brand (Simone Pérèle)
+renouvelr	merge:renouveler	broken infinitive, forms are renouvelant
+saki	drop	mostly a proper name (the author Saki)
+sous-échantillonnage	keep	real technical word (downsampling)
+telltal	drop	game company Telltale
+tendineus	merge:tendineux	feminine plural filed under a cut-off lemma
+vspex	drop	commercial product name
+xia	drop	proper name
+aolbox	drop	company product
+berber	merge:berbère	unaccented berbère forms; the rest is a fragment of Tizi Berber
+casse-gueul	merge:casse-gueule	cut-off lemma of a real word
+cgri	drop	acronym of a specialised regional agency
+cite	merge:citer	all examples show the verb in "je cite"
+clang	drop	software (compiler) name
+critiques	merge:critique	plural in all-capitals headings
+donat	drop	proper name
+eurochallenge	drop	name of a sports competition
+exosquelett	merge:exosquelette	broken lemma of a plural noun
+headless	drop	English word not established in French
+jouéclub	drop	shop chain brand
+nixos	drop	software name
+plan-les-ouat	merge:plan-les-ouates	cut-off name of a Swiss commune
+sandals	drop	resort brand, English word
+senses	drop	English word, mostly in titles
+st-sauveur	merge:saint-sauveur	abbreviated place name
+survive	merge:survivre	survive and survivons are forms of the French verb
+weeds	drop	title of a TV series
+wraps	merge:wrap	plural of an established food loan
+ziggy	drop	proper name
+élancourt	pending-names	town in Yvelines
+états-unienn	merge:états-unien	cut-off lemma, feminine plural forms
+andarine	drop	specialist drug name
+berthoud	pending-names	Swiss town that is also a surname
+brûlée	merge:brûlé	feminine of the lexicalised adjective (crème brûlée)
+cataclysm	drop	English title of a video game expansion
+cellophan	merge:cellophane	cut-off lemma
+comtoi	merge:comtois	cut-off lemma, demonym of a major region
+curatel	merge:curatelle	broken lemma; all forms are the noun curatelle
+deguise	drop	mostly the shop name DEGUISE TOI and capitalised name uses
+frieda	drop	first name
+friot	drop	surname
+fxg	drop	unexplained code or initials
+hyperfocal	merge:hyperfocale	only the noun hyperfocale (photography) is written
+jyku	drop	unknown name, concentrated in one document
+kaaba	drop	named monument
+kdenlive	drop	software name
+lancashire	pending-names	English county
+morn	merge:morne	forms are mostly mornes, the adjective morne
+obr	drop	acronym with no common use
+onet	pending-names	example shows the town Onet-le-Château; also a company name
+ornon	pending-names	commune name (Ornon, Villenave-d'Ornon)
+overkill	drop	English word or name, not established in French
+pidgin	keep	established loan, linguistic term
+saint-etien	merge:saint-étienne	cut-off, unaccented city name
+sender	drop	surname or foreign word
+sous-munitions	merge:sous-munition	plural filed as lemma
+tourmalin	merge:tourmaline	broken lemma for the mineral tourmaline
+trileptal	drop	specialist drug brand
+varta	drop	battery brand
+vaudoi	merge:vaudois	cut-off demonym of Vaud
+énvoyée	merge:envoyer	misaccented participle of envoyer
+aixoi	merge:aixois	cut-off demonym of Aix, a well-known city
+amenagee	merge:aménager	unaccented participle of aménager
+aminotransférase	keep	real biochemical term
+anti-tach	drop	shop-text anti- compound
+babu	drop	name
+barboteux	merge:barboteuse	the garment barboteuse, wrongly filed as masculine
+bayside	drop	English name
+bergamotte	merge:bergamote	variant misspelling of bergamote
+boudet	drop	surname
+colley	keep	dog breed, common noun in French
+cultuell	merge:cultuel	cut-off lemma of the adjective cultuel
+eco-prêt	merge:éco-prêt	missing accent; established loan-scheme term
+eurogamer	drop	website name
+gif-sur-yvette	pending-names	town
+ille-et-vilain	merge:ille-et-vilaine	broken form of the département name
+kirikou	drop	fictional character
+lalcoolisme	merge:alcoolisme	elided article glued to the noun
+lionceal	merge:lionceau	broken singular made from "lionceaux"
+nutritionnist	merge:nutritionniste	cut-off lemma
+okami	drop	title or name, no common use shown
+paraffin	merge:paraffine	cut-off lemma
+phnom	merge:phnom penh	only part of the city name Phnom Penh
+pierrefitt	merge:pierrefitte	cut-off town name; the names list then decides
+sanvignes-les-mines	pending-names	French commune
+scooby	drop	fictional character
+thong	drop	name or foreign token
+willi	drop	personal name
+zink	drop	surname or brand
+émployée	merge:employé	misaccented feminine of employé
+anti-incendi	merge:anti-incendie	cut-off lemma of a standard compound
+arkea	drop	company name
+casal	drop	surname or name
+dairy	drop	English word
+edsc	drop	specialist-looking acronym, concentrated in few documents
+extec	drop	company or brand
+fajr	drop	Arabic prayer name, not established as a general French word
+futurama	drop	title of a work
+gestant	keep	standard adjective, seen only in the feminine
+greek	drop	English word
+halcion	drop	drug brand name
+hunting	drop	English word or name
+lecocq	drop	surname
+mailex	drop	name from a single document
+malm	drop	product or proper name
+multirésistant	keep	standard medical adjective
+médor	drop	dog's name
+neuchâteloi	merge:neuchâtelois	broken lemma of the canton's demonym
+presse-agrumes	keep	ordinary kitchen noun
+ranarison	drop	surname
+septant	merge:septante	broken lemma of the Belgian and Swiss number for seventy
+sport-études	keep	established French compound
+stansted	pending-names	English place name, also its airport
+students	drop	English word
+thrasher	drop	English word or name
+vmi	drop	company acronym in spam-like text
+wisteria	drop	English word or title
+alesse	drop	contraceptive pill brand
+asat	drop	specialist technical acronym
+authoring	drop	English software jargon
+bonneuil-sur-marne	pending-names	town
+boruto	drop	manga title and character
+bourgeoix	merge:bourgeois	feminine plural filed under a broken lemma
+buzzword	drop	English word, not established in French
+capybara	keep	animal name
+cervantè	drop	surname Cervantès
+comine	merge:comines	cut-off town name; the names list then decides
+fermér	merge:fermer	"Fermé" filed under a broken lemma
+hors-séri	merge:hors-série	cut-off lemma
+katsumi	drop	personal name
+kombu	keep	edible seaweed
+mutagenèse	keep	real scientific word
+partypoker	drop	gambling brand
+rook	drop	English word or name
+semaineenv	merge:semaine	glued token, content word is "semaine"
+sung	drop	personal name
+sylvanian	drop	toy brand (Sylvanian Families)
+ta'ala	drop	Arabic religious formula, not French
+tagr	merge:tag	"tags" filed under a broken lemma
+tempur	drop	mattress brand
+todos	drop	foreign word or app label
+travail-vie	drop	hyphen only glues two listed words
+unleashed	drop	English word, mostly in titles
+wahhabit	merge:wahhabite	cut-off lemma
+winding	drop	English word or name
+aligoté	keep	grape variety and wine, common noun
+alost	pending-names	Belgian city
+anthos	drop	name or brand
+ayous	keep	real French word for an African timber
+buzet-sur-tarn	pending-names	town
+danoi	merge:danois	cut-off lemma
+disque-monde	drop	title of a book series
+ebène	merge:ébène	missing accent
+espé	drop	specialist teacher-training acronym, mixed with "espée"
+galipette	keep	everyday word (somersault)
+ghs	drop	specialist acronym
+gstreamer	drop	software product
+jacobite	keep	real French adjective and noun (history)
+juvenile	drop	capitalised English spelling; French word is juvénile
+knuckle	drop	English word and name
+kompass	drop	company name (business directory)
+lumpur	merge:kuala lumpur	part of a multi-word place name
+morelle	drop	mostly the surname; plant sense rare
+northwest	drop	English, in titles and names
+permalink	drop	English web term
+pietra	drop	name or brand
+practices	drop	English word
+pro-ouattara	drop	ad-hoc prefixed compound on a surname
+proman	drop	company name
+péron	drop	surname
+remarques	merge:remarque	plural of a common noun
+salée	merge:salé	feminine of the adjective
+scary	drop	English, mostly the film title Scary Movie
+semi-rigid	merge:semi-rigide	cut-off lemma
+untitled	drop	English, work titles
+vals-les-bain	merge:vals-les-bains	cut-off place name
+vamos	drop	Spanish word
+vanquish	drop	car model name
+abra	drop	name or fragment, no established French word
+armored	drop	English word
+chaum	merge:chaumont	all forms are Chaumont, none are chaume; the names list then decides
+cipro	drop	drug brand or specialist drug name
+co-présidents	merge:coprésident	plural and hyphenated variant
+dardanelle	merge:dardanelles	place name used in the plural
+delegue	merge:délégué	missing accents
+dessange	drop	brand (hair salons)
+frileur	merge:frileux	broken lemma from frileuse
+fusions-acquisitions	merge:fusion-acquisition	plural of a standard business compound
+héliski	keep	real word (heli-skiing)
+juan-les-pin	merge:juan-les-pins	cut-off place name
+jurassienn	merge:jurassien	broken lemma from the feminine plural
+katakana	keep	established loan, Japanese script
+lilium	drop	mostly a capitalised name; French word is lis
+marui	drop	brand name
+morbleu	keep	real French interjection
+muppet	drop	franchise name
+nkvd	drop	foreign historical body, mainly specialist reading
+paulownia	keep	tree name, a real French word
+psychotechniqu	merge:psychotechnique	cut-off lemma of the adjective
+samyang	drop	brand
+stokke	drop	brand
+stuck	drop	surname
+tagliatelles	merge:tagliatelle	plural filed as lemma
+tagua	keep	vegetable ivory, a real word
+tamiflu	drop	drug brand, specialist name
+tcna	drop	obscure acronym
+tediber	drop	brand
+ultra-large	drop	ad-hoc prefixed compound
+ultramari	merge:ultramarin	cut-off lemma of the adjective
+village des athlètes	keep	clear multi-word unit
+acticin	drop	product name
+aix-marseill	merge:aix-marseille	cut-off lemma of the full name; the names list decides it
+alaskan	drop	English form, mostly in names
+alicant	merge:alicante	cut-off place name, for the names list to decide
+allegra	drop	personal or product name
+alois	drop	first name
+angéliqu	merge:angélique	cut-off lemma of the adjective
+asanas	merge:asana	plural of the yoga term
+betway	drop	betting brand
+cagou	keep	New Caledonian bird
+cami	drop	name or minor acronym
+caramail	drop	website
+clotur	merge:clôture	unaccented and cut-off noun
+configurez	merge:configurer	conjugated verb form
+défrisir	merge:défrisant	wrong lemma; lexicalised adjective and noun for a hair product
+enseignants-musicien	drop	hyphen only glues two listed words
+epaviste	merge:épaviste	missing accent
+etats-unisgenres	drop	glued template text
+expo-vent	merge:expo-vente	cut-off compound
+gimme	drop	English, song titles
+gret	drop	minor organisation
+hacks	drop	English plural, mostly in names
+harajuku	pending-names	district of Tokyo
+indétectabl	merge:indétectable	cut-off lemma of the adjective
+lance-missil	merge:lance-missiles	cut-off invariable compound
+lutéal	keep	real adjective (phase lutéale)
+maar	drop	mostly a name or Dutch word; geological sense rare
+nautile	drop	mostly capitalised name uses; the mollusc sense is rare and unattested in examples
+nim	drop	acronym or name, not an ordinary word
+nougatin	merge:nougatine	cut-off lemma; every form is nougatine(s)
+opm	drop	specialist or name acronym
+renewable	drop	English word, not used as French
+schaffhouse	pending-names	Swiss city and canton
+six-fours	pending-names	town (Six-Fours-les-Plages)
+solera	drop	specialist Spanish wine and rum ageing term, mostly capitalised, not an established everyday loan
+stéroïdes	merge:stéroïde	plain plural of stéroïde
+terrasson	pending-names	town and surname
+valencienn	merge:valenciennes	cut-off lemma; the city name, for the names list to decide
+velaux	pending-names	town in Provence
+vinico	merge:vinicole	broken lemma of vinicoles
+allochton	merge:allochtone	cut-off lemma of allochtone
+ariégeoi	merge:ariégeois	cut-off lemma of ariégeois
+bernina	drop	mostly the sewing-machine brand
+brandalley	drop	shopping website
+carel	drop	personal or company name
+cetic	drop	organisation acronym
+chapelle-sur-erdre	pending-names	town (La Chapelle-sur-Erdre)
+cifor	drop	specialist research body
+ciron	keep	real French word (mite); lower-case and plural forms make up about half the count
+célé	pending-names	river name
+duniter	drop	software name
+guerre du pacifique	keep	multi-word release unit, not broken
+gur	drop	obscure acronym or name
+haltes-garderie	merge:halte-garderie	half-plural form of halte-garderie
+ifixit	drop	website
+jedith	drop	single-document token
+jubilee	drop	English word in English names
+kis	drop	name or acronym
+kke	drop	minor foreign party acronym for this list
+marsault	drop	mostly a surname
+mawlid	keep	religious holiday name
+mlafin	drop	garbled token from two documents
+moto-cross	keep	real hyphenated word
+motorstorm	drop	video game title
+multi-facett	drop	broken, ad-hoc prefixed compound
+nacho	drop	mostly the first name; only one plural food form
+palavas-les-flot	merge:palavas-les-flots	cut-off town name, for the names list to decide
+portes-ouvert	drop	Hyphenated gluing of "portes ouvertes"; both words are already on the list
+pxe	drop	Specialist technical acronym
+robby	drop	First name
+récolt	merge:récolte	Cut-off form of récolte
+saint-jean-de-maurienne	pending-names	Town
+shoei	drop	Helmet brand
+sissel	drop	Personal name
+sitbon	drop	Surname
+sous-projet	keep	Real hyphenated noun
+teamfight	drop	English gaming jargon
+tehtris	drop	Company name
+toxicoma	merge:toxicomane	Cut-off form of toxicomane
+tradipraticien	keep	Real word for a traditional healer
+tronchet	drop	Surname
+ultra-nourrissant	drop	Shop-text prefixed compound
+éngagé	merge:engagé	Misaccented spelling of engagé
+acrimed	drop	Minor media-watch organisation
+anaem	drop	Defunct agency known mainly to specialists
+anxiogè	merge:anxiogène	Cut-off form of anxiogène
+asj	drop	Obscure acronym
+basboussa	keep	Name of a semolina cake, a real food word
+biométhan	merge:biométhane	Cut-off form of biométhane
+buttons	drop	English word or name
+ccimp	drop	Regional chamber of commerce
+clématit	merge:clématite	Cut-off form of clématite
+cmde	drop	Abbreviation with no evident full word
+comeau	drop	Surname
+douaumont	pending-names	Village
+echallen	merge:échallens	cut-off form of the Swiss town name; the names list decides it
+endocri	merge:endocrine	Cut-off form of endocrine
+epagneul	merge:épagneul	Dog breed written without its accent
+etfs	drop	plural of a specialist finance acronym
+guyan	merge:guyane	cut-off form of the place name; the names list decides it
+hers	drop	Acronym of a Belgian college, or an English word
+histamin	merge:histamine	Cut-off form of histamine
+hitlérienn	merge:hitlérien	Feminine form cut off
+idiotisme	keep	Real linguistic term
+inlin	drop	English "inline"
+keyes	drop	Surname
+kicks	drop	English word or brand-like name
+knows	drop	English word, not used as French
+kurtz	drop	surname
+litteraction	drop	proper name, not a French word
+lleida	pending-names	Catalan city
+mapserver	drop	software name
+merloni	drop	surname or company name
+mmr	drop	specialist or unclear acronym
+ofqj	drop	specialised agency acronym
+plateau-mont-royal	pending-names	Montreal district
+ppsspp	drop	emulator software name
+proruss	merge:prorusse	cut-off lemma of prorusse(s)
+psone	drop	games console product name
+qtc	drop	specialist medical abbreviation
+quebecoi	merge:québécois	cut-off, unaccented spelling of québécois
+raine	drop	mostly a name; rainette is a different word
+reconnue	merge:reconnaître	feminine past participle of reconnaître
+rimonabant	drop	specialist drug name
+rld	drop	unclear acronym
+sbe	drop	unclear acronym
+temps-là	merge:temps	glued "ce temps-là"; content word is temps
+ultra-portable	keep	established noun for a very light laptop, used in reviews
+vertueur	merge:vertueux	feminine forms of vertueux
+votevoir	drop	glued web interface text
+waregem	pending-names	Belgian town
+warframe	drop	video game title
+wetransfer	drop	company and service name
+anti-sous-marine	merge:anti-sous-marin	feminine of a standard military adjective
+arion	drop	brand or proper name; slug sense is rare
+bethune	pending-names	town that is also a surname (Béthune)
+bonta	drop	proper name
+bourguignonn	merge:bourguignon	cut-off feminine of bourguignon
+carron	drop	mainly a surname
+certu	drop	specialist agency acronym
+chabin	drop	mostly a surname; regional common sense is rare here
+dailly	drop	surname (loi Dailly)
+dwemer	drop	fictional people from a video game
+ereader	drop	English term; French uses liseuse
+fipf	drop	specialist federation acronym
+indocin	drop	specialist drug brand
+intensity	drop	English word
+jfm	drop	unexplained all-capitals acronym, no examples
+lavalas	drop	Haitian political movement, a minor foreign party name
+linguin	merge:linguine	cut-off lemma of the pasta name linguine
+liteal	merge:liteau	liteaux is the plural of liteau
+members	drop	English word
+mâtin	keep	real word (mastiff; also an interjection), seen in lower case
+nair	drop	mostly a surname; the other forms give no clear common word
+neos	drop	Yamaha model and party name
+pdi	drop	unclear acronym, not an everyday word
+pile-up	drop	English term, all occurrences in a single document; French says carambolage
+pintor	drop	proper name in all capitals
+placelibertine	drop	website name
+polymèr	merge:polymère	cut-off lemma of polymères
+porte-feuil	merge:portefeuille	hyphenated spelling of portefeuille (wrap fastening)
+pranarom	drop	brand
+quantity	drop	English word
+raviolis	merge:ravioli	plural filed as lemma
+releas	drop	English release(s)
+shoot#Masc	keep	loan listed in French dictionaries (a shot in sport, a drug fix)
+sotteville	pending-names	town in Normandy
+sous-exploiter	keep	standard French verb
+taoïst	merge:taoïste	cut-off lemma of taoïstes
+thea	drop	first name
+tsang	drop	surname
+xlm	drop	cryptocurrency code
+émbauche	merge:embauche	wrongly accented spelling of embauche
+émpreintes	merge:empreinte	wrongly accented plural of empreinte
+bindi	drop	mostly capitals, and no example shows the forehead dot sense
+boye	drop	surname
+caillebotte	drop	mostly the painter's surname; the curd sense is rare
+camping-cars#theft	merge:camping-car	plural filed as lemma
+carmona	pending-names	Spanish town that is also a surname
+courtepoint	merge:courtepointe	Cut-off lemma: all forms are the feminine noun courtepointe (quilt), mistagged as an adjective.
+cryptoparty	drop	English term not established in French
+demi-lun	merge:demi-lune	cut-off lemma of demi-lune
+deux-point	merge:deux-points	the punctuation mark is the invariable deux-points
+dân	drop	Vietnamese token
+elégance	merge:élégance	missing accent
+entreprenr	merge:entreprenant	broken lemma of the adjective entreprenant
+eraser	drop	English word or title
+frot	drop	surname (Catherine Frot)
+fub	drop	acronym of a minor organisation
+féca	drop	video-game character class
+gae	drop	unclear name or acronym, not a French word
+gilda	drop	first name
+gâtine	pending-names	region name
+inclinabl	merge:inclinable	cut-off lemma of the adjective
+jurisprudentiell	merge:jurisprudentiel	feminine form filed as a broken lemma
+lipides	merge:lipide	plural of a common noun
+maghrib	drop	Islamic prayer name, not established enough
+neti	drop	fragment of a specialist term (neti pot), concentrated text
+olivetti	drop	brand
+pierrerie	merge:pierreries	plural-only noun in dictionaries, always written pierreries
+plaquet	merge:plaquette	broken lemma of plaquette
+poisson-chat	keep	real hyphenated noun (catfish)
+quill	drop	name or English word
+remark	drop	English word
+rfn	drop	obscure acronym, concentrated text
+sculpey	drop	brand
+sill	drop	specialist acronym
+sofian	drop	first name
+syphon	merge:siphon	variant spelling of siphon
+tfr	drop	specialist technical acronym
+triostar	drop	name confined to one document
+unica	drop	name
+unites	merge:unité	unaccented capitals of UNITÉS
+venimeur	merge:venimeux	feminine venimeuse filed under a wrong lemma
+vibes	drop	English word, mostly in names
+vincenn	merge:vincennes	cut-off form of the town name; the names list decides it
+wafer	drop	specialist English technical term
+weblogs	drop	mostly a capitalised site name, English plural
+abracadabra	keep	common interjection
+agay	pending-names	place name
+allume-feu	keep	real compound noun (firelighter)
+anti-vaccin	keep	standard prefixed compound in general use
+biff	keep	real French slang for money, shown in the example ("pour le biff")
+broches	merge:broche	plural of a common noun
+bulletstorm	drop	video game title
+by-nc-sa	drop	licence code
+casse-pieds	keep	real compound (a nuisance)
+chicas	drop	Spanish word, mostly capitalised as a name, not used as French
+contribute	drop	English word
+daumas	drop	surname (also used in a square's name)
+discographiqu	merge:discographique	cut-off form of the adjective
+dobermann	keep	dog breed, an ordinary French noun despite the capitals
+emond	drop	surname
+enlightenment	drop	English word
+estudianti	merge:estudiantin	cut-off form of the adjective, seen as "estudiantines"
+featur	drop	English "feature"
+flambr	merge:flambant	all forms are flambant, the dictionary adjective of "flambant neuf", not the verb flamber
+franc-maçonneri	merge:franc-maçonnerie	cut-off lemma
+gamebook	drop	English word
+historiographiqu	merge:historiographique	cut-off form of the adjective
+issues	drop	capitalised English "Issues", not the plural of French issue
+janeiro	merge:rio de janeiro	fragment of a multi-word place name
+kucoin	drop	company brand
+lentigny	pending-names	place name
+litteratur	merge:littérature	missing accent and cut-off lemma
+métamorph	drop	mostly the Pokémon's name
+noulen	drop	surname "Noulens"
+obaibi	drop	name, not a French word
+otice	drop	organisation or project name
+pays-basque	pending-names	region name
+pessac-léognan	pending-names	wine area name, with no example showing the product
+portishead	drop	mostly the band name, not the English town
+pré-programmé	merge:préprogrammé	variant spelling of the standard prefixed word
+russo-américain	keep	real hyphenated adjective
+saiyajin	drop	fictional race from Dragon Ball
+sewing	drop	English word
+sous-commandant	keep	real hyphenated noun
+spooky	drop	English word, used in names
+taguieff	drop	surname
+tgp	drop	specialist or adult-spam acronym
+très-grand	drop	only glues two words already separate in French
+unicancer	drop	specialist organisation name
+yunohost	drop	software product
+énthousiasme	merge:enthousiasme	wrong accent on the lemma
+aaf	drop	unclear acronym, not an ordinary word
+anca	drop	name or specialist acronym
+assurance-médicament	keep	established Quebec term for drug insurance
+auto-suffisant	merge:autosuffisant	hyphenated variant of the standard spelling
+brazilian	drop	English word
+candia	drop	mainly a brand name
+claris	drop	company or law firm name
+co-fonder	merge:cofonder	hyphenated variant of cofonder
+doh	drop	technical acronym (DNS over HTTPS) and noise
+dyke	drop	mostly names; the geological term is rare
+eec	drop	foreign or obscure acronym
+enflur	merge:enflure	broken lemma
+evolved	drop	English word
+fasciite	keep	real medical word
+fcei	keep	national Canadian business organisation, kept under call 19
+foreigner	drop	English word or band name
+franko	drop	personal name
+friteux	merge:friteuse	the word is the appliance, a feminine noun for a thing
+giroflée	keep	common flower name
+guignard	drop	mostly a surname; the common sense is rare
+hallier	keep	real word (thicket), well attested in lower case
+heartbleed	drop	name of a software vulnerability
+houl	merge:houle	broken lemma
+hro	drop	product code on safety shoes
+humanities	drop	English word
+hustle	drop	English word, mostly in titles
+ican	drop	acronym of a minor organisation
+immunoglobulin	merge:immunoglobuline	cut-off lemma
+impiego	drop	Italian word
+insolvab	merge:insolvable	cut-off lemma
+introductionplu	merge:introduction	glued token, content word is introduction
+kapo	keep	real French word listed in dictionaries (camp prisoner overseer), with lower-case uses
+l-arginine	merge:arginine	chemical form prefix on the same word
+languedoc-roussillon-midi-pyréné	merge:languedoc-roussillon-midi-pyrénées	cut-off region name; the names list decides it
+linteal	merge:linteau	broken plural lemma
+mains-libr	merge:mains-libres	cut-off lemma of the invariable adjective mains-libres (kit mains-libres)
+marhaba	drop	Arabic word, used as an operation name
+mled	drop	obscure acronym
+multi-critère	merge:multicritère	hyphenated variant of the standard spelling
+métallurgist	merge:métallurgiste	cut-off lemma
+neverwinter	drop	game title
+notorious	drop	English word
+oam	drop	technical or obscure acronym
+oron	pending-names	Swiss place name, mostly capitalised
+outotec	drop	company name
+ovo	drop	mostly a brand or acronym (OVO), no established French common word
+pacquiao	drop	person's surname
+paterne	drop	mostly a proper name; the literary adjective is rare
+pont-saint-esprit	pending-names	town name
+post-brexit	drop	ad hoc compound of a prefix and an event name
+post-industriel	keep	standard French prefixed adjective
+pull-up	drop	English term, used in electronics jargon and as a product name
+quichotte	drop	fictional character and work title (Don Quichotte)
+racers	drop	English word, mostly in names
+regatta	drop	brand or event and game names, English or foreign form
+rooftops	merge:rooftop	plural of the established loan rooftop
+sangiovese	keep	grape variety and wine, used as a common noun
+semi-complète	merge:semi-complet	feminine form of the adjective (flour, rice)
+shenzhenshi	drop	fragment of Chinese company names
+sous-domain	merge:sous-domaine	cut-off lemma of sous-domaine

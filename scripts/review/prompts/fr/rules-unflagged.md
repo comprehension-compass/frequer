@@ -98,5 +98,9 @@ loans keep; abbreviations and unit symbols drop; inflected forms `merge:` their 
    decides it.
 23. For call 14, a well-known city is one of roughly 100,000 people or more, or a suburb French news names
    routinely (Montreuil, Saint-Denis, Boulogne): its demonym `keep`.
+24. (2026-12-06, the definitions cleanup) An English or other foreign word `keep`s only when French speakers use it as
+   French with this spelling, as a French dictionary lists it (*week-end*, *parking*); otherwise `drop`, even when it
+   appears in French text (*country*, *thread*, *guidance*). Real French words `keep`, however informal, vulgar, slangy,
+   regional or rare (*nibard*, *pester*, *foultitude*).
 
 When the rules don't settle a case, still decide, and add a line `# question <lemma>: <what is unclear>`.
