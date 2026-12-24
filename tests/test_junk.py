@@ -163,3 +163,11 @@ def test_review_file_accepts_splits_and_rejects_unknown_decisions(tmp_path: Path
     (tmp_path / "review" / "xx.tsv").write_text("foo\tmaybe\t\n", encoding="utf-8")
     with pytest.raises(SystemExit):
         junk.load_review("xx", tmp_path)
+
+
+def test_respelled_flags_the_rare_vowelling_of_the_same_letters() -> None:
+    cfg = JunkConfig(rules=["respelled"], fold_maps=[{"ى": "ي", "ة": "ه"}])
+    cands = [junk.Candidate(lemma, freq, "NOUN", {}, freq) for lemma, freq in
+             [("حُكُومَة", 1000), ("حِكُومَه", 20), ("عِلْم", 900), ("عَلَم", 300), ("كِتَاب", 800)]]
+    flags = junk.compute_flags(cands, cfg, total_docs=10_000, zipf=None, lang="ar", kept=frozenset(), propn_share=None)
+    assert list(flags.flags) == ["حِكُومَه"]  # two real words of like frequency are left alone
