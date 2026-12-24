@@ -1,123 +1,123 @@
 {
  "language": "fr",
  "scope": "full",
- "tokens": 315185065,
- "documents": 933888,
- "lemma_types_ranked": 120893,
- "snapshot_entries": 50000,
+ "tokens": 485681582,
+ "documents": 1427774,
+ "lemma_types_ranked": 76203,
+ "snapshot_entries": 40120,
  "stages": [
   {
    "stage": "fetch_decode",
    "what": "download, decompress, parse (main process)",
-   "core_seconds": 211.88,
-   "tokens_per_second": 1487550
+   "core_seconds": 743.32,
+   "tokens_per_second": 653399
   },
   {
    "stage": "hygiene",
    "what": "length/alpha/GAP/dedup filters (main process)",
-   "core_seconds": 604.82,
-   "tokens_per_second": 521123
+   "core_seconds": 1305.88,
+   "tokens_per_second": 371919
   },
   {
    "stage": "langid",
    "what": "py3langid (main process)",
-   "core_seconds": 1365.69,
-   "tokens_per_second": 230789
+   "core_seconds": 3351.56,
+   "tokens_per_second": 144912
   },
   {
    "stage": "read_shard",
    "what": "read the cleaned shard file (worker)",
-   "core_seconds": 33.22,
-   "tokens_per_second": 9487461
+   "core_seconds": 60.39,
+   "tokens_per_second": 8042664
   },
   {
    "stage": "segment",
    "what": "backend sentence segmentation (worker; German: the full parse)",
-   "core_seconds": 4589.86,
-   "tokens_per_second": 68670
+   "core_seconds": 9736.11,
+   "tokens_per_second": 49885
   },
   {
    "stage": "sentence_stage",
    "what": "analyse_sentence minus the release: tokenize, candidates, numbers, unit merge (worker)",
-   "core_seconds": 16122.88,
-   "tokens_per_second": 19549
+   "core_seconds": 41193.42,
+   "tokens_per_second": 11790
   },
   {
    "stage": "lemma_step",
    "what": "the release's lemma + UPOS (model on every sentence) (worker)",
-   "core_seconds": 13789.37,
-   "tokens_per_second": 22857
+   "core_seconds": 29651.68,
+   "tokens_per_second": 16380
   },
   {
    "stage": "units",
    "what": "the release's unit step: list candidates, spancat, parts list, splitter (worker)",
-   "core_seconds": 14935.77,
-   "tokens_per_second": 21103
+   "core_seconds": 44171.3,
+   "tokens_per_second": 10995
   },
   {
    "stage": "count",
    "what": "tally lemmas, forms, POS, readings, units (worker)",
-   "core_seconds": 1033.7,
-   "tokens_per_second": 304911
+   "core_seconds": 2392.64,
+   "tokens_per_second": 202990
   },
   {
    "stage": "cooc",
    "what": "co-occurrence n-grams, pairs, marginals (worker)",
-   "core_seconds": 152.21,
-   "tokens_per_second": 2070661
+   "core_seconds": 1003.11,
+   "tokens_per_second": 484175
   },
   {
    "stage": "cooc_write",
    "what": "write the sorted co-occurrence file (worker)",
-   "core_seconds": 58.62,
-   "tokens_per_second": 5376923
+   "core_seconds": 419.26,
+   "tokens_per_second": 1158428
   },
   {
    "stage": "worker_total",
    "what": "everything a worker does per shard",
-   "core_seconds": 51221.52,
-   "tokens_per_second": 6153
+   "core_seconds": 129957.52,
+   "tokens_per_second": 3737
   }
  ],
  "build_seconds": {
-  "merge": 226.35,
-  "rank": 22.71,
-  "snapshot": 2.52,
-  "cooc": 59.99,
-  "report": 38.24
+  "merge": 338.42,
+  "rank": 20.28,
+  "snapshot": 4.92,
+  "cooc": 127.81,
+  "report": 46.63
  },
- "worker_peak_rss_mb": 1243,
- "build_process_peak_rss_mb": 1625,
+ "worker_peak_rss_mb": 1462,
+ "build_process_peak_rss_mb": 1734,
  "host_tokens": 0,
  "occurrence_kinds": {
-  "word": 294127982,
-  "phrase": 6219111,
-  "compound": 2271790,
-  "construction": 9624277,
-  "compound1": 2941905
+  "word": 452413461,
+  "phrase": 10698914,
+  "compound": 4016856,
+  "construction": 14397862,
+  "compound1": 4154489
  },
- "uncounted_occurrences": 4800490,
- "sentences": 19506294,
- "units_found": 8181,
+ "uncounted_occurrences": 7007624,
+ "sentences": 29782137,
+ "units_found": 17173,
  "cooc": {
-  "merged_rows_at_min_count": 1207674,
-  "scored": 1066617,
+  "merged_rows_at_min_count": 3079526,
+  "scored": 2802392,
   "by_kind": {
-   "n2": 318913,
-   "n3": 477840,
-   "n4": 268084,
-   "p2": 1780
+   "n2": 699820,
+   "n3": 1266511,
+   "n4": 833542,
+   "p2": 2519
   },
   "shipped_rows": 400000,
-  "table_bytes": 7382859,
+  "table_bytes": 8203449,
   "queue_rows": 2000
  },
  "checks": {
-  "form_ratio": 640,
-  "plural": 247,
-  "consistency": 488,
-  "short": 201,
-  "case": 1
+  "form_ratio": 1257,
+  "plural": 85,
+  "consistency": 432,
+  "short": 76,
+  "case": 0
  },
  "excluded_from_top_n": 0,
  "proper_nouns_dropped_from_top_n": 0

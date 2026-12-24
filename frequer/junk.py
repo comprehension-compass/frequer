@@ -266,6 +266,21 @@ def apply_splits(merged: Merged, splits: Mapping[str, tuple[str, dict[str, froze
     return done
 
 
+def follow_merges(merges: Mapping[str, str]) -> dict[str, str]:
+    """Each source's final target: a merge into a lemma that merges elsewhere itself follows it there
+    (senora -> señora -> señor), whatever order the review file lists them in. A cycle is an error."""
+    out: dict[str, str] = {}
+    for source, target in merges.items():
+        seen = {source}
+        while target in merges and merges[target] != target:
+            if target in seen:
+                raise ValueError(f"review merges form a cycle at {target!r}")
+            seen.add(target)
+            target = merges[target]
+        out[source] = target
+    return out
+
+
 def apply_merges(merged: Merged, merges: Sequence[Merge]) -> list[Merge]:
     """Move each merge's counts into its target (in place); returns the merges applied."""
     done: list[Merge] = []

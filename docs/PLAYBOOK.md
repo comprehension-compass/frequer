@@ -115,6 +115,11 @@ identical output (es `full/es/runtime-equivalence.md`; de: 10,216 sentences iden
 a top-level `restamped_from`, never inside `runtime`, and keep the files' mtimes (checkpoint order follows
 arrival). Never restamp to paper over a real difference.
 
+**A new lemma release: compare a sample first.** Count about 7 million tokens (`count --max-urls 6 --max-chars
+16000000 --no-cooc`, a scratch data directory), then `scripts/compare_counts.py` lists the previous list's lemmas
+whose forms went elsewhere. Read the top 200. This takes half an hour and would have caught Russian 1.15.0, which
+filed common words under unrelated ones and cost a full count.
+
 ## 3. Convergence
 
 Counting stops when the list is stable (README §Convergence checkpoints). After every shard, the shards so far
