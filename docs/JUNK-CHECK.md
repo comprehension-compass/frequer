@@ -53,6 +53,8 @@ Commands run as in `scripts/review/README.md`; `$C` is the language's config.
    rules-unflagged.md`: two reviewers with example sentences, and an adjudicator where they differ. Read the agreed
    merges and a sample of the drops yourself before `--adjudicate`. Apply with `collect.py --redecide`, because
    this check is meant to correct older decisions.
+   In a language with loose spelling, then look for one word listed in two spellings: two readers judge the entries
+   that differ only in letters people confuse (ne: 3,586 found after the ordinary review, `full/ne/tools/`).
 4. **Read the new arrivals.** Every removal pulls a word up from below the cut. Run `route.py` again and screen
    again under a new name with `--skip-read every`, which reads only the entries nobody has read. Repeat until a pass finds nothing pending and every entry has been read.
 5. **Read the removals.** `screen.py $C removed --pool removed` lists removals that look wrong, such as an old merge
