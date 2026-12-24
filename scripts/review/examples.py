@@ -17,6 +17,7 @@ import bisect
 import gzip
 import json
 import re
+import unicodedata
 from collections import defaultdict
 from collections.abc import Iterator
 from pathlib import Path
@@ -26,7 +27,10 @@ from common import REMOVED_COLUMNS, load, read_tsv, routed_rows, write_queue
 from frequer.config import load_manifest
 from frequer.runtime import Runtime
 
-WORD = re.compile(r"\w+")
+# A letter of a word: \w leaves out the combining marks, which ne's vowel signs are.
+MARKS = "".join(c for c in map(chr, range(0x300, 0x3000)) if unicodedata.category(c)[0] == "M")
+LETTER = rf"[\w{MARKS}]"
+WORD = re.compile(LETTER + "+")
 ap = argparse.ArgumentParser()
 ap.add_argument("config")
 ap.add_argument("out")
@@ -56,6 +60,11 @@ if only:  # a merged lemma is not in routed.tsv; removed.tsv has it (screen.py -
                           "forms": json.loads(r["forms"]), "flags": flags, "action": r["how"]})
 
 
+def written_as(form: str) -> re.Pattern[str]:
+    """The form as a whole word; a combination's tokens may be apart or joined (ne "को रूप मा" is written "को रूपमा")."""
+    return re.compile(rf"(?<!{LETTER})" + " ?".join(map(re.escape, form.split(" "))) + rf"(?!{LETTER})")
+
+
 def sample_lines() -> Iterator[tuple[str, str]]:
     """``(document, line)`` over the cleaned sample."""
     for p in sorted((cfg["work"] / "sample/work").glob("*.tsv.gz")):
@@ -80,20 +89,22 @@ def add(li: int, line: str, lemma: str) -> None:
 if cfg.get("join", " "):
     # Words are separated by spaces: match whole words only (a short word is inside many others), in one pass that
     # keeps only the candidate lines.
-    by_word: dict[str, list[tuple[str, str]]] = defaultdict(list)  # first word of a form -> (form, lemma)
+    by_word: dict[str, list[tuple[re.Pattern[str], str]]] = defaultdict(list)  # first word -> (form, lemma)
     for q in queue:
         for form in q["forms"]:
-            if hit := WORD.search(form):
-                by_word[hit.group()].append((form, q["lemma"]))
+            parts = form.split(" ")
+            written = written_as(form)
+            for key in {"".join(parts[:n]) for n in range(1, len(parts) + 1)}:  # the first word, as it may be written
+                if hit := WORD.search(key):
+                    by_word[hit.group()].append((written, q["lemma"]))
     from_docs: dict[str, set[str]] = defaultdict(set)
     for li, (doc, line) in enumerate(sample_lines()):
         if len(line) > 300:
             continue
         searched = line.lower() if lower else line
         for word in set(WORD.findall(searched)) & by_word.keys():
-            for form, lemma in by_word[word]:
-                if len(from_docs[lemma]) < MAX_LINES and doc not in from_docs[lemma] and (
-                        form == word or re.search(rf"(?<!\w){re.escape(form)}(?!\w)", searched)):
+            for written, lemma in by_word[word]:
+                if len(from_docs[lemma]) < MAX_LINES and doc not in from_docs[lemma] and written.search(searched):
                     from_docs[lemma].add(doc)
                     add(li, line, lemma)
 else:

@@ -20,16 +20,24 @@ case "$LANG_CODE" in   # the lemma release each language counts with (its wheel 
       WHEEL_SHA=8adc08559c648c2e77fcc2b124ccb39252bf635b7f989e66561c2c52422fd321
       HE_COMMIT=4cd1389ef83092ce3afc46fb959e3e2d1a97a006   # Honeyeater main: zh 1.7.0 pinned (#885) with its homograph registry
       SYNC_GROUP=() ;;
-  ru) WHEEL=honeyeater_lemma_ru-1.10.0-py3-none-any.whl
-      WHEEL_SHA=9be34a66723f9679fc2b8620eee94aed399f21d4a8b239e61f612355ae7b3613
-      HE_COMMIT=6fecf5c7ee6d9be7fab58af03d3db0728830a0d3   # Honeyeater main: ru 1.10.0 pinned (#1007)
+  ru) WHEEL=honeyeater_lemma_ru-1.15.0-py3-none-any.whl
+      WHEEL_SHA=a2b1b9539cdd76bf20a829bdc3f8ce1ef42cc80526f1949963c7806021c664b1
+      HE_COMMIT=b7c6a547b08c2f399f82ff0379ffdf9334e595ae   # Honeyeater main: the paradigm rule (#1271), which ru 1.15.0 uses
       SYNC_GROUP=() ;;
   fr) WHEEL=honeyeater_lemma_fr-1.13.0-py3-none-any.whl
       WHEEL_SHA=7bbef19e0d1b4da6d9f10dfccbe7da4aebe65724f15b0aefdd3b76d22e910151
       HE_COMMIT=bf46e81a51885f4e989348d81bf533d83d229e12   # Honeyeater main: fr 1.13.0 pinned (#1077); blank spaCy, no model
       SYNC_GROUP=() ;;
+  id) WHEEL=honeyeater_lemma_id-1.22.0-py3-none-any.whl
+      WHEEL_SHA=0eedfe93435e62c1c1325ed0c5568c003dc3da8038764e2112b0a3ef56b62066
+      HE_COMMIT=71bde13762760c4e1a2257816979a1d79c70b3ab   # Honeyeater main: words with endings (#1270); blank spaCy, no model
+      SYNC_GROUP=() ;;
   de) WHEEL=honeyeater_lemma_de-1.5.1-py3-none-any.whl
       WHEEL_SHA=f14d4d64be671ac155c5dc6f9c67d98e851ee9e507e27c2705ad0338c27f7822
+      SYNC_GROUP=() ;;
+  ne) WHEEL=honeyeater_lemma_ne-1.19.0-py3-none-any.whl
+      WHEEL_SHA=a452e8cd092f7fed962edd6ba626240585f3390fd7bd45e7c38a0267d183b97e
+      HE_COMMIT=7a13c663ac3b9e1b5a5688ee2ce92f5212d46030   # Honeyeater main: tokens cut by a release, word rules (#1272); not pinned yet
       SYNC_GROUP=() ;;
   *)  echo "no wheel recorded for $LANG_CODE" >&2; exit 1 ;;
 esac

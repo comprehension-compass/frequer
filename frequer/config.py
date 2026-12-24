@@ -45,6 +45,12 @@ class Hygiene(Strict):
     #: reached the test is a Traditional document and is dropped whole (its remaining lines hold no
     #: distinguishing character, not Simplified text).
     traditional_doc_share: float = 0.2
+    #: A document written to sell one thing, told by its own words (Indonesian: a fifth of the web text is online
+    #: gambling pages). A document in which this pattern (any case) matches at least ``spam_doc_min`` times and at
+    #: least ``spam_doc_share`` of its words is dropped whole. Empty: off.
+    spam_doc_pattern: str = ""
+    spam_doc_min: int = 3
+    spam_doc_share: float = 0.005
 
 
 class JunkConfig(Strict):

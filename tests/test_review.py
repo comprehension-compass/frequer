@@ -13,9 +13,10 @@ import common
 
 def test_answers_keep_only_known_lemmas_and_valid_decisions() -> None:
     text = ("Here are my decisions:\n`casa\tkeep\treal word`\nperro\tmerge:perro\tsame\nxyz\tmaybe\t?\n"
-            "unknown\tdrop\t\nhala\tmerge:\t\n# question casa: is it?\n")
-    got, qs = common.parse_answer(text, {"casa", "perro", "xyz", "hala"})
-    assert got == {"casa": ("keep", "real word"), "perro": ("merge:perro", "same")}
+            "unknown\tdrop\t\nhala\tmerge:\t\n# question casa: is it?\nmesa\\tdrop\\ttab spelled out\n")
+    got, qs = common.parse_answer(text, {"casa", "perro", "xyz", "hala", "mesa"})
+    assert got == {"casa": ("keep", "real word"), "perro": ("merge:perro", "same"),
+                   "mesa": ("drop", "tab spelled out")}
     assert qs == ["# question casa: is it?"]
     got, _ = common.parse_answer("renfe\tmerge:renfe\t\nunam\tkeep\t\n", {"renfe", "unam"}, ("keep", "drop"))
     assert got == {"unam": ("keep", "")}  # an institutions round allows keep and drop only
