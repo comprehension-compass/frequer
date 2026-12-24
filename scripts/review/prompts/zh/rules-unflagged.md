@@ -18,8 +18,12 @@ spelling of a listed Simplified word, a garbled form).
 The rest exactly as in the flagged rules:
 
 **Words are the release's cut.** A multi-character word the segmenter made is a word of the list even when its
-meaning is the sum of its parts (户外广告, 风险管理, 水利水电, 不忍心, 动不动): the reader shows it as one word, so
-dropping it would leave it ignored. `keep` it unless it is junk on other grounds (a name that drops, template or
+meaning is the sum of its parts (不忍心, 动不动, 此事): the reader shows it as one word, so dropping it would leave
+it ignored. (The guide, v3.67 to v3.73, cuts a noun + noun string whose parts both stand alone into two words,
+网络安全 = 网络 + 安全, 县政府 = 县 + 政府, so few such strings now reach the list; one that does is still the
+release's cut. The guide keeps whole a string with a clipped or never-free part (地缘政治, 中产阶级, 疾控), X分子 and
+X主义 (恐怖分子, 共产主义), and a one-character ending that cannot stand alone joined to the word before it (签证费,
+选举权, 公安局).) `keep` it unless it is junk on other grounds (a name that drops, template or
 spam text, a code). Only a **mis-cut** drops: a string that crosses a word boundary, holding a piece of one word
 and part of the next (书目的 = 书目 + 的, 交组织); `merge:` the real word when one plainly carries the counts,
 otherwise `drop`. A 成语 or other established fixed expression is one word to learn: `keep` (一帆风顺, 不可思议,
@@ -43,7 +47,8 @@ are things you would want to learn all stay learnable"). `keep`:
 **Other names drop**: people (real, historical or fictional, characters), minor companies, minor brands and products,
 websites and apps nobody meets by name, gambling and spam site names, titles of works, games, sports clubs, and
 named facilities (stations, buildings, hotels) other than famous landmarks. A one-token surname or given name, or
-a piece of a cut name (江|宜|桦), drops. A word with both a name and a common sense: `keep` when the common sense is
+a piece of a cut name (江|宜|桦), drops; so does a whole person name, which the release now keeps as one word (guide
+v3.67), in hanzi, Japanese, Korean or other (金与正). A word with both a name and a common sense: `keep` when the common sense is
 in everyday use and shows in the examples (the tagger often calls common words PROPN); `drop` when the counts are
 names and the common sense is rare.
 
@@ -101,5 +106,25 @@ make it clear, otherwise `drop`.
 24. **A mis-cut that holds a whole word** (资金链|断裂 → 链断裂): `merge:` that whole word when it carries the meaning, else `drop`.
 
 25. **Deities and objects of worship** are religious vocabulary and keep (上帝, 真主, 佛祖, 如来, 观音, 耶稣, 玉帝, 关公 as the god, 女娲, 财神爷); people, historical or legendary (炎帝, 黄帝, 尧), drop.
+
+**Guide rulings since the calls (v3.52 to v3.97; binding, and they win over an older review decision):**
+26. **Headwords** (the developer, 2026-12-24, all languages): a word dictionaries list as its own headword and
+    learners learn as a separate word keeps its own lemma. Do not reduce words to a root, and do not merge a
+    dictionary word into a shorter one.
+27. **Parties are common words** (v3.73): 共产党, 民主党, 共和党, 国民党 keep. **Religions and denominations** are
+    common words (v3.52): 佛教, 基督教, 天主教, 伊斯兰教 keep. 国务院 keeps, for China's and for the US State
+    Department (v3.97). A specific council, list, event or document named in common words and used as its own
+    title (立法会, 实体清单) is a name: keep only if it is a famous institution under the name rules.
+28. **Clipped two-character forms** (v3.73): the guide splits 访华 = 访 + 华 (lemma 中国), 留美 = 留 + 美 (美国),
+    驻华, 今明. A fused one on the list is a mis-cut: `merge:` the verb (访, 留, 驻) when the counts are that verb's,
+    else `drop`. 中共 keeps.
+29. **Taiwan and Hong Kong spellings of names** (v3.73): a spelling one character off the mainland form is that
+    form (坦尚尼亚 → `merge:坦桑尼亚`, 加萨 → `merge:加沙`) when the mainland form is a learnable name; a longer or
+    wholly different rendering is a name of its own (北韩, 衣索比亚 keep as countries; 川普 drops as a person).
+30. **Separable verbs, frames and constructions** are units (v3.52, v3.73): a separable verb a learner sees split
+    (辞职, 开车, 喘气), a frame or paired conjunction (若…就, 因…而, 连…都, 在…时, 与〜在一起, 特别是) and a fixed-term
+    phrase are the release's own entries and stay.
+31. **Near-variants of a set phrase** (v3.73: 愈来愈 beside 越来越, 离乡别井) take the main form's headword:
+    `merge:` the main form when it is on the list, else `keep`.
 
 When the rules don't settle a case, still decide, and add a line `# question <lemma>: <what is unclear>`.
