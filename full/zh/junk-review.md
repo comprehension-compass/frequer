@@ -81,3 +81,29 @@ fused neighbours (V + 着/出/起, 别/不/没 + V, degree adverb + adjective, w
 **Questions** (`junk-check-2026-12-24/questions.txt`, 804 lines): all inside classes the calls already settle by
 pattern (borderline institutions, second-tier leagues, royal titles, readings to check). None is a new class
 for the developer.
+
+### 2026-12-24 label check (after the Russian finding)
+
+Two checks the reading passes cannot make, both over the finished list.
+
+1. **Removed words the labelled sentences use as lemmas** (`junk-check-2026-12-24/label_counts.py`: every word of
+   honeyeater-lemmatiser's train, dev, gold and held-out finals at guide v3.97). 418 removed lemmas occur two or
+   more times as a lemma there. 330 are spelled numbers, which the app's number rule removes, and 30 are names.
+   The other 58 went through two reviewers and the adjudicator with the label counts and a labelled sentence as
+   evidence: **45 restored** (籍, 讯, 检, 媒, 警, 国安, 国务, 网路, 机率, 配戴, 澡, 泳, 年期, 布鲁斯 "blues"; the units 〜起
+   and 同〜一起; 反映出, 呈现出, 展现出, 描绘出 and 疲于, 迁往, which the labels give as one word, so the guide's lemma
+   wins over call 6), 3 variant spellings merged (签定 → 签订, 倍受 → 备受, 说词 → 说辞), 10 drops confirmed (clubs,
+   people, events, 八九, 婊子).
+2. **One word listed twice.** 26 bare lemmas stood beside the same character's keyed lemmas (着 beside 着#zhe and
+   着#comp, 乐 beside 乐#lè). The labels never use the bare form, so these are release outputs without a key:
+   11 merged into the one keyed word their examples show (乐 → 乐#lè, 发 → 发#fā, 完 → 完#comp), 15 dropped where
+   they mix several keyed words or a surname (着, 来, 过, 上, 周). Two spelling pairs: 干吗 → 干嘛, 同人 → 同仁 (every
+   count of 同人 is written 同仁). No Traditional/Simplified pairs.
+
+Screen 9 re-read the restored words without the label evidence and reversed 11 of them; the label-check decisions
+were re-applied over it (`corpora/review/zh.tsv`, both blocks). Rebuilt: 40,080 entries, `load_lemmas zh
+--dry-run` 0 skipped, no bare lemma left beside its keyed forms.
+
+For the next release (`lemmatiser-fixes.tsv` lists the merges): the bare outputs above; and characters filed under
+a country or body they clip, which the list cannot split (太 under 太平洋, 5,397 of its 10,652 counts; 补 under 捕;
+朝 under 朝鲜; 越 under 越南; 乌 under 乌克兰; 巴 under 巴基斯坦; 墨 under 墨西哥).
