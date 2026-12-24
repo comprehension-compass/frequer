@@ -12,7 +12,7 @@ import hashlib
 import re
 import unicodedata
 from collections import Counter
-from collections.abc import Callable
+from collections.abc import Callable, Sequence
 
 from frequer.config import Hygiene
 
@@ -26,10 +26,12 @@ _NON_WORD = re.compile(r"[\W_]+")
 Classifier = Callable[[str], tuple[str, float]]
 
 #: Reasons a line is dropped, in the order they are tested.
-REASONS = ("length", "alpha", "gap", "exact_dup", "near_dup", "traditional", "langid", "traditional_doc")
+REASONS = ("length", "alpha", "gap", "exact_dup", "near_dup", "traditional", "langid", "traditional_doc",
+           "spam_doc")
 #: Hygiene fields added after the es/de/ja counts: left out of a shard's config hash while at their default,
 #: so those counts keep their identity.
-LATE_DEFAULTS: dict[str, object] = {"simplified_only": False, "traditional_doc_share": 0.2, "langid_aliases": []}
+LATE_DEFAULTS: dict[str, object] = {"simplified_only": False, "traditional_doc_share": 0.2, "langid_aliases": [],
+                                    "spam_doc_pattern": "", "spam_doc_min": 3, "spam_doc_share": 0.005}
 
 
 def clean_line(line: str) -> str:
@@ -67,6 +69,15 @@ def make_classifier() -> Classifier:
         return str(lang), float(prob)
 
     return classify
+
+
+def is_spam_doc(cfg: Hygiene, lines: Sequence[str]) -> bool:
+    """Whether a document's own words say it is spam (``Hygiene.spam_doc_pattern``)."""
+    if not cfg.spam_doc_pattern:
+        return False
+    pattern = re.compile(cfg.spam_doc_pattern, re.IGNORECASE)  # re caches the compiled pattern
+    hits = sum(len(pattern.findall(line)) for line in lines)
+    return hits >= cfg.spam_doc_min and hits >= cfg.spam_doc_share * sum(len(line.split()) for line in lines)
 
 
 class LineFilter:
