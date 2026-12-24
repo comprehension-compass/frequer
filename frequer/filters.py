@@ -64,8 +64,8 @@ def apply(manifest: Manifest, merged: Merged, weights: Mapping[str, float], scor
 
     # Splits first (a broken lemma holding two words gives up the listed forms), then the review merges.
     splits = junk.apply_splits(merged, out.review.splits(), fold) if out.review else []
-    merges = [junk.Merge(s, fold(t), merged.lemmas[s].freq, "review: merge")
-              for s, t in (out.review.merges() if out.review else {}).items() if s in merged.lemmas]
+    reviewed = junk.follow_merges({s: fold(t) for s, t in (out.review.merges() if out.review else {}).items()})
+    merges = [junk.Merge(s, t, merged.lemmas[s].freq, "review: merge") for s, t in reviewed.items() if s in merged.lemmas]
     if jc.accent_ratio:
         taken = {m.source for m in merges}
         vetoed = {k for k, (d, _r) in out.review.decisions.items() if d == "keep"} if out.review else set()
