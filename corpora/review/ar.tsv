@@ -1388,7 +1388,7 @@
 تُورَاة	merge:تَوْرَاة	wrong vowel
 جَافَا	drop	programming language name
 جَوَان	keep	month name (June) used in Maghreb standard Arabic
-حَادِيّ	merge:حَادِي عَشَر	Wrong shadda; the forms are mainly the ordinal "eleventh" (was merge:حَادِي: wrong shadda; ordinal in حادي عشر)
+حَادِيّ	merge:حَادٍ	one word of the ordinal, not the pair (was merge:حَادِي عَشَر: Wrong shadda; the forms are mainly the ordinal "eleventh" (was merge:حَادِي: wrong shadda; ordinal in حادي عشر))
 حَوْسَبَة	keep	real noun "computing"
 خَاصّةً	merge:خَاصَّةً	missing fatha
 دَايْم	merge:دَائِمًا	colloquial spelling of دائما
@@ -1504,7 +1504,7 @@
 تْسُوِي	drop	dialect verb in the present
 تْشِيكِيّ	keep	"Czech"; initial sukūn follows the loan spelling convention
 جِيَاد	merge:جَوَاد	plain plural of جَوَاد
-حَادٍيّ	merge:حَادِي عَشَر	impossible vowelling; examples are the ordinal "eleventh"
+حَادٍيّ	merge:حَادٍ	one word of the ordinal, not the pair (was merge:حَادِي عَشَر: impossible vowelling; examples are the ordinal "eleventh")
 رَحّ	drop	dialect future particle
 رَقِيَ	keep	real verb "rise, amount to" (يرقى إلى)
 رُقَيَّة	drop	personal name; never written with ال, so not رُقْيَة
@@ -9004,7 +9004,7 @@
 جَهَ	drop	mostly dialect جه "came", mixed with misspelt جهة
 جُوِيّ	merge:جَوِّيّ	missing shadda, wrong vowel
 جْتِمَاع	merge:اِجْتِمَاع	initial alef missing
-حَادِّيّ	merge:حَادِيَ عَشَرَ	forms are الحادية عشرة "eleventh"
+حَادِّيّ	merge:حَادٍ	one word of the ordinal, not the pair (was merge:حَادِيَ عَشَرَ: forms are الحادية عشرة "eleventh")
 حَبَّاب	drop	mainly a name and dialect "nice"
 حَلِى	merge:حُلْو	forms are mostly أحلى, comparative of حُلْو
 حَيَاكَمَ	merge:حَيَّا	verb with pronoun in the greeting حياكم الله
@@ -11877,7 +11877,7 @@
 جِل	keep	established loan "gel"
 جِيمِيل	drop	product name
 غَطْفَان	drop	tribal name, not a place or an everyday word
-حَادِيَّ	merge:حَادِي عَشَر	feminine ordinal of "eleventh" (الحادية عشرة), wrong shadda
+حَادِيَّ	merge:حَادٍ	one word of the ordinal, not the pair (was merge:حَادِي عَشَر: feminine ordinal of "eleventh" (الحادية عشرة), wrong shadda)
 فُلَاي	drop	foreign word "fly", not established
 مَقَالَب	merge:مَقْلَب	plural, wrongly vowelled
 كَابِيلُو	drop	person's name
@@ -22666,7 +22666,7 @@
 جُودِيّ	drop	mostly a name (Mount Judi, personal names)
 جِهَازِي	merge:جِهَاز	pronoun or dual ending left on
 جِينِيَّة	merge:جِينِيّ	regular feminine
-حَادِّيَّة	merge:حَادِي عَشَر	feminine ordinal الحادية with a wrong shadda; final lemma of the chain
+حَادِّيَّة	merge:حَادٍ	one word of the ordinal, not the pair (was merge:حَادِي عَشَر: feminine ordinal الحادية with a wrong shadda; final lemma of the chain)
 حَارِم	drop	small Syrian town
 حَامَة	drop	mainly a town name, with mixed other forms
 حَرَاس	merge:حَارِس	plural حُرَّاس with wrong vowels
@@ -24431,7 +24431,7 @@
 جِينْيُو	drop	name
 جْرَش	drop	fragment of a name
 جْرِمُونِيّ	drop	name-derived
-حَادِ	merge:حَادِي عَشَر	cut-off حادي, final lemma is the ordinal "eleventh"
+حَادِ	merge:حَادٍ	one word of the ordinal, not the pair (was merge:حَادِي عَشَر: cut-off حادي, final lemma is the ordinal "eleventh")
 حَافِير	merge:أُحْفُورَة	cut-off plural أَحَافِير
 حَثِّيّ	merge:حِثِّيّ	wrong vowel
 حَدَاث	merge:حَدَاثَة	cut-off lemma; mixed forms
@@ -49770,7 +49770,7 @@ apple music	drop	product name in Latin letters
 جِيمْع	drop	garbled typing with no certain target
 جْهَا	drop	name or fragment
 جْهَاض	merge:إِجْهَاض	initial alef with hamza lost
-حَادِّيَّ	merge:حَادِي عَشَر	garbled reading of الحادية, the ordinal "eleventh"
+حَادِّيَّ	merge:حَادٍ	one word of the ordinal, not the pair (was merge:حَادِي عَشَر: garbled reading of الحادية, the ordinal "eleventh")
 حَاسِيَّة	merge:نُحَاسِيّ	نحاسية with its first letter cut off
 حَاص	drop	fragment from mixed unrelated forms
 حَاكِمة	merge:حَاكِم	regular feminine
@@ -91459,7 +91459,7 @@ The Wire	drop	Latin letters, title of a work
 مُصَادَقَة	keep	"ratification", a different word from مِصْدَاقِيَّة
 مِنْ نَاحِيَة	keep	used for "on the one hand", unlike مِنَ النَّاحِيَة "from the ... aspect"
 إِلَى الآن	keep	"until now", different from إِلَى أَنْ "until"
-حَادِيَ عَشَرَ	merge:حَادِي عَشَر	same ordinal, other vowelling is more usual
+حَادِيَ عَشَرَ	keep	as ثَانِيَ عَشَرَ and the other ordinals above ten (was merge:حَادِي عَشَر: same ordinal, other vowelling is more usual)
 بُسْتَان	keep	"orchard, garden", unrelated to بَاكِسْتَان
 مُجَرَّب	keep	"tried, tested", unrelated to المَغْرِب
 مُرَافِق	keep	"companion", a different word from مِرْفَق
