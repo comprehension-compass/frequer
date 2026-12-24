@@ -28,8 +28,8 @@ case "$LANG_CODE" in   # the lemma release each language counts with (its wheel 
       HE_COMMIT=bf46e81a51885f4e989348d81bf533d83d229e12   # Honeyeater main: fr 1.13.0 pinned (#1077); blank spaCy, no model
       SYNC_GROUP=() ;;
   fi) WHEEL=honeyeater_lemma_fi-1.23.0-py3-none-any.whl
-      WHEEL_SHA=@FI_SHA@
-      HE_COMMIT=@FI_HE@   # Honeyeater main: the Finnish number speller; blank spaCy, no model
+      WHEEL_SHA=afd75e3179803adc0fcf981d5e277ff6f958373edc44fffc7e19486bd3ce9702
+      HE_COMMIT=d649ea22804a5fb09ff9bcb230d6360f3ca71702   # Honeyeater main: the paradigm rule (#1271), words with endings (#1270); blank spaCy, no model
       SYNC_GROUP=() ;;
   id) WHEEL=honeyeater_lemma_id-1.22.0-py3-none-any.whl
       WHEEL_SHA=0eedfe93435e62c1c1325ed0c5568c003dc3da8038764e2112b0a3ef56b62066
