@@ -163,3 +163,10 @@ def test_review_file_accepts_splits_and_rejects_unknown_decisions(tmp_path: Path
     (tmp_path / "review" / "xx.tsv").write_text("foo\tmaybe\t\n", encoding="utf-8")
     with pytest.raises(SystemExit):
         junk.load_review("xx", tmp_path)
+
+
+def test_a_merge_into_a_merged_lemma_follows_it():
+    assert junk.follow_merges({"señora": "señor", "senora": "señora", "wifí": "wifi"}) == {
+        "señora": "señor", "senora": "señor", "wifí": "wifi"}
+    with pytest.raises(ValueError, match="cycle"):
+        junk.follow_merges({"fuco": "fucus", "fucus": "fuco"})

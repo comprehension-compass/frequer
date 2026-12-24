@@ -37,10 +37,54 @@ reduced to a root for its own sake. So these are right as they stand, `keep`:
   obvious; give that lemma as Nepali writes it (`merge:अन्तर्राष्ट्रिय`, `merge:गर्नु`). Never merge two different words: in that
   case `keep`.
 
-**Spelling.** One word has one entry, in the spelling an average adult writes and print uses most: सुरु, खुसी, शहर, सायद, कोसिस,
-स्टेशन, पुर्याउनु, महत्व, तत्व, राष्ट्रिय, ठूलो, हरू with ू, दुःख with ः, तपाईं, काठमाडौं, सधैं, गाउँ, पाँच. A misspelling or a second
-spelling of a word already on the list `merge:` the usual spelling (शुरु → सुरु, खुशी → खुसी, अन्तराष्ट्रिय → अन्तर्राष्ट्रिय). Two different
-words that differ by a letter are never merged (फूल "flower, egg", फल "fruit"; जोर, जोड).
+**Spelling.** One word has one entry. The app's lemmatiser writes the spellings below (guide §11.3), so they are the
+entries, even where a dictionary prefers another form. **Never merge one of these, or a word built on it, into another
+spelling** (संचार stays, and संचारमाध्यम with it; औषधी, बुढो, फाउण्डेशन, जमीन stay). A misspelling or second spelling of a word
+`merge:` into the entry's spelling (शुरु → सुरु, खुशी → खुसी, अन्तराष्ट्रिय → अन्तर्राष्ट्रिय). Two different words that differ by a
+letter are never merged (फूल "flower, egg", फल "fruit"; जोर, जोड).
+
+A lemma takes the spelling an average adult writes (§1), whatever the text
+wrote. **Where print varies, it is the most common spelling** (developer,
+2026-12-24). These words were counted in the sampled texts and are settled; compounds
+and derived words follow them (शिकारी, चोरीशिकार):
+
+- with श: शहर, शहरी, शर्ट, स्टेशन, पेश, पेशा, पोशाक, शिकार, शिकारी, एशिया, एशियाली,
+  एशियन, रिक्शा, रेशम, शानदार, दुश्मन, मिशन, एनिमेशन, नेशनल, फाउण्डेशन, शेफ, ह्याशट्याग,
+  दुर्भाग्यवश; with स: सुरु, सुरुवात, खुसी, सायद, सेयर, कोसिस, जोस, नक्सा, इन्डोनेसिया,
+  अस्ट्रेलिया, पोस्ट
+- i and u: ठीक, मीठो, नीलो, चीज, जमीन, शरीर, सीधा, जीत, स्क्रीन, गरिब, सिमाना, किरा,
+  अपिल, प्रोटिन, औषधी, राती "at night", ट्वीटर, ट्वीट, जापानीज; रूख, लागू, पूरा, नमूना, बावजूद,
+  मौजूदा, झूट, सूजन, ट्यूलिप, रूस, फूटेज; स्कुल, हजुर, कानुन, कम्प्युटर, युट्युब, युनेस्को, यहुदी,
+  फेसबुक, फुटबल, जरुरी, धुलो, खेलकुद; ईस्टर, ताईवान, हाईस्कूल, बधाई, तिहाई, लाइट, कठिनाइ
+- nasals: रंग, जंगल, बंगलादेश, ढुंगा, संचार, संचालित; तथ्याङ्क, मूल्याङ्कन, अपाङ्गता, लैङ्गिक,
+  लिङ्ग, डुङ्गा, चङ्गा, पाङ्ग्रा, ट्याङ्की, इङ्गल्याण्ड, सञ्चालन; कहिलेकाहीँ, पहेँलो, पिँढी, त्यहीँ;
+  युगाण्डा, थाइल्याण्ड, एण्ड, झन्डै, सेकेण्ड
+- others: तस्वीर, महत्व, महत्वपूर्ण, तत्व, शब्दकोष, श्रृंखला, नर्क, वासस्थान, आइतवार, भ्वाइस,
+  पुर्याउनु
+- settled after the second 2,500: हिँड्नु, झैं, टिबी, महँगाइ, बुढो, बुबा, आमाबुबा, हजुरबुबा, बिउ, क्रिम, इमेल,
+  लन्डन, मलेसिया, एसोसिएसन, इन्डियन, फिड, दस्तावेज, फूलबारी, लिङ्क, न्यूज, ब्रान्ड, कम्युनिस्ट, एक्टिभिस्ट,
+  पार्किङ, पंक्ति, बेहोस, भयङ्कर, प्रसंग, बीन्स, एङ्गोला, रूसी, थाई, लडाकू, ब्रस, झुण्ड, एक्सन, उल्लङ्घन,
+  अन्जान, विक्रेता, एभरेष्ट, हवाइजहाज, जरिवाना, संक्रमण, संक्रमित, संकलन, संघर्ष, मिनेट, पन्छी, छनौट,
+  श्रीमान, वसन्त; days: सोमबार, मंगलबार, बिहीबार, शुक्रबार, शनिबार
+
+For any other word these rules decide:
+
+- **Nasal vowels**: ँ, except above a vowel sign that itself rises over the
+  line (ि ी े ै ो ौ) or after ई, ऐ, ओ, औ, where it is ं: गाउँ, पाँच, हुँ, नयाँ, यहाँ,
+  सँग, but तपाईं, काठमाडौं, सधैं, आफैं, चौंतिस.
+- **A nasal before a consonant of its own group**: ं before क ख ग घ (संघ,
+  अंग्रेजी, संख्या, संगीत); the nasal letter before the others (सम्बन्ध, केन्द्र,
+  पञ्चायत, घण्टा). Before य र ल व श ष स ह it is ं (संसार, संयुक्त).
+- श, ष, स: Sanskrit words keep their own (शान्ति, विशेष, देश). Any other word takes
+  the letter most often printed; if you do not know which that is, the text's.
+- हरू, अरू, रूप with ू; राष्ट्रिय and adjectives in -इक short
+  (सामाजिक), other adjectives in -ईय long (भारतीय, स्थानीय); केही, कोही, पनि, दिदी, ठूलो.
+- A visarga is written ः (पुनः, प्रायः, दुःख). Never write a zero-width joiner
+  or ा + े for ो (काे → को).
+- A loan from English keeps the commonest spelling (फिल्म, कम्प्युटर); if you do
+  not know which that is, the text's. A foreign name takes its usual spelling (आइवरी कोष्ट
+  → आइभरी कोस्ट) or, if you do not know one, the text's, श and व included.
+- Any other variant or typing slip → the standard word (§1.2).
 
 **Proper nouns** (flag `propn_band`: the release tagged the lemma as a name):
 - **Places are decided here** (there is no separate places list for Nepali). `keep` countries, continents, oceans,

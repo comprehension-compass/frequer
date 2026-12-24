@@ -9,7 +9,7 @@ language:
   fold_case: false
   lowercase_forms: false
   readings: false
-  top_n: 40000  # as es, zh and ru (developer rulings 2026-11-02 to 2026-12-03)
+  top_n: 30000  # the other languages have 40,000 (developer, 2026-12-05); past 30,000 one entry in five is a real word (full/ne/junk-review.md)
   forms_kept: 5
   append_learnable_names: false  # Honeyeater has no reference/learnable-names/ne.json
   # Junk rules: zh's set for a script with neither case nor accents. Every PROPN-majority lemma (the release's own
@@ -22,7 +22,7 @@ language:
     short_max_length: 1
     short_zipf_min: 3.5
     max_length: 22
-    review_top: 40500
+    review_top: 30500
     review_multi_flag: true
     number_rule: true
     names_final: false
