@@ -19,9 +19,9 @@ case "$LANG_CODE" in   # the lemma release each language counts with (its wheel 
       WHEEL_SHA=8adc08559c648c2e77fcc2b124ccb39252bf635b7f989e66561c2c52422fd321
       HE_COMMIT=4cd1389ef83092ce3afc46fb959e3e2d1a97a006   # Honeyeater main: zh 1.7.0 pinned (#885) with its homograph registry
       SYNC_GROUP=() ;;
-  ru) WHEEL=honeyeater_lemma_ru-1.15.0-py3-none-any.whl
-      WHEEL_SHA=a2b1b9539cdd76bf20a829bdc3f8ce1ef42cc80526f1949963c7806021c664b1
-      HE_COMMIT=b7c6a547b08c2f399f82ff0379ffdf9334e595ae   # Honeyeater main: the paradigm rule (#1271), which ru 1.15.0 uses
+  ru) WHEEL=honeyeater_lemma_ru-1.25.0-py3-none-any.whl
+      WHEEL_SHA=9209b7a1a5af30fcc0baff370dd5fc625756d7ad7e5b7cab2224bc9f284e4efe
+      HE_COMMIT=9278411b20af7e165aef7e51ac9963ce8d8d5bb6   # Honeyeater main: the listed rule (#1275), which ru 1.25.0 uses
       SYNC_GROUP=() ;;
   fr) WHEEL=honeyeater_lemma_fr-1.13.0-py3-none-any.whl
       WHEEL_SHA=7bbef19e0d1b4da6d9f10dfccbe7da4aebe65724f15b0aefdd3b76d22e910151
