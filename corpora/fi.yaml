@@ -27,7 +27,16 @@ language:
     review_top: 40500
     review_multi_flag: true
     number_rule: true
-hygiene: {min_chars: 20, max_chars: 600, min_alpha_ratio: 0.6, gap_filter: true, langid_min_prob: 0.5}
+hygiene:
+  min_chars: 20
+  max_chars: 600
+  min_alpha_ratio: 0.6
+  gap_filter: true
+  langid_min_prob: 0.5
+  # Adult-site, online-casino and quick-loan pages, a few percent of the words in part of the web text (4,200
+  # documents tried on 2026-12-24): with them, porno and kasino rank among the first 2,500 words, and much of the
+  # text is scrambled. Only site vocabulary counts, so people discussing sex or gambling stay in.
+  spam_doc_pattern: '\b(?:porno\w*|seksiseura\w*|seksitreff\w*|seksivideo\w*|panoseura\w*|sormipeli\w*|suihinot\w*|alastonkuv\w*|escorts?|milfs?|(?:netti|online-?|live-?|mobiili)?[ck]asino\w*|kolikkopel\w*|ilmaiskierrok\w*|talletusbonu\w*|pikavip\w*|vippi\w*|pikalain\w*)\b'
 parts: 100
 checks:
   review_top_n: 10000
