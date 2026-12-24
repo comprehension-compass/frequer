@@ -89,7 +89,7 @@
 لَكِنَّهُ	merge:لَكِنَّ	pronoun ending left on
 مُنْتَخَب	keep	"national team; elected"
 بِشَأْنِ	keep	fixed prepositional expression, "regarding"
-لَ	merge:لِ	written forms are the preposition ل / لل
+لَ	keep	real one-letter particle (emphatic lām), used on its own in the hand labels (was merge:لِ: written forms are the preposition ل / لل)
 القَاهِرَة	keep	capital city
 أُغْنِيَة	keep	common noun, "song"
 المَسِيح	keep	religious vocabulary, "the Messiah"
@@ -185,7 +185,7 @@
 رِيَاضِيَّات	keep	"mathematics"
 غَزَّة	keep	major city and territory
 مِنِّي	merge:مِنْ	preposition with pronoun ending
-سِيَّمَا	merge:لَا سِيَّمَا	piece of the listed expression
+سِيَّمَا	keep	hand labels use it far more than لَا سِيَّمَا (was merge:لَا سِيَّمَا: piece of the listed expression)
 لِيبِيَا	keep	country
 شِي	drop	dialect word or fragment
 أَمْرِيكَا	keep	America
@@ -800,7 +800,7 @@
 حَمُود	drop	person's name
 سَامْسُونْج	drop	company name
 سُلَحْفَاة	keep	real noun "turtle"
-شِمَال	merge:شَمَال	forms are mainly "north", misvowelled
+شِمَال	keep	real everyday word "left (side)", different from شَمَال "north" (was merge:شَمَال: forms are mainly "north", misvowelled)
 طَة	drop	garbled form of the personal name طه
 عُبَيْد	drop	personal name
 كَاتِم	keep	real word, as in كاتم الصوت "silencer"
@@ -921,7 +921,7 @@
 بِوُسْعِ	keep	the release's own set phrase (guide §14.8)
 جَانْفِي	keep	month name used in Maghrebi standard Arabic
 عَمِير	drop	personal name
-فِدِرَالِيّ	keep	established loan adjective "federal"
+فِدِرَالِيّ	merge:فِيدِرَالِيّ	less usual spelling of "federal" (was keep: established loan adjective "federal")
 وَاي	drop	foreign word or letter name
 يُوحَنَّا	drop	personal or saint's name (John)
 أُورَم	merge:وَرَم	written forms are أورام, plural of وَرَم
@@ -992,7 +992,7 @@
 نِيك	drop	vulgar sexual word
 أَفْرِيل	keep	standard month name in Maghrebi written Arabic
 إِنْدُونِيسِيَا	keep	country
-إِيطَالِيَّة	merge:إِيطَالِيّ	regular feminine
+إِيطَالِيَّة	keep	name of a language, "Italian" (was merge:إِيطَالِيّ: regular feminine)
 التَّمِيمِيّ	drop	surname
 بِحَوْزَةِ	keep	the release's own set phrase (guide §14.8)
 بِيل	drop	personal name
@@ -1132,7 +1132,7 @@
 فَان	drop	foreign word or name piece
 قِنْدِيل	keep	common noun "lamp"
 كَفَارَة	merge:كَفَّارَة	missing shadda
-كَلَّ	merge:أَكَلَ	forms are mostly imperatives and other forms of "eat"
+كَلَّ	keep	real verb "to tire", different from أَكَلَ (was merge:أَكَلَ: forms are mostly imperatives and other forms of "eat")
 نَكَاح	merge:نِكَاح	wrong vowel
 هَشَاشَة العِظَام	keep	established medical term "osteoporosis"
 تَمِيم	drop	personal or tribal name
@@ -1301,7 +1301,7 @@
 لَآ	merge:لَا	garbled spelling of لَا
 وَثَّق	merge:مُوَثِّق	written forms are the noun "notary"
 آنْد	drop	foreign "and" or name fragment
-أَغْلَى	merge:غَلَى	examples are "to boil", whose usual verb is غَلَى
+أَغْلَى	keep	real form IV verb "to boil (something)", its own lemma beside غَلَى (was merge:غَلَى: examples are "to boil", whose usual verb is غَلَى)
 أَلِيس	merge:لَيْسَ	أَلَيْسَ, question particle plus لَيْسَ
 إِلِيسَا	drop	singer's name
 المُسَيَّب	drop	small town or personal name
@@ -1334,8 +1334,8 @@
 بِرَغْمِ	keep	the release's own set phrase (guide §14.8)
 بِنِين	keep	Benin, a country
 تَعَمُّد	keep	verbal noun, correctly vowelled
-خَطَّأَ	merge:أَخْطَأَ	forms are mostly يخطئ
-خَطْب	merge:خُطْبَة	الخطب is mainly the plural of خُطْبَة
+خَطَّأَ	keep	real verb "to fault, declare wrong", distinct from أَخْطَأَ (was merge:أَخْطَأَ: forms are mostly يخطئ)
+خَطْب	keep	real word "matter, affair" (مَا خَطْبُكَ), different from خُطْبَة (was merge:خُطْبَة: الخطب is mainly the plural of خُطْبَة)
 رَاؤُول	drop	person's name
 رَبَّنِي	merge:رَبّ	ربي is mostly "my Lord", a pronoun ending on رَبّ
 رِقّ	keep	real word (slavery)
@@ -1875,7 +1875,7 @@
 اِثْنَيْن	keep	Monday (الاثنين), an everyday word, as the examples show (was merge:الاِثْنَيْن: Written forms are "Monday", which is printed with ال)
 مُخْرُوط	merge:مَخْرُوط	Wrong vowel; "cone"
 وَدَعَ	keep	Correct headword for دَعْ and يَدَعُ "to let, leave"
-جَرَّاءَ	merge:جَرَّاء	Case ending left on the lemma
+جَرَّاءَ	keep	"because of", the only spelling the hand labels use (was merge:جَرَّاء: Case ending left on the lemma)
 مُطْحَنَة	merge:مِطْحَنَة	Wrong vowel
 مَعِدَة	keep	Everyday noun "stomach", although some forms are "equipment"
 شِيعَة	keep	everyday religious and political noun
@@ -1887,7 +1887,7 @@
 مُطَحَّنَة	merge:مِطْحَنَة	wrong vowels for "mill"
 نَيْل	keep	real verbal noun (النيل من "undermining")
 آب	keep	"August", distinct from أَب
-حَسْبُ	merge:حَسْب	real word "enough, only" (فَحَسْب), but the final consonant is left bare (was merge:حَسَب: written forms are mostly "according to")
+حَسْبُ	keep	real word, and the form the hand labels prefer to حَسْب (was merge:حَسْب: real word "enough, only" (فَحَسْب), but the final consonant is left bare (was merge:حَسَب: written forms are mostly "according to"))
 مُضْحِك	keep	everyday adjective "funny"
 رَطْب	keep	everyday adjective "humid, moist"
 حَافِظ	keep	ordinary word "keeper, memoriser"
@@ -1909,7 +1909,7 @@
 كَانَ سَ + مُضَارِع	keep	grammatical construction unit
 كِتَاب مُقَدَّس	keep	set phrase "Bible"
 دَانَ	keep	real verb; wrong tag only
-مِلِّيمِتْر	keep	full unit word "millimetre"
+مِلِّيمِتْر	merge:مِيلِيمِتْر	less usual spelling of "millimetre" (was keep: full unit word "millimetre")
 لِفَة	merge:لَفَّة	wrong vowel and missing shadda
 سِيلِيكَا	keep	established technical loan "silica"
 مُحَاجِر	merge:مَحْجَر	wrong vowel; plain plural "quarries"
@@ -2085,7 +2085,7 @@
 أَرْسَنَال	drop	sports club
 تَايْلَانْد	keep	country
 حَادِي	merge:حَادٍ	defective ordinal ("eleventh", "twenty-first"), listed with ـٍ like قَاضٍ (was merge:حَادِي عَشَر: mostly الحادية, the ordinal "eleventh", which stays as a unit)
-مُفَاد	merge:مَفَاد	wrong vowel
+مُفَاد	keep	the only vowelling the hand labels use (was merge:مَفَاد: wrong vowel)
 نُوت	merge:نُوتَة	dictionary form
 بَيْنَا	merge:بَيَّنَ	verb with pronoun ending, misread
 بِنْ	merge:بِنْت	listed forms are mostly بنات
@@ -2280,7 +2280,7 @@
 أَمِينِيّ	keep	"amino", as in الأحماض الأمينية
 الأَنَاضُول	keep	Anatolia, a well-known region
 بَيّ	drop	dialect forms (بيها, يبي) and fragments
-ثَلَاثَةَ عَشَرَ	drop	compound number outside the kept set
+ثَلَاثَةَ عَشَرَ	keep	"thirteen": numbers up to thirty are taught, and 11, 12 and 14 to 19 are on the list
 جُورْجِيّ	keep	nationality adjective (Georgian)
 حَوْل	keep	real noun "year, power", distinct from the preposition حَوْلَ
 هُتَلَر	drop	person's name
@@ -2552,7 +2552,7 @@
 شَبِي	merge:شَبِيه	Cut-off lemma
 فَاي	drop	Word piece or foreign fragment
 فَقِيّ	merge:أُفُقِيّ	Broken lemma; most forms are "horizontal"
-كُرَّاس	merge:كُرْسِيّ	Mostly كراسي "chairs" misread
+كُرَّاس	keep	real word "booklet, notebook", distinct from كُرْسِيّ (was merge:كُرْسِيّ: Mostly كراسي "chairs" misread)
 كُولَاج	merge:كُولَاجِين	Forms are mostly "collagen"
 مُطَاحِن	merge:مِطْحَنَة	Plural مَطَاحِن misvowelled
 مِينِي	drop	Foreign "mini" or name fragment
@@ -2677,7 +2677,7 @@
 تَافِه	keep	everyday adjective, wrong tag only
 جُوبَا	keep	capital of South Sudan
 زَامْبِيَا	keep	country
-طَعِمَ	merge:أَطْعَمَ	forms are يُطْعِم "to feed"
+طَعِمَ	keep	real verb "to eat, taste", distinct from أَطْعَمَ (was merge:أَطْعَمَ: forms are يُطْعِم "to feed")
 غَيْث	keep	ordinary literary word for rain, also used as a name
 فَة	drop	word fragment
 قَرَنَ	keep	real verb "to link, join", distinct from قَرْن
@@ -2927,7 +2927,7 @@
 بَرَامَج	merge:بَرْنَامَج	plain plural with a wrong vowel
 بِيلِيه	drop	personal name (Pelé)
 حَلَاق	merge:حَلَّاق	missing shadda
-سَفَرَ	merge:أَسْفَرَ	main form تسفر belongs to أَسْفَرَ
+سَفَرَ	keep	real verb "to unveil", distinct from أَسْفَرَ and used in hand labels (was merge:أَسْفَرَ: main form تسفر belongs to أَسْفَرَ)
 عَطْيَة	merge:عَطِيَّة	wrong vowels, missing shadda
 قَابِلَ	merge:قَابِل	verb's final vowel left on an adjective
 كُور	drop	unclear fragment or dialect
@@ -3258,7 +3258,7 @@
 بَارْكُود	keep	established loan "barcode"
 بُوس	drop	dialect "kiss"
 تَدْرَجَ	merge:تَدَرَّجَ	wrong vowels
-جَمُلَ	merge:جَمَّلَ	forms and examples mean "to beautify"
+جَمُلَ	keep	real verb "to be beautiful, be fitting", used in hand labels (was merge:جَمَّلَ: forms and examples mean "to beautify")
 جُنْود	merge:جُنْدِيّ	plain plural
 جِحَافِل	merge:جَحْفَل	plural with wrong vowel
 خَبَزَ	keep	real everyday verb "to bake"
@@ -3514,7 +3514,7 @@
 الرِّيفِيّ	merge:رِيفِيّ	ال left on a common adjective
 اِنْطِبَع	merge:اِنْطِبَاع	missing long alef
 بِكْتُرِيَا	merge:بَكْتِيرِيَا	wrong vowels and spelling
-بْرُوفْسُور	keep	established loan title
+بْرُوفْسُور	merge:بْرُوفِيسُور	less usual spelling of "professor" (was keep: established loan title)
 تَزْيّ	merge:تَزْيِين	cut-off form of تَزْيِين
 حَفْتَر	drop	person's name
 دَلْ	drop	fragment, partly misspelt ذلك
@@ -4161,7 +4161,7 @@
 كَاسِيَاس	drop	surname of a footballer
 كَامْبْرِيدْج	keep	world-known city, seen mostly through its university
 كَلِمَ	merge:كَلِمَة	forms are inflections of كَلِمَة
-كُورِيَّة	merge:كُورِيّ	regular feminine of كُورِيّ; the dual "two Koreas" shares the spelling
+كُورِيَّة	keep	name of the language "Korean", which has its own lemma (was merge:كُورِيّ: regular feminine of كُورِيّ; the dual "two Koreas" shares the spelling)
 كُولِين	drop	mostly the personal name Colin; choline is marginal
 لِيْث	merge:لَيْث	wrong vowels; لَيْث "lion"
 مَارْكُو	drop	personal name
@@ -4364,7 +4364,7 @@
 مُفَارَش	merge:مَفْرَش	plural with wrong vowel; singular "cloth, cover"
 مُقْسَمَ	merge:مُقَسَّم	garbled vowelling; participle "divided"
 مُكْرُونَة	merge:مَكَرُونَة	wrong vowels; "pasta"
-مُمَيِّز	merge:مُمَيَّز	examples mean "distinguished, special"
+مُمَيِّز	keep	separate real word "distinctive, distinguishing" beside مُمَيَّز "distinguished, special" (was merge:مُمَيَّز: examples mean "distinguished, special")
 مُنَافِيّ	merge:مُنَافٍ	wrong ending; "contrary to"
 مِنَى	keep	Mina, a well-known Hajj site
 مِيك	drop	foreign fragment
@@ -4433,7 +4433,7 @@
 الظَّهْرَان	keep	major Saudi city
 بَايِرَن	drop	sports club (Bayern)
 بَظْر	keep	real anatomical word met in health and news reading
-بُرْتُغَالِيَّة	merge:بُرْتُغَالِيّ	regular feminine
+بُرْتُغَالِيَّة	keep	name of the language "Portuguese", which has its own lemma (was merge:بُرْتُغَالِيّ: regular feminine)
 بِسَّ	drop	dialect بَسّ
 بْرُوتُون	keep	established loan "proton", vowelled as said
 تَوْب	merge:تَوْبَة	mostly a doubtful reading beside تَوْبَة, with some "top" (clothing)
@@ -4924,7 +4924,7 @@
 جَزْ	merge:جَزَى	cut-off stem, mostly from جزاكم
 جَوِيلِيّ	merge:جُوِيلِيَة	the forms are the Maghreb month name for July
 جُهْيّ	merge:جِهَوِيّ	broken lemma for الجهوي "regional"
-حَاجِيَّات	merge:حَاجَة	used as a plural meaning "needs"
+حَاجِيَّات	keep	plural with its own meaning "necessities, belongings", not simply "needs" (was merge:حَاجَة: used as a plural meaning "needs")
 حَالَة مَدَنِيَّة	keep	real set phrase, "civil status"
 حَبِيبِيّ	merge:حُبَيْبِيّ	wrong vowels, examples mostly mean "granular"
 حَلَبَ	keep	real verb "to milk", distinct from the city حَلَب
@@ -5897,7 +5897,7 @@
 وَالٍيّ	merge:وَالٍ	garbled ending
 وَجَّة	merge:وَجْه	mostly الوجة, a misspelling of الوجه
 أَجَاب	merge:أَجَابَ	verb forms filed as a noun
-أَرَب	merge:رَبّ	forms are mostly يا رب
+أَرَب	keep	real word "aim, wish", distinct from رَبّ (was merge:رَبّ: forms are mostly يا رب)
 أَسْطَ	drop	dialect أسطى or garbled
 أَمِرْكِيّ	merge:أَمْرِيكِيّ	less usual spelling of "American"
 أَمِعء	merge:أَمْعَاء	garbled; "intestines", used as a plural
@@ -5937,7 +5937,7 @@
 سَكْرِيّ	merge:سُكَّرِيّ	wrong vowels
 سَمَاحة	merge:سَمَاحَة	missing fatḥa before ة
 سُنَّن	merge:سُنَّة	wrongly vowelled plural السنن
-سُوَيْدِيَّة	merge:سُوَيْدِيّ	regular feminine of the adjective
+سُوَيْدِيَّة	keep	name of the language "Swedish" has its own lemma (was merge:سُوَيْدِيّ: regular feminine of the adjective)
 سِيرَفْر	merge:سِيرْفْر	broken vowelling of "server"; same target as سِيرْفَر (was keep: established tech loan "server" (was drop: foreign "server", not established; the standard word is خَادِم))
 شَاكِرَة	merge:شَاكِر	regular feminine
 شُوكْت	drop	Iraqi dialect "when"
@@ -6986,7 +6986,7 @@
 قَزْم	merge:قَزَم	wrong vowel
 قُوس	merge:قَوْس	wrong vowel
 قِرَاء	merge:قِرَاءَة	cut-off form of قِرَاءَة
-كَارْتُون	keep	established loan
+كَارْتُون	merge:كَرْتُون	less usual spelling of the same loan (was keep: established loan)
 كَاس	merge:كَأْس	missing hamza
 كَالُورِيُوس	merge:بَكَالُورِيُوس	ب wrongly stripped
 كَرَاش	drop	foreign slang or tech jargon
@@ -7206,7 +7206,7 @@
 بَايُونِيرْز	drop	company name
 بَدِي	drop	garbled mix of unrelated forms
 بَنَاة	merge:بَانٍ	plain plural of بَانٍ
-بُورِي	merge:بُورِيّ	missing shadda
+بُورِي	keep	real noun, used 10 times in the hand labels against none for بُورِيّ (was merge:بُورِيّ: missing shadda)
 بُولُو	keep	established loan "polo" with right vowels, despite some name uses
 بِيْ	drop	garbled pieces
 بْسُور	merge:سُورَة	preposition ب left on سُورَة
@@ -7265,7 +7265,7 @@
 طُبْرَانِيّ	drop	person name
 طُولِي	merge:طُول	pronoun ending left on
 عَافِيّ	merge:عَافِيَة	wrong ending
-عَامَّةً	merge:عَامّ	mostly the regular feminine of the adjective
+عَامَّةً	keep	dictionary adverb "generally, in general", distinct from the feminine of عَامّ (was merge:عَامّ: mostly the regular feminine of the adjective)
 عَزَائِمَة	merge:عَزِيمَة	plural العزائم with a stray ة
 عَزِيزِيّ	drop	mostly the district name العزيزية
 عُبْلَة	drop	personal name
@@ -7373,7 +7373,7 @@
 بَدَئِيّ	merge:بَدَأَ	mostly the imperative ابدئي
 بَرَارِيّ	merge:بَرِّيَّة	plain plural
 بَغْي	keep	real noun "injustice, transgression"; tag alone is no fault
-بَنْغْلَادِش	keep	country
+بَنْغْلَادِش	merge:بَنْغْلَادِيش	less usual spelling of Bangladesh (was keep: country)
 بُطْرُسْبُورْغ	keep	major world city (St Petersburg)
 بُورِيس	drop	personal name
 بُورْشَة	drop	mix of the Porsche brand and ب + وَرْشَة
@@ -8132,7 +8132,7 @@
 وِيلِي	drop	personal name
 وِيلْسُون	drop	person's name
 يَهُو	drop	name (يهوه) or fragment
-يُوغُوسْلَافِيَا	keep	country (historical)
+يُوغُوسْلَافِيَا	merge:يُوغُسْلَافِيَا	slightly less frequent spelling of Yugoslavia (was keep: country (historical))
 آمَرَ	merge:أَمَرَ	forms are mostly the passive of أَمَرَ
 أَحْمَرَار	merge:اِحْمِرَار	wrong alef and vowels
 أَخَوَة	merge:أَخ	main form is اخيه, "his brother"
@@ -8147,7 +8147,7 @@
 أُذَا	merge:أَذَان	cut-off form of أَذَان
 أُكْسِدَة	merge:أَكْسَدَة	wrong vowel
 أُورُوغْوَاي	keep	country
-أُوكْسْفُورْد	keep	well-known city and university
+أُوكْسْفُورْد	merge:أُكْسْفُورْد	less usual spelling of Oxford (was keep: well-known city and university)
 أُومِيكْرُون	keep	established loan common in news
 إِطْلَاة	merge:إِطْلَالَة	missing ل
 إِيجَابِيَّ	merge:إِيجَابِيَّة	forms are إيجابيات and الإيجابية
@@ -8439,7 +8439,7 @@
 فَقِيهِيّ	merge:فِقْهِيّ	wrong vowels; "jurisprudential"
 فَهِيد	drop	personal name
 فِلْس	merge:فَلْس	wrong vowel; the coin is فَلْس
-فِيرْجِينِيَا	keep	well-known US state
+فِيرْجِينِيَا	merge:فَرْجِينِيَا	less usual spelling of Virginia (was keep: well-known US state)
 فِيشَاوِيّ	drop	family name
 قَبْط	merge:قِبْط	wrong vowel
 قَرَارة	merge:قَرَار	plural and suffixed forms of قَرَار
@@ -8642,7 +8642,7 @@
 عِيلَة	drop	dialect for عَائِلَة
 غَام	merge:غَامَا	mostly غاما "gamma"; lemma is cut off
 غَنَام	merge:غَنَم	forms are mostly أغنام
-غْرِينْتْش	keep	Greenwich, common in time references
+غْرِينْتْش	merge:جْرِينِتْش	less usual spelling of Greenwich (was keep: Greenwich, common in time references)
 فَائِفَة	merge:لِفَافَة	broken form of لَفَائِف
 فَرْجِينِيَا	keep	well-known US state
 فَلْكِيّ	merge:فَلَكِيّ	wrong vowels
@@ -9291,7 +9291,7 @@
 ظَوَاهَرِيّ	drop	surname
 عَبْدَرب	drop	personal name
 عَدَيّ	drop	personal name or dialect, not a preposition
-عَدِمَ	merge:أَعْدَمَ	forms are mostly "to execute"
+عَدِمَ	keep	real verb "to lack, be deprived of" (عدمت, لا يعدم), different from أَعْدَمَ "to execute" (was merge:أَعْدَمَ: forms are mostly "to execute")
 عَشَاق	merge:عَاشِق	plural عُشَّاق missing its shadda
 عَصِيرَة	merge:عَصِير	wrong singular of العصائر
 عَصْور	merge:عَصْر	plural عُصُور with wrong vowels
@@ -9328,7 +9328,7 @@
 مَاسْتَرْز	drop	foreign event and brand name
 مَالْكُوم	drop	personal name
 مَانُوكَا	drop	foreign plant name, not established in Arabic
-مَانْشِيسْتَر	keep	well-known world city, wrong tag only
+مَانْشِيسْتَر	merge:مَانْشِسْتَر	spelling variant of "Manchester" (was keep: well-known world city, wrong tag only)
 مَحَلِّب	merge:مَحْلَب	mahlab spice, wrong vowels
 مَحْمُودَة	merge:مَحْمُود	regular feminine of the ordinary adjective "praiseworthy", which should be on the list (was drop: regular feminine of مَحْمُود, which is itself dropped)
 مَخْلَص	merge:مُخَلِّص	wrong vowels; the marked forms show a shadda
@@ -9423,7 +9423,7 @@
 بَلْبِيس	drop	small town
 بَلْفُور	drop	person's name
 بَلْهَارِسِيَا	keep	established disease name
-بُرْتُقَالَة	merge:بُرْتُقَال	regular unit noun
+بُرْتُقَالَة	keep	unit noun "an orange", used as its own lemma in the hand labels as often as بُرْتُقَال (was merge:بُرْتُقَال: regular unit noun)
 بُنْة	merge:بِنْت	garbled reading of بَنَات
 بُوتَان	keep	country (Bhutan)
 بُوسْتَر	keep	established loan for "poster"
@@ -9521,7 +9521,7 @@
 عَادِيَة	merge:عَادِيّ	mostly عادية "ordinary", the regular feminine
 عَبْدَالِسْلَام	drop	personal name
 عَتَق	merge:عِتْق	wrong vowels for العتق "emancipation"
-عَدَّى	merge:تَعَدَّى	forms are mainly تعداه "went beyond it"
+عَدَّى	keep	real verb "to make cross, let pass", distinct from تَعَدَّى (was merge:تَعَدَّى: forms are mainly تعداه "went beyond it")
 عَزِل	merge:عَازِل	wrong vowels; mostly عازلة "insulating"
 عَفَاش	drop	personal name
 عَنَّفَ	keep	real verb "to rebuke, to abuse", distinct from عُنْف
@@ -9671,7 +9671,7 @@
 تَفَائِل	merge:مُتَفَائِل	written forms are mostly متفائل
 تَقَاوِيّ	merge:تَقَاوِي	seed stock; wrong shadda
 تَقَرَأَ	merge:قَرَأَ	present-tense forms
-تَمَوْضَعَ	merge:تَمَوْضُع	examples use the verbal noun "positioning"
+تَمَوْضَعَ	keep	real verb "to position itself", shown by تتموضع; distinct from the noun تَمَوْضُع (was merge:تَمَوْضُع: examples use the verbal noun "positioning")
 تَنَاعَ	merge:تَنَوَّعَ	garbled; forms are تنوعت
 تَهَزَّ	merge:هَزَّ	present-tense forms
 تَوَاتَر	merge:تَوَاتَرَ	verb form, its own headword (was merge:تَوَاتُر: example uses the verbal noun)
@@ -9904,7 +9904,7 @@
 بَسْيُونِيّ	drop	family name
 بَلْغَنَى	merge:بَلَغَ	pronoun ending left on
 بَنُوب	merge:نَوْبَة	preposition بِ glued onto نوبة
-بَنْجْلَادِيش	keep	country name
+بَنْجْلَادِيش	merge:بَنْغْلَادِيش	less usual spelling of Bangladesh (was keep: country name)
 بُرْج خَلِيفَة	keep	world-famous site
 بُوِينْس	merge:بُوِينُس آيْرِس	piece of the capital's name Buenos Aires
 بِنْا	drop	garbled; mixes forms of بِنْت and اِبْن, no single obvious target
@@ -10176,7 +10176,7 @@
 بِسُوء	keep	the release's own set phrase (guide §14.8)
 بِلَاط	merge:بَلَاط	wrong vowel; common noun "tiles, royal court"
 بِنْز	drop	brand name
-بِيزِنْس	keep	widely used loan for "business" (was drop: foreign word "business", not standard Arabic)
+بِيزِنْس	merge:بِزْنِس	less usual spelling of the same loan (was keep: widely used loan for "business" (was drop: foreign word "business", not standard Arabic))
 بْدَعَ	merge:أَبْدَعَ	missing initial hamza
 بْرَايْس	drop	person or company name
 بْرُوكْلِين	drop	foreign city district
@@ -10260,7 +10260,7 @@
 زِيَاء	merge:زِيّ	piece of أَزْيَاء, the plural of زِيّ
 سَاكُو	drop	surname
 سَجِيل	merge:سِجِّيل	wrong vowels
-سَرْفَر	keep	established computing loan, "server" (was drop: computing jargon (server), standard word is خَادِم)
+سَرْفَر	merge:سِيرْفْر	same loan "server", less usual spelling (was keep: established computing loan, "server" (was drop: computing jargon (server), standard word is خَادِم))
 سَعَفَ	merge:أَسْعَفَ	forms are from أَسْعَفَ
 سَمْسَم	merge:سِمْسِم	wrong vowels
 سَيِّ	drop	mostly dialect سوا, garbled lemma
@@ -10304,7 +10304,7 @@
 عِيسَاوِيّ	drop	village, group or family name
 عِيلَان	drop	tribal or personal name
 غَنِيم	merge:غَنِيمَة	forms and examples are mostly غَنِيمَة "spoils"
-غْوَانْتِنَامُو	keep	place well known from the news; loan vowelling
+غْوَانْتِنَامُو	merge:غْوَانْتَانَامُو	less usual spelling of Guantanamo (was keep: place well known from the news; loan vowelling)
 فَخَاخ	merge:فَخّ	plain plural
 فَخْمَ	merge:فَخْم	stray final fatḥa
 فَرْعَ	merge:فِرْعَوْن	forms are mostly فرعون
@@ -10328,7 +10328,7 @@
 قَطَوع	merge:مَقْطُوع	all forms are مقطوع "cut off"
 قَل	merge:قَوْل	أقوال "statements" is the plural of قَوْل
 قِيْس	drop	personal name (امرؤ القيس)
-كَبَرَ	merge:كَبِرَ	misreading of "to grow up, grow older"
+كَبَرَ	keep	separate verb "to be older than (by)", shown by يكبرها and يكبرني; not كَبِرَ "to grow up" (was merge:كَبِرَ: misreading of "to grow up, grow older")
 كَغّ	drop	unit abbreviation for kilogram
 كَفُو	drop	dialect word of praise
 كُوتِينْيُو	drop	footballer's name
@@ -10801,7 +10801,7 @@
 حُرَيْقَة	merge:حَرِيق	wrong vowels; the standard word for "fire" is حَرِيق
 حُصَيْن	drop	personal name
 حْتِرَافِيّ	merge:اِحْتِرَافِيّ	initial alef missing
-خَار	merge:خُوَار	most forms are خوار "lowing"
+خَار	merge:خَارَ	the verb "to low; to weaken" is written with its final fatḥa (was merge:خُوَار: most forms are خوار "lowing")
 خَبِيرَة	merge:خَبِير	regular feminine
 خَرَاف	merge:خَرُوف	plural with wrong vowel
 خَلَاط	merge:خَلَّاط	missing shadda
@@ -10845,7 +10845,7 @@
 سَاكِي	drop	surname (Psaki) mixed with unrelated forms
 سَالِمَا	merge:سَالِم	accusative سالمًا of سَالِم
 سَامٍة	merge:سَامِيَّة	broken vowels; from العداء للسامية "antisemitism"
-سَانْتِيَاجُو	keep	Santiago, capital of Chile
+سَانْتِيَاجُو	merge:سَانْتِيَاغُو	less usual spelling of Santiago (was keep: Santiago, capital of Chile)
 سَعْدٍ	drop	written almost only as the surname السعدي
 سَنْدَس	merge:سُنْدُس	wrong vowel; سُنْدُس is the brocade word and the name
 سَوَال	merge:سُؤَال	missing hamza
@@ -10988,7 +10988,7 @@
 مُنْى	merge:مِنَى	broken vowels; most likely Mina, the Hajj site
 مُهِام	merge:مُهِمَّة	broken vowels on the plural مَهَامّ, which goes under its singular
 مُونْرُو	drop	person's name
-مِئَوِيَّة	merge:مِئَوِيّ	regular feminine of the adjective; the "centenary" sense is marginal in the forms
+مِئَوِيَّة	keep	noun "centenary" with its own meaning, shown by مئويته and مئويتها (was merge:مِئَوِيّ: regular feminine of the adjective; the "centenary" sense is marginal in the forms)
 مِلِيك	merge:مَلِيك	wrong vowels
 مِيج	drop	MiG aircraft brand or fragment
 نَاشْيُونَال	drop	foreign word in brand names
@@ -11167,7 +11167,7 @@
 دِلّ	merge:دَلَّ	misvowelled everyday verb "to indicate"
 دِيرْبَان	keep	Durban, a well-known world city
 ذَخِيرَ	merge:ذَخِيرَة	ة dropped
-ذَرَّى	merge:ذَرَا	forms are mostly تذروه, from ذَرَا "to scatter"
+ذَرَّى	keep	real verb "to winnow, scatter", used on its own in hand labels (was merge:ذَرَا: forms are mostly تذروه, from ذَرَا "to scatter")
 ذَكْرَا	merge:ذَكَر	accusative ending left on; the example means "male"
 ذِيئَة	merge:بَذِيء	piece of بذيئة with the ب split off
 رَائِ	merge:رَأْي	cut-off lemma; رائي, رائك, رائينا are mostly misspellings of رأي with a pronoun
@@ -12440,7 +12440,7 @@
 فَرَنْسِيّة	merge:فَرَنْسِيّ	regular feminine
 فِطْن	merge:فَطِن	wrong vowels for the adjective "astute"
 كَالْتْشِيُو	drop	name of the Italian football league
-كَانْتُونِيَّة	merge:كَانْتُونِيّ	regular feminine
+كَانْتُونِيَّة	keep	name of the language "Cantonese" has its own lemma (was merge:كَانْتُونِيّ: regular feminine)
 كَبْ	drop	mix of unrelated words (كَبْت, كُبَّة, forms of كَبَّ)
 مَجْدَى	drop	personal name
 مَخَارِج	merge:مَخْرَج	plain plural
@@ -12545,7 +12545,7 @@
 سِيدِيَا	drop	name or unclear foreign word
 سِيّ	drop	fragment of mixed words
 عَبْدَالْعَظِيم	drop	personal name
-فِنْلَنْدِيَّة	merge:فِنْلَنْدِيّ	regular feminine
+فِنْلَنْدِيَّة	keep	name of the language "Finnish" has its own lemma (was merge:فِنْلَنْدِيّ: regular feminine)
 كُوبُونة	merge:كُوبُون	wrong singular for كوبونات
 كُونْسِيلَر	drop	foreign cosmetics term, not established
 مَفْعَل	merge:مَفْعُول	forms are مفعول "effect, object"
@@ -15754,7 +15754,7 @@
 كَانِط	drop	surname (Kant)
 كَفَال	merge:كَفَالَة	missing ة
 كُرْاد	merge:كُرْدِيّ	piece of the plural أكراد
-كُرْدِيَّة	merge:كُرْدِيّ	regular feminine
+كُرْدِيَّة	keep	name of a language (Kurdish), which has its own lemma (was merge:كُرْدِيّ: regular feminine)
 كُلّيّ	merge:كُلِّيّ	"total, overall" with the kasra missing (was keep: real adjective "total, overall"; only the tag is wrong)
 كُوفِيَة	merge:كُوفِيَّة	missing shadda
 كِيث	drop	personal name
@@ -16371,7 +16371,7 @@
 رَصَاد	merge:رَصِيد	forms are رَصِيد and أَرْصِدَة
 رَهْب	merge:رَهْبَة	forms are mostly رَهْبَة
 رُوف	drop	foreign word (roof)
-رِيسِيفَر	keep	established everyday loan for a satellite receiver (was drop: foreign word not established in MSA)
+رِيسِيفَر	merge:رَسِيفَر	same loan "receiver", other spelling more usual (was keep: established everyday loan for a satellite receiver (was drop: foreign word not established in MSA))
 رِيَاك	drop	person's name
 رْجَاع	merge:إِرْجَاع	missing initial hamza
 زَعَام	merge:زَعَامَة	missing ة
@@ -16615,7 +16615,7 @@
 كَهَنَة	merge:كَاهِن	plain plural
 كُمَان	drop	most likely dialect كمان "also"; no sign of "violin"
 كُوكْس	drop	foreign personal name
-كُونْتْرُول	keep	established loan "control" (was drop: foreign word not established in MSA)
+كُونْتْرُول	merge:كُنْتْرُول	spelling variant of "control" (was keep: established loan "control" (was drop: foreign word not established in MSA))
 كِيز	drop	unclear foreign word
 كْتَبَ	merge:كَتَبَ	broken vowelling of the verb
 كْفِير	merge:تَكْفِير	cut-off form
@@ -18990,7 +18990,7 @@
 سُولُو	drop	foreign word or name
 سِتْرِيك	keep	established loan in حمض الستريك "citric acid"
 سِيبُوِيَّة	drop	person's name (سِيبَوَيْهِ)
-سِيرْفِيس	keep	established loan for a shared service taxi (was drop: dialect word for shared taxi)
+سِيرْفِيس	merge:سَرْفِيس	less usual spelling of the same loan (was keep: established loan for a shared service taxi (was drop: dialect word for shared taxi))
 سِيلْك	drop	foreign word or piece
 سْتِبْدَاد	merge:اِسْتِبْدَاد	missing initial alef
 شَارْلُوت	drop	personal name
@@ -19307,7 +19307,7 @@
 غُوتِنْغ	drop	foreign province (Gauteng), not widely known
 غِنَايم	merge:غَنِيمَة	غَنَائِم written without hamza, plural of an ordinary word
 غْرِيس	drop	person's name
-غْرِينِيتْش	keep	well-known site, common in news as تَوْقِيت غْرِينِيتْش
+غْرِينِيتْش	merge:جْرِينِتْش	less usual spelling of Greenwich (was keep: well-known site, common in news as تَوْقِيت غْرِينِيتْش)
 فَافَة	merge:لِفَافَة	ل of لِفَافَة "wrapping, roll" wrongly split off
 فَرَانْز	drop	person's name
 فَرَة	drop	garbled mix of unrelated words
@@ -20419,7 +20419,7 @@
 بَيَانَا	merge:بَيَانَات	cut-off form of "data"
 بُرْغِيّ	keep	"screw", real word; only the tag is wrong
 بُقُوة	merge:قُوَّة	front word بِ left on
-بُوتِجَاز	keep	Established loan for a gas stove or cylinder (was drop: Egyptian dialect word)
+بُوتِجَاز	merge:بُوتَاجَاز	less usual spelling of "gas stove" (was keep: Established loan for a gas stove or cylinder (was drop: Egyptian dialect word))
 بُورْزَاز	merge:وَرْزَازَات	city of Ouarzazate with بِ attached and ending cut off
 بُورْكَت	merge:بَارَكَ	inflected passive form
 بُونَص	keep	established loan "bonus" (was drop: foreign word, not established)
@@ -20552,7 +20552,7 @@
 غَرْبَلّة	merge:غَرْبَلَة	wrong shadda
 غَين	merge:غَيْن	letter name missing its sukūn
 غِيَا	drop	garbled form with no obvious word
-غْرِينْلَانْد	keep	Greenland, a territory, with loan vowelling
+غْرِينْلَانْد	merge:جْرِينْلَانْد	less usual spelling of Greenland (was keep: Greenland, a territory, with loan vowelling)
 فَاقُوس	drop	small Egyptian town
 فَانْتَازِيّ	merge:فَانْتَازِيَا	established loan "fantasy" under the wrong lemma
 فَايْن	drop	brand or foreign name
@@ -21231,7 +21231,7 @@
 فَوْض	merge:فَوَّضَ	wrong vowels, "to authorise"
 فِكْرَى	merge:فِكْرِيّ	misspelling, "intellectual"
 فِيرْمْوِير	drop	foreign technical word not established
-فْلُورِيد	keep	established loan "fluoride", wrong tag is no fault
+فْلُورِيد	merge:فْلُورَايْد	less usual spelling of fluoride (was keep: established loan "fluoride", wrong tag is no fault)
 قَبِيّ	merge:قَبْو	main forms are plural أَقْبِيَة "cellars"
 قَتِبَاس	merge:اِقْتِبَاس	cut-off form
 قَذَاف	drop	mainly the name القذافي
@@ -23638,7 +23638,7 @@
 سِينَابُون	drop	brand name (Cinnabon)
 سِينَمَاة	merge:سِينَمَا	plural سينمات read as a wrong singular
 سْتِي	drop	dialect word for "grandmother"
-سْكُتْلَنْدَا	keep	country name; loan with initial sukūn is not merged into a helping-vowel form
+سْكُتْلَنْدَا	merge:إِسْكُتْلَنْدَا	less usual spelling of Scotland (was keep: country name; loan with initial sukūn is not merged into a helping-vowel form)
 سْم	merge:اِسْم	broken form of the noun "name"
 شَاطِيئ	merge:شَاطِئ	misspelling
 شَانْتِ	drop	foreign word or name, not established in Arabic
@@ -25469,7 +25469,7 @@
 عِنَيَة	merge:عِنَايَة	forms are العناية
 عْرِيس	merge:عَرِيس	wrong initial sukūn
 غَان	drop	name or fragment
-غْرَافِيك	keep	established loan, initial sukūn follows loan vowelling
+غْرَافِيك	merge:جْرَافِيك	less usual spelling of "graphic" (was keep: established loan, initial sukūn follows loan vowelling)
 فَرِكُزَن	drop	garbled piece of Leverkusen
 فَرْهَامْبْتُون	drop	piece of a foreign city or club name
 فَقْهِيَة	merge:فِقْهِيّ	feminine adjective with wrong vowel
@@ -29046,7 +29046,7 @@
 كُوِيْس	drop	dialect word
 كِلَان	drop	foreign word "clan", not established
 كِمَام	merge:كُمّ	most forms are أكمام "sleeves"
-كْرُوَاسَان	keep	established loan; initial sukūn follows pronunciation
+كْرُوَاسَان	merge:كْرُوَاسُون	less usual spelling of croissant (was keep: established loan; initial sukūn follows pronunciation)
 كْرُوَة	merge:كُرْوَاتِيّ	الكروات "Croats", plural filed under a broken lemma
 لحَبِيب	merge:حَبِيب	piece of ال left on
 لدِقْهَلِيّ	merge:الدَّقَهْلِيَّة	Egyptian governorate, broken article
@@ -29707,7 +29707,7 @@
 مُطِيع	keep	everyday adjective "obedient"
 مَحْلَب	drop	mostly the surname Mahlab; the spice sense is marginal
 أَحْمَدِيّ	drop	mostly surnames and the Ahmadiyya name
-كِيلُوجْرَام	keep	"kilogram", established loan
+كِيلُوجْرَام	merge:كِيلُوغْرَام	less usual spelling of the same loan (was keep: "kilogram", established loan)
 جِنِّيّ	keep	"jinni", real word distinct from جَنْي
 أُرْدُنِيّ	merge:أُرْدُنِّيّ	missing shadda
 بَهَاق	keep	"vitiligo", real medical word
@@ -29751,7 +29751,7 @@
 قَرِير	keep	real adjective (قرير العين), though many tokens are a Sudanese town
 كَارْدِيف	keep	capital of Wales
 مَبَايَعَة	merge:مُبَايَعَة	wrong vowel; "pledge of allegiance"
-مِيغَابِيكْسِل	keep	established loan "megapixel"
+مِيغَابِيكْسِل	merge:مِيجَابِكْسِل	less usual spelling of "megapixel" (was keep: established loan "megapixel")
 وَكْرَة	merge:الوَكْرَة	Qatari city, whose name carries ال
 سَاد	merge:سَادّ	"cataract" needs shadda
 صَاغِيَة	merge:صَاغٍ	regular feminine (آذان صاغية) goes under the masculine
@@ -29769,7 +29769,7 @@
 بُخَارَى	keep	well-known historic city, distinct from البخاري
 غَرِير	merge:غُرَيْر	"badger" in the usual vowelling
 جُوت	keep	established loan "jute"
-غْرَانِيت	keep	established loan "granite"; initial sukūn matches how it is said
+غْرَانِيت	merge:جْرَانِيت	variant spelling of "granite"; target keeps the loan's initial sukūn (was keep: established loan "granite"; initial sukūn matches how it is said)
 سُعُودَة	merge:سَعْوَدَة	"Saudization" is the verbal noun سَعْوَدَة; wrong vowels
 فَانْتَازِيَا	keep	established common noun "fantasy"; the PROPN tag is no fault
 قْوَانْغْتْشُو	keep	Guangzhou, a major world city
@@ -29790,11 +29790,11 @@
 بَلْبَاو	drop	smaller foreign city, met mainly as a football club name
 بْرُوكْسِيل	merge:بْرُوكْسِل	less usual spelling of Brussels
 جَبَلَ	keep	real verb "to create with a natural disposition" (جُبِلَ عَلَى)
-كُوبِنْهَاغِن	keep	capital city
+كُوبِنْهَاغِن	merge:كُوبِنْهَاجِن	slightly less frequent spelling of Copenhagen (was keep: capital city)
 مُلْتَقَطَ	merge:مُلْتَقَط	participle with a stray final fatḥa
 جِيزَة	merge:الجِيزَة	Egyptian governorate and city, printed with ال
 أُوبْرِيت	keep	established loan "operetta"
-كَاتَالُونِيَا	keep	well-known region
+كَاتَالُونِيَا	merge:كَتَالُونِيَا	less usual spelling of Catalonia (was keep: well-known region)
 مُقْدِيشُو	merge:مَقْدِيشُو	less usual vowelling of Mogadishu (was keep: Arab capital)
 تَسْعُون	merge:تِسْعُونَ	misvowelled "ninety"
 سِرَاي	merge:سَرَاي	wrong vowel; "palace, government house"
@@ -30082,7 +30082,7 @@
 سُودَاوِيّ	merge:سَوْدَاوِيّ	wrong vowel
 سِجْن طُرَّة	keep	nationally famous prison met in news
 شَرْبَات	keep	established word for a sweet drink, used in standard text
-مَارِيلَانْد	keep	US state, a sizeable region
+مَارِيلَانْد	merge:مِيرِيلَانْد	less usual spelling of Maryland (was keep: US state, a sizeable region)
 مَوْلُود جَاوِيش أُوغْلُو	drop	person
 هَارْيَانَا	drop	lesser-known foreign state
 حَشّ	keep	real verbal noun "cutting grass"
@@ -30092,7 +30092,7 @@
 مُنْتَظِر	keep	"waiting", a real participle distinct from مُنْتَظَر "expected"
 نْيُوجِيرْسِي	keep	well-known US state
 أُونْتَارِيُو	merge:أُونْتَارْيُو	same province "Ontario"; less frequent vowelling (was keep: major Canadian province)
-بُطْرُسْبُرْغ	keep	world-known city (Saint Petersburg)
+بُطْرُسْبُرْغ	merge:بُطْرُسْبُورْغ	less usual spelling of Petersburg (was keep: world-known city (Saint Petersburg))
 تَزَلَّجَ	keep	real verb, "to ski, skate", distinct from the noun تَزَلُّج
 جَامِعَة طَهْرَان	keep	Sound compound naming a well-known institution (was drop: foreign university, not a unit a learner needs)
 جِيلَان	drop	personal name or minor foreign region
@@ -30124,7 +30124,7 @@
 قَرَفَ	merge:قَرِفَ	wrong vowel, "to be disgusted"
 قِدْر	keep	real word, "cooking pot", distinct from قَدْر
 قِرْف	merge:قَرَف	wrong vowels, "disgust"
-كَارُولَاينَا	keep	well-known US region and states
+كَارُولَاينَا	merge:كَارُولِينَا	spelling variant of "Carolina" (was keep: well-known US region and states)
 كُونْكَاكَاف	keep	acronym read as a word, common in football news
 مَارْك زُوكَرْبِيرْج	drop	personal name
 مَافِيَة	merge:مَافِيَا	misspelling
@@ -30143,7 +30143,7 @@
 مُلْتَح	merge:مُلْتَحٍ	missing case ending in the spelling; "bearded"
 مُوكَا	keep	established loan "mocha"
 نَعَاج	merge:نَعْجَة	plain plural
-نْيُوزِيلَانْدَا	keep	country; initial sukūn follows loan vowelling
+نْيُوزِيلَانْدَا	merge:نْيُوزِيلَنْدَا	less usual spelling of New Zealand (was keep: country; initial sukūn follows loan vowelling)
 هَابِل	drop	personal name (Hubble, Abel)
 هِنْدِب	merge:هِنْدِبَاء	cut-off lemma; "chicory, endive"
 وَارِدَة	merge:وَارِدَات	forms are mostly "imports", a plural with its own meaning
@@ -30256,7 +30256,7 @@
 فَسِيلَة	keep	real word "palm shoot, seedling"
 فُوكُوشِيمَا	keep	well-known Japanese region and city in the news
 قَشُور	merge:قِشْر	misvowelled plural قُشُور, filed under its singular
-قِرْغِيزِسْتَان	keep	country
+قِرْغِيزِسْتَان	merge:قِيرْغِيزِسْتَان	less usual spelling of Kyrgyzstan (was keep: country)
 كَلَاب	merge:كَلْب	misvowelled plural كِلَاب
 كَيَوِيّ	merge:كِيوِي	wrong vowels for "kiwi"
 مَحْمَر	merge:مُحْمَرّ	wrong vowels; "reddened, browned"
@@ -30276,7 +30276,7 @@
 فَرَّشَ	merge:فَرَشَ	examples are forms of فَرَشَ "to spread"
 فَسَخَ	keep	real verb "to annul, break off"
 قِلْف	keep	rare but real word "bark"
-كَارَامِيل	keep	established loan "caramel"
+كَارَامِيل	merge:كَرَامِيل	less usual spelling of caramel (was keep: established loan "caramel")
 كَرَاع	merge:كُرَاع	wrong vowel
 لُوغَانْسْك	keep	Luhansk, a region and city widely met in news
 هَايْد بَارْك	drop	foreign park name
@@ -30461,7 +30461,7 @@
 سَلَّفَ	merge:سَلَف	forms mostly سلف and its pronoun forms; no example shows the verb "to lend"
 فَاتَحَ	keep	real form III verb "to broach a matter with someone"
 فَارِقِيّ	keep	real adjective "differential" (البيداغوجيا الفارقية)
-كَافِيتِيرِيَا	keep	established loan "cafeteria"
+كَافِيتِيرِيَا	merge:كَافْتِيرِيَا	less usual spelling of "cafeteria" (was keep: established loan "cafeteria")
 كَالْسْيُوم	merge:كَالْسِيُوم	rare vowelling of "calcium"
 كَرْشَة	merge:كِرْش	colloquial or unit form of كِرْش "paunch, tripe"
 مُسْتَثْنَى	keep	common participle "excepted, exempted"
@@ -30498,7 +30498,7 @@
 تُمْبُكْتُو	keep	well-known historic city
 حَفَزَ	merge:حَفَّزَ	rare variant of the far more frequent verb
 قَار	keep	real word, "tar, pitch"
-كَامْبْرِدْج	keep	well-known city
+كَامْبْرِدْج	merge:كَامْبْرِيدْج	less usual spelling of Cambridge (was keep: well-known city)
 كُرْدِفَان	merge:كُرْدُفَان	wrong vowel in the Sudanese region name
 مَخَّضَ	merge:تَمَخَّضَ	written forms are تمخض, "to result in"
 مَخْطُوبَة	merge:مَخْطُوب	regular feminine
@@ -30678,7 +30678,7 @@
 دَوَاعٍ	merge:دَاعٍ	plural of دَاعٍ in the same sense of "reason"
 سَلْفَادُورِيّ	keep	nationality adjective
 صِفَاقِسِيّ	merge:صَفَاقُسِيّ	wrong vowels in the adjective for Sfax
-طَاجِكِسْتَان	keep	country
+طَاجِكِسْتَان	merge:طَاجِيكِسْتَان	less usual spelling of Tajikistan (was keep: country)
 كِيغَالِي	keep	capital city
 كِيمِيَائِيَّة	merge:كِيمِيَائِيّ	regular feminine or plural
 كْلَاشِينْكُوف	keep	established loan used as the common word for the rifle
@@ -30873,7 +30873,7 @@
 بِيبْلُوس	keep	Byblos, famous historic city and site in Lebanon
 تَانْزَانِيَا	keep	country
 تَايْمْز أُوف إِسْرَائِيل	drop	foreign news site name
-تَرَانْزِيسْتُور	keep	established loan "transistor"
+تَرَانْزِيسْتُور	merge:تَرَانْزِسْتُور	less usual spelling of transistor (was keep: established loan "transistor")
 تَعَمَّرَ	merge:عَمَّرَ	mostly present forms تُعَمِّر "builds", as in the example
 تَيْمُور	drop	person name, or a piece of تيمور الشرقية
 تُنْدُوف	merge:تِنْدُوف	wrong first vowel for Tindouf (was keep: Algerian province city a news reader meets)
@@ -30984,7 +30984,7 @@
 بِرْمَنْغْهَام	merge:بِرْمِنْغْهَام	same city, Birmingham, less usual vowelling (was keep: major, well-known city)
 تَتَارِسْتَان	keep	well-known region
 تَكَتَّلَ	keep	real verb "to clump, form a bloc"
-جَوَانْتَانَامُو	keep	world-famous site in the news
+جَوَانْتَانَامُو	merge:غْوَانْتَانَامُو	less usual spelling of Guantanamo (was keep: world-famous site in the news)
 حَلَقَ	keep	everyday verb "to shave"
 حَنِينِيّ	drop	surname
 حَنْفِيَّة	merge:حَنَفِيَّة	"tap" is missing a fatḥa
@@ -30997,7 +30997,7 @@
 عَادٍ	keep	real classical word "transgressor"
 عَصَبيّ	merge:عَصَبِيّ	missing kasra
 فَيْلَق الشَّام	drop	name of a minor armed faction
-كَارَاكَاس	keep	capital city
+كَارَاكَاس	merge:كَرَاكَاس	less usual spelling of Caracas (was keep: capital city)
 كَفُؤ	merge:كُفْء	wrong vowel; usual headword for "competent"
 لَيفَة	merge:لِيفَة	wrong vowels
 لُؤْلُؤيّ	merge:لُؤْلُؤِيّ	missing kasra
@@ -31233,7 +31233,7 @@
 تَحَصُّل	keep	verbal noun of تَحَصَّلَ
 تَعَزُّز	merge:تَعَزَّزَ	written forms are mostly the verb
 تُرْك	merge:تَرَكَ	written forms are of the verb "leave"; "Turks" would go under تُرْكِيّ
-جَاكَارْتَا	keep	capital city
+جَاكَارْتَا	merge:جَاكِرْتَا	less usual spelling of Jakarta (was keep: capital city)
 جُوكِر	merge:جُوكْر	same loan "joker" under two vowellings; the rarer one goes (was keep: established loan, joker)
 حَنْبَلِيَّة	merge:حَنْبَلِيّ	regular feminine of the adjective
 خَطِيّة	merge:خَطِيئَة	variant spelling of "sin"
@@ -31447,7 +31447,7 @@
 هِنْوف	drop	personal name
 أَمْبْرُوز	drop	personal name
 تُوشِيبَا	drop	company brand
-جْلُوتِين	keep	established loan "gluten"; initial sukūn follows the loan rule
+جْلُوتِين	merge:غْلُوتِين	less usual spelling of "gluten" (was keep: established loan "gluten"; initial sukūn follows the loan rule)
 حَبَاش	merge:حَبَشِيّ	invented singular from the plural أَحْبَاش
 سَايْوِير	drop	unclear foreign word
 سَيَّجَ	keep	real verb "to fence in"
@@ -32065,7 +32065,7 @@
 بِيَانْكُونِيرِي	drop	foreign football club nickname
 بْرُود	drop	mostly the town name يبرود with the ي cut off
 بْرُوش	keep	established loan "brooch"
-بْرُوفِيل	keep	Established loan "profile" (was drop: foreign "profile"; Arabic uses مَلَفّ شَخْصِيّ)
+بْرُوفِيل	merge:بْرُوفَايْل	less usual spelling of profile (was keep: Established loan "profile" (was drop: foreign "profile"; Arabic uses مَلَفّ شَخْصِيّ))
 تَرَالَ	drop	garbled, no such verb
 تَطْوُّا	merge:تَطْوَانِيّ	garbled adjective "from Tetouan"
 تَقَاضَا	merge:تَقَاضَى	ا written for ى
@@ -33162,7 +33162,7 @@ apple music	drop	product name in Latin letters
 نَنْجَزَ	merge:أَنْجَزَ	present tense "we accomplish"
 نَنْقَعَ	merge:نَقَعَ	present tense "we soak"
 نُتُورْ	drop	piece of نتورك (network)
-نِتْرِيك	keep	nitric, as in حمض النتريك, an established loan
+نِتْرِيك	merge:نِيتْرِيك	less usual spelling of "nitric" (was keep: nitric, as in حمض النتريك, an established loan)
 نِيَال	drop	dialect (lucky)
 هَالكَلَام	drop	dialect هال glued to كلام
 هَانْغ	drop	foreign personal name
@@ -36245,7 +36245,7 @@ apple music	drop	product name in Latin letters
 كْرَافْت	drop	foreign word or name (craft, Kraft)
 كْرَوِيَّة	merge:كُرَوِيّ	missing first vowel; regular feminine "spherical"
 كْرُومِي	merge:كْرُومِيت	garbled; the dominant form الكروميت is "chromite"
-كْلَاشِنْكُوف	keep	established loan used as a common noun for the rifle
+كْلَاشِنْكُوف	merge:كْلَاشِينْكُوف	less usual spelling of "Kalashnikov" (was keep: established loan used as a common noun for the rifle)
 لَاعِبِنَ	merge:لَاعِب	inflected plural with pronoun
 لَافِي	drop	name or dialect, no standard word
 لَاهَ	merge:تَلَا	mostly تلاه "followed it", cut wrongly
@@ -38071,7 +38071,7 @@ apple music	drop	product name in Latin letters
 تِمَاسْك	merge:تَمَاسُك	noun with wrong vowels
 تِيس	merge:تَيْس	wrong vowels for "billy goat"
 تِيَا	drop	personal name
-تْرِينْد	keep	established media loan "trend"
+تْرِينْد	merge:تْرِنْد	same loan "trend", other spelling more usual (was keep: established media loan "trend")
 تْشِيسْتَر	drop	foreign name
 ثَرُوة	merge:ثَرْوَة	wrong vowels
 ثَعْلَبَ	merge:ثَعْلَب	stray final fatḥa
@@ -38285,7 +38285,7 @@ apple music	drop	product name in Latin letters
 شُومَر	drop	mostly name or mixed forms
 شِبَاح	merge:شَبَح	cut-off plural أَشْبَاح
 شِبَة	merge:شِبْه	ة written for ه
-شِينْغِن	keep	Schengen, common in visa and news language
+شِينْغِن	merge:شِنْغِن	less usual spelling of Schengen (was keep: Schengen, common in visa and news language)
 شْنَايْدَر	drop	surname
 صَاتَ	merge:صَوَّتَ	forms belong to صَوَّتَ
 صَافٍيّ	merge:صَافٍ	impossible marks
@@ -38812,7 +38812,7 @@ apple music	drop	product name in Latin letters
 اِدْلَكَ	merge:دَلَّ	أدلّك is "I show you", with a pronoun ending
 اِرْثُوذُكْس	merge:أَرْثُوذُكْسِيّ	missing hamza; collective goes under the singular
 اِسْتَاطَعَ	merge:اِسْتَطَاعَ	misspelling
-اِسْتَانْلِس	keep	Established loan "stainless (steel)" (was drop: foreign word (stainless), not established)
+اِسْتَانْلِس	merge:سْتَانْلِس	less usual spelling of "stainless" (was keep: Established loan "stainless (steel)" (was drop: foreign word (stainless), not established))
 اِسْتَثَار	merge:اِسْتَثَارَ	missing final fatḥa
 اِسْتَحَكَمَ	merge:اِسْتَحْكَمَ	wrong vowels
 اِسْتَحَيَ	merge:اِسْتَحْيَا	wrong vowels and ending
@@ -40773,7 +40773,7 @@ apple music	drop	product name in Latin letters
 تِلَف	merge:تَلَف	wrong vowel
 تِيكِيّ	drop	foreign fragment
 تِيكْسْت	drop	foreign word "text"
-تِيلِيغْرَاف	keep	established loan for telegraph (was drop: mainly the newspaper name)
+تِيلِيغْرَاف	merge:تِلِغْرَاف	less usual spelling of "telegraph" (was keep: established loan for telegraph (was drop: mainly the newspaper name))
 تِينِي	drop	name
 ثَالُول	merge:ثُؤْلُول	misspelling of "wart"
 ثَدِيسَمِين	drop	glued or garbled compound
@@ -40881,7 +40881,7 @@ apple music	drop	product name in Latin letters
 دُوخَ	merge:دَوْخَة	wrong form of "dizziness"
 دُورْسِي	drop	person's name
 دُوِيلَ	merge:دُوَيْلَة	wrong vowels and cut ة; "statelet"
-دِبْلِكْس	keep	established loan "duplex"; the POS tag alone is no fault
+دِبْلِكْس	merge:دُوبْلِكْس	less usual spelling of duplex (was keep: established loan "duplex"; the POS tag alone is no fault)
 دِرَامِيّا	merge:دْرَامِيّ	adverb not listed separately; adjective vowelled like the loan دْرَامَا
 دِعْ	merge:وَدَعَ	imperative دَعْ with a pronoun ending
 دِيدَاكْتِيك	keep	established loan "didactics" in education writing
@@ -42674,7 +42674,7 @@ apple music	drop	product name in Latin letters
 اِسْتَحْ	merge:اِسْتَحَى	cut-off forms of "to feel shy", mostly استحت
 اِسْتَرَقَق	merge:اِسْتِرْقَاق	garbled verbal noun
 اِسْتَفْتَ	merge:اِسْتَفْتَى	final letter cut off
-اِسْتَهَامَ	drop	doubtful verb with mixed or garbled forms
+اِسْتَهَامَ	keep	real literary verb "to be love-struck", used on its own in hand labels (was drop: doubtful verb with mixed or garbled forms)
 اِسْتِجَار	merge:اِسْتَجَارَ	mostly the verb "to seek protection" misread as a noun
 اِسْتِجَارَ	merge:اِسْتَجَارَ	verb forms with wrong vowels and tag
 اِسْتِعْجُالِيّ	merge:اِسْتِعْجَالِيّ	wrong vowels
@@ -42968,7 +42968,7 @@ apple music	drop	product name in Latin letters
 رُودْرِيغْز	drop	person name
 رُوزْبِرْغ	drop	person name
 رُوسِ	merge:رُوسِيّ	broken form of "Russian"
-رُوسِيَّة	merge:رُوسِيّ	regular feminine and plural forms of "Russian"
+رُوسِيَّة	keep	name of the language "Russian", which has its own lemma (was merge:رُوسِيّ: regular feminine and plural forms of "Russian")
 رُومَنِ	drop	person name (Romney)
 رُونِين	drop	foreign name
 رِسْطِيّ	merge:أَرِسْطِيّ	initial hamza cut off; "Aristotelian"
@@ -45521,7 +45521,7 @@ apple music	drop	product name in Latin letters
 كَلَشَى	drop	dialect (كلشي)
 كَمَآ	merge:كَمَا	garbled spelling
 كَمِير	merge:كَامِيرَا	misspelt camera, forms are كميرا and كميرات
-كَمْبْرِيدْج	keep	well-known city, loan vowelling is correct
+كَمْبْرِيدْج	merge:كَامْبْرِيدْج	less usual spelling of Cambridge (was keep: well-known city, loan vowelling is correct)
 كُرَّر	merge:كَرَّرَ	verb "to repeat" misread as a noun
 كُشُوفَة	merge:كَشْف	plural كُشُوفَات
 كُودِ	drop	personal name (Cody)
@@ -45612,7 +45612,7 @@ apple music	drop	product name in Latin letters
 مُخْلَص	merge:مُخَلِّص	examples are "the Saviour"; مخلصاً belongs to مُخْلِص, a different word
 تَظْهِير	keep	real verbal noun (endorsement, bringing out)
 بُشْرَى	keep	everyday word "good news"
-بَكَالُورِيَا	keep	established loan (baccalaureate)
+بَكَالُورِيَا	merge:بِكَالُورِيَا	variant spelling of "baccalaureate"; final lemma of the chain (was keep: established loan (baccalaureate))
 مُمَوَّج	keep	real adjective "wavy"
 بَيْت	keep	basic word "house"
 بْرِيمِن	drop	lesser foreign city, mostly met through football
@@ -45763,7 +45763,7 @@ apple music	drop	product name in Latin letters
 بْرُوفَايِل	merge:بْرُوفَايْل	same loan "profile", variant vowelling (was keep: loan in common web use, vowelled as people say it)
 تَحَادِث	merge:تَحَادُث	wrong vowel
 جَازَفَ بِ	keep	valid verb with preposition
-جْلُوكُوز	keep	established loan "glucose"
+جْلُوكُوز	merge:جِلُوكُوز	spelling variant of glucose; final target of the غُلُوكُوز chain (was keep: established loan "glucose")
 دَمْث	merge:دَمِث	wrong vowel
 سَوَّلَ	keep	real verb (سولت له نفسه), distinct from سُول
 سِيشِيل	keep	country
@@ -46050,9 +46050,9 @@ apple music	drop	product name in Latin letters
 زَوَّرَ	keep	everyday verb "to forge", though some forms belong to زَارَ
 طَقَّ	keep	Dictionary verb "to crack, snap" (was drop: mainly dialect use)
 غَافَل	merge:غَافِل	written forms are mostly the adjective "heedless"
-فِكْتُورِيَا	keep	Australian state and Lake Victoria
+فِكْتُورِيَا	merge:فِيكْتُورِيَا	less usual spelling of Victoria (was keep: Australian state and Lake Victoria)
 قَدَاسة	merge:قَدَاسَة	missing fatḥa before ة
-كَمْبَرْدْج	keep	world-famous city
+كَمْبَرْدْج	merge:كَامْبْرِيدْج	less usual spelling of Cambridge (was keep: world-famous city)
 لَافِلْزِيّ	merge:لَافِلِزِّيّ	wrong vowels, from فِلِزّ
 مَحَقَ	keep	real verb "to wipe out", examples of يمحق fit it
 مُحَاجَجَة	merge:مُحَاجَّة	standard form has the doubled jīm
@@ -46066,7 +46066,7 @@ apple music	drop	product name in Latin letters
 هِيُولِيّ	merge:هَيُولِيّ	wrong vowels
 وَرَقِيَّة	merge:وَرَقِيَّات	forms and example mean "leafy greens", a plural with its own meaning
 أُصُولِيَّة	keep	"fundamentalism", noun in -يَّة
-أُوتِسْتُرَاد	keep	established loan for "highway", used in news
+أُوتِسْتُرَاد	merge:أُوتُوسْتُرَاد	less usual spelling of "autostrada, motorway" (was keep: established loan for "highway", used in news)
 إِسْتِيرَاد	merge:اِسْتِيرَاد	wrong hamza
 إِفِرِسْت	keep	world-famous mountain
 اِنْحَسَبَ	keep	Regular Form VII verb "to be counted" (was drop: colloquial passive)
@@ -46104,7 +46104,7 @@ apple music	drop	product name in Latin letters
 بَالَاو	keep	Palau, a country
 بَلُوزَة	merge:بْلُوزَة	loan "blouse" takes the spoken initial cluster
 تَكَانْت	keep	region (wilaya) of Mauritania
-تُرْكَمَنِسْتَان	keep	country
+تُرْكَمَنِسْتَان	merge:تُرْكْمَانِسْتَان	less usual spelling of Turkmenistan (was keep: country)
 جَبَل فُوجِي	keep	world-famous site, Mount Fuji
 جُنَاس	merge:جِنْس	Most forms are الأجناس/لأجناس, the plural of جِنْس (was merge:جِنَاس: wrong vowel on the rhetorical term "paronomasia")
 حَارِبَ	merge:حَارَبَ	wrong vowel on the verb "to fight"
@@ -46130,7 +46130,7 @@ apple music	drop	product name in Latin letters
 قَارِن	keep	real Hajj term (pilgrim doing qirān); القارن differs from the verb قَارَنَ
 كَالِينِينْغْرَاد	keep	well-known Russian city and region in the news
 كَونْفِيدْرَالِيّ	merge:كُونْفِدْرَالِيَّة	broken vowels; nearly all forms are the noun "confederation"
-كِينْجِسْتُون	keep	Kingston, capital of Jamaica
+كِينْجِسْتُون	merge:كِينْغْسْتُون	less usual spelling of Kingston (was keep: Kingston, capital of Jamaica)
 مَشَّطَ	keep	real verb "to comb, to sweep an area"
 مُخَلَّفَة	merge:مُخَلَّفَات	the word in use is the plural "waste, remnants"
 مُعْتَدّ	merge:مُعْتَدٍ	likely a misreading of "aggressor"; no example shows مُعْتَدّ
@@ -46157,7 +46157,7 @@ apple music	drop	product name in Latin letters
 خَشْع	merge:خَشَعَ	no such everyday noun; forms belong to the verb
 خُوذ	merge:خُوذَة	plural of "helmet"
 دَرْوز	merge:دُرْزِيّ	wrongly vowelled plural دُرُوز, filed under its singular
-رَاتِينْج	keep	real word "resin"
+رَاتِينْج	merge:رَاتِنْج	less usual spelling of resin (was keep: real word "resin")
 رَتّ	drop	fragment or unclear word
 رِيبُوز	keep	technical loan "ribose"
 زُوم	drop	mostly the brand name or pieces of لُزُوم
@@ -46251,7 +46251,7 @@ apple music	drop	product name in Latin letters
 هِيرْفِيّ	drop	first name (Hervé Renard)
 بَشْت	merge:بِشْت	wrong vowel; the cloak is بِشْت
 فُولْتِيَّة	keep	"voltage", a real noun in -يَّة
-كِلَاشْنِيكُوف	keep	everyday word for the rifle
+كِلَاشْنِيكُوف	merge:كْلَاشِينْكُوف	less usual spelling of "Kalashnikov" (was keep: everyday word for the rifle)
 مُبْرَم	keep	participle adjective "final, concluded"
 بَحَّاثَة	keep	real word "great researcher", despite mixed forms
 بِيلَاتِيس	keep	established name of an exercise method
@@ -46482,7 +46482,7 @@ apple music	drop	product name in Latin letters
 رَقَمَ	merge:رَقَّمَ	Verb forms are mostly "to number"
 زَابُورِيجِيَا	keep	Ukrainian city and region prominent in the news
 سَاكَنَ	keep	Real form III verb, "to live with"
-غْرَافِيتِي	keep	Loan; initial sukūn follows the guide
+غْرَافِيتِي	merge:جْرَافِيتِي	less usual spelling of "graffiti" (was keep: Loan; initial sukūn follows the guide)
 فَوَّض	merge:فَوَّضَ	Missing final fatḥa
 قُبْطِيَّة	merge:قِبْطِيّ	Regular feminine of "Coptic"
 كَارُون	drop	examples show a person's name (Caron Butler); the Iranian river is a minor use
@@ -46642,7 +46642,7 @@ apple music	drop	product name in Latin letters
 أَرْثُوذُكْس	merge:أُرْثُوذُكْس	rarer vowelling of the same word
 أُومِيبْرَازُول	keep	generic drug name, not a brand
 بَصَخَة	keep	Coptic Holy Week term, religious vocabulary
-بِيلَاتْس	keep	established loan for the exercise method
+بِيلَاتْس	merge:بِيلَاتِيس	less usual spelling of "Pilates" (was keep: established loan for the exercise method)
 تِيزِنِيت	merge:تِيزْنِيت	same city, Tiznit; less usual vowelling (was keep: Moroccan provincial capital)
 جَامِعَة بْرِنْسْتُون	drop	name of a foreign institution
 خَالِد بِن أَحْمَد آل خَلِيفَة	drop	person's name
@@ -46725,7 +46725,7 @@ apple music	drop	product name in Latin letters
 شَفِيقَة	drop	mainly a woman's name; its masculine شَفِيق is itself dropped
 شَيْمَة	merge:شِيمَة	wrong vowel, "trait, character"
 طُوغُولِيّ	keep	nationality adjective "Togolese"
-غَرَغَرَ	keep	real verb (to gargle, to be at the death rattle)
+غَرَغَرَ	merge:غَرْغَرَ	wrong vowels; the verb "to gargle" has a sukūn on the ر (was keep: real verb (to gargle, to be at the death rattle))
 فَرْعِيَّة	merge:فَرْعِيّ	regular feminine of the adjective
 قَوْلِيَّة	merge:قَوْلِيّ	regular feminine of the adjective
 كَنَزَ	keep	real verb "to hoard", distinct from كَنْز
@@ -46789,7 +46789,7 @@ apple music	drop	product name in Latin letters
 حَجَبَة	merge:مُحَجَّب	forms are مُحَجَّبَة, a regular feminine
 حَرَاكِي	merge:حَرَاكِيّ	missing shadda on the nisba ending
 حُوَيْصَل	merge:حُوَيْصِلَة	wrong form; "vesicle"
-خَارْكُوف	keep	major Ukrainian city, frequent in news
+خَارْكُوف	merge:خَارْكِيف	less usual spelling of Kharkiv (was keep: major Ukrainian city, frequent in news)
 خَفْش	drop	wrong vowels, and the correct lemma خَفَش is itself dropped
 خَوَاتِيم	merge:خَاتِمَة	plural of "ending" (was merge:خَاتَم: plural, "rings" in the example)
 دَارَانِيّ	drop	part of a person's name
@@ -46931,7 +46931,7 @@ apple music	drop	product name in Latin letters
 صُنْبَرَ	drop	obscure name or broken word
 صُورْبَاسِطَة	drop	garbled glued words
 عَدْسَانِيّ	drop	family name
-فْرَانْكُوفُونِيّ	keep	established loan "francophone"; initial sukūn follows the loan rule
+فْرَانْكُوفُونِيّ	merge:فْرَنْكُوفُونِيّ	less usual spelling of Francophone (was keep: established loan "francophone"; initial sukūn follows the loan rule)
 فْلَافُونِيد	keep	established technical loan "flavonoid"; initial sukūn follows the loan rule
 كُلْبمَحَلِّيّ	drop	two words glued together, no obvious single target
 كِيزَارُو	drop	foreign name
@@ -47307,7 +47307,7 @@ apple music	drop	product name in Latin letters
 غَاسْتُون	drop	personal name
 غَلِيسِر	merge:غْلِيسِرِين	cut-off form of "glycerine"; first consonant takes sukūn
 غَلْفَ	merge:غَلَّفَ	forms are mostly the verb "to wrap"
-غْرِينِتْش	keep	Greenwich, met constantly in "Greenwich time"
+غْرِينِتْش	merge:جْرِينِتْش	less usual spelling of Greenwich (was keep: Greenwich, met constantly in "Greenwich time")
 فُؤَادَة	merge:فُؤَاد	mostly فُؤَاد with a pronoun, or a name
 قِيْر	merge:قِير	"tar"; stray sukūn after a long vowel
 كَازْنُوف	drop	personal name
@@ -48326,7 +48326,7 @@ apple music	drop	product name in Latin letters
 بِيلِيت	drop	foreign technical term (billet)
 بِيَاتْرِيس	drop	personal name
 بْرِيشِيَا	drop	small foreign city
-بْرِيكْسِيت	keep	established news word (Brexit)
+بْرِيكْسِيت	merge:بْرِيكْسِت	spelling variant of Brexit (was keep: established news word (Brexit))
 بْلَهْف	merge:لَهْفَة	بـ left on لَهْفَة
 بْلِيْيِيز	drop	foreign word (please)
 بْيُوتِين	merge:بِيُوتِين	biotin, said with a vowel after the ب
@@ -49828,7 +49828,7 @@ apple music	drop	product name in Latin letters
 دَوَّلَ	keep	real verb "to internationalize"; the POS tag alone is no fault
 دُرْوز	merge:دُرْزِيّ	plural دُرُوز with wrong vowels, filed under its singular
 دُكْر	drop	Egyptian dialect
-دُوبْلِيكْس	keep	established real-estate loan "duplex" (was drop: foreign real-estate term, not established)
+دُوبْلِيكْس	merge:دُوبْلِكْس	less usual spelling of duplex (was keep: established real-estate loan "duplex" (was drop: foreign real-estate term, not established))
 دُومِينِيكُو	drop	personal name
 دُونِ	merge:دُونَ	دُونَ with a pronoun ending
 دُونْتْس	merge:دُونَات	variant spelling of the loan "doughnut" (was keep: food loan "doughnuts")
@@ -52147,7 +52147,7 @@ apple music	drop	product name in Latin letters
 كِيمِيَائِ	merge:كِيمِيَائِيّ	missing nisba ending
 كِيُور	drop	foreign word not established
 كْتُرُونِيك	drop	cut-off foreign word, mostly in names; the Arabic word is إِلِكْتْرُونِيّ
-كْرِيكِت	keep	established loan (cricket), said with initial cluster
+كْرِيكِت	merge:كْرِيكِيت	less usual spelling of cricket (was keep: established loan (cricket), said with initial cluster)
 لجَعْفْرِيّ	merge:جَعْفَرِيّ	ال remnant left on
 لحَسُون	merge:حَسُّون	remnant of ال on a real word, "goldfinch"
 لحُسْنِيّ	drop	surname with ال remnant
@@ -52977,7 +52977,7 @@ apple music	drop	product name in Latin letters
 تِيرْم	drop	foreign word, not established
 تِيكِي	merge:إِتِيكِيت	Fragment; the only clear word in it is "etiquette" (was drop: mostly a bare fragment or foreign تيكي)
 تْرَافَقَ	merge:تَرَافَقَ	form VI verb with wrong initial sukūn
-تْرَانْزِيسْتُور	keep	established loan, vowelled as said
+تْرَانْزِيسْتُور	merge:تْرَانْزِسْتُور	less usual spelling of transistor, merged into the form without a helping vowel (was keep: established loan, vowelled as said)
 تْشَارْجَر	drop	foreign word, Arabic has شَاحِن
 تْشَامْبِيُونْز	drop	foreign competition name
 تْشُوفِ	drop	dialect
@@ -54884,7 +54884,7 @@ apple music	drop	product name in Latin letters
 غِشَاش	merge:غَشَّاش	wrong vowels
 غْرَابِير	drop	name
 غْرَاسِيّ	drop	name
-غْرَافِيكِيّ	keep	established loan "graphic", initial sukūn follows the loan rule
+غْرَافِيكِيّ	merge:جْرَافِيكِيّ	less usual spelling of graphic (was keep: established loan "graphic", initial sukūn follows the loan rule)
 غْشَى	merge:غَشِيَ	broken vowelling of the verb
 غْلُوبُو	drop	brand name
 فَارِجا	merge:رَجَا	فأرجو with front word left on
@@ -56212,7 +56212,7 @@ apple music	drop	product name in Latin letters
 رِيْحَة	drop	dialect form of رَائِحَة
 رْبِعَاء	merge:أَرْبِعَاء	missing initial hamza
 رْكَا	drop	garbled fragment
-زَابَارُوجِيَا	keep	Ukrainian city and region often in the news
+زَابَارُوجِيَا	merge:زَابُورِيجِيَا	variant spelling of Zaporizhzhia (was keep: Ukrainian city and region often in the news)
 زَاخَارُوفَا	drop	person's name
 زَاهٍيَة	merge:زَاهٍ	regular feminine with broken vowelling
 زَبُو	merge:زَبُون	cut-off form of زَبُون
@@ -57631,7 +57631,7 @@ apple music	drop	product name in Latin letters
 جِيلْبِرْ	drop	person name
 جِيْه	drop	garbled, no clear word
 جْرَانِيتِيّ	keep	adjective from the established loan granite, loan vowelling
-جْرِينِيتْش	keep	Greenwich, widely met in time references
+جْرِينِيتْش	merge:جْرِينِتْش	less usual spelling of Greenwich (was keep: Greenwich, widely met in time references)
 جْعِيد	merge:تَجْعِيد	first letters cut off
 حَابَبَ	drop	dialect حابب (wanting)
 حَارَسَ	merge:حَارِس	forms are حارس with pronouns or case ending
@@ -59905,7 +59905,7 @@ apple music	drop	product name in Latin letters
 كَلَّة	drop	doubtful word with mixed forms
 كَمَأكَمِل	drop	glued words with no clear single target
 كَمِينا	merge:كَمِين	case ending left on
-كَمْبَاوْنْد	keep	established loan for a gated compound (was drop: foreign word not established in standard Arabic)
+كَمْبَاوْنْد	merge:كَمْبُونْد	less usual spelling of compound (housing) (was keep: established loan for a gated compound (was drop: foreign word not established in standard Arabic))
 كَمْدًا	merge:كَمَد	case ending left on
 كَنْدَال	drop	name
 كَهْر	drop	unclear word or fragment
@@ -60837,7 +60837,7 @@ apple music	drop	product name in Latin letters
 بِيلِينْجْهَام	drop	person's name
 بِيَاضا	merge:بَيَاض	case alef left on, wrong vowel
 بْجُود	merge:جَوْدَة	preposition left on; بجوده and بجودات point to "quality"
-بْرُوبَاغَانْدَا	keep	established loan "propaganda", vowelled as said
+بْرُوبَاغَانْدَا	merge:بْرُوبَاغَنْدَا	less usual spelling of propaganda (was keep: established loan "propaganda", vowelled as said)
 بْرُوجِسْتُرُو	merge:بْرُوجِسْتِرُون	cut-off "progesterone"
 بْرُوفَايْلُو	drop	garbled foreign word
 بْرِيسْم	merge:إِبْرِيسَم	cut-off form of the word for silk
@@ -64730,7 +64730,7 @@ apple music	drop	product name in Latin letters
 بَاوِي	drop	name
 بَايَار	drop	name
 بَايُوس	keep	established computing loan (BIOS), read as a word
-بَايُومِتْرِيّ	keep	established loan adjective "biometric"; wrong POS tag only
+بَايُومِتْرِيّ	merge:بَيُومِتْرِيّ	less usual spelling of "biometric" (was keep: established loan adjective "biometric"; wrong POS tag only)
 بَايِض	drop	no clear standard word; misspelling or colloquial form
 بَايِيه	drop	person name
 بَايْثُون	drop	product name (programming language)
@@ -64996,7 +64996,7 @@ apple music	drop	product name in Latin letters
 تِيلْجُوّ	merge:تِيلْجُو	Telugu language, spurious shadda
 تِيمُون	drop	name
 تْرُول	drop	mix of trolley, troll and Persian-letter petrol
-تْرِيبْتُوفَان	keep	established technical loan (tryptophan)
+تْرِيبْتُوفَان	merge:تْرِبْتُوفَان	less usual spelling of "tryptophan" (was keep: established technical loan (tryptophan))
 تْرِيح	merge:أَرَاحَ	present tense with pronoun endings
 تْسَانْد	merge:سَانَدَ	present tense of سَانَدَ
 تْسْوِين	drop	dialect verb form
@@ -65607,7 +65607,7 @@ apple music	drop	product name in Latin letters
 عْنَيّ	merge:مَعْنِيّ	cut-off piece of مَعْنِيّ
 غَابْرَة	merge:غَابِر	feminine and plural forms of the adjective
 غَاتُو	keep	established loan for cake (gâteau)
-غَارْدِينِيَا	keep	gardenia, an established loan
+غَارْدِينِيَا	merge:جَارْدِينِيَا	less usual spelling of gardenia (was keep: gardenia, an established loan)
 غَتَرَة	merge:غُتْرَة	wrong vowels
 غَدْيَان	drop	surname
 غَرِينِيَّة	merge:غَرِينِيّ	regular feminine adjective
@@ -67721,7 +67721,7 @@ apple music	drop	product name in Latin letters
 سْبَط	merge:سِبْط	broken vowelling
 سْتَاتِيكُو	keep	loan "status quo" established in political journalism
 سْتَارْغِيت	drop	title of a work
-سْتَانْلِيس	keep	everyday loan "stainless steel"
+سْتَانْلِيس	merge:سْتَانْلِس	less usual spelling of stainless (was keep: everyday loan "stainless steel")
 سْتَعْمَلَ	merge:مُسْتَعْمَل	cut-off form of "used"
 سْتُول	drop	garbled or foreign
 سْتِعْرَاض	merge:اِسْتِعْرَاض	missing initial alef
@@ -70590,7 +70590,7 @@ apple music	drop	product name in Latin letters
 كَمَالة	merge:كَمَال	plural كَمَالَات of كَمَال
 كَمْبِيد	merge:مُبِيد	front word كَ on مُبِيد
 كَنَفَة	merge:كَنَف	pronoun forms of كَنَف
-كَنْسَاس	keep	well-known US state
+كَنْسَاس	merge:كَانْسَاس	less usual spelling of Kansas (was keep: well-known US state)
 كَيْت	drop	foreign "kit", not established
 كُتُوف	merge:كَتِف	plain plural of كَتِف
 كُرُنْ	merge:الكَرْنَك	cut-off form of the famous site Karnak
@@ -72238,7 +72238,7 @@ The Wire	drop	Latin letters, title of a work
 تَلْزَم	merge:لَزِمَ	inflected present
 تَلْقَاءٍيّ	merge:تِلْقَائِيّ	wrong vowels
 تَمَارَى	keep	real verb "to doubt, dispute", though mixed with تَمَارِين forms
-تَمَجُّد	merge:مَجَّدَ	present forms with pronouns
+تَمَجُّد	keep	real verbal noun of تَمَجَّدَ, a different word from مَجَّدَ, and used in the hand labels (was merge:مَجَّدَ: present forms with pronouns)
 تَمَشِيّ	merge:تَمَشٍّ	wrong ending
 تَمَل	drop	garbled mix of unrelated forms
 تَمَيُّس	drop	doubtful word, probably a regional bread name or noise
@@ -73127,7 +73127,7 @@ The Wire	drop	Latin letters, title of a work
 فَالُق	merge:فَالِق	wrong vowel, "geological fault"
 فَانا	merge:أَنَا	ف glued to أنا
 فَايُول	drop	foreign word or name
-فَايْكِينْغ	keep	established name of a historical people (Vikings)
+فَايْكِينْغ	merge:فَايْكِنْغ	less usual spelling of "Viking" (was keep: established name of a historical people (Vikings))
 فَايْنْل	drop	English "final" not established in Arabic
 فَايْنْنشَال	drop	Newspaper name (Financial Times)
 فَتَار	drop	Garbled or dialect mix, no clear word
@@ -85805,7 +85805,7 @@ The Wire	drop	Latin letters, title of a work
 خُوصِصَة	merge:خَوْصَصَة	wrong vowels on "privatisation"
 دَمْنَة	drop	wrong vowels, example is a village name, and دِمْنَة itself is dropped
 دَنْمَرك	merge:الدَّنْمَارْك	less usual spelling of Denmark; final lemma has ال
-زَمْبَابَوِيّ	keep	Zimbabwean, also covers the country name's spelling
+زَمْبَابَوِيّ	merge:زِيمْبَابْوِيّ	less usual spelling of Zimbabwean (was keep: Zimbabwean, also covers the country name's spelling)
 زَمْع	drop	no everyday word; mostly the name Zam'a
 سُلْطَانيّ	merge:سُلْطَانِيّ	missing kasra
 شَاوَلَ	drop	the name Saul, not a verb
@@ -85873,7 +85873,7 @@ The Wire	drop	Latin letters, title of a work
 عَقْديّ	merge:عَقَدِيّ	missing vowel, "doctrinal"
 فَلْسِبَار	merge:فِلْسْبَار	wrong vowels, "feldspar"
 قَلَمَ	merge:قَلَّمَ	forms with shadda show the usual verb "to trim, prune" (was keep: real form I verb "to clip, trim"; forms are يقلم, not قَلَّمَا)
-كُولِمْبِيَا	keep	country
+كُولِمْبِيَا	merge:كُولُومْبِيَا	less usual spelling of Colombia (was keep: country)
 لِيُو تُولْسْتُوي	drop	person's name
 مُؤَسَّسَة وِيكِيمِيدِيَا	drop	organisation behind a website, not a nationally famous institution
 مُتَطَلِّب	keep	real adjective "demanding"
@@ -85942,7 +85942,7 @@ The Wire	drop	Latin letters, title of a work
 فَادَى	keep	real form III verb "to ransom", and the lemma is correctly formed (was drop: forms are mostly the name فادي, itself dropped)
 فَلِيفْلَة	merge:فُلَيْفِلَة	usual vowelling of "pepper"
 كْرِيسْتِيَان سَايِنْس مُونِيتُور	drop	foreign publication title
-مَاسَاشُوسِيتْس	keep	well-known US state
+مَاسَاشُوسِيتْس	merge:مَاسَاتْشُوسْتِس	variant of Massachusetts, merged to the most frequent spelling (was keep: well-known US state)
 مَطَار الدَّمَّام	drop	name of a particular airport, not a vocabulary unit
 مُدَبْلِج	merge:مُدَبْلَج	examples mean "dubbed"
 هَرَاة	keep	major Afghan city, well known in history and news
@@ -86238,7 +86238,7 @@ The Wire	drop	Latin letters, title of a work
 رَقَّاد	merge:رُقَاد	wrong vowels; "sleep"
 رَكْشَة	drop	regional word for rickshaw
 رِهْبَانِيَّة	merge:رَهْبَانِيَّة	wrong vowel; "monasticism"
-زَابُورُوجِيَا	keep	Ukrainian region and city prominent in the news
+زَابُورُوجِيَا	merge:زَابُورِيجِيَا	variant spelling of Zaporizhzhia (was keep: Ukrainian region and city prominent in the news)
 زَكْرِيّ	drop	name
 زُجْلِيّ	merge:زَجَلِيّ	wrong vowels; from زَجَل
 زِمَارَة	merge:زَمَّارَة	wrong vowels
@@ -86296,7 +86296,7 @@ The Wire	drop	Latin letters, title of a work
 قَاطُور	keep	"alligator"
 قَحْم	drop	obscure reading of little use to a learner
 قَلْح	merge:قَلَح	"yellowing of the teeth", wrong vowel
-كَاتَالُوج	keep	established loan, "catalogue"
+كَاتَالُوج	merge:كَتَالُوج	less usual spelling of "catalogue" (was keep: established loan, "catalogue")
 كَالسِيُّوم	merge:كَالْسِيُوم	spurious shadda and missing sukūn
 كَرْكِنْد	merge:كَرْكَنْد	"lobster", wrong vowel
 كَفْرَنَاحُوم	drop	small ancient place
@@ -86328,7 +86328,7 @@ The Wire	drop	Latin letters, title of a work
 بَوصْلَة	merge:بَوْصَلَة	wrong vowels; "compass"
 بَيْعًا	merge:بَيْع	accusative of the noun
 بُودَة	drop	small Algerian place or unclear word
-بِيبْتِيد	keep	established scientific loan, "peptide"
+بِيبْتِيد	merge:بَبْتِيد	less usual spelling of "peptide" (was keep: established scientific loan, "peptide")
 بْرُوفَايُل	merge:بْرُوفَايْل	"profile" misvowelled (was keep: widely used loan, "profile")
 تَانِيك	drop	foreign technical fragment (tannic), not established (was keep: technical loan, "tannic" (acid))
 تَخَزُّن	merge:خَزَّنَ	mostly the present-tense verb تخزن
@@ -86755,7 +86755,7 @@ The Wire	drop	Latin letters, title of a work
 فَيْحَاء	drop	epithet used mainly as a name
 مَافِن	keep	loan in common use in recipes
 مَقْدِيشو	merge:مَقْدِيشُو	missing ḍamma
-مِيشِيجَان	keep	well-known US state
+مِيشِيجَان	merge:مِيشِيغَان	less usual spelling of Michigan (was keep: well-known US state)
 آيْدِيُولُوجِيّ	merge:أَيْدِيُولُوجِيّ	less usual hamza spelling
 إِقْلِيم أَزِيلَال	keep	Moroccan province
 إِيفِوَارِيّ	merge:إِيفْوَارِيّ	variant vowelling, far less frequent
@@ -86863,7 +86863,7 @@ The Wire	drop	Latin letters, title of a work
 بَازِيلِيكَا	keep	established loan, "basilica"
 بُورْسُودَان	keep	major Sudanese city
 بِطْرُسْبُورْج	merge:بُطْرُسْبُورْج	Saint Petersburg, a world-known city; wrong first vowel
-تِينْدُوف	keep	Algerian province and its capital
+تِينْدُوف	merge:تِنْدُوف	less usual spelling of Tindouf (was keep: Algerian province and its capital)
 ثَكِنَة	merge:ثُكْنَة	wrong vowels
 جَرَّاجَة	merge:جَرَاج	forms are mostly the plural of "garage"
 جُزُر الأَنْتِيل	keep	geographic region name
@@ -86901,7 +86901,7 @@ The Wire	drop	Latin letters, title of a work
 وِلْيَام هِيج	drop	person's name
 أُمْسْتَرْدَام	merge:أَمْسْتَرْدَام	capital city; wrong first vowel
 إِيفُو مُورَالِيس	drop	person's name
-بَارْبَادُوس	keep	country
+بَارْبَادُوس	merge:بَرْبَادُوس	less usual spelling of Barbados (was keep: country)
 بُورْكِينَا	merge:بُورْكِينَا فَاسُو	cut-off country name
 بْرُوسِيّ	keep	"Prussian"; loan vowelling with initial sukūn is correct
 تَخَمَّر	merge:تَخَمَّرَ	verb missing its final fatḥa
@@ -86958,7 +86958,7 @@ The Wire	drop	Latin letters, title of a work
 عَتْلَة	merge:عَتَلَة	wrong vowels
 عَطْبِرَة	merge:عَطْبَرَة	wrong vowel in the Sudanese city name
 غَالِط	keep	standard participle "mistaken"
-فَالِينْسِيَا	keep	well-known Spanish city
+فَالِينْسِيَا	merge:فَالِنْسِيَا	less usual spelling of Valencia (was keep: well-known Spanish city)
 كُونْجْرَس	merge:كُونْغْرِس	less usual spelling of "Congress"
 لَاعَوْدَة	keep	established لا-compound, as in نُقْطَة اللَّاعَوْدَة "point of no return"
 مَاهِينُور المِصْرِيّ	drop	person's name
@@ -87242,7 +87242,7 @@ The Wire	drop	Latin letters, title of a work
 تَنَاوِيح	drop	obscure doubtful plural
 تَوْلِية	merge:تَوْلِيَة	missing final fatḥa
 تُورِينْتُو	merge:تُورُنْتُو	misspelt Toronto
-تِيشُرْت	keep	established loan "T-shirt"
+تِيشُرْت	merge:تِيشِيرْت	less usual spelling of T-shirt (was keep: established loan "T-shirt")
 جَنَّن	merge:جَنَّنَ	missing final vowel; standard verb "to drive mad"
 جِيزَاوِي	drop	missing shadda, and its correct form جِيزَاوِيّ is already dropped
 حَدِيثيّ	merge:حَدِيثِيّ	missing kasra before يّ
@@ -87319,7 +87319,7 @@ The Wire	drop	Latin letters, title of a work
 كَبَابَة	keep	Real word, "cubeb"
 كَزَاخِسْتَان	merge:كَازَاخِسْتَان	Less usual spelling of the country
 كَنَعَانِيّ	merge:كَنْعَانِيّ	"Canaanite", missing sukūn; the word survives under the right spelling (was keep: "Canaanite", historical and religious vocabulary)
-كُلِينْكَر	keep	Established technical loan
+كُلِينْكَر	merge:كْلِنْكَر	less usual spelling of clinker (was keep: Established technical loan)
 كُورْسْك	drop	Foreign place, not among the best known
 كِيسِيَّة	merge:كِيسِيّ	Regular feminine, "cystic"
 لَاعِن	keep	participle "one who curses", a real word
@@ -87398,11 +87398,11 @@ The Wire	drop	Latin letters, title of a work
 نُورْدِيّ	keep	established adjective "Nordic"
 أَنْقَعَ	merge:نَقَعَ	form I present read as form IV
 أُوَقِيَانُوسِيَا	merge:أُوقْيَانُوسِيَا	wrong vowels
-إِنْفُوغْرَافِيك	keep	established loan; wrong POS tag is no fault
+إِنْفُوغْرَافِيك	merge:إِنْفُوجْرَافِيك	less usual spelling of infographic (was keep: established loan; wrong POS tag is no fault)
 اِنْصَبَاب	merge:اِنْصِبَاب	wrong vowel
 اِنْفْلْوَانْزَا	merge:إِنْفْلُوَنْزَا	missing hamza and wrong vowels
 بَائِدَة	merge:بَائِد	regular feminine
-بَانْغَالُور	keep	Bangalore, a well-known major world city
+بَانْغَالُور	merge:بَنْغَالُور	less usual spelling of Bangalore (was keep: Bangalore, a well-known major world city)
 بَشْكِير	drop	colloquial word for towel; MSA uses مِنْشَفَة
 بَظَر	merge:بَظْر	wrong vowel; ordinary anatomical term
 بَلْكُونَ	merge:بَلْكُونَة	ة cut off
@@ -87644,7 +87644,7 @@ The Wire	drop	Latin letters, title of a work
 لَمْ + مُضَارِع	keep	construction unit for past negation
 حَسَّاسِيَّة	keep	standard word "sensitivity, allergy"
 طَحْن	keep	verbal noun "grinding"
-تِلِيفِزْيُونِيّ	merge:تِلِفِزْيُونِيّ	less usual spelling; most forms have no ي after ت
+تِلِيفِزْيُونِيّ	keep	the only spelling the hand labels use (was merge:تِلِفِزْيُونِيّ: less usual spelling; most forms have no ي after ت)
 جَلْد	keep	real word "flogging", though most forms look like جِلْد
 مَرّ	keep	everyday noun "passing" (على مر العصور)
 فَرَنْسِيَّة	keep	name of the language "French", its own lemma in the guide
@@ -87671,14 +87671,14 @@ The Wire	drop	Latin letters, title of a work
 وَضُوء	merge:وُضُوء	forms and examples mean the ablution, not the water used for it
 اِسْتَرْلِينِيّ	merge:إِسْتَرْلِينِيّ	missing hamza; a loan, not a verb form with a joining alef
 عَرَّضَ لِ	keep	Real construction (expose to)
-خَصْب	merge:خَصِب	the adjective "fertile" is خَصِب
+خَصْب	keep	"fertile", the only vowelling the hand labels use (was merge:خَصِب: the adjective "fertile" is خَصِب)
 بَنِي سُوِيف	merge:بَنِي سُوَيْف	wrong vowels in the governorate name
 دِرْقِيّ	merge:دَرَقِيّ	wrong vowels; "thyroid" is دَرَقِيّ
 دَال	keep	Letter name, and also a real word
 قَشْر	merge:قِشْر	forms mean "peel, skin, shell", which is قِشْر
 عَجَل	keep	Everyday word (haste, as in على عجل)
 سَنْتِيم	keep	Real unit word (centime, centimetre)
-حَادٍ	merge:حَادِي عَشَر	forms are the ordinal الحادي/الحادية; "camel driver" is not a word a learner would study (was keep: Correct defective ordinal, as in الحادي عشر)
+حَادٍ	keep	hand labels use it for the ordinal الحادي and never use حَادِي عَشَر (was merge:حَادِي عَشَر: forms are the ordinal الحادي/الحادية; "camel driver" is not a word a learner would study (was keep: Correct defective ordinal, as in الحادي عشر))
 عَفِيف	keep	Ordinary adjective (chaste)
 قُدَّام	keep	standard "in front of"; the tag alone is no fault
 زَبَد	keep	real word "foam, froth"
@@ -87696,7 +87696,7 @@ The Wire	drop	Latin letters, title of a work
 مُسْتَأْجَر	merge:مُسْتَأْجِر	most forms mean "tenant"; "rented" is not a separate word a learner would study
 يَاقَة	keep	real word "collar"
 مَحَالَة	keep	real word used in لَا مَحَالَة
-تَارَةً	merge:تَارَة	case form of the same word "once, at times" (was keep: adverb in ـً that dictionaries list, "at times" (تَارَةً ... تَارَةً أُخْرَى))
+تَارَةً	keep	dictionary adverb "at times"; hand labels use it more than تَارَة (was merge:تَارَة: case form of the same word "once, at times" (was keep: adverb in ـً that dictionaries list, "at times" (تَارَةً ... تَارَةً أُخْرَى)))
 مُزَايِد	merge:مُزَايَدَة	nearly all forms are the noun "bidding, one-upmanship"
 صَفِيّ	keep	real adjective and noun "pure, chosen friend"
 مَدَام	keep	established loan "madam"; المدام confirms the noun
@@ -87727,7 +87727,7 @@ The Wire	drop	Latin letters, title of a work
 يَابَانِيَّة	keep	name of the language "Japanese" has its own lemma, though the examples show the adjective
 مُسَانِد	keep	participle "supporter, supporting"
 بَخْل	merge:بُخْل	usual vowelling of "stinginess", which all the forms mean
-قَبَّحَ	merge:قُبْح	tagged and mostly used as the noun "ugliness"; the verb is rare
+قَبَّحَ	keep	real verb "to make ugly, condemn", used in hand labels (was merge:قُبْح: tagged and mostly used as the noun "ugliness"; the verb is rare)
 طَلَّة	keep	"look, appearance", common in media Arabic
 فُرْشَة	merge:فُرْشَاة	less usual form of "brush"; فرشاة is the leading written form
 خَلَّة	keep	real word (trait, need); الخلوات is a stray form
@@ -87935,7 +87935,7 @@ The Wire	drop	Latin letters, title of a work
 أَهْيَم	keep	rare but real classical word, plural هِيم
 تَكْنِيك	keep	established loan "technique"
 مُتَعَدّ	merge:مُتَعَدٍّ	missing tanwīn ending of a defective noun
-بَتَّة	merge:بِتّ	forms and examples are mainly "bits"
+بَتَّة	keep	real word (البَتَّةَ "at all"), different from بِتّ "bit" (was merge:بِتّ: forms and examples are mainly "bits")
 أَحَارَ	merge:حَيَّرَ	يحيّر "to puzzle" belongs to form II
 عَجِيلِيّ	drop	surname
 سَطْعَ	merge:سَطَعَ	wrong vowels
@@ -88125,7 +88125,7 @@ The Wire	drop	Latin letters, title of a work
 اِسْتَحَقَّرَ	merge:اِسْتَحْقَرَ	wrong vowels
 دُنَة	merge:لَدْن	forms are mainly لدنة, feminine of "pliable"
 شِيّه	drop	unclear fragment
-غْلِيسِرِين	keep	established loan; loan vowelling with initial sukūn is allowed
+غْلِيسِرِين	merge:جِلِسْرِين	less usual spelling of glycerine (was keep: established loan; loan vowelling with initial sukūn is allowed)
 قَصِيَّة	drop	doubtful mix of pronoun forms and a district name
 كَيْفَ بِ	keep	construction "how about", used with pronouns
 هَامَطُور	drop	garbled, not a word
@@ -88336,7 +88336,7 @@ The Wire	drop	Latin letters, title of a work
 قَادِريّ	drop	personal name
 قَشَّر	merge:مُقَشِّر	forms are mainly المقشر, and the example means "exfoliating scrub"
 قْصَء	merge:إِقْصَاء	garbled piece of إقصاء
-لُوجَانْسْك	keep	Luhansk, a regional capital often in the news
+لُوجَانْسْك	merge:لُوغَانْسْك	less usual spelling of Luhansk (was keep: Luhansk, a regional capital often in the news)
 مَعْرِفَيّ	merge:مَعْرِفِيّ	wrong vowel
 مُحَاصَّة	keep	real noun for quota sharing
 هَرْم	merge:هَرَم	forms أهرام and هرم belong to هَرَم "pyramid"
@@ -88349,7 +88349,7 @@ The Wire	drop	Latin letters, title of a work
 أَلِيسَا	drop	person's name
 أُرْبِيّ	keep	correct adjective "inguinal", from أُرْبِيَّة "groin"
 بَرْجَ	merge:بُرْج	forms of بُرْج with pronoun endings
-بِيرْمَنْغْهَام	keep	major British city
+بِيرْمَنْغْهَام	merge:بِرْمِنْغْهَام	less usual spelling of Birmingham (was keep: major British city)
 بِيُونْغِيَانْغ	merge:بْيُونْغْيَانْغ	same capital; the loan vowelling has no helping vowel (was keep: capital of North Korea)
 بْلْخِيَاط	drop	surname
 تَاق	drop	mostly "tag" from hashtag, mixed forms
@@ -88367,7 +88367,7 @@ The Wire	drop	Latin letters, title of a work
 زَوم	merge:لُزُوم	mostly forms of لُزُوم; the rest is foreign "zoom"
 سَلْكِيَّ	merge:سِلْكِيّ	wrong vowel and ending
 سَمُو	merge:سُمُوّ	missing shadda
-سَنْتِيَاغُو	keep	capital city
+سَنْتِيَاغُو	merge:سَانْتِيَاغُو	less usual spelling of Santiago (was keep: capital city)
 سُّعُودِيَّ	merge:سُعُودِيّ	stray shadda and ending
 سِيرِينَ	drop	personal name
 شَآم	merge:الشَّام	poetic spelling of الشَّام
@@ -88598,7 +88598,7 @@ The Wire	drop	Latin letters, title of a work
 بِيرُونِي	drop	personal name (al-Biruni)
 بِيزَنْس	drop	colloquial English "business"
 بِيلُورُوسِيَا	merge:بِيلَارُوسِيَا	Belarus, less usual spelling
-بْرُوجِيسْتْرُون	keep	progesterone, an established medical loan; loan vowelling is not merged into a helping vowel
+بْرُوجِيسْتْرُون	merge:بْرُوجِسْتِرُون	less usual spelling of progesterone (was keep: progesterone, an established medical loan; loan vowelling is not merged into a helping vowel)
 بْرُوز	merge:بُرُوز	"prominence, emergence", mostly with pronoun endings
 تَجَانَس	merge:تَجَانَسَ	verb missing its final fatḥa
 تَصَادِمِيّ	merge:تَصَادُمِيّ	misread vowel
@@ -88828,7 +88828,7 @@ The Wire	drop	Latin letters, title of a work
 كَاسِحة	merge:كَاسِحَة	missing fatḥa before ة
 كَالِيب	drop	personal name
 كَامْلُوبْس	drop	small foreign city
-كَانْبَرَا	keep	capital of Australia
+كَانْبَرَا	merge:كَانْبِيرَا	less usual spelling of Canberra (was keep: capital of Australia)
 كَبُ	drop	fragment of مكبوت and similar words
 كَفْ	merge:كَفّ	"palm of the hand" with pronouns, missing shadda
 كَفْر سُوسَة	drop	district of Damascus
@@ -89250,7 +89250,7 @@ The Wire	drop	Latin letters, title of a work
 مِحْنُوش	drop	personal name
 مِنْسْدَل	merge:مُنْسَدِل	broken vowels
 مِنْيّ	drop	unclear or garbled forms
-مِيتْشِيجَان	keep	well-known US state and lake region
+مِيتْشِيجَان	merge:مِيتْشِيغَان	less usual spelling of "Michigan" (was keep: well-known US state and lake region)
 مِيكُونْغ	keep	major world river
 نَاجٍى	merge:نَاجٍ	garbled marks; ordinary word "survivor"
 نَادِكْس	drop	brand name
@@ -89335,7 +89335,7 @@ The Wire	drop	Latin letters, title of a work
 بَطْرُسْبُرْج	merge:سَانْت بَطْرُسْبُرْج	cut-off part of the city name
 بَلْتِيمُور	drop	foreign city, not among the world's best known
 بَلْطَى	merge:بُلْطِيّ	ى for ي and wrong vowels (tilapia)
-بَنْجَالُور	keep	Bangalore, a major world city
+بَنْجَالُور	merge:بَنْغَالُور	less usual spelling of "Bangalore" (was keep: Bangalore, a major world city)
 بَيدَر	merge:بَيْدَر	missing sukūn (threshing floor)
 بُح	merge:بَوْح	mostly forms of البوح
 بُورْنِيت	keep	bornite, a technical mineral name
@@ -89361,7 +89361,7 @@ The Wire	drop	Latin letters, title of a work
 تَنِّ	drop	garbled, not a verb
 تَنْف	drop	small border locality (al-Tanf)
 تُونِيِيز	drop	garbled or foreign name
-تِزْنِيت	keep	Moroccan provincial capital; wrong tag alone is no fault
+تِزْنِيت	merge:تِيزْنِيت	less usual spelling of the Moroccan city Tiznit (was keep: Moroccan provincial capital; wrong tag alone is no fault)
 تِسْعَمِئَة	merge:تِسْعُمِئَة	same number "nine hundred", use the dominant citation form
 تِينُوس	drop	small foreign place
 تْرِيَاق	merge:تِرْيَاق	wrong vowel in "antidote"
@@ -89504,7 +89504,7 @@ The Wire	drop	Latin letters, title of a work
 قِرَاوَة	drop	obscure or garbled
 قِرْ	drop	fragment of other words and names (القرا, القرين)
 قِلَاصَاج	drop	foreign or dialect word, not established in MSA
-كَارَافَان	keep	established loan "caravan"
+كَارَافَان	merge:كَرَفَان	less usual spelling of "caravan" (was keep: established loan "caravan")
 كَالَمَارِي	drop	written forms كلمار don't fit the lemma; garbled foreign word
 كَبَّاد	drop	written forms are كيباد (keypad), a foreign word not established
 كَتَم	merge:كَتْم	forms read as the verbal noun "concealing"
@@ -89588,7 +89588,7 @@ The Wire	drop	Latin letters, title of a work
 مِحْجَم	keep	real word "cupping instrument", supported by the vowelled forms
 مِعْمَارِي	merge:مِعْمَارِيّ	shadda missing on ـيّ
 مِيكِيسُونِيّ	drop	surname of a footballer
-مِيلْبُورْن	keep	Melbourne, a well-known city
+مِيلْبُورْن	merge:مِلْبُورْن	less usual spelling of "Melbourne" (was keep: Melbourne, a well-known city)
 نَادَمَ	keep	real form III verb "keep company over drink", with verb forms present
 نَافِت	merge:نَافْتَا	cut-off form of النافتا
 نَاوَرُ	merge:نَاوْرُو	Nauru, a country, wrongly vowelled
@@ -89609,7 +89609,7 @@ The Wire	drop	Latin letters, title of a work
 هُجُومِي	merge:هُجُومِيّ	shadda missing on ـيّ
 هُورَايْزُون	drop	foreign name (Horizon)
 هُولَنْدَة	merge:هُولَنْدَا	less usual spelling of the Netherlands
-هُولُوجْرَام	keep	established loan "hologram"
+هُولُوجْرَام	merge:هُولُوغْرَام	less usual spelling of "hologram" (was keep: established loan "hologram")
 هُيُوسْتَن	merge:هْيُوسْتُن	Houston, a well-known city, with wrong vowels
 هِيدِيرْسْفِيلْد	drop	small foreign town
 وَآ	drop	garbled particle
@@ -89933,7 +89933,7 @@ The Wire	drop	Latin letters, title of a work
 كِيُت	drop	English "cute" in Arabic letters, slang
 كْرَاوْس	drop	surname (Krause)
 كْسُو	drop	mostly الألكسو (ALECSO) cut into a broken lemma
-كْلِينْكَر	keep	clinker, established technical loan
+كْلِينْكَر	merge:كْلِنْكَر	less usual spelling of "clinker" (was keep: clinker, established technical loan)
 كْهَام	drop	mostly يكهام, apparently a piece of بيكهام (Beckham)
 كْيُودُو	drop	foreign news agency name (Kyodo)
 كْيُوكْيُو	drop	foreign name
@@ -90265,7 +90265,7 @@ The Wire	drop	Latin letters, title of a work
 وَفِيّ	keep	adjective "faithful, loyal"
 اِضْطَرَّ	keep	dictionary headword of the verb "to force, compel"
 جَدَّة	keep	"grandmother", distinct from the city جُدَّة
-كُونْغْرِس	keep	established loan "congress", correct without ال
+كُونْغْرِس	merge:الكُونْغْرِس	same name; the form with ال is more usual (was keep: established loan "congress", correct without ال)
 فَلَاش	merge:فْلَاش	same loan, guide vowelling has initial sukūn
 أَلْفِيَّة	keep	"millennium"
 ذَلَّ	keep	verb "to be humbled", distinct from the noun ذُلّ
@@ -90423,7 +90423,7 @@ The Wire	drop	Latin letters, title of a work
 مَسِيح	merge:المَسِيح	same word "Messiah, Christ"; other forms are mostly pieces of مَسِيحِيّ
 تَمَاسّ	keep	"contact, touchline"
 عَطِر	keep	adjective "fragrant"
-اِضْطَرَّ إِلَى	keep	active "to force to", shown by اضطره إلى and اضطرها إلى
+اِضْطَرَّ إِلَى	merge:اُضْطُرَّ إِلَى	active form of the same phrase; the passive is far more usual (was keep: active "to force to", shown by اضطره إلى and اضطرها إلى)
 العَقَبَة	keep	Aqaba, a major city
 خَلَدَ	keep	verb "to be eternal"; Form I distinct from خَلَّدَ
 دَرْزِيّ	merge:دُرْزِيّ	"Druze" under a less usual vowelling
@@ -90707,7 +90707,7 @@ The Wire	drop	Latin letters, title of a work
 مِنْيُو	merge:مَنْيُو	less usual vowelling of "menu"
 شَاوِرْمَا	merge:شَاوَرْمَا	less usual vowelling of "shawarma"
 عَدَّاء	keep	"runner"; a different word from عَدَاء
-فِقْرِيّ	merge:فِقَرِيّ	wrong vowelling of "vertebral"
+فِقْرِيّ	keep	accepted vowelling of "vertebral" from فِقْرَة, and the only one the hand labels use (was merge:فِقَرِيّ: wrong vowelling of "vertebral")
 مُزْخَرَف	merge:مُزَخْرَف	wrong vowels for "decorated"
 جُورِيّ	keep	"damask (rose)"
 إِكْرِيلِيك	merge:أَكْرِيلِيك	less usual vowelling of "acrylic"
@@ -90844,7 +90844,7 @@ The Wire	drop	Latin letters, title of a work
 بُورُونْدِيّ	keep	-يّ adjective "Burundian", distinct from the country name
 تُخَمَة	keep	"indigestion, surfeit" in the classical dictionary vowelling
 شَرِه	keep	Adjective "greedy", distinct from the noun شَرَه
-فُلْكْلُور	keep	Established loan "folklore" in its usual vowelling
+فُلْكْلُور	merge:فُولْكْلُور	less usual spelling of folklore (was keep: Established loan "folklore" in its usual vowelling)
 مُسْتَنْبَط	keep	Passive participle "derived, extracted", a different word from active مُسْتَنْبِط
 هَرْطَقَة	keep	Standard dictionary vowelling of "heresy"
 بَارَالَمْبِيّ	merge:بَارَالِمْبِيّ	Same word "Paralympic"; kasra form is usual, like أُولِمْبِيّ
@@ -90964,7 +90964,7 @@ The Wire	drop	Latin letters, title of a work
 مَرْبِط	merge:مَرْبَط	same word, usual vowelling (مربط الفرس)
 مَزْهَرِيَّة	keep	dictionary vowelling for "vase"
 نَبْطِيَّة	merge:النَّبَطِيَّة	misvowelled form of the Lebanese city name
-خَفِيّ عَلَى	keep	adjective construction, distinct from the verb خَفِيَ عَلَى
+خَفِيّ عَلَى	merge:خَفِيَ عَلَى	adjectival form of the same phrase (was keep: adjective construction, distinct from the verb خَفِيَ عَلَى)
 دِكَّة	merge:دَكَّة	same word "bench", two vowellings
 زُومْبِي	merge:زُومْبِيّ	two spellings of "zombie"
 سَقَّاء	keep	"water carrier", distinct from سِقَاء "waterskin"
@@ -91040,7 +91040,7 @@ The Wire	drop	Latin letters, title of a work
 دِيتْرُويْت	merge:دِيتْرْوِيت	less usual vowelling of "Detroit"
 مُعْرِض	keep	"turning away", a real participle distinct from مَعْرِض and مُعَرَّض
 أَجِنْدَة	merge:أَجَنْدَة	same loan "agenda"; the other vowelling is usual
-بَالِسْتِيّ	keep	"ballistic", with the loan vowelling people say
+بَالِسْتِيّ	merge:بَالِيسْتِيّ	less usual spelling of ballistic (was keep: "ballistic", with the loan vowelling people say)
 بَلَاتِين	merge:بْلَاتِين	same loan "platinum"; keep the initial-sukūn form
 سَلْمُون	merge:سَلَمُون	same word "salmon"; dictionary form
 سُرِّيَّة	keep	"concubine", a different word from سَرِيَّة
@@ -91120,7 +91120,7 @@ The Wire	drop	Latin letters, title of a work
 تَلْفَازِيّ	merge:تِلْفَازِيّ	adjective from تِلْفَاز
 حَكَائِيّ	merge:حِكَائِيّ	adjective from حِكَايَة
 رَدَح	merge:رَدْح	same letters; mostly one word under two vowellings
-كَرْدِينَال	keep	"cardinal", established loan in dictionary vowelling
+كَرْدِينَال	merge:كَارْدِينَال	variant spelling of "cardinal" (was keep: "cardinal", established loan in dictionary vowelling)
 مَزَّ	keep	"to sip, suck", distinct from مُزّ "sourish"
 مُعَتَّق	keep	"aged, matured", distinct from مُعْتَق "freed"
 نَمْسَاوِيّ	merge:نِمْسَاوِيّ	misvowelled "Austrian"
@@ -91143,7 +91143,7 @@ The Wire	drop	Latin letters, title of a work
 تِوَلَة	keep	Dictionary word for a love charm, met in religious texts
 خَان يُونِس	merge:خَان يُونُس	The name is يُونُس
 فَكَاك	keep	"Release, ransoming"; the fatḥa form is standard
-فِرْجِينْيَا	keep	Loan vowelled as said, with sukūn
+فِرْجِينْيَا	merge:فَرْجِينِيَا	spelling variant of Virginia; final target of the فِيرْجِينِيَا chain (was keep: Loan vowelled as said, with sukūn)
 لَازُورْدِيّ	merge:لَازَوَرْدِيّ	Same adjective "azure"; dictionary form is لَازَوَرْد
 لَيْزَر	merge:لِيزَر	Same loan "laser"; less usual vowelling
 لِيتْوَانِيّ	keep	Loan vowelled as said; do not merge into a helping-vowel form
@@ -91156,7 +91156,7 @@ The Wire	drop	Latin letters, title of a work
 بُورْتْلَانْدِيّ	merge:بُورْتِلَانْدِيّ	same loan adjective "Portland" (cement), less usual vowelling
 بْيُونْغ يَانْغ	keep	Pyongyang, a capital; loan keeps the initial sukūn
 جُزَافِيّ	keep	"Arbitrary, lump-sum"; ḍamma vowelling is standard
-جْلِيسِرِين	keep	Loan "glycerine" with initial sukūn
+جْلِيسِرِين	merge:جِلِسْرِين	spelling variant of glycerine; most frequent form and final target of the chain (was keep: Loan "glycerine" with initial sukūn)
 ذِبْحَة	merge:ذَبْحَة	same word "angina"; merged into the most frequent vowelling
 رَشْوَة	merge:رِشْوَة	Same word "bribe"; less usual vowelling
 سَلْوَة	keep	"Solace", a dictionary vowelling given first
@@ -91326,14 +91326,14 @@ The Wire	drop	Latin letters, title of a work
 مُؤَمِّل	keep	"hoping", active participle distinct from مُؤَمَّل "hoped for"
 مُنَكَّه	keep	"flavoured", distinct from مُنَكِّه "flavouring agent"
 مِرْيَلَة	keep	dictionary vowelling of "apron, bib"
-مِيغَابِكْسِل	keep	matches the spoken form of "megapixel"
+مِيغَابِكْسِل	merge:مِيجَابِكْسِل	less usual spelling of megapixel (was keep: matches the spoken form of "megapixel")
 نُومِيدِيّ	keep	"Numidian", matching نُومِيدِيَا
 نِيَانْدْرْتَال	merge:نْيَانْدَرْتَال	"Neanderthal"; unpronounceable consonant cluster, initial sukūn as in نْيُويُورْك
 هَزِأَ	merge:هَزَأَ	impossible hamza spelling with kasra; forms are written with alef
 أُورُوغْوِيَانِيّ	merge:أُورُوغْوَيَانِيّ	wrong vowel in "Uruguayan"
 بَزَّ	keep	verb "to surpass, strip from", distinct from بَزّ "cloth"
 جَانّ	keep	"jinn", distinct from جَانٍ "offender"
-حَفَزَ عَلَى	keep	valid form I phrase "to spur to"
+حَفَزَ عَلَى	merge:حَفَّزَ عَلَى	same construction and meaning in the more usual verb form (was keep: valid form I phrase "to spur to")
 حِجْل	keep	"anklet", distinct from حَجَل "partridge"
 خَرَّجَ	keep	form II "to graduate, bring out" is its own verb
 خُولَنْجَان	keep	classical dictionary vowelling of "galangal"
@@ -91448,6 +91448,344 @@ The Wire	drop	Latin letters, title of a work
 رُغَامِيّ	merge:رُغَامَى	the forms are الرغامى "trachea"
 # Arabic, 2026-12-24: nouns in ى carry no tanwin (guide §14, "Nouns in ى take none"), the words with a shadda too
 # Arabic, 2026-12-24: nouns in ى carry no tanwin (guide §14, "Nouns in ى take none"), the words with a shadda too
+# Arabic junk check 2026-12-24: removed lemmas the labelled sentences use, and words spelled two ways
+مِفْتَاح	keep	"key", a different word from مَفْتُوح
+بَرْمَجِيَّة	keep	"software", distinct from بَرْمَجَة "programming"
+مِسْكِين	keep	"poor, wretched", a different word from مَسْكَن
+تِمْثَال	keep	"statue", a different word from تَمْثِيل
+مَدْفُوع	keep	"paid, driven", a different word from مِدْفَع
+مُدَافِع	keep	"defender", a different word from مِدْفَع
+مِحْفَظَة	keep	"wallet, portfolio", a different word from مُحَافَظَة
+مُصَادَقَة	keep	"ratification", a different word from مِصْدَاقِيَّة
+مِنْ نَاحِيَة	keep	used for "on the one hand", unlike مِنَ النَّاحِيَة "from the ... aspect"
+إِلَى الآن	keep	"until now", different from إِلَى أَنْ "until"
+حَادِيَ عَشَرَ	merge:حَادِي عَشَر	same ordinal, other vowelling is more usual
+بُسْتَان	keep	"orchard, garden", unrelated to بَاكِسْتَان
+مُجَرَّب	keep	"tried, tested", unrelated to المَغْرِب
+مُرَافِق	keep	"companion", a different word from مِرْفَق
+فِي مُقَابِلِ	keep	"in exchange for", different from فِي المُقَابِل "on the other hand"
+مِنْدِيل	keep	"handkerchief, tissue", unrelated to مُونْدِيَال
+خَضْرَاوَات	merge:خُضْرَوَات	two spellings of "vegetables", merged into the more frequent one
+مَقْدُور	keep	"within one's power" (بِمَقْدُورِهِ); a different word from مِقْدَار
+كُولِسْتِرُول	merge:كُولِيسْتْرُول	less usual spelling of "cholesterol"
+اِبْتِسَام	keep	verbal noun "smiling"; unrelated to بُوتَاسْيُوم
+مِنْظَار	keep	"telescope, scope", distinct from مَنْظَر and مَنْظُور
+عَلَى العَكْس	keep	"on the contrary", distinct from عَلَى عَكْسِ "unlike"
+مُضَارِب	keep	"speculator", distinct from مِضْرَب "racket"
+فِي الحَال	keep	"immediately", distinct from فِي حَالِ "in case"
+كُومْبِيُوتَر	merge:كُمْبِيُوتَر	less usual spelling of "computer"
+بِمِقْدَارِ	keep	"by the amount of", distinct from بِمَقْدُورِ
+دِيبْلُومَاسِيّ	merge:دِبْلُومَاسِيّ	less usual spelling of "diplomatic"
+مَرْجَان	keep	"coral", a different word from مِهْرَجَان
+مُنَاصَرَة	keep	"advocacy", unrelated to المَنْصُورَة
+بَعْدَ الآن	keep	"any longer", distinct from بَعْدَ أَنْ
+دِكْتَاتُورِيَّة	merge:دِيكْتَاتُورِيَّة	less frequent spelling of the same loan
+مَحْرُوق	keep	"burnt", a different word from المُحَرَّق
+مِنْشَار	keep	"saw", a different word from مَنْشُور
+مِحْرَاب	keep	"prayer niche", a different word from مُحَارِب
+صُنْبُور	keep	"tap", a different word from صَنَوْبَر
+فُسْفُور	merge:فُوسْفُور	less frequent spelling of the same loan
+غَرَانِيت	merge:جْرَانِيت	variant spelling of "granite"; target keeps the loan's initial sukūn
+غِيغَابَايْت	merge:جِيجَابَايْت	less usual spelling of the same loan
+مَعْطُوف	keep	"conjoined" (grammar), a different word from مِعْطَف
+شِيكُولَاتَة	merge:شُوكُولَاتَة	less usual spelling of "chocolate"
+مِصْرَاع	keep	"door leaf", as in على مصراعيه
+دِيمُوقْرَاطِيّ	merge:دِيمُقْرَاطِيّ	less frequent spelling of the same word
+مِزْمَار	keep	"pipe, flute", distinct from مَزْمُور "psalm"
+مِصْدَاق	keep	"confirmation, instance", a real word
+مِعْمَار	keep	"architecture", a different word from مُعَمَّر
+بَاكَالُورْيَا	merge:بِكَالُورِيَا	variant spelling of the same loan
+كَاتَالُونِيّ	merge:كَتَالُونِيّ	less usual spelling of "Catalan"
+جَمْعِيَّة عَامَّة	merge:الجَمْعِيَّة العَامَّة	same phrase without the article
+مَسْكُون	keep	"inhabited, haunted", different from مِسْكِين
+بُسْتَانِيّ	keep	"gardener", a distinct word
+مِعْصَم	keep	"wrist"
+مُثْقَل	keep	"burdened", different from مِثْقَال
+بِكَامِلِهِ	keep	set phrase "in its entirety", its own wording
+عِشْرِينِيَّات	merge:عِشْرِينَات	less usual form of "the twenties"
+فِي الأَثْنَاء	keep	"meanwhile", differs in use from فِي أَثْنَاءِ
+كِيرَاتِين	keep	"keratin"
+تَمَاثُل	keep	"similarity, symmetry", different from تِمْثَال
+فَلَافِل	keep	"falafel"
+دِكْتَاتُور	merge:دِيكْتَاتُور	less usual spelling of "dictator"
+الكَرْمَل	keep	Mount Carmel, a well-known place
+تُورُنْتُو	merge:تُورُونْتُو	less usual spelling of Toronto
+بُرْغَر	merge:بُرْجَر	less usual spelling of "burger"
+غُلُوكُوز	merge:جِلُوكُوز	less usual spelling of "glucose"
+رُومَنْسِيّ	merge:رُومَانْسِيّ	less usual spelling of "romantic"
+دِيمُغْرَافِيّ	merge:دِيمُوغْرَافِيّ	less usual spelling of "demographic"
+مُضْمَر	keep	real word "implicit, hidden", not مِضْمَار
+مَضْرُوب	keep	real participle "struck, multiplied", not مِضْرَب
+مِيجَابِيكْسِل	merge:مِيجَابِكْسِل	less usual spelling of "megapixel"
+مِيغَابَايْت	merge:مِيجَابَايْت	less usual spelling of "megabyte"
+سِنَاتُور	merge:سِينَاتُور	less usual spelling of "senator"
+مُدَافَعَة	keep	verbal noun of دَافَعَ, not مِدْفَعِيَّة
+سَنْدُوتْش	merge:سَانْدْوِيتْش	less usual spelling of "sandwich"
+بَشْمَرْكَة	merge:بِيشْمَرْكَة	less usual spelling of "peshmerga"
+خُرَاسَانِيّ	keep	"Khorasani", different from خَرَسَانِيّ (concrete)
+دِكْتَاتُورِيّ	merge:دِيكْتَاتُورِيّ	less usual spelling of "dictatorial"
+تِرِلْيُون	merge:تْرِيلْيُون	less usual spelling of "trillion"
+بَحْرَانِيّ	keep	"Baharna" is distinct from بَحْرَيْنِيّ
+دَانِمَارْكِيّ	merge:دَنْمَارْكِيّ	less usual spelling of "Danish"
+بَسْكُوت	merge:بَسْكَوِيت	less usual spelling of "biscuit"
+ثَمَانِمِائَة	merge:ثَمَانِمِئَة	two spellings of "eight hundred"
+مِنْجَلِيّ	keep	"sickle-shaped, sickle-cell", different from مَنْغُولِيّ
+مُنْذُ الآن	keep	"from now on", differs from مُنْذُ أَنْ
+مِجْرَفَة	keep	"shovel", different from مِغْرَفَة "ladle"
+تِلِفِزْيُون	merge:تِلِيفِزْيُون	spelling variant of "television"
+بَكْتِرِيَا	merge:بَكْتِيرِيَا	spelling variant of "bacteria"
+كَارْتُونِيّ	merge:كَرْتُونِيّ	spelling variant of "cartoon, cardboard" adjective
+بِتْكُوِين	merge:بِيتْكُوِين	spelling variant of "bitcoin"
+هِسْتَامِين	merge:هِيسْتَامِين	spelling variant of "histamine"
+رَزْنَامَة	merge:رُوزْنَامَة	same word "calendar", other spelling more usual
+مِقْدَام	keep	"bold, daring", different from مُقَدِّم
+بَالِسِتِيّ	merge:بَالِيسْتِيّ	spelling variant of "ballistic"
+تِلْفُون	merge:تِلِيفُون	spelling variant of "telephone"
+مَعْمُور	keep	"inhabited" (المعمورة "the world"), different from مِعْمَار
+سَانْدْوِيش	merge:سَنْدْوِيش	spelling variant of "sandwich"
+مِغْلَاق	keep	"bolt, lock", different from مُغْلَق
+سْتِيرُويْد	keep	established loan "steroid"
+مِيغَابَكْسِل	merge:مِيجَابِكْسِل	"megapixel", most usual spelling
+جِيلَاتِين	keep	"gelatin", different from gluten
+سِلِيكُون	merge:سِيلِيكُون	spelling variant of "silicon"
+مَنْفُوخ	keep	participle "inflated, puffed up"
+كْرِيَاتِين	keep	established loan "creatine", distinct from the look-alikes
+مَايْكْرُوِيف	merge:مِيكْرُووِيف	spelling variant of "microwave"
+إِفْرَنْجِيّ	merge:فَرَنْجِيّ	two spellings of one word, the other is more frequent
+دُولْفِين	merge:دُلْفِين	spelling variant of "dolphin"
+أُنْمُوذَج	merge:نَمُوذَج	variant form of "model"
+تِسْعِينَات	merge:تِسْعِينِيَّات	two forms of "the nineties"
+هَارْفَرْد	merge:هَارْفَارْد	less usual spelling of Harvard
+مِقْلَاع	keep	"sling", a different word from مَقْلَع "quarry"
+مِشْرَط	keep	"scalpel"
+بَرَامِجِيّ	keep	adjective "programme-related", a separate derivation from بَرْمَجِيّ
+مِيجَابِت	keep	"megabit", not the same as megabyte
+سَبْعِينَات	merge:سَبْعِينِيَّات	two forms of "the seventies"
+مَايْكْرُووِيف	merge:مِيكْرُووِيف	spelling variant of "microwave"
+هِيمُوجْلُوبِين	merge:هِيمُوغْلُوبِين	less usual spelling of "haemoglobin"
+كُرْنِيش	merge:كُورْنِيش	spelling variant of the same loan
+سَنْدْوِيتْش	merge:سَانْدْوِيتْش	less usual spelling of "sandwich"
+إِفْرَنْج	merge:فَرَنْج	two spellings of one word, the other is more frequent
+شَكُولَاتَة	merge:شُوكُولَاتَة	less usual spelling of "chocolate"
+سَلْسَل	keep	"sweet flowing water", a different word from سِلْسَال
+عَلَى نَقِيضِ	keep	"unlike, contrary to" with a following noun; differs in use from عَلَى النَّقِيض
+مَكْرُوب	keep	"distressed", a different word from "microbe"
+خَمْسِينَات	merge:خَمْسِينِيَّات	variant of "the fifties"
+مَنَاسِك	keep	"pilgrimage rites", established plural
+عُصْفُر	keep	"safflower", a different word from "sparrow"
+فِي الحِين	keep	means "immediately", unlike فِي حِينِ "while"
+كُولِيسْتِيرُول	merge:كُولِيسْتْرُول	less usual spelling of "cholesterol"
+سَلَمُون	keep	"salmon", a different word from سُلَيْمَان
+مِنْ جَانِب آخَر	keep	connective "on another note, moreover"; differs from "from the other side"
+مِيكْرُوِيف	merge:مِيكْرُووِيف	less usual spelling of "microwave"
+فَرْنَسَة	keep	"Frenchification", distinct from "French language"
+كَافِيتْرِيَا	merge:كَافْتِيرِيَا	less usual spelling of "cafeteria"
+بُورْسِلَان	merge:بُورْسِلِين	less usual spelling of "porcelain"
+تَنْجِسْتِن	merge:تَنْغِسْتِن	less usual spelling of "tungsten"
+فَلْكْلُور	merge:فُولْكْلُور	less usual spelling of "folklore"
+بْرُوجِسْتِيرُون	merge:بْرُوجِسْتِرُون	less usual spelling of "progesterone"
+سِينُودُس	keep	"synod", a different word from سُنْدُس
+مَثْقُوب	keep	"pierced, punctured", distinct from مِثْقَب "drill"
+رَسْمَلَة	keep	"capitalisation", distinct from "capitalism"
+نَرْجِيلَة	merge:نَارْجِيلَة	less usual spelling of "hookah"
+دَانْمَرْكِيّ	merge:دَنْمَارْكِيّ	less usual spelling of "Danish"
+فَلُورِيد	merge:فْلُورَايْد	less usual spelling of "fluoride"
+يُوغُوسْلَافِيّ	merge:يُوغُسْلَافِيّ	less usual spelling of "Yugoslav"
+غِيغَاهِرْتْز	merge:جِيجَاهِرْتْز	spelling variant of gigahertz; target has the correct vowels
+فُولْكْلُورِيّ	merge:فُلْكْلُورِيّ	less usual spelling of folkloric
+بِنْتَاجُون	merge:البِنْتَاغُون	less usual spelling of Pentagon
+لُوجِيسْتِيّ	merge:لُوجِسْتِيّ	less usual spelling of logistic
+تِلْفَازِيّ	keep	standard adjective from تِلْفَاز
+مَايْكْرُوفُون	merge:مِيكْرُوفُون	less usual spelling of microphone
+سَنْتِمِتْر	merge:سَنْتِيمِتْر	less usual spelling of centimetre
+كَلْكُتَّا	merge:كُولْكَاتَا	less frequent name for the same city
+بُرْجُوَازِيّ	merge:بُورْجْوَازِيّ	less usual spelling of bourgeois
+تَرْبِيت	keep	verbal noun "patting", unrelated to terabyte
+فُوسْفُورِيّ	merge:فَسْفُورِيّ	less usual spelling of phosphoric
+مُفَتَّح	keep	participle "opened", different word from مِفْتَاح
+فِيدِيرَالِيّ	merge:فِيدِرَالِيّ	less usual spelling of federal
+ثَلَاثِينَات	merge:ثَلَاثِينِيَّات	less usual form of "the thirties"
+كَارِيكَاتُور	merge:كَارِيكَاتِير	less usual spelling of caricature
+مَنْطِقِيَّة	keep	"logicality", from مَنْطِق, different from مِنْطَقَة
+كُونْجْرِس	merge:الكُونْغْرِس	less usual spelling of Congress
+بُرُوبَان	keep	propane, different from paraben
+قُمْقُم	keep	real word "flask, bottle (of a genie)"
+أُولِيمْبِيَاد	merge:أُولِمْبِيَاد	less usual spelling of Olympiad
+كَارِيكَاتِيرِيّ	merge:كَارِيكَاتُورِيّ	less usual spelling of the adjective
+جِلِيسَرِين	merge:جِلِسْرِين	less usual spelling of glycerine
+بَنْغْلَادِيشِيّ	merge:بَنْجْلَادِيشِيّ	slightly less usual spelling of Bangladeshi
+دَنْمَرْكِيّ	merge:دَنْمَارْكِيّ	less usual spelling of Danish
+شْتُوتْجَارْت	merge:شْتُوتْغَارْت	less usual spelling of Stuttgart
+صَرْصَار	merge:صُرْصُور	less usual form of cockroach
+رُومَاتِزْم	merge:رُومَاتِيزْم	less usual spelling of rheumatism
+مِلِيجْرَام	merge:مِلِّيغْرَام	less usual spelling of milligram
+كُونْفِيدْرَالِيَّة	merge:كُونْفِدِرَالِيَّة	less usual spelling of the same loan
+مِثْقَاب	keep	dictionary word for "drill"
+تِلِيسْكُوب	merge:تِلِسْكُوب	less usual spelling of "telescope"
+سِمْفُونِيَّة	merge:سِيمْفُونِيَّة	less usual spelling of "symphony"
+فِيلِيبِينِيّ	merge:فِلِبِّينِيّ	less usual spelling of "Filipino"
+مِيكْرُوجْرَام	merge:مِيكْرُوغْرَام	less usual spelling of "microgram"
+بُرْتُوكُول	merge:بْرُوتُوكُول	less usual spelling of "protocol"
+بَعْلَبَكِّيّ	drop	occurs only as البعلبكي, most likely the surname
+مَرْفُوق	keep	"accompanied by", distinct from مِرْفَق
+بَاشِمِيل	merge:بِشَامِيل	less usual spelling of "béchamel"
+نَعْنَع	merge:نَعْنَاع	less usual form of "mint"
+تِيسْتُوسْتِيرُون	merge:تِسْتُوسْتِيرُون	less usual spelling of "testosterone"
+تَمَسُّح	keep	verbal noun of تَمَسَّحَ, distinct from تِمْسَاح
+دَسْتَرَة	keep	"constitutionalisation", real verbal noun
+شُمْرُوخ	keep	usual modern word for a flare or firework, distinct in use from شِمْرَاخ "fruit stalk"
+كُولُوسِيُوم	keep	the Colosseum, a famous site
+مُنْهَمِر	keep	"pouring", real participle
+تِلْفُونِيّ	merge:تِلِيفُونِيّ	less usual spelling of "telephonic"
+لِيمَاسُول	drop	smaller foreign city
+بَنْجْلَادَش	merge:بَنْغْلَادِيش	less usual spelling of Bangladesh
+جِيجَاهِيرْتْز	merge:جِيجَاهِرْتْز	spelling variant of gigahertz
+كَامْبَالَا	merge:كَمْبَالَا	less usual spelling of Kampala
+دَمْقَرْطَة	keep	"democratisation", a different word from democracy
+كَاتْشَاب	merge:كَاتْشَب	less usual spelling of ketchup
+سِتْرَاتِيجِيّ	merge:اِسْتِرَاتِيجِيّ	less usual spelling of strategic
+شَكُولَاطَة	merge:شُوكُولَاطَة	less usual spelling of chocolate
+البُسْفُور	merge:البُوسْفُور	less usual spelling of Bosporus
+فْرَانْكُفُونِيّ	merge:فْرَنْكُوفُونِيّ	less usual spelling of Francophone
+دِيمُوقْرَاطِيَّة	merge:دِيمُقْرَاطِيَّة	less usual spelling of democracy
+سِيلِيلُوز	merge:سَلِيلُوز	less usual spelling of cellulose
+مَنْدَل	keep	separate word from مِنْدِيل (ضرب المندل, a form of divination)
+تِلِيغْرَاف	merge:تِلِغْرَاف	less usual spelling of telegraph
+خَمَاسِين	keep	khamsin wind, a different word from "fifty"
+غِيغَاهِيرْتْز	merge:جِيجَاهِرْتْز	spelling variant of gigahertz
+اِسْتِيرَادِيّ	keep	"import-related" adjective, unrelated to steroid
+تُوكْتُوك	keep	established loan (tuk-tuk), unrelated to تَكْتِيك
+شَامْبَانِيَا	merge:شَمْبَانِيَا	less usual spelling of champagne
+لُوجِيسْتِيك	merge:لُوجِسْتِيك	less usual spelling of logistics
+مُفَارِق	keep	real participle (parting, departing), different from مَفْرَق
+مِيجَاهِرِتْز	merge:مِيغَاهِيرْتْز	spelling variant of megahertz
+بُكْلُورِيُوس	merge:بَكَالُورِيُوس	less usual spelling of bachelor's degree
+تَلَمُّذ	keep	verbal noun (discipleship), a different word from تِلْمِيذ
+جِيغَابَايْت	merge:جِيجَابَايْت	less usual spelling of gigabyte
+فِدِرَالِيَّة	merge:فِيدْرَالِيَّة	less usual spelling of federalism
+مُسَمَّر	keep	real participle "nailed, fixed"; different from مِسْمَار
+مُنْبَهِر	keep	real participle "dazzled"; different from مِنْبَر
+مِسِيسِيبِي	merge:مِيسِيسِيبِي	less usual spelling of Mississippi
+جُنْدُول	keep	"gondola"; different from جَنْدَل
+مِسْنَد	keep	real noun "support, armrest"; wrong tag is no fault
+سِيرْلَانْكِيّ	merge:سْرِيلَانْكِيّ	less usual spelling of "Sri Lankan"
+صَرْصَر	keep	classical "fierce cold wind"; different from صُرْصُور
+مِعْلَف	keep	"manger, trough"
+أُتُومَاتِيكِيّ	merge:أُوتُومَاتِيكِيّ	less usual spelling of "automatic"
+دُرْدُور	keep	"whirlpool"; different from دَرْدَار
+طَبْشُور	keep	"chalk", a dictionary headword
+كَامْرُونِيّ	merge:كَامِيرُونِيّ	less usual spelling of "Cameroonian"
+جُوهَانْسْبُورْغ	merge:جُوهَانِسْبِرْغ	less usual spelling of Johannesburg
+كْرُوسَان	merge:كْرُوَاسُون	less usual spelling of "croissant"
+أَكُورْدِيُون	keep	established loan "accordion"
+بِنْتُونَايْت	merge:بِنْتُونِيت	less usual spelling of "bentonite"
+جْلَاسْكُو	merge:غْلَاسْكُو	less usual spelling of Glasgow
+فِيرُومُون	keep	established loan "pheromone"; different from فَرَمَان
+كُرْدِينَال	merge:كَارْدِينَال	less usual spelling of "cardinal"
+هَامْبُورْغَر	merge:هَمْبَرْجَر	less usual spelling of "hamburger"
+سِتِيرُوئِيدِيّ	merge:سْتِيرُوِيدِيّ	variant spelling of "steroidal"
+رُومَنْسِيَّة	merge:رُومَانْسِيَّة	less usual spelling of "romance, romanticism"
+مِرْقَاب	keep	real noun "telescope, monitor"; different from مُرَاقِب
+مِيغَابِت	merge:مِيجَابِت	less usual spelling of "megabit"; not the same as megabyte
+كُولِمْبِيّ	merge:كُولُومْبِيّ	less usual spelling of Colombian
+كُونْفِيدْرَالِيّ	merge:كُونْفِدِرَالِيّ	less usual spelling of confederal
+بِتْرُوكِيمِيَائِيّ	keep	standard adjective from كِيمِيَائِيّ, a separate formation and not a respelling of بِتْرُوكِيمَاوِيّ
+دِيمُوجْرَافِيّ	merge:دِيمُوغْرَافِيّ	less usual spelling of demographic
+طُوبُوغْرَافِيّ	merge:طَبُوغْرَافِيّ	less usual spelling of topographic
+مِنْقَاش	keep	real tool noun (tweezers, engraving tool), distinct from the flagged words
+مِيلِيغْرَام	merge:مِلِّيغْرَام	less usual spelling of milligram
+بَانْجُول	keep	Banjul, a capital city, unrelated to Bengal
+بُولِيمِير	merge:بُولِيمَر	less usual spelling of polymer
+نْيُوجِرْسِي	merge:نْيُوجِيرْسِي	less usual spelling of New Jersey
+الفِيلِبِّين	merge:الفِلِبِّين	less usual spelling of the Philippines
+عَقْلَنَة	keep	"rationalisation", distinct from rationalism
+مُنَافَحَة	keep	real verbal noun, "defence, championing"
+بَاشَامِيل	merge:بِشَامِيل	less usual spelling of béchamel
+سِلْيُولِيت	merge:سِيلُولِيت	less usual spelling of cellulite
+غُلُوكُومَا	merge:جِلُوكُومَا	less usual spelling of glaucoma
+قَلْقَلَة	keep	real word (tajwid term, "shaking"), not Qalqilya
+كُومْبُوسْت	merge:كَمْبُوسْت	less usual spelling of compost
+مِخْلَاف	keep	real classical and Yemeni term for a district
+هَمْبَرْغَر	merge:هَمْبَرْجَر	less usual spelling of hamburger
+بِيشَامِيل	merge:بِشَامِيل	less usual spelling of béchamel
+سُلْطَانِيَّة	keep	real word ("bowl", also sultanic), distinct from سَلْطَنَة
+فَنْتَازْيَا	merge:فَانْتَازِيَا	less usual spelling of the same loan
+قِيرْغِيزِيّ	merge:قِرْغِيزِيّ	less usual spelling of "Kyrgyz"
+مَاسَاتْشُوسِيتْس	merge:مَاسَاتْشُوسْتِس	less usual spelling of Massachusetts
+مِعْرَاض	keep	"allusion, indirect speech" (pl. مَعَارِيض), a distinct word
+كَبْتَاغُون	merge:كَبْتَاجُون	less usual spelling of Captagon
+مِعْشَار	keep	"a tenth", distinct from مَعْشَر
+إِبْرِيسَم	keep	"silk", rare but real, not بَرْسِيم
+بَرَاجْمَاتِيّ	merge:بْرَاغْمَاتِيّ	less usual spelling of "pragmatic"
+فَرَنْكْفُونِيّ	merge:فْرَنْكُوفُونِيّ	less usual spelling of "Francophone"
+مِشْجَب	keep	"clothes hanger, peg", a real word
+مِقْرَاب	keep	"telescope", a real word
+هِيلِيكُوبْتَر	merge:هِلِيكُوبْتَر	less usual spelling of "helicopter"
+تِيلِيفُون	merge:تِلِيفُون	less usual spelling of "telephone"
+جِينْسِينْج	merge:جِنْسِنْج	less usual spelling of "ginseng"
+نِيتْرِيل	merge:نِتْرِيل	less usual spelling of "nitrile"
+بَكْلُورِيَا	merge:بِكَالُورِيَا	less usual spelling of "baccalaureate"
+بُلْعُومِيّ	keep	"pharyngeal", distinct from بَلْعَمِيّ
+دِيبْلُومَاسِيَّة	merge:دِبْلُومَاسِيَّة	less usual spelling of "diplomacy"
+سَايْكُولُوجِيّ	merge:سِيكُولُوجِيّ	less usual spelling of "psychological"
+سِلِيكَات	merge:سِيلِيكَات	less usual spelling of "silicate"
+سِيرَامِيد	keep	"ceramide", an established technical loan
+كَنْتُور	merge:كُونْتُور	less usual spelling of "contour"
+مِجْمَرَة	keep	"censer, incense burner", unrelated to مُغَامَرَة
+مِسْبَاح	keep	prayer beads; a different word from مَسْبَح "pool"
+مِيغَاهِرْتْز	merge:مِيغَاهِيرْتْز	less usual spelling of megahertz
+بَارْبِكْيُو	merge:بَارْبِيكْيُو	less usual spelling of barbecue
+بَانْكِيك	keep	pancake; unrelated to Bangkok
+جَلْكُوز	merge:جِلُوكُوز	variant of glucose
+مِبْشَرَة	keep	grater; a different word from مُبَاشَرَة
+بِرْمِنْجْهَام	merge:بِرْمِنْغْهَام	less usual spelling of Birmingham
+عَالَمَانِيّ	merge:عَلْمَانِيّ	variant spelling of "secular"
+لُوجِيسْتِيكِيّ	merge:لُوجِسْتِيكِيّ	less usual spelling of "logistic"
+مَقْبُوض	keep	"arrested, received"; a different word from مِقْبَض "handle"
+مِيكَاتْرُونِيكْس	merge:مِيكَاتْرُونِكْس	less usual spelling of mechatronics
+بَيْلَسَان	keep	elder plant; distinct from بَلَسَان "balsam"
+فِرُومُون	merge:فِيرُومُون	less usual spelling of pheromone
+كُسْتَرْد	keep	custard, an established loan
+مُصْبِح	keep	real participle "entering the morning"; a different word from مِصْبَاح
+مِعْطَار	keep	real word "richly perfumed"
+مِعْلَاق	keep	real word "hanger; offal"; distinct from مُعَلَّق
+سَبْعِين	merge:سَبْعُون	oblique form of "seventy"
+سْتِيرُوئِيد	merge:سْتِيرُويْد	less usual spelling of steroid
+طَقْطُوقَة	keep	light song genre; distinct from طَقْطَقَة "crackling"
+مَحْرُوث	keep	"ploughed"; a different word from مِحْرَاث "plough"
+مَغْزُول	keep	"spun"; a different word from مِغْزَل "spindle"
+مِكْيَافِيلِيّ	merge:مِيكَافِيلِيّ	less usual spelling of "Machiavellian"
+نَانُومِيتَر	merge:نَانُومِتْر	less usual spelling of nanometre
+بَانْتُوثِينِيك	merge:بَانْتُوثْنِيك	slightly less usual spelling of pantothenic
+بُورْجْوَازِيَّة	merge:بُرْجُوَازِيَّة	less usual spelling of "bourgeoisie"
+جِنْسِنْغ	merge:جِينْسِنْغ	less usual spelling of "ginseng"
+رَاتِينْجِيّ	merge:رَاتِنْجِيّ	two spellings of "resinous"
+فِكْتُورِيّ	merge:فِيكْتُورِيّ	less usual spelling of "Victorian"
+مَرْقَب	keep	"lookout, observation post", distinct from مِرْقَاب
+مَسْنُود	keep	"supported, propped", distinct from مِسْنَد "support"
+مُبَهْرَج	keep	"gaudy", unrelated to hamburger
+مُجَدِّف	keep	"rower", distinct from مِجْدَاف "oar"
+مُعَاصَرَة	keep	"contemporaneity", distinct from مِعْصَرَة "press"
+أُوكَالِيبْتُوس	merge:أُوكَالِبْتُوس	less usual spelling of "eucalyptus"
+إِسْكِتْش	merge:سْكِتْش	less usual spelling of "sketch"
+بْرُوبَاجَنْدَا	merge:بْرُوبَاغَنْدَا	less usual spelling of "propaganda"
+رُوبُورْتَاج	merge:رِيبُورْتَاج	less usual spelling of "reportage"
+رُومَاتِزْمِيّ	merge:رُومَاتِيزْمِيّ	less usual spelling of "rheumatic"
+قَنْطُور	keep	"centaur", distinct from قِنْطَار
+كُونْجُولِيّ	merge:كُونْغُولِيّ	less usual spelling of "Congolese"
+كُونْغْرِيس	merge:الكُونْغْرِس	less usual spelling of "Congress"; final target of the كُونْغْرِس chain
+كِيلُوبِت	keep	"kilobit", a different unit from kilobyte
+مَكَانِيكِيّ	merge:مِيكَانِيكِيّ	less usual spelling of "mechanical"
+هَامْبِرْجَر	merge:هَمْبَرْجَر	less usual spelling of "hamburger"
+إِسْكَنْدِينَافِيّ	merge:إِسْكَنْدِنَافِيّ	less usual spelling of "Scandinavian"
+تَمْسِيح	keep	verbal noun of مَسَّحَ "wiping", distinct from تِمْسَاح
+دُورْبَان	keep	Durban, a well-known city
+كَارْبُوهِيدْرَات	merge:كَرْبُوهِيدْرَات	less usual spelling of "carbohydrates"
+لَافِلِزّ	keep	noun "nonmetal", distinct from the adjective لَافِلِزِّيّ
+لَاكْتَاز	keep	"lactase", a different word from lactose
+مُتَفَرِّس	keep	Participle of تَفَرَّسَ "to scrutinise"; the Arabic feminine, dual and plural forms show it is not the loan "metaverse"
+نُوكْلْيُوتِيد	merge:نْيُوكْلِيُوتِيد	Same loan "nucleotide" in two spellings; merge into the more used one
+# Arabic, 2026-12-24: nouns in ى carry no tanwin (guide §14, "Nouns in ى take none"), the words with a shadda too
 أَذًى	merge:أَذَى	guide: a noun in ى takes no tanwin (مُسْتَوَى, مَعْنَى)
 أَسًى	merge:أَسَى	guide: a noun in ى takes no tanwin (مُسْتَوَى, مَعْنَى)
 بِلًى	merge:بِلَى	guide: a noun in ى takes no tanwin (مُسْتَوَى, مَعْنَى)
@@ -91545,3 +91883,5 @@ The Wire	drop	Latin letters, title of a work
 نَدًى	merge:نَدَى	guide: a noun in ى takes no tanwin (مُسْتَوَى, مَعْنَى)
 هَوًى	merge:هَوَى	guide: a noun in ى takes no tanwin (مُسْتَوَى, مَعْنَى)
 هُدًى	merge:هُدَى	guide: a noun in ى takes no tanwin (مُسْتَوَى, مَعْنَى)
+مَفَاد	merge:مُفَاد	"gist, purport": the labelled sentences write مُفَاد
+سِيمَا	keep	"mark, features" (سِيمَاهُمْ), a dictionary word beside سِيَّمَا

@@ -12,7 +12,7 @@ language:
   readings: false
   # Every real word counted 20 times or more. The 40,000 of the other languages (developer, 2026-12-05) is out of
   # reach here: below this, nine in ten entries are a rare word under vowels the lemmatiser guessed wrong.
-  top_n: 29912
+  top_n: 29642
   cutoff: '2026-12-24: every entry read, frequency 20 and up; short of the developer''s 40k for want of real words'
   forms_kept: 5
   append_learnable_names: false  # names are decided in review (scripts/review/prompts/ar)
