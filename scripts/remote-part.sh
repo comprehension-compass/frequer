@@ -19,9 +19,9 @@ case "$LANG_CODE" in   # the lemma release each language counts with (its wheel 
       WHEEL_SHA=8404b8fe0509b5f081f0e1e9d0828317ca293fdf93dfada739f057b88b608bf0
       HE_COMMIT=292d9d325ee7ebe77bd5bf64645fb6a1e14fd9ae   # Honeyeater main 2026-12-24 (number speller told its neighbours)
       SYNC_GROUP=() ;;
-  ru) WHEEL=honeyeater_lemma_ru-1.10.0-py3-none-any.whl
-      WHEEL_SHA=9be34a66723f9679fc2b8620eee94aed399f21d4a8b239e61f612355ae7b3613
-      HE_COMMIT=6fecf5c7ee6d9be7fab58af03d3db0728830a0d3   # Honeyeater main: ru 1.10.0 pinned (#1007)
+  ru) WHEEL=honeyeater_lemma_ru-1.25.0-py3-none-any.whl
+      WHEEL_SHA=9209b7a1a5af30fcc0baff370dd5fc625756d7ad7e5b7cab2224bc9f284e4efe
+      HE_COMMIT=9278411b20af7e165aef7e51ac9963ce8d8d5bb6   # Honeyeater main: the listed rule (#1275), which ru 1.25.0 uses
       SYNC_GROUP=() ;;
   fr) WHEEL=honeyeater_lemma_fr-1.13.0-py3-none-any.whl
       WHEEL_SHA=7bbef19e0d1b4da6d9f10dfccbe7da4aebe65724f15b0aefdd3b76d22e910151
@@ -33,6 +33,10 @@ case "$LANG_CODE" in   # the lemma release each language counts with (its wheel 
       SYNC_GROUP=() ;;
   de) WHEEL=honeyeater_lemma_de-1.5.1-py3-none-any.whl
       WHEEL_SHA=f14d4d64be671ac155c5dc6f9c67d98e851ee9e507e27c2705ad0338c27f7822
+      SYNC_GROUP=() ;;
+  ne) WHEEL=honeyeater_lemma_ne-1.19.0-py3-none-any.whl
+      WHEEL_SHA=a452e8cd092f7fed962edd6ba626240585f3390fd7bd45e7c38a0267d183b97e
+      HE_COMMIT=7a13c663ac3b9e1b5a5688ee2ce92f5212d46030   # Honeyeater main: tokens cut by a release, word rules (#1272); not pinned yet
       SYNC_GROUP=() ;;
   *)  echo "no wheel recorded for $LANG_CODE" >&2; exit 1 ;;
 esac
