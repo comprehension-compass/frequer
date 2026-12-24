@@ -33,7 +33,7 @@ senttimetri	keep	real unit noun, although mostly written as cm
 x	drop	single letter
 in	drop	English word
 Ruotsi	pending-names	country name
-ry	drop	association-form abbreviation with no single-word equivalent
+ry	keep	Everyday abbreviation used as a word in association names (was drop: association-form abbreviation with no single-word equivalent)
 Jeesus	keep	religious figure; the capital is the usual spelling, so jeesus merges here
 Saksa	pending-names	country name
 potilas	keep	everyday noun "patient"
@@ -170,7 +170,7 @@ Turkki	pending-names	country
 Group	drop	English word in company names
 Maria	drop	first name
 langato	merge:langaton	wrong stem of langaton
-androidi	drop	the examples are the Android brand and operating system
+androidi	keep	real common noun "android" as written in lower case, though many examples mean the Android system (was drop: the examples are the Android brand and operating system)
 Vaasa	pending-names	city
 YK	keep	United Nations, a famous institution
 Pori	pending-names	city
@@ -181,7 +181,7 @@ Xbox	drop	brand and product
 HS	keep	Helsingin Sanomat, major national newspaper
 golf	keep	the sport is an established word, though some examples are the VW Golf
 Resort	drop	English word in hotel names
-GP	drop	mixed letter fragments and a specialist acronym
+GP	keep	Acronym for Grand Prix used as a word (was drop: mixed letter fragments and a specialist acronym)
 Pietari	pending-names	mainly the city St Petersburg
 do	drop	English word
 Wikipedia	drop	website
@@ -773,7 +773,7 @@ Port	drop	foreign word in names
 Robin	drop	first name
 Karjalainen	drop	surname or regional newspaper
 United	drop	sports club or English word in names
-veikko	drop	first name
+veikko	keep	Real common noun "fellow", although also a first name (was drop: first name)
 ad	drop	Latin or English fragment and names
 English	drop	English word
 vuosikausi	keep	real compound, usually used in the plural forms
@@ -1415,7 +1415,7 @@ Edinburgh	pending-names	city
 Jane	drop	first name
 Ross	drop	surname mixed with brand and restaurant names
 EES	drop	mostly "eest", apparently time-zone stamps, mixed with colloquial "ees"
-vainio	drop	the uses shown are a surname (was keep: real common noun "field" as written, although the examples are the surname)
+vainio	keep	real common noun "field", shown by vainiolla, vainiolta and vainiot; the surname is Vainio (was drop: the uses shown are a surname (was keep: real common noun "field" as written, although the examples are the surname))
 Stephen	drop	first name
 kataja	keep	juniper, a common noun
 ISS	drop	mix of ISSN, a company acronym and splitter junk
@@ -9046,7 +9046,7 @@ Hvar	pending-names	island
 Ingrid	drop	first name
 Jeju	pending-names	island
 Kabul	pending-names	city
-Kaukoidä	pending-names	region (Far East)
+Kaukoidä	merge:Kaukoitä	Wrong stem of a place name (was pending-names: region (Far East))
 Krohn	drop	surname
 Kustannusosakeyhtiö Otava	drop	company
 Milk	drop	English word in names
@@ -11190,7 +11190,7 @@ RISKIENhallinta	merge:riskienhallinta	common noun with broken capitals
 TEHTÄVÄT	merge:tehtävä	plural in capitals
 Asiakirjatyyppi	merge:asiakirjatyyppi	common noun capitalised
 jollek	merge:jokin	misspelt "jollekin", a form of jokin
-kohona	merge:kohota	mostly participle forms of kohota; the rest is a surname
+kohona	drop	broken stem; the most frequent form is the surname Kohonen, the rest are participles of kohota (was merge:kohota: mostly participle forms of kohota; the rest is a surname)
 palkkioselvitys	keep	real compound
 lupapäätös	keep	real compound, common noun
 Rakennusvalvonta	merge:rakennusvalvonta	common noun capitalised
@@ -16415,7 +16415,7 @@ Päivi	drop	first name
 at	drop	English word or e-mail "(at)"
 jalisätieto	merge:lisätieto	"ja lisätiedot" glued together
 city	drop	English word, mostly in names
-ka	drop	mixed dialect "ko" and splitter junk
+ka	merge:kun	Mostly colloquial ko for kun (was drop: mixed dialect "ko" and splitter junk)
 ylä	drop	bound prefix ylä- and stray letters
 kortteli	keep	real common noun
 luonnos	keep	common noun mistagged as a name
@@ -19168,14 +19168,14 @@ dna	keep	everyday acronym in lower case
 Vertaa	merge:verrata	conjugated form of verrata
 filter	drop	English word; Finnish uses suodatin
 persu	keep	established colloquial noun for a party member or supporter, not just a spelling of perussuomalainen
-ehkäpä	merge:ehkä	add-on -pä
+ehkäpä	keep	named by the guide as its own word (was merge:ehkä: add-on -pä)
 spa	keep	established loan
-erinomaisen	merge:erinomainen	genitive of the adjective
+erinomaisen	keep	Intensifying adverb (erinomaisen hyvä) (was merge:erinomainen: genitive of the adjective)
 show	keep	established loan
 iPad	drop	product name
 huima	keep	real adjective; only the verb tag is wrong
-ihanan	merge:ihana	genitive of the adjective
-uskomattoman	merge:uskomaton	genitive of uskomaton used as an intensifier
+ihanan	keep	adverb strengthening an adjective (ihanan mukava) (was merge:ihana: genitive of the adjective)
+uskomattoman	keep	adverb strengthening an adjective (was merge:uskomaton: genitive of uskomaton used as an intensifier)
 sala	keep	real noun (perehtyä saloihin); the saitte/saisiko forms are noise
 onnistunut	keep	participle naming a quality, "successful"
 led	keep	everyday acronym, lower case
@@ -19188,7 +19188,7 @@ Vara	merge:vara	wrongly capitalised common word
 kuuleminen	keep	-minen noun with its own sense, "hearing"
 jäähdyttää	keep	ordinary verb
 aura	keep	common noun (plough, aura)
-aikoihin	merge:aika	plural illative of aika
+aikoihin	keep	fixed adverb, named by the guide (was merge:aika: plural illative of aika)
 suht	merge:suhteellisen	colloquial short form of suhteellisen
 MITÄ	merge:mikä	capitalised partitive of mikä
 with	drop	English word
@@ -19204,7 +19204,7 @@ Sinä	merge:sinä	Wrongly capitalised pronoun
 out	drop	English word, mixed with forms of the name Outi
 tehtää	merge:tehtävä	Nonexistent verb; the forms belong to tehtävä
 model	drop	English word
-poikkeuksellisen	merge:poikkeuksellinen	Genitive of the adjective used as an intensifier
+poikkeuksellisen	keep	adverb strengthening an adjective (was merge:poikkeuksellinen: Genitive of the adjective used as an intensifier)
 edit	drop	English word used as a website marker
 Uusikaupunki	pending-names	Place name
 iPod	drop	Product name
@@ -19220,7 +19220,7 @@ syvällinen	keep	Rare but real adjective, "profound"
 jep	keep	Colloquial interjection with no standard twin
 halva	merge:halpa	forms are halvempi, halvin, halvaksi and halvalle; none point to the sweet halva
 tekeminen	merge:tehdä	-minen noun named in the rules as the verb
-tasa	merge:tasalla	mostly the fixed expression ajan/maan tasalle, with forms of taso mixed in
+tasa	keep	noun behind ajan tasalle, maan tasalle and eri tasoille; tasalla is only another case form of it (was merge:tasalla: mostly the fixed expression ajan/maan tasalle, with forms of taso mixed in)
 kepu	keep	established colloquial name of a parliamentary party
 paikoin	keep	dictionary adverb meaning "in places"
 mersu	keep	established lower-case colloquial noun for a car, inflected as an ordinary word
@@ -19236,13 +19236,13 @@ not	drop	English word mixed with unrelated fragments
 audio	keep	established loan
 viitta	keep	real noun (cape, road marker); noun forms slightly outnumber spoken viitsiä
 extra	merge:ekstra	second spelling of the standard word
-samassa	merge:sama	mostly the inessive of sama
-suorassa	merge:suora	inflected form of suora
+samassa	keep	fixed adverb "at the same moment, at the same time", as in the second example; the annotators marked it 17 times (was merge:sama: mostly the inessive of sama)
+suorassa	keep	fixed adverb (selkä suorassa) (was merge:suora: inflected form of suora)
 body	keep	established loan (bodysuit)
 vasa	keep	real noun (calf of an elk or reindeer)
 nam	keep	real interjection
 sangen	keep	real adverb
-ehdottoman	merge:ehdoton	genitive form of ehdoton
+ehdottoman	keep	Intensifying adverb (ehdottoman lojaali), though genitive adjective uses are mixed in (was merge:ehdoton: genitive form of ehdoton)
 Jossain	merge:jokin	capitalised, inflected pronoun
 ali	keep	real adverb and postposition
 asteinen	keep	real adjective "-degree, -stage" (was drop: bound compound piece (-asteinen))
@@ -19273,7 +19273,7 @@ Ajan	merge:aika	capitalised genitive of aika
 safe	drop	English word
 suure	merge:suuri	mostly comparative forms of suuri
 cool	keep	colloquial word established in Finnish
-valtavan	merge:valtava	genitive intensifier of valtava
+valtavan	keep	Intensifying adverb (valtavan suuri) (was merge:valtava: genitive intensifier of valtava)
 Outokumpu	pending-names	place name, also a company
 alaTest	drop	website name
 tarke	merge:tarkka	forms are comparatives of tarkka
@@ -19289,7 +19289,7 @@ kanna	merge:kanta	broken stem; kannassa and kannaltaan are of kanta, the largest
 muumi	keep	established common noun
 vasemma	merge:vasen	broken stem
 Kongo	pending-names	place name
-mielettömän	merge:mieletön	genitive used as intensifier
+mielettömän	keep	adverb strengthening an adjective (was merge:mieletön: genitive used as intensifier)
 tälläinen	merge:tällainen	misspelling
 heikon	merge:heikko	inflected and comparative forms
 this	drop	English word
@@ -19439,13 +19439,13 @@ tura	merge:Turku	turun and turussa dominate; tura is not the word meant
 Konnevesi	pending-names	Place name
 iki	drop	split-off prefix iki- mixed with forms of ies and ien
 zen	keep	established loan (Zen Buddhism, "olla zen"); name forms are stray noise
-täydellisen	merge:täydellinen	genitive of the adjective used as an intensifier
+täydellisen	keep	adverb strengthening an adjective (was merge:täydellinen: genitive of the adjective used as an intensifier)
 olemassaolla	merge:olemassa	nonexistent verb; the forms are "olemassa oleva" written together, and olemassa is the headword
 suomenkieli	merge:kieli	misspelling of the two words "suomen kieli"; head word is kieli
 kilpaa	keep	fixed adverb ("in competition, racing")
 Aurajoki	pending-names	river name
 mure	merge:murre	wrong stem; the forms belong to murre
-aikaan	merge:aika	inflected form of aika
+aikaan	keep	Fixed adverb (saada aikaan), kept apart like aikoihin (was merge:aika: inflected form of aika)
 matta	keep	real word (matte); the stray forms don't make the lemma broken
 max	merge:maksimi	abbreviation with an obvious full word
 syöminen	keep	guide lists it as having its own sense ("food")
@@ -19477,9 +19477,9 @@ käsitteleä	merge:käsitellä	broken verb stem
 vastasyntyä	merge:vastasyntynyt	no such verb; participle naming a person
 amen	merge:aamen	nonstandard spelling of aamen
 Koe	merge:koe	wrongly capitalised common word
-olennaisen	merge:olennainen	genitive form
+olennaisen	keep	intensifying adverb (olennaisen tärkeä), same kind as ratkaisevan and ehdottoman; the object forms in the examples belong to olennainen (was merge:olennainen: genitive form)
 kriittisen	merge:kriittinen	genitive form
-luonnonvarat	merge:luonnonvara	ordinary plural of luonnonvara with the same meaning; one card is enough
+luonnonvarat	keep	Plural word with its own meaning, "natural resources" (was merge:luonnonvara: ordinary plural of luonnonvara with the same meaning; one card is enough)
 liitää	keep	real verb "to glide", though some forms of liittää are misfiled here
 suti	keep	real word for a brush or wheelspin
 college	keep	established loan (college fabric, collegepaita)
@@ -19490,7 +19490,7 @@ ethernet	keep	established technology loan
 kohda	merge:kohta	wrong stem
 käsittelevä	merge:käsitellä	participle that only says what is being done
 tiedotTeho	drop	garbled run-together text
-ratkaisevan	merge:ratkaiseva	genitive form of a quality participle
+ratkaisevan	keep	adverb strengthening an adjective (ratkaisevan tärkeä) (was merge:ratkaiseva: genitive form of a quality participle)
 kyttä	keep	Established slang noun "cop" with its own headword (was merge:kytätä: examples and the main form are the verb kytätä)
 säädettävä	merge:säätää	participle that only says what can or must be adjusted
 vaka	merge:vakaa	vakaita and vakain are vakaa, as the examples confirm
@@ -19625,7 +19625,7 @@ itte	merge:itse	colloquial form of itse
 onnellisen	merge:onnellinen	genitive of onnellinen
 osallistuminen	merge:osallistua	-minen noun with no sense of its own
 tv:ssä	merge:tv	inflected form of tv
-tarpeettoman	merge:tarpeeton	genitive of tarpeeton
+tarpeettoman	keep	adverb modifying an adjective (tarpeettoman iso) (was merge:tarpeeton: genitive of tarpeeton)
 ulko	drop	cut-off piece
 väestöliitto	merge:Väestöliitto	institution name takes a capital
 yksikö	merge:yksikkö	wrong stem
@@ -19734,7 +19734,7 @@ pidettävä	merge:pitää	participle that only says what is done
 Toijala	pending-names	place name
 tintti	keep	real colloquial word (tit, bird), despite mixed-in Tintin uses
 teli	keep	real word (bogie, tandem axle), different from teline, whose forms are mixed in
-ylempää	merge:ylhäältä	comparative adverb
+ylempää	keep	fixed adverb, "from higher up" (was merge:ylhäältä: comparative adverb)
 huomioonottaa	merge:ottaa	run-together form of ottaa huomioon
 pidempiaikainen	merge:pitkäaikainen	comparative of pitkäaikainen
 sisusta	keep	real noun "interior"; some forms are of the verb sisustaa
@@ -19771,7 +19771,7 @@ mISTÄ	merge:mikä	garbled capitals, form of mikä
 sukkahousu	merge:sukkahousut	plural-only word
 happama	merge:hapan	wrong stem
 merkintö	merge:merkintä	wrong stem
-supermarket	merge:supermarketti	foreign spelling of the Finnish word
+supermarket	keep	Established loan (was merge:supermarketti: foreign spelling of the Finnish word)
 hajoittaa	merge:hajottaa	nonstandard spelling
 kirjotella	merge:kirjoitella	colloquial spelling
 Osata	merge:osata	wrongly capitalised verb
@@ -19822,7 +19822,7 @@ Sisällä	merge:sisällä	wrongly capitalised common word
 gourmet	keep	established loan
 please	drop	English word
 brie	keep	Established loan for the cheese and the most frequent single form; the brit- forms belong to britti (was merge:britti: mixed entry where britti forms outnumber brie)
-mikin	merge:mikäkin	Forms are mihinkin, from the pronoun mikäkin (milloin mihinkin) (was merge:mikki: most frequent form is mainly the genitive of mikki)
+mikin	keep	Distributive pronoun (kuinka mikin, millekin) (was merge:mikäkin: Forms are mihinkin, from the pronoun mikäkin (milloin mihinkin) (was merge:mikki: most frequent form is mainly the genitive of mikki))
 sovellettapa	merge:soveltaa	broken stem of the participle sovellettava
 kirjanpitola	merge:kirjanpitolaki	cut-off stem
 tinka	keep	headword behind the fixed expression viime tingassa
@@ -20098,7 +20098,7 @@ haluinen	merge:haluta	mostly colloquial haluis (haluaisi), mixed with other form
 työstä	merge:työ	case form of työ
 etteplan	drop	company name
 määrätty	keep	participle with adjective sense "certain, specified"
-selvään	merge:selvä	case form of selvä
+selvään	keep	adverb "clearly" (sanoa selvään), as in the first example; the adjective forms belong to selvä (was merge:selvä: case form of selvä)
 vierumäki	pending-names	place name
 yHDESSÄ	merge:yhdessä	garbled capitals of the fixed adverb
 good	drop	English word
@@ -20258,7 +20258,7 @@ valitu	merge:valita	broken stem of valittu, which only says what was done
 Atlantin valtameri	pending-names	place name
 Savo-Karjala	pending-names	region name
 junior-sviitti	keep	real compound
-myöhemmällä	merge:myöhempi	inflected form of myöhempi
+myöhemmällä	merge:myöhäinen	inflected comparative (was merge:myöhempi: inflected form of myöhempi)
 tiedäthän	merge:tietää	conjugated verb with clitic
 ammuskella	keep	verb with its own ending
 forum	merge:foorumi	foreign spelling of the established loan
@@ -20297,7 +20297,7 @@ iPhonesta	drop	case form of a product name
 ovathan	merge:olla	verb form with the add-on -han
 paikko	merge:paikka	wrong stem
 pyyhkäisemä	merge:pyyhkäistä	inflected verb form
-rastiin	merge:rasti	illative of rasti, used in "ristiin rastiin"
+rastiin	keep	fixed adverb in ristiin rastiin (was merge:rasti: illative of rasti, used in "ristiin rastiin")
 summarum	keep	only occurs in the established expression "summa summarum"; merging into summa would hide its meaning (was drop: cut-off piece of the Latin phrase "summa summarum")
 arvottu	merge:arpoa	participle that only says what was done
 jumalinen	merge:jumala	jumalista in the examples is "about gods"; true jumalinen forms are few
@@ -20459,7 +20459,7 @@ bonjour	drop	French word
 itelle	merge:itse	spoken form of itselle
 valmistetu	merge:valmistaa	broken participle that only says what was done
 vrk	merge:vuorokausi	abbreviation of a full word
-etelämpänä	merge:etelä	comparative of etelässä, which is a case form of etelä
+etelämpänä	keep	fixed local adverb "further south"; etelässä is a case form of the noun etelä, so there is no basic adverb to merge into (was merge:etelä: comparative of etelässä, which is a case form of etelä)
 immeinen	merge:ihminen	dialectal form of a standard word
 julkaistava	merge:julkaista	participle that only says what is to be done
 oltais	merge:olla	spoken form of oltaisiin, a passive conditional of olla
@@ -20477,7 +20477,7 @@ kestitä	keep	real verb, "to treat or entertain guests"
 kyttäää	merge:kytätä	misspelled lemma
 minut	merge:minä	accusative of minä
 nuolinäppäimä	merge:nuolinäppäin	wrong stem
-onnettoman	merge:onneton	genitive of onneton used as an intensifier
+onnettoman	keep	Intensifying adverb (onnettoman pieni) (was merge:onneton: genitive of onneton used as an intensifier)
 osala	merge:osata	forms are mainly osaisiko
 perhettä	merge:perhe	partitive with possessive endings
 uudis	drop	cut-off combining form
@@ -21592,7 +21592,7 @@ Käytöstä	merge:käyttö	wrongly capitalised case form
 kirjotta	merge:kirjoittaa	colloquial or broken forms, mostly of the verb
 poikkesimme	merge:poiketa	conjugated verb
 reserved	drop	English word
-sataprosenttisen	merge:sataprosenttinen	genitive form
+sataprosenttisen	keep	adverb strengthening an adjective (was merge:sataprosenttinen: genitive form)
 sisällettävä	merge:sisältää	necessive participle
 töitä	merge:työ	partitive plural with add-ons
 voitava	merge:voida	participle that only says what can be done
@@ -22379,7 +22379,7 @@ vasemmistoliitto	merge:Vasemmistoliitto	parliamentary party, lower-case twin
 amerikka	merge:Amerikka	lower-case twin of the name
 Rajavartiolaitos	keep	national authority, capitalised name
 ilmestyskirja	merge:Ilmestyskirja	scripture name, lower-case twin
-jokaikinen	merge:joka ikinen	second spelling of the same expression
+jokaikinen	keep	dictionary headword (was merge:joka ikinen: second spelling of the same expression)
 kansallisarkisto	merge:Kansallisarkisto	institution name takes a capital
 veikkausliiga	merge:Veikkausliiga	best-known league, lower-case twin
 metsäkeskus	merge:Metsäkeskus	institution name takes a capital
@@ -22699,7 +22699,7 @@ työsuojelurahasto	merge:Työsuojelurahasto	Lower-case twin of an institution na
 PISA	keep	Acronym for the school assessment, distinct from the city
 korisliiga	merge:Korisliiga	Lower-case twin of the league name
 kennelliitto	merge:Kennelliitto	Lower-case twin of an association name
-Finlayson	keep	Household-name Finnish company
+Finlayson	drop	consumer textile brand, also a surname and a Tampere district name; not on the level of Nokia, Finnair or Posti, and the examples don't show the company used as an everyday word (was keep: Household-name Finnish company)
 HIV-tartunta	merge:hiv-tartunta	hiv is written in lower case
 Kunnanosa	merge:kunnanosa	Capitalised twin of a common noun
 TULI	merge:tulla	Tagged VERB and the examples show the past tense of tulla ("tuli selkärankaa", "tuli hajatukea"), not the noun tuli "fire"
@@ -22713,3 +22713,2723 @@ KUNNON	merge:kunnon	All-capitals twin
 Selvitysalue	merge:selvitysalue	Capitalised twin of a common noun
 # last checks by hand
 kymijoki	merge:Kymijoki	Lower-case spelling of the river name Kymijoki; the list of places decides it
+# entries that differ only by capitals, hyphens or spaces (3)
+koulutussuunnitelma	keep	ordinary compound ("training plan"); the VERB tag is wrong but the lemma is correct
+KOULUTUSsuunnitelma	merge:koulutussuunnitelma	the same word with stray capitals
+# pairs that merged into each other, settled by hand
+pc	keep	everyday acronym, lower case like cd; PC merges here (was merge:PC: the two merged into each other)
+diakonissalaitos	keep	common noun, lower case; the capitalised spelling merges here (was merge:Diakonissalaitos: the two merged into each other)
+korkein hallinto-oikeus	keep	Finnish writes this court's name in lower case; the capitalised spelling merges here (was merge:Korkein hallinto-oikeus: the two merged into each other)
+# check of every entry: words that moved up
+viistehiottu	keep	names a lasting quality of glass or stones ("bevelled, facet-cut"); all written forms are adjectival (viistehiottua kristallia), and the verb viistehioa is hardly used
+# last checks by hand
+Pohjakartta	merge:pohjakartta	Capitalised twin of a common noun
+# last checks by hand: broken lemmas that rare place and language names brought in
+abhaata	merge:abhaasi	The lemma release's broken form of the name abhaasi
+abidja	merge:Abidjan	The lemma release's broken form of the name Abidjan
+Angu	merge:Anguilla	The lemma release's broken form of the name Anguilla
+assamlä	merge:assami	The lemma release's broken form of the name assami
+breto	merge:bretoni	The lemma release's broken form of the name bretoni
+chagossaari	merge:Chagossaaret	The lemma release's broken form of the name Chagossaaret
+ful	merge:fulani	The lemma release's broken form of the name fulani
+galápagossaari	merge:Galápagossaaret	The lemma release's broken form of the name Galápagossaaret
+guar	merge:guarani	The lemma release's broken form of the name guarani
+gudžarataa	merge:gudžarati	The lemma release's broken form of the name gudžarati
+inuktittu	merge:inuktitut	The lemma release's broken form of the name inuktitut
+Isfaha	merge:Isfahan	The lemma release's broken form of the name Isfahan
+isotjärvi	merge:Isotjärvet	The lemma release's broken form of the name Isotjärvet
+kalaallita	merge:kalaallisut	The lemma release's broken form of the name kalaallisut
+kalkuttaa	merge:Kalkutta	The lemma release's broken form of the name Kalkutta
+katanganlub	merge:katanganluba	The lemma release's broken form of the name katanganluba
+kattega	merge:Kattegat	The lemma release's broken form of the name Kattegat
+ketšu	merge:ketšua	The lemma release's broken form of the name ketšua
+Kongo-Brazzavi	merge:Kongo-Brazzaville	The lemma release's broken form of the name Kongo-Brazzaville
+kookossaari	merge:Kookossaaret	The lemma release's broken form of the name Kookossaaret
+krakata	merge:Krakatau	The lemma release's broken form of the name Krakatau
+mikronesa	merge:Mikronesia	The lemma release's broken form of the name Mikronesia
+osseettää	merge:osseetti	The lemma release's broken form of the name osseetti
+pandžabaa	merge:pandžabi	The lemma release's broken form of the name pandžabi
+pašla	merge:paštu	The lemma release's broken form of the name paštu
+Pitcair	merge:Pitcairn	The lemma release's broken form of the name Pitcairn
+Pohjois-Makedon	merge:Pohjois-Makedonia	The lemma release's broken form of the name Pohjois-Makedonia
+pohjois-Mariaani	merge:Pohjois-Mariaanit	The lemma release's broken form of the name Pohjois-Mariaanit
+Rubikko	merge:Rubikon	The lemma release's broken form of the name Rubikon
+saint-Marti	merge:Saint-Martin	The lemma release's broken form of the name Saint-Martin
+sarda	merge:sardi	The lemma release's broken form of the name sardi
+shetlandinsaari	merge:Shetlandinsaaret	The lemma release's broken form of the name Shetlandinsaaret
+sichuanin-ya	merge:sichuanin-yi	The lemma release's broken form of the name sichuanin-yi
+swaza	merge:swazi	The lemma release's broken form of the name swazi
+tadžkkaa	merge:tadžikki	The lemma release's broken form of the name tadžikki
+Tienša	merge:Tienšan	The lemma release's broken form of the name Tienšan
+tswa	merge:tswana	The lemma release's broken form of the name tswana
+Tulima	merge:Tulimaa	The lemma release's broken form of the name Tulimaa
+ave	drop	Fragments and the Latin word; came in through avesta
+# last checks by hand: found in the random sample of the built list
+orvo	merge:orpo	Wrong stem of orpo (orvot, orvoksi)
+kattoohjelma	merge:katto-ohjelma	The hyphen between two o's is required
+ostoohjelma	merge:osto-ohjelma	The hyphen between two o's is required
+T-paita	merge:t-paita	One entry per word; the lower-case spelling is the commoner one (was keep: correct Finnish spelling with capital T)
+Tsekki	merge:Tšekki	Misspelling of the country name (was pending-names: country name)
+tsekki	merge:tšekki	Misspelling of tšekki (was keep: Czech language, or a check)
+# stem check: listed spelling not among its own written forms (2,452)
+muu	keep	correct basic form of the pronoun
+tieto	keep	correct basic form; tiedot stays under tieto
+usea	keep	correct basic form; comparative and superlative forms belong here
+euro	keep	correct basic form of a common noun
+alku	keep	correct basic form of a common noun
+kilometri	keep	correct basic form; km is only its abbreviation
+ala	keep	correct basic form of a common noun (field)
+silmä	keep	correct basic form of a common noun
+vanhempi	keep	noun "parent" with its own sense
+toimi	keep	correct basic form of a real noun
+ulkomaa	keep	dictionary noun, common in ulkomailla and ulkomaille
+mukavuus	keep	correct basic form of a word built with an ending
+metri	keep	correct basic form of a common noun
+asukas	keep	correct basic form of a common noun
+peruste	keep	correct basic form of a common noun
+kustannus	keep	correct basic form of a common noun
+tavara	keep	correct basic form of a common noun
+vaate	keep	correct basic form of a common noun
+hius	keep	correct basic form of a common noun
+ehto	keep	correct basic form of a common noun
+lukuisa	keep	correct basic form of an adjective
+nähtävyys	keep	correct basic form of a common noun
+itä	keep	real word for "east"
+yhteystieto	keep	correct basic form of a common compound
+jäsenvaltio	keep	correct basic form of a real compound
+osallistuja	keep	correct basic form of an agent noun
+verkkosivu	keep	correct basic form of a common compound
+vuosikymmen	keep	correct basic form of a common compound
+reuna	keep	correct basic form of a common noun
+korva	keep	correct basic form of a common noun
+palvelus	keep	correct basic form of a real noun (service, favour)
+kaksikymmentäkuusi	keep	spelled number within 0-30
+kaksikymmentäseitsemän	keep	spelled number within 0-30
+elintarvike	keep	correct basic form of a common noun
+matkailija	keep	correct basic form of an agent noun
+monenlainen	keep	correct basic form of an adjective
+kaksikymmentäyhdeksän	keep	spelled number within 0-30
+alusta	keep	real noun (base, platform, chassis)
+kynsi	keep	correct basic form of a common noun
+nettisivu	keep	correct basic form of a common compound
+asuminen	keep	-minen noun with its own sense (housing), named in the rules
+neuvottelu	keep	basic form of an ordinary noun (negotiation)
+jollei	keep	real conjunction (unless); "joll" looks like a tokenisation split of it
+mauste	keep	basic form of an ordinary noun (spice)
+puoliväli	keep	established compound (halfway point)
+sisätila	keep	established compound (indoor space)
+päästö	keep	basic form of an ordinary noun (emission)
+vaativa	keep	participle naming a quality, listed in the rules
+toimiva	keep	participle naming a quality, listed in the rules
+pelto	keep	basic form of an ordinary noun (field)
+lapsiperhe	keep	established compound (family with children)
+vuosisata	keep	established compound (century)
+päättäjä	keep	derived noun with its own headword (decision-maker)
+vittu	keep	everyday swear word
+kohtaaminen	keep	-minen noun with its own sense (encounter)
+terveyspalvelu	keep	established compound (health service)
+kemikaali	keep	established loan (chemical)
+hehtaari	keep	real unit noun; "ha" is only its abbreviation
+työtehtävä	keep	established compound (work task)
+oppi	keep	ordinary noun (doctrine, lesson)
+eväs	keep	basic form of an ordinary noun (packed food)
+arkkitehti	keep	ordinary noun (architect); the verb tag is wrong
+kiinnostua	keep	verb with its own ending (become interested)
+huuli	keep	basic form of an ordinary noun (lip)
+pääsiäinen	keep	holiday name and ordinary noun (Easter)
+pakolainen	keep	ordinary noun (refugee)
+kudos	keep	basic form of an ordinary noun (tissue)
+suodatin	keep	ordinary noun (filter); the verb tag is wrong
+sallittu	keep	participle naming a quality, listed in the rules
+rinne	keep	common noun (slope), though some uses are the surname
+aukioloaika	keep	established compound (opening hours)
+munuainen	keep	basic form of an ordinary noun (kidney)
+vuodenaika	keep	established compound (season)
+kaluste	keep	basic form of an ordinary noun (piece of furniture)
+porras	keep	basic form of an ordinary noun (step, stair)
+taustatieto	keep	established compound (background information)
+päihde	keep	basic form of an ordinary noun (intoxicant)
+kuntalainen	keep	derived noun for a person (municipal resident)
+vesistö	keep	derived noun with its own headword (water system)
+luomu	keep	established word (organic); the verb tag is wrong
+kylpytakki	keep	real compound noun (bathrobe); VERB tag is wrong
+kehitysvammainen	keep	correct basic form of an established adjective and noun
+verisuoni	keep	correct basic form (blood vessel)
+kutsu	keep	correct noun (invitation)
+asu	keep	correct noun (outfit)
+ympäristövaikutus	keep	real compound (environmental impact)
+keuhko	keep	correct singular (lung)
+lukematon	keep	established adjective (countless, unread)
+sidosryhmä	keep	real compound (stakeholder group)
+työssäoppiminen	keep	compound term for work-based learning
+länsimaa	keep	correct singular of a real compound (Western country)
+sisäänrakennettu	keep	participle naming a quality (built-in)
+ilmoittautuminen	keep	noun with its own sense (registration)
+jäsenmaa	keep	real compound (member state)
+sopimusehto	keep	real compound (contract term)
+hakutulos	keep	real compound (search result)
+istuin	keep	correct noun (seat)
+tuuletin	keep	correct noun (fan); VERB tag is wrong
+mobiililaite	keep	real compound (mobile device)
+sisarus	keep	correct basic form (sibling)
+lähialue	keep	real compound (nearby area)
+poski	keep	correct basic form (cheek)
+ettei	keep	established fused form of että and ei, listed as its own headword
+sviitti	keep	correct noun (suite); VERB tag is wrong
+korjausrakentaminen	keep	compound term for renovation construction
+huippuluokka	keep	real compound (top class)
+lisäpalvelu	keep	real compound (additional service)
+satu	keep	correct noun (fairy tale)
+soitin	keep	correct noun (instrument, player); ADJ tag is wrong
+puikko	keep	correct basic form (stick, knitting needle)
+harkinta	keep	correct noun (consideration)
+kehitysmaa	keep	real compound (developing country)
+tanssi	keep	correct noun (dance)
+ihmissuhde	keep	real compound (relationship)
+perusasia	keep	real compound (basic matter)
+omatoiminen	keep	established adjective (self-directed); VERB tag is wrong
+onnittelu	keep	correct basic form (congratulation)
+laki	keep	correct basic form (law)
+ravinne	keep	correct basic form (nutrient)
+liitin	keep	correct noun (connector); VERB tag is wrong
+lähiaika	keep	Established compound; forms such as lähiaikoina are its regular inflections
+ilmastoida	keep	Real verb; the forms are its participle
+kainalo	keep	Ordinary noun, regularly inflected
+viipale	keep	Ordinary noun
+hotellihuone	keep	Transparent compound in real use
+tukipalvelu	keep	Established compound
+josko	keep	Independent conjunction/adverb; the verb tag is wrong
+gradu	keep	Colloquial word for a master's thesis, very common
+hirvi	keep	Ordinary noun (elk); the verb tag is wrong
+matkatavara	keep	Established compound
+myöhempi	keep	Dictionary headword with its own sense, "later, subsequent"
+tiedotusväline	keep	Established compound
+minimi	keep	Established loan noun
+keskisuuri	keep	Established compound adjective
+suuntaviiva	keep	Established compound (guideline)
+sikäli	keep	Independent adverb
+varvas	keep	Ordinary noun (toe)
+keraaminen	keep	Adjective (ceramic), not a -minen verb noun
+siviili	keep	Established noun (civilian, civilian life)
+tiski	keep	Everyday noun (counter, dishes)
+sertifioida	keep	Real verb; the forms are its participle
+vuori	keep	Ordinary noun (mountain)
+velkoja	keep	Agent noun (creditor)
+kyltti	keep	Ordinary noun (sign)
+paloitella	keep	Real verb
+epäpuhtaus	keep	Derived noun (impurity)
+majoitustila	keep	Established compound
+tilastotieto	keep	Established compound
+hartia	keep	Ordinary noun (shoulder)
+ahtaa	merge:ahdas	Most forms and all examples are the adjective ahdas
+palveluasuminen	keep	Housing term with its own sense (service housing)
+välierä	keep	Established compound (semifinal)
+hyvinvointipalvelu	keep	Established compound
+zombi	keep	Established loan
+asuntolaina	keep	Established compound
+isovanhempi	keep	Established compound (grandparent)
+fossiilinen	keep	Established adjective
+osaamispiste	keep	Real term (competence point), mostly written as osp
+ken	merge:kuka	kenellä, kenen and kenellekin are forms of kuka in standard Finnish
+käyttäytyminen	keep	established noun "behaviour" with its own dictionary headword
+raunio	keep	ordinary noun "ruin"
+peruspalvelu	keep	real compound "basic service"
+työväki	keep	real noun "working people, labour"
+pääty	keep	real noun "end, gable"
+lähete	keep	real noun "referral"
+yhteenlaskettu	keep	adjectival participle meaning "combined, total"
+partiolainen	keep	noun "scout"
+maitotuote	keep	real compound "dairy product"
+ammattiosaaminen	keep	compound of osaaminen "know-how", vocational skills
+aie	keep	real noun "intention"
+lupaava	keep	participle naming a quality, "promising"
+toistuva	keep	participle naming a quality, "recurring"
+luonnontiede	keep	real compound "natural science"
+startti	keep	established loan "start, starter"
+osanottaja	keep	real noun "participant"
+kilowatti	keep	full unit word, not a symbol
+keksi	keep	real noun "biscuit"
+verotulo	keep	real compound "tax revenue"
+pakote	keep	real noun "sanction"
+säädin	keep	real noun "regulator, control"
+kouluikäinen	keep	real word "of school age"
+toimitusehto	keep	real compound "delivery term"
+hiilidioksidipäästö	keep	real compound "carbon dioxide emission"
+raaja	keep	real noun "limb"
+erinäinen	keep	real adjective "various, certain"
+neitsyt	keep	real noun "virgin"
+häntä	keep	real noun "tail"
+muta	keep	real noun "mud"
+biopolttoaine	keep	real compound "biofuel"
+megapikseli	keep	established loan "megapixel"
+suoni	keep	real noun "vein"
+arvopaperi	keep	real compound "security"
+elintapa	keep	real compound "lifestyle habit"
+mikrobi	keep	established loan "microbe"
+taite	keep	real noun "fold, turning point"
+alihankkija	keep	real noun "subcontractor"
+erityyppinen	keep	real adjective "of a different type"
+päätavoite	keep	real compound "main goal"
+makeinen	keep	real noun "sweet, candy"
+kusi	keep	everyday swear noun; several forms belong to it
+etsin	merge:etsiä	mostly "I search/searched"; the viewfinder noun is the minority
+mainostaja	keep	"advertiser", normal derived noun
+päätelaite	keep	real compound, "terminal device"
+marketti	keep	established loan, "supermarket"
+pakana	keep	"pagan, Gentile", real noun
+asumispalvelu	keep	real compound, "housing service"
+mittasuhde	keep	real compound, "proportion"
+huumausaine	keep	real compound, "narcotic"
+kulissi	keep	real noun, "stage set, facade"
+päivätä	keep	verb "to date"; the forms are its participle
+lauantaisin	keep	fixed adverb, "on Saturdays"
+työllinen	keep	"employed person", own headword
+hyvyys	keep	"goodness", derived noun
+liitetieto	keep	compound, "note to financial statements"
+raide	keep	real noun, "track, rail"
+energialähde	keep	real compound, "energy source"
+erikokoinen	keep	real adjective, "of different size"
+kisat	merge:kisa	plural of kisa with the same basic meaning
+ympäristöasia	keep	real compound, "environmental matter"
+kahvio	keep	real noun, "café, cafeteria"
+alkuaika	keep	real compound, "early days"
+mennyt	keep	participle used as the adjective "past, bygone"
+loppuvaihe	keep	real compound, "final stage"
+juures	keep	real noun, "root vegetable"
+esteettinen	keep	adjective, "aesthetic"
+asettelu	keep	noun "layout, arrangement" with its own ending
+puolivälierä	keep	real compound, "quarter-final"
+kermaviili	keep	everyday food word
+lämmitin	keep	real noun, "heater"
+väärinkäytös	keep	real noun, "abuse, misconduct"
+pahoinpidellä	keep	verb "to assault"
+pudotuspeli	keep	real compound, "playoff game"
+tukitoimi	keep	real compound, "support measure"
+megawatti	keep	full unit word is a real noun, though often written MW
+alusvaate	keep	real compound, "underwear garment"
+vuosiluokka	keep	real compound, "school year, grade"
+terveysvaikutus	keep	real compound, "health effect"
+laskimo	keep	real noun, "vein"
+itää	keep	Real verb "to germinate"; most forms are regular (the NOUN tag is wrong)
+nykytaide	keep	Established compound, "contemporary art"
+tosielämä	keep	Compound "real life", correct basic form
+turvatyyny	keep	Common noun "airbag"
+sisäänpääsy	keep	Common noun "admission, entry"
+kulttuuripalvelu	keep	Real compound, correct singular
+hemmetti	keep	Everyday mild swear word
+euroviisu	keep	Established lower-case noun, mostly used in the plural
+reititin	keep	Common noun "router"
+säätely	keep	Dictionary noun "regulation"
+tulija	keep	Word built with an ending, "comer, arrival"
+merialue	keep	Real compound "sea area"
+työleveys	keep	Real technical compound "working width"
+jees	keep	Colloquial word, "yes, fine"
+kilokalori	keep	Real word; "kcal" is its abbreviation
+pakara	keep	Common noun "buttock"
+emätin	keep	Anatomical noun "vagina"
+tiistaisin	keep	Fixed adverb "on Tuesdays"
+rajoittamaton	keep	Adjective "unlimited", names a quality
+maustamaton	keep	Adjective "unflavoured", names a quality
+haloo	keep	Established interjection, also "fuss" as a noun
+maali	keep	Common word "paint; goal"
+sisäelin	keep	Real compound "internal organ"
+kotityö	keep	Real compound "housework, chore"
+työkone	keep	Real compound "work machine"
+käyttövesi	keep	Real compound "domestic water"
+postikulu	keep	Real compound "postage cost", singular is valid
+sapatti	keep	Real noun "Sabbath"
+yritysasiakas	keep	Real compound "business customer"
+vastoinkäyminen	keep	-minen noun with its own sense, "adversity"
+ääntämys	keep	Dictionary noun "pronunciation"
+maanpinta	keep	Real compound "ground surface"
+tiedotuslehti	keep	Real compound "newsletter"
+kotiovi	keep	Real compound "front door of one's home"
+ongelmatilanne	keep	Real compound "problem situation"
+ponnistelu	keep	Dictionary noun "effort, exertion"
+pääomatulo	keep	Real compound "capital income"
+suutin	keep	Real noun "nozzle"
+piisata	keep	Colloquial verb "to suffice", a word of its own
+luottotieto	keep	Real compound, mostly used in the plural "credit information"
+huomaamaton	keep	adjective "unnoticeable", its own headword despite the verb tag
+käytänne	keep	real noun "practice", and the forms fit
+liikuntapalvelu	keep	real compound, mostly used in the plural
+kirppari	keep	established colloquial word for a flea market, learned as its own word
+miete	keep	real noun "thought"
+ympäristöpalvelu	keep	real compound
+polttopuu	keep	real compound "firewood"
+työtunti	keep	real compound "working hour"
+mielenterveysongelma	keep	real compound "mental health problem"
+loppukäyttäjä	keep	real compound "end user"
+ansiotulo	keep	real compound "earned income"
+jee	keep	everyday interjection
+terveydellinen	keep	real adjective "health-related"
+löyly	keep	basic noun for sauna steam
+liiketoimi	keep	real compound "business transaction"
+käyttövalmis	keep	adjective "ready to use"
+parketti	keep	real noun "parquet"
+pienyritys	keep	real compound "small business"
+tuloero	keep	real compound "income gap"
+värivaihtoehto	keep	real compound "colour option"
+luonnonvarainen	keep	real adjective "wild"
+riskiryhmä	keep	real compound "risk group"
+syöte	keep	real noun "input, feed"
+läksy	keep	basic noun "homework, lesson"
+kertaluonteinen	keep	adjective "one-off"
+hakuehto	keep	real compound "search criterion"
+rikosasia	keep	real compound "criminal matter"
+jaksaminen	keep	has its own sense of coping and stamina
+viivytys	keep	real noun "delay"
+luontevasti	keep	adverb "naturally", built with an ending
+kulmakarva	keep	real compound "eyebrow"
+hevosvoima	keep	real compound "horsepower"
+laatuvaatimus	keep	real compound "quality requirement"
+liikennevalo	keep	real compound "traffic light"
+tradenomi	keep	established degree title and noun
+pääte	keep	real noun "ending, terminal"
+supistus	keep	real noun "contraction, cut"
+ikävuosi	keep	real compound "year of age"
+supermarketti	keep	established loanword
+loppuunmyyty	keep	established participle-adjective "sold out"
+sääri	keep	basic word "shin, lower leg"
+sukupuolielin	keep	real compound, correct basic form
+alkeet	keep	plural-only word "basics"
+päätoiminen	keep	real adjective "full-time"
+moottoriajoneuvo	keep	real compound "motor vehicle"
+omavastuu	keep	real compound "deductible"
+jäämä	keep	real noun "residue"
+sitoutumaton	keep	adjective naming a quality, "non-aligned, uncommitted"
+aikuisikä	keep	real compound "adulthood"
+suorite	keep	real noun "performance, output item"
+tuhti	keep	real adjective "hefty"
+huipputaso	keep	real compound "top level"
+rakentava	keep	participle with quality sense "constructive"
+aidata	keep	real verb "to fence"
+veroraha	keep	real compound "tax money"
+aineosa	keep	real compound "ingredient"
+alaraaja	keep	real compound "lower limb"
+erityisryhmä	keep	real compound "special group"
+rypäle	keep	real noun "grape"
+savuke	keep	real noun "cigarette"
+nukkumaanmeno	keep	established compound "bedtime"
+vaiheittain	keep	adverb "in stages"
+lieve	keep	real noun "hem", mostly in liepeillä "on the fringes"
+pöytäkirjantarkastaja	keep	real compound "minutes examiner"
+inspiroitua	keep	separate verb "to become inspired"
+sauvasekoitin	keep	real compound "immersion blender"
+askare	keep	real noun "chore"
+halpalento	keep	real compound "budget flight"
+osaamistarve	keep	real compound "skills need"
+sponsoroida	keep	established loan verb
+syvetä	keep	separate verb "to deepen"
+uusinta	keep	real noun "rerun, repeat"
+toiste	keep	adverb "another time"
+apuaine	keep	real compound "excipient, auxiliary material"
+rahoituspalvelu	keep	real compound "financial service"
+entisaika	keep	real compound "olden times"
+liivate	keep	real noun "gelatine"
+pahoittelu	keep	noun "apology, regret", often plural
+kotieläin	keep	real compound "domestic animal"
+laseri	merge:laser	The standard headword is laser; these case forms (laserin, laserilla) belong to it.
+asiaankuuluva	keep	Participle that names a quality (relevant, appropriate).
+TE-palvelu	keep	Real, nationally used compound for employment services.
+laata	merge:ladata	broken lemma mixing ladata and laatta (the basic form is laatta); the ladata forms shown are slightly more frequent (322 vs 295)
+läsnäolija	keep	Common word for a person present.
+kolhu	keep	Ordinary noun (dent, knock).
+johtotehtävä	keep	Real compound (leadership position).
+karsina	keep	Ordinary noun (pen, stall).
+raitti	keep	real word (village street, main walkway) with its own form raitilla; the raide and raitis forms are different words
+sandaali	keep	Ordinary noun.
+synteesi	keep	Established loan noun; the verb tag is wrong.
+standardihuone	keep	Real compound (standard room), though mostly hyphenated in this text.
+sotatoimi	keep	Real compound (military operation).
+lenkkari	keep	Common colloquial word for sneaker with its own headword.
+myöntämisperuste	keep	Real compound (grounds for granting).
+rintaliivit	keep	Plural-only word (bra).
+kehittämispalvelu	keep	Real compound (development service).
+näppi	keep	Real word, common in idioms such as polttaa näppinsä.
+kuvaava	keep	Participle that names a quality (descriptive, telling).
+dominoida	keep	Established loan verb.
+potilastieto	keep	Real compound (patient data).
+rakennerahasto	keep	Real compound (structural fund).
+oppimisvaikeus	keep	Real compound (learning difficulty).
+maahanmuuttajataustainen	keep	Real adjective (with an immigrant background).
+kustannussäästö	keep	Real compound (cost saving).
+putka	keep	Common colloquial word (police lock-up).
+perätön	keep	Adjective (unfounded); the verb tag is wrong.
+hillitty	keep	Participle that names a quality (restrained).
+hienostunut	keep	Participle that names a quality (refined).
+kuutiometri	keep	Full unit word, not a symbol.
+hengityselin	keep	Real compound (respiratory organ).
+lomamatkailija	keep	Real compound (holiday traveller).
+huonota	keep	Verb with its own ending (to get worse).
+pilke	keep	Ordinary noun (twinkle; also chopped firewood).
+kriisitilanne	keep	Real compound (crisis situation).
+karkaista	keep	Verb (to temper, harden).
+korruptoitua	keep	Verb with its own ending (to become corrupt).
+laskettelu	keep	Noun for downhill skiing, its own headword.
+käyttökerta	keep	Real compound (one use).
+terveyshaitta	keep	Real compound (health hazard).
+lähiseutu	keep	real compound, correct basic form
+hienostua	merge:hienostunut	all forms shown are the participle, which names a quality
+loputtomasti	keep	adverb built with an ending
+liiketoimintaosaaminen	keep	osaaminen compound, "business know-how"
+varotoimi	keep	real compound, correct basic form
+terälehti	keep	ordinary compound
+miina	keep	ordinary noun
+adventti	keep	church season and holiday
+heijastin	keep	ordinary noun
+käyttökustannus	keep	real compound
+immateriaalioikeus	keep	real compound
+työvaate	keep	real compound, correct singular
+panttivanki	keep	real compound
+perhevapaa	keep	real compound
+saaste	keep	ordinary noun
+jäsenetu	keep	real compound
+terawattitunti	keep	real unit word, not a symbol
+tähde	keep	real word, "leftover"
+olympiakisa	keep	real compound
+onki	keep	real noun, also in the idiom ottaa onkeensa
+sotavanki	keep	real compound
+huosta	keep	real noun, used in huostaan and huostassa
+ikääntynyt	keep	participle naming a quality or a person
+jugurtti	keep	ordinary noun
+pankkitunnus	keep	real compound
+viranomaistehtävä	keep	real compound
+perustajajäsen	keep	real compound
+menkat	keep	colloquial plural-only word
+avainluku	keep	real compound
+filistealainen	keep	name of a people, word built with an ending
+luottamustoimi	keep	real compound
+huoltotyö	keep	real compound
+seksuaalirikos	keep	real compound
+kelpoisuusvaatimus	keep	real compound
+oikotie	keep	common word, "shortcut"
+sukuelin	keep	real compound
+pirtti	keep	real noun
+koulukiusaaminen	keep	-minen noun inside a compound stays
+monitieteinen	keep	real adjective
+sairauspoissaolo	keep	real compound
+saattue	keep	real noun "convoy", correct basic form despite the verb tag
+käyttäjätieto	keep	normal compound; singular of a tieto compound
+käytöstapa	keep	normal compound, correct singular
+numeroida	keep	real verb "to number"
+kaivaus	keep	real noun "excavation"
+tennari	keep	colloquial word for sneaker with its own use
+tukiainen	keep	real noun "subsidy"
+tunneittain	keep	real adverb "hourly"
+siivo	merge:siivota	written forms and examples are mostly conjugations of the verb
+mikäkin	keep	real pronoun (mitäkin, mihinkin)
+riutua	keep	real verb "to waste away"
+saali	merge:saalis	forms belong to saalis "catch", a wrong stem
+lahjus	keep	real noun "bribe"
+osoitetieto	keep	normal compound
+rekisteritieto	keep	normal compound
+tehopiste	keep	real sports compound "scoring point"
+jäävi	keep	real word "disqualified, biased"
+maahantuoda	keep	real verb "to import"
+ratkaisevasti	keep	adverb formed with an ending
+paikoitellen	keep	real adverb "in places"
+naapurikunta	keep	normal compound
+eläinperäinen	keep	real adjective "animal-based"
+lähtijä	keep	noun formed with an ending, "one who leaves or joins"
+perustaito	keep	normal compound
+tuomittu	keep	participle that names a person, "convict"
+vatsavaiva	keep	normal compound
+kilpailusääntö	keep	normal compound
+nykyihminen	keep	real compound "modern person"
+työmenetelmä	keep	normal compound
+korkokenkä	keep	real compound "high-heeled shoe"
+pullovesi	keep	real compound "bottled water"
+syöveri	keep	real noun "depths, whirlpool"
+luottamustehtävä	keep	real compound "position of trust"
+muovimatto	keep	real compound "vinyl flooring"
+kahle	keep	real noun "shackle"
+erityisala	keep	normal compound "speciality field"
+alkulohko	keep	real sports compound "preliminary group"
+henkilötyövuosi	keep	real compound "person-year"
+reseptori	keep	established loan "receptor"
+evakko	keep	real noun "evacuee, evacuation"
+ilmavaiva	keep	real compound, mostly used in the plural
+kädentaito	keep	real compound, "manual skill"
+liikenneväline	keep	real compound, "means of transport"
+pyydys	keep	basic word, "trap (for catching)"
+koulutuspalvelu	keep	real compound
+ideaali	keep	established loan, noun and adjective; verb tag is wrong
+pistokas	keep	basic word, "cutting (of a plant)"
+liitetiedosto	keep	real compound, "attachment"
+pakettiautomaatti	keep	real compound, "parcel locker"
+maanpako	keep	real word, "exile"
+peruutusehto	keep	real compound, "cancellation terms"
+raaste	keep	real noun, "grated food"
+toksiini	keep	established loan, "toxin"
+pakkausmerkintä	keep	real compound, "package labelling"
+virvoke	keep	real word, "refreshment"
+lyömätön	keep	adjective, "unbeatable"
+ravintolapalvelu	keep	real compound
+reunaehto	keep	real compound, "boundary condition"
+ehkäisevä	keep	participle naming a quality, "preventive"
+ihonhoitotuote	keep	real compound, "skincare product"
+ylälaita	keep	real compound, "top edge"
+lähietäisyys	keep	real compound, "close range"
+oppimistulos	keep	real compound, "learning outcome"
+opetuskäyttö	keep	real compound, "teaching use"
+palkkatulo	keep	real compound, "wage income"
+häiriötilanne	keep	real compound, "disruption"
+pudotuspelit	keep	plural with its own meaning, "playoffs"
+pyörre	keep	real noun, "vortex, whirl"
+lähipalvelu	keep	real compound, "local service"
+kierrätysmateriaali	keep	real compound, "recycled material"
+ruuma	keep	"cargo hold"; most listed forms belong to it
+sormenpää	keep	real compound, "fingertip"
+coveri	keep	established colloquial loan, "cover song"
+nuorisopalvelu	keep	real compound, "youth service"
+ostopalvelu	keep	real compound, "outsourced service"
+tupakkatuote	keep	real compound, "tobacco product"
+juonne	keep	real noun, "strand, facial line"
+valvontatehtävä	keep	real compound, "supervisory task"
+jäähdytysneste	keep	real compound, "coolant"
+kirva	keep	real word (aphid) with many forms of its own (kirvoja, kirvat, kirvojen); kirves is a different word
+palli	keep	Real noun (stool, seat; slang plural for testicles), and the forms fit it.
+todistetusti	keep	Established adverb, "demonstrably".
+vähiin	keep	Fixed adverb form dictionaries list (käydä vähiin).
+yhteistyötaho	keep	Real compound, "partner organisation".
+merenpohja	keep	Real compound, "seabed".
+rappunen	keep	Real noun, "step, stair".
+sähkötyö	keep	Real compound, "electrical work".
+lainausmerkki	keep	Real compound, "quotation mark".
+rauhanneuvottelu	keep	Real compound, "peace negotiation".
+nettotulo	keep	Real compound, "net income".
+kärkipaikka	keep	Real compound, "top position".
+ilmastotavoite	keep	Real compound, "climate target".
+lastenvaate	keep	Real compound, "children's garment".
+ruletti	keep	Real noun, "roulette"; the VERB tag is wrong.
+liikenneväylä	keep	Real compound, "traffic route".
+harjas	keep	Real noun, "bristle", and the basic form is correct.
+arvailu	keep	Established noun, "guesswork".
+kertoja	keep	Real noun, "narrator".
+Vuokatti	pending-names	Place name.
+erityistarve	keep	Real compound, "special need".
+etoa	keep	Real verb, "to disgust".
+rehti	keep	Real adjective, "honest, upright".
+hermosolu	keep	Real compound, "nerve cell".
+hajuste	keep	Real noun, "fragrance".
+muutostilanne	keep	Real compound, "situation of change".
+koehenkilö	keep	Real compound, "test subject".
+jätti	keep	Real noun, "giant".
+liikennejärjestely	keep	Real compound, "traffic arrangement".
+alkuerä	keep	Real compound, "preliminary heat".
+kouluaika	keep	Real compound, "school days".
+sääty	keep	Real noun, "estate, social rank".
+turvatoimi	keep	Real compound, "security measure".
+monipuolistua	keep	Verb with its own ending, "to diversify".
+palkokasvi	keep	Real compound, "legume".
+ohja	keep	Real noun, "rein".
+pohjavesialue	keep	Real compound, "groundwater area".
+suupieli	keep	Real compound, "corner of the mouth".
+koonti	keep	Real noun, "summary, compilation".
+terttu	keep	Common noun, "cluster, bunch", that is also a first name.
+hitsi	keep	Everyday mild swear word.
+matkalainen	keep	real derived noun (traveller); the forms are its inflections
+viestintäpalvelu	keep	ordinary compound
+lanttu	keep	common noun (swede); only the POS tag is wrong
+vieroitusoire	keep	ordinary compound
+kärkisija	keep	ordinary compound
+akana	keep	real noun (chaff); the "aka" hits are misfiled
+vankileiri	keep	ordinary compound
+taidegraafikko	keep	real occupation noun; only the POS tag is wrong
+arvokisa	keep	real compound, used mostly in the plural
+ilmavoima	merge:ilmavoimat	air force is a plural word with its own meaning
+elinvuosi	keep	ordinary compound
+seksuaalivähemmistö	keep	ordinary compound
+selli	keep	common noun (cell); the "sell" hits are stray
+ravitsemussuositus	keep	ordinary compound
+kuvioida	keep	real verb (to pattern)
+ilmansaaste	keep	ordinary compound
+päiväsakko	keep	ordinary compound (day-fine)
+huonetila	keep	ordinary compound
+mikroyritys	keep	ordinary compound
+vastustamaton	keep	adjective (irresistible) naming a quality
+huolimaton	keep	adjective (careless)
+perustoiminto	keep	ordinary compound
+sopeutumisvalmennuskurssi	keep	real compound used by Kela
+ulkomaailma	keep	ordinary compound
+henkilöasiakas	keep	ordinary compound
+sadonkorjuukone	keep	real compound, though the hits are mostly from listing pages
+pakolaisleiri	keep	ordinary compound
+hihansuu	keep	ordinary compound (cuff)
+talousasia	keep	ordinary compound
+lomailija	keep	real derived noun (holidaymaker)
+erikoisosaaminen	keep	-minen noun with its own sense (special expertise)
+pelimerkki	keep	ordinary compound
+työasia	keep	ordinary compound
+tehtäväalue	keep	ordinary compound; only the POS tag is wrong
+lakiasia	keep	ordinary compound
+vierekkäinen	keep	real adjective (adjacent)
+ilmaisku	keep	real compound (air strike)
+ostosmahdollisuus	keep	ordinary compound
+päästövähennys	keep	ordinary compound
+arabimaa	keep	ordinary compound
+lisäasetus	keep	real compound, correct basic form
+narsismi	keep	ordinary noun, only the tag is wrong
+pakkokeino	keep	real compound (coercive measure)
+kaikentyyppinen	keep	real compound adjective
+pelastusliivi	keep	real compound (life jacket), only the tag is wrong
+viljelys	keep	dictionary headword with its own forms (viljelyksiä, viljelykseen)
+ohjelmapalvelu	keep	real compound
+kikherne	keep	ordinary noun (chickpea)
+anatominen	keep	ordinary adjective
+poikkeustilanne	keep	real compound
+ruotu	keep	real word, common in ruotuun and ruodussa
+keskivaihe	keep	real compound, correct basic form
+salaoja	keep	real compound (subsurface drain)
+syöpäpotilas	keep	real compound
+suoritin	keep	ordinary noun (processor)
+eläkepäivä	keep	real compound, singular is a valid basic form
+käyttökelvoton	keep	real adjective
+polttoneste	keep	real compound
+ennakkoilmoittautuminen	keep	-minen noun inside a compound stays
+vallanpitäjä	keep	real compound
+mielenterveyskuntoutuja	keep	real compound
+pisteytys	keep	noun built with an ending (scoring)
+roiske	keep	ordinary noun (splash)
+leipäjono	keep	real compound
+juhlija	keep	noun built with an ending
+perukka	keep	real word, common in perukoilla
+asiakastarve	keep	real compound
+kuluttajatuote	keep	real compound
+oheislaite	keep	real compound (peripheral)
+pitkäaikaissairas	keep	real compound
+moottoroida	keep	real verb, and moottoroitu is its participle
+vesilintu	keep	real compound
+ympäröivä	merge:ympäröidä	participle that only says what something does
+sisävesi	keep	real compound, singular is a valid basic form
+kavio	keep	ordinary noun (hoof)
+kielitiede	keep	real compound (linguistics)
+asiantuntijatehtävä	keep	real compound
+kotimarkkina	merge:kotimarkkinat	plural word like markkinat
+liekö	merge:olla	potential form of olla with the -kö add-on
+ruokailuväline	keep	real compound
+imeväinen	keep	real headword; all forms belong to it
+seesaminsiemen	keep	ordinary compound
+laidun	keep	basic noun, correctly formed
+reittihaku	keep	real compound, mostly plural in use
+kesäkuukausi	keep	ordinary compound
+serotoniini	keep	established term
+materiaalivalinta	keep	ordinary compound
+erityispalvelu	keep	ordinary compound
+lumityö	keep	real compound, often plural
+sähköpostitili	keep	ordinary compound
+käytössä	keep	fixed form; possessive forms count as base
+tuotearvostelu	keep	ordinary compound
+auktorisoida	keep	real verb; forms are its participles
+lätty	keep	real noun
+asumismeno	keep	ordinary compound
+laitama	keep	real noun, mostly in plural local cases
+perhepalvelu	keep	ordinary compound
+olkain	keep	correct singular of olkaimet
+anonyymisti	keep	adverb with its own ending
+maailmanmestaruuskilpailu	keep	real compound
+näytille	keep	fixed adverb form
+eläinkoe	keep	ordinary compound
+sulje	merge:sulkea	mostly conjugated forms of the verb (suljet, suljeta, suljetko)
+musiikkijuhla	keep	real compound
+sivistynyt	keep	participle naming a quality
+kalavesi	keep	real compound
+suotuinen	merge:suotuisa	wrong stem; the forms belong to suotuisa
+hetkittäin	keep	dictionary adverb
+jatkotutkimus	keep	ordinary compound
+järjestäytynyt	keep	participle naming a quality (järjestäytynyt rikollisuus)
+päiväunet	keep	plural with its own meaning
+älylaite	keep	ordinary compound
+everstiluutnantti	keep	military rank
+tukikelpoinen	keep	real compound adjective
+valkosolu	keep	ordinary compound
+viestintätoimisto	keep	ordinary compound
+pesutila	keep	ordinary compound
+kannattamaton	keep	real adjective
+sähkövatkain	keep	ordinary compound
+laatukriteeri	keep	real compound, inflected forms fit
+radiotaajuus	keep	real compound
+aatelinen	keep	standard noun and adjective; only the tag is off
+suvereeni	keep	established loan adjective
+ahdistunut	keep	participle naming a quality
+kuntoutuja	keep	derived noun for a person
+sivelin	keep	basic word; siveltimen is its regular inflection
+alastonkuva	keep	real compound
+monenmoinen	keep	real adjective
+niitata	keep	real verb (to rivet; niittasi also figurative)
+puhuttelu	keep	real noun, "a talking-to, form of address"
+syrjäseutu	keep	real compound
+etuistuin	keep	real compound
+kärkipää	keep	real compound
+asuintila	keep	real compound
+jatkotoimenpide	keep	real compound
+kohuttu	keep	participle naming a quality, "much-hyped"
+kosmetiikkatuote	keep	real compound
+lenkkipolku	keep	real compound
+rikkoontua	keep	verb with its own ending
+maatalouskone	keep	real compound
+erityisehto	keep	real compound
+rannikkoalue	keep	real compound
+yritysesittely	keep	real compound
+eritasoinen	keep	real adjective
+nyytti	keep	real noun, "bundle"
+etulinja	keep	real compound
+korkkari	keep	established colloquial word, like leffa
+käyttäjänimi	keep	real compound
+hoitotoimenpide	keep	real compound
+mandaatti	keep	established loan
+tislata	keep	real verb
+kasvinsuojeluaine	keep	real compound
+lisäkulu	keep	real compound
+mukavuusvalikoima	drop	occurs only in one form, from repeated hotel template text
+akkreditoida	keep	established loan verb
+metsätiede	keep	real compound; singular is the basic form
+lähikunta	keep	real compound
+huumausainerikos	keep	real compound
+syöpäsolu	keep	real compound
+toimivaltuus	keep	real compound, singular of the common plural toimivaltuudet
+kivuttomasti	keep	adverb built with -sti; the comparatives belong to it
+vähäosainen	keep	established adjective, also used of persons
+matkailuyritys	keep	real compound
+terveyshyöty	keep	real compound
+myyntiluku	keep	real compound
+talonrakentaminen	keep	-minen noun inside a compound stays
+teollisuuslaitos	keep	real compound
+järjestämisvastuu	keep	real compound, correct base form
+kanssaihminen	keep	established word
+valtionlaina	keep	real compound
+viheriö	keep	headword, golf or lawn green
+savukaasu	keep	real compound
+rakennustarvike	keep	real compound, correct singular
+tuonpuoleinen	keep	established word
+sosiaalietuus	keep	real compound
+sivusuunta	keep	real compound, mostly in sivusuunnassa
+käyttökate	keep	established business term
+näyttelijätär	keep	dictionary headword
+asumiskustannus	keep	real compound
+hoitotiede	keep	name of an academic discipline
+pystysuunta	keep	real compound
+turvallisuusvaatimus	keep	real compound
+loppusyksy	keep	real compound
+ammattikeittiö	keep	real compound
+pätevyysvaatimus	keep	real compound
+työmahdollisuus	keep	real compound
+lähimetsä	keep	real compound
+pohjalevy	keep	real compound
+kaikenkokoinen	keep	established adjective
+talkoolainen	keep	headword, a person doing volunteer work
+oireilla	keep	verb with its own ending, correct infinitive
+mitäänsanomaton	keep	established adjective
+kiemura	keep	correct base form
+natsata	keep	colloquial verb with no standard twin in this form
+tuotesivu	keep	real compound
+pihatyö	keep	real compound
+majoituspalvelu	keep	real compound
+suitset	keep	plural-only word
+suurituloinen	keep	established adjective
+voimakeino	keep	real compound, correct basic form
+luontotyyppi	keep	real compound (habitat type)
+pumppata	merge:pumpata	wrong stem; the infinitive takes the weak grade
+päihdeongelma	keep	real compound
+tulevaisuudennäkymä	keep	real compound
+pyrintö	keep	real noun (endeavour)
+joukkovelkakirja	keep	real compound (bond)
+kehittämistoimenpide	keep	real compound
+mukavuusalue	keep	real compound (comfort zone)
+laitto	keep	real noun (fixing, putting in)
+työvoimakustannus	keep	real compound
+liukumäki	keep	real noun (slide), tag is wrong
+mantere	merge:manner	wrong stem, the basic form is manner
+matkakuva	keep	real compound
+päätie	keep	real compound (main road)
+hammaslääketiede	keep	real compound (dentistry)
+telefaksi	keep	established loan, correct Finnish headword
+lehtijuttu	keep	real compound
+tutkimusorganisaatio	keep	real compound
+ammattiala	keep	real compound
+ihohuokonen	keep	real compound (skin pore)
+ravintosisältö	keep	real compound
+eturintama	keep	real compound (forefront)
+piirretty	keep	lexicalised noun (cartoon)
+kieroutua	merge:kieroutunut	all the written forms are the participle that names a quality (twisted, warped)
+kinttu	keep	real colloquial noun with no inflected-form problem
+jokivarsi	keep	real compound (riverside)
+puutarhakaluste	keep	real compound
+viulisti	keep	real noun (violinist), tag is wrong
+tahtomattaan	keep	fixed adverb form (unintentionally)
+turvemaa	keep	real compound (peatland)
+juhlallisuus	keep	real derived noun (festivity, solemnity)
+kelpoisuusehto	keep	real compound
+kuntoutuspalvelu	keep	real compound
+puoliyö	keep	real compound (midnight)
+kantasolu	keep	real compound (stem cell)
+perhesuhde	keep	real compound
+rakennuskustannus	keep	real compound
+pennu	merge:pentu	wrong stem reconstructed from weak-grade forms of pentu
+rekisteriasia	keep	real compound, transparent
+rintafilee	keep	real compound, standard basic form
+seurantatieto	keep	real compound, normal singular of tiedot
+kasvumahdollisuus	keep	real compound, correct basic form
+maavoima	merge:maavoimat	the land forces sense is used in the plural, which is the headword
+oppinut	keep	participle naming a person or quality (scholar, learned)
+epäterve	keep	real adjective, correct basic form
+kasvatti	keep	real noun (protégé, product of a school)
+levypallo	keep	real compound (rebound in basketball)
+esiaste	keep	real noun (precursor)
+hyötyajoneuvo	keep	real compound (commercial vehicle)
+keittolevy	keep	real compound (hotplate)
+käyttöjännite	keep	real compound (operating voltage)
+ohjauskeino	keep	real compound (policy instrument)
+omenamehu	keep	real compound (apple juice)
+ympäristötekijä	keep	real compound (environmental factor)
+hämmästynyt	keep	participle naming a quality (astonished)
+markkinointimateriaali	keep	real compound
+tilintarkastamaton	keep	real adjective (unaudited)
+kalaruoka	keep	real compound (fish dish)
+kaljuuntua	keep	separate verb; the -minen and participle forms belong to it
+sooloura	keep	real compound (solo career)
+ulkoraja	keep	real compound (external border)
+oikeudenhaltija	keep	real compound (rights holder)
+jätös	keep	real noun (droppings)
+tienvarsi	keep	real compound (roadside)
+kommellus	keep	real noun (mishap)
+käämi	keep	real noun (coil, also in the idiom about losing one's temper)
+liikennepolttoaine	keep	real compound (transport fuel)
+tavoitteellisesti	keep	adverb built with an ending; comparative belongs to it
+myötäpäivään	keep	fixed adverb (clockwise)
+työelämätaito	keep	real compound (working life skill)
+työpaikkakiusaaminen	keep	compound noun for workplace bullying, with its own sense
+sisäseinä	keep	real compound (interior wall)
+tuttavallisesti	keep	adverb built with an ending (familiarly)
+polyamidi	keep	real noun (polyamide)
+sisäasia	keep	real compound (internal affair)
+vuorotteluvapa	merge:vuorotteluvapaa	wrong stem; the word is vapaa (leave), not vapa (rod)
+laboratoriokoe	keep	real compound (laboratory test)
+maksuvaihtoehto	keep	real compound (payment option)
+kriisimaa	keep	real compound (crisis country)
+sisustustuote	keep	real compound, correct basic form
+friteerata	keep	correct verb; forms shown are its participles and imperative
+alakouluikäinen	keep	real compound, correct basic form
+vakuuttunut	keep	participle naming a quality
+suhdannenäkymä	keep	real compound, mostly used in plural
+kuve	keep	real word (kupeesta, kaivaa kuvetta)
+sokeroida	keep	correct verb
+tietoaineisto	keep	real compound
+viisu	keep	established colloquial word for song contest entry or contest
+hankintatoimi	keep	real compound noun, mistagged as verb
+ääriraja	keep	real compound
+kylmälaite	keep	real compound noun, mistagged as verb
+tehdasasetus	keep	real compound
+vannoutunut	keep	participle naming a quality
+asevoima	keep	real compound, mostly used in plural
+neutroni	keep	real word
+varainhoitovuosi	keep	real administrative compound
+ydinlaitos	keep	real compound
+äänitehoste	keep	real compound
+profeeta	keep	real word
+vanhemmiten	keep	dictionary adverb, "as one gets older"
+urheiluvaate	keep	real compound
+kehyskunta	keep	real compound
+huti	keep	real word, "a miss", mistagged as verb
+radikalisoitua	keep	correct verb behind the -minen forms
+liikuntatunti	keep	real compound
+kynsinauha	keep	real compound
+peruutusmaksu	keep	real compound noun, mistagged as verb
+avomeri	keep	real compound
+lasta	keep	real word, "spatula"
+ostokäyttäytyminen	keep	established compound with its own sense, "buying behaviour"
+radioaalto	keep	real compound
+vakuudeton	keep	word built with an ending, "unsecured"
+avopalvelu	keep	real compound
+säätieto	keep	real compound
+yliopistokirjasto	keep	real compound
+erikoistehoste	keep	real compound
+hakukriteeri	keep	real compound
+esimiestehtävä	keep	real compound
+perheasia	keep	real compound, correct basic form
+talousmetsä	keep	real compound, correct basic form
+omakotitontti	keep	real compound, correct basic form
+puutuote	keep	real compound, correct basic form
+verkostotapaaminen	keep	compound of tapaaminen "meeting", a noun despite the verb tag
+energiatase	keep	real compound noun, energy balance
+erikoistilanne	keep	real compound, correct basic form
+jatkotoimi	keep	real compound, mostly used in the plural
+klisee	keep	established loan noun, despite the verb tag
+ikätoveri	keep	real compound, peer
+aikuisväestö	keep	real compound, adult population
+kiintiöpakolainen	keep	real compound, quota refugee
+ohimo	keep	basic noun, temple of the head
+pahis	keep	established word, baddie
+palveluinnovaatio	keep	real compound, correct basic form
+postipalvelu	keep	real compound, correct basic form
+saranoida	keep	real verb, to hinge
+voimasuhde	keep	real compound, balance of power
+meloja	keep	agent noun, paddler
+liikuntaesteinen	keep	real word, mobility-impaired
+toimintasäde	keep	real compound noun, operating range
+häpyhuuli	keep	anatomical term, correct basic form
+tienkäyttäjä	keep	real compound, road user
+lämmityskustannus	keep	real compound, correct basic form
+siviilisääty	keep	real compound noun, marital status
+aakkonen	keep	dictionary headword, letter of the alphabet
+maaseutualue	keep	real compound, rural area
+panssaroida	keep	real verb, to armour
+televisiolähetys	keep	real compound, correct basic form
+kuljetuskustannus	keep	real compound, correct basic form
+toimintamahdollisuus	keep	real compound, correct basic form
+erityiskysymys	keep	real compound, correct basic form
+skandinaavi	keep	real noun, a Scandinavian
+hedelmöityshoito	keep	real compound, fertility treatment
+kidnapata	keep	correct infinitive of an established loan verb
+vastatoimi	keep	real compound, countermeasure
+runkosarjaottelu	keep	real compound, regular-season game
+verovara	merge:verovarat	plural word like varat, "tax funds"
+verryttely	keep	real noun, warm-up, despite the verb tag
+desibeli	keep	unit name written as a word, not a symbol
+elatusmaksu	keep	real compound, child maintenance payment
+kravatti	keep	ordinary noun; the verb tag is wrong
+lisärakentaminen	keep	-minen noun inside a compound stays
+talviuni	keep	real compound, correct basic form
+lapsiryhmä	keep	real compound
+viestin	keep	real noun (medium), correct basic form
+kotiväki	keep	real compound; the verb tag is wrong
+ajankulu	keep	real compound
+lomalainen	keep	derived noun for a person, a word of its own
+ympäristökysymys	keep	real compound
+pelastustoiminta	keep	real compound
+solariumi	merge:solarium	the standard Finnish basic form is solarium
+virtsatie	keep	real compound, singular is a valid headword
+elektroniikkalaite	keep	real compound
+anarkismi	keep	established loan; the verb tag is wrong
+avomaa	keep	real compound
+opintosuoritus	keep	real compound
+pelikortti	keep	real compound
+ihokarva	keep	real compound
+ihosolu	keep	real compound
+talvikuukausi	keep	real compound
+nimittely	keep	derived noun with its own headword
+tuhansittain	keep	fixed adverb; the verb tag is wrong
+ekosysteemipalvelu	keep	real compound
+viljatuote	keep	real compound, correct basic form
+elämänalue	keep	real compound
+väkivaltarikos	keep	real compound
+kehitystarve	keep	real compound
+tarjoiluastia	keep	real compound
+kosketin	keep	real noun (key, contact), correct basic form
+kutsuvieras	keep	real compound
+rekisterimerkintä	keep	real compound
+syöpähoito	keep	real compound
+turvallisuusasia	keep	real compound
+esivanhempi	keep	real compound
+flopata	keep	established colloquial verb, correct infinitive
+ehtymätön	keep	adjective with its own headword
+yhteistyömahdollisuus	keep	real compound
+vuosituhattavoite	keep	real compound
+hashtagi	merge:hashtag	the usual Finnish basic form is hashtag
+liikuntaryhmä	keep	real compound, basic form correct
+opetusryhmä	keep	real compound, basic form correct
+rockmusiikki	keep	established compound, also written rock-musiikki
+arkikieli	keep	real compound, "everyday language"
+keittiökaluste	keep	real compound, singular is correct
+maapähkinävoi	keep	real compound noun despite verb tag
+ruosteinen	keep	ordinary adjective
+sametti	keep	ordinary noun, "velvet"
+tunnistamaton	keep	adjective naming a quality, "unidentified"
+liukuporras	keep	real word, singular of liukuportaat
+sisällönanalyysi	keep	real compound, research term
+uudelleenkäyttää	keep	real compound verb; the participles belong to it
+kotikonsti	keep	real compound, "home remedy"
+latte	keep	established loan, the coffee drink
+ajokilometri	keep	real compound
+lehteri	keep	real noun, "gallery, balcony"
+saaminen	keep	own sense, "receivable, claim"
+krediitti	keep	established loan, "credit"
+lippuhälytys	keep	real compound, "ticket alert"
+korjauskustannus	keep	real compound
+seurajoukkue	keep	real compound, "club team"
+työnimi	keep	real compound, "working title"
+huonekategoria	keep	real compound, "room category"
+ulkofile	merge:ulkofilee	spelling variant of the standard ulkofilee; one card per word
+nostokyky	keep	real compound, "lifting capacity"
+hädänalainen	keep	ordinary adjective
+syvältä	merge:syvä	written forms are comparative case forms of syvä
+verkkari	merge:verkkarit	plural-only word (tracksuit bottoms)
+huussi	keep	colloquial noun, "outhouse"
+muuntogeeninen	keep	ordinary adjective, "genetically modified"
+närä	keep	real noun, "resentment, friction"
+kannatusjäsen	keep	real compound, "supporting member"
+muutosjohtaminen	keep	compound term, "change management"
+kirkonkirja	keep	real compound, "church register"
+volatiliteetti	keep	established loan, "volatility"
+koulutusmahdollisuus	keep	real compound
+asuntosijoittaminen	keep	compound term, "housing investment"
+katkeamaton	keep	adjective naming a quality, "unbroken"
+strukturoida	keep	real verb; the participles belong to it
+vappukuva	keep	real compound (May Day photo), correct basic form
+alkoholisoitua	keep	real verb; the forms are its participles and past tense
+energiakustannus	keep	real compound, correct singular
+kannattavasti	keep	adverb built with -sti; comparative forms belong to it
+keittiöremontti	keep	common compound noun; verb tag is wrong
+käyttöesine	keep	real compound noun
+ympäristönäkökohta	keep	real compound, correct singular
+jäsenyhteisö	keep	real compound, correct basic form
+uudesti	keep	dictionary adverb (uudesti syntynyt)
+evankelista	keep	real noun (evangelist)
+huvittua	keep	real verb with its own ending
+internet-asetus	keep	real compound, singular of internet-asetukset
+varhaisvaihe	keep	real compound noun
+muutosvoima	keep	real compound noun
+ohjeaihe	keep	real compound (help topic)
+tietojohtaminen	keep	compound in -minen with its own sense (knowledge management)
+silmänalus	keep	real noun, correct singular
+suomalaisnuori	keep	real compound noun
+ydintoiminta	keep	real compound (core business)
+asiakaspaikka	keep	real compound (customer seat)
+kutsunta	merge:kutsunnat	military call-up is used as a plural word, as the examples show
+työkykyjohtaminen	keep	compound in -minen with its own sense (work ability management)
+elokuvafestivaalit	merge:elokuvafestivaali	ordinary plural; the singular is in normal use
+historiatieto	keep	real compound, correct singular
+loppuikä	keep	real compound (rest of one's life)
+hallituspartneri	keep	real compound (government partner)
+polyeteeni	keep	real noun (polyethylene); verb tag is wrong
+sarana	keep	common noun (hinge)
+ammattiosaaja	keep	real compound noun
+koronarokotus	keep	common compound noun
+kisaaja	keep	real noun (competitor)
+kouluttamaton	keep	adjective (untrained, uneducated)
+rantavesi	keep	real compound (shore water)
+sijaisvanhempi	keep	real compound (foster parent)
+kaakaovoi	keep	real compound (cocoa butter)
+sijoitustuote	keep	real compound (investment product)
+kerrakseen	keep	fixed adverb form
+konferenssitila	keep	real compound noun
+kultalevy	keep	real compound (gold record, gold plate)
+nuorisotoiminta	keep	real compound (youth activities)
+palkintoraha	keep	real compound; plural and partitive forms are normal
+rahoitusvaihtoehto	keep	real compound, mostly used in plural
+eriarvoistua	keep	verb with its own ending; the -minen forms belong to it
+valtiopäivä	merge:valtiopäivät	plural-only word for a diet or parliamentary session
+ääntenlaskija	keep	real compound (vote counter)
+etupenkki	keep	real compound (front seat)
+kummitäti	keep	real noun (godmother); only the tag is wrong
+paahde	keep	real noun (scorching heat); only the tag is wrong
+pikkuhousu	merge:pikkuhousut	plural-only garment word, like housut
+ulkovaate	keep	real compound with a usable singular
+sukupuolirooli	keep	real compound (gender role)
+hallintalaite	keep	real compound (control device)
+johtopaikka	keep	real compound (leading position)
+penkka	keep	real noun (bank, snowbank)
+ammattiapu	keep	real compound noun; only the tag is wrong
+eripituinen	keep	real adjective (of different lengths)
+ikäkausi	keep	real compound (age period)
+lentomatkustaja	keep	real compound (air passenger)
+poliisivoima	merge:poliisivoimat	plural with its own meaning (police force)
+sammakkoeläin	keep	real compound (amphibian)
+sotavuosi	keep	real compound (war year)
+hotellivieras	keep	real compound (hotel guest)
+pakkausjäte	keep	real compound (packaging waste)
+pehmytkudos	keep	real compound (soft tissue)
+sokerimassa	keep	real compound (sugar paste)
+säästötoimi	keep	real compound (austerity measure)
+kuvapiste	keep	real compound (pixel)
+ajattelematon	keep	real adjective (thoughtless); only the tag is wrong
+sisärata	keep	real compound (inside track)
+noviisi	keep	real noun (novice); only the tag is wrong
+ensisija	keep	real word (first place, priority) seen in ensisijalla and ensisijalle; merging into sija would lose the meaning
+kehätie	keep	real compound (ring road); only the tag is wrong
+häntäpää	keep	real compound (tail end)
+koreografia	keep	established loanword
+katsojaluku	keep	real compound (viewer figure)
+kuntaraja	keep	real compound (municipal boundary)
+liuotin	keep	real noun (solvent)
+oikeussali	keep	real compound (courtroom)
+yhteistoimintamenettely	keep	real legal compound; only the tag is wrong
+hoitovoide	keep	real compound (care cream); only the tag is wrong
+pilvetön	keep	real adjective (cloudless), correct basic form
+sotakorvaus	keep	real compound, correct singular
+turvapaikkapäätös	keep	real compound
+työstökone	keep	real compound (machine tool)
+selkävaiva	keep	real compound
+valtaoikeus	keep	real compound
+kotikulma	keep	real compound, mostly used in plural local-case forms
+messi	keep	colloquial word (messiin, messissä) with no standard form of the same word
+eritelmä	keep	real word (specification, itemisation)
+vaivautunut	merge:vaivautua	participle in the examples only says what was done
+onnettomuustilanne	keep	real compound
+osaamisvaatimus	keep	real compound
+saneerauskohde	keep	real compound
+etuisuus	keep	real word (benefit)
+neuroni	keep	established loan
+matkailutoimisto	keep	real compound noun despite verb tag
+nykymuoto	keep	real compound
+avokas	keep	real word (pump shoe)
+hallintoasia	keep	real compound
+patti	keep	real noun (lump) despite verb tag
+tutkimuspalvelu	keep	real compound
+kieliryhmä	keep	real compound
+kukkua	keep	real verb
+koulutuspoliittinen	keep	real adjective
+peliautomaatti	keep	real compound
+piirisarja	keep	real compound (chipset, district series)
+suomalaislapsi	keep	real compound
+henkilöstöasia	keep	real compound
+lähikontakti	keep	real compound
+saavuttamaton	keep	real adjective (unattainable)
+vihloa	keep	real verb
+digipalvelu	keep	real compound
+kasvunäkymä	keep	real compound
+päivittäistavara	keep	real compound
+tykkääjä	keep	real derived noun
+työeläkevakuuttaja	keep	real compound
+erityisjärjestely	keep	real compound
+kasvo	merge:kasvot	the word for face is the plural-only kasvot
+rästi	keep	real word (backlog, arrears)
+hoitopalvelu	keep	real compound
+leikkauspotilas	keep	real compound, correct basic form
+tuotantoväline	keep	real compound noun
+kosketinsoitin	keep	real compound noun (keyboard instrument)
+rakennusmääräys	keep	real compound noun
+vähättely	keep	dictionary noun (belittling)
+kalaliemi	keep	real compound (fish stock)
+kertausharjoitus	keep	real compound (refresher exercise)
+kiertuepäivämäärä	keep	real, transparent compound
+pitkittäin	keep	dictionary adverb (lengthwise)
+viikate	keep	common noun (scythe), also a band name
+piilevä	keep	adjective "latent", also the noun "diatom"
+tehdasvalmisteinen	keep	real compound adjective
+turvatiimi	keep	real compound noun
+käyttötilanne	keep	real compound noun
+osakeomistus	keep	real compound noun
+rekisterikohta	keep	real compound (registry entry)
+ylivelkaantua	keep	verb with its own ending
+kolmiyhteinen	keep	real adjective (triune)
+ICT-palvelu	keep	everyday compound with correct capitals
+hoitokulu	keep	real compound noun
+korkolaki	keep	real compound (Interest Act)
+sukusolu	keep	real compound (gamete)
+ydinliiketoiminta	keep	real compound (core business)
+yliarvostaa	keep	real verb; yliarvostettu belongs to it
+brunetti	merge:brunette	second spelling of the much more common brunette
+monenvälinen	keep	real adjective (multilateral)
+ryhmäläinen	keep	word built with an ending (group member)
+dubata	keep	established loan verb
+loppumetri	keep	real compound, used in singular and plural
+ulkovalta	keep	real compound (foreign power)
+yläraaja	keep	real compound (upper limb)
+pankkiasia	keep	real compound noun
+verkkosisältö	keep	real compound noun
+liinavaate	keep	real compound noun
+lähetyskulu	keep	real compound noun
+työvoimapalvelu	keep	real compound noun
+ydinosaaminen	keep	compound of osaaminen (know-how)
+jäähdytin	keep	real noun (cooler, radiator)
+poskipää	keep	real compound, "cheekbone"; singular is the correct basic form
+pöytälevy	keep	real compound noun, "tabletop"
+ruohikko	keep	ordinary noun, "patch of grass"
+salaatinlehti	keep	real compound, "lettuce leaf"
+paseerata	keep	real cooking verb, "to pass through a sieve"
+tuottamaton	keep	established adjective, "unproductive"
+joukkolaina	keep	real finance term, "bond"
+poukkoilla	keep	verb with its own ending, "to bounce around"
+pölyttäjä	keep	real noun, "pollinator"
+selkärankainen	keep	real word, "vertebrate"
+tasapainoilla	keep	verb with its own ending, "to balance"
+vuorovesi	keep	real compound, "tide"
+ahvenfilee	keep	real compound, "perch fillet"
+menestynyt	keep	participle naming a quality, "successful"; superlative forms belong here
+kilpa-ajoneuvo	keep	real compound, "racing vehicle"
+palkkatieto	keep	real compound, "salary information"
+ABS-jarru	keep	everyday compound; ABS keeps its capitals
+dementoitua	keep	real verb, "to develop dementia"
+itäranta	keep	real compound, "east shore"
+käyttöpaneeli	keep	real compound, "control panel"
+lopputeksti	keep	real compound, "end credits"
+talousluku	keep	real compound, "economic figure"
+taideaine	keep	real compound, "arts subject"
+avokeittiö	keep	real compound, "open kitchen"
+kehitysmahdollisuus	keep	real compound, "development opportunity"
+intendentti	keep	real title noun, "curator, intendant"
+pelastustyö	keep	real compound, "rescue work"
+skini	keep	colloquial word for a skinhead, also a game skin
+hölmöläinen	keep	established folk-tale word for a simpleton
+jälkijuna	keep	real compound, used mainly in "jälkijunassa" (lagging behind)
+kondensoida	keep	real verb, "to condense"
+konsolidoida	keep	established loan verb, "to consolidate"
+radiolähetys	keep	real compound, "radio broadcast"
+sydäntauti	keep	real compound, "heart disease"
+talvipakkanen	keep	real compound, "winter frost"
+televisioida	keep	real verb, "to televise"
+lasiseinä	keep	real compound, "glass wall"
+ultrakevyt	keep	real adjective, "ultralight"
+koulukirja	keep	real compound, "schoolbook"
+lastenrattaat	keep	plural-only word for a pram or stroller
+satunnaistaa	keep	real verb (randomise); the forms are its participles
+tyynesti	keep	ordinary adverb (calmly)
+sivuttain	keep	dictionary adverb (sideways)
+huttu	keep	real noun (mush; nonsense)
+luuta	keep	real noun (broom)
+almu	keep	real noun (alms)
+isäntäväki	keep	real compound (hosts)
+juudalainen	keep	word for a Jew or Jewish
+rekisterinpuhdistaja	keep	real compound (registry cleaner)
+sukkapuikko	keep	real compound (sock knitting needle)
+varasija	keep	real compound (waiting-list place)
+lipputulo	keep	real compound (ticket revenue)
+lisälämmitin	keep	real compound (auxiliary heater)
+puistotie	keep	real compound (park avenue)
+opintie	keep	established compound (path of studies)
+välityspalvelin	keep	established term (proxy server)
+galvanoida	keep	real verb (galvanise)
+hirmuteko	keep	real compound (atrocity)
+leikepöytä	keep	established term (clipboard)
+talousrikos	keep	real compound (economic crime)
+turvallisuustieto	keep	real compound (safety or security information)
+kirjautumistieto	keep	real compound (login details)
+piittaamaton	keep	ordinary adjective (heedless)
+puolittain	keep	dictionary adverb (partly, by half)
+täyteinen	keep	real adjective (full of), used after a genitive
+hyökkäyspää	keep	real sports compound (offensive end)
+majoittuja	keep	real noun (lodger, guest)
+luksusluokka	keep	real compound (luxury class)
+neljännesvälierä	keep	real compound (quarter-final)
+vertaisarvioida	keep	real verb (peer-review)
+aineenvaihduntaprosessi	keep	real compound (metabolic process)
+edellispäivä	keep	real compound (previous day)
+hammasväli	keep	real compound (space between teeth)
+henkilökohtaistaa	keep	real verb (personalise), used in vocational education
+neuvoja	keep	real noun (adviser)
+pohjamuta	keep	real compound (bottom mud; rock bottom)
+postituskulu	keep	real compound (postage cost)
+suvaitsematon	keep	ordinary adjective (intolerant)
+arvokilpailu	keep	real compound (major championship)
+globalisoitua	keep	Correct verb; the forms shown are its participles and -minen noun
+kaikennäköinen	keep	Real colloquial adjective with no one-word standard twin
+teliakseli	keep	Real compound; the plural is common but the singular is normal
+työterveyspalvelu	keep	Real compound
+liikuntamahdollisuus	keep	Real compound
+vertaisverkko	keep	Real compound (peer-to-peer network)
+nuppineula	keep	Real compound (pin)
+pikkupurtava	keep	Established word for a snack
+suodin	keep	Real noun (filter); the verb tag is wrong
+työkäyttö	keep	Real compound
+viikkotunti	keep	Real compound
+syssy	keep	Real noun, mostly in the expression "samaan syssyyn"
+sähkötyökalu	keep	Real compound
+valitsijamies	keep	Real compound (elector)
+käyttötieto	keep	Real compound (usage data)
+toimitussisältö	keep	Real compound (scope of delivery); the verb tag is wrong
+uramahdollisuus	keep	Real compound
+lyömäsoitin	keep	Real compound (percussion instrument); the verb tag is wrong
+reunama	keep	Real noun (fringe, edge area)
+superfoodi	keep	Established loan with Finnish inflection
+tuulihattu	keep	Real compound (cream puff; flighty person)
+adventismi	keep	Real noun (Adventism)
+juniorijoukkue	keep	Real compound
+kaupunkikeskusta	keep	Real compound
+luontaistuotekauppa	keep	Real compound (health food shop)
+tukiraha	keep	Real compound
+asiakasrajapinta	keep	Real compound (customer interface)
+historiankirja	keep	Real compound
+merikuljetus	keep	Real compound
+sinunlainen	keep	Real word (someone like you); the possessive forms belong to it
+erisnimi	keep	Real noun (proper noun); the verb tag is wrong
+hankintapalvelu	keep	Real compound; the verb tag is wrong
+majesteettinen	keep	Real adjective; the verb tag is wrong
+sadetakki	keep	Real compound (raincoat); the verb tag is wrong
+sivuvirta	keep	Real compound (side stream)
+kausisäilytyspaikka	keep	Real, transparent compound
+himmetä	keep	Correct verb (to grow dim)
+mainostulo	keep	Real compound (advertising revenue)
+ohjauspalvelu	keep	Real compound (guidance service)
+yövoide	keep	Real compound (night cream); the verb tag is wrong
+lämmityselementti	keep	real compound, correct basic form
+meritaimen	keep	real compound (sea trout)
+aerodynaaminen	keep	ordinary adjective
+aivo	merge:aivot	plural-only word, and the forms refer to the brain
+asuinmaa	keep	real compound
+eläkeasia	keep	real compound
+ennätysaika	keep	real compound
+kaikentasoinen	keep	established adjective
+hakutermi	keep	real compound
+uppopaistaa	keep	verb "to deep-fry"
+käyttöominaisuus	keep	real compound
+polkin	merge:poljin	wrong stem; polkimet is the plural of poljin
+ennakkovero	keep	real compound
+kadetti	keep	real word (cadet)
+kokouspalvelu	keep	real compound
+laskutustieto	keep	real compound
+omistusasuminen	keep	-minen noun with its own sense (owner-occupied housing)
+somekanava	keep	real compound
+sopimusasiakas	keep	real compound
+potero	keep	real word (foxhole)
+treenivaate	keep	real compound
+tunnustuskirja	keep	real compound (confessional book)
+asumiskulu	keep	real compound
+laulujuhla	keep	real compound (song festival)
+aiheittain	keep	adverb "by topic"
+kuvernementti	keep	real word (governorate)
+pakanakansa	keep	real compound
+hantti	merge:hanttiin	used almost only in the fixed form panna hanttiin (to resist)
+internetti	merge:internet	colloquial variant of the standard word
+moottorimerkki	keep	real compound
+sanoinkuvaamaton	keep	established adjective (indescribable)
+turvallisuustiedote	keep	real compound
+videochatti	keep	established loan, Finnish form
+ihovaurio	keep	real compound
+hyvinvointivaikutus	keep	real compound
+rippijuhla	keep	real compound (confirmation party)
+veroeuro	keep	real compound
+yhdistystiedote	keep	real compound
+tarotkortti	keep	ordinary compound; hyphenated spelling is a variant of the same word
+keinottelu	keep	established noun meaning speculation
+läpä	merge:läppä	wrong stem; läpät and läpällä are forms of läppä
+vimpain	keep	real word for a gadget
+Myyrmäki	pending-names	place name (district of Vantaa)
+lyhentämätön	keep	established adjective meaning undiminished or unabridged
+musiikkitiedosto	keep	transparent compound in real use
+kehittynyt	keep	participle naming a quality (advanced); comparative belongs here
+parabeeni	keep	established loan noun
+rasvasolu	keep	real compound
+lainsäädäntömuutos	keep	real compound
+meriympäristö	keep	real compound
+näppis	keep	established colloquial word of its own for keyboard
+sunni	keep	established loan noun
+hampaaton	keep	adjective meaning toothless
+kasvispihvi	keep	real compound
+kulunut	keep	participle naming a quality (worn, past)
+taintua	merge:taitaa	tainnu and tainu are colloquial forms of taitaa (tainnut)
+ulkokaluste	keep	real compound
+viljelysmaa	keep	real compound
+elintoiminto	keep	real compound
+merkkivaate	keep	real compound
+neuvottelutaito	keep	real compound
+sosiaaliasia	keep	real compound
+talousongelma	keep	real compound
+ympäristökunta	keep	real compound meaning surrounding municipality
+rahoitusriski	keep	real compound
+tuloluokka	keep	real compound
+etenevä	keep	participle naming a quality (progressive)
+korkosijoitus	keep	real compound
+perintötekijä	keep	real compound meaning gene or hereditary factor
+kalatuote	keep	real compound
+aluekehittäminen	keep	-minen noun inside a compound stays
+tautitapaus	keep	real compound
+huuru	keep	basic noun for mist or fumes
+junavuoro	keep	real compound
+mittaustieto	keep	real compound
+paikallisyhteisö	keep	real compound
+tuntinopeus	keep	real compound
+ydinprosessi	keep	real compound meaning core process
+ylioppilasjuhla	keep	real compound, correct singular of ylioppilasjuhlat
+intiimialue	keep	real compound, correct basic form
+kalveta	keep	real verb (kalpenee, kalpeni)
+maalitykki	keep	real compound noun (goal scorer), mistagged only
+poskiontelo	keep	real compound (sinus)
+pussuka	merge:pussukka	Wrong stem: the basic form is pussukka (genitive pussukan, partitive pussukkaa, as in the examples).
+ristiriitatilanne	keep	real compound
+syyttömyys	keep	derived noun (innocence)
+testausseloste	keep	real compound (test report)
+aamu-tv	keep	everyday compound with lower-case tv
+anaaliseksi	keep	real compound, correct basic form
+bikinikuva	keep	real compound
+huippuostaja	keep	real compound
+jälkeenjäänyt	keep	participle naming a quality
+kerjetä	keep	colloquial verb, variant of keretä
+kippura	keep	real noun (kippurassa); Kippur hits are minor noise
+kuljetusajoneuvo	keep	real compound
+metsävara	keep	real compound, mostly used in plural
+sarjapiste	keep	real compound (league point)
+torkku	merge:torkut	the nap sense is a plural word and the main use
+ulkoasia	keep	real compound, mostly used in plural
+hallintotehtävä	keep	real compound
+houkuttelu	keep	derived noun in -u, not -minen
+luonteinen	keep	real adjective (-luonteinen, rauhallisen luonteinen)
+rekisteröity	keep	participle naming a person (data subject)
+hiukkaspäästö	keep	real compound
+palveluasunto	keep	real compound
+piidioksidi	keep	real compound (silicon dioxide)
+syvänne	keep	real noun (deep, trench)
+tuomiopiiri	keep	real compound (jurisdiction)
+äärilaita	keep	real compound (extreme)
+joustamaton	keep	real adjective (inflexible)
+lisäresurssi	keep	real compound
+opiskelumahdollisuus	keep	real compound
+rekisteriongelma	keep	real compound (registry problem)
+lihakeitto	keep	real compound (meat soup)
+luoteisosa	keep	real compound
+muistipaikka	keep	real compound (memory slot)
+taiteenala	keep	real compound (art form)
+veriarvo	keep	real compound, correct basic form
+virpoa	keep	separate verb (Palm Sunday custom); forms fit
+allergiaoire	keep	real compound
+millisekunti	keep	standard unit word, correct form
+pukinkontti	keep	established compound
+puupolttoaine	keep	real compound
+salami	keep	ordinary noun; only the verb tag is wrong
+koukero	keep	real noun, correct basic form
+musiikkiluokka	keep	real compound
+perusterve	keep	real compound adjective
+perusvapaus	keep	real compound
+tilukset	keep	plural word for lands or estate
+työllistymismahdollisuus	keep	real compound
+arkailla	keep	verb with its own ending
+hajusteeton	keep	derived adjective, correct form
+kannatusilmoitus	keep	real compound
+kansankieli	keep	real compound
+keittiötarvike	keep	real compound
+maailmanmestaruuskisa	keep	real compound, correct singular
+peliminuutti	keep	real compound
+sytytin	keep	noun (igniter); only the verb tag is wrong
+säätöventtiili	keep	real compound noun
+tekijänoikeuskorvaus	keep	real compound
+terveydenhoitosäätiö	keep	transparent real compound
+kevytmetallivanne	keep	real compound
+lehtimyymälä	keep	real compound
+mikrobilääke	keep	real compound
+tekstitaito	keep	real compound
+uniongelma	keep	real compound
+euroseteli	keep	real compound
+ruokavalinta	keep	real compound
+sydänsuru	keep	real compound
+taitamaton	keep	derived adjective, correct form
+alkutekijä	keep	real compound, also used in idioms
+liitäntälaite	keep	real compound (ballast or driver)
+myyntilista	keep	real compound
+tapahtumatieto	keep	real compound
+kotikeittiö	keep	real compound
+nimikirjain	keep	real compound
+rantamaisema	keep	real compound, correct basic form
+sivukatu	keep	real compound, correct basic form
+kreivitär	keep	countess, a dictionary headword; only the POS tag is wrong
+vikatilanne	keep	real compound
+ihmisravinto	keep	real compound, mostly in the translative
+kaislikko	keep	ordinary word
+seksitauti	keep	everyday compound
+useinmiten	merge:useimmiten	misspelling of useimmiten (mostly), which dictionaries list as its own headword
+äänentoistolaite	keep	real compound
+analogi	keep	established loan, correct basic form
+lahjatavara	keep	real compound
+laskin	keep	ordinary word (calculator)
+lukulista	keep	real compound
+puolituntinen	keep	dictionary word for a half-hour period; only the POS tag is wrong
+hälytysääni	keep	real compound; only the POS tag is wrong
+opiskelijapalvelu	keep	real compound
+saunoja	keep	agent noun from saunoa
+sähköajoneuvo	keep	real compound
+karkelo	keep	real word (revelry, festivities)
+lokitieto	keep	real compound (log data)
+osakesijoitus	keep	real compound
+paraatipaikka	keep	real compound (prime spot)
+vierusta	keep	real word; the "vier" forms are foreign noise
+kuumasinkitä	keep	real verb (to hot-dip galvanise); participle forms belong to it
+markkinointipalvelu	keep	real compound
+teoriatunti	keep	real compound
+tähtiluokittain	keep	regular adverb (by star rating); only the POS tag is wrong
+vuorosana	keep	ordinary word (line in a play)
+yläkaappi	keep	real compound
+berberi	keep	Berber, a real word
+hermopääte	keep	real compound (nerve ending)
+käyttölaite	keep	real technical compound; only the POS tag is wrong
+sairastapaus	keep	real compound
+vesinäyte	keep	real compound
+vänkätä	merge:vängätä	wrong stem; the infinitive takes the weak grade (vängätä, vänkään)
+asuntotontti	keep	real compound
+kadunkulma	keep	real compound
+koulusurma	keep	real compound
+lähdevesi	keep	real compound; only the POS tag is wrong
+nykykieli	keep	real compound
+sloveeni	keep	the Slovene language; the noun is correct despite the verb tag
+tapas	keep	established loan; tapakset and tapaksia are its regular forms
+vinksahtaa	keep	real verb; vinksahtanut is its participle
+kausittain	keep	established adverb
+pieneläin	keep	real compound
+rautatiekuljetus	keep	real compound
+univaikeus	keep	real compound
+hyödyntämismahdollisuus	keep	real compound
+kuukautiskipu	keep	real compound
+liikennerikkomus	keep	real compound
+lisätoimenpide	keep	real compound noun; the verb tag is wrong
+puolueraja	keep	real compound
+sähkölämmitin	keep	real compound noun; the verb tag is wrong
+lohkoperuna	keep	real compound
+perheenyhdistäminen	keep	established term for family reunification
+suhteellisuusperiaate	keep	real compound
+veroasia	keep	real compound
+kanafilee	keep	real compound; correct basic form
+lihassolu	keep	real compound
+teknologiaratkaisu	keep	real compound
+joulunpyhä	keep	real compound
+keskustanuori	keep	member of the youth wing of a parliamentary party
+liitekuvio	keep	real compound used for appendix figures
+muutospaine	keep	real compound
+pelikuva	keep	real compound
+pientuottaja	keep	real compound
+ryhmävaraus	keep	real compound
+natiivi	keep	established loan
+verkkoasetus	keep	real compound
+puolituttu	keep	established word for an acquaintance
+purutabletti	keep	real compound
+reformoida	merge:reformoitu	the forms shown are the adjective reformoitu (Reformed)
+tyydyttymätön	keep	established adjective
+työkiire	keep	real compound
+valmistusaine	keep	real compound
+keskitalvi	keep	real compound
+perusparantaa	keep	real verb; the -minen forms belong to it
+sisäsivu	keep	real compound
+työpäiväkorjattu	keep	established statistical adjective (working-day adjusted)
+etnisesti	keep	established adverb
+potilasryhmä	keep	real compound, forms fit
+sertifioitu	keep	participle naming a quality (certified)
+suosionosoitus	keep	real compound, applause
+unirytmi	keep	real noun, sleep rhythm; verb tag is wrong
+lämpöaste	keep	real compound, degree above zero
+ottelutapahtuma	keep	real compound, match event
+pohjatieto	keep	real compound, background knowledge
+puutarhatyö	keep	real compound, gardening work
+saniteettitila	keep	real compound, sanitary facility
+siirtotyöläinen	keep	real word, migrant worker
+sijoituspalvelu	keep	real compound, investment service
+veronkevennys	keep	real compound, tax cut
+betoniseinä	keep	real compound, concrete wall
+näytesivu	keep	real compound, sample page; correct singular
+seinäelementti	keep	real compound, wall element
+sivistyneesti	keep	adverb built with an ending
+takasali	keep	real compound, back room
+tunnusteko	keep	real word, sign or miracle
+ulkomailla	keep	fixed adverb form, "abroad"
+alkuperäisasukas	keep	real compound, indigenous inhabitant
+kutsumaton	keep	adjective, uninvited
+syrjäkylä	keep	real compound, remote village
+tomaattipyre	keep	real compound, tomato purée
+uskontotiede	keep	real compound, religious studies
+virkamieslaki	keep	real compound, civil service act
+demoni	keep	established loan, demon
+pohjantähti	keep	Polaris, a real compound
+sopukka	keep	real word, nook
+nettipalsta	keep	real compound, online forum
+opetuspalvelu	keep	real compound, education service
+osinkotulo	keep	real compound, dividend income
+vatupassi	keep	everyday word, spirit level
+ympäristötavoite	keep	real compound, environmental goal
+opetustunti	keep	real compound, lesson hour
+taustajoukko	keep	real compound, support group
+ulkorata	keep	real compound, outdoor track
+vuorotteluvapaa	keep	real compound, job alternation leave
+aluetaso	keep	real compound, regional level
+harkitsematon	keep	adjective, ill-considered
+ikiaika	keep	real word, seen in ikiajoiksi and ikiajat
+kasviuute	keep	real compound, correct basic form
+liikuntatiede	keep	real compound (field of study), singular is the headword
+lisähaaste	keep	real compound
+omakotirakentaja	keep	real compound
+päästöraja	keep	real compound
+kuulopuhe	keep	real word (hearsay), correct basic form
+liittyjä	keep	derived noun (one who joins), correct basic form
+muunnin	keep	noun "converter"; only the tag is wrong
+myöhäisilta	keep	real compound
+rahoitusjärjestely	keep	real compound
+uutisotsikko	keep	real compound
+hopeoida	keep	verb "to silver-plate", correct infinitive of hopeoitu
+opiskelijajäsen	keep	real compound
+ranskanperuna	keep	real compound, singular is the headword
+sisäkkäinen	keep	real adjective (nested)
+teollisuustuote	keep	real compound
+vinoutua	keep	verb with its own ending, correct infinitive
+depottabletti	keep	noun (depot tablet); only the tag is wrong
+hallintopalvelu	keep	real compound; only the tag is wrong
+huoltokustannus	keep	real compound
+häävieras	keep	real compound
+käyttökulu	keep	real compound
+länsinaapuri	keep	real compound
+nielurisa	keep	real word (tonsil)
+perusliike	keep	real compound
+rahapelaaminen	keep	-minen noun inside a compound stays
+sähkökeskus	keep	real compound
+ympäristövaatimus	keep	real compound
+epäsuosittu	keep	adjectival participle naming a quality
+jäsentieto	keep	real compound, correct singular
+osallistujamaa	keep	real compound
+syysilta	keep	real compound
+masennusoire	keep	real compound
+muussata	keep	real verb (to mash)
+rotari	keep	established word for a Rotary member
+tarjouspyyntöasiakirja	keep	real compound
+arvotavara	keep	real compound
+kreemi	keep	noun (cream filling); only the tag is wrong
+plakkari	keep	colloquial word with its own form, correct basic form
+terveysasia	keep	real compound
+tullialue	keep	real compound, "customs territory", correct basic form
+allergisoida	keep	real verb; the forms are its conjugation and participle
+jalkaväkirykmentti	keep	real compound noun, "infantry regiment"; only the tag is wrong
+kaheli	keep	colloquial word for a crazy person with no standard twin
+oheispalvelu	keep	real compound, "ancillary service"
+rinnus	keep	real word, "front of a garment at the chest", correct basic form
+valmennettava	keep	participle naming a person, "coachee"
+ennakkoäänestyspaikka	keep	real compound, "advance polling station"
+ensitapaaminen	keep	compound of tapaaminen in its own sense of a meeting
+juhlavieras	keep	real compound, "party guest"
+kotiutus	keep	real noun, "discharge; repatriation of funds"
+kuormitustekijä	keep	real compound, "stress factor"
+kätönen	keep	diminutive of käsi with its own dictionary headword
+potilasasiakirja	keep	real compound, "patient record"
+sisustusmateriaali	keep	real compound, "interior material"
+tiedustelutieto	keep	real compound, "intelligence information"
+yhteisöjäsen	keep	real compound, "corporate or organisation member"
+juhlaväki	keep	real compound, "festive crowd"; only the tag is wrong
+lapsellisesti	keep	adverb built with an ending, "childishly"
+losjoni	keep	established loan and correct Finnish word for lotion
+myöhästyminen	keep	countable sense of its own (a late arrival, a recorded lateness), shown by the plural forms
+naapuritalo	keep	real compound, "neighbouring house"
+rationaalisesti	keep	adverb built with an ending, "rationally"
+talkoovoima	keep	real compound, mostly used in the form talkoovoimin
+titaanidioksidi	keep	real compound, "titanium dioxide"
+asiakasprojekti	keep	real compound, "client project"
+heinähattu	keep	real word, a mocking term for a country bumpkin
+kellaritila	keep	real compound, "basement space"
+kerrannaisvaikutus	keep	real compound, "multiplier effect"
+pelilaite	keep	real compound, "gaming device"
+ihmismassa	keep	real compound, "mass of people"
+ilmahyökkäys	keep	real compound, "air strike"
+lisämukavuus	keep	real compound, "extra comfort or amenity"
+loppulukema	keep	real compound, "final score"
+nimettömästi	keep	adverb built with an ending, "anonymously"
+perintäkulu	keep	real compound, "collection cost"
+seinusta	keep	real word, "area beside a wall"
+talvivaate	keep	real compound, "winter garment"
+yksityistalous	keep	real compound, "private household"
+aperitiivi	keep	established loan, "aperitif"
+halpis	keep	colloquial noun for a cheap product; halpikset is its plural
+menettelysääntö	keep	real compound, mostly used in the plural
+pensaikko	keep	ordinary word for thicket
+toimintamaa	keep	real compound, country of operation
+turvallisuusjohtaminen	keep	-minen noun inside an established compound
+vammaisetuus	keep	real compound, disability benefit
+yksityisyysasetus	keep	real compound, privacy setting
+hiirimatto	keep	ordinary word for mouse mat
+kaavoituspalvelu	keep	real compound, planning services
+kerettiläinen	keep	ordinary word for heretic
+lähetin	keep	correct basic form of lähettimen, transmitter
+lähioikeus	keep	legal term, related rights
+messuvieras	keep	real compound, fair visitor
+nominatiivi	keep	grammatical term
+näyttölaite	keep	real compound, display device
+pakkasaste	keep	ordinary word for degree of frost
+tehtäväpaketti	keep	real compound, task package
+uutisryhmä	keep	real compound, newsgroup
+aluetieto	keep	real compound, regional data
+asiakaskohtaaminen	keep	-minen noun inside a compound, customer encounter
+asiattomuus	keep	derived noun, inappropriate behaviour or remark
+leikkijä	keep	derived agent noun, one who plays
+liikennehanke	keep	real compound, transport project
+miljardiluokka	keep	real compound, billion-scale class
+oppimisratkaisu	keep	real compound, learning solution
+paikoittain	keep	adverb, in places
+räjähdysvaarallinen	keep	ordinary adjective, explosive hazard
+talvitie	keep	real word, winter road; surname and street uses aside
+toimitilarakentaminen	keep	-minen noun inside a compound
+eho	keep	basic adjective behind the comparative forms ehompi and ehompana
+epäkunto	keep	dictionary headword, used in epäkunnossa and epäkuntoon
+julkaisuhetki	keep	real compound, time of publication
+kulttimaine	keep	real compound, cult reputation
+ohuelti	keep	adverb, thinly
+räiskyä	keep	correct verb behind räiskyy and räiskyvä
+työttömyysprosentti	keep	everyday compound, unemployment rate
+etupiiri	keep	ordinary word for sphere of interest
+kulkutie	keep	real compound, passageway
+marjapensas	keep	ordinary word for berry bush
+multimediaviesti	keep	real compound, multimedia message
+tietoisuustaito	keep	real compound (mindfulness skill); singular is the basic form
+vakuutuspalvelu	keep	real compound
+varjostin	keep	ordinary word (lampshade)
+älypuhelinmarkkinat	keep	compound of plural word markkinat
+laitteistoajuriongelma	drop	occurs only in repeated spam template text
+nollaenergiarakentaminen	keep	-minen inside a compound stays
+surunvalittelu	keep	real noun (condolence); basic form correct
+varhaisnuori	keep	real compound (pre-teen)
+ylijäänyt	keep	participle used as a quality (left over)
+ympäristöolosuhde	keep	real compound; basic form correct
+lisävuosi	keep	real compound (extra year)
+maahanmuuttajanainen	keep	real compound
+näre	keep	real noun (young spruce; also in an idiom)
+sopimusvelvoite	keep	real compound
+takuuasia	keep	real compound
+urheiluvamma	keep	real compound
+yllytys	keep	real noun (incitement)
+autoluokka	keep	real compound
+ensitieto	keep	real compound (initial information)
+kaivu	keep	real noun (digging), accepted variant beside kaivuu
+laksatiivi	keep	established loan
+suunnittelutehtävä	keep	real compound
+televerkko	keep	real compound
+valtasuhde	keep	real compound
+keskittymisvaikeus	keep	real compound
+kirjoittamaton	keep	adjective naming a quality (unwritten)
+kriisialue	keep	real compound
+lykky	keep	real word (luck)
+materiaalivirta	keep	real compound
+pakettiloma	keep	real compound
+tekonivel	keep	real compound (artificial joint)
+varaustilanne	keep	real compound
+annospala	keep	real compound
+rakettitiede	keep	real compound
+sivusauma	keep	real compound
+ällikkä	keep	dictionary headword, used in the idiom ällikällä
+fotoni	keep	established loan
+hittibiisi	keep	real colloquial compound
+hygieniavaatimus	keep	real compound
+postinumeroalue	keep	real compound
+taustavalaista	keep	real compound verb ("backlight"); taustavalaistu is its form
+transrasva	keep	ordinary compound, "trans fat"
+viherrakentaminen	keep	-minen inside a compound stays; the field of green construction
+webbisivu	keep	everyday compound, "web page"
+kanamuna	keep	ordinary compound, "hen's egg"
+kodintekstiili	keep	ordinary compound, "home textile"
+laskutuspalvelu	keep	real compound noun, "invoicing service"; the verb tag is wrong
+partneripäivä	keep	real compound, "partner day"
+ajovaruste	keep	real compound, "riding or driving gear"
+erovuoroinen	keep	established term for a member due to retire by rotation
+henkilöstöresurssi	keep	ordinary compound, "human resource"
+liikuntaelinsairaus	keep	real compound, "musculoskeletal disease"
+timmi	keep	colloquial word, "toned, fit"; the verb tag is wrong
+korkotulo	keep	ordinary compound, "interest income"
+protoni	keep	established loan, "proton"
+seksihalu	keep	ordinary compound, "sex drive"
+tulovirta	keep	real compound, "income stream"
+vientiyritys	keep	ordinary compound, "export company"
+viinamäki	keep	real word, "vineyard" (biblical or old-fashioned)
+ympärysvalta	merge:ympärysvallat	plural with its own meaning, the Entente powers; all the listed forms are plural
+herrasväki	keep	real word, "gentry"
+hiilipäästö	keep	ordinary compound, "carbon emission"
+itämaat	keep	"the Orient", a plural with its own meaning
+mantu	keep	real word for land or soil, as in "maat ja mannut"
+mobilisti	keep	real word for a vintage vehicle enthusiast
+irtokarkki	keep	everyday compound, "pick-and-mix candy"
+kehittämistoimi	keep	ordinary compound, "development measure"
+kuluttajasuojalaki	keep	ordinary compound, "consumer protection act"
+omistajakunta	keep	real word, "body of owners"
+sairaustapaus	keep	ordinary compound, "case of illness"
+sankarihauta	keep	established compound, "war grave"
+tukitoimenpide	keep	ordinary compound, "support measure"
+johtaminen	keep	has its own sense, "management, leadership" as a field
+käyntiääni	keep	real compound, "running noise"; the verb tag is wrong
+lauluyhtye	keep	ordinary compound, "vocal ensemble"; the verb tag is wrong
+siviiliuhri	keep	ordinary compound, "civilian casualty"
+tsatsiki	keep	established loan, "tzatziki"
+virhetilanne	keep	ordinary compound, "error situation"
+harjoituspeli	keep	ordinary compound, "practice game"
+johdin	keep	real word, "conductor, wire"
+paneroida	keep	real verb; the forms are its participles and conjugations
+päivähoitopalvelu	keep	real compound, correct basic form
+tulotieto	keep	real compound, correct basic form
+työsuhdeasia	keep	real compound, correct basic form
+aikuiskasvatustiede	keep	name of a discipline; only the tag is wrong
+edessäpäin	keep	dictionary adverb
+juoksuhauta	keep	real compound (trench)
+piruuttaan	keep	fixed adverb, "just for the devil of it"
+taustamuuttuja	keep	real compound, correct basic form
+anteeksisaaminen	keep	compound -minen noun meaning forgiveness, with no single-word verb to merge into
+kolmekymppiä	keep	colloquial expression for thirty years of age
+pienhankinta	keep	real compound, correct basic form
+pihasauna	keep	real compound, correct basic form
+elämänarvo	keep	real compound, correct basic form
+erityistilaisuus	keep	real compound, correct basic form
+internet-käyttäjä	keep	real compound, correct basic form
+katakombi	keep	real word, correct basic form
+kehitystyökalu	keep	real compound, correct basic form
+laatuongelma	keep	real compound, correct basic form
+palestiinalaisalue	keep	real compound, correct basic form
+perunalastu	keep	real compound, correct basic form
+ajovakaus	keep	real compound noun; only the tag is wrong
+kerhonohjaaja	keep	real compound, correct basic form
+sitsi	merge:sitsit	student dinner party is a plural-only word, and all the listed forms are plural
+tomaattisose	keep	real compound noun; only the tag is wrong
+idealisti	keep	real noun; only the tag is wrong
+kaasukammio	keep	real compound, correct basic form
+niitti	keep	real word (stud, rivet)
+nukkumatti	keep	the sandman, an established word
+vastapalvelus	keep	real compound, correct basic form
+verisesti	keep	dictionary adverb
+allergiatestattu	keep	participial adjective naming a quality
+inaktivoida	keep	real verb, correct basic form
+jolla	keep	real noun (dinghy)
+kaapelitelevisio	keep	real compound noun; only the tag is wrong
+karamellisoida	keep	real verb, correct basic form
+kosteusongelma	keep	real compound, correct basic form
+pikkukala	keep	real compound, correct basic form
+pullakahvi	keep	real compound, correct basic form
+tehtävämoniste	keep	real compound, "exercise handout"; tag is wrong but the lemma is right
+varpaankynsi	keep	real compound, "toenail"
+vuosineljänneksittäin	keep	real adverb, "quarterly"
+alkuvalmistelu	keep	real compound, "initial preparation"
+erikielinen	keep	real adjective, "in different languages"
+kiksi	keep	colloquial noun, "a kick, thrill", with no exact standard twin
+lärvi	keep	slang noun for face, also in "vetää lärvit"
+mainosmateriaali	keep	real compound, "advertising material"
+markkinointitoimenpide	keep	real compound, "marketing measure"
+sukupuolihormoni	keep	real compound, "sex hormone"
+sähkönmyyjä	keep	real compound, "electricity seller"
+ulkoilumahdollisuus	keep	real compound, "outdoor recreation opportunity"
+yleistavoite	keep	real compound noun, "general objective"
+anamneesi	keep	established medical term, "patient history"
+asuntoasia	keep	real compound, "housing matter"
+kulttuuripoliittinen	keep	real adjective, "relating to cultural policy"
+lähikaupunki	keep	real compound, "nearby town"
+saippuavesi	keep	real compound, "soapy water"
+aluerakentaminen	keep	-minen noun inside an established compound, "area construction"
+armoitettu	keep	participle naming a quality, "gifted"
+kasinopeli	keep	real compound, "casino game"
+kyykäärme	keep	real compound, "viper"
+laidunmaa	keep	real compound, "pasture land"
+liikennekäyttäytyminen	keep	-minen noun inside an established compound, "traffic behaviour"
+orjantappura	keep	real noun, "thorn bush"
+palosuojata	keep	real verb, "to fireproof"; the participle forms belong to it
+terveysvaara	keep	real compound, "health hazard"
+vaateostos	keep	real compound, "clothes purchase"
+yöpyjä	keep	derived noun, "overnight guest"
+arkirutiini	keep	real compound, "daily routine"
+arpapeli	keep	real compound, "game of chance, lottery"
+kuntotaso	keep	real compound, "fitness level"
+perinnemaisema	keep	real compound, "traditional landscape"
+syvämeri	keep	"deep sea", the basic form behind syvänmeren
+tutkintotavoitteinen	keep	real adjective, "degree-seeking"
+vedin	keep	real noun, "handle, knob"
+väestötutkimus	keep	real compound, "population study"
+äänihuuli	keep	real compound, "vocal cord"
+ihmiskohtalo	keep	real compound, "human fate"
+jalkapallofani	keep	real compound, "football fan"
+statisti	keep	Real noun (an extra); the examples use it correctly
+talousjäte	keep	Established compound
+eurokolikko	keep	Real compound
+pikkutavara	keep	Real compound
+rautatieläinen	keep	Real noun for a railway worker
+torjuntatoimi	keep	Real compound; basic form is correct
+täytteinen	keep	Real adjective (filled with something)
+vuoristomaisema	keep	Real compound
+lääkelaki	keep	Real compound (the Medicines Act)
+pörssiosake	keep	Real compound
+viikkotiedote	keep	Real compound noun despite the verb tag
+xenon-valo	keep	Everyday compound
+aateloida	keep	Real verb (to ennoble)
+haroa	keep	Real verb (to grope, to rake with the fingers)
+jatko-opinto	keep	Real compound, mostly used in the plural
+kuvalinkki	keep	Real compound noun
+mikrokuituliina	keep	Real compound
+puupelletti	keep	Real compound
+säteilylämmitin	keep	Real compound noun
+tuotehaku	keep	Real compound (product search)
+vesileikki	keep	Real compound
+elinkaaripalvelu	keep	Real compound (lifecycle service)
+gratinoida	keep	Real verb; the participle forms belong to it
+ihmisapina	keep	Established compound (great ape)
+kirkkopalvelu	keep	Real compound
+opetustehtävä	keep	Real compound
+tiedontuottaja	keep	Real compound
+kotiläksy	keep	Common compound
+televisiopalvelu	keep	Real compound
+aamutoimi	keep	Real compound, mostly used in the plural
+alaluomi	keep	Real compound (lower eyelid)
+asiakaspalvelutehtävä	keep	Real compound
+ennakkotilaaja	keep	Real compound
+hauli	keep	Real noun (shotgun pellet)
+laitehankinta	keep	Real compound
+lapsipotilas	keep	Real compound
+parkkiruutu	keep	Common compound
+sipoolainen	keep	Word for a person or thing from Sipoo, built with an ending
+valmistuskustannus	keep	Real compound
+yrittäjämäinen	keep	real adjective built with an ending
+puristin	keep	correct nominative of puristimen, puristimet (a press or clamp)
+ampumatarvike	keep	real compound, correct singular
+arvonalentuminen	keep	established accounting term (impairment), compound
+kermaviilikastike	keep	real compound
+lapsettomuushoito	keep	real compound
+leikkauslista	keep	real compound
+maantiepyöräily	keep	name of a sport, compound
+sanailla	keep	verb with its own ending
+sydänvaiva	keep	real compound
+ulkonurkka	keep	real compound
+yksityiskoti	keep	real compound
+elokuvahistoria	keep	real compound
+käyttäjäkeskeinen	keep	real compound adjective
+antistaattinen	keep	established loan adjective
+karaventtiili	keep	real technical compound, correct singular
+kehittämismahdollisuus	keep	real compound
+pääomasuojattu	keep	participle naming a quality of investment products
+pölyhiukkanen	keep	real compound
+ruokatarvike	keep	real compound
+telkka	keep	established colloquial word for television
+tilitapahtuma	keep	real compound
+turmapaikka	keep	real compound (accident site)
+vaaliuurna	keep	real compound
+arki-ilta	keep	real compound
+juhlavaate	keep	real compound
+lyijytön	keep	adjective built with an ending
+opetusväline	keep	real compound
+psykoanalyyttinen	keep	established adjective
+ruuhkavuosi	keep	real compound, singular is correct
+suosikkilista	keep	real compound
+suunnitteluperiaate	keep	real compound
+tekstiviestitse	keep	established adverb
+yöpaida	merge:yöpaita	wrong stem taken from the weak grade
+ajokone	keep	real compound (forwarder)
+energiatuote	keep	real compound
+henkilövalinta	keep	real compound
+huomisaamu	keep	real compound
+lähettyville	keep	fixed adverb and postposition form
+mukulakivikatu	keep	real compound
+muodoton	keep	real adjective (dictionary headword); only the POS tag is wrong
+näyttämötaide	keep	real compound noun
+polttoainekulu	keep	real compound, usually plural in use
+pääomalaina	keep	real compound (capital loan)
+rispaantua	keep	verb with its own ending (to fray)
+tietojärjestelmäpalvelu	keep	real compound
+ajoreitti	keep	real compound noun
+edellisilta	keep	real compound (the previous evening)
+jalkapalloliiga	keep	real compound
+korkomeno	keep	real compound (interest expense)
+luonnonkukka	keep	real compound (wildflower)
+pikkusuolainen	keep	established word for a savoury snack
+silmäpussi	keep	real compound (bag under the eye)
+söötti	keep	colloquial word with its own form (cute)
+viimeistelytyö	keep	real compound
+ehdollistua	keep	verb (to become conditioned)
+kuolain	keep	real noun (horse's bit)
+nuolija	keep	agent noun from nuolla (licker)
+opiskelijatiimi	keep	real compound
+ovenpieli	keep	real compound (doorjamb)
+pelikassa	keep	real compound (bankroll)
+seurapiiri	keep	real compound (social circles)
+tietovirta	keep	real compound (data flow)
+viitetieto	keep	real compound (reference data)
+hoitokustannus	keep	real compound
+jäljittely	keep	real noun (imitation); only the POS tag is wrong
+makarooni	keep	established loan
+metsätaloustuottaja	keep	real compound (forestry producer)
+mielipite	merge:mielipide	wrong stem of mielipide (opinion)
+polygoni	keep	established loan (polygon)
+reittipiste	keep	real compound (waypoint)
+roolipelata	keep	verb; the -minen forms belong under it
+röntgensäde	keep	real compound (X-ray)
+tehtävävihko	keep	real compound (workbook)
+tuhannesti	keep	fixed adverb (kiitos tuhannesti)
+ulosottolaki	keep	real compound (enforcement law)
+yhdyskuntatekninen	keep	real adjective (municipal engineering)
+yrityssalaisuus	keep	real compound (trade secret)
+asiakaspalvelutilanne	keep	real compound
+fileoida	keep	real verb "to fillet", correct infinitive
+hankintalista	keep	real compound, "shopping or acquisition list"
+hanttihomma	keep	established compound, "odd job"
+kansalaisvaikuttaminen	keep	-minen noun inside a compound, "civic participation"
+kirjelähetys	keep	real compound, "letter item"
+kuntatoimija	keep	real compound, "municipal actor"
+lähdetieto	keep	real compound, "source information"
+perheongelma	keep	ordinary compound, "family problem"
+rippikirja	keep	real compound, historical parish register
+tutkimustarve	keep	real compound, "research need"
+veroseuraamus	keep	real compound, "tax consequence"
+yökylä	keep	established word, as in "yökylässä" (sleepover)
+kasvitiede	keep	"botany", a noun despite the verb tag
+laajakaistapalvelu	keep	real compound, "broadband service"
+louhintatyö	keep	real compound, "excavation work"
+päätulos	keep	real compound, "main result"
+rutinoitua	keep	real verb "to become practised", correct infinitive
+sytostaatti	keep	real noun, "cytostatic drug"
+urapalvelu	keep	real compound, "career service"
+harrastusväline	keep	real compound, "hobby equipment"
+hykerryttää	keep	real verb "to delight", correct infinitive
+ilmastoasia	keep	real compound, "climate matter"
+jatkopeli	keep	real compound, "playoff game"
+kemikaalitieto	keep	real compound, "chemical information"
+kulutuskäyttäytyminen	keep	-minen noun inside a compound, "consumer behaviour"
+läppäventtiili	keep	real compound, "butterfly or flap valve"
+omeletti	keep	established loan, "omelette"
+pakotelista	keep	real compound, "sanctions list"
+sukupuolittua	keep	real verb "to become gendered", correct infinitive
+vakuutusasia	keep	real compound, "insurance matter"
+betonipinta	keep	real compound, "concrete surface"
+elintoiminta	keep	real compound, "vital function"
+isännöintipalvelu	keep	real compound, "property management service"
+jumalankuva	keep	real compound, "image of God, idol"
+kannatusluku	keep	real compound, "support rating"
+kriisinhallintaoperaatio	keep	real compound, "crisis management operation"
+kulttuuripiiri	keep	real compound, "cultural sphere"
+lahjapaperi	keep	real compound, "wrapping paper"
+lempimusiikki	keep	real compound, "favourite music"
+näidenkin	merge:tämä	plural genitive of the demonstrative tämä with the add-on -kin
+osakilpailuvoitto	keep	real compound
+parasympaattinen	keep	real adjective
+ruu	merge:ruukki	wrong stem; "ruukin" is the genitive of ruukki
+saama	merge:saada	agent participle of saada
+saapuminen	merge:saapua	-minen noun with no sense of its own
+seuratoimija	keep	real compound
+tsemppata	keep	colloquial verb in real use
+Väli-Suomi	pending-names	place name
+kefiri	merge:kefiiri	misspelling of the established loan kefiiri
+käsitteli	merge:käsitellä	past tense form of the verb
+lisätienesti	keep	real compound
+lupapalvelu	keep	real compound
+nmlkj	drop	code or spam string
+osmana	merge:osmani	wrong stem; "osmanien" is from osmani
+ranskalaiset	merge:ranskalainen	partitive plural of ranskalainen
+seitti	keep	real noun
+terveä	merge:terve	comparative and superlative of terve
+elintarvikelisäaine	keep	real compound
+henkilötiedot	merge:henkilötieto	plural of henkilötieto, treated like tiedot
+iiiä	drop	Roman numeral III
+jokkta	merge:joka	colloquial or misspelled form of jotka
+kaavailu	keep	real noun
+kaverei	merge:kaveri	plural stem of kaveri
+kuninka	merge:kuningas	wrong stem of kuningas
+liesivahti	keep	real compound
+mikromuovi	keep	real compound
+ominaisuustieto	keep	real compound
+piirakkavuoa	merge:piirakkavuoka	wrong stem of piirakkavuoka
+pikkutunti	keep	real compound, mostly used in the plural
+rakentamiskustannus	keep	real compound
+sieppata	keep	real verb
+sopimusasia	keep	real compound
+taitelija	merge:taiteilija	misspelling of taiteilija
+työpajankatu	drop	street name
+yksityismetsä	keep	real compound
+Manner-Eurooppa	pending-names	place name
+ammattieettinen	keep	real adjective
+arkiaskare	keep	real compound
+emaloida	keep	real verb
+finnmatka	drop	broken singular of a tour operator's name (Finnmatkat), a company brand
+hujaus	keep	Real noun, common in "hujauksessa"
+kakkosluokka	keep	Real compound
+kannattajakortti	keep	Real compound
+kilpailijama	merge:kilpailijamaa	Wrong stem
+lääkekorvaus	keep	Real compound
+maahanmuuttoasia	keep	Real compound
+nuuskata	keep	Real verb; the -minen forms belong to it
+pihapeli	keep	Real compound
+sprinti	merge:sprintti	Wrong stem taken from weak-grade forms
+stressitilanne	keep	Real compound
+tapaama	merge:tavata	Verb form of tavata
+toimistohotelleista	merge:toimistohotelli	Inflected plural
+tubi	drop	Mostly a piece of "You Tube"
+tunte	merge:tunne	Wrong stem
+vettä	merge:vesi	Partitive of vesi
+aqu	drop	Piece of foreign "aqua"
+hostellivalikoima	drop	template text from one booking site
+kirko	merge:kirkko	Wrong stem
+kokemuspiste	keep	Real compound
+korttimaksaa	merge:korttimaksaminen	Not a real verb; the compound noun is the word used
+löydettyäsi	merge:löytää	Conjugated form
+omaisuusrikos	keep	Real compound
+pesemtä	merge:pestä	Broken form of the verb
+shoppailema	merge:shoppailla	Verb form
+suvakka	drop	Derogatory political slur
+työpajatyöskentely	keep	Real compound
+tältä	merge:tämä	Case form of tämä with an add-on
+valtiojohto	keep	Real compound
+yksittäispakattu	keep	Participle naming a quality
+aavikoitua	keep	Real verb
+asiak	drop	cut-off piece; the examples do not show which word it stands for
+elasta	merge:elastaani	Wrong stem
+europeli	keep	Real compound
+jussi	drop	Mainly a person's name
+kaupungissa	merge:kaupunki	Case form
+kuunteleminen	merge:kuunnella	-minen noun without its own sense
+merkitty	merge:merkitä	Participle that only says what was done
+muuttamattoma	merge:muuttamaton	Wrong stem
+nahkatuote	keep	Real compound
+ohjatusti	keep	adverb "in a guided way", a word of its own
+ops	merge:opetussuunnitelma	abbreviation of opetussuunnitelma (opsin, ops:n)
+sijoituskiinteistö	keep	real compound, correct basic form
+suurtaka	merge:suuri	Broken stem: "suurtakaan" is the partitive of suuri with the add-on -kaan
+sähkön	merge:sähkö	genitive of sähkö in coordinated compounds
+tabasco	keep	established common noun for the hot sauce
+työtehtäviisi	merge:työtehtävä	inflected form with possessive ending
+venäläissotilas	keep	real compound
+asiakkaa	merge:asiakas	wrong stem
+ente	merge:enne	wrong stem; forms belong to enne
+helistin	keep	noun "rattle", correct basic form
+itsepalvelumajoitus	keep	real compound
+juoksukengä	merge:juoksukenkä	wrong stem
+konsulipalvelu	keep	real compound
+kukkasipuli	keep	real compound
+naftaliini	keep	real word, also in idiom "kaivaa naftaliinista"
+osallistumisesi	merge:osallistua	-minen form without its own sense, with possessive
+question	drop	English word
+rakentamisala	keep	real compound
+ratsas	merge:ratsastaa	broken lemma mixing forms; ratsasta is the most frequent
+rikostilasto	keep	real compound
+sisuuntua	keep	real verb
+sydänoire	keep	real compound
+toisista	merge:toinen	inflected form of toinen with possessive
+tulkkipalvelu	keep	real compound
+valmennustehtävä	keep	real compound
+versiota	merge:versio	partitive of versio
+viittasi	merge:viitata	past tense of viitata
+yläilma	keep	real compound, mostly used in the plural
+Vakka-Suomi	pending-names	region name
+ensivaihe	keep	real compound
+iskeea	merge:iskeeminen	cut-off stem of the adjective
+jotensakin	keep	dictionary adverb "rather, somehow"
+kontula	pending-names	district of Helsinki
+kotkantie	drop	street name
+kuvantamistutkimus	keep	real compound
+kävikö	merge:käydä	past tense with question clitic
+laajempi	merge:laaja	comparative
+lopunaja	merge:lopunaika	wrong stem
+messuilla	merge:messut	mostly the adessive of messut in compounds
+muillaka	merge:muu	forms are muillakaan, muu with case ending and -kaan
+niiia	merge:niin	drawn-out spelling of niin
+patoutua	keep	real verb with its own ending
+psykoterapeuttinen	keep	ordinary adjective
+rennompa	merge:rento	comparative of rento
+ruokatuote	keep	real compound
+sidotus	merge:sitoa	inflected forms of the participle sidottu
+siko	merge:sika	wrong stem
+tyylikkäi	merge:tyylikäs	plural stem of tyylikäs
+vatsanpohja	keep	real compound
+villivihannes	keep	real compound
+konfliktialue	keep	real compound
+mallima	merge:mallimaa	cut-off form of mallimaa
+mg:a	drop	inflected unit or letter code
+omaisuuslaji	keep	real compound
+opportunity	drop	unestablished English word
+perinte	merge:perinne	wrong stem
+perinteeksi	merge:perinne	translative of perinne
+politiikko	merge:poliitikko	misspelling of poliitikko
+resurssipula	keep	real compound
+suuremmi	merge:suuri	inflected comparative of suuri
+unohditko	merge:unohtaa	conjugated form with question clitic
+verkko-ostaminen	keep	-minen noun inside a compound stays
+yritykselle	merge:yritys	case form with possessive ending
+äänikomento	keep	real compound
+äärilämpötila	keep	real compound
+avatari	merge:avatar	standard basic form is avatar
+henkilöstövähennys	keep	real compound
+hennoa	keep	real verb, and most forms belong to it
+huomaat	merge:huomata	conjugated form with clitic
+kotiaskare	keep	real compound
+kotihoidontua	merge:kotihoidontuki	wrong stem
+laadunarviointi	keep	real compound
+liiketoimintatieto	keep	real compound
+lääkejäte	keep	real compound
+löi	merge:lyödä	conjugated form of lyödä
+mitalisija	keep	real compound
+ostettavi	merge:ostaa	participle that only says what is done
+ratkaisuvaihtoehto	keep	real compound
+reeni	merge:treeni	colloquial variant of treeni
+ryteikkö	keep	real noun, correct basic form
+sisustustavara	keep	real compound
+sähkötarvike	keep	real compound
+tapaturmavakuutuslaitos	keep	real compound
+tästä	merge:tämä	elative of the pronoun tämä, mostly with add-ons
+valin	merge:väline	mixed broken forms; the largest is valineet with missing dots
+denimi	keep	established loan
+edullisima	merge:edullinen	broken superlative form
+kotihomma	keep	real compound
+kurkkusalaatti	keep	real compound, the verb tag is wrong
+lauttaoperaattori	keep	real compound, the verb tag is wrong
+lisäpäivä	keep	real compound
+miehellä	merge:mies	adessive of mies with endings
+olisin	merge:olla	conditional form of olla
+paikallaolija	keep	established word for a person present
+sukupuoltaa	merge:sukupuoli	partitive with possessive ending, wrong stem
+suorituspaine	keep	real compound
+tehty	merge:tehdä	participle that only says what was done
+vaihdevuosioire	keep	real compound
+Manner-Kiina	pending-names	place name
+aijai	keep	real interjection, the verb tag is wrong
+hunajamarinoida	keep	real verb, and the participles belong to it
+kaikenkarvainen	keep	real adjective
+maksiskootteri	keep	real compound
+muistiinpanoväline	keep	real compound
+nuutti	drop	a person's first name in the example
+parvekelasi	keep	real compound
+pinnanmuoto	keep	real compound
+riida	merge:riita	wrong stem
+ryhmää	merge:ryhmä	inflected form
+sammutustyö	keep	real compound
+silmiä	merge:silmä	partitive with possessive ending
+sivuturvatyyny	keep	real compound
+sylkirauhanen	keep	real compound
+taivaha	merge:taivas	dialectal form of taivas
+tasapisteet	keep	plural compound with its own use in sport
+tekovaihe	keep	real compound
+twitterä	drop	broken form of Twitter, a web service name
+tyyppihyväksyä	keep	real verb, and the participles belong to it
+kumitiiviste	keep	real compound, the verb tag is wrong
+lahjomaton	keep	real adjective, "incorruptible"
+lapsestaan	merge:lapsi	elative with possessive ending
+lavantauti	keep	real compound, "typhoid fever"
+liikuntatoimisto	keep	real compound, municipal sports office
+makunystyrä	keep	real compound, "taste bud"
+sanakäänne	keep	real compound, "turn of phrase"
+sipilä	drop	surname of a person
+hakijapalvelu	keep	real compound, "applicant services"
+infrahanke	keep	real compound, "infrastructure project"
+johtamisstrategia	keep	real compound, "management strategy"
+jyrki	drop	mostly the personal name Jyrki, mixed with forms of jyrkkä
+jälkiruua	merge:jälkiruoka	wrong stem of jälkiruoka
+kapernauma	merge:Kapernaum	broken form of the place name
+kerrospukeutuminen	keep	compound in -minen, "dressing in layers"
+kodistasi	merge:koti	elative with possessive ending
+kustannuspaine	keep	real compound, "cost pressure"
+lamavuosi	keep	real compound, "recession year"
+maustevoi	keep	real compound, "seasoned butter"
+selkäpii	keep	real word, used of chills down the spine
+superuniversumi	keep	rare but real compound
+tehdy	merge:tehdä	wrong stem from the participle tehty
+tehtävälista	keep	real compound, "to-do list"
+asennetta	merge:asentaa	wrong stem from forms of asentaa
+hiihtokilpailu	keep	real compound, "skiing competition"
+hyväksytty	keep	participle naming a quality, "approved", like sallittu
+justiin	merge:juuri	colloquial form of juuri
+kokonaismeno	keep	real compound, "total expenditure"
+kotiutu	merge:kotiutus	cut-off stem mixing kotiutus and kotiutua; the noun is more frequent
+little	drop	English word
+maansiirtotyö	keep	real compound, "earthmoving work"
+matkustusrajoitus	keep	real compound, "travel restriction"
+metalliyhtye	keep	real compound, "metal band"
+oikeusteitse	keep	fixed adverb, "through legal action"
+oon	merge:olla	colloquial form of olla
+paikallisuniversumi	keep	rare but real compound
+palloilija	keep	real word, "ball player"
+palvelukomponentti	keep	real compound, "service component"
+pidetty	merge:pitää	participle that only says what was done
+pihapuu	keep	real compound, "yard tree"
+pohjamaalata	keep	real verb, "to prime", correct basic form
+rajoitustoimenpide	keep	ordinary compound
+rekisteriavain	keep	compound, "registry key"
+seksipalvelu	keep	ordinary compound
+suunnittelema	merge:suunnitella	agent participle that only says who did it
+teatteriala	keep	ordinary compound
+toivoo	merge:toivoa	conjugated verb form (toivookin)
+ympäristöjohtaa	merge:ympäristöjohtaminen	wrong stem; the forms belong to the compound noun
+annostelija	keep	"dispenser", a real word
+esikouluikäinen	keep	compound adjective
+hyötyjä	keep	"beneficiary", a real word
+istuja	keep	"sitter", a word built with an ending
+lenkkitossu	keep	everyday compound
+liippa	merge:liipata	form of the verb in "liippaa läheltä"
+mainitsin	merge:mainita	conjugated verb form (mainitsinkin)
+mikroelementti	keep	compound, "trace element"
+mitenkä	merge:mitenkään	forms are mostly colloquial or misspelled "mitenkään"
+munavoi	keep	"egg butter", a noun despite the verb tag
+näkemyksi	merge:näkemys	wrong stem
+pientalorakentaja	keep	ordinary compound
+raskausarpi	keep	compound, "stretch mark"
+restonomi	keep	degree title used as a common noun
+sivusilmä	keep	used in the expression "sivusilmällä"
+talvilaji	keep	compound, "winter sport"
+ylioppilastutkintotodistus	keep	real compound
+citymarketti	merge:Citymarket	colloquial form of a household-name store chain
+filharmonikko	keep	real word, "philharmonic musician"
+hellelukema	keep	compound, "hot-weather reading"
+infrapuna	keep	"infrared", a real word
+kaupa	merge:kauppa	wrong stem
+käytäs	merge:käydä	colloquial passive form of käydä
+liikennekuolema	keep	ordinary compound
+monentyyppinen	keep	compound adjective
+painonvartija	keep	Painonvartijat is a household name, and the word is transparent
+palveluntarve	keep	compound noun despite the verb tag
+päihdehoitoyksikkö	keep	real compound
+päätäi	keep	"head louse"; most of the forms belong to this noun
+siemenperuna	keep	compound, "seed potato"
+slogani	merge:slogan	the dictionary headword is slogan
+suositumpa	merge:suosittu	comparative form
+sydäntalvi	keep	real compound, midwinter
+tilante	merge:tilanne	wrong stem; forms of tilanne
+tunnistamistieto	keep	real compound, identification data
+tähdistökentällinen	keep	real compound, all-star lineup
+vieraillemme	merge:vieras	plural allative with possessive ending
+yhe	merge:yksi	colloquial forms of yksi
+emännä	merge:emäntä	wrong stem
+hypi	merge:hype	forms are mostly of hype
+inti	merge:intti	wrong stem of colloquial intti (army)
+kouluaste	keep	real compound, school level
+käyttäytymistiede	keep	real compound, behavioural science
+lammi	merge:lampi	wrong stem; lammet is the plural of lampi
+lapsuusaika	keep	real compound, childhood
+motonetti	merge:Motonet	wrong stem of a household-name retail chain
+pelisessio	keep	real compound, gaming session
+pelkääväinen	merge:pelätä	mostly the plain participle pelkäävä
+puhveli	keep	ordinary noun, buffalo
+säihky	merge:säihkyä	mostly forms of the verb
+talousvaikutus	keep	real compound, economic impact
+televisioruutu	keep	real compound, TV screen
+tilaaa	merge:tilata	broken lemma; forms of tilata
+ammattitoiminta	keep	real compound, professional activity
+haluamme	merge:haluta	conjugated form with add-on
+hoitotarina	keep	real compound used in stable role-play
+hyväksyminen	merge:hyväksyä	-minen noun with no sense of its own
+iltarasti	keep	real compound, evening orienteering event
+juudas	drop	biblical person
+kauempaa	merge:kaukaa	comparative of the adverb
+keskitytty	merge:keskittyä	passive participle that only says what was done
+kuolinvuode	keep	real compound, deathbed, the more frequent reading
+kuudesti	keep	adverb, six times
+kyberuhka	keep	real compound, cyber threat
+laitevaatimus	keep	real compound, hardware requirement
+lentotunti	keep	real compound, flight hour
+monituinen	keep	real adjective, as in monta monituista
+omaishoidontua	merge:omaishoidontuki	wrong stem
+perustamishanke	keep	real compound, establishment project
+prostituoida	merge:prostituoitu	forms are the participle naming a person
+ravitseminen	merge:ravita	-minen noun with no sense of its own
+saatuasi	merge:saada	verb form with possessive ending
+syö	merge:syöjä	Main form is syöjä; "syö" as a noun is a wrong stem
+tekemääni	merge:tehdä	Agent participle with possessive ending
+tietotekniikkapalvelu	keep	Real compound
+työsähköposti	keep	Real compound
+ajurit	merge:ajuri	Plural form
+eläinlääkäripalvelu	keep	Real compound
+exä	merge:ex	colloquial form of ex, the standard twin
+hallintokulu	keep	Real compound
+huhupuhe	keep	Real compound
+häiriökäyttäytyä	merge:häiriökäyttäytyminen	All common forms are the compound -minen noun
+jäätee	keep	Real compound, "iced tea"
+kaasutoimitus	keep	Real compound
+kiireettömästi	keep	Real adverb built with an ending
+konfirmoida	keep	Real verb
+korjausvela	merge:korjausvelka	Wrong stem
+kummis	merge:kumminkin	Cut-off form of kummiskin, a variant of kumminkin
+lisäansio	keep	Real compound
+lypsykarjatila	keep	Real compound
+myyntikoju	keep	Real compound
+peseminen	merge:pestä	Plain action noun
+pohjoissaame	keep	Language name, a real noun
+rakennuspiirustus	keep	Real compound
+saavuttuamme	merge:saapua	Inflected participle of saapua
+say	drop	English word
+sydänterveys	keep	Real compound
+varastotilanne	keep	Real compound
+yksinkertaistua	keep	Real verb
+askartele	merge:askarrella	Conjugated form
+etäkokous	keep	Real compound
+hyppysi	merge:hyppyset	Wrong stem of a plural-only word
+höllä	keep	Real adjective, "loose"
+kehitysyhteistyöhanke	keep	Real compound
+nautinta	merge:nautinto	Forms mostly belong to nautinto
+onLue	drop	Template text run together
+pastöroida	keep	Real verb
+tuotteilla	merge:tuote	Case form
+täytäntöönpanosäädös	keep	Real compound
+ulkotyö	keep	Real compound
+veres	keep	Real adjective, as in verekseltään
+voitolla	merge:voitto	Case form
+KEHITTÄMIS	merge:kehittää	cut-off compound piece of kehittäminen, which is the verb's -minen noun
+allergologia	keep	real word, correct basic form
+freesa	merge:freesata	forms of the verb freesata
+henkilöstökula	merge:henkilöstökulu	wrong stem; henkilöstökulut is the plural of -kulu
+kahvin	merge:kahvinkeitin	piece left by the coordination kahvin- ja vedenkeitin
+kausityöntekijä	keep	real compound
+kokonaispäästö	keep	real compound
+kommervenkki	keep	real colloquial word
+lastenjuhla	keep	real compound
+liigapeli	keep	real compound
+liiketoimintatavoite	keep	real compound noun, wrong tag only
+lipputuote	keep	real compound noun, wrong tag only
+sikatila	keep	real compound
+tarvitsemiaan	merge:tarvita	agent participle of the verb
+tiedostovalikko	keep	real compound (File menu)
+tuntijako	keep	real compound
+voivat	merge:voida	conjugated form
+jakelea	merge:jaella	wrong stem; the forms belong to jaella (jakelen)
+kaus	merge:kausi	cut-off stem from -kauden
+kokeneemma	merge:kokenut	comparative form
+liikkumisvalinta	keep	real compound
+maanvyörymä	keep	dictionary headword
+oheistapahtuma	keep	real compound
+poljin	keep	correct basic form
+propsi	keep	colloquial word with no standard twin
+puheli	merge:puhelin	wrong stem from -puhelin
+saletti	keep	colloquial word, "certain"
+seksikkää	merge:seksikäs	wrong stem
+silppuriterä	keep	real compound
+sivui	merge:sivu	possessive plural form of sivu
+team	drop	English word, Finnish uses tiimi
+terveyssyy	keep	real compound
+tomaattimehu	keep	real compound noun, wrong tag only
+aivoja	merge:aivot	inflected form of plural-only word
+alavirta	keep	real word
+ansaitsema	merge:ansaita	agent participle of the verb
+aux	drop	foreign word or abbreviation fragment
+hankintaketju	keep	real compound
+keitin	keep	correct basic form of keittimen
+kiinnijääminen	keep	-minen noun inside a compound stays
+kohtaama	merge:kohdata	Agent participle that only says what was done
+kotinurkka	keep	Real compound, mostly used in plural local cases
+laatupiste	keep	Real compound
+liimapuu	keep	Real compound noun (glulam); the verb tag is wrong
+luontoäiti	keep	Real compound noun; the verb tag is wrong
+löytöeläintalo	keep	Real compound
+menkää	merge:mennä	Imperative form of mennä
+meritse	keep	Dictionary adverb, "by sea"
+myllykoskeä	merge:Myllykoski	Wrong stem of a name; the list of places decides it
+paiva	merge:päivä	Missing dots
+poikkeusjärjestely	keep	Real compound
+polttoainekustannus	keep	Real compound
+privaatti	keep	Established colloquial loan, "private"
+pääpiirustus	keep	Real compound, a building-permit term
+sikiöseulonta	keep	Real compound
+tulilinja	keep	Real compound
+tutkimustarkoitus	keep	Real compound
+työskenteli	merge:työskennellä	Conjugated form
+useammassa	merge:usea	Inflected comparative
+venla	drop	A person's name, or the Venlat relay event
+UNICEF	keep	Nationally known organisation; institution acronym keeps capitals
+Varata	merge:varata	Wrongly capitalised common verb
+uiguuri	keep	Real word for a people and its language
+Antarktis	pending-names	Place name
+kaukasia	merge:Kaukasia	lower-case form of a place name; the list of places then decides it
+Barentsinmeri	pending-names	Place name
+sango	merge:sanko	Wrong stem; sangon is the genitive of sanko
+Astana	pending-names	Place name
+Benin	pending-names	Place name
+Salomonsaari	merge:Salomonsaaret	The place name is plural
+Falklandinsaari	merge:Falklandinsaaret	The place name is plural
+urdu	keep	Language name; the verb tag is wrong
+Busan	pending-names	Place name
+kirkkoslaavi	keep	Language name; the verb tag is wrong
+Kamerun	pending-names	Place name
+tšetšeeni	keep	Real word for a people
+Cookinsaari	merge:Cookinsaaret	The place name is plural
+Caymansaari	merge:Caymansaaret	The place name is plural
+Nikosia	pending-names	Place name
+Valletta	pending-names	capital of Malta, correct basic form
+komori	merge:Komorit	plural-only place name (Comoros), wrong singular stem
+Amman	pending-names	capital of Jordan, correct basic form
+Somalimaa	pending-names	place name (Somaliland), correct basic form
+Apenniini	merge:Apenniinit	mountain range is plural in Finnish
+Jerevan	pending-names	capital of Armenia, correct basic form
+Kanton	pending-names	place name (Canton), correct basic form
+Aragonia	pending-names	place name (Aragon), correct basic form
+Tianjin	pending-names	city name, correct basic form
+Xi'an	pending-names	city name, correct basic form
+Yangon	pending-names	city name, correct basic form
+Marshallinsaari	merge:Marshallinsaaret	plural-only place name (Marshall Islands)
+# loop settled by hand
+brunetti	keep	The Finnish spelling; brunette merges here (was merge:brunette: the two merged into each other)
+# stem check: words that moved up
+verovarat	keep	Plural word for tax funds, correct basic form
+sprintti	keep	Established loan, correct basic form
+osmani	keep	Correct singular of osmanit (Ottomans)
+liipata	keep	Real verb, as in "läheltä liippaa"
+lopunaika	keep	Real compound, correct basic form
+yöpaita	keep	Ordinary compound
+torkut	keep	Plural expression for a nap, listed as such
+useimmiten	keep	Dictionary adverb "mostly" with its own use; written forms only misspell it
+hyppyset	keep	Plural word, as in "hyppysissä"
+hype	keep	Established loan
+Kaukasia	pending-names	Place name (region)
+muuttamaton	keep	Adjective "unchanging", correct basic form
+Kapernaum	pending-names	Place name
+intti	keep	Colloquial word for military service
+energiavara	keep	Real compound, correct singular
+ennakkoluulottoma	merge:ennakkoluuloton	Wrong stem of the adjective
+haluamiaan	merge:haluta	Inflected agent participle of the verb
+horina	keep	Real word for nonsense talk
+huumerikos	keep	Ordinary compound
+kalusteovi	keep	Real compound (cabinet door)
+leivinliina	keep	Ordinary compound
+rystynen	keep	Correct basic form (knuckle)
+suojelutoimi	keep	Real compound, correct basic form
+tavaravirta	keep	Real compound (flow of goods)
+tietosuojaperiaate	keep	Real compound
+toisia	merge:toinen	Inflected form of toinen
+tuotteisiimme	merge:tuote	Plural case form with possessive ending
+turvatoimenpide	keep	Real compound
+tyydyttynyt	keep	Participle naming a quality (saturated fat)
+venäläisjoukko	keep	Real compound, correct singular
+ääh	keep	Common interjection
+aineistopankki	keep	Real compound (media bank)
+# round 72 (what the check pulled in)
+tammilehto	keep	common compound "oak grove"; plural forms support the common-noun reading
+vakuudettomi	merge:vakuudeton	wrong stem of the adjective "unsecured"
+vexi	drop	first name (Vexi Salmi)
+yli-ikäinen	keep	real hyphenated adjective "overage"
+Aivoliitto	drop	minor patient organisation
+Allianssi-talo	drop	name of one organisation's building
+Artjärvi	pending-names	place name
+B:n	drop	inflected single letter (Plan B)
+DHCP	drop	specialist acronym
+Educa-messut	drop	named event
+Enjoy	drop	English word in a name
+Eurocard	drop	payment card brand
+Frenckell	drop	surname
+HUS-kuntayhtymä	drop	regional body
+Hallituksenlisätieto	drop	splitter junk from joined heading words
+Hiukkavaara	pending-names	district of Oulu
+Inkubio	drop	name of a minor organisation
+Jacqueline	drop	first name
+Jyväsjärvi	pending-names	lake
+K-Market	drop	store chain brand
+KARATEliitto	drop	minor sports organisation
+Karijoki	pending-names	place name
+Kiprusoff	drop	surname
+Kokkila	pending-names	village name
+MBAohjelma	merge:MBA-ohjelma	missing hyphen and wrong capitals
+Mersu-pomo	drop	headline compound with a brand, not everyday vocabulary
+Niño	drop	piece of the longer name El Niño
+Paalasmaa	pending-names	island in Lake Pielinen (Juuka); the only inflected forms are local cases (-ssa, -lla, -lle, -han), which fit a place, not a surname
+Piekkola	drop	surname
+Ratsastusseura	merge:ratsastusseura	common noun "riding club" mistaken for a name
+Rokua	pending-names	place name
+Snoop	drop	person's stage name
+TURVALLISUUSkartoitus	merge:turvallisuuskartoitus	common noun with stray capitals
+Talvela	drop	surname
+Tamminiemi	pending-names	place that is also a museum
+Teinilä	drop	apparently a surname
+Teollisuusalo	merge:teollisuusala	wrong stem from the genitive plural teollisuusalojen
+Tuori	drop	surname
+VAPAUTUShakemus	merge:vapautushakemus	common noun with stray capitals
+Vaattovaara	drop	surname
+Villähde	pending-names	Place name (locality in Nastola, Lahti), seen in the example as "Nastolan Villähteellä"
+# check of every entry: words that moved up
+hashtag	keep	established loan in common use
+hanttiin	keep	fixed form in the idiom panna hanttiin
+Motonet	keep	household-name company
+tiffany	drop	examples are a personal name, a brand and a hotel
+tilaajavastuulain	merge:tilaajavastuulaki	genitive form
+töi	merge:työ	broken stem from töitä, töissä
+vihavainen	drop	surname
+viittiä	merge:viitsiä	colloquial spelling of viitsiä
+vähättelyä	merge:vähättely	partitive form
+affiliate	drop	English word not established in Finnish
+ensimmäinenlisätieto	drop	run-together template text
+fondi	keep	real word for cooking stock
+hupenea	merge:huveta	wrong stem; the verb is huveta
+kelpaamattoma	merge:kelpaamaton	broken stem
+kesäaamu	keep	correctly spelled compound; no hyphen needed since ä and a differ
+# round 74 (what the check pulled in)
+kateaine	keep	real compound "mulching material"; lower-case common noun, PROPN tag is a tagger error
+kustannustenjako	keep	real compound "cost sharing"
+laivasto-osasto	keep	real hyphenated compound "naval detachment"
+# removed words the labelled sentences hold as words; accent twins (88)
+tägi	merge:tagi	second spelling of the same loan; tagi is about four times as frequent and tägi is not clearly the standard
+humanitäärinen	merge:humanitaarinen	Second spelling of the standard humanitaarinen
+tsekkiläinen	merge:tšekkiläinen	second spelling of the standard word
+tanaan	merge:tänään	missing dots
+autoritäärinen	merge:autoritaarinen	second spelling of the standard word
+vältä	merge:välttyä	wrong stem: "vältyt" is a form of välttyä, not välttää
+# stem check: words that moved up, second pass
+taala	keep	Established slang word for dollar with its own headword
+nummi	keep	Common noun "heath", although some uses are the place name Nummi
+videopuhelu	keep	Normal compound, "video call"
+sfääri	keep	Established loan, "sphere"
+jouluvalo	keep	Normal compound, "Christmas light"
+pelli	merge:pelti	all written forms (pellit, pellillä, pellistä) are weak-grade forms of pelti; "pelli" is not a standard headword
+yksityisviesti	keep	Normal compound, "private message"
+urheiluväline	keep	Normal compound, "sports equipment"
+palveluratkaisu	keep	Real compound, "service solution"
+tumppu	keep	Real word, "mitten"
+endorfiini	keep	Established loan, "endorphin"
+kiintoaines	merge:kiintoaine	Written forms (kiintoaineen, kiintoaine) belong to kiintoaine
+noitavaino	keep	Normal compound, "witch hunt"
+vieraskenttä	keep	Normal compound, "away ground"
+gigawatti	keep	Real unit word, written out as well as abbreviated
+toimintaprosessi	keep	Real compound, "operating process"
+ponnahdusvalikko	keep	Real compound, "pop-up menu"
+kelpaamaton	keep	Adjective with its own ending, "unfit, unacceptable"
+teollisuusala	keep	Normal compound, "branch of industry"
+matkailutuote	keep	Real compound, "tourism product"
+tietyö	keep	Normal compound, "roadworks"
+ylihinnoitella	keep	Real verb, "to overprice"
+maahantulija	keep	Real word, "arrival, entrant"
+tapahtumahetki	keep	Normal compound, "time of the event"
+toimistokaluste	keep	Normal compound, "office furniture"
+paimentolainen	keep	Real word, "nomad"
+kihelmöidä	keep	Real verb, "to tingle"
+ihmissalakuljettaja	keep	Normal compound, "people smuggler"
+kilotavu	keep	Normal compound, "kilobyte"
+kannattajajäsen	keep	Normal compound, "supporting member"
+plantaasi	keep	Established loan, "plantation"
+paukkupakkanen	keep	Real compound, "hard frost"
+seurahistoria	keep	Normal compound, "club history"
+vuorovaikutustilanne	keep	Normal compound, "interaction situation"
+pieneliö	keep	Real word, "microorganism"
+eroperhe	keep	Real compound, "divorced family"
+velkaongelma	keep	Normal compound, "debt problem"
+lähtöviiva	keep	Normal compound, "starting line"
+ennätystaso	keep	Normal compound, "record level"
+turkistarha	keep	Normal compound, "fur farm"
+bahti	keep	Thai currency (baht), correct basic form
+lieka	keep	real word (tether); liekaan, lieassa are its forms
+luonnonvalokuvaaja	keep	real compound
+työmatkalainen	keep	real compound
+ulkoilumaasto	keep	real compound
+ulkomuisti	keep	real compound (ulkomuistista)
+valmennuspalvelu	keep	real compound
+hampaankolo	keep	real compound, used idiomatically
+tilapäivitys	keep	real compound (status update)
+tuoksina	keep	real noun (tuoksinassa)
+standardisoida	keep	real verb, correct basic form
+palautuskulu	keep	real compound
+perustustyö	keep	real compound
+asennustarvike	keep	real compound
+asiakaspalvelutaito	keep	real compound
+attitude	drop	English word, here a product name
+aurinkomatka	keep	real compound ("sun holiday") in its correct basic form; merging into the company name Aurinkomatkat would hide the common word
+euroviisukarsinta	keep	real compound
+everyday	drop	English word and brand text
+hitaa	merge:hidas	wrong stem from comparative and other forms of hidas
+höyste	keep	real noun, correct basic form
+ilmastomalli	keep	real compound
+jääsalaatti	keep	real compound
+kodissa	merge:koti	inflected form with possessive ending
+kysymyksi	merge:kysymys	broken stem of kysymys
+luovuttamaton	keep	adjective naming a quality (inalienable)
+neuloja	keep	real noun (knitter), built with an ending
+opintovapa	merge:opintovapaa	wrong stem; the word is opintovapaa
+palvelukohtainen	keep	real adjective
+portaittain	keep	real adverb
+päällystetty	merge:päällystää	participle that only says what was done
+rakastettu	keep	participle naming a person (beloved)
+tulevaisuudensuunnitelma	keep	real compound
+työnantajamaksu	keep	real compound
+kirjanpitoohjelma	merge:kirjanpito-ohjelma	misspelling, hyphen missing
+kulttuuritoimija	keep	real compound
+kylmempä	merge:kylmä	comparative of kylmä
+käteispeli	keep	real compound (cash game)
+luonnonarvo	keep	real compound
+mediasoitin	keep	real compound
+naisväki	keep	real collective noun
+oikeusasia	keep	real compound
+polarisoida	keep	real verb, correct basic form
+therese	drop	person's first name
+voito	merge:voitto	wrong stem from forms of voitto
+ylimmäs	merge:ylin	inflected superlative (ylimmästä)
+aikapäivä	keep	real word, used in "aikapäiviä sitten"
+autovideo	keep	transparent real compound
+auttamaton	keep	established adjective
+heikompi	merge:heikko	regular comparative
+johdannaissopimus	keep	real compound
+kakkospaikka	keep	real compound
+kattopinta	keep	real compound
+kohtaavatko	merge:kohdata	conjugated verb with question clitic
+kuiteski	merge:kuitenkin	colloquial form of kuitenkin
+kyllikki	drop	person's name
+matkailuparlamentti	drop	name of a recurring event
+osote	merge:osoite	colloquial or misspelled osoite
+perinneympäristö	keep	real compound
+piikkipaikka	keep	real compound
+raunioitua	keep	real verb
+seesami	keep	real noun
+säästömahdollisuus	keep	real compound
+terveydenhoitopalvelu	keep	real compound
+tulevaisuudessaka	merge:tulevaisuus	case form with clitic
+vastuuvela	merge:vastuuvelka	wrong stem of vastuuvelka
+yllätyskäänne	keep	real compound
+digga	merge:diggata	wrong verb form; the verb is diggata
+edellisviikko	keep	real compound
+henkivalta	keep	real compound
+hirvikolari	keep	real compound
+hynttyyt	keep	plural-only word in "lyödä hynttyyt yhteen"
+kaupunkikävely	keep	real compound
+korppujauhottaa	keep	real verb, correct basic form
+# check of every entry: words that moved up
+diggata	merge:digata	Real colloquial verb "to dig, like", but the dictionary infinitive is digata (gradation g : gg, digata : diggaan, like lobata : lobbaan); diggata is a wrong stem taken from the strong-grade forms diggaa, diggaan, diggaavat, and the NOUN tag is an error.
+# check of every entry: words that moved up
+digata	keep	Dictionary form of the colloquial verb digata : diggaan (like hypätä : hyppään); the written forms digata and digannut show the single g, and there is no standard twin
+# last checks by hand: found in the second random sample of the built list
+toise	merge:toinen	Wrong stem of toinen (toisensa, toisillekin)
+jokaikinen	merge:joka ikinen	One entry per word; written as two words
+kaukoidä	merge:Kaukoitä	Wrong stem of the place name Kaukoitä
+Kaukoitä	pending-names	place name

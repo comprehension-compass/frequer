@@ -7,7 +7,9 @@ set. For every listed name not already on the list (after the ``top_n`` cut), in
 1. **Counted**: its counted row is appended, in rank order, whatever the filters did with it.
 2. **Filed under another lemma**: a single-token name the release lemmatises to a different key (looked up
    through the runtime) is listed with that lemma: the lemma's row is appended (bare if uncounted) unless it is
-   already on the list. A key the release never produces would never match a token in the reader.
+   already on the list. A key the release never produces would never match a token in the reader. When the
+   review dropped or merged that lemma (fi *Po* is filed under *p*, *Abidjan* under *abidja*), the name is
+   appended bare in its own spelling instead: a rejected word never returns through a name.
 3. **Uncounted single token**: appended bare (frequency 0, no forms), under the list's spelling (folded when the
    language folds case).
 4. **Multiword, not emitted as a unit** (a space in it, or, in a language written without spaces, cut into
@@ -19,7 +21,7 @@ The plan is pure (``plan``); the build applies it.
 
 from __future__ import annotations
 
-from collections.abc import Callable, Iterable, Mapping
+from collections.abc import Callable, Container, Iterable, Mapping
 from dataclasses import dataclass, field
 
 
@@ -42,11 +44,11 @@ class NamePlan:
 
 def plan(spellings: Mapping[str, str], on_list: Iterable[str], counted_in_rank_order: Iterable[str],
          lemma_of: Callable[[str], str | None], fold_case: bool,
-         split: Callable[[str], bool] | None = None) -> NamePlan:
+         split: Callable[[str], bool] | None = None, rejected: Container[str] = ()) -> NamePlan:
     """``spellings``: case-folded name -> listed spelling; ``on_list``: the keys already chosen; ``lemma_of``:
     the counted key the runtime files a word under (None when it files none); ``split``: whether the runtime
     cuts a name with no space into several tokens that no unit covers (a language written without spaces: ja
-    近畿|地方), which makes it multiword too."""
+    近畿|地方), which makes it multiword too; ``rejected``: lemmas the review dropped or merged into another."""
     out = NamePlan()
     listed = {k.split("#")[0].casefold() for k in on_list}
     counted = list(counted_in_rank_order)
@@ -69,7 +71,7 @@ def plan(spellings: Mapping[str, str], on_list: Iterable[str], counted_in_rank_o
         if lemma is None and split is not None and split(name):  # 4. cut into tokens no unit carries
             out.multiword.append(name)
             continue
-        if lemma and lemma.split("#")[0].casefold() != n:  # 2. filed under another lemma
+        if lemma and lemma not in rejected and lemma.split("#")[0].casefold() != n:  # 2. filed under another lemma
             out.filed.append((name, lemma))
             target = lemma.split("#")[0].casefold()
             if target not in listed:

@@ -5,8 +5,9 @@ language:
   lemma_package: honeyeater_lemma_fi
   # Lower-case Finnish letters with å and the letters of established loans, either case (proper nouns keep their
   # capital: Suomi "Finland" is not suomi "Finnish"), joined by a hyphen, colon or apostrophe (linja-auto, vaa'an).
-  # Honeyeater has no fi Language row yet, so this is the pattern the row will carry.
-  lemma_pattern: "^[A-ZÅÄÖŠŽÉa-zåäöšžéèüáàóçñ]+(?:[-'’:][A-ZÅÄÖŠŽÉa-zåäöšžéèüáàóçñ]+)*$"
+  # Honeyeater has no fi Language row yet, so this is the pattern the row will carry. The last seven letters
+  # (í ú ń ō ū ã ô) are for listed place names (Cancún, Gdańsk, Hokkaidō) and came after the 2026-12-24 count.
+  lemma_pattern: "^[A-ZÅÄÖŠŽÉa-zåäöšžéèüáàóçñíúńōūãô]+(?:[-'’:][A-ZÅÄÖŠŽÉa-zåäöšžéèüáàóçñíúńōūãô]+)*$"
   fold_case: false
   lowercase_forms: true
   readings: false
