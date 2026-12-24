@@ -168,7 +168,7 @@ def parse_answer(text: str, lemmas: set[str], allowed: Iterable[str] = DECISIONS
     questions: list[str] = []
     allowed = tuple(allowed)
     for raw in text.splitlines():
-        line = raw.strip().strip("`")
+        line = raw.strip().strip("`").replace("\\t", "\t")  # some answers spell the tab out
         if line.startswith("# question"):
             questions.append(line)
             continue
