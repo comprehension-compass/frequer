@@ -1,0 +1,804 @@
+# question 一站式: the counted form is shown as 站式 and there are no examples; if 站式 is what was actually counted, the lemmatiser should check the mapping
+# question 万分之: the rules name 百分之 as a word but do not say whether 千分之 and 万分之 follow it.
+# question 丈许: unclear whether measure word + 许 counts as a glued quantity, like number + measure word
+# question 三五: call 12 drops approximate pairs, but 三五 also means "a few" in set use (三五成群, 三五知己); should it be an exception?
+# question 三五: it has idiomatic uses (三五成群, 三五知己) meaning "a few"; call 12 was applied to all approximate pairs.
+# question 三分: it also has word uses (三分像, three-pointer), but there are no examples to show them
+# question 三合: whether the astrology term 三合 is common enough to outweigh the place and personal names
+# question 三天三夜: unclear whether this counts as an established fixed expression or as glued number + unit.
+# question 三室两厅: it is a common housing-layout term, but the rules do not say whether number + noun strings like this count as words; dropped as number + measure.
+# question 三室两厅: it is a very common housing-layout expression, but the number rules do not say whether such compounds count as words in their own right
+# question 三皇: call 25 drops legendary people, but the named-sets rule would keep this group
+# question 三皇: it is both a named set and a group of legendary people, whom call 25 drops.
+# question 不免有些: Should the guide split adverb + 有些 as it does 无论是? If so, merge into 不免.
+# question 不免有些: it is unclear whether two fused adverbs count as a mis-cut or as the release's cut; kept.
+# question 不去: with no example, some counts may be the potential complement (V + 不去, as in 过不去), which would belong to 去#comp; should a fused negator + keyed verb always go to the main-verb key?
+# question 东三: it is unclear whether 东三省 is on the list as the merge target; if it cannot be, drop 东三.
+# question 东京奥运会: rule 27 treats a specific named event as a name kept only if it is a famous institution, and no rule says whether a famous one-off event such as an Olympics counts.
+# question 东京奥运会: rule 27 treats an event used as its own title as a name, kept only if it is a famous institution, but the release-cut rule favours keeping this place + event compound; kept.
+# question 东城: the rules do not say whether Beijing's central districts other than 海淀 and 朝阳 count as nationally famous
+# question 东城: the rules do not say whether the central Beijing district 东城 counts as nationally famous.
+# question 东皇太: 东皇太一 is also a classical Chu deity, so call 25 could support merge:东皇太一, but the examples are web fiction.
+# question 东皇太: 东皇太一 is an ancient deity (call 25 would keep it), but the examples use it as a web-fiction character (call 13 would drop it); if the deity reading should win, this would be merge:东皇太一.
+# question 中信证券: whether subsidiaries of major state-owned groups count as household-name companies under call 3
+# question 中冶: whether call 3's "major state-owned groups" reaches beyond the named examples to 中冶
+# question 中华医学会: whether national academic associations count as famous institutions
+# question 中华医学会: whether national professional societies count as famous institutions
+# question 中国男足: the rules cover sports clubs but not national teams.
+# question 中国男足: the rules drop sports clubs but do not cover national teams.
+# question 中国男足: the rules drop sports clubs but do not mention national teams
+# question 中国男足: the rules name sports clubs but not national teams
+# question 中大: it is also the short name of Sun Yat-sen University and CUHK, but no example shows that use.
+# question 中大: the examples mix a mis-cut (中 + 大 in 狗中大暖男) with names (中大银泰城, 中大医院), so it is unclear how many counts are the university abbreviation.
+# question 中新网: it is unclear whether call 16 covers an agency's website as well as the agency itself.
+# question 中海: whether 中海 (property developer, also short for the shipping and offshore oil groups) counts as a household-name or major state-owned company under call 3
+# question 中烧: is 怒火中烧 on the list? If not, this should be drop.
+# question 中甲: Call 3 keeps major leagues; it is unclear whether a second-tier league counts as major.
+# question 中甲: call 3 keeps "major" leagues; is a second-tier national league major?
+# question 中等职业: it is normally seen only inside 中等职业学校 or 中等职业教育. The rules do not say whether such an adjective + noun piece of a longer term counts as a mis-cut.
+# question 中等职业: it mostly comes from 中等职业学校 and 中等职业教育, so it could be read as a cut-off fragment rather than a word to learn.
+# question 丰义: no examples were found, so whether it is a name or a broken string cannot be checked.
+# question 丰龙: no examples were found, so whether it is a name or a broken string cannot be checked.
+# question 临安: should its fame as the Southern Song capital keep it, although it is now a district?
+# question 临安: whether its fame as the Southern Song capital outweighs its status as a district
+# question 临港: "port-adjacent" (临港经济) is a real attributive use, and Shanghai's 临港 area may count as nationally famous
+# question 丹: web-fiction use of 丹 as "elixir" might justify keeping it under call 13.
+# question 乐视: whether a company that has since declined still counts as a household name
+# question 乖: 10,317 of the 14,155 counts are written 乖乖, a dictionary headword in its own right (rule 26); should the lemmatiser give it a separate lemma?
+# question 九九: The dictionary sense (multiplication table, 九九表) is real but not shown in the examples. Should it keep on that sense?
+# question 九九: the dictionary sense (multiplication table, 九九归一) may justify keeping it, but the examples do not show it.
+# question 九品: the historical official rank (九品芝麻官) could keep under call 5, but the examples are mostly game or novel grades.
+# question 乾隆: it is both an emperor's name (people drop) and an era name (eras keep).
+# question 乾隆: whether a reign title counts as an era name (keep) or as the emperor (drop)
+# question 二三: dictionaries list it as "two or three", which conflicts somewhat with call 12.
+# question 二三: should the dictionary word "two or three" be an exception to call 12?
+# question 二八杠: the bicycle sense is real colloquial usage; does it outweigh counts from the gambling game?
+# question 二品: Should official rank grades keep as historical titles under call 5?
+# question 二皇子: it could be read as ordinal + 皇子 used to refer to fiction characters; kept as the release's cut.
+# question 二皇子: ordinal + noun title common in fiction; the rules do not say whether this counts as a number phrase or a word
+# question 二郎神: he is both a mythic-literary figure (call 4, drop) and a deity (call 25, keep)
+# question 二郎神: it is both a worshipped deity (call 25) and a literary figure (call 4).
+# question 云散: the screener calls it a piece of 烟消云散, but the only example is 天开云散, so the source of the other counts is unknown.
+# question 云散: there is only one example (天开云散), so it is unclear which phrase carries the counts or whether standalone literary use is enough to keep it.
+# question 云裳: it is a dictionary literary word, but the counts seem largely names; dropped under the name-versus-common-sense rule.
+# question 亚: no examples and tagged VERB; kept on the dictionary's standalone use (不亚于), though most modern uses are inside words or names
+# question 亚国: 632 of 634 occurrences are written 亚 and there are no examples; it is unclear whether these are a clipped country name or the word 亚, so it was dropped rather than merged.
+# question 亚国: the 632 occurrences written 亚 may belong to 亚 (second, sub-, Asia), but with no examples the target cannot be confirmed.
+# question 亚特兰蒂斯: the rules do not cover legendary places.
+# question 亚特兰蒂斯: the rules do not say whether legendary places count as places or drop like legendary people.
+# question 亚视: ATV stopped broadcasting and is a Hong Kong station; unclear whether it still counts as a nationally famous broadcaster under call 16.
+# question 交口: it is a dictionary word (交口称赞), but the examples don't show that use.
+# question 京城国恩: no examples, so its identity as an organisation name is inferred from its form.
+# question 人妖: it can be derogatory toward transgender people, so the slur rule might drop it.
+# question 人妖: it is often derogatory toward transgender people; should the slur rule drop it?
+# question 人妖: the examples also include the literal sense "humans and demons", and it is unclear whether that should outweigh the slur.
+# question 人民广场: it is unclear whether a square name shared by many cities counts as a famous landmark or a minor named facility.
+# question 人民广场: the rules don't say whether Shanghai's People's Square counts as a famous landmark; many cities also have a square with this name.
+# question 人行: the clipped name of the People's Bank is an established abbreviation, but the only example is 三人行; how much of the count is the bank is unknown
+# question 人行: the rules don't say whether the People's Bank abbreviation counts when the only example is 三人行.
+# question 从没有: could be read as a fused negator phrase that should be split
+# question 以〜为〜: the only written form is 以为, so the counts may belong to the verb 以为; the lemmatiser should check this.
+# question 以太: the physics or cryptocurrency sense is real, but the examples show only 以太网.
+# question 以太: the word "ether" is real, but the examples are all 以太网; confirm that 以太网 is on the list
+# question 以太坊: the rules do not say whether blockchain platforms count as products in everyday use.
+# question 价廉物美: rule 31 would merge it into 物美价廉 if it counts as a near-variant and that form is on the list; it is unclear whether reversed word order qualifies, so it is kept under rule 26.
+# question 伊莱克斯: it is unclear whether Electrolux meets the household-name test in calls 3 and 17.
+# question 伊莱克斯: it is unclear whether Electrolux passes the household-name test of calls 3 and 17; dropped.
+# question 优品: the examples are the pieces of 聚美优品; should 优品 keep as a common commercial word anyway?
+# question 作好: 做好 is not on the list, so this goes to 做 as verb + complement; should 做好 instead be a headword of its own (rule 26)?
+# question 依法治: call 24 does not say whether 依法 or 治 carries the meaning; merged into 依法, the whole word it holds.
+# question 依法治: the examples cross into 依法治市 and 依法治盐 and no single whole word clearly carries the counts, so it is dropped rather than merged.
+# question 倒#dǎo: The examples (倒出, 倒奶) show the dào reading "pour", so the reading key may be misassigned. Kept on the lemma's own reading (call 15).
+# question 倒#dǎo: the sampled examples (倒出, 倒奶) are the dào reading "pour", so the counts may mix in 倒#dào. Kept on the keyed lemma's own reading (call 15); flag for the lemmatiser.
+# question 值不值得: the rules don't say how to treat A-not-A forms
+# question 催情: same tension between a real term and adult-spam frequency
+# question 催情药: it is a normal dictionary word, but its frequency and examples are adult spam.
+# question 傲雪: it appears in set phrases such as 迎风傲雪 ("braving the snow"), but the examples show it mostly as a name; dropped on the counts.
+# question 傲雪: the counts may be mostly the given name (南宫傲雪); kept on the assumption that the literary verb use is current enough.
+# question 先别: whether this is a mis-cut like negator + verb or an adverb combination that keeps
+# question 光谷: "nationally famous" for development zones is a judgement call.
+# question 光谷: Is Wuhan's Optics Valley famous enough to count as "nationally famous" under call 20?
+# question 兖州: The examples are mostly the ancient province (one of the 九州), not the modern district; should historical regions of this kind keep?
+# question 兖州: does a historical province keep when its modern namesake is only a district?
+# question 兖州: it is now a district of Jining (which would drop), but the examples mostly show the ancient province; do historical provinces count as major regions?
+# question 全文如下: it is unclear whether a news formula counts as template text
+# question 全文如下: unclear whether a news formula counts as "template text" to be dropped.
+# question 八一: whether the Army Day date name keeps as a calendar name despite being a number string
+# question 八仙: the examples show only place and park names (八仙岛, 八仙产业园); kept on the common sense of the Eight Immortals, which the sample does not show.
+# question 八歧: whether the mythic creature 八歧大蛇 should be kept as religious or mythic vocabulary (call 25) is unclear. It is treated here as a cut name.
+# question 六合: the counts may be mostly lottery spam (六合彩) or the district, and call 19 could argue for a drop if the literary sense is judged rare.
+# question 六合: the counts seem largely lottery spam (call 19) but the literary word is real; kept under the real-word rule
+# question 六合彩: Is this ordinary gambling vocabulary (rule 19 keep) or a game name that spam makes frequent (drop)?
+# question 六合彩: call 19 does not say whether a named lottery counts as ordinary vocabulary or as a spam-driven game name.
+# question 六合彩: rule 19 does not say whether a real lottery inflated by gambling spam is vocabulary or a spam-only game name
+# question 六四: it names a historical event (June Fourth) as well as being a digit string; the calendar-name rule does not settle it
+# question 六四: unclear whether an event name made of digits falls under the number rule or the names rules
+# question 兮兮: the rules do not say whether a bound reduplicated suffix is a learnable entry
+# question 兰桂坊: a nationally known nightlife area could count as a famous landmark; dropped as a street, and its examples are mostly spam.
+# question 兰桂坊: it is a well-known Hong Kong nightlife area, so it could count as a famous landmark rather than a street.
+# question 兴业: whether 兴业银行 counts as a household-name company, and whether the sense "develop industry" is common enough to keep
+# question 冇: the rules do not address Cantonese-only words
+# question 冇: the rules do not address Cantonese-only words in the Mandarin list
+# question 写作文: whether transparent verb + object strings should keep or be split
+# question 农: no examples, and dictionary standalone use is marginal (mostly a bound form); kept for its literary use.
+# question 冷云: the ordinary "cold cloud" sense exists but is rare next to the name of the historical figure
+# question 冷冷道: does call 22 (adverb + verb keeps) also cover adverb + speech verb 道, and 微微笑 where the text reads 微微 + 笑道?
+# question 冷冷道: whether the merge target should be 冷冷 or the speech verb 道
+# question 凌: no examples, and its literary verb use (凌驾, 凌辱 are compounds) may or may not count as standalone
+# question 凌: no examples; it is unclear whether rare literary use counts as standalone under call 10.
+# question 凯尔特人: Does the ethnic-group rule apply when the counts are mainly sports teams?
+# question 凯尔特人: most counts appear to be the Celtics or Celtic clubs, but the ethnonym is a learnable ethnic group name.
+# question 刀塔: the lathe-turret sense is a real common noun in machining; unclear whether a technical sense is enough to keep a lemma that is also a game title
+# question 刮#blow: the examples show only scraping or scratch-card uses (刮弄, 刮刮卡, 刮擦), not wind blowing; the sense key may be misassigned.
+# question 刮#blow: the examples show the scraping sense (刮刮卡, 刮擦), not blowing, so the counts may be mixed between the two senses; kept on the key's own sense.
+# question 剑心: how much of the count is the character or title name (浪客剑心) rather than the genre term
+# question 剑心: unclear whether it is a genre common noun or mainly a character or title name
+# question 剑皇: it is unclear whether a fiction rank that also serves as a character epithet counts as a genre common noun under call 13.
+# question 剑阁: it is a county, but also a famous historic pass that could count as a landmark
+# question 剑阁: unclear whether the historic pass sense makes it a famous landmark despite the county of the same name.
+# question 动脉粥样硬化: all counts are written 粥样, so the lemmatiser should check whether this mapping is right or whether 粥样 also occurs outside this term
+# question 动脉粥样硬化: the counts are written only as 粥样, so it is unclear whether the lemmatiser's mapping to the full term is intended.
+# question 北京城: some counts appear to cross word boundaries (北京 + 城南, the product name 北京城惠保). Kept on the lemma's own sense, since the counts cannot be split.
+# question 北京青年报: call 16 does not say whether a well-known Beijing daily counts as national or regional.
+# question 北京青年报: call 16 keeps nationally famous papers and drops regional ones; this is a city paper with national recognition
+# question 十二五: the number rule could be read to drop it; the rules do not cover numbered policy labels
+# question 十二五: the rules do not say whether numbered policy labels count as established abbreviations or as spelled numbers.
+# question 千万别: Should the guide split adverb + 别? If so, merge into 千万.
+# question 千万别: same issue as 不免有些, and rule 18 covers only negator + verb; kept.
+# question 千百: Does the number rule cover idiomatic approximate words such as 千百 ("hundreds and thousands")?
+# question 千百: do indefinite number compounds that dictionaries list (千百, 千万 "countless") keep under ruling 26, or drop as spelled numbers under call 12?
+# question 千百: it is unclear whether an indefinite quantity word made of number characters counts as a spelled number.
+# question 华侨城: it is unclear whether this state-owned group meets the household-name test, and some counts may be for the Shenzhen area or projects
+# question 华侨城: unclear whether OCT meets the "major state-owned group" or household-name test
+# question 华强北: it is a commercial street area, and the rules do not say whether national fame saves one as it does a district.
+# question 华强北: the rules do not settle commercial areas that are nationally famous but below district level.
+# question 协和: the rules drop named facilities but keep famous institutions; it is unclear whether a bare hospital or college short name counts as the latter
+# question 协和医院: hospitals are not listed among famous institutions and could count as named facilities; kept as nationally famous.
+# question 协和医院: the rules list universities and ministries as famous institutions but not hospitals, and named facilities drop; kept as a nationally famous institution
+# question 南天门: the rules do not say whether a gate within a landmark, also a mythic place, counts as a famous landmark; kept.
+# question 南天门: the rules do not say whether mythic places count as landmarks; kept, as it is also a Mount Tai landmark, though one example is a street name.
+# question 南安普敦: Should the city be kept as a well-known place abroad when nearly all its counts are the club?
+# question 南安普敦: it is unclear whether Southampton counts as a well-known city abroad when its counts are mostly the football club.
+# question 南山区: whether this Shenzhen tech district counts as nationally famous
+# question 占中: the rules don't say whether a widely reported clipped event name counts as an established abbreviation
+# question 占中: unclear whether a widely reported clipped event name counts as ordinary vocabulary, like established abbreviations.
+# question 卫阳: The examples show the TCM term "defensive yang", but the low diversity suggests most counts are a character name, which the sample does not show.
+# question 卫阳: a real TCM term (defensive yang) in the examples, but the low diversity suggests most counts are a character name; dropped.
+# question 厨: the single example points to 后厨, but the other counts may come from different words.
+# question 参合: assumes 掺和 is on the list; if not, keep or drop needs deciding
+# question 参合: the merge assumes 掺和 is on the list; if it is not, the variant has no target
+# question 双峰: the examples are only adult spam, so it is unclear how often the ordinary sense occurs
+# question 双氯芬: if 双氯芬酸 is not on the list, this should be a drop
+# question 双氯芬: it is not confirmed that 双氯芬酸 is on the list; if it is absent, this would be a drop.
+# question 双色球: call 9 drops titles of games and call 19 drops spam-driven game names; it is unclear whether a national lottery product counts as either.
+# question 口交: a standard dictionary word, but the rules do not say whether that outweighs spam-only frequency
+# question 台#stage: the examples show the measure-word use for machines (一台主机, 多台水塔), not "stage, platform", so the sense key may be misassigned; kept either way.
+# question 台#stage: the examples show 台 as the measure word for machines (一台主机, 多台水塔), not the "stage" sense, so the sense key or the lemmatiser's tagging should be checked.
+# question 叶兄: call 21 covers surname + 家 but not surname + address terms such as 兄
+# question 叹口气: the rules do not say whether a separable verb with an inserted measure word is its own unit or folds into 叹气; I merged it.
+# question 叹口气: the rules don't say whether a separable verb with an inserted measure word is its own unit or merges into the verb; merged into 叹气.
+# question 吋: whether this unit character, mainly Hong Kong and Taiwan usage, should count as a variant of 英寸 under call 7
+# question 同人: every count is written 同仁; should the list's headword be 同仁 instead? The fan-work sense of 同人 does not show in the examples.
+# question 名爵: MG is fairly often in car news, so it is unclear whether it meets the household-name test in call 3.
+# question 吴越: two of three examples are a person's name (an actress); kept for the historical and regional sense.
+# question 吹箫: the examples are all the sexual slang sense; is the flute sense enough to keep it?
+# question 吹箫: the examples mix the flute sense with sexual slang. I kept it for the literal sense.
+# question 吼道: the rules do not say whether speech verb + 道 is a release word or a mis-cut to merge into 吼.
+# question 吼道: whether speech verb + 道 should be split like verb + complement (call 6 does not cover 道)
+# question 周#week: the examples shown are all 周岁 (full year of age), not "week". The counts may include another sense, so this should be listed for the lemmatiser (as in call 15).
+# question 周庄: the rules do not say whether a famous town counts as "nationally famous" like 义乌 or a landmark
+# question 周庄: whether a famous tourist town falls under the "nationally famous" exception for towns
+# question 周期长: Noun plus adjective phrases are not covered by the noun plus noun or degree adverb splitting rules; the same applies to 周期短.
+# question 周期长: should noun + adjective strings (周期长, 周期短) be split like noun + noun strings?
+# question 味甘: the rules do not say whether a fused subject + predicate from herbal formulae is the release's word or a mis-cut
+# question 味甘: the rules do not say whether a noun + adjective formula like this is the release's word or a mis-cut
+# question 味道鲜美: same subject + predicate issue as 天气炎热
+# question 呵斥 (喝斥): the merge assumes 呵斥 is on the list.
+# question 哈哈哈哈: the rules do not say whether a lengthened interjection is a variant to merge into 哈哈.
+# question 哈哈哈哈哈: should elongated interjections and laughter strings always merge into the short form, or keep as interjections?
+# question 哈哈哈哈哈: whether elongated interjections keep as interjections or merge into 哈哈
+# question 哈哈哈哈哈: whether elongated laughter should stay as its own interjection or merge into 哈哈
+# question 哈弗: is Haval a household-name marque under call 3, or a lesser brand?
+# question 哈弗: it is unclear whether this marque meets the household-name test in call 3.
+# question 唐: the examples shown are mostly surname or name uses; kept on the assumption that the dynasty sense (唐诗, 唐代, 盛唐) is well represented in the full counts.
+# question 唐: the sampled examples show only personal names; kept on the dynasty-name rule, assuming that sense carries enough of the counts.
+# question 唐人: some counts come from the broadcaster name 新唐人, and the sample does not show how large a share the common word has.
+# question 唐人: some counts come from the broadcaster name 新唐人; kept on the common sense.
+# question 唐老: surname + 老 is not covered; it is treated like surname + 家 (call 21).
+# question 售量: it may be cut from 销售量 (or 销量), but no examples show which, so it was dropped rather than merged.
+# question 售量: with no examples, it may be a piece of 销售量 or 出售量; neither target is obvious, so it was dropped.
+# question 唯恐天下: it is not shown whether 唯恐天下不乱 is on the list; if it is not, the merge target needs adding
+# question 啪啪: the counts may be mostly sexual slang from spam, which the adult-word rule would drop.
+# question 啪啪: the onomatopoeia is a real word, but the VERB-majority counts appear to be sexual slang.
+# question 喃: only one example (呢喃); some of the counts may belong to 喃喃, and they cannot be split here.
+# question 喃: the counts may also include 喃喃; only one example, showing 呢喃, was available.
+# question 嗓: there are no examples, and standalone use is limited (好嗓, 哑嗓儿); kept on dictionary standalone use.
+# question 嗔道: it is unclear whether verb + 道 speech forms count as the release's cut or as mis-cuts the guide splits (same for 奇道)
+# question 嗯: the counts include 恩 (13,307), which is also a separate word "kindness"; decided on 嗯's own reading (call 15), so the lemmatiser should check the split.
+# question 四伏: is 危机四伏 on the list? If not, this should be drop.
+# question 回事: it is unclear whether a fused measure word plus noun should count as a mis-cut or as the release's cut.
+# question 国务院发展研究: it is unclear whether 国务院发展研究中心 counts as a famous institution, or is on the list as a lemma to merge into.
+# question 国务院发展研究: it is unclear whether 国务院发展研究中心 is on the list or famous enough to keep; if not, this should drop.
+# question 国投: whether the central state-owned group (国家开发投资集团) counts as a major group that keeps
+# question 国旅: unclear whether it meets the household-name test for state-owned groups (call 3).
+# question 国电: the group merged into 国家能源集团 in 2017; unclear whether call 3's "major state-owned groups" still covers the old name and its subsidiaries
+# question 国电: unclear whether a power group not named in call 3 counts as a major state-owned group, especially since its parent has since been merged into 国家能源集团
+# question 圣安东尼奥: the rules do not say how famous a foreign city must be; most counts may come from NBA news about the Spurs.
+# question 圣族: call 13 does not say whether a fictional race name is a genre common noun or a name like a sect.
+# question 在校生: the lemma is written only as 校生 in the counted text; the lemmatiser should check how 在 is being cut
+# question 在校生: the only written form is 校生, so the lemmatiser should check the cut.
+# question 坊: dictionaries list 坊 as "lane" or "workshop", but it is unclear whether that counts as standalone modern use
+# question 埃因霍温: it is often met through football and its university, so it is unclear whether it counts as a well-known city.
+# question 埃因霍温: it is unclear whether Eindhoven counts as a well-known city abroad; dropped.
+# question 域: call 10 is unclear on whether purely technical standalone use is enough
+# question 域: it has a real technical use (computing, mathematics), and there are no examples to show whether the counts reflect it.
+# question 培: dictionaries give a standalone verb sense (培土), so call 10 could also support keep
+# question 基金法: short for a law's title, treated as a name under call 27; it could also be read as the ordinary compound 基金 + 法.
+# question 基金法: the release's one-word cut could count as an ordinary term ("fund law"), but the examples use it as the short title of a specific statute.
+# question 塑制品: it could also be read as a clipping of 塑料制品, but every example is inside 橡塑制品, so it is treated as a mis-cut.
+# question 墨国: there are no examples, so the Mexico reading of 墨 is inferred from the lemma and the PROPN tag.
+# question 墨国: with no examples, it is unclear whether the 墨 counts are Mexico or include 墨 "ink"; the lemmatiser's expansion of 墨 to 墨国 needs checking
+# question 墨国: with no examples, the counts could be Mexico (as in 美墨) instead of ink; if so, 墨国 or a Mexico lemma may be the better target
+# question 夏雷: the second example is the literal "summer thunder" (夏 + 雷), but the low diversity suggests the counts are mostly a person's name, so it was dropped.
+# question 多米尼克: the counts appear to be mostly personal names (which drop), while the country sense keeps; kept for the country
+# question 多米尼克: the sampled examples are mostly the personal name Dominic; kept for the country, but should it drop if the counts are mainly people?
+# question 大兴: all the examples are the Beijing district or its airport, so the common verb sense does not show in the sample.
+# question 大唐: the examples are mostly the Datang company group, so it is unclear whether the dynasty sense is common enough to carry the counts.
+# question 大唐: the sampled examples are mostly the company, not the dynasty; both readings keep here
+# question 大商: the single example means the Shang state, and the sample cannot show whether the other counts are a company name (大商 group).
+# question 大喝一: if 大喝一声 is not on the list, should the target be 大喝 instead?
+# question 大定: car-sales jargon (a firm deposit order) shares the string; decided by the ordinary "settled" reading shown in the examples.
+# question 大定: the examples are mostly 大 + 定 ("greatly reassured"), and car-sales 大定 ("firm deposit order") may also be in the counts; it is unclear whether call 22 covers degree adverb + verb.
+# question 大批量生产: it may be 大批量 + 生产 under the guide's splitting rulings; kept as the release's cut.
+# question 大秦: many counts may come from the 大秦 railway or novel titles rather than the dynasty.
+# question 大金: it is unclear whether Daikin meets the household-name test (calls 3 and 17); the string can also mean the Jin dynasty.
+# question 大金: the rules don't say whether Daikin meets the household-name test; the string may also hold other senses, such as the Jin dynasty.
+# question 大长: it is unclear whether 大长腿 is on the list; if it is not, this should be a drop
+# question 天和: The space station core module 天和 might count as a learnable name, but the one example does not show that sense.
+# question 天和: the 天和 space station core module is a learnable name, but the example shows only a mis-cut and the counts cannot be split.
+# question 天威: it is a dictionary word (heaven's might) that also appears in web fiction, and the counts cannot show how much of the total that sense carries.
+# question 天威: the literary sense (heaven's or the emperor's might) is real, but it seems rare next to the name uses.
+# question 天宫二号: does call 17 (named national products) cover individual numbered spacecraft (天宫二号, 神舟十一号, 长征五号), or only names in everyday use such as 复兴号?
+# question 天宫二号: the name rules do not say whether famous Chinese spacecraft and space labs keep, as national products (call 17) do
+# question 天宫二号: the name rules don't cover spacecraft, and it is unclear whether a name ending in a number falls under call 17.
+# question 天族: it is unclear whether a fictional race name counts as a genre common noun (call 13) or a fiction name that drops.
+# question 天气炎热: the rules cover noun + noun splits but not subject + predicate strings fused by the segmenter
+# question 天气炎热: the rules do not say whether a fused subject + predicate is split like degree adverb + adjective
+# question 天河: Should a literary dictionary sense outweigh counts that are mostly names (this also affects 天宇)?
+# question 天河: is Guangzhou's Tianhe famous enough nationally to keep as a district, like 海淀 and 浦东?
+# question 天灵: only one example is available, so it is unclear how much of the count is 天灵盖
+# question 天狐: the examples are mostly game character and company names, so it is unclear whether the common creature sense is frequent enough.
+# question 天狐: the mythic "celestial fox" could count as a genre common noun (call 13) or a deity-like figure, but the examples show only names.
+# question 天魂: whether a soul term whose counts are largely a fictional empire's name keeps under call 13
+# question 太阳报: does call 16 extend to foreign national newspapers?
+# question 太阳报: whether call 16 covers famous foreign newspapers
+# question 央广网: call 16 covers broadcasters but does not say whether their news websites count
+# question 奇#jī: there are no examples, and standalone use is marginal (有奇)
+# question 奥斯丁: Austin, Texas (mainland form 奥斯汀) might count as a well-known city under calls 1 and 29, but the counts mix in people; dropped.
+# question 奥斯丁: The counts mix Jane Austen with the city of Austin (normally 奥斯汀). Rule 29 covers Taiwan and Hong Kong spellings, and it is unclear whether this variant should merge into 奥斯汀.
+# question 女优: it is unclear how much of its frequency comes from adult spam rather than ordinary reading.
+# question 妨: only one example, showing 不妨; should the rare standalone use (妨着, 何妨) keep 妨 as its own entry?
+# question 妨: the only example is 不妨, but 妨 has limited literary use alone (何妨, 无妨 are also fused words); merged on the shape rule.
+# question 姗姗: it is unclear whether a word living almost only inside 姗姗来迟 should stay.
+# question 姗姗: should a dictionary word that survives almost only inside one 成语 (姗姗来迟, 热火朝天) keep when its own counts are names?
+# question 姜#ginger: one example is the surname 姜 filed under the ginger sense; the lemmatiser should check the split.
+# question 婊子: it is unclear whether "slurs drop" covers gendered vulgar insults.
+# question 婺源: whether its tourism fame meets the "nationally famous" bar for counties
+# question 婺源: whether tourism fame is enough to count a county as nationally famous
+# question 孕: the only example (孕藏) looks like a variant of 蕴藏, so standalone use rests on dictionary and literary usage
+# question 学兵: the frequency may be mostly from the name 王学兵; the sample cannot show how common the trainee sense is
+# question 学兵: whether the military "trainee soldier" sense counts as everyday enough to keep despite the name-heavy counts
+# question 孩: policy uses such as 三孩 could count as standalone use
+# question 宁心: it is used as a TCM verb (宁心安神); it is unclear whether that specialist use is enough to keep it.
+# question 宁心: the TCM verb (宁心安神) is real, but the share of counts that are the character name 宁心 is unknown.
+# question 宁王: same issue as 晋王; it is also a market nickname for the company CATL
+# question 宁王: the rules don't say whether a stock-market nickname for a household-name company (宁王 = 宁德时代) keeps under call 3; dropped because the other examples are particular princes
+# question 安溪: known nationally for 铁观音 tea; unclear whether that meets "nationally famous"
+# question 宏基: the counts mix Acer (usually 宏碁) with minor firms and 潮宏基; merge into 宏碁 if that is listed
+# question 宏基: unclear whether to merge into 宏碁 if that is listed; some counts are unrelated firms (潮宏基, 宏基投资)
+# question 宏远: the common adjective does not show in the examples; does it still count as everyday use?
+# question 宏远: the examples show only the club name; is the adjective common enough to keep it?
+# question 宝格丽: The rules do not say whether a luxury marque like Bulgari meets the household-name test or counts as a lesser brand.
+# question 宝玉: the "precious jade" sense is real but may not count as everyday use.
+# question 实业集团: it occurs mostly inside company names; the rules do not say whether such a generic company-name ending counts as part of a name or as a word under the release's cut.
+# question 实业集团: the guide cuts noun + noun strings whose parts both stand alone (实业 + 集团), yet this one reached the list whole; kept as the release's cut.
+# question 宫里: whether noun + localiser fusions are the release's cut or a mis-cut
+# question 寒月: the examples mix the literary noun, a character name and spam, so it is unclear which carries the counts.
+# question 封神榜: call 4 does not say whether 封神榜 ranks with the canonical works a schoolchild learns by name
+# question 封神榜: does call 4's canonical set extend beyond the listed works to popular classics such as 封神榜?
+# question 封神榜: it is unclear whether 封神榜 (封神演义) counts as a canonical work under call 4.
+# question 小强: the colloquial "cockroach" sense is well known, but its share of the counts is unclear.
+# question 小鹏: the rules do not say whether newer carmakers such as XPeng count as household names or lesser brands; the string is also a given name.
+# question 山姆: the examples mix a foreign given name with the clipped store name
+# question 山姆: unclear whether the short store name 山姆 meets the household-name company test, given the counts also include people.
+# question 峡: there are no examples, and its standalone use is marginal and mostly literary.
+# question 崆峒: examples are mostly fiction (崆峒派, 崆峒石); is the mountain famous enough to carry the bare form?
+# question 崆峒: the examples are all fiction (sect, item and place names), so it is unclear whether the bare form counts as the famous mountain or as a minor or fictional name
+# question 崆峒: the examples are mostly fiction (崆峒派, 崆峒石), and 崆峒区 would drop. It was kept on the assumption that 崆峒山 counts as a major mountain.
+# question 崇祯: The era-name keep rule and the people-drop rule both apply, since it also names the emperor. Should reign names count as era names?
+# question 崇祯: the rules keep era names but drop people, and 崇祯 serves as both; kept for the era use.
+# question 州政府: 州府 also appears inside place names (台州府); I merged to 州府 on the assumption that none of the counts are a written 州政府.
+# question 巴: No examples are available, so it is unclear how much of the count is name pieces rather than standalone use.
+# question 巴: no examples are available and the PROPN tag suggests the counts are mostly country abbreviations (巴以, 中巴)
+# question 巴斯夫: it is unclear whether BASF meets the household-name test for foreign companies
+# question 巴斯夫: it is unclear whether an industrial multinational like BASF passes the household-name test; kept.
+# question 巴西世界杯: it could instead be kept as the release's noun + noun cut; I treated it as a named event under rule 27.
+# question 巴西世界杯: the rules do not say whether "host + event" names keep as the release's cut or drop as event names.
+# question 常会: the only example is a mis-cut of 国常会, so the counts may mostly belong to that abbreviation.
+# question 常温下: the rules do not say directly whether noun + localiser strings are mis-cuts; it was treated like 书目 + 的.
+# question 常温下: the rules do not say whether noun + localiser strings are the release's cut or a mis-cut
+# question 帽: the examples only show it inside 草帽 and 绿帽; I kept it for its standalone dictionary use.
+# question 广厦: It is a dictionary word ("large building"), so it could be kept if literary use counts as enough to override the club-name counts.
+# question 广厦: it is unclear how many counts are the Zhejiang basketball club rather than the literary word; kept for the literary sense.
+# question 广州日报: same line as 羊城晚报; treated here as regional.
+# question 庄子: the counts mix the person (drops), the book (keeps) and the manor sense, and cannot be split here
+# question 康熙: the rules keep era names but drop people, and the examples show the emperor and the show 康熙来了; kept as an era name
+# question 康熙: whether a reign name counts as an era name (keep) or as the emperor (drop), especially as it is commonly used in 康熙年间 and 康熙字典
+# question 建成区: it is written as 成区 in the counted text and has no example, so the lemmatiser should check the cut.
+# question 建成区: the text form is given as 成区, so the lemmatiser should check whether these counts really are 建成区.
+# question 建有: the rules do not say whether verb + 有 is the release's cut or a split string like verb + particle
+# question 开档: whether it should be merged into 开裆 as a variant character form (call 7) rather than dropped as spam, and whether the trade sense "open a stall" matters
+# question 开距离: it is unclear whether to merge into 距离 or into 拉开, or into 拉开距离 if that is a listed unit.
+# question 开距离: it is unclear whether 距离 or 拉开 carries the counts, and whether 拉开距离 should be a unit headword.
+# question 弗吉尼亚: the counts also include 维吉尼亚 (224), and the rules do not say whether foreign first-level states count as major regions.
+# question 弟兄们: noun + 们 fusions are not covered
+# question 张三: call 14 covers a person's name that became a common term; it is unclear whether a generic placeholder name counts. Kept on that basis.
+# question 张三: rule 14 covers a person's name that became a common term; 张三 is a placeholder rather than a real person's name, so I kept it.
+# question 张大: it could be the verb phrase in 张大嘴巴 rather than a name; there are no examples to check.
+# question 张大: it could include the verb + complement use (张大嘴巴) or 张大其词, but no examples were found to confirm either.
+# question 张大嘴巴: it is a transparent verb-complement plus object phrase, and no call says whether such a fused phrase is a mis-cut
+# question 张大嘴巴: it is a verb + complement + object phrase holding whole words, and the rules do not say whether such a unit stays; kept.
+# question 强子: should the dictionary sense "hadron" (大型强子对撞机) outweigh examples that show only a nickname?
+# question 强子: should the physics sense (大型强子对撞机) outweigh counts that look mostly like a nickname?
+# question 归海: it occurs in phrases like 万河归海, but it is unclear how much of the count is that use rather than the fiction surname.
+# question 归海: 万河归海 shows a literal verb + object use, but it is unclear whether this counts as a word; dropped.
+# question 当#dàng: the examples include 当选择, which reads as dāng "when"; under call 15 the lemma is judged by its own reading and the mixed counts should be listed for the lemmatiser.
+# question 徐家汇: it is unclear whether a nationally known commercial area below district level should keep.
+# question 德川: 德川幕府 works as an era name, but the lemma is the bare surname, so it was dropped.
+# question 德律风: it is a dictionary word, but dated, and the examples look like spam substituting it for 电话. The rules do not say whether obsolete loanwords stay.
+# question 德律风: should an obsolete word keep when its counts come almost wholly from synonym-spun text replacing an everyday word (here 电话)? The same applies to 斲丧 for 消耗
+# question 德律风: the word is obsolete and the counts seem to come from spam substituting it for 电话; kept because the rules say to judge the word.
+# question 快船: is the "fast boat" sense everyday enough to keep it, given that the NBA team supplies most of the counts?
+# question 快船: it is unclear how rare a common sense must be to lose to a club name; one example shows 行快船.
+# question 念道: whether verb + 道 (念道, 骂道, 怒道) is a lexicalised word or should be split like the call 6 cases
+# question 性格开朗: it is unclear whether a fused noun + adjective is a split the guide makes, as with degree adverb + adjective.
+# question 性格开朗: the rules do not say whether a subject + predicate string of two free words is a mis-cut
+# question 性虐: all examples are porn spam; is its use in ordinary news enough to keep it?
+# question 恒温恒: 恒温恒湿 may not be on the list as one lemma; if it is not, 恒温 is the fallback merge target.
+# question 恒生: it is unclear whether a name shared by a bank and a stock index meets the household-name test.
+# question 恤: it has a literary dictionary use as a verb ("pity, relieve") but no examples here, so call 10 could be read either way.
+# question 恤: with no examples it is unclear whether the counts are from T恤 or from literary 恤 (to pity); dropped under call 10.
+# question 惊呼道: call 6 does not say whether verb + 道 "say" keeps as one word or merges into the verb
+# question 惊呼道: should verb + 道 introducing speech always merge into the verb, with only dictionary words such as 说道 and 问道 kept?
+# question 想也不: if 想也不想 is a listed unit, this should merge into it instead of dropping
+# question 想也不: the list may not hold 想也不想; if it does not, the lemma should be dropped as a mis-cut fragment.
+# question 愿不愿意: The rules don't say whether A-not-A forms are units or should merge into the verb.
+# question 愿不愿意: the rules do not cover A-not-A forms; merge:愿意 is the alternative.
+# question 慑: 慑于 is a productive literary use that could count as standalone under call 10
+# question 我心中: the rules don't say whether pronoun + noun + localiser fusions are mis-cuts or the release's cut.
+# question 战灵: only one unclear example, so it is not certain whether this is a genre common noun or a name
+# question 战狼: it is unclear how much of the count is the film title and how much the common slang sense.
+# question 所售: no ruling covers 所 + verb; it may instead be the release's one-word cut and keep
+# question 所售: no ruling says whether 所 + verb strings that aren't dictionary words are the release's cut or a mis-cut.
+# question 扎进: call 6 names only 出/到/起 as transparent complements; 进 is treated the same way here.
+# question 扎进: call 6 names only 出/到/起 complements. I treated 进 the same way, but 扎进 could be kept as a lexicalised verb.
+# question 扎金花: counts may be mostly gambling spam (call 19); kept as a widely known folk card game under call 9.
+# question 扎金花: unclear whether its counts come mainly from gambling spam (call 19 drop) or whether it counts as a generic game noun (call 9 keep); also 炸金花 is the other common spelling.
+# question 扒#pá: all the examples are 扒掉, which is read bā, so the counts seem to be misfiled under pá; this is one for the lemmatiser.
+# question 扒#pá: all the examples are 扒掉, which is read bā, so the counts seem to include 扒#bā; decided on the pá reading under call 15, and this should be listed for the lemmatiser.
+# question 打开门: rules don't say outright whether a verb + object string is the release's cut or a mis-cut; treated like 交组织
+# question 扩: no examples, and dictionaries differ in practice on whether it is free or mainly headline clipping
+# question 扭过头: call 6 covers verb + 过 but not verb + 过 + object inside a separable verb
+# question 扭过头: could also be merged into 扭, since call 6 does not cover verb + complement + object strings
+# question 折#break: the examples show folding (翻折) and bending strength (抗折), so the counts may mix senses under this key.
+# question 拉拉: only one example, so the share of the lesbian-slang sense against name pieces cannot be judged
+# question 拉拉: the only example is a piece of 货拉拉, so the counts may mostly belong to that platform name.
+# question 拉拉: the sample example is a piece of the company name 货拉拉, so the counts may mostly be that name.
+# question 挑挑: same reduplication question as 管管
+# question 挥挥手: It is unclear whether reduplicated separable verbs should stay separate or merge into the base verb (挥手).
+# question 捕: most counts are written 补, a different word; the lemmatiser should check this filing.
+# question 捕: most counts are written 补, so the lemmatiser should check the filing
+# question 提拔机: no examples; if the counts are really 提拔 cut with 机制 or 机会, should it be merge:提拔 instead?
+# question 握紧拳头: it is a transparent verb + object string; the rules cover noun + noun and adverb + verb cuts but do not say whether this should stay whole or be split.
+# question 握紧拳头: this is a transparent verb + object string; if the release does not intend it as a unit, it is a two-word mis-cut.
+# question 政: literary standalone use (为政以德) could justify keep under call 10
+# question 教教: the rules do not say whether verb reduplications (AA) stay as their own lemma or merge into the verb
+# question 教教: the rules do not say whether verb reduplications stay as their own lemmas or merge into the verb
+# question 数#shù: the example 就数装饰画了 is the reading shǔ ("count as"), so the counts may mix readings; kept on the lemma's own reading under call 15.
+# question 文汇报: the Shanghai and Hong Kong papers share the name, and call 16 does not say whether either counts as nationally famous or regional.
+# question 斗式: it is a real modifier (斗式提升机, bucket elevator), so the rule to keep real words despite spammy examples could also apply
+# question 斗式: it is a real technical attributive, but the rules do not say whether trade jargon found mostly in seller pages counts as spam; dropped.
+# question 新华: The examples are cut pieces of longer names (新华医院, 新华三). Do these count for the Xinhua institution?
+# question 新型建材: a modifier + noun string with both parts free (新型 + 建材); the rules don't say whether this is a mis-cut, so it is kept as the release's cut.
+# question 新型建材: it is an adjective + noun string with both parts free; the guide's split rule covers noun + noun only, so it was kept as the release's cut.
+# question 新闻联播: it is a programme title, and call 16 names only newspapers, broadcasters and agencies.
+# question 新闻联播: it is a programme title, which would drop, but it also works as a famous broadcasting institution.
+# question 新闻联播: nationally famous broadcasters keep, but the rules don't say whether a nationally famous programme does
+# question 新闻联播: unclear whether a nationally famous news programme keeps like a broadcaster (call 16) or drops as a title.
+# question 斲丧: it could instead be merged into 斫丧 under call 7, but the counted uses do not carry that word's meaning.
+# question 斲丧: the examples use it for 消耗 (apparently machine-rewritten text), and it is unknown whether 斫丧 is on the list; drop if it is not wanted as a rare literary word.
+# question 方石: the diversity flag suggests some counts may be a character name; kept on the stone sense in the examples
+# question 方石: the low diversity suggests many counts may be a character name, but the sampled examples show only the common noun.
+# question 旅顺: whether historical fame is enough to count a district as nationally famous
+# question 旅顺: whether its historical fame meets the "nationally famous district" bar
+# question 无副作用: rule 18 covers negator + verb, not 无 + noun; unclear whether this should instead merge into 副作用
+# question 无相: the examples are mostly the mis-cut 无 + 相变 or a site name, and the counts may not reflect the Buddhist sense
+# question 无相: the examples are mostly 无 + 相变 mis-cuts or site names, so the Buddhist sense may carry few of the counts.
+# question 无间道: the figurative "undercover" use exists but does not show in the examples; should it keep?
+# question 日本鬼子: it is a slur but very common in war narratives and history talk; should learnability override "slurs drop"?
+# question 日本鬼子: it is a slur, but also common in war history and drama that a reader meets; dropped under the slur rule.
+# question 日本鬼子: it is a slur, but learners also meet it often in war narratives and dramas; dropped under the slur rule.
+# question 日本鬼子: the term is common in war narratives and dictionaries; should historical slurs of this kind be kept for reading?
+# question 旺角: whether this well-known Hong Kong neighbourhood counts as nationally famous
+# question 旺角: whether well-known Hong Kong neighbourhoods meet the "nationally famous district" bar
+# question 明人: the example is "Ming-dynasty person" (明 + 人), while the dictionary sense "upright, perceptive person" is not shown; kept as the release's cut.
+# question 明人: the rules don't say whether dynasty + 人 strings such as this are one learnable word or a mis-cut.
+# question 明基: whether BenQ passes the household-name test of calls 3 and 17
+# question 明报: call 16 does not say whether a prominent Hong Kong daily counts as nationally famous or regional.
+# question 明报: call 16 keeps nationally famous papers and drops regional ones; it is unclear which a well-known Hong Kong daily counts as.
+# question 明报: does call 16's "nationally famous" cover major Hong Kong and Taiwan newspapers, or do they count as regional papers?
+# question 易考: the examples do not show how much of the count is the site name and how much is "easy to pass"
+# question 星主: examples are spam or mis-cuts (印星 + 主), so its standing as a genre word is weak
+# question 晋王: whether princely titles count as historical titles (call 5) or as names of people
+# question 晋王: whether princely titles such as 晋王 and 宁王 count as historical titles (call 5) or as names of particular people
+# question 晨夕: it is a dictionary word, but no examples were found to show whether the counts are the literary word or a name.
+# question 晨夕: there are no examples, so it is unclear whether the counts are a name or the literary word.
+# question 服#fú: the only example (测试服) looks like the game-server sense, which may be a different word; kept because the fú reading has ordinary standalone uses.
+# question 服#fú: the only example is 测试服, apparently a clipping of 服务器 (server), which may not be the sense this key is meant to cover; kept on the ordinary uses of fú.
+# question 朝歌: it is a famous ancient capital, but the rules name only era and dynasty names and well-known places; dropped as a minor place.
+# question 朝歌: the rules do not say whether a historically famous ancient capital that is now a minor place counts as a well-known city.
+# question 机: no examples in the sample, and 机 is mostly bound in modern speech; kept on its literary and written standalone use under call 10
+# question 机: no examples were found, and its standalone use is mostly bound or clipped (机不可失, 登机); kept under call 10.
+# question 朽: all examples are 不朽; the shape rule would suggest merge:不朽, but 朽 is also used on its own (木头朽了), so I kept it.
+# question 朽: both examples are 不朽, so the counts may mostly belong to it; kept because 朽 is also a standalone word.
+# question 杂种: it has a neutral biological sense (hybrid) alongside the slur.
+# question 杂种: unclear whether "Slurs drop" covers insults that also have a neutral technical sense
+# question 李: does the "plum" sense count as an ordinary word, as 林 and 叶 do? I treated it as too rare.
+# question 李: the surname rule does not say whether the literary "plum" sense is enough to keep it.
+# question 李大哥: surname + kinship address is not covered; treated like surname + 家 (call 21).
+# question 来校: whether rule 28 on clipped forms (访华) also covers verb + 校
+# question 杨: it is unclear whether "poplar" is enough to keep it, given that the counts are mostly the surname.
+# question 杨: the surname rule does not say whether the bound or literary "poplar" sense is enough to keep it.
+# question 林子里: should noun + localiser strings be merged into the noun (林子), as fused complements are merged into the verb? Kept under the release's-cut rule.
+# question 林子里: the rules do not name noun + localiser fusions (林子里, 屋子里); should they all merge into the noun, as fused verb + particle does, or keep as the release's cut?
+# question 林泉: the literary common noun (身在林泉, reclusion) appears in one example; dropped because the counts appear to be mostly names
+# question 林肯: it is unclear whether Lincoln counts as a household-name marque under call 3 or a lesser brand.
+# question 枣阳: most counts (979 of 1,110) are written 枣 (jujube), a different word filed under this lemma. It is decided on the reading 枣阳 (rule 15). The lemmatiser should move the 枣 counts to 枣.
+# question 枣阳: the surface counts are 枣 979 and 枣阳 131. 枣阳 is itself a county-level city that would drop. I treated the lemma as a wrong filing of 枣, but the lemmatiser should check this.
+# question 株式会社: unclear whether a foreign company designation seen mostly inside company names counts as name junk
+# question 桐: the rules don't say whether a tree-name character that dictionaries list, but that mostly occurs in compounds and names, counts as standalone.
+# question 梦工厂: whether a foreign film studio counts as a household-name company
+# question 梦工厂: whether a foreign film studio counts as a household-name company under call 3
+# question 楚王: whether a state-specific royal title counts as a title (keep) or as a reference to particular people (drop)
+# question 模#mó: no examples; it is unclear whether any standalone use of the mó reading (as opposed to mú 模子) justifies keeping it under call 10.
+# question 模#mó: there are no examples, and it is unclear whether the technical noun (modulus) or clipped "model" counts as standalone use under call 10.
+# question 橘子洲: it is unclear how famous a city-level scenic spot must be to count as a landmark a reader meets.
+# question 欢乐谷: it could count as a household-name brand (call 3) rather than a named facility.
+# question 欢乐谷: nationally famous theme park chains are not covered; it could count as a household-name brand.
+# question 欢迎惠顾: a signage formula could also be read as template text
+# question 欧: no examples, so it is unclear whether the counts are Europe, the surname or pieces of names.
+# question 欧姆龙: it is familiar to consumers for blood pressure monitors, so the household-name test is borderline.
+# question 欧姆龙: whether Omron, known for health devices and automation, passes the household-name test
+# question 欧尚: Auchan supermarkets are widely known in China, but the examples show the Changan Oshan car line and spam; dropped.
+# question 欧尚: the Auchan supermarket sense would pass as a household-name company, but the examples mostly show Changan's Oshan marque.
+# question 欧联杯: call 3 names major sports leagues but does not say whether continental cup competitions count; kept.
+# question 正德: it is unclear whether "era or dynasty names" covers single reign titles, especially when many uses refer to the emperor
+# question 正德: the rules keep era names but do not say whether this covers individual reign titles as well as dynasties.
+# question 武宗: some counts are a cultivation-novel rank (半步武宗), which call 13 would keep
+# question 武宗: some counts are a web-fiction cultivation rank (半步武宗), which call 13 would keep
+# question 武昌区: call 1 does not list it among nationally famous districts; kept for 武昌's historical prominence (武昌起义).
+# question 武昌区: the rules do not say whether 武昌 counts as a nationally famous district; kept because of its historical and news prominence.
+# question 武钢: it is now part of 宝武, and call 3's list of state-owned groups does not say whether former groups count
+# question 武钢: it merged into 宝武 in 2016, and call 3 does not say whether former major state-owned groups still count.
+# question 殷血: with no examples, it can't be checked whether this is a name, a cut from 殷红 + 血, or a literary "dark red blood" (dropped).
+# question 每日经济新闻: does this national financial daily count as "nationally famous" under call 16?
+# question 每日经济新闻: it is unclear whether it is famous enough to count as a national newspaper under call 16.
+# question 毛子: the colloquial "Russians" sense and the historical Boxer-era use are both derogatory; should either keep it?
+# question 毛子: the historical and colloquial uses are met in reading; does "slurs drop" apply?
+# question 气质佳: same as 范围广, for noun + adjective ad phrases.
+# question 气质佳: whether a phrase seen mainly in ad and porn templates counts as template junk
+# question 求是: the journal 《求是》 is nationally famous and might qualify under call 16, but the examples show only 实事求是
+# question 求生存: it may be a fused 求 + 生存; kept because it crosses no word boundary.
+# question 汉国: With no examples, it is unclear whether the 汉 occurrences are the dynasty or state, the ethnic group, or "man". It is also unclear whether 汉 is on the list as a merge target.
+# question 汉国: with no examples, it is unclear whether these 汉 tokens mean the Han dynasty or state (汉朝) or the bare word 汉.
+# question 汉大利亚: no examples; it may be a fictional country name from alternate-history novels, in which case it should drop, but the written form 汉 points to a wrong lemma for 汉.
+# question 汉大利亚: there are no examples to show what the 汉 occurrences are; merged into 汉 on the written form alone.
+# question 汉洲: there are no examples to show which use of 汉 carries the 1,646 counts; merged into 汉 on the written forms, and the lemmatiser should check this.
+# question 汉洲: there are no examples to show why 汉 was filed here; if the 汉 counts cannot be moved, drop the lemma.
+# question 汉王: call 5 keeps historical offices, but it is unclear whether a title tied mainly to one person (刘邦) counts
+# question 汉王: call 5 keeps historical titles and offices, but it is unclear whether a title that mostly denotes one person (Liu Bang) counts.
+# question 汶川: whether fame from a disaster makes a county nationally famous
+# question 没动静: call 18 covers negator + verb, not 没 + noun; treated as the same kind of mis-cut
+# question 泰坦: the rules don't say whether a mythological loanword used mostly in names counts as a common word.
+# question 洗碗机: counted only as 碗机, so the lemmatiser should check the surface mapping
+# question 洗碗机: the written form 碗机 suggests a lemmatiser mapping problem that needs checking
+# question 洪: it is unclear whether the literary "flood" or "vast" sense counts as ordinary modern use.
+# question 洪湖: the county-level city drops, but the lake is widely known through 洪湖赤卫队; unclear whether that counts as nationally famous
+# question 洪湖: the lake is well known through 《洪湖赤卫队》; does it count as a major lake under the place rules?
+# question 洪荒世界: it could be read as a fictional setting's name or as 洪荒 + 世界; kept under call 13 and the release's cut.
+# question 洪门: The name rules do not say whether secret societies count as famous organisations.
+# question 洪门: the rules do not say whether famous secret societies count as famous organisations
+# question 海天: it is unclear whether the counts are mainly the company or unrelated names, and whether the company meets the household-name test.
+# question 海龙: the sea dragon or pipefish sense is a real dictionary word, but the examples are mostly mixed with names
+# question 消消: it is unclear whether a reduplicated monosyllabic verb (消消) is the release's own unit or should merge into the verb.
+# question 润滑膏: there are no examples to show whether the counts come from adult or shop spam; kept on the word itself.
+# question 涪陵: known nationally through 涪陵榨菜, so it could meet the famous-district bar
+# question 涪陵: whether fame from 涪陵榨菜 makes the district nationally famous
+# question 涯: literary standalone use (吾生也有涯) could justify keep under call 10
+# question 涯: literary standalone use (吾生也有涯) could justify keep under call 10.
+# question 淘宝客: could be read as platform jargon frequent in SEO text; kept as an established term.
+# question 淘宝客: unclear whether this platform-specific trade term is a learnable word or e-commerce jargon.
+# question 清气: assumes 风清气正 is on the list; if not, drop
+# question 温莎: Windsor is a town but widely known for its castle and royal house, and the examples also include Windsor, Ontario; the rules do not say whether it counts as a well-known place.
+# question 温莎: the rules keep only well-known foreign cities; it is unclear whether Windsor (the English town or the Canadian city) qualifies.
+# question 港澳台地区: unclear whether this noun string should be 港澳台 + 地区 under the guide's cut; kept as the release's cut
+# question 湘教版: the rules do not cover textbook edition labels such as 人教版 and 湘教版, which a student might meet.
+# question 湘教版: the rules do not say whether textbook edition labels (湘教版, like 人教版) count as ordinary abbreviations or as minor product names.
+# question 滨: 现代汉语词典 treats it mostly as bound, so keeping it depends on counting 之滨 as literary standalone use.
+# question 漆黑一: the merge target could be 漆黑一片 or 漆黑一团 if either is listed; 漆黑 was chosen as the safe target
+# question 灯光音响: it is a noun + noun string whose parts both stand alone, which the guide would normally split; kept as the release's cut
+# question 灯光音响: this noun + noun string is one the guide would normally cut into 灯光 + 音响; kept as the release's cut.
+# question 灵剑: call 13 keeps genre common nouns, but most examples here are game and sect names
+# question 炮#cannon: all the examples are sexual slang (约炮, 一炮, 炮友), not cannon, so the counts may include another sense; kept on the keyed sense under call 15.
+# question 点点头: the rules do not say whether a reduplicated separable verb merges into 点头; the same applies to 摇摇头.
+# question 烛九阴: call 25 keeps deities and call 4 drops mythic figures; it is unclear which covers a mythic creature-god such as 烛九阴 (烛龙).
+# question 烛九阴: call 25 keeps deities and objects of worship while call 4 drops mythic figures; I treated this 山海经 being as a mythic or fiction figure, not an object of worship.
+# question 热火: the screeners cite the adjective sense, but the examples show only the team.
+# question 熟女: The rules don't say how much ordinary use an adult word needs when all its examples are spam (this also affects 人妻).
+# question 熟女: it has some ordinary use (轻熟女), so the line between a learner's word and spam jargon is unsettled
+# question 燕王: do titles tied to one fief (燕王, 秦王) count as historical titles under call 5, or as names of people?
+# question 燕王: whether noble titles such as X王 count as historical titles (call 5) or as references to persons
+# question 片断: 片断 is also a dictionary headword with an adjectival sense ("fragmentary"); it is treated here as a variant of 片段 because the examples use it that way.
+# question 片断: 片断 overlaps heavily with 片段; should it merge as a variant spelling, or stay as a separate dictionary headword (rule 26)?
+# question 状物: the share of mis-cuts from X状物 (柱状物) against genuine 写景状物 is unknown.
+# question 狠: Most counts are 狠狠, a dictionary headword that may deserve its own lemma under rule 26. Kept 狠, since the counts cannot be split here.
+# question 猎魔: assumes 猎魔人 is on the list; if it is not, drop may be better
+# question 猎魔: if 猎魔人 is not on the list, should this drop, and likewise 职业者 if 自由职业者 is not?
+# question 猎魔人: all counts are written 猎魔, so it is unclear whether the lemma form is right or whether 猎魔 should be the headword; no examples to check.
+# question 猎魔人: the counted spelling is 猎魔 and there are no examples, so it is unclear whether the counts are the title, the common noun or the verb 猎魔.
+# question 猿灵: with no examples, it is unclear whether this is a genre common noun (call 13) or a character name.
+# question 王五: it is a stock placeholder name (张三李四王五) that learners meet, but the rules give no exception for placeholder names
+# question 王五: the rules don't say whether placeholder names (张三, 李四, 王五) count as everyday common terms under call 14 or drop as person names.
+# question 王叔: it mixes "royal uncle" (a title) with "Uncle Wang" (a name), and the rules do not cover surname + kin address
+# question 环境优美: same noun + adjective issue as 能力强
+# question 环境保护部: counted only as 保护部, which may be a cut piece of other names; the lemmatiser should check this (the ministry is also defunct)
+# question 环境保护部: counts are written only as 保护部, so they may include other ministries' names; the ministry has also since been renamed
+# question 玻璃钢格: call 24 could instead give merge:玻璃钢; dropped because the counts appear to be spam.
+# question 瑕: with no examples, it is unclear whether standalone use is enough under call 10, as it mostly occurs in words and idioms.
+# question 瓦: the counts include 151 occurrences of 瓦努阿图, which the lemmatiser should file separately
+# question 申: the only example is the Shanghai abbreviation inside an app name, so it is unclear how common the ordinary senses are in the counts
+# question 申通: the rules don't say whether courier firms like 申通 count as household-name companies
+# question 白浆: the literal sense is a real word, but the examples show only the sexual use; it is unclear whether the real-word rule or the spam-jargon rule governs.
+# question 白浆: the real-word rule would keep it, but the adult-jargon rule would drop it because spam supplies the frequency.
+# question 白雪公主: does a fairy-tale name or title that schoolchildren know count as a canonical work (call 4) or common term (call 14)?
+# question 白雪公主: does a fairy-tale name that is widely used figuratively count as an everyday common term (call 14) or a canonical work (call 4)?
+# question 百万: It is a dictionary headword (rule 26), but the number rule drops compound numbers. Should 百万 be an exception, like 百分之?
+# question 百万: it is a dictionary headword for "million" (rule 26), but the number rule drops spelled numbers outside the core set. I applied the number rule.
+# question 皇: there are no examples to show any standalone literary use behind the verb tag.
+# question 皱着眉头: it is unclear whether 皱眉 is on the list, and whether the merge should instead go to 皱 as under call 6.
+# question 皱着眉头: unclear whether this is a fixed phrase to keep as a unit; merged into 皱眉 on the assumption that 皱眉 is listed (otherwise 眉头)
+# question 皱起: 皱起 (眉头皱起) could also be read as a lexicalised verb like 想起; call 6 gives no test for borderline cases.
+# question 监: there are no examples; call 10 depends on standalone use, which is mainly literary or bound here.
+# question 社科联: whether regional federations of this kind count as ordinary vocabulary or as minor organisations
+# question 祁山: it is known through the fixed phrase 六出祁山, and the rules do not say whether a mountain known mainly from Three Kingdoms counts as a landmark a reader meets.
+# question 祁山: the mountain is known from 六出祁山, and the rules don't say whether a Three Kingdoms site counts as a landmark a reader meets; dropped.
+# question 神华: it has merged into 国家能源集团; does the major state-owned group rule still cover the old name?
+# question 神华: since merged into 国家能源集团, so is it still a household-name state group
+# question 神境: should 化神境 be restored as a genre noun if the list holds it?
+# question 神政府: it is unclear whether 神府 is on the list; if it is not, this should perhaps be dropped, as 神府 here is a fiction term or a place name.
+# question 神政府: 神府 comes mostly from gambling-spam and web-fiction text; if it is not wanted as a genre word, drop instead of merging.
+# question 神纹: call 13 covers genre common nouns, but it is unclear how widespread a term must be (also 圣帝, 命魂)
+# question 神舟十一号: the rules do not say whether famous individual space missions count as learnable names
+# question 神舟十一号: whether numbered national spacecraft count as named national products under call 17
+# question 秃驴: does "slurs drop" also cover insults common in fiction and TV (秃驴, 骚货), or only ethnic and similar group slurs?
+# question 秃驴: does "slurs drop" cover insults aimed at monks?
+# question 秃驴: it is common in fiction and TV; does "slurs drop" cover insults of this kind?
+# question 秉着: dictionaries treat 秉着 ("adhering to") as close to a preposition; merged into 秉 under call 6.
+# question 秦王: the title often means one particular person, so the historical-title call and the people ruling conflict
+# question 秦王: whether a specific princely title falls under call 5 (historical titles keep) or counts as a person reference
+# question 稻香村: It is unclear whether a time-honoured food brand, famous mainly as a Beijing 老字号, meets the household-name test.
+# question 稻香村: do nationally known 老字号 food brands (稻香村, 全聚德, 同仁堂) count as household-name marques under call 3, or as lesser brands that drop?
+# question 稻香村: it is a well-known time-honoured Beijing pastry brand, and call 3 does not settle whether such 老字号 count as household-name brands or as lesser brands; the examples also include place-like uses.
+# question 稽: it has limited literary standalone use (稽其事, 反唇相稽) and there are no examples; dropped under call 10.
+# question 空#kòng: the only example (当暖阳当空) reads kōng "sky", so the counts may include the other reading; kept on the lemma's own reading (call 15).
+# question 筑基丹: the text is written only as 基丹 with no examples, so the lemmatiser's mapping should be checked
+# question 简: the only example is a foreign given name; it is unclear whether the literary "simple" sense outweighs the name counts.
+# question 管管: the rules do not say whether verb reduplications fold into the base verb
+# question 管管: the rules don't say whether verb reduplications (管管, 挑挑) keep as the release's cut or merge into the verb
+# question 篷房: no examples and concentrated in few documents, probably shop text; kept on the word itself.
+# question 素问: it is part of the 黄帝内经, a classic, but call 4 does not say whether sections of canonical works keep.
+# question 索: no examples and tagged PROPN, so the counts may be mostly names; kept on the word's own standalone use
+# question 红星美凯龙: call 3 does not say whether a large domestic retail chain counts as a household-name company.
+# question 红星美凯龙: it is unclear whether a nationally known retail chain meets the household-name test in call 3.
+# question 红米: It is also an ordinary word ("red rice"), and Redmi could count as a household product name, but the examples show only the phone models.
+# question 红米: Redmi is widely known, so call 17 (national products) could keep it; dropped as a product line under call 3.
+# question 线图: it is also a real term (line chart, line graph), but the only example is from K线图 and the sample can't show how the other counts divide
+# question 线图: the only example is K线图, where 线图 is left over from a Latin-letter term. It was kept as a real word, but the lemmatiser may want to check the cut.
+# question 练练: the rules do not say whether verb reduplications (AA) stay or merge into the base verb
+# question 组图: it is unclear whether a real word used mostly as a site label counts as template text.
+# question 维: there are no examples, so the counts may largely be pieces of names or longer words; kept under call 10.
+# question 维多利亚: examples mix a person, a pop star and a Hong Kong park; unclear whether place uses outweigh personal names
+# question 维多利亚: the examples are mostly a person or a park, so it is unclear whether the place sense carries the counts.
+# question 罗: it is unclear whether the literary "gauze, net" senses count as an ordinary word.
+# question 罗: it is unclear whether the literary senses are enough to keep it.
+# question 罗技: the line between household-name and lesser brands is unclear for Logitech
+# question 羊城晚报: call 16 does not say whether a famous Guangzhou-based paper counts as national or regional.
+# question 羊城晚报: it is a Guangzhou paper with national fame; where is the line between nationally famous and regional?
+# question 羊城晚报: it is a Guangzhou paper with national recognition; does it count as regional?
+# question 羊城晚报: whether it counts as nationally famous or as a regional paper
+# question 美臀: unclear whether it counts as a real word that keeps despite spam examples, or as adult vocabulary that only spam makes frequent
+# question 群交: is this dictionary sex term one a learner meets in ordinary reading, or spam-driven?
+# question 群交: it is a plain dictionary word, so it is unclear whether a learner meets it often enough outside spam to keep it.
+# question 羽田: Haneda (airport) is a well-known landmark abroad, but the sampled counts are personal names, so it was dropped.
+# question 老高: the examples show "very high", but the counts may also include 老 + surname 高, which would be a name.
+# question 而论: it is unclear whether 而论 counts as part of a construction entry (就…而论) or as a fused mis-cut.
+# question 耸耸: if 耸肩 is not on the list, the target could be 耸 instead.
+# question 聊斋: it is unclear whether 聊斋志异 (and this short form) counts among the canonical works of call 4.
+# question 联接: some dictionaries list it as an accepted form of 连接, so rule 26 could argue for keep
+# question 联社: two of the three examples are cut from 财联社 and 韩联社, so the share of genuine 联社 is unclear.
+# question 聚众议院: the headword does not match its only written form, 聚众; it was merged into 聚众 on the assumption that it is a broken lemma, which the lemmatiser should check.
+# question 胡杨: none of the three examples shows the tree sense, so the split between tree and name counts is unknown.
+# question 胡杨: the sampled examples are all a person's name; I kept it on the assumption that the tree sense is common in the full counts.
+# question 能力强: the rules don't say whether a fused noun + predicate adjective is a mis-cut, as degree + adjective is; the same applies to 环境优美.
+# question 能力强: whether the guide splits noun + adjective predicates (能力 + 强); rules 18 and 22 do not cover them
+# question 脂溢: assumes 脂溢性 is on the list; if not, drop
+# question 腾腾: no examples; unclear whether a reduplicative used almost only inside 热气腾腾 and similar counts as a word of its own
+# question 腾腾: there are no examples, and call 10 covers only single characters, so it is unclear whether a bound reduplication like this should stay.
+# question 至阳: genre or TCM term, degree adverb + adjective, or mainly the acupoint and personal name
+# question 舰娘: call 9 covers genre words "in wide use", and it is unclear whether this niche ACG term, partly tied to particular games, meets that bar.
+# question 舰娘: it is unclear whether this subculture term, tied to particular games, counts as a genre word "in wide use" under call 9; kept as a common noun.
+# question 艺: there are no examples, and its standalone use is mostly literary or set phrases
+# question 花子: the share of name uses against the "beggar" sense is unclear from three examples
+# question 花落: could be treated as a fragment of 花落谁家 rather than 花 + 落
+# question 芳: a given-name character with a literary "fragrant" sense, and no examples to show which use carries the counts
+# question 苏: it is unclear whether the "revive" sense or the use as an abbreviation for 苏联 or 江苏 should keep it.
+# question 苏: it may stand for 苏联 or 江苏 in compounds and headlines; there is no ruling on one-character place abbreviations.
+# question 英冠: Do well-covered second-tier leagues count as "major sports leagues"?
+# question 英冠: the rules do not say whether second-tier foreign leagues count as major.
+# question 范围广: should a noun + adjective predicate that the segmenter fused be split, as degree adverb + adjective is?
+# question 草丛里: the rules don't say whether a fused noun + localiser is a mis-cut or the release's one-word cut
+# question 荐: no examples in the sample, and the counts may come mostly from site template tags
+# question 药都: some counts are the mis-cut 药 + 都 or a gambling site name; the share of the real word is unknown
+# question 萨德: the rules do not say whether a much-reported weapon system counts as a learnable name
+# question 萨德: the rules do not say whether a weapon system much discussed in the news (THAAD) counts as a learnable product name
+# question 著: it also has a real zhù reading (author, "written by"; 名著 family) with no examples here; if those counts matter, a keyed entry may be needed instead of the merge
+# question 著: should the lemmatiser split the aspect-particle counts (著 for 着) from 著 "write, notable"?
+# question 著: the majority tag is AUX (著 as Traditional 着), which would suggest merge:着; kept under call 15 because 著 has its own Simplified reading
+# question 葵: does literary or botanical standalone use make it a word when the counts look mostly like names?
+# question 葵: whether literary or dictionary standalone use is enough to keep it
+# question 葵花宝典: it began as a fictional manual's title (titles drop), but the examples use it as a common figurative noun.
+# question 葵花宝典: it is originally a fictional manual's title; kept for its figurative use, though the title rule could drop it.
+# question 蒲: no examples, so the share of surname uses against cattail uses cannot be checked
+# question 蒲: there are no examples, so it is unclear whether call 10 (literary standalone "cattail") should outweigh the mostly-surname counts
+# question 蒲亭: the examples mix the surname, the plant and pieces of other words; merged into 蒲, though the list may not hold 蒲
+# question 虹桥: it is unclear whether a transport hub and business area counts as a nationally famous district or as a named facility
+# question 虹桥: the counts mix the district, the transport hub and business names, and it is unclear whether a hub area counts as a famous district.
+# question 蛇王: the examples are mostly a fiction character's epithet, and call 13 does not settle whether such a title is a name; kept.
+# question 蛇王: the examples use it mostly as a fiction character's title or in a novel title; call 13 does not say whether such titles count as common nouns or character names.
+# question 蛮子: does the slur rule cover a historical or literary derogatory term common in fiction?
+# question 蛮子: it is often a historical "barbarian" word in fiction, so it is unclear whether the slur rule is meant to cover it.
+# question 融创: it is unclear whether a large property developer meets the household-name test in call 3
+# question 融创: whether it meets the household-name company test is a judgement call
+# question 血妖: call 13 does not say whether rarer fiction creature words count like 灵石 or 法宝, given the low diversity and the use in a sect title (血妖门).
+# question 血妖: the examples are all web fiction and one uses it as a person's name; kept as a creature type under call 13.
+# question 衣索比亚: 6,067 of 6,069 occurrences are written 衣, so the counts appear to belong to 衣 ("clothing"), a different word that cannot be merged here; the lemmatiser should check this.
+# question 衣索比亚: 6,067 of its occurrences are written 衣, so these counts seem to belong to 衣; I kept it under calls 15 and 29, but the lemmatiser should fix the filing.
+# question 表#show: the only example (一览表) is the "table, list" sense, so the sense key may be collecting other senses; kept on the keyed sense (call 15).
+# question 被誉为: the rules cover negator, degree and particle fusions but not 被 + verb.
+# question 西单: it is unclear whether a famous shopping area counts as a district that keeps or a street that drops.
+# question 西单: the rules drop streets and minor places but do not say how to treat famous commercial areas
+# question 西城区: it is a core Beijing district, but call 1 doesn't name it as famous.
+# question 西塘: "nationally famous" for a town-level place is a judgment call
+# question 西班牙语: all 433 counts are written 西 and there are no examples, so it is unclear whether these are real clipped uses (西语, 英西) or a lemmatiser error on 西 "west".
+# question 西班牙语: all 433 occurrences are written 西, with no examples, so they may be misfiled uses of 西 (west, or an abbreviation for Spain). The counts should be checked in the lemmatiser.
+# question 见效快: the rules do not say whether a fused verb + adjective predicate (见效 + 快) is a mis-cut to merge into 见效.
+# question 许都: no examples, and the rules do not say whether famous historical capitals keep
+# question 证券报: it is mostly the tail of titles such as 中国证券报 and 上海证券报; the rules do not say whether such a piece keeps as a common noun.
+# question 证券报: should a generic tail of newspaper titles (中国证券报, 上海证券报) stay as a word or drop with the titles?
+# question 诚招: whether recruitment-ad wording counts as template junk
+# question 诺贝尔: the counts are probably mostly 诺贝尔奖, and it is unclear whether that makes it an everyday common term under call 14.
+# question 象: the majority ADP use is a variant of 像, but merging would also remove "elephant"; the lemmatiser may need to refile those counts.
+# question 贰: the number rules do not cover financial (大写) numerals; merge:二 is the alternative.
+# question 贰: the rules do not say whether financial numerals are kept, dropped as number forms or merged into 二.
+# question 越战: some counts are 越战越… (the 越…越 frame, as in 越战越强); decided on the "Vietnam War" reading, and the counts may need splitting by the lemmatiser.
+# question 越战: the counts also include the 越…越 construction (越战越强), which cannot be split here.
+# question 越来越重: call 22 names degree adverbs, and it is unclear whether 越来越 + adjective counts; it is also unclear whether the target should be a keyed form of 重.
+# question 足不出户: all counts are written as the fragment 足不, so the lemmatiser should check that they really come from 足不出户
+# question 足不出户: the counts are written only as the fragment 足不, so it is unclear whether they all belong to this 成语.
+# question 足总杯: call 3 covers leagues and clubs but not cup competitions.
+# question 足总杯: call 3 names leagues and clubs, not cup competitions
+# question 足球博彩: it is a noun + noun string that the guide would likely split, with mostly spam examples.
+# question 路西法: call 25 keeps deities and objects of worship, and it is unclear whether a devil figure such as Lucifer counts
+# question 路西法: whether call 25 (religious figures keep) covers Lucifer as it might 撒旦
+# question 转过身: it could instead be read as the release's own cut or as a verb plus complement (merge:转)
+# question 软门帘: it is a real product noun (flexible strip curtain), but the examples are shop and SEO text. The rules don't say whether an adjective + noun cut like this counts as a learnable word.
+# question 软门帘: its counts are concentrated in shop text, so it could be dropped as shop jargon; kept as a real word.
+# question 迅雷: it is unclear whether this download software still counts as a product in everyday use.
+# question 迅雷: whether this download software still counts as a product in everyday use
+# question 运送机: no example was found and the counts are concentrated in few documents, so it is unclear whether they come from ordinary use or from template or fiction text.
+# question 运送机: no examples and concentrated in few documents, so it could be shop or SEO text (perhaps beside 输送机); kept on the word itself
+# question 进博会: the only written form is 博会, so the counts may include cut pieces of other expo names; the lemmatiser should check
+# question 进博会: the only written form is 博会, so the lemmatiser should check whether the counts really are 进博会 or a mis-cut.
+# question 通州: it is Beijing's sub-centre, so it could count as a nationally famous district.
+# question 通州: whether Beijing's sub-centre district counts as nationally famous
+# question 通州区: as Beijing's sub-centre it could count as nationally famous
+# question 通州区: it is Beijing's sub-centre (城市副中心), so it could count as nationally famous; Nantong also has a 通州区.
+# question 逼逼: the examples show only the genital sense, not the "yap" sense; should spam-driven counts drop it?
+# question 遗: no examples are given, and it is borderline between literary standalone use and a bound character under call 10.
+# question 那小子: the rules do not say whether demonstrative + noun is split by the guide, as degree + adjective is
+# question 郑重声明: could be kept as a fixed expression despite its boilerplate use
+# question 郫县: it is unclear whether fame through a food product makes a county (now a district) nationally famous under call 1.
+# question 配戴: 配 and 佩 are not strict 异体字, and some dictionaries give 配戴 its own entry; merged as a variant spelling.
+# question 重量轻: does a fused noun + adjective phrase count as a mis-cut, or stand as the release's one-word cut?
+# question 重量轻: subject + adjective strings are not covered; treated as a mis-cut
+# question 金刚经: whether religious scriptures count as canonical works under call 4
+# question 金花: much of the use may be the card game 炸金花 in gambling spam; kept on the common-noun sense
+# question 钞: there are no examples, and its standalone status for "banknote" is borderline under call 10
+# question 铁建: it may only be the tail of 中国铁建; if that full name is a listed lemma, merging into it may be better.
+# question 铜锣湾: call 1 does not say whether fame mainly from Hong Kong shopping and news counts as "nationally famous".
+# question 铜锣湾: it is unclear whether a Hong Kong neighbourhood meets the "nationally famous district" bar.
+# question 铝合金门: "aluminium-alloy door" could stand as a noun + noun word, but the examples shown all come from 铝合金门窗.
+# question 锦瑟: the examples mix the poem's title, the poetic word and a possible personal or work name; it is unclear whether the common sense is frequent enough to keep.
+# question 镌刻机: it may be a synonym-spun form of 雕刻机 found mainly in SEO text. I kept it as a transparent real word.
+# question 镌汰: its counts seem to come largely from machine-garbled text standing in for words like 降低, so it may deserve dropping as junk.
+# question 镌汰: the counts seem to come largely from synonym-spun text, so dropping it as junk is also arguable
+# question 镜报: call 16 does not say whether nationally famous foreign newspapers keep
+# question 门户网: whether this is a clipped 门户网站 to be merged, or its own release word; the only example shown is truncated
+# question 阐发机: no examples; if the counts are really 阐发 cut with 机理 or 机制, should it be merge:阐发 instead?
+# question 阛阓: should an archaic word whose modern counts seem to come from machine-spun text (replacing 市场) still keep as a real word?
+# question 阿: it is also a productive kinship and nickname prefix, and the rules do not say whether prefixes stay like particles.
+# question 阿: should bound prefixes (阿 + name or kinship term) be learnable lemmas when the release cuts them off, or drop as name pieces?
+# question 阿: the rules don't say whether a productive prefix (阿姨, 阿爸, 阿明) counts like a function word and keeps
+# question 阿里云: call 3 keeps household-name companies but drops product lines; it is unclear whether a subsidiary's cloud brand counts as a company or a product line.
+# question 阿里云: call 3 keeps household-name companies but drops product lines; 阿里云 is both a subsidiary and a service brand.
+# question 阿飞: is the dated "young hooligan" sense (流氓阿飞) common enough to outweigh the name uses?
+# question 陆: there are no examples; "land" and the financial numeral 六 are both marginal as standalone uses.
+# question 雄: some counts may be the county name 雄县 cut apart, and the sample does not show how large that share is
+# question 雅迪: "household-name" is a judgement call for a domestic e-bike brand under calls 3 and 17.
+# question 雅迪: the rules do not say whether a leading e-scooter maker counts as a household name; kept.
+# question 雍正: the rules keep era names but drop people; it is unclear which applies to a reign name that also names the emperor.
+# question 雍正: the rules keep era names but drop people; 雍正 is both a reign era and the emperor's usual name.
+# question 雷蒙磨: unclear whether a real equipment term inflated by SEO text should keep as a real word
+# question 需谨慎: modal + adjective is not covered by the degree-adverb or adverb + verb calls
+# question 青年报: when the release cuts a famous name into pieces (中国 + 青年报, 高等 + 教育出版社), does the remaining piece keep?
+# question 静静地: no call covers adverb + 地 fusions; I treated it like the fused particle mis-cuts in call 6
+# question 静静地: the rules do not explicitly say whether an adverb fused with 地 is a mis-cut; I treated it like the aspect-particle case in call 6.
+# question 鞑子: it is a historical derogatory term common in historical fiction; does "slurs drop" cover it?
+# question 鞑子: it is common in historical fiction, so it is unclear whether the slur rule covers historical derogatory terms.
+# question 顺德区: unclear whether 顺德 is nationally famous enough under call 1
+# question 顺德区: 顺德 is well known for food and appliances, so it may count as a nationally famous district
+# question 颅: it has some standalone use in medical and literary writing, and there are no examples to judge from
+# question 颅: it is mostly bound (头颅, 颅内) and has no examples; is the dictionary noun sense enough under call 10?
+# question 颜: no examples, and the VERB tag is odd; dictionaries treat it mostly as a bound form, though slang such as 颜好 uses it alone.
+# question 颜如玉: tagged as a name; the split between the saying's sense and character names is unclear
+# question 颠末: the counts seem to come largely from spun text that substitutes 颠末 for 经过; the rules keep a real word, but the lemmatiser may want to check the frequency
+# question 颠末: the examples use it as a text-spinning substitute for 经过; the rules do not say whether counts inflated this way make a real but rare word junk.
+# question 首都机场: is a nationally famous airport a "famous landmark", or a named facility that drops?
+# question 首都机场: the screeners call it a nationally famous institution, but the rules drop named facilities other than landmarks; do major airports count as landmarks?
+# question 马洛卡: the counts appear to be mostly the football club, and clubs drop; does the place name still keep?
+# question 马洛卡: the island of Mallorca could keep as a well-known place, but the examples shown are mainly the football club.
+# question 马洛卡: the rules do not say whether Mallorca, a well-known island, keeps when the examples are mostly the football club.
+# question 马洛卡: when a foreign place name's counts are almost all its football club, does the place reading keep it or does the club rule drop it?
+# question 马达加斯加: 136 of its 498 occurrences are written 马, which suggests another word's counts are included; this is for the lemmatiser to check.
+# question 马达加斯加: 136 of its occurrences are written 马, which looks like a lemmatiser filing error to check.
+# question 骚货: does this vulgar insult count as a slur, or as an ordinary vulgar word to keep alongside 贱人?
+# question 骚货: it is unclear whether a sexist sexual insult counts as a slur, which would drop it.
+# question 魔宫: most examples are parts of fictional sect names (天魔宫, 龙魔宫); does the common-noun sense outweigh them?
+# question 鲨: unclear whether 鲨 counts as a standalone word for "shark" when the examples don't show it
+# question 鳄: no examples are available, and modern speech normally uses 鳄鱼. It is unclear whether bound use in 大鳄/巨鳄 counts as standalone use under rule 10; I decided to keep it.
+# question 鸿钧道祖: call 25 keeps deities, but it is unclear whether this figure, known mainly through novels, counts as an object of worship or as a mythic person who drops.
+# question 鸿钧道祖: call 25 keeps deities, but this figure comes from fiction and the counts are web novels; unclear whether it counts as an object of worship (dropped under call 13).
+# question 麦当娜: 1,163 of its 1,381 occurrences are written 麦, apparently another word or a cut name filed under this lemma; decided on the lemma's own reading (call 15), so the lemmatiser should check the 麦 counts.
+# question 麦当娜: most of its counts (1,163 of 1,381) are written 麦, which may include the ordinary word 麦 (wheat). Dropped on the lemma's own reading (call 15); the lemmatiser should check this filing.
+# question 麻麻: do deliberate internet respellings (麻麻 for 妈妈) keep as words of their own, or merge into the standard word?
+# question 麻麻: whether an internet respelling counts as a variant spelling; the word also occurs in 密密麻麻
+# question 麾: 麾 has a rare literary standalone sense (commander's banner, to command), but it was merged because the examples show only 麾下; check that 麾下 is the form the list uses.
+# question 黄丹: it is a dictionary word (lead oxide pigment), but the examples are only template listings; should a rare technical word keep on the strength of being real?
+# question 黄天: whether it should merge into 皇天, if that is listed, or keep for 黄天当立
+# question 黄浦: whether this central Shanghai district counts as nationally famous
+# question 黄浦区: central Shanghai district; unclear whether it meets the fame bar set by 海淀 and 浦东
+# question 黄浦区: it is unclear whether Shanghai's central district is "nationally famous" under call 1.
+# question 黑寡妇: the spider sense is an ordinary noun, but none of the examples show it.
+# question 黑森林: the examples are mostly adult slang, so it is unclear whether the counts reflect the place or cake sense.
+# question 龙傲天: it is also used as a slang type-noun for an overpowered hero, but the examples given are mainly the name
+# question 龙蛇: tagged PROPN, and the examples show zodiac lists and a sword name more than the common sense.
