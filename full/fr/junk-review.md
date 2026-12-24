@@ -125,3 +125,17 @@ The drops pulled newcomers into the window: cascade rounds 31-48 reviewed the fl
 `defs2`-`defs7` reviewed every newcomer no review had seen (234, 53, 21, 11, 4), collected append-only. Two
 accent-merge chains re-created merged-away lemmas (*lecole* → *lécole*, *il-vous-plait* → *il-vous-plaît*), fixed
 by review lines as *pédal*. Result: 323 lemmas out, 323 in, still 40,120 entries.
+
+## Roman ordinals (2026-12-24)
+
+The counting runtime's number speller read a capitalised *Le*, *Ce*, *De* and *Me* as the ordinals 50e, 100e,
+500e and 1000e (fixed in Honeyeater #1257). `scripts/correct_fr_roman_ordinals.py` moved those counts in the
+released snapshot; its docstring gives the source of each number, and Honeyeater `reference/lemmas/README.md` the
+result. *cinquantième*, dropped in round 1 because nearly all its count was *Le*, is now a `keep`, as
+*quarantième* and *soixantième* are.
+
+Check behind it: 28,000 lines of two HPLT files (735k tokens), counted with the old and the fixed speller, differ
+only in the lemmas of these four words. *Le* always became *le* and *Ce* always *ce*; no unit changed.
+
+A new French count needs a runtime that has the fix: raise `HE_COMMIT` for `fr` in `scripts/remote-part.sh` to a
+Honeyeater commit with #1257. The shards on `fr-shards-p*` still hold the misread counts.
