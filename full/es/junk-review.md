@@ -44,6 +44,23 @@ two random halves. The 2026-11 list was counted on 1,382.7 million tokens.
 **Known leftover:** *del* (rank 8,243) is the contraction of *de* and *el*, kept apart only when capitalised. It was
 found after the list was loaded; the review file now merges it into *de* for the next build.
 
+**Two later checks (2026-12-24), for the next build.** The shipped list is unchanged; the decisions are in
+`corpora/review/es.tsv`.
+
+- **Labelled sentences.** Of the removed words, 141 that are not names are the lemma of two or more tokens in the
+  38,386 labelled sentences. Three were wrongly removed and come back: *queer*, *primarias* (the elections) and
+  *milésimo*. Eight verbs were listed only with *-se* and move to the plain verb: *encomendar*, *materializar*,
+  *interiorizar*, *decolorar*, *abotonar*, *escindir*, *eternizar*, *lacerar*. Removals under ruling 7 stand.
+- **Second spellings.** 112 words were listed under two or three spellings (*video* / *vídeo*, *email* / *e-mail*,
+  *ex presidente* / *expresidente*). They merge into the commoner spelling, except *ex presidente* and its like,
+  which take the joined form the labels use, and *en frente de*, which goes to *enfrente de*. 37 other groups are
+  different words (*ala* / *alá*) and are marked `keep`. The accent rule only moves a plain spelling into an
+  accented one at least 5 times commoner, so it never saw *ícono* beside *icono*. The build report now lists every
+  such group that no review has settled.
+- **Accent merges follow the review.** An accent merge ran after the review merges without following them, so
+  *en-linea* → *en-línea* brought back an entry the review had merged into *en línea* (also *sofá-cama* and
+  *através*). It now goes to the final target.
+
 ## Files
 
 - `removed.tsv`: every word taken off, with its count, how it went, where the count went and why. To put one back,
