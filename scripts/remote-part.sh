@@ -74,7 +74,8 @@ if [ "$LANG_CODE" = ru ] && ! "$PY" -c "import ru_core_news_sm" 2>/dev/null; the
 fi
 # shards the coordinator counted before the run was distributed (deterministic names): cut past, never counted
 SKIP=()
-if [ -z "${SHARE:-}" ] && git -C "$FQ" show "origin/${LANG_CODE}-shards-setup:skip/${SKIP_NAME:-$LANG_CODE}.txt" > "$WORK/skip.txt" 2>/dev/null; then
+if [ -n "${SKIP_FILE:-}" ]; then SKIP=(--skip-file "$SKIP_FILE"); fi   # a hand-split part: the shards another machine counts
+if [ -z "${SHARE:-}" ] && [ -z "${SKIP_FILE:-}" ] && git -C "$FQ" show "origin/${LANG_CODE}-shards-setup:skip/${SKIP_NAME:-$LANG_CODE}.txt" > "$WORK/skip.txt" 2>/dev/null; then
   SKIP=(--skip-file "$WORK/skip.txt")
 fi
 [ -d "$WORK/deps/zstandard" ] || uv pip install -q --python "$PY" --target "$WORK/deps" zstandard
