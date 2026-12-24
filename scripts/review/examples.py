@@ -5,7 +5,7 @@ confirmed by the runtime (the production sentence stage must file that lemma in 
 
 Run from the pinned Honeyeater backend (PYTHONPATH as for route.py). Queue: routed.tsv lemmas with one of
 ``--actions`` within the window, or exactly the ``--only`` / ``--only-file`` lemmas (one per line: screen.py's
-candidates.txt, audit.py's sample). ``--notes`` (screen.py's candidates.tsv) puts the screeners' notes in the
+candidates.txt, audit.py's sample), read from removed.tsv where a merge took them out of routed.tsv. ``--notes`` (screen.py's candidates.tsv) puts the screeners' notes in the
 flags column. Output: a queue TSV (common.QUEUE_COLUMNS; up to 3 examples per lemma). Check the share of lemmas
 with an example: under ~85 % means the sample is too small or the forms do not match.
 """
@@ -20,7 +20,7 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
-from common import load, read_tsv, routed_rows, write_queue
+from common import REMOVED_COLUMNS, load, read_tsv, routed_rows, write_queue
 
 from frequer.config import load_manifest
 from frequer.runtime import Runtime
@@ -45,6 +45,15 @@ for rank, lemma, action, freq, pos, forms, flags, kept in routed_rows(cfg):
         queue.append({"rank": int(rank), "lemma": lemma, "freq": int(freq), "pos": pos,
                       "forms": json.loads(forms),
                       "flags": f"screeners: {notes[lemma]}" if lemma in notes else flags, "action": action})
+found_rows = {q["lemma"] for q in queue}
+for r in read_tsv(cfg["work"] / "removed.tsv", REMOVED_COLUMNS) if only and only - found_rows else ():
+    if r["lemma"] in only - found_rows:  # a merged lemma has no routed row (screen.py --pool removed lists them)
+        gone = f"now merged into {r['into']}: {r['reason']}" if r["into"] else f"now {r['how']}: {r['reason']}"
+        queue.append({"rank": 0, "lemma": r["lemma"], "freq": int(r["freq"]), "pos": r["pos"],
+                      "forms": json.loads(r["forms"]), "action": r["how"],
+                      "flags": f"{gone}; screeners: {notes.get(r['lemma'], '')}"})
+if only and (absent := only - {q["lemma"] for q in queue}):
+    print(f"not in routed.tsv or removed.tsv: {len(absent)}: {', '.join(sorted(absent)[:10])}")
 lines: list[str] = []
 docs: list[str] = []
 for p in sorted((cfg["work"] / "sample/work").glob("*.tsv.gz")):
