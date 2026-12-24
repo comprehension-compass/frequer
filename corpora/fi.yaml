@@ -1,0 +1,104 @@
+# Finnish corpus manifest. Corpus text is never committed.
+language:
+  code: fi
+  tokenizer: spacy-fi
+  lemma_package: honeyeater_lemma_fi
+  # Lower-case Finnish letters with å and the letters of established loans, either case (proper nouns keep their
+  # capital: Suomi "Finland" is not suomi "Finnish"), joined by a hyphen, colon or apostrophe (linja-auto, vaa'an).
+  # Honeyeater has no fi Language row yet, so this is the pattern the row will carry.
+  lemma_pattern: "^[A-ZÅÄÖŠŽÉa-zåäöšžéèüáàóçñ]+(?:[-'’:][A-ZÅÄÖŠŽÉa-zåäöšžéèüáàóçñ]+)*$"
+  fold_case: false
+  lowercase_forms: true
+  readings: false
+  top_n: 40000  # 2026-12-05 (developer): 40k, as every language
+  cutoff: '2026-12-05 developer: 40k for all languages'
+  forms_kept: 5
+  append_learnable_names: false  # Honeyeater has no reference/learnable-names/fi.json yet
+  # Junk rules: as ru (case kept, names by the release's PROPN verdict). The citation rule exempts first
+  # infinitives. No accent merges: a and ä, o and ö are different letters.
+  junk:
+    rules: [diversity, citation, foreign, shape, propn_band]
+    diversity_max_clumping: 0.3
+    verb_citation_pattern: '(a|ä)$'
+    fragment_finals: ''
+    max_length: 40
+    propn_evidence: tag
+    review_top: 40500
+    review_multi_flag: true
+    number_rule: true
+hygiene: {min_chars: 20, max_chars: 600, min_alpha_ratio: 0.6, gap_filter: true, langid_min_prob: 0.5}
+parts: 100
+checks:
+  review_top_n: 10000
+  form_ratio_threshold: 1000.0
+  plural_suffixes: [t]
+  short_lemma_max_len: 2
+sources:
+  - name: tatoeba-fin
+    first: true  # counted before the web: every checkpoint holds it whole
+    kind: tsv
+    licence: CC-BY-2.0-FR
+    licence_url: https://tatoeba.org/en/terms_of_use
+    notes: >-
+      Tatoeba fin export (CC BY 2.0 FR; a subset is CC0). Attribution to Tatoeba contributors is the only
+      obligation. Re-generated weekly, so the sha256 is recorded per run, not pinned.
+    urls:
+      - https://downloads.tatoeba.org/exports/per_language/fin/fin_sentences.tsv.bz2
+    column: 2
+    pseudo_doc_lines: 50
+    shard_chars: 3000000
+    hygiene: {min_chars: 3, max_chars: 300, min_alpha_ratio: 0.5, gap_filter: true, langid_min_prob: 0.0}
+  # Sources are counted in this order, so the small ones are whole before the big HPLT file starts and every
+  # checkpoint from then on holds the full mix.
+  - name: paracrawl-en-fi
+    kind: tsv
+    licence: CC0-1.0
+    licence_url: https://paracrawl.eu/
+    notes: >-
+      ParaCrawl release 9, en-fi, tab-separated; only the Finnish side (column 1) is counted. 2.6 GB compressed.
+    urls:
+      - https://web-language-models.s3.amazonaws.com/paracrawl/release9/en-fi/en-fi.txt.gz
+    column: 1
+    pseudo_doc_lines: 50
+    shard_chars: 16000000
+    stride: 50
+    stride_offsets: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    max_chars_per_url: 40000000  # about 45M tokens over the ten passes: web shops and spam weigh more here than in HPLT
+  - name: hplt-v2-fi-2
+    kind: hplt
+    licence: CC0-1.0
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    notes: >-
+      HPLT v2.0 cleaned, fin_Latn (CC0 dedication over CommonCrawl / Internet Archive web text), file 2 of the two
+      that hold Finnish (17.5 GB compressed). Streamed and never stored. Documents arrive grouped by crawl, and there
+      are only two files, so each is read at a stride, in ten disjoint passes that `count --part i/N` shares out.
+    segment_lang: fin_Latn
+    urls:
+      - https://data.hplt-project.org/two/cleaned/fin_Latn/2.jsonl.zst
+    shard_chars: 16000000
+    stride: 60
+    stride_offsets: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    max_chars_per_url: 120000000  # about 120M tokens over the ten passes
+  - name: hplt-v2-fi-1
+    kind: hplt
+    licence: CC0-1.0
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    notes: >-
+      HPLT v2.0 cleaned, fin_Latn (CC0 dedication over CommonCrawl / Internet Archive web text), file 1 of the two
+      that hold Finnish (37.6 GB compressed). Streamed and never stored. Documents arrive grouped by crawl, and there
+      are only two files, so each is read at a stride, in ten disjoint passes that `count --part i/N` shares out.
+    segment_lang: fin_Latn
+    urls:
+      - https://data.hplt-project.org/two/cleaned/fin_Latn/1.jsonl.zst
+    shard_chars: 16000000
+    stride: 60
+    stride_offsets: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    max_chars_per_url: 300000000  # last in the list: the count runs on here until the list has converged
+pilot:
+  shard_chars: 2000000
+  urls: {hplt-v2-fi-1: 1, hplt-v2-fi-2: 1, paracrawl-en-fi: 1}
+  max_chars_per_url:
+    hplt-v2-fi-1: 6000000
+    hplt-v2-fi-2: 6000000
+    paracrawl-en-fi: 4000000
+    tatoeba-fin: 3000000
