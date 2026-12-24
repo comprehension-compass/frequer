@@ -27,8 +27,8 @@ Do NOT list these, which the lemmatiser guide gives their own lemma: every verb 
 طَوَارِئ), listed adverbs (دَائِمًا, رَسْمِيًّا), function words written together (لِأَنَّ, كَمَا, مِمَّا), -يّ adjectives, religious or classical
 words, and rare or technical words that are real.
 A lemma marked `(unit)`, `(homograph key)` or `(learnable name)` is the release's own entry: list it only if it is clearly broken,
-such as a phrase that is not Arabic or that holds a stray piece. Units made by the release include words with a pronoun ending
-(عَلَيْهِ, كِتَابُهُ) and phrases (عَلَى الأَقَلِّ).
+such as a phrase that is not Arabic or that holds a stray piece. Units made by the release are phrases (عَلَى الأَقَلِّ,
+مِنْ جَانِبِهِ) and compounds (كُرَة القَدَم).
 
 Answer with one suspect per line: `<lemma>\t<short reason>`, the lemma copied exactly with its vowel marks. If there are none,
 answer `none`. Nothing else.

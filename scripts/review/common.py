@@ -256,10 +256,17 @@ def learnable_names(cfg: Mapping[str, Any]) -> frozenset[str]:
     return frozenset(n.casefold() for n in json.loads(path.read_text(encoding="utf-8"))["names"])
 
 
-def release_entry(lemma: str, names: frozenset[str]) -> str | None:
+def written_together(cfg: dict[str, Any]) -> frozenset[str]:
+    """The release's units whose headword has no space (``units.txt``, ``route.py``): Arabic writes the front
+    word onto the next (بِسُرْعَة "quickly" is two tokens), so the key alone does not show the unit."""
+    path = cfg["work"] / "units.txt"
+    return frozenset(path.read_text(encoding="utf-8").splitlines()) if path.exists() else frozenset()
+
+
+def release_entry(lemma: str, names: frozenset[str], units: frozenset[str] = frozenset()) -> str | None:
     """Why a lemma is the release's own entry and not a screening candidate (es triage union), or None:
     a unit (multi-token key), a homograph key (``#``), or a learnable name."""
-    if " " in lemma or "+" in lemma:
+    if " " in lemma or "+" in lemma or lemma in units:
         return "unit"
     if "#" in lemma:
         return "homograph key"

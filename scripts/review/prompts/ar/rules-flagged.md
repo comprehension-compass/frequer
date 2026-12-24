@@ -31,7 +31,7 @@ word is a lemma. Nothing is reduced to its three-letter root. So these are right
 - **Homographs told apart by vowels** (عِلْم "knowledge", عَلَم "flag") or by a key after `#` (بَيْت#verse).
 - **-يّ adjectives** (سِيَاسِيّ, مِصْرِيّ) and nouns in -يَّة (حُرِّيَّة).
 - **Compounds, phrases and constructions** (كُرَة القَدَم, عَلَى الأَقَلِّ, يَجِبُ أَنْ + مُضَارِع) are the release's units:
-  `keep` unless clearly broken.
+  `keep` unless clearly broken. So are set phrases a front word is written onto (بِسُرْعَة "quickly", بِسَبَبِ, بِالتَّالِي).
 
 **Decisions** (exactly one per lemma):
 - `keep`: a real Arabic word (or an established loan) a learner would want on the list.
@@ -46,11 +46,17 @@ has not seen letter by letter, and the web writes many words carelessly, so look
 - an everyday misspelling carried into the lemma: a missing or wrong hamza (اخَر → آخَر, مسئول → مَسْؤُول), ى for ي or ي for ى
   (عَلَي → عَلَى), ه for ة (مَدِينَه → مَدِينَة), ض for ظ;
 - a front word or an ending left on (وَالحُكُومَة, بِالعَمَل, كِتَابُهُمْ, سَيَكْتُبُ): `merge:` the word itself. *ال* left on a common noun:
-  `merge:` the word without it. A word with a pronoun ending is never an entry of its own except a pronoun or
-  preposition card the release makes (لَدَيْهِ, عَلَيْهِ, إِنَّهُ);
+  `merge:` the word without it. A word with a pronoun ending is never an entry of its own, whatever the word is
+  (كِتَابُهُ → كِتَاب, عَلَيْهِ → عَلَى, إِنَّهُ → إِنَّ); a phrase may hold one (مِنْ جَانِبِهِ);
 - an inflected form: a plural, dual, feminine, a verb in the present or another person (يَكْتُبُ → كَتَبَ);
 - two words glued together or a piece of one: `merge:` if the word is obvious, else `drop`.
 Give a merge target fully vowelled, in the spelling above. **Do not merge two different words that share letters.**
+- **A lemma that is itself an everyday word stays**, even when most of its written forms belong to another word (لِمَ "why"
+  among forms of لَمْ, قَبَّلَ "to kiss" among forms of قَبِلَ, أَمَّنَ "to secure" among forms of آمَنَ): `keep`. Merge only when the
+  lemma is no word, or one a learner would not study.
+- **Loans keep the guide's vowelling**: the vowels people say, a sukūn on a first consonant said without a vowel (بْلَاسْتِيك,
+  نْيُويُورْك, سْوِيسْرَا, دْرَامَا, بْرُوتُوكُول). Never `merge:` such a lemma into one with a helping vowel.
+- Two spellings of one name or word (سُورِيَة and سُورِيَا, أَبُوظَبْي and أَبُو ظَبْي, دَاوُود and دَاوُد): `merge:` the less usual one.
 
 **Proper nouns** (flag `propn_band`: the release tagged the lemma PROPN):
 - **Places** are decided here (there is no separate list for Arabic). `keep`: countries and territories, continents, seas and

@@ -1,0 +1,1840 @@
+# ar junk review: two independent reviewers, an adjudicator for disagreements (scripts/review).
+# lemma<TAB>decision<TAB>reason
+# Arabic round 1, 2026-12-24: the 9,000 most frequent entries of a first count, flagged and read
+اللَّه	keep	God; core religious and everyday word
+بِن	merge:اِبْن	name particle "son of", a form of اِبْن
+مَنْ	keep	"who", a different word from مِنْ
+طِفْل	keep	everyday noun
+يَا	keep	vocative particle
+سَامِي	drop	personal name in the examples
+اِمْرَأَة	keep	everyday noun
+مُحَمَّد	keep	the Prophet's name, religious vocabulary
+شَرِكَة	keep	everyday noun
+اِبْن	keep	everyday noun
+زِيرِي	merge:وَزِير	examples show و زيري, a form of وَزِير with its first letter split off as "and"
+طَالِب	keep	everyday noun
+عَبْد	keep	common noun "servant, slave", also in compound names
+مَادَّة	keep	everyday noun
+شَيْخ	keep	everyday noun
+مَدْرَسَة	keep	everyday noun
+تُوم	drop	personal name (Tom)
+سُورِيّ	keep	nationality adjective
+أَ	keep	interrogative particle, a real one-letter word
+مُسْلِم	keep	common noun
+إِسْلَامِيّ	keep	common adjective
+إِنْسَان	keep	everyday noun
+أَبُو	merge:أَب	construct form of أَب
+مِصْر	keep	country
+عَلِيّ	merge:عَلَى	mostly tagged as a preposition, so likely على written with ي; otherwise the name Ali
+لُعْبَة	keep	everyday noun
+بِالمِئَة	keep	"percent", an established phrase unit
+مَلِك	keep	everyday noun
+رَبّ	keep	"lord", religious vocabulary
+صَلَّى	keep	verb "to pray"
+مَرَض	keep	everyday noun
+لِي	merge:لِ	preposition with pronoun ending
+سَلَّمَ	keep	verb "to greet, hand over"
+رَسُول	keep	"messenger", religious vocabulary
+أَحْمَد	drop	personal name
+تَعَالَى	keep	verb "to be exalted", also "come!"
+أَبِي	merge:أَب	noun with pronoun ending "my"
+فِلَسْطِينِيّ	keep	nationality adjective
+بِسَبَبِ	keep	"because of", function phrase like بِدُونِ
+إِسْلَام	keep	common noun
+فِيلْم	keep	established loan, everyday word; examples are ordinary text
+صَلَاة	keep	core word "prayer"
+شِعْر	keep	"poetry", common word
+لَيْلَى	drop	personal first name
+حِزْب	keep	"political party", common word
+العِرَاق	keep	country name
+نَبِيّ	keep	"prophet", religious vocabulary
+آيَة	keep	"verse, sign", religious vocabulary
+يَانِي	drop	personal name
+إِسْرَائِيل	keep	country name
+اِنْتِخَاب	keep	verbal noun "election"
+مُبَارَاة	keep	"match, game", common word
+م	drop	single letter or abbreviation
+عِرَاقِيّ	keep	nationality adjective
+صَلَّى اللَّه عَلَيْهِ وَسَلَّمَ	keep	fixed religious formula, met very often
+الجَزَائِر	keep	country and capital
+إِسْرَائِيلِيّ	keep	nationality adjective
+القُرْآن	keep	scripture
+ال	drop	bare definite article, a word piece
+مَسْجِد	keep	"mosque", common word
+شَاعِر	keep	"poet", common word
+كُلِّيَّة	keep	"college, faculty", common word
+القُدْس	keep	Jerusalem, major city
+يَهُودِيّ	keep	"Jewish, Jew", ordinary religious and ethnic word
+سُورِيَا	keep	country name
+دَوَاء	keep	"medicine", common word
+إِلَيَّ	merge:إِلَى	preposition with a pronoun ending
+فَنَّان	keep	"artist", common word
+اِبْتِدَائِيّ	keep	-يّ adjective "primary, elementary"
+حَلْقَة	keep	"episode, ring", common word
+بِدُونِ	keep	function word written together, listed in the rules
+دِمَشْق	keep	capital city
+مَارِي	drop	personal first name
+هِجْرَة	keep	"migration", common word
+مُوسَى	keep	Moses, prophet as religious vocabulary
+مُسَلْسَل	keep	"TV series", common word
+الكُوَيْت	keep	country name
+فَاضِل	keep	everyday adjective "virtuous, esteemed", also a name
+حَسَن	keep	everyday adjective "good", also a name
+عُمَر	drop	personal name; a different word from عُمْر "age"
+سانا	merge:سَانَا	Syrian national news agency, an acronym read as a word; only the vowel marks are missing
+إِبْرَاهِيم	keep	prophet's name, religious vocabulary
+الأُرْدُنّ	keep	country
+أُرْدُنِّيّ	keep	nationality adjective
+تَفْجِير	keep	verbal noun, "bombing"
+لَكِنَّهُ	merge:لَكِنَّ	pronoun ending left on
+مُنْتَخَب	keep	"national team; elected"
+بِشَأْنِ	keep	fixed prepositional expression, "regarding"
+لَ	merge:لِ	written forms are the preposition ل / لل
+القَاهِرَة	keep	capital city
+أُغْنِيَة	keep	common noun, "song"
+المَسِيح	keep	religious vocabulary, "the Messiah"
+زَيْت	keep	common noun, "oil"
+لَكُمْ	merge:لِ	preposition with pronoun ending
+خَالِد	keep	also the ordinary adjective "eternal"
+مُبَارَك	keep	everyday adjective "blessed"
+رَضِيَ	keep	verb, "to be content"
+رَمَضَان	keep	month name
+جَازَ	keep	verb, "to be permissible"
+نَبَات	keep	common noun, "plant"
+البَحْرَيْن	keep	country
+بِوَاسِطَةِ	keep	fixed prepositional expression, "by means of"
+دَاوُد	keep	prophet David, religious vocabulary
+كَنِيسَة	keep	common noun, "church"
+عَلَيَّ	merge:عَلَى	preposition with pronoun ending
+هَنْدَسَة	keep	common noun, "engineering"
+رِوَايَة	keep	common noun, "novel, account"
+إِيرَان	keep	country
+حُسَيْن	drop	personal name
+جِنْسِيّ	keep	adjective, "sexual", ordinary reading
+بَعْدُ	keep	distinct adverb, "yet" (لَمْ ... بَعْدُ, فِيمَا بَعْدُ)
+بِالتَّالِي	keep	fixed connective, "consequently"
+لُبْنَان	keep	country
+بِسّ	drop	dialect بَسّ "but, enough"
+بِإِمْكَانِ	keep	fixed construction, "be able to"
+أَدَّى لِ	keep	verb with preposition construction, "lead to"
+نَعَمْ	keep	everyday word "yes"; the particle is written with its sukūn, as in قَدْ and لَمْ
+رِيَال	keep	currency
+فِلَسْطِين	keep	country
+لَكِنَّهَا	merge:لَكِنَّ	pronoun ending left on
+أَيْ	keep	Common particle "that is, i.e."
+عَلَيْهِ السَّلَام	keep	Standard religious phrase
+طَائِر	keep	Everyday noun "bird"
+عَدَلَ	keep	real verb "to act justly", with verb forms attested; a different word from عَدْل
+الوِلَايَات المُتَّحِدَة الأَمْرِيكِيَّة	keep	Country name phrase
+دِينَار	keep	Currency word
+لَانَ	merge:لِأَنَّ	Overwhelmingly لان, a hamza-less spelling of "because"
+مَحْمُود	drop	Used as a personal name; the adjective "praiseworthy" is not everyday
+بَدَأَ + مُضَارِع	keep	Construction unit, not broken
+سُورِيَة	merge:سُورِيَا	less usual spelling of the same country name
+يُوسُف	keep	Prophet's name (Joseph), religious vocabulary
+عَمِيل	keep	"Client, agent"; real word despite shop text
+بِحَسَبِ	keep	Compound preposition "according to", like بِدُونِ
+آل	keep	Real word "family of, house of"
+السُّودَان	keep	Country
+المَغْرِب	keep	Country, also "sunset prayer, west"
+مُتَّهَم	keep	Participle noun "accused"
+أُورُوبَّا	keep	Continent
+بِسُرْعَة	keep	the release's own set phrase (guide §14.8)
+مِهْرَجَان	keep	"Festival"
+وَفْقَ	keep	Preposition "according to"
+بُعْد	keep	"Distance, dimension", distinct from بَعْدَ
+تُونِس	keep	Country and capital
+مُقَابِلَ	keep	Preposition "in exchange for, opposite"
+تِلْمِيذ	keep	"Pupil"
+اليَمَن	keep	Country
+بَغْدَاد	keep	Capital
+ج	drop	Single letter
+عَلَىيّ	merge:عَلَى	Garbled preposition with a pronoun ending
+رَضِيَ اللَّه عَنْهُ	keep	Standard religious phrase
+عَبْوَة	keep	"Package, explosive device"; accepted vowelling
+الرِّيَاض	keep	Capital
+رِيمَة	merge:رَيْمَة	Yemeni governorate, correct vowelling
+مُجْرِم	keep	"Criminal"
+السُّعُودِيَّة	keep	Country
+الصِّين	keep	Country
+أَلْمَانِيَا	keep	Country
+فَرَنْسَا	keep	Country
+رُوسِيَا	keep	Country
+سُلَيْمَان	keep	Prophet's name (Solomon), religious vocabulary
+بِي	merge:بِ	preposition with pronoun ending
+عَبَّاس	drop	personal name
+قَطَر	keep	country
+سَهْم	keep	common noun, "share; arrow"
+اِسْتِهْدَاف	keep	verbal noun, "targeting"
+تَرْبَوِيّ	keep	standard adjective, "educational"
+كْرُوشِيّ	merge:كْرُوشِيه	misread ending of the loan "crochet"; the initial sukūn is right
+لَدَيَّ	merge:لَدَى	preposition with pronoun ending
+قَصِيدَة	keep	common noun, "poem"
+بَيَّنَ	keep	real verb "to show", distinct from بَيْنَ
+سَعْد	drop	mainly a personal name or surname
+تُرْكِيَا	keep	country
+جُلّ	keep	real word, "most of"
+أَمَرَ	keep	verb "to order", distinct from أَمْر
+حَلَب	keep	major city
+ثَمَّ	merge:ثُمَّ	wrong vowel; the text means "then"
+أَدَبِيّ	keep	standard adjective, "literary"
+ههُ	drop	garbled letter or abbreviation
+ضَرِيبَة	keep	common noun, "tax"
+يَنْبَغِي أَنْ + مُضَارِع	keep	construction unit in the release's format
+بَكْر	drop	personal name
+رِيَاضِيَّات	keep	"mathematics"
+غَزَّة	keep	major city and territory
+مِنِّي	merge:مِنْ	preposition with pronoun ending
+سِيَّمَا	merge:لَا سِيَّمَا	piece of the listed expression
+لِيبِيَا	keep	country
+شِي	drop	dialect word or fragment
+أَمْرِيكَا	keep	America
+جُنَيْه	keep	currency, "pound"
+حَمَاس	keep	"enthusiasm" and the organisation Hamas
+حَجّ	keep	religious vocabulary, "pilgrimage"
+دُبَيّ	keep	major city
+سُورَة	keep	"sura", religious vocabulary
+عُمَان	keep	country
+دَاعِش	keep	everyday acronym read as a word
+ر	drop	single letter
+نَاصِر	drop	mainly a personal name
+عِيسَى	keep	prophet's name, religious vocabulary
+الإِمَارَات	keep	country
+غَيَّرَ	keep	verb "to change", distinct from غَيْر
+عُثْمَان	drop	personal name
+شِعْرِيّ	keep	adjective "poetic"
+فَيْرُوس	keep	established loan "virus"
+بَشَرَة	keep	"skin", common word
+حِمْص	keep	Homs, major Syrian city
+عَبْد اللَّه	drop	personal name
+مَكَّة	keep	Mecca
+هِ	drop	single letter, abbreviation هـ
+مُرْتَدّ	keep	"apostate", real religious vocabulary
+بَيْرُوت	keep	capital city
+وَاشِنْطُن	keep	capital city
+أَلْفَانِ	merge:أَلْف	dual of أَلْف
+جِدّ	keep	real word "seriousness" (بجد), different from جَدّ "grandfather"
+مَخَاطِر	keep	"risks", plural with no everyday singular
+نَاسِف	keep	adjective "explosive" (عبوة ناسفة)
+مُو	drop	dialect word or fragment
+لَيّ	drop	forms are mostly dialect اللي
+لِلغَايَة	keep	the release's own set phrase (guide §14.8)
+تَ	drop	single letter or word piece
+زَيْد	drop	personal name
+بِالكَامِل	keep	fixed adverbial phrase "completely"
+رُومَانِيّ	keep	adjective "Roman, Romanian"
+مَزْمُور	keep	"psalm", religious vocabulary
+إِفْرِيقِيَا	keep	continent
+مِئَتَانِ	keep	"two hundred", one of the hundreds
+بِاعْتِبَارِ	keep	compound preposition "considering, as"
+أَخُوهُ	merge:أَخ	pronoun ending left on
+نِت	merge:إِنْتَرْنِت	clipped form of "internet"
+بِمُوجَبِ	keep	compound preposition "under, according to"
+يَحْيَى	drop	mainly a personal name
+نَظَرِيّ	keep	adjective "theoretical"
+مُصْطَفَى	drop	personal name
+سِي	drop	word piece or foreign letter name
+قَاسِم	keep	ordinary word in القاسم المشترك and القاسم الانتخابي
+إِعَاقَة	keep	"disability, hindrance"
+ص	drop	single letter or abbreviation
+مِلْعَقَة	keep	"spoon"
+الحَسَن	merge:حَسَن	name spelling of the ordinary adjective "good"
+مَنْصُور	drop	mainly a personal name
+الخُرْطُوم	keep	capital city
+عَمْرْو	drop	personal name (عمرو); no ordinary word in use
+تُرْبَة	keep	common noun "soil"
+سُعُود	drop	personal or family name; the ordinary sense is not in everyday use
+حُلُول	keep	verbal noun "arrival, onset" (بحلول), as the examples show
+صَلَاح	keep	also the everyday word "righteousness, soundness"
+أُسْتُرَالِيَا	keep	country
+بِنَفْسِهِ	keep	the release's own set phrase (guide §14.8)
+بِحَقِّ	keep	the release's own set phrase (guide §14.8)
+كَأَنَّ	keep	function word "as if", distinct from كَانَ
+لَكِنَّنِي	merge:لَكِنَّ	pronoun ending left on
+الوَلِيد	merge:وَلِيد	name spelling of the ordinary word "newborn"
+الهِنْد	keep	country
+بَدْر	keep	also the everyday word "full moon"
+بِسُهُولَة	keep	the release's own set phrase (guide §14.8)
+طَلَاق	keep	common noun "divorce"
+رَاشِد	keep	also the adjective "adult, rightly guided"
+الشَّام	keep	major region (Levant, Damascus)
+جَمَادِيّ	merge:جُمَادَى	wrong vowels and ending on the month name
+بِرِيطَانِيَا	keep	country
+اليَابَان	keep	country
+قَضِيب	keep	real word "rod, rail, penis"
+إِسْمَاعِيل	keep	prophet's name, religious vocabulary
+لَنْدَن	keep	capital city
+عَدْوَى	keep	common noun "infection"
+هَا	keep	standard particle
+الأَسَد	merge:أَسَد	surname spelling of the everyday word "lion"
+حَشَرَة	keep	common noun "insect"
+بَارِيس	keep	capital city
+شِرِّير	keep	common word "evil, wicked"
+المَسْجِد الأَقْصَى	keep	famous religious site
+إِعْدَادِيّ	keep	adjective "preparatory, middle-school"
+العَزِيز	merge:عَزِيز	ال left on the common adjective "dear, mighty"
+سَالِم	keep	also the adjective "safe, sound"
+إِجْهَاض	keep	common noun "miscarriage, abortion"
+مُحِبّ	keep	real word "loving, lover of"
+كَادَ + مُضَارِع	keep	construction unit "almost"
+سْكُورَة	drop	small Moroccan town, also used as a name
+حَمَد	drop	personal name
+دَهُ	drop	dialect demonstrative, not a Modern Standard Arabic verb
+مُتَعَلِّم	keep	participle used as noun "learner, educated"
+آسِيَا	keep	continent
+قِطَاع غَزَّة	keep	Gaza Strip, a major territory
+نِفَاق	keep	common word, "hypocrisy"
+الجَزِيرَة	keep	major broadcaster, also the Jazira region
+كَاهِن	keep	common word, "priest"
+كَفْر	merge:كُفْر	forms are mostly "unbelief", misvowelled
+جُون	drop	personal name (John)
+سِينَمَائِيّ	keep	common adjective, "cinematic"
+عَ	drop	dialect clipping or single letter
+عُلْوِيّ	keep	real word "upper", as in the examples
+الإِسْكَنْدَرِيَّة	keep	major Arab city
+بِكَثِير	keep	the release's own set phrase (guide §14.8)
+إِدْلِب	keep	Syrian governorate
+بِسَ	drop	dialect بس
+يَسُوع	keep	Jesus, religious vocabulary
+صِحَابَة	merge:صَحَابَة	wrong vowel
+مُوسْكُو	keep	world capital
+اللَّاذِقِيَّة	keep	Syrian governorate and city
+ع	drop	single letter
+وَثَنِيّ	keep	real word, "pagan"
+جَابِر	drop	personal name
+تَمْرِين	keep	common word, "exercise"
+سَلْمَان	drop	personal name
+وَش	drop	dialect word or fragment
+عَمَّان	keep	Arab capital
+الرَّحْمَن	keep	name of God, religious vocabulary
+نَبِيل	keep	everyday adjective "noble" as well as a name
+صَحْوَة	keep	real word, "awakening"
+مَالِي	merge:مَالِيّ	text is mainly "financial", misread as Mali
+شَاوَل	drop	personal name (Saul)
+حِزْب اللَّه	keep	nationally famous organisation
+نْيُويُورْك	keep	world city, in the guide's loan vowelling
+إِسْحَاق	keep	prophet Isaac, religious vocabulary
+بَرَاءَة	keep	common word, "innocence, acquittal"
+رَجَب	keep	Islamic month name
+يَعْقُوب	keep	prophet Jacob, religious vocabulary
+إِيطَالِيَا	keep	country
+شَعْبِيَّة	keep	real noun "popularity" with a meaning of its own
+عَشَان	drop	dialect word
+أَنْتِي	merge:أَنْتِ	misspelling of the standard pronoun
+سَنّ	merge:سَنَة	the forms are mostly سنه "year" (هالسنه, 40 سنه)
+صَلِيبِيّ	keep	standard adjective, "Crusader"
+عُرْف	keep	real word "custom", الأعراف and العرف
+نَمْل	keep	common word "ants"
+أَيْسَر	keep	"left (side)", a headword beyond the comparative
+بِالطَّبْع	keep	fixed adverbial phrase "of course"
+زَيْن	drop	mainly a personal name; the ordinary word is not everyday MSA
+جِدَّة	merge:جُدَّة	Jeddah, in the rules' spelling
+آدَم	keep	prophet Adam, religious vocabulary
+شُيُوعِيّ	keep	standard adjective, "communist"
+بِاسْتِمْرَار	keep	the release's own set phrase (guide §14.8)
+بِشِدَّة	keep	the release's own set phrase (guide §14.8)
+هِشَام	drop	personal name
+صِدَام	keep	common noun "clash"
+كَمَان	keep	standard noun "violin", supported by الكمان
+السُّوَيْدَاء	keep	Syrian governorate and city
+مُحْسِن	keep	ordinary word "benefactor, charitable"
+لِمَ	keep	everyday word "why", different from لَمْ
+بَعُدَ	keep	real verb "to be distant", تبعد and يبعد
+جِدِّيّ	keep	real adjective "serious", different from جِدِّيَّة
+سِينَاء	keep	Sinai, a well-known region
+حُسَين	drop	personal name
+نَفِدَ	keep	real verb "to run out", with نفد and نفدت attested
+بِاتِّجَاهِ	keep	the release's own set phrase (guide §14.8)
+إِسْبَانِيَا	keep	country
+رِيَاض	merge:الرِّيَاض	best read as the capital, which is listed with its ال
+فِيسْبُوك	drop	website and brand name
+هَلَاك	keep	real word "destruction, perishing"
+أَفْغَانِسْتَان	keep	country
+مَرْيَم	keep	Mary, religious vocabulary
+حَمَاة	keep	Syrian city Hama, also "mother-in-law"
+خِلَايَة	merge:خَلِيَّة	non-word built from the plural خلايا
+صَ	drop	single letter or abbreviation
+بِخَيْر	keep	the release's own set phrase (guide §14.8)
+مَنَّاد	drop	personal name in Tatoeba sentences
+مُتَعَلِّق	keep	participle adjective "related to"
+أَمِيرْكَا	merge:أَمْرِيكَا	spelling variant of America
+دَان	merge:دَانَ	likely the news verb "condemned", tagged as a name
+رُومَا	keep	capital city
+فَاطِمَة	drop	personal name
+غَضّ	keep	verbal noun, common in بِغَضِّ النَّظَرِ
+يُوتْيُوب	drop	website name
+تَلْبِيس	keep	real verbal noun (cladding; obfuscation)
+تْوِيتَر	drop	website name
+جَاك	drop	foreign personal name
+خَطِّيّ	merge:خَطِيَّة	forms are mostly خطية "sin, pity" misread
+رِيَال مَدْرِيد	drop	sports club
+قُبَّة	keep	real noun "dome"
+وَلِيد	keep	ordinary word "newborn, product of" as well as a name
+حَقَّ	keep	real verb (يَحِقُّ لَهُ), distinct from حَقّ
+أَنُو	drop	dialect or garbled piece
+بَابَا	keep	"pope; dad"
+حَوَّلَ	keep	real verb "convert, transfer", distinct from حَوْلَ
+رِوَائِيّ	keep	"novelist; narrative"
+شَال	merge:شَوَّال	written mostly شوال, the month
+بَاكِسْتَان	keep	country
+جِنِيف	keep	well-known city
+آلِيّ	keep	"automatic, mechanical"; examples fit
+عَامِر	drop	used as a personal name
+كَنَدَا	keep	country
+لَكِنَّهُمْ	merge:لَكِنَّ	pronoun ending left on
+أَمِنَ	keep	real verb "to be safe, to trust", with يأمن attested
+عَائِشَة	drop	personal name
+يَزِيد	drop	personal name
+لَكِنَّنَا	merge:لَكِنَّ	pronoun ending left on
+تَعَاوُنِيّ	keep	"cooperative"
+نَحْل	keep	"bees"
+حَقْن	keep	verbal noun "injecting"
+الحُسَين	drop	personal name
+يَاسِر	drop	personal name
+بَطَاطَا	keep	"potatoes"
+زَوْجِيَّة	merge:زَوْجِيّ	regular feminine adjective
+كِاب	merge:كِتَاب	broken spelling
+إِل	drop	stray article piece
+خَلِيل	drop	used mainly as a personal name
+لَجَان	merge:لَجْنَة	plain plural, also misvowelled
+أ	drop	single letter
+جَاسِم	drop	personal name
+عَنِّي	merge:عَنْ	pronoun ending left on
+عُشَان	drop	dialect word
+الخَطَّاب	drop	person's name (عمر بن الخطاب)
+صِهْيَوْنِيَّة	keep	noun in -يَّة, "Zionism"
+حَمْزَة	drop	person's name
+خَان	keep	real noun "inn, khan", though names are mixed in
+خُضَر	keep	real word "vegetables, greens" with a meaning of its own
+فِيس بُوك	drop	website name
+أُسَامَة	drop	person's name
+تِي	drop	word piece or letter name
+فَهْد	keep	everyday animal word, also a name
+الحَمِيد	merge:حَمِيد	name spelling with ال of an ordinary adjective
+حَجْر	keep	real word "quarantine, interdiction", different from حَجَر "stone"
+د	drop	single letter
+دَرْعَا	keep	Syrian city and governorate
+المُحَرَّق	keep	Bahraini city and governorate
+بَيْت المَقْدِس	keep	established name for Jerusalem
+عِمَاد	keep	"pillar, mainstay", and العماد as a military rank
+إِبْل	merge:إِبِل	usual vowelling of "camels"
+حَمِيد	keep	adjective "praiseworthy; benign"
+عَمَّار	drop	person's name
+أُوبَامَا	drop	person's name
+مُطَوِّر	keep	"developer", participle used as a noun
+هَارُون	keep	prophet's name, religious vocabulary
+هَمّ	keep	common word "worry", distinct from هُمْ
+بَارْك	merge:بَارَكَ	forms and example are the verb "to bless"
+مُمَيِّزَة	keep	noun "feature" with its own meaning
+بِحُلُولِ	keep	the release's own set phrase (guide §14.8)
+سُنَّة	keep	"Sunna, Sunnis", distinct from سَنَة
+اِسْتِنْبَاط	keep	real word "deduction"
+طَهْرَان	keep	capital city
+فَرْج	merge:فَرَج	text is mostly "relief"
+قَدِمَ	keep	real verb "to come, arrive", different from قَدَّمَ
+أَبُوظَبْي	merge:أَبُو ظَبْي	joined spelling of the same name
+أَرْدُوغَان	drop	person's name
+الدِّين	merge:دِين	ال left on a common noun
+قَمَر صِنَاعِيّ	keep	compound "satellite"
+السُّوَيْس	keep	Egyptian city, governorate and canal
+اِنْفِصَالِيّ	keep	"separatist"
+بُول	drop	person's name (Paul)
+مَنَام	keep	"dream, sleep"
+بُخَارِيّ	keep	adjective "steam-powered", also the name al-Bukhari
+نْف	merge:أَنْف	initial hamza-alef cut off
+ذَكَّرَ	keep	"to remind", a separate verb from ذَكَرَ
+إِبْلِيس	keep	religious vocabulary (the devil)
+عَلَّمَ	keep	"to teach", a separate verb
+فُؤَاد	keep	ordinary word for "heart", also a name
+أَبَى	keep	real verb "to refuse"
+أَصْقَة	merge:لَاصِق	piece of لَاصِقَة split after the ل
+أَمْثَل	keep	"optimal", learned as its own word
+تِمَار	merge:تَمْرِين	misread plural تَمَارِين
+بِفِعْلِ	keep	set phrase "due to, as a result of"
+آن	keep	"time, moment" (فِي آنٍ وَاحِد)
+الأَزْهَر	keep	famous institution and site
+بِمُجَرَّدِ	keep	fixed expression "as soon as, merely by"
+دْرَامَا	keep	established loan in the guide's vowelling
+لَايْن	drop	foreign fragment (online, line)
+لِيه	drop	dialect "why"
+جَبِيل	merge:الجُبَيْل	Saudi city with wrong vowels
+سْمَاعِيلِيَّة	merge:الإِسْمَاعِيلِيَّة	initial إِ cut off; Egyptian city and governorate
+آبِل	drop	company name (Apple)
+بُولُس	drop	personal name
+دَرَنَة	keep	real word "tuber, nodule"
+لِيش	drop	dialect "why"
+مِكْيَاج	keep	established loan "makeup"
+هَمَّ	keep	real verb "to concern, matter"
+حَنَّا	drop	dialect "we" or the name Hanna
+سُفْيَان	drop	personal name
+وَاللَّه	keep	the release's own set phrase (guide §14.8)
+الخَطِيب	merge:خَطِيب	surname spelling of the common word "preacher, fiancé"
+حَدَّ	keep	real verb "to limit"
+خَ	drop	abbreviation الخ and fragments
+سَمْع	keep	"hearing", verbal noun
+طَارِق	drop	personal name
+يُونُس	keep	prophet's name, religious vocabulary
+آي	drop	mostly letter names in foreign abbreviations
+أَمَام	keep	real noun "front" (إلى الأمام), different from the preposition أَمَامَ
+أَمِيرِيكِيّ	merge:أَمْرِيكِيّ	variant spelling of "American"
+كَرَام	merge:كَرِيم	plural كِرَام with wrong vowel
+مَاهِر	keep	common adjective "skilled"
+أَهْلِيَّة	keep	real noun "competence, eligibility" with a meaning of its own
+إِس	drop	letter name in abbreviations
+بَرْلِين	keep	capital of Germany
+بِالتَّأْكِيد	keep	set phrase "certainly"
+عَلِي	merge:عَلَى	preposition misspelt with ي, as the ADP tag indicates
+إِدَارَة الأَعْمَال	keep	established compound, "business administration"
+بِالذَّات	keep	set phrase "in particular, precisely"
+شِيْء	merge:شَيْء	wrong vowel or dialect spelling of "thing"
+قَبْلُ	merge:قَبْلَ	ordinary preposition "before"
+مِنَ المُمْكِنِ أَنْ + مُضَارِع	keep	sound construction unit, "it is possible that"
+المَالِكِيّ	drop	surname in the examples
+ح	drop	single letter or abbreviation
+شَمَال إِفْرِيقِيَا	keep	major region, "North Africa"
+مَمْلَكَة البَحْرَيْن	keep	country's official name
+أُمْسِيَّة	keep	real word, "evening event, soirée"
+الأَنْدَلُس	keep	well-known historical region
+جِي	drop	letter name or foreign fragment
+حَدَّثَ	keep	everyday verb "to tell, to update", stays although many forms belong to other verbs
+مَايْكِل	drop	foreign personal name
+مُعَاوِيَة	drop	personal name
+المَوْصِل	keep	major Arab city
+بْرُوتُوكُول	keep	established loan in the guide's own vowelling
+دَيْن	keep	real word "debt", distinct from دِين
+مُرْوَان	drop	personal name
+بِالأَمْسِ	keep	the release's own set phrase (guide §14.8)
+بِالضَّبْط	keep	set phrase "exactly", like بِسُرْعَة
+صَنَّعَ	keep	real verb "to manufacture", stays although many forms are مَصْنَع
+زِيَاد	drop	personal name
+عَبَدَ	keep	real verb "to worship", distinct from عَبْد
+ذَا	merge:ذُو	tagged noun; accusative or feminine forms of ذُو
+عَنَّا	merge:عَنْ	preposition with pronoun ending
+فِيتَام	merge:فِيتَامِين	cut-off form of "vitamin"
+كَتِير	drop	dialect form of كَثِير
+عَبْد الرَّحْمَن	drop	personal name
+هُرَيْرَة	drop	part of a personal name
+البَصْرَة	keep	major Iraqi city
+الرَّحِيم	merge:رَحِيم	ordinary adjective "merciful" with ال left on
+دَهْن	merge:دُهْن	plural دُهُون belongs to "fat"
+شَفَ	drop	dialect شفت mixed with other words
+عِبَاسِيّ	merge:عَبَّاسِيّ	missing fatḥa and shadda
+عِصَام	drop	personal name
+قُرَيْش	keep	tribe central to religious and classical reading
+مُشّ	drop	dialect negator مش, not Modern Standard Arabic
+مِلْك	keep	real word "property", mostly seen as its plural أملاك
+أُورْشْلِيم	merge:أُورُشَلِيم	wrong vowels; the correct place name for Jerusalem
+بِوُضُوح	keep	the release's own set phrase (guide §14.8)
+مَاجِد	drop	personal name; the adjective is not in everyday use
+أُون	drop	foreign fragment, as in أون لاين
+القَادِر	merge:قَادِر	ال left on; قَادِر "able" is an everyday word
+حُوثِيّ	keep	-يّ adjective, common in news
+دَارْفُور	keep	major region in Sudan
+فَارُوق	drop	personal name
+مُضَاعَف	keep	real word "double, multiplied", stays although many forms are "complications"
+البَرَازِيل	keep	country
+المَهْدِيّ	drop	used here as a person's name
+بُو	drop	name fragment or dialect form of أبو
+بِأَكْمَلِهِ	keep	the release's own set phrase (guide §14.8)
+قَرْعَة	merge:قُرْعَة	misvowelled "lottery, draw"
+سْمَاعِيلِيّ	merge:الإِسْمَاعِيلِيَّة	broken form; the text is mainly the city Ismailia
+طَرَابُلُس	keep	capital city
+لَبِن	merge:لَبَن	misreading of "milk"
+سَارَة	drop	personal name
+مَذْبَح	keep	real word "altar, slaughter site"
+زَايِد	drop	mainly the name Zayed
+زَكَرِيَّا	keep	prophet's name, religious vocabulary like إِبْرَاهِيم and مُوسَى
+سَام	merge:سَامّ	name-only spelling of the ordinary word "toxic", which ساما and السام fit
+بَا	drop	fragment or garbled text
+بِاسْتِثْنَاءِ	keep	the release's own set phrase (guide §14.8)
+بِبُطْء	keep	the release's own set phrase (guide §14.8)
+تَعَاوَنَ	keep	real verb, shown by its present and past forms
+جُورْج	drop	personal name
+حُسْنِي	drop	personal name
+زَيْنَب	drop	personal name
+سِتَارَة	keep	everyday word "curtain"
+شَاكِر	keep	also the ordinary word "thankful"
+بِالوَاقِع	keep	the release's own set phrase (guide §14.8)
+شَة	merge:شَات	broken lemma; the forms are clearly الشات "chat"
+بَاز	keep	real word "falcon", despite the wrong tag and the surname uses
+بِالضَّرُورَة	keep	the release's own set phrase (guide §14.8)
+جَعْفَر	drop	personal name
+سَيَّارَة مُفَخَّخَة	keep	clear compound "car bomb"
+صَنْعَاء	keep	capital city
+عَلَامَة تِجَارِيَّة	keep	Established compound, "trademark"
+الحَاجّ	merge:حَاجّ	ال left on a common noun and title
+لِين	keep	Real noun, "softness, leniency", though many tokens may be the name
+مُرْسِي	drop	Personal name
+أَسَرَّ	merge:سَرَّ	يسر in the examples is يَسُرُّ, "it pleases"
+بِمُفْرَدِهِ	keep	the release's own set phrase (guide §14.8)
+طَلَال	drop	Personal name
+لَافِتَ	merge:لَافِت	Participle misfiled as a verb
+تِجَارَة إِلِكْتُرُونِيَّة	keep	Established compound, "e-commerce"
+جَافَة	merge:جَافّ	Regular feminine, missing the shadda
+جُوجِل	drop	Company name
+خَاصَّة	keep	Real noun "property, trait" (pl. خَوَاصّ), distinct from the adverb
+دْرَامِيّ	keep	loan adjective in the guide's own vowelling, like دْرَامَا
+سَمِير	drop	Personal name
+شَامْبُو	keep	Established loan
+عَلْشَان	drop	Dialect word
+غَزْوَة	keep	Common noun, "military raid, campaign"
+أَكْثَرَ	keep	Real Form IV verb, "to do or occur often", shown in the examples
+القَاعِدَة	merge:قَاعِدَة	ال left on a common noun
+عَشِيرَة	keep	Common noun, "clan"
+فْلَاش	keep	established loan "flash" in the guide's own vowelling
+أَلَا	keep	Real particle, the majority of the written forms
+بِاسْمِ	keep	the release's own set phrase (guide §14.8)
+بِجِدّ	keep	the release's own set phrase (guide §14.8)
+بِحُرِّيَّة	keep	the release's own set phrase (guide §14.8)
+أَنْتِ	keep	Feminine "you", a function word told apart by its vowel
+الدَّوْحَة	keep	Capital city
+بَشَّار الأَسَد	drop	Person's name
+عَلَىى	merge:عَلَى	Garbled spelling
+عِمْرَان	drop	Mainly a personal name
+كْلَاسِيكِيّ	keep	established loan adjective in the guide's own vowelling
+مِين	drop	Dialect "who"
+نِيِيم	drop	Garbled, not a word
+يَاسِين	drop	Personal name
+مِمَّ	merge:مِلِّيمِتْر	مم is most likely the millimetre abbreviation
+وِينْدُوز	drop	Product name
+أَلِف	merge:أَلْف	Examples are mainly "thousand" misvowelled
+الوَهَّاب	drop	Name element, as in عَبْد الوَهَّاب
+بِجِوَارِ	keep	the release's own set phrase (guide §14.8)
+تَاج	keep	Common noun, "crown"
+رُويْتَرْز	drop	news company name
+سَادَة	merge:سَيِّد	regular plural of سَيِّد; السادات is a surname
+سُونا	drop	name of Sudan's news agency
+مُرْحَل	merge:مَرْحَلَة	misread of المراحل
+هْيُومَن رَايْتْس وُوتْش	keep	well-known organisation, common in news
+المَكْسِيك	keep	country
+بِكَثْرَة	keep	the release's own set phrase (guide §14.8)
+تَانِيّ	drop	dialect form of ثانٍ
+كْلِيب	keep	established media loan (video clip)
+أَنَس	drop	personal name
+بُوسْطُن	keep	well-known world city
+دَا	drop	dialect word and fragments
+زَمَالِك	drop	mostly the sports club name
+هَيْثَم	drop	personal name
+إِبْتِدَائِيّ	merge:اِبْتِدَائِيّ	wrong hamza
+بِصَدَدِ	keep	the release's own set phrase (guide §14.8)
+تَسْبِيح	keep	real religious verbal noun
+سَالَ	keep	real verb "to flow", distinct from سَأَلَ
+مَسْعُود	drop	examples are all the personal name
+هَاشِم	drop	personal name
+الرِّبَاط	keep	capital of Morocco
+بِدِقَّة	keep	the release's own set phrase (guide §14.8)
+حَاتِم	drop	personal name
+هَانِي	drop	personal name
+هَدَ	merge:هَدَّ	missing shadda
+بَشَّار	drop	personal name
+بُنَيّ	merge:بِنْيَة	most forms are بنية and its plural بنى "structure"; the diminutive is not an everyday word
+ذَبِيحَة	keep	real noun "slaughtered animal, sacrifice"
+أَنْقَرَة	keep	capital city
+حَذِيف	drop	cut-off form of the personal name حذيفة
+وِزَارَة العَمَل	keep	sound compound
+الشَّافِعِيّ	drop	examples refer to the person
+تَجْهِيزَة	merge:تَجْهِيز	back-formed singular of تجهيزات
+مَايْكْرُوسُوفْت	drop	company name
+مُشَ	drop	dialect negator
+مُشْ	drop	dialect negator
+أَيُّوب	keep	prophet Job, religious vocabulary
+أُوكْرَانِيَا	keep	country
+دَى	drop	dialect or garbled piece
+لُوِيس	drop	personal name
+أَخُوكَ	merge:أَخ	pronoun ending left on
+السَّادَة	merge:سَيِّد	regular plural with ال
+السِّيسِيّ	drop	person's name
+اِسْتِجْوَاب	keep	standard verbal noun, "interrogation"
+جَان	drop	mostly a name or a piece; mixed with other words
+سَان	drop	name particle, not a word on its own
+عَدْنَان	drop	person's name
+كُورْدِسْتَان	merge:كُرْدِسْتَان	nonstandard spelling
+المَنَامَة	keep	capital of Bahrain
+بِعَيْنِهِ	keep	the release's own set phrase (guide §14.8)
+حِسْكَة	merge:الحَسَكَة	wrong vowels and missing ال for the Syrian city and governorate
+دَعَاء	merge:دُعَاء	name-only vowelling of an everyday word
+مَهْدِيّ	drop	mainly a person's name
+حُسَام	drop	person's name; "sword" sense is not everyday
+شُوْ	drop	dialect word
+بَدْع	merge:بِدْعَة	misread plural البِدَع
+بَسَ	drop	dialect بس
+بِبَسَاطَة	keep	the release's own set phrase (guide §14.8)
+جَاز	merge:جَازَ	mostly the verb "to be permissible"
+جَنُوب إِفْرِيقِيَا	keep	country
+جِنِين	keep	Palestinian city, as the examples show
+حَيْدَر	drop	person's name
+دَرْوِيش	keep	"dervish" is a real word in use, also a surname
+صَاحَبَ	keep	real verb, "to accompany"
+وَين	drop	dialect word
+أَحْمَد مَنْصُور	drop	person's name
+الخَلِيل	keep	Hebron, a major city
+خَلِيف	drop	name or piece, not a standard word
+دَيْر الزُّور	keep	Syrian city and governorate
+رَحَ	merge:رَاحَ	forms are mainly past-tense forms of "to go"
+رُوع	merge:رَائِع	mainly the comparative أَرْوَع
+عَبْدَالْعَزِيز	drop	person's name
+قَسَمَ	keep	real verb, "to divide"
+كَرْبَلَاء	keep	Iraqi city and governorate
+بِكِين	keep	capital of China
+ثُوم	keep	"garlic"
+عِدَاد	merge:عَدَّاد	missing shadda, "meter, counter"
+نَجِيب	drop	mainly a person's name
+قَلَبَ	keep	real verb, "to turn over"
+مَاكِين	merge:مَاكِينَة	cut-off form of "machine"
+مُفْرَز	merge:مَفْرَزَة	forms are مفرزة "detachment"; wrong vowels and missing ـة
+مُمَالِيك	merge:مَمْلُوك	plural of مَمْلُوك with a wrong vowel
+أَجَل	keep	"term, appointed time", a different word from أَجْل
+البَشِير	drop	mainly a personal name or epithet; the ordinary sense is not everyday
+صَاب	merge:صَوَاب	forms are الصواب "what is right"
+إِسْطَنْبُول	keep	major world city
+جُرَاثِيم	merge:جُرْثُومَة	plain plural, also wrongly vowelled
+حَالَ	keep	real verb (يحول دون "prevent"), distinct from the noun حَال
+صَابِر	keep	also the everyday participle "patient"
+عَيَّنَ	keep	common verb "appoint", distinct from عَيْن
+مُكَيِّف	keep	everyday noun "air conditioner", stays although many forms are مُكَيَّف
+اليُونَان	keep	country
+اِنْتِصَاب	keep	real medical and grammatical word despite some spammy contexts
+جَنُوب السُّودَان	keep	country
+خ	drop	single letter or piece of the abbreviation الخ
+عَائِدَة	merge:عَائِد	forms العائد and العوائد "return, revenue"
+كُورْدِسْتَانِيّ	merge:كُرْدِسْتَانِيّ	variant spelling with و of the standard adjective
+المَنْصُورَة	keep	large Egyptian city, provincial capital
+بُوش	drop	surname (Bush)
+تَمْوِينِيّ	keep	real adjective "relating to supplies or rations"
+حِدَاد	keep	real word "mourning"
+غَانِم	drop	personal name
+ن	drop	single letter or word piece
+هُولَنْدَا	keep	country
+يَاء	keep	letter name
+رِجْل	keep	common word "leg, foot", distinct from رَجُل
+شِهَاب	drop	used here as a personal or place name
+لَلَّيّ	drop	garbled form of dialect اللي
+مَدْرَسَة إِعْدَادِيَّة	keep	sound compound "preparatory school"
+السُّوَيْد	keep	country
+تَانِي	drop	dialect form of ثَانِي
+لَة	merge:اللَّه	mostly اللة, a ه/ة misspelling of الله in the examples
+نَايِف	drop	personal name
+هَادِي	drop	mainly a personal name
+الفُرَات	keep	major river
+القَذَّافِيّ	drop	surname
+رْتَدَ	merge:مُرْتَدّ	broken piece of المرتدة and المرتدين
+طُوكْيُو	keep	capital city
+قَيْس	drop	personal name
+كَارْل	drop	personal name
+مَدْرِيد	keep	capital city
+نُقْطَة تَفْتِيش	keep	established phrase, "checkpoint"
+المُشْتَرِي	keep	the planet Jupiter; planets stay, although the examples also show "buyer"
+دَة	drop	dialect ده
+عِبَاد	merge:عَبْد	plural of عَبْد
+وَقْع	keep	real noun "impact, effect", stays although most forms may be the verb وَقَعَ
+إِدْرِيس	drop	examples are personal names
+بِنَجَاح	keep	the release's own set phrase (guide §14.8)
+تَابُوت	keep	real noun, "coffin"
+لَلَِّي	drop	dialect اللي, garbled
+يُو	drop	foreign letter name or fragment
+بِخِلَافِ	keep	set phrase "unlike, apart from", like بِسَبَبِ
+دَارَة	merge:دَائِرَة	mostly a misread دائرة
+رَوِيهِ	merge:رَوَى	garbled verb with pronoun
+شَحْم	keep	real noun, "fat"
+قَدَر	keep	"fate", distinct from قَدَّرَ
+مُحَمَّد مُرْسِي	drop	person name
+مُعَمَّر	keep	real adjective "long-lived, perennial", despite the PROPN tag
+النَّاتُو	merge:نَاتُو	listed acronym, without ال
+اليُونِسْكُو	keep	well-known organisation
+بُوتِين	drop	person name
+ذُلّ	keep	real noun, "humiliation"
+عَلَاء	drop	personal name
+كَفَار	merge:كَافِر	misvowelled plural كُفَّار
+إِنْجِلْتِرَا	keep	country
+اِثْنَان	merge:الاِثْنَيْن	all written forms are "Monday"; the number is already listed as اِثْنَانِ
+بِيرِي	drop	foreign name
+جِيم	keep	letter name
+ذْن	merge:أُذُن	broken piece of أُذُن
+مَثَل	keep	"proverb, example", distinct from مِثْلَ
+مُدِيرِيّ	merge:مُدِيرِيَّة	ending cut off
+مُقَايِيس	merge:مِقْيَاس	misvowelled plural مَقَايِيس
+بَحْرِيَّة	keep	noun "navy" with a meaning of its own, stays although many forms are the adjective
+بِانْتِظَارِ	keep	the release's own set phrase (guide §14.8)
+بِنْة	merge:بِنْت	garbled from the plural بنات
+حَازِم	keep	everyday adjective "firm, decisive"
+دَوَّار	keep	real word, "roundabout"
+دِيمَا	drop	personal name or dialect
+رَوَوِيهِ	merge:رَوَى	garbled verb with pronoun
+شِيرِين	drop	person name
+صَلَ	merge:صَلَّى	broken verb piece; forms mix "pray" and "arrive", pray leads in the examples
+عُشّ	keep	real noun "nest"
+غَالِيّ	merge:غَالٍ	wrong ending and shadda
+هَاي	drop	dialect "this" or foreign "hi"
+الكُونْغْرِس	keep	famous institution (US Congress, World Jewish Congress)
+خَطِر	keep	real adjective "dangerous", distinct from خَطَر
+دَجَّال	keep	"impostor, charlatan"; also religious vocabulary
+رُوبِرْت	drop	person's name
+فُسْةن	merge:فُسْتَان	garbled lemma; the forms are the plural فساتين
+لَأَ	drop	dialect "no"
+مَسْقَط	keep	capital Muscat; also مسقط رأس "birthplace"
+نَايِل	drop	name, mostly the brand Nilesat
+أَخُوهَا	merge:أَخ	pronoun ending left on
+أَلَّفَ	keep	real verb "to compose, write"
+بُوكِيمُون	drop	brand or work name
+بِلَال	drop	person's name
+جَعْفَرَ	drop	person's name
+رَامِي	drop	person's name
+عَفْوًا	keep	everyday adverb "sorry, you're welcome"
+أَجَّلَ	keep	real verb "to postpone", distinct from أَجْل
+الصُّومَال	keep	country
+بِهُدُوء	keep	the release's own set phrase (guide §14.8)
+حَلْي	merge:حُلْو	majority of forms are the comparative أحلى
+دَرْك	merge:دَرَك	usual vowelling for "gendarmerie" and "lowest level"
+سِيتِي	drop	foreign "City" in club and place names
+ط	drop	single letter
+عَجْمَان	keep	emirate of the UAE
+فَرْعُو	merge:فِرْعَوْن	truncated word
+النَّجَف	keep	major Iraqi city
+سَهْ	merge:سَهْم	truncated word
+ضَرْس	merge:ضِرْس	wrong vowel
+فَرْوَة	keep	"fur"; فروة الرأس "scalp"
+كِتَاتِب	merge:كِتَاب	no such word; forms are almost all الكتاب
+مِيلَان	keep	Milan, a well-known city; مَيَلَان is a minor use
+نَاجِي	merge:نَاجٍ	name spelling of the ordinary word "survivor", whose lemma form is نَاجٍ
+تَأْدِيبِيّ	keep	real adjective "disciplinary"
+حَمُود	drop	person's name
+سَامْسُونْج	drop	company name
+سُلَحْفَاة	keep	real noun "turtle"
+شِمَال	merge:شَمَال	forms are mainly "north", misvowelled
+طَة	drop	garbled form of the personal name طه
+عُبَيْد	drop	personal name
+كَاتِم	keep	real word, as in كاتم الصوت "silencer"
+نُوكِيَا	drop	company name
+بِيك	drop	dialect "بيك" or a foreign name or title, not MSA
+جَلْدِيّ	merge:جِلْدِيّ	wrong vowel; "skin, dermal"
+دِيفِيد	drop	person's name
+سُوبَر	keep	established loan, as in كأس السوبر
+عَقَلَ	keep	real verb "to understand", distinct from عَقْل
+قَدَّرَ عَلَى	merge:قَدَرَ عَلَى	wrong shadda; the phrase is "to be able to"
+نُوح	keep	prophet's name, religious vocabulary
+وَلَّدَ	keep	real form II verb "to generate"
+أَسْيُوط	keep	Egyptian governorate and city
+إِيرْلَنْدَا	keep	country
+الجِيزَة	keep	Egyptian governorate and city
+بِالتَّفْصِيل	keep	the release's own set phrase (guide §14.8)
+تَأْهِيلِيّ	keep	real adjective "rehabilitative, qualifying"
+جَزَكُمْ	merge:جَزَى	inflected verb with pronoun ending and wrong vowels
+حُسْنِي مُبَارَك	drop	person's name
+ذُبَابَة	keep	real word "fly"
+إِم	drop	fragment
+الرِّفَاعِيّ	drop	family name
+اِسْتَاد	merge:إِسْتَاد	loan "stadium" missing its hamza
+تَلَاوَة	merge:تِلَاوَة	wrong vowel; "recitation"
+جَرَاد	keep	real word "locusts"
+دُمْيَاط	keep	Egyptian governorate and city
+سَهَّلَ	keep	real form II verb "to facilitate", distinct from سَهْل
+سُعَاد	drop	personal name
+يِن	merge:يَن	currency "yen", wrongly vowelled
+العِبَاس	drop	personal name, wrongly vowelled
+بُورْسَعِيد	keep	Egyptian governorate and city
+بُوَيْضَة	keep	real word "ovum"
+بِسْ	drop	dialect word "just, enough"
+حَمَّلَ	keep	real form II verb "to load, to hold responsible"
+سْوِيسْرَا	keep	country name in the guide's own vowelling
+طَ	drop	single letter
+عَدَن	keep	major Arab city
+عَقِيل	drop	mainly a personal name
+مُجَمَّل	merge:مُجْمَل	wrong vowels; "total, overall"
+مُنْتَظَر	keep	participle in use as an adjective, "expected"
+وَاتْس آب	drop	app name (WhatsApp); apps and brands drop
+وَدِيعَة	keep	standard noun, "deposit"
+المِرِّيخ	keep	planet Mars
+بِسَلَام	keep	the release's own set phrase (guide §14.8)
+تْرَامْب	drop	person's surname
+حَمَّاد	drop	personal name
+رَجَى	merge:رَجَا	misspelling of the verb "to hope, request"
+قَبَّلَ	keep	everyday verb "to kiss", named in the rules as staying
+الكُوفَة	keep	major Iraqi city
+خَلْدُون	drop	personal name
+عَبْدَالْرَحْمَن	drop	personal name
+فَتْن	merge:فِتْنَة	الفتن is the plural of فِتْنَة
+قَذَافَة	merge:قَذِيفَة	قذائف is the plural of قَذِيفَة
+لِيُون	keep	Lyon, a major and well-known French city
+نْيُوز	drop	English "news" in outlet names
+بَارَاك أُوبَامَا	drop	person's name
+بِعِنَايَة	keep	the release's own set phrase (guide §14.8)
+جَاسُوس	keep	standard noun, "spy"
+سِيرَامِيك	keep	established loan, "ceramic"
+عَزْبَة	merge:عِزْبَة	wrong vowel; "country estate, farm hamlet"
+غَلْط	merge:غَلَط	wrong vowel
+مَنَال	keep	real noun, "attainment" (صعب المنال)
+وَال	drop	mostly pieces or garbled text
+بَابِل	keep	Babylon, also an Iraqi governorate
+بَرَاء	merge:بَرَاءَة	mostly براءات, plural of بَرَاءَة; the rest is largely a name
+بَصْرِيّ	merge:بَصَرِيّ	examples mostly show "visual"
+تَامِر	drop	personal name
+رَآنِي	merge:رَأَى	pronoun ending left on
+سْكُورَا	drop	small foreign place or name
+غَدَة	merge:غُدَّة	missing shadda and wrong vowel, "gland"
+قَوَّى	keep	real form II verb, "strengthen", shown by the forms
+مُحَال	merge:مَحَلّ	المحال is مَحَالّ, "shops"
+مُكَوَّن	keep	participle "composed of", in everyday use
+مُكَوَّنة	merge:مُكَوِّن	all forms are مكونات, "components"
+الكَرِيم	merge:كَرِيم	ال left on a common word
+بِالأَخَصّ	keep	fixed adverbial phrase, "especially"
+بِالعَكْس	keep	fixed phrase, "on the contrary"
+بِرِفْقَةِ	keep	the release's own set phrase (guide §14.8)
+تَجَدُّد	keep	verbal noun, "renewal"
+حَيَوَان مَنَوِيّ	keep	established compound, "sperm"
+عُنِيَ	keep	passive-form verb "to be concerned with" (تُعْنَى بِ), its own dictionary entry
+كَاسٍ	merge:كَأْس	كأس with its hamza missing
+وَائِل	drop	personal name
+أَسْد	merge:أَسْوَد	الأسود "black" filed under a wrong lemma
+أَصَبَّ	merge:صَبَّ	يصب is the present of صَبَّ
+العَبَّاسِيَّة	merge:عَبَّاسِيّ	feminine adjective with ال; the Cairo district use is minor
+بِقَلَمِ	keep	the release's own set phrase (guide §14.8)
+جَبْرِيل	keep	archangel Gabriel, religious vocabulary
+مَسْك	merge:مِسْك	المسك "musk" misvowelled
+هَرْمُونَة	merge:هُرْمُون	هرمونات is the plural of هُرْمُون
+بَنُو	merge:اِبْن	plural of اِبْن
+بِاخْتِصَار	keep	the release's own set phrase (guide §14.8)
+خَضِر	drop	personal name
+دَافِيد	drop	personal name
+ش	drop	single letter
+عَاص	drop	personal name (العاص)
+فَقْرِيّ	merge:فِقَرِيّ	wrong vowels for "spinal, vertebral"; the vowelled form الفِقَرِيَّة supports this one
+كَالِيفُورْنِيَا	keep	well-known region
+كُتْل	merge:كُتْلَة	plain plural كُتَل
+مَرْنَم	merge:مُرَنِّم	wrong vowels, "cantor"
+مُوَثَّق	keep	real adjective "documented, authenticated"
+وَصْل	keep	real noun "connection, link; receipt"
+أَخُونَا	merge:أَخ	pronoun ending left on
+الرَّحْمَان	merge:الرَّحْمَن	variant spelling of the divine name, which is used with ال
+بِثِقَة	keep	the release's own set phrase (guide §14.8)
+سِنْغَافُورَة	keep	country
+شَوِي	drop	example shows dialect شوي "a little"
+غُرْزَة	keep	real word "stitch"
+فَقْهِيّ	merge:فِقْهِيّ	wrong vowel
+قِنَا	keep	Egyptian governorate and city
+مَارْك	drop	personal name
+مَالِيزِيَا	keep	country
+مَكْرَم	merge:مُكَرَّم	المكرمة as in مكة المكرمة
+أَلَمَّ	keep	real verb "to befall, be acquainted with"
+اِلْتِهَاب السَّحَايَا	keep	compound term "meningitis"
+بَلْجِيكَا	keep	country
+بُوتَاسِيَوْم	merge:بُوتَاسْيُوم	wrong vowels
+بِوُسْعِ	keep	the release's own set phrase (guide §14.8)
+جَانْفِي	keep	month name used in Maghrebi standard Arabic
+عَمِير	drop	personal name
+فِدِرَالِيّ	keep	established loan adjective "federal"
+وَاي	drop	foreign word or letter name
+يُوحَنَّا	drop	personal or saint's name (John)
+أُورَم	merge:وَرَم	written forms are أورام, plural of وَرَم
+إِي	drop	stray particle or dialect fragment
+الفَيُّوم	keep	Egyptian governorate and city
+بِحُكْمِ	keep	fixed prepositional phrase "by virtue of"
+بِن عَلِيّ	drop	person's name
+بِيبِي	drop	name or unestablished foreign word
+بْلَاسْتِيك	keep	established loan in the guide's own vowelling
+حَمْدَان	drop	personal name
+زِي	merge:زِيّ	missing shadda
+شِيك	keep	established loan "cheque"; only the POS tag is wrong
+عَامَلَ	keep	common form III verb "to treat", shown in the examples
+عَانَ	merge:عَيَّنَ	garbled lemma; forms and example point to appointing
+عِقَاقِير	merge:عَقَّار	plain plural, also wrongly vowelled
+قَتْل رَحِيم	keep	established phrase "euthanasia"
+مُشَارِي	drop	personal name
+وَلَاة	merge:وَالٍ	plural of وَالٍ
+الأَرْجَنْتِين	keep	country
+المُنْتَدَى الاقْتِصَادِيّ العَالَمِيّ	keep	famous institution, World Economic Forum
+بُنِّيّ	keep	colour adjective "brown"
+بُوب	drop	foreign name or word
+بْلَاك	drop	foreign word in names
+تَأْرِيخ	merge:تَارِيخ	far more frequent spelling; no example shows a distinct sense
+لِغَرَضِ	keep	fixed prepositional phrase "for the purpose of"
+مُبِينَا	merge:مُبَيِّن	accusative of the participle مُبَيِّنًا "stating", misread as مُبِين
+مْبِينَا	merge:مُبَيِّن	garbled vowels; the examples are مُبَيِّنًا "stating"
+أَسْفَلَ	merge:أَسْفَل	case vowel left on
+إِلْيَاس	keep	name of a prophet, kept as religious vocabulary
+الرُّومِيّ	merge:رُومِيّ	ال left on; ordinary adjective, as in دجاج رومي
+اِبْتَدَأَ	keep	real form VIII verb
+بَالَ	merge:بَال	forms are mostly the noun "mind", not the verb "to urinate"
+بِالمِثْل	keep	fixed expression "likewise"
+بِحُضُورِ	keep	set prepositional phrase "in the presence of", like بِسَبَبِ
+تَكَلُّم	keep	verbal noun of تَكَلَّمَ
+تَوْكِيد	keep	real word, "emphasis" (grammar term)
+دَاوُود	merge:دَاوُد	less usual spelling of the prophet's name, which is also on the list
+طَرْف	keep	distinct word, as in غض الطرف
+عُذْرًا	merge:عُذْر	adverbial form, filed under its noun
+غَادَة	drop	personal name; the ordinary word is rare and literary
+قَاصّ	keep	real noun, "short-story writer"
+قَبْل	merge:قَبْلَ	same word as the preposition, without its final vowel
+قِدَم	keep	real noun "antiquity", as in منذ القدم
+كَكُلّ	keep	the release's own set phrase (guide §14.8)
+نَابُلُس	keep	major Palestinian city
+نَزْع المِلْكِيَّة	keep	established term, "expropriation"
+نُورِيّ	drop	mainly a personal name
+هَذَي	drop	dialect variant of the demonstrative, with broken vowels
+بَهَاء	keep	ordinary word "splendour", though often a name
+بِس	drop	dialect word
+صَوَّتَ	keep	real verb, "to vote"
+عَبَرَ	keep	everyday verb "to cross", distinct from عَبْرَ and عَبَّرَ
+عَدّ	keep	real verbal noun, "counting"
+مُصْعَب	drop	personal name
+وَن	drop	fragment or foreign word
+إِنْفْلُوَنْزَا الخَنَازِير	keep	established compound, "swine flu"
+الجَوْلَان	keep	well-known region, the Golan
+اِسْتَرَ	merge:سَتَرَ	no such verb; the forms belong to سَتَرَ
+بَنْغَازِي	keep	major Libyan city
+جَزِيئَة	merge:جُزَيْء	wrong singular of جزيئات
+حَسْكَة	merge:الحَسَكَة	Syrian city and governorate, wrongly vowelled
+خَطِيّ	merge:خَطِيئَة	mostly الخطية, "sin"
+رَاي	merge:رَأْي	missing hamza
+سَنْدَة	merge:سَنَد	wrong singular of سندات
+شُنُو	drop	dialect word
+كُوم	drop	mostly ".com" or part of a place name
+لِحِينِ	keep	the release's own set phrase (guide §14.8)
+نِيك	drop	vulgar sexual word
+أَفْرِيل	keep	standard month name in Maghrebi written Arabic
+إِنْدُونِيسِيَا	keep	country
+إِيطَالِيَّة	merge:إِيطَالِيّ	regular feminine
+التَّمِيمِيّ	drop	surname
+بِحَوْزَةِ	keep	the release's own set phrase (guide §14.8)
+بِيل	drop	personal name
+تَسَلُّم	keep	verbal noun, "receiving, taking over"
+جُونْسُون	drop	personal name
+حَسَّان	drop	personal name
+حَنْبَل	drop	personal name
+رَأَسَ	keep	real verb, "to head, chair"
+رَانْيَا	drop	personal name
+ضِيَاء	keep	everyday word "light", also a name
+عَسَاكِر	merge:عَسْكَر	plain plural of عَسْكَر; the rest is the name Ibn Asakir
+فِين	drop	dialect "where"
+ليَوْم	merge:اليَوْم	misread form of اليَوْم
+لَكِنَّكَ	merge:لَكِنَّ	pronoun ending left on
+لِلحَقّ	keep	the release's own set phrase (guide §14.8)
+لِينَا	drop	personal name
+مُحَمَّد عَلِيّ	drop	personal name
+وِعِيَّة	merge:وِعَاء	false singular made from the plural أَوْعِيَة
+إِنْسَالَة	drop	marginal coinage for "robot", not established
+بَانِي	merge:بَانٍ	"builder", wrong ending
+بِالتَّحْدِيد	keep	the release's own set phrase (guide §14.8)
+جَاد	merge:جَادّ	name spelling of the everyday word "serious"
+جْرَام	keep	established loan "gram" in the guide's own vowelling
+سَامِر	drop	personal name
+سَانْت	drop	foreign "Saint", part of names
+صُمَوْئِيل	drop	personal name in the examples
+عَلَى قَدَم المُسَاوَاة	keep	sound standard phrase, "on an equal footing"
+فِيلَا	keep	established loan "villa"
+كِدْهُ	drop	dialect "like this"
+لَلَّي	drop	dialect relative اللي
+لَيْلِيّ	keep	real adjective "nightly", distinct from the name لَيْلَى
+مَارْكْس	drop	personal name
+مَاي	keep	month name "May" in Maghrebi standard Arabic
+مِيجَا	drop	foreign prefix "mega", not a word on its own
+نَعَ	merge:نَعْت	cut-off lemma; most forms are نعت
+يُونَايْتِد	drop	part of foreign club and company names
+النَّمْسَا	keep	country, Austria
+بْلَاسْتِيكِيّ	keep	established loan adjective "plastic" in the guide's own vowelling
+تَعَدَّ	merge:تَعَدَّى	final ى missing
+تَقَى	merge:اِتَّقَى	forms are mainly the verb اِتَّقَى
+سَجْن	keep	real verbal noun "imprisonment", shown in the sentencing example
+سُوفْيِيتِيّ	keep	"Soviet", real adjective
+فُون	drop	piece of a word or foreign "phone"
+قَسَنْطِينَة	keep	major Algerian city
+مُدَّعَى	keep	real participle, mostly in المُدَّعَى عَلَيْهِ "defendant"
+مُقْتَصَد	merge:مُقْتَصِد	wrong vowel; the book title has المقتصِد
+نَانُو	keep	established loan, as in تقنية النانو
+وَالِي	merge:وَالٍ	"governor", wrong ending
+وَفَّقَ	keep	real Form II verb "grant success", distinct from وَفْق
+أَعْرَابِيّ	keep	"bedouin", common in religious and classical reading
+أَنْوَر	drop	personal name
+اليَرْمُوك	keep	well-known river and basin in the Arab world
+بِانْتِظَام	keep	the release's own set phrase (guide §14.8)
+بْرِس	drop	foreign "press" in agency names
+ة	drop	single letter
+جَاوَزَ	keep	real verb "exceed, pass"
+جَرِير	drop	poet's and personal name
+جَنْي	keep	verbal noun "reaping", as in جني الأرباح
+حِدَة	keep	real word, used in عَلَى حِدَة "separately", distinct from حِدَّة
+زَامِل	drop	personal name
+سَكْرَة	keep	real word, as in سكرة الموت
+سَمَنَة	merge:سِمْنَة	wrong vowels for "obesity"
+شَاهِين	drop	personal name in the usage counted
+شَعِيب	merge:شُعَيْب	wrong vowels; prophet's name, kept as religious vocabulary
+صَفْوِيّ	merge:صَفَوِيّ	wrong vowels for "Safavid"
+عَاصِم	drop	personal name
+عَفَاسِيّ	drop	surname
+عُطُور	merge:عِطْر	plain plural
+قَدَرَ	keep	real verb "be able", distinct from قَدَّرَ
+قَيْصَر	keep	common title "caesar, tsar"
+كُرْدِسْتَان	keep	major region
+الأَحْمَد	drop	family name
+المُنْعِم	drop	part of a personal name
+ايَوْم	merge:اليَوْم	broken form
+تَبُوك	keep	Saudi province and city
+تَتُوِيبَا	drop	website or product name
+جَبِير	drop	personal name, or dialect form of كَبِير
+رَاقِيّ	merge:رَاقٍ	wrong form of the adjective
+سُلّ	keep	"tuberculosis"
+سْوِيسْرِيّ	keep	"Swiss" in the guide's own vowelling, like سْوِيسْرَا
+شَاه	keep	established title "shah"
+عَايَز	drop	dialect
+عَنْزِيّ	drop	tribal surname
+قُدِير	merge:قَدِير	wrong vowels
+مُش	drop	dialect
+هِنْرِي	drop	personal name
+يُونَاثَان	drop	personal name
+الحَارِث	drop	personal name
+الخَلِيج	keep	name of the Gulf (sea and region), printed with ال
+النَاصِر	drop	used as a name or title; also misses its shadda
+حَمَادَة	drop	personal name
+دِيكُورَة	merge:دِيكُور	invented singular from the plural ديكورات
+كَرْكُوك	keep	major Iraqi city and governorate
+كُوبَا	keep	country
+مَغُولِيّ	keep	real -يّ adjective, "Mongol"
+مَيّ	drop	personal name
+نَسَّقَ	keep	real form II verb, "to coordinate"
+وَرْم	merge:وَرَم	wrong vowels; "swelling, tumour"
+يَارِيت	drop	dialect word
+اِسْتُدْيُو	keep	established loan, "studio"
+بُطْرُس	drop	personal name
+بِالمُقَابِل	keep	the release's own set phrase (guide §14.8)
+بْرُوفِيسُور	keep	established loan "professor" in the guide's own vowelling
+جُوزِيف	drop	personal name
+شَافَ	drop	dialect verb
+شَوْقِي	merge:شَوْق	examples mostly show "my longing", with a pronoun ending; otherwise a name
+غَسَّان	drop	personal name
+كَانُو	merge:كَانَ	misspelling of كَانُوا, as the example shows
+مَارِيَا	drop	personal name
+مُعْمَارِيَّة	merge:مِعْمَارِيّ	wrong vowel and regular feminine
+نَانْسِي	drop	personal name
+الجَاحِظ	drop	historical person
+اِبْن آدَم	keep	everyday phrase for "human being"
+جَامِعَة القَاهِرَة	keep	nationally famous institution
+جَبَ	drop	garbled mix of dialect جبت and تجب from وَجَبَ
+رُزّ	keep	everyday word, "rice"
+شَرْمُوطَة	drop	vulgar slur
+شَوِيَّة	drop	dialect word
+صُحْبُهُ	merge:صَحْب	pronoun ending left on
+عَبْد العَزِيز	drop	personal name
+غَ	drop	single letter or fragment
+مَرْح	merge:مَرَح	wrong vowels; "merriment"
+مَرْعَى	keep	real noun of place, "pasture"
+مَلَك	keep	real word, "angel"
+مُبَارَة	merge:مُبَارَاة	misspelling of "match"
+مُنَى	drop	mainly a personal name; "wishes" is literary and uncommon
+نَاطِحَة سَحَاب	keep	compound, "skyscraper"
+نَجِس	keep	real adjective, "impure"
+نَزْلَاء	merge:نَزِيل	wrong vowels, and a regular plural of نَزِيل (نُزَلَاء)
+أَبُو الحَسَن	drop	personal name
+أَبِيّ	keep	real adjective "proud, disdainful"; الأبية shows it is in use
+أُوغْلُو	drop	piece of Turkish surnames
+إِثْر	keep	real word "right after, following", distinct from أَثَر
+حَوَّاء	keep	Eve, kept as religious vocabulary
+دَسْم	merge:دَسِم	wrong vowels for the adjective "fatty"
+صَرَاط	merge:صِرَاط	wrong vowel
+صَمَعِيّ	drop	the personal name الأَصْمَعِيّ with its start cut off
+فَان	drop	foreign word or name piece
+قِنْدِيل	keep	common noun "lamp"
+كَفَارَة	merge:كَفَّارَة	missing shadda
+كَلَّ	merge:أَكَلَ	forms are mostly imperatives and other forms of "eat"
+نَكَاح	merge:نِكَاح	wrong vowel
+هَشَاشَة العِظَام	keep	established medical term "osteoporosis"
+تَمِيم	drop	personal or tribal name
+تُومَاس	drop	personal name
+جَاي	drop	dialect word
+جِيمْس	drop	personal name
+دُونَمَا	keep	function word "without"
+رَبِيعَة	drop	personal or tribal name, or a small place
+سَلْطَنَة عُمَان	keep	country name
+سِينَا	drop	mainly a name (Ibn Sina); no examples showing Sinai
+شَات	drop	foreign word "chat", not established
+عَاشُور	drop	personal name
+عُلَا	drop	personal name
+لُولَا	merge:لَوْلَا	wrong vowels
+مُرْبَع	merge:مُرَبَّع	wrong vowels
+نَزْل	merge:نَزِيل	forms are mostly the plural النزلاء "guests, inmates"
+نْيُوزِيلَنْدَا	keep	country name in the guide's own vowelling
+هِيفَاء	drop	personal name
+أَس	drop	fragment or garbled text
+إِثْيُوبِيَا	keep	country name
+بَادِيس	drop	personal name
+حَطِين	merge:حِطِّين	missing vowel and shadda; famous historical site
+دَانِيَة	drop	personal name or small place
+دِيّ	drop	dialect or garbled text
+رُونَالْدُو	drop	personal name
+رُوي	merge:رَوَى	passive form of رَوَى
+زَيْدَان	drop	personal name
+زُور	keep	real noun "falsehood, perjury"
+سَبْق	keep	"precedence, scoop", distinct from the verb سَبَقَ
+سَرَّعَ	merge:أَسْرَعَ	main forms أسرع and يسرع belong to "to hurry"
+سِجْوَانِيّ	drop	personal or family name
+لَجْنَة التَّحْكِيم	keep	useful phrase "jury, judging panel"
+مُبْتَدَأ	keep	grammar term "subject of a nominal sentence"
+مُشْتَرِك	keep	"subscriber, participant", distinct from مُشْتَرَك "shared"
+مُعَامَل	merge:مَعْمَل	bare معامل is mostly the plural "labs, plants"; lemma vowelling is wrong
+مِيسِي	drop	personal name
+هَدِيّ	merge:هَدْي	misvowelled "guidance"
+أَرْبَدَ	merge:إِرْبِد	city of Irbid misread as a verb
+أُونْلَايْن	drop	foreign word, not established
+إِسْمَاعِيلِيّ	merge:الإِسْمَاعِيلِيَّة	examples are mainly the Egyptian city and governorate
+الحُسَيْنِيّ	drop	personal or family name
+بَاي	drop	foreign word or name fragment
+بِدَلِيلِ	keep	the release's own set phrase (guide §14.8)
+بِعَكْسِ	keep	the release's own set phrase (guide §14.8)
+بِيَدِ	keep	the release's own set phrase (guide §14.8)
+تَقِيّ	keep	adjective "pious"
+جَائِزَة نُوبِل	keep	world-famous prize, common compound
+رِيُو	merge:رِيُو دِي جَانِيرُو	cut-off name of a world-famous city
+سُوزَان	drop	personal name
+شَفِيق	drop	mainly a personal name; adjective sense is not everyday
+شَمَر	keep	"fennel" is a real word
+ضَمَّنَ	keep	real verb "to include", distinct from ضَمِنَ
+مَزِيَّا	merge:مَزِيَّة	plural مزايا under a wrong lemma
+مُعِدّ	keep	real noun "preparer, producer", though many forms belong to مَعِدَة
+مُنْشَار	merge:مِنْشَار	wrong vowel
+نَعِمَ	keep	verb "to enjoy, live in comfort", distinct from نَعَمْ
+نُهَى	merge:نَهَى	mostly the verb "to forbid", misvowelled
+يَافِع	keep	"young person, adolescent"
+أَضَعَ	merge:وَضَعَ	present tense "I put"
+إِيَّة	drop	garbled mix of dialect إيه and plural آيات
+بَشِير	drop	mainly a personal name
+بِتْرَا	merge:البَتْرَاء	misspelt Petra
+بِخَارِيّ	drop	personal name al-Bukhari
+بِعُمْق	keep	the release's own set phrase (guide §14.8)
+بْرَاوْن	drop	foreign personal name
+تَعِزّ	keep	major Yemeni city
+تِهَاب	merge:اِلْتِهَاب	cut-off piece of "inflammation"
+جَرْش	merge:جَرَش	Wrong vowels for the city Jerash
+حَاصَلَ	merge:حَاصِل	Forms are the participle حَاصِل
+عَلِيَّة	merge:عَلَى	Mostly a misspelling of عَلَيْهِ (ة for ه), as the examples show
+عُوف	drop	Personal or tribal name
+فِينِي	drop	Dialect word
+كَاظِم	drop	Personal name
+مَافِي	drop	Dialect ما في written together
+مَرْسَم	merge:مَرْسُوم	Forms are المرسوم (decree)
+نَعِيمِيّ	drop	Family name
+هَنَّأَ	keep	Real verb "to congratulate", confirmed by examples
+هُوذ	merge:هُوَذَا	Cut-off form of هُوَذَا
+يَارِب	merge:رَبّ	يَا رَبّ glued together
+آس	keep	Real word: myrtle, or ace in cards
+أَحَنَا	drop	Dialect "we"
+أَشَرَ	merge:أَشَّرَ	Missing shadda
+أَنْدِيّ	merge:نَادٍ	Plural أَنْدِيَة of نَادٍ misread
+أَنْشُود	merge:أُنْشُودَة	Cut-off and misvowelled lemma
+المَلَّاحَة	merge:مِلَاحَة	Common noun "navigation" with ال left on and wrong vowel
+بَدِيّ	drop	Mainly dialect بدي "I want"
+بِرُمَّتِهِ	keep	the release's own set phrase (guide §14.8)
+تَانِينَا	drop	Personal name
+تَحَالُيل	merge:تَحْلِيل	Plain plural with misplaced mark
+دُو	drop	Fragment of a foreign name
+رَازِيّ	drop	Name (al-Razi)
+سَهَام	merge:سَهْم	Plural سِهَام of سَهْم
+صَبْرِي	drop	Personal name
+عَادَة سِرِّيَّة	keep	Established phrase met in ordinary health and religious reading
+عَقْم	merge:عُقْم	Wrong vowel
+قَطْف	keep	Real verbal noun "picking"
+قَوِيَ	keep	Real verb "to be or become strong", distinct from قَوِيّ
+مَتَاعِب	keep	"Troubles", a plural whose singular is hardly used in this sense
+مُبَحَث	merge:مَبْحَث	Wrong vowels; noun "section, study topic"
+مُكَوَّنَة	merge:مُكَوِّن	Plural مكونات of مُكَوِّن
+نَزْلَ	merge:نَزِيل	Forms are mainly النزلاء, plural of نَزِيل
+نَيْجِيرِيَا	keep	Country
+وَلَدَ	keep	Real verb "to give birth", distinct from وَلَد
+أَارِب	merge:رَبّ	Garbled يَا رَبّ
+أَسْس	merge:أَسَاس	Plural أُسُس misvowelled
+أَفْلَاطُون	drop	Personal name (Plato)
+أَمِعَاء	merge:أَمْعَاء	Wrong vowel; أَمْعَاء "intestines" is the usual form
+إِكْس	drop	Foreign letter X, seen in names and brands, not an Arabic letter name
+العَجْمِيّ	drop	Family or place name
+بَاء	keep	Letter name that learners learn
+بُرُوتِ	merge:بُرُوتِين	Cut-off form of "protein"
+بِخَاصَّة	keep	fixed adverbial phrase "especially"
+بِلَاد الشَّام	keep	Well-known region (the Levant)
+تُوب	drop	Dialect form or misspelling with no clear standard lemma
+جَارَ	keep	Real verb "to oppress", with some of its own forms (يجور)
+جُهْوِيّ	merge:جِهَوِيّ	Wrong vowel; "regional"
+حَائِض	keep	Real word, common in religious reading
+حَصَاة	keep	Real word "pebble, stone", including kidney stones
+رَفَاع	merge:الرِّفَاع	Riffa, a major Bahraini city, stripped of ال
+فِيِين	merge:فِيِينَّا	Cut-off form of Vienna
+قَرَاء	merge:قِرَاءَة	Written forms are the plural قِرَاءَات
+كَالعَادَة	keep	fixed phrase "as usual"
+لَث	merge:لِثَة	Broken form of "gum"
+لِلأَمَامِ	keep	the release's own set phrase (guide §14.8)
+مَآ	drop	Fragment or garbled text
+مَحَلُول	merge:مَحْلُول	Wrong vowels; "solution"
+مَحْمُود عَبَّاس	drop	Person's name
+أَشُوف	drop	Dialect verb
+أَيُوبِيّ	merge:أَيُّوبِيّ	Missing shadda
+البُرْتُغَال	keep	Country
+الفِلِبِّين	keep	Country
+اِقْتِدَار	keep	Real verbal noun "capability"
+بَرَكَات	merge:بَرَكَة	Name spelling or regular plural of an everyday word
+بَنْدَر	drop	Mainly a personal name; the "town centre" sense is marginal
+بُومَرْدَاس	keep	Algerian province and city
+بِذَاتِهِ	keep	the release's own set phrase (guide §14.8)
+تَرْم	drop	Colloquial, unestablished loan for "term"
+تُون	drop	Fragment or garbled text
+خَايِف	drop	dialect form of خَائِف, in dialect examples
+رَاعَ	merge:رَاعَى	Written forms mostly belong to رَاعَى
+شَاوِل	drop	Personal name (Saul)
+صَكُوك	merge:صَكّ	Wrong vowel on a regular plural
+كْرُوشِيَّة	merge:كْرُوشِيه	wrong ending on the loan "crochet"; the initial sukūn is right
+مَان	drop	Name fragment or garbled text
+مُذْهَبِيّ	merge:مَذْهَبِيّ	Wrong vowel
+مُعَاهَد	merge:مَعْهَد	Written forms are the plural مَعَاهِد
+مُفَسَّر	merge:مُفَسِّر	Wrong vowel; "exegete, interpreter"
+نِتَنْيَاهُو	drop	person's surname
+هَ	drop	single letter or abbreviation (هـ)
+أُوزُون	keep	established loan "ozone"
+الدِين	merge:دِين	ال left on and shadda missing
+بِأَسْرِهِ	keep	fixed phrase "in its entirety"; a phrase may hold a pronoun
+بْرُونْزِيّ	keep	established loan adjective "bronze" in the guide's own vowelling
+تَعَاقِد	merge:تَعَاقُد	wrong vowel
+جَمْرْكِيّ	merge:جُمْرُكِيّ	wrong vowels
+جُبّ	keep	real word "well, pit", though some forms belong to جَبِين
+رَجَب طَيِّب أَرْدُوغَان	drop	person's name
+سِوَار	keep	common noun "bracelet"
+شَبِيب	drop	personal name
+عَائِل	merge:عَائِلَة	written mostly as the plural عَوَائِل
+غَازِي	drop	personal name in this use
+فَاس	keep	Fez, major Moroccan city
+فِيتْنَام	keep	country
+فْرَانْس	drop	foreign fragment from the agency name "France Presse"
+قِيرِوَان	merge:القَيْرَوَان	wrong vowels; Tunisian city
+لَآ	merge:لَا	garbled spelling of لَا
+وَثَّق	merge:مُوَثِّق	written forms are the noun "notary"
+آنْد	drop	foreign "and" or name fragment
+أَغْلَى	merge:غَلَى	examples are "to boil", whose usual verb is غَلَى
+أَلِيس	merge:لَيْسَ	أَلَيْسَ, question particle plus لَيْسَ
+إِلِيسَا	drop	singer's name
+المُسَيَّب	drop	small town or personal name
+اِنْصَرَ	merge:نَصَرَ	forms of نَصَرَ misread
+بَقِى	merge:أَبْقَى	written forms are mostly يُبْقِي
+تَحَسُّس	keep	verbal noun "sensitivity, feeling by touch"
+تَوبَ	merge:تَوْبَة	ending lost and sukūn missing
+جَعْفْرِيّ	drop	broken vowels, and the counted uses are the surname الجعفري
+حَكَة	merge:حِكَّة	wrong vowel and missing shadda
+خَدِيجَة	drop	personal name
+دَارْكْلِيب	drop	village name or foreign word
+رَاجِحِيّ	drop	family or company name
+سْكَاي	drop	foreign brand name (Sky)
+عَبَاد	merge:عَبْد	عِبَاد, plural of عَبْد
+فَاو	merge:الفَاو	the Iraqi port city, written with ال
+فَقْرَة	merge:فِقْرَة	wrong vowel; common noun "paragraph, segment"
+فَيْصَل	drop	personal name
+فُسْة	merge:فُسْتَان	garbled from the plural فَسَاتِين
+فْلَادِيمِير بُوتِين	drop	person's name
+قَفْل	merge:قُفْل	wrong vowel; "lock" is قُفْل
+كُورِيَا	keep	country
+مَاسِنْجَر	drop	product name (Messenger)
+مَطِيرِيّ	drop	family name
+مَعَامَل	merge:مُعَامَلَة	forms are the plural المعاملات
+مُنَبِّه	keep	common word (alarm, stimulant)
+هِنْد	drop	woman's name; India is الهِنْد
+اِبْنَى	merge:اِبْن	بني is a construct plural of اِبْن
+اِسْتِشْهَادِيّ	keep	real -يّ adjective, common in news
+بُولَنْدَا	keep	country
+بِرَغْمِ	keep	the release's own set phrase (guide §14.8)
+بِنِين	keep	Benin, a country
+تَعَمُّد	keep	verbal noun, correctly vowelled
+خَطَّأَ	merge:أَخْطَأَ	forms are mostly يخطئ
+خَطْب	merge:خُطْبَة	الخطب is mainly the plural of خُطْبَة
+رَاؤُول	drop	person's name
+رَبَّنِي	merge:رَبّ	ربي is mostly "my Lord", a pronoun ending on رَبّ
+رِقّ	keep	real word (slavery)
+سْكُوت	drop	the personal name Scott, a different word from سُكُوت "silence"
+صِهْيُون	keep	Zion, a religious and political term
+طَاعَن	merge:طَاعِن	forms are the participle الطاعن
+طَالِبَان	keep	nationally famous organisation name
+عَشْرِيّ	merge:عُشْرِيّ	"decimal"; wrong vowel
+كُو	drop	fragment
+لُوك	drop	name or unestablished foreign word
+مُرَّاكُش	merge:مَرَّاكُش	wrong first vowel; Marrakesh is a major city
+مُطْبَق	merge:مُطَبَّق	all examples are "applied"; مُطْبَق is not a word a learner would study
+مُعَامِل	merge:مُعَامَلَة	forms are mostly المعاملات
+نَزِل	merge:نَزِيل	النزلاء is the plural of نَزِيل
+يَاهُو	drop	company name or dialect word
+أَبُو مُحَمَّد	drop	person's name
+أَزْهَر	merge:الأَزْهَر	institution name filed without ال
+الشَّمَّرِيّ	drop	family name
+الفِدَاء	merge:فِدَاء	ال left on a common noun
+بَلَاك	drop	foreign word (black)
+بِالمُنَاسَبَة	keep	the release's own set phrase (guide §14.8)
+بِيتَر	drop	person's name
+تَأْمِي	merge:تَأْمِين	cut-off word
+دَعَ	merge:دَعَا	forms belong to دَعَا
+رَاس	merge:رَأْس	missing hamza
+زَكِي	merge:زَكِيّ	name spelling of an ordinary adjective "pure, fragrant"
+زُهَيْر	drop	person's name
+شَاف	drop	dialect verb "to see"
+طُولَة	merge:بُطُولَة	cut-off piece of بطولات
+عَرَّفَ	keep	real form II verb "to introduce, define"
+عَقِيلِيّ	drop	family name
+كِيلُومْ	merge:كِيلُومِتْر	garbled reading of the abbreviation كم, whose full word is obvious
+مَارْتِن	drop	person's name
+مَحْرَقَة	keep	real noun "holocaust, incinerator"
+مُهَنَّد	drop	person's name
+مْبِينَ	merge:بَيَّنَ	broken lemma; مبينا أن "stating that" is from بَيَّنَ
+نَجَاس	merge:نَجَاسَة	cut-off lemma
+وَا	drop	rare particle, mostly fragments
+آر	drop	letter name or fragment
+آنَا	drop	person's name (Anna)
+أَشْرَاف	merge:إِشْرَاف	missing hamza; text means "supervision"
+أَنْدِيَّة	merge:نَادٍ	plural of نَادٍ with wrong shadda
+إِيفَان	drop	person's name
+البُنْدُقِيَّة	keep	Venice, a world-known city
+الفَاتِحَة	keep	name of the Quran's opening sura
+الكمُكُمْ	merge:كَمّ	garbled lemma for الكمّ "quantity"
+بَعْدَي	drop	dialect بعدين
+تَايْمْز	drop	newspaper name
+تَمْرِيضِيّ	keep	real adjective "nursing"
+تُورَاة	merge:تَوْرَاة	wrong vowel
+جَافَا	drop	programming language name
+جَوَان	keep	month name (June) used in Maghreb standard Arabic
+حَادِيّ	merge:حَادِي	wrong shadda; ordinal in حادي عشر
+حَوْسَبَة	keep	real noun "computing"
+خَاصّةً	merge:خَاصَّةً	missing fatha
+دَايْم	merge:دَائِمًا	colloquial spelling of دائما
+شَلَل الأَطْفَال	keep	established compound "polio"
+عِبْيّ	drop	garbled, no such adjective
+فَرَدَ	keep	real verb "to spread out, unfold", despite mixed forms
+فَصَّلَ	keep	everyday verb "to detail, to tailor", despite forms of فَصَلَ
+فِلَاحِيّ	keep	real adjective "agricultural"
+كَفَاء	merge:كَفَاءَة	wrong lemma for الكفاءات
+كِيت	drop	name or foreign fragment
+لُوكَاس	drop	person's name
+لِمُجَرَّدِ	keep	the release's own set phrase (guide §14.8)
+مَتِين	keep	ordinary adjective "solid, strong"
+مَشْ	drop	dialect negator
+مُتَضَمَّنَ	merge:مُتَضَمِّن	wrong vowel and final vowel left on
+مُعَاكَ	drop	dialect "with you" with a pronoun ending
+مُفْصِل	merge:مَفْصِل	wrong vowel; the examples mean "joint"
+مُورِيتَانِيَا	keep	country
+وَهْرَان	keep	major Arab city
+أف	merge:أُفّ	missing vowel and shadda
+الأُونْرُوَا	merge:أُونُرْوَا	UNRWA; the rules' spelling, without ال
+النَّرْوِيج	keep	country
+بِاسْتِطَاعَةِ	keep	the release's own set phrase (guide §14.8)
+بْرُوكْسِل	keep	capital city; initial sukūn is the guide's loan vowelling
+تَرَم	drop	unestablished loan for "school term"
+تَرْجِيّ	drop	sports club name in the examples
+تُونِي	drop	person's name
+حَمْدِي	drop	person's name
+خَطِيَّة	keep	real word "sin", common in Christian Arabic
+رِيق	keep	"saliva"; على الريق "on an empty stomach"
+ز	drop	single letter
+سَعِدَ	keep	real verb "be happy", shown in the examples
+سَيَّرَ	keep	real verb "set in motion, run"
+سِجُود	merge:سُجُود	wrong vowel
+صُمَوئِيل	drop	person's name
+عَفَان	drop	person's name
+عَلَوِيّ	keep	-يّ adjective "Alawite"
+غَدَد	merge:غُدَّة	plain plural with wrong vowels
+فَايِز	merge:فَائِز	name spelling of the everyday word "winner"
+فُوتُوشُوب	drop	product name
+قَرِيبً	merge:قَرِيبًا	broken spelling of the adverb "soon"
+قَطْبَة	merge:قُطْب	misread القطب "pole"
+كِيخُوتِي	drop	fictional character's name
+كْلِينْتُون	drop	person's name
+مَامَا	keep	established everyday word "mum"
+مُرْضٍ	merge:مَرَضِيّ	examples and forms mean "pathological, sick-related"
+نَجَاسَة	keep	real religious word "impurity"
+نِزَار	drop	person's name
+وِيلْيَام	drop	person's name
+أَدَوِيَّة	merge:دَوَاء	plain plural with wrong vowels
+أَمَّنَ	keep	everyday verb "to secure", named in the rules
+أَمْسِيّ	merge:أُمْسِيَّة	forms are أمسية "evening event"
+الأَهْدَاف الإِنْمَائِيَّة لِلأَلْفِيَّة	keep	established phrase (Millennium Development Goals)
+الحَرِيرِيّ	drop	surname
+السُّلَيْمَانِيَّة	keep	Iraqi city and governorate
+المِنْيَا	keep	Egyptian governorate and city
+اِخْت	merge:أُخْت	missing hamza
+بَاطَنَة	merge:بَاطِن	wrong vowel; regular feminine goes under the masculine
+بِالأَسَاس	keep	the release's own set phrase (guide §14.8)
+بِالإِمْكَان	keep	the release's own set phrase (guide §14.8)
+حَجَامَة	merge:حِجَامَة	wrong vowel
+حَفَّاظ	merge:حِفَاظ	forms are the verbal noun حفاظا
+حُجُوزُكَ	merge:حَجْز	plural with pronoun ending
+خَافٍ	merge:خَافَ	misread of the verb خاف
+خَالِد بِن الوَلِيد	drop	historical person
+سُعُودِيَّة	merge:السُّعُودِيَّة	mostly the country name, with ه misspellings
+سِيُول	merge:سَيْل	examples are the plural "floods", mixed with السيولة
+شَقَّق	merge:شَقَّة	forms are the plural شقق "flats"
+صَلَبَ	keep	real verb "crucify", though the forms are mixed
+كَاب	merge:كِتَاب	forms are mostly كتاب
+كُول	drop	foreign word or fragment
+مَرْجَعِيّ	merge:مَرْجِعِيَّة	wrong vowel; forms are mostly المرجعية
+مُبِينَ	merge:مُبِين	final fatha left on
+مُتَصَفِّحَة	merge:مُتَصَفِّح	plural "browsers" filed as a feminine
+مُرّ	keep	real adjective "bitter", distinct from مَرَّ
+مُزَارِعَة	merge:مُزَارِع	regular feminine; examples include "farmer"
+مُعَاة	drop	dialect معاه "with him"
+مُعَادَل	merge:مُعَادَلَة	forms are معادلة and معادلات
+نَبِيه	keep	real adjective "bright, alert", though also a name
+وَان	merge:لَوْن	41 of 46 forms are الوان, i.e. ألوان "colours", and the examples confirm it
+أَلِي	merge:إِلَى	no such verb; forms are mostly misspellings of إلى
+أَهَّلَ	keep	real verb "qualify"
+اِسْمَاعِيلِيّ	merge:الإِسْمَاعِيلِيَّة	mostly the Egyptian city, written without hamza
+بَبَّغَاء	keep	ordinary word "parrot"
+بَيَانِيّ	keep	real adjective, as in رسم بياني "chart"
+بُوسْت	drop	foreign word; examples are newspaper names
+بِالعَدْل	keep	the release's own set phrase (guide §14.8)
+بِاهْتِمَام	keep	the release's own set phrase (guide §14.8)
+بِصُحْبَةِ	keep	the release's own set phrase (guide §14.8)
+تَحَدَّ	merge:تَحَدَّى	cut-off verb form
+تْشُوف	drop	dialect verb
+حَسْبِي	merge:حَسْب	pronoun ending left on (حسبي الله)
+خُلَاط	merge:خَلَّاط	wrong vowels; blender
+خْوَان	drop	garbled or name (Juan) or dialect "brothers"; no examples
+دَامٍ	keep	real adjective "bloody"; forms and examples are distinct from دَامَ
+دَانِيَال	drop	personal name in the examples
+دُونَالْد تْرَامْب	drop	person's name
+رِيتْشَارْد	drop	person's name
+شَارِقَة	merge:الشَّارِقَة	city of Sharjah, printed with ال
+شَايِف	drop	dialect word
+شَوِيّ	drop	mainly dialect شوي/شوية "a little"
+صُوف	keep	"wool", common noun despite the verb tag
+فِرَاس	drop	personal name
+مَايْك	drop	personal name
+أُوسْكَار	keep	well-known award name read as a word
+السُّعُودِيّ	merge:السُّعُودِيَّة	all forms are the country name
+النُّعْمَان	drop	personal name
+بَنِي	merge:اِبْن	"sons of", inflected form of اِبْن
+بَيُّهَا	drop	dialect preposition with pronoun
+بِالنَّتِيجَة	keep	the release's own set phrase (guide §14.8)
+تَاب	merge:تَابَ	verb "repent", final vowel missing
+تَلَيُّف	keep	real word "fibrosis", with its own forms تليف and التليف
+تْسُوِي	drop	dialect verb in the present
+تْشِيكِيّ	keep	"Czech"; initial sukūn follows the loan spelling convention
+جِيَاد	merge:جَوَاد	plain plural of جَوَاد
+حَادٍيّ	merge:حَادِي عَشَر	impossible vowelling; examples are the ordinal "eleventh"
+رَحّ	drop	dialect future particle
+رَقِيَ	keep	real verb "rise, amount to" (يرقى إلى)
+رُقَيَّة	drop	personal name; never written with ال, so not رُقْيَة
+سَانْدِي	drop	personal or storm name
+شِيكَاغُو	keep	one of the world's best-known cities
+عَايَزَ	drop	dialect word
+عِبَاس	drop	personal name (العَبَّاس), misvowelled
+لِلأَبَد	keep	the release's own set phrase (guide §14.8)
+مَاو	drop	personal name (Mao)
+مَرْسَى	keep	ordinary word "anchorage, marina", though also a name
+مَغْرِيّ	merge:مُغْرٍ	wrong form of "tempting"
+مُرَكَّز	keep	real adjective "concentrated, intensive"
+مُضَادّة	merge:مُضَادّ	regular feminine plural (مضادات)
+مُعَاهِد	merge:مَعْهَد	المعاهد is mostly the plural of مَعْهَد
+مُفِيش	drop	dialect word
+نَجْس	merge:نَجِس	wrong vowel; the usual word for "impure"
+هَدَة	merge:هَذَا	misspelling of هذه, which sits under the masculine
+وَدّ	merge:وُدّ	wrong vowel for the noun "affection"
+أَثِينَا	keep	capital city
+أَنْدْرُويْد	drop	product name
+إِن	merge:إِنْ	conditional "if" lacking its final sukūn
+إِنْجَاس	merge:نَجِس	misread plural أَنْجَاس "impure"
+إِيَاد	drop	personal name
+الجَامِعَة الأُرْدُنِّيَّة	keep	nationally known institution, well-formed phrase
+الفِيفَا	keep	everyday acronym read as a word
+النَّجَّار	merge:نَجَّار	surname spelled like the everyday word "carpenter"
+الَلَّي	drop	dialect اللي
+بَسّ	drop	dialect
+بِمَقْدُورِ	keep	the release's own set phrase (guide §14.8)
+تَحْكِيمِيّ	keep	-يّ adjective, "arbitral, refereeing"
+تَفْخِيخ	keep	verbal noun, "booby-trapping"
+جَنَان	merge:جَنَّة	plural جِنَان misvowelled; other uses are a name
+حَنَاء	merge:حِنَّاء	wrong vowels, "henna"
+حِمِيد	merge:حَمِيد	name spelling of an everyday adjective, "praiseworthy, benign"
+حِنَة	drop	no such word; never written with ال, so most likely the name حَنَّة
+دِير	merge:دَيْر	"monastery" misvowelled
+رَبَانِيّ	merge:رَبَّانِيّ	missing shadda
+رِيس	drop	dialect رَيِّس or a name
+سِيرِين	drop	personal name
+شُومَان	drop	surname
+صِحَارِيّ	merge:صَحْرَاء	plural of صحراء
+عَاطِف	drop	mainly a personal name
+عَاوِز	drop	dialect
+عَبْد الفَتَّاح السِّيسِيّ	drop	person's name
+عَشَارَة	merge:عَشِيرَة	plural عشائر under a wrong lemma
+فَادِي	drop	personal name
+فِنِزْوِيلَا	keep	country
+فْقِيّ	merge:أُفُقِيّ	cut-off form of "horizontal"
+قَصَرَ	keep	real verb, the examples are verbal and not the noun قَصْر
+لجَزِيرَة	merge:الجَزِيرَة	piece of the preposition and article left on
+مَجْرُور	keep	common grammar term, "genitive"
+مُشَّ	drop	dialect مش
+مُصَدِّر	keep	participle "exporting", distinct from مَصْدَر
+مُعْمُودِيَّة	merge:مَعْمُودِيَّة	wrong vowel
+أَذَرْبَيْجَان	keep	country
+أَرَ	drop	fragment of a split ستائر and garbled أرت
+إِنْكِلْتِرَا	merge:إِنْجِلْتِرَا	less usual spelling of England; the other is on the list
+الدَّوْسَرِيّ	drop	surname
+المَلِك	merge:مَلِك	ال left on common noun
+بَطّ	keep	duck, a real word
+بَنْكَرِيَاس	keep	pancreas, established term
+جَذَع	merge:جِذْع	wrong vowels for trunk
+جُوجِل بْلَاي	drop	product name
+جِيرِي	drop	personal name
+حَارِث	drop	personal name
+حَلْب	merge:حُلْبَة	ending lost; examples are fenugreek
+دِعَاء	merge:دُعَاء	name spelling of the everyday word for supplication
+دِينَا	drop	personal name mixed with misspelt and unrelated forms
+ذَكُور	merge:مَذْكُور	most forms are المذكور
+رَابِعَة	merge:رَابِع	feminine of the ordinal "fourth"
+رَدِيّ	merge:رَدِيء	most forms are رديء written without hamza
+سِرِّيَّة	merge:سَرِيَّة	forms are the plural سرايا
+شَاة	keep	sheep, a real word
+شَهْد	keep	real word "honey", supported by الشهد
+عَرَبَ	merge:أَعْرَبَ	forms mostly belong to أعرب
+عَرْيَان	merge:عُرْيَان	wrong vowel
+عَطِيَة	merge:عَطِيَّة	missing shadda; the word for gift
+فَحَصَ	keep	real verb "examine", and the forms show verb use
+فَرّ	merge:فَرَّ	main forms are the verb "flee"
+فَلَاحَة	merge:فِلَاحَة	wrong vowel
+فِيلِيب	drop	personal name
+قُدُوس	merge:قُدُّوس	missing shadda
+قِحْطَانِيّ	drop	surname
+كَاد	merge:بِالكَاد	piece of the set phrase بالكاد "barely"
+كَهْنَة	merge:كَاهِن	regular plural of كاهن
+كِيم	drop	personal name
+كْرُوشِيَة	merge:كْرُوشِيه	ة for ه in the loan "crochet"; initial sukūn is right
+لُوس	drop	name fragment
+مَاثْيُو	drop	personal name
+مَارَاح	drop	dialect (ما راح)
+مَنَهَا	merge:نَوَّهَ	forms are منوهاً "noting", from نوّه
+مَنِير	merge:مُنِير	wrong vowel; ordinary adjective "luminous"
+مُحَالَة	merge:مَحَالَة	wrong vowel
+مُعَاي	drop	dialect
+مُنُوِر	merge:مُنَوَّر	wrong vowels
+نُشُوف	drop	dialect present tense ("we see"), not Modern Standard Arabic
+نْيُو	drop	English "new", only a piece of foreign names
+ه	drop	single letter or abbreviation sign هـ
+أَجُود	merge:جَيِّد	written forms fit comparative أَجْوَد, which goes under its adjective
+أَحْسَاء	merge:الأَحْسَاء	Saudi region, a name printed with ال
+أَخَّرَ	keep	real form II verb "to delay", distinct from آخَر
+أَذَا	merge:إِذَا	mostly a hamza misspelling of إذا in the examples
+أَرِسْطُو	drop	person's name
+أَيْه	drop	fragment or interjection, here part of a transliterated virus code
+أُرْثُوذُكْسِيّ	keep	established religious adjective
+اف	drop	unvowelled fragment with no evidence for أُفّ
+السُّومَرِيَّة	merge:سُومَرِيّ	feminine of the adjective "Sumerian" with ال, though the examples show the TV channel
+العَابِدِين	merge:عَابِد	plural of عَابِد, also occurs within names
+المُثَنَّى	keep	Iraqi governorate
+الَي	drop	dialect اللي
+بَرِّي	merge:بَرِّيّ	likely the surname, but the everyday adjective "land, wild" has these letters
+بَهَارَة	merge:بَهَار	wrong singular for بهارات
+بِصِدْق	keep	the release's own set phrase (guide §14.8)
+تَرَا	drop	garbled or dialect form, mixed with "ultra"
+تَصَفَ	merge:اِتَّصَفَ	broken form of the form VIII verb
+تَمَكُّن	keep	verbal noun of تَمَكَّنَ
+تِكْسَاس	keep	well-known US state
+جَائِزَ	merge:جَائِز	final vowel left on
+حَاكَمَ	keep	real verb "to put on trial", distinct from حَاكِم
+حَمْسَاوِيّ	keep	nisba adjective "Hamas-affiliated", a real news word
+خَلَفَ	keep	real verb "to succeed, leave behind", distinct from خَلْفَ
+خُلْع	keep	real word: divorce at the wife's request, also dislocation
+دَنَانِير	merge:دِينَار	plain plural
+دِفَانَة	merge:دَفِينَة	دفائن is the plural of دَفِينَة
+دِيَاب	drop	personal name
+رَفْق	merge:رِفْق	wrong vowel
+رَم	drop	piece of a word
+سَائِلَة	merge:سَائِل	سوائل is the plural of سَائِل "liquid"
+سِيرْفْر	drop	English "server", standard Arabic uses خَادِم
+سْتَار	merge:سِتَار	forms ستارا, ستائر and "smoke screen" are the Arabic word; "star" is not an established loan
+صَقِلِّيَّة	merge:صِقِلِّيَّة	wrong first vowel
+صَيْدَلَة	keep	"pharmacy" as a field, a real word
+طُوم	drop	personal name (Tom)
+عَدِيّ	drop	personal name
+عَزِيزِي	merge:عَزِيز	pronoun ending left on
+غَانَا	keep	country
+غِرَّة	merge:غُرَّة	the written غرة/الغرة is mostly read as غُرَّة (start of month, blaze)
+كُولْسْتْرُول	merge:كُولِسْتِرُول	missing vowels
+كِيرِي	drop	surname (Kerry)
+لَافِرْف	drop	surname (Lavrov)
+لِيلِي	drop	personal name
+لِينْدَا	drop	personal name
+مَشّ	drop	dialect negator مش
+مُتَنَبِيّ	drop	mainly the name of the poet al-Mutanabbi
+مُشْمِس	keep	ordinary adjective "sunny"
+مُضَافَ	merge:مُضَاف	final vowel left on
+مُنْتَخِب	merge:مُنْتَخَب	examples are all "national team"; "voter" is normally نَاخِب
+مِيكْرُوبَة	merge:مِيكْرُوب	wrong singular built from the plural
+نَمْلَة	keep	ordinary noun "ant"
+نَهْر النِّيل	keep	the Nile river
+نْيُويُورْك تَايْمْز	drop	newspaper title
+هَذِي	merge:هَذَا	variant of the feminine demonstrative
+وَافِيّ	merge:وَافٍ	wrong form of the adjective
+وَعَى	keep	real verb "to be aware", distinct from the noun وَعْي
+يِيدِير	drop	personal name
+أَبُو ظَبْي	keep	capital city
+أُطْرُوحَة	keep	real noun "thesis"
+اِخْتَتَ	merge:اِخْتَتَمَ	truncated
+اِسْتَاذ	merge:أُسْتَاذ	missing hamza and wrong vowel
+اِسْتَهْلَ	merge:اِسْتَهَلَّ	missing shadda and wrong vowels
+بِالإِجْمَاع	keep	the release's own set phrase (guide §14.8)
+بْلُوز	merge:بْلُوزَة	cut-off form of "blouse"
+تَايْلُور	drop	personal name
+تْرِيكُو	drop	concentrated in few documents, with name and shop or forum text
+حَضْرَمَوْت	keep	Yemeni governorate
+رَضَى	merge:رَضِيَ	wrong vowels for رَضِيَ
+سُو	drop	fragment or foreign name syllable
+عَبْدَالْحْمِيد	drop	personal name
+عُمَر البَشِير	drop	person
+عِفْرِين	keep	Syrian city often in the news
+قَارِّيّ	keep	real adjective "continental", distinct from قَارِئ
+قَسَّمَ	keep	real form II verb "to divide"
+كَنْعَانِيّ	keep	-يّ adjective "Canaanite"
+لَاي	drop	name fragment
+مِيشِيل	drop	personal name
+مِيم	keep	letter name that learners study
+آذَى	keep	common verb "to harm"
+آيْت	drop	mostly the Berber name element Aït; unclear otherwise
+أَئِرَ	drop	no such verb in use; تائر is a misread or a name
+أَبْن	merge:اِبْن	hamza misspelling of "son"
+أَثْنَاء	merge:أَثْنَاءَ	same word, already listed
+إِحْنَا	drop	Egyptian dialect "we"
+القَسَّام	keep	Qassam Brigades, a well-known organisation in the news
+الكِنِيسْت	keep	nationally famous institution, the Knesset
+اِسْوَدَّ	keep	real verb "to turn black", despite تسود from سَادَ
+بَارِزَانِيّ	drop	surname
+بِن لَادِن	drop	person's name
+جَعفَر	drop	personal name
+حَطَّاب	keep	ordinary word "woodcutter", also a surname
+زَنْكِي	drop	historical person's name
+سُوِي	merge:سِوَى	likely misspelling of "except"
+طَالِق	keep	real word, "divorced" (of a woman)
+غَرَبَ	keep	verb "to set" (of the sun)
+قِطَان	drop	mainly a surname; the fish sense is very local
+كِيسِنْجَر	drop	person's name
+مَارْغُوت	drop	foreign personal name
+مَرْزُوق	drop	personal name; ordinary sense is not everyday
+مُحَدَّدَ	merge:مُحَدَّد	same word with a wrong final vowel
+مُقَبِّل	keep	real word "appetiser", supported by مقبلات
+نَصِيرِيّ	keep	religious sect adjective
+نَعْ	merge:نَعْت	cut-off form of "adjective, description"
+وِب	drop	mostly glued وبـ; rare spelling of "web"
+آنَ	keep	real verb "the time has come", spelt with madda
+أَقَلِيم	merge:إِقْلِيم	wrong vowels and hamza for "region"
+إِرْتِفَاع	merge:اِرْتِفَاع	hamza misspelling
+إِلْتِهَاب	merge:اِلْتِهَاب	hamza misspelling
+الطَّيِّب	merge:طَيِّب	name form of the everyday adjective "good"
+بَاسْتِن	drop	footballer's name
+بَدَّلَ	keep	verb "to change, replace"
+بُلْغَارِيَا	keep	country
+بُنَى	merge:اِبْن	forms are بني, بنون, البنين "sons"; as a plural of بُنْيَة it is no lemma either
+تَكْرِيت	keep	Iraqi city common in the news
+حَجَّاج	merge:حَاجّ	mostly the plural "pilgrims"
+دَرِيم	drop	brand name (Dream)
+دِيل	drop	part of foreign names
+دِيلِي	drop	part of foreign newspaper titles (ديلي ميل)
+رَفَح	keep	city in Gaza and Egypt, often in the news
+سَلْمَى	drop	personal name
+سِنْتَر	drop	foreign "center", used only inside names
+سِيسْكُو	drop	company name
+شَلَبِيّ	drop	surname
+صَعْدَة	keep	Yemeni governorate and city
+عَرَفَة	keep	Arafat and the Day of Arafah, religious vocabulary
+عَلِيش	drop	surname
+عُوَيْس	drop	surname
+غَرْدَايَة	keep	Algerian province and city
+غُنَيْم	drop	surname
+فَاء	keep	letter name
+قَوْلَ	merge:قَالَ	imperative and dialect forms of the verb "say"
+كَارْلُوس	drop	foreign first name
+كُوكُو	drop	name or brand
+مَاسْك	drop	tagged as a name; no examples of an ordinary use
+مَاكْس	drop	foreign first name
+نَاف	drop	almost all the name نواف
+هَارِي	drop	foreign name
+هُرُون	merge:هَارُون	variant spelling of the prophet Aaron's name
+وَاقَعَ	merge:وَاقِع	forms are "located" and "reality", not the verb واقع
+وَكَالَة فْرَانْس بْرِس	drop	name of a foreign company (news agency)
+أَحْنَا	drop	dialect "we"
+إِف	drop	the letter F, as in إف إم
+إِنْتَرْنِت إِكْسْبْلُورَر	drop	software product
+بَانِيَاس	keep	Syrian city
+تَاع	drop	Maghrebi dialect "of"
+تَلّ أَبِيب	keep	major city
+حِزْب العُمَّال	keep	well-known political party name
+دَرَك	keep	gendarmerie, standard in news
+دُونَم	keep	dunam, a land unit in common use
+دِيَالِيّ	merge:دِيَالَى	Iraqi governorate Diyala, wrongly vowelled
+ذَبِيحة	merge:ذَبِيحَة	missing fatha before the ta marbuta
+ذَر	drop	name piece (أبو ذر); no evidence for the collective of ذَرَّة
+رَام	drop	piece of رام الله mixed with the small place الرام; no single clear target
+رِيم	drop	personal name; the antelope sense is rare
+سْتِيفَان	drop	foreign first name
+شَبَّهَ	keep	real verb "liken", shown in the examples
+طَاف	merge:طَوَاف	tagged noun, and no such noun exists (the verb would be طَافَ); forms and examples are mostly الطواف
+عَاد	merge:عُود	mostly أعواد "sticks", the plural of عُود
+عَقَبَ	keep	real verb "to follow, come after", shown by يعقبها in the first example; distinct from عَقَّبَ "to comment"
+عَلَم	keep	"flag; prominent figure", a real homograph of عِلْم
+عَلَيّ	merge:عَلَى	tagged as a preposition; علي is mostly a misspelling of على
+عِنْدَلِيب	keep	"nightingale", a real word
+فُرْش	merge:فَرْش	misvowelled; "furnishings, bedding"
+فِيّ	merge:فِي	not a word a learner studies; فية and فيا are mostly misspelt or suffixed forms of في
+لِينْدَة	drop	personal name
+مَ	drop	single letter or fragment
+مُحَمَّد حَسَن	drop	person's name
+مُضَر	merge:مُضِرّ	name-only reading of letters that spell the everyday adjective "harmful"
+البَرَادِعِيّ	drop	surname
+الرَّزَاق	drop	part of personal names (عبد الرزاق)
+الرَّقَّة	keep	Syrian city and governorate
+الفَيْصَل	merge:فَيْصَل	ordinary word "decisive criterion", without ال
+بْرُو	drop	fragment of foreign names and بروتين
+جَامِس	drop	personal name (James)
+جُورْجِيَا	keep	country
+حِلْف شَمَال الأَطْلَسِيّ	keep	NATO, a major institution
+رِيت	drop	name (Rita) or dialect ريت
+سَرَطَان الجِلْد	keep	"skin cancer", a clear compound
+سَنَّ	keep	verb "to enact (a law)", distinct from سِنّ
+سِيدْنِي	keep	world-known city
+سِيم	drop	broken piece of a name (وسيم)
+شَام	merge:الشَّام	the Levant or Damascus, listed with ال
+عَهْر	keep	real word "prostitution, debauchery", not a slur
+فَتْحِي	drop	personal name
+فَصَام	merge:فُصَام	"schizophrenia" is vowelled فُصَام
+فْيُولَا	drop	personal name (Viola)
+قَال	merge:قَالَ	forms of the verb "to say", including القيل والقال
+قَطَرَ	keep	verb "to drip", distinct from قَطَر
+كَمّ	keep	"quantity", a real word distinct from كَمْ
+كُوفِي	merge:كُوفِيّ	adjective "Kufic", missing its shadda
+كِينْيَا	keep	country
+مُسْتَأْنَف	keep	legal "appeal" or "resumed", a real participle
+مُلْك	keep	"sovereignty, ownership", distinct from مَلِك
+نَال	merge:نَوَال	mostly written نوال "attainment, bounty"
+نَسِى	merge:نَسِيَ	ى written for ي
+نُوف	drop	personal name
+آفَة	keep	"blight, scourge", a real word
+آلَه	merge:إِلَه	forms (اله, الاله, آلهة, الها) are "god/gods" written without the hamza
+أَآب	merge:أَب	broken lemma; الآب is "the Father" in Christian text, while آب would mix it with the month August
+أُسْبِر	merge:أَسْبِرِين	cut-off form of "aspirin"
+إِرْدُنِّيّ	merge:أُرْدُنِّيّ	missing hamza and wrong vowel for "Jordanian"
+الفُتُوح	drop	examples are all the surname أبو الفتوح
+المُوسَوِيّ	drop	surname
+النِّيجَر	keep	country and river
+اليُوسُف	drop	surname or personal name
+بُوق	keep	"horn, trumpet"
+تَاء	keep	letter name
+تَجْنِيس	keep	verbal noun, "naturalisation"
+تَنْظِيم الأُسْرَة	keep	"family planning", a sound compound
+تُورْنِت	drop	"torrent", file-sharing jargon and not established
+جَاه	keep	"rank, prestige"
+جَرْي	keep	"running", distinct from the verb جَرَى
+جَنِيَة	merge:جُنَيْه	mostly a misspelling of "pound"
+جْرِير	drop	personal name
+حُمُوض	merge:حَمْض	regular plural of "acid"
+خَطِيَّتُهُ	merge:خَطِيئَة	pronoun ending left on; variant spelling of "sin"
+زُول	drop	Sudanese dialect for "man", mixed with foreign names
+سَمِيرَة	drop	personal name
+سَنْد	merge:سَنَد	wrong vowelling of "support, bond"
+شَبَه	keep	"resemblance", a real word distinct from شِبْه
+ضَرّ	keep	"harm"
+ضَمَّة	keep	the vowel mark damma
+فَوَاز	drop	personal name
+كَامْب	drop	only part of the name Camp David
+كَفَّرَ عَنْ	keep	"atone for", a sound verb phrase
+مَايْلِي	merge:وَلِيَ	ما يلي ("the following") glued together
+مُقَرِّن	drop	personal name
+مُنْتَفِق	drop	name of the Al-Muntafiq tribal confederation
+نَاب	keep	"fang, canine tooth"
+نُوبِيّ	keep	"Nubian"
+أَذَ	merge:إِذَا	broken lemma; the largest share of forms (أذا, آذآ) is misspelt إذا
+أَسِفَ	keep	verb "to regret"
+أَلِيكْس	drop	personal name
+اِبْني	merge:اِبْن	بني is an inflected form, "sons of" or "my son"
