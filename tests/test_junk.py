@@ -24,6 +24,20 @@ def test_accent_merges_are_unique_and_keep_enye() -> None:
     assert merges == {"sabiduria": "sabiduría", "recibio": "recibir"}
 
 
+def test_accent_merges_follow_the_review() -> None:
+    accent = [junk.Merge("en-linea", "en-línea", 48, "accented"), junk.Merge("sabiduria", "sabiduría", 5, "accented")]
+    got = {m.source: m.target for m in junk.retarget(accent, {"en-línea": "en línea"})}
+    assert got == {"en-linea": "en línea", "sabiduria": "sabiduría"}
+
+
+def test_spelling_twins_are_listed_until_reviewed(tmp_path: Path) -> None:
+    ranked = ["icono", "video", "email", "ala", "vídeo", "ícono", "alá", "campaña", "campana", "e-mail", "por#a"]
+    (tmp_path / "review").mkdir()
+    (tmp_path / "review" / "es.tsv").write_text("alá\tkeep\tAllah, not a wing\n", encoding="utf-8")
+    review = junk.load_review("es", tmp_path)
+    assert junk.spelling_twins(ranked, review) == [["icono", "ícono"], ["video", "vídeo"], ["email", "e-mail"]]
+
+
 def test_routing_by_flag_count() -> None:
     cfg = JunkConfig(rules=["citation", "shape"], fragment_finals="lnrdz", verb_citation_pattern="(ar|er|ir)$")
     cands = [junk.Candidate("casa", 100, "NOUN", {"casa": 100}, 90),
