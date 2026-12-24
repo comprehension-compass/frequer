@@ -150,7 +150,6 @@ lemma	correct	category	frequency	pos	forms	reason
 فُسْة	فُسْتَان	other	2384	NOUN	"{""فساتين"": 2332, ""لفساتين"": 46, ""فساتينَ"": 2}"	garbled from the plural فَسَاتِين
 أَنْدِيَّة	نَادٍ	other	2383	NOUN	"{""لأندية"": 1393, ""الأندية"": 765, ""أنديتهم"": 125}"	plural of نَادٍ with wrong shadda
 قَرْعَة	قُرْعَة	vowels	2382	NOUN	"{""قرعة"": 1544, ""القرعة"": 783, ""القرعات"": 9}"	"misvowelled ""lottery, draw"""
-حَادِيَ عَشَرَ	حَادِي عَشَر	vowels	2374	NUM	"{""الحادي عشر"": 2313, ""لحادي عشر"": 30, ""الحادى عشر"": 8}"	same ordinal, other vowelling is more usual
 قُدِير	قَدِير	vowels	2371	ADJ	"{""القدير"": 1192, ""قدير"": 762, ""القديرة"": 212}"	wrong vowels
 بُوتَاسِيَوْم	بُوتَاسْيُوم	vowels	2362	NOUN	"{""البوتاسيوم"": 2309, ""بوتاسيوم"": 52, ""البُوتاسيوم"": 1}"	wrong vowels
 ضَعَى	وَضَعَ	other	2362	ADP	"{""ضعي"": 2044, ""ضعى"": 227, ""تضعي"": 78}"	forms are imperative or present of وَضَعَ (ضَعِي, تَضَعِي)
@@ -224,7 +223,7 @@ lemma	correct	category	frequency	pos	forms	reason
 لِي	لِ	inflected-or-glued	1882	ADP	"{""لي"": 1153, ""ليها"": 328, ""ليك"": 254}"	preposition with pronoun ending
 بَرَكَات	بَرَكَة	other	1876	PROPN	"{""بركات"": 1833, ""بَرَكَاتٍ"": 18, ""بركاتك"": 7}"	Name spelling or regular plural of an everyday word
 وَضُوء	وُضُوء	vowels	1863	NOUN	"{""الوضوء"": 1742, ""لوضوء"": 44, ""الْوضُوء"": 19}"	forms and examples mean the ablution, not the water used for it
-حَادِيّ	حَادِي عَشَر	cut-off	1862	ADJ	"{""الحادية"": 1334, ""الأحادي"": 195, ""حادي"": 127}"	"Wrong shadda; the forms are mainly the ordinal ""eleventh"" (was merge:حَادِي: wrong shadda; ordinal in حادي عشر)"
+حَادِيّ	حَادٍ	cut-off	1862	ADJ	"{""الحادية"": 1334, ""الأحادي"": 195, ""حادي"": 127}"	"Wrong shadda; the forms are mainly the ordinal ""eleventh"" (was merge:حَادِي: wrong shadda; ordinal in حادي عشر)"
 رَجَى	رَجَا	other	1859	VERB	"{""ارجوا"": 1074, ""أرجوا"": 527, ""ترجى"": 62}"	"misspelling of the verb ""to hope, request"""
 مُولَاي	مَوْلَى	other	1859	NOUN	"{""مولاي"": 1819, ""مولاى"": 14, ""مولايَ"": 5}"	pronoun ending left on
 جَزَ	جَزَى	cut-off	1853	VERB	"{""جزاكم"": 1381, ""جزا"": 70, ""جزيت"": 45}"	cut-off form of جَزَى (جزاكم)
@@ -636,7 +635,7 @@ lemma	correct	category	frequency	pos	forms	reason
 حَرْقَة	حُرْقَة	vowels	1010	NOUN	"{""حرقة"": 649, ""الحرقة"": 275, ""حُرقة"": 11}"	"wrong vowel for ""burning, anguish"""
 سِيرْفَر	سِيرْفْر	vowels	1010	NOUN	"{""سيرفر"": 817, ""سيرفرات"": 150, ""سيرفرك"": 26}"	"same loan ""server""; merged into the more frequent entry (was keep: established technical loan ""server"" (was drop: foreign ""server"", standard word is خَادِم))"
 تَجْزِئَ	تَجْزِئَة	cut-off	1008	NOUN	"{""التجزئة"": 990, ""تجزئتها"": 17, ""التّجزئة"": 1}"	cut-off ending
-حَادٍيّ	حَادِي عَشَر	cut-off	1006	ADJ	"{""الحادية"": 921, ""الحادى"": 75, ""الحوادي"": 4}"	"impossible vowelling; examples are the ordinal ""eleventh"""
+حَادٍيّ	حَادٍ	cut-off	1006	ADJ	"{""الحادية"": 921, ""الحادى"": 75, ""الحوادي"": 4}"	"impossible vowelling; examples are the ordinal ""eleventh"""
 عَشْرِيّ	عُشْرِيّ	vowels	1006	ADJ	"{""عشرية"": 405, ""العشرية"": 266, ""العشري"": 264}"	"""decimal""; wrong vowel"
 صَبَاغ	صِبَاغ	vowels	1003	NOUN	"{""الصباغ"": 434, ""صباغ"": 334, ""أصباغ"": 153}"	"wrong vowels; the ordinary word is ""dye"", the rest is a surname"
 تُو	تَوّ	vowels	1002	PROPN	"{""تو"": 906, ""التو"": 31, ""تونا"": 30}"	"missing shadda; ""just now"", as in للتو and تونا (was drop: word piece)"
@@ -2526,7 +2525,7 @@ lemma	correct	category	frequency	pos	forms	reason
 إِكْتِئَاب	اِكْتِئَاب	hamza-or-ending-letter	398	NOUN	"{""الإكتئاب"": 379, ""لإكتئاب"": 13, ""إكتئابه"": 2}"	wrong hamza
 بِيد	يَد	inflected-or-glued	398	NOUN	"{""بيده"": 142, ""بيد"": 84, ""بيدهم"": 51}"	preposition بِ plus يَد, often with pronoun endings
 تَرْفِي	تَرْفِيه	cut-off	398	NOUN	"{""ترفيه"": 383, ""الترفي"": 9, ""الترفية"": 3}"	"final ه lost or miswritten; ""entertainment"""
-حَادِيَّ	حَادِي عَشَر	cut-off	398	ADJ	"{""الحادية"": 398}"	"feminine ordinal of ""eleventh"" (الحادية عشرة), wrong shadda"
+حَادِيَّ	حَادٍ	cut-off	398	ADJ	"{""الحادية"": 398}"	"feminine ordinal of ""eleventh"" (الحادية عشرة), wrong shadda"
 لُغَط	لَغَط	vowels	398	NOUN	"{""اللغط"": 247, ""لغط"": 99, ""لغطا"": 19}"	wrong vowels
 مُحْرَاب	مِحْرَاب	vowels	398	NOUN	"{""المحراب"": 224, ""محراب"": 84, ""محرابه"": 40}"	wrong vowel
 مُعَادَ	مُعَادٍ	vowels	398	VERB	"{""معاد"": 273, ""معادٍ"": 26, ""معادهم"": 17}"	"not a verb; forms معادٍ and معادين point to ""hostile"""
@@ -5368,7 +5367,7 @@ lemma	correct	category	frequency	pos	forms	reason
 تَاجِيل	تَأْجِيل	hamza-or-ending-letter	218	NOUN	"{""تاجيل"": 166, ""التاجيل"": 38, ""تاجيله"": 5}"	missing hamza
 تَجَنَّبَيّ	تَجَنَّبَ	inflected-or-glued	218	VERB	"{""تجنبي"": 157, ""تجنبى"": 35, ""تتجنبي"": 12}"	feminine verb form
 تَوَارَ	تَوَارَى	cut-off	218	VERB	"{""يتوارى"": 107, ""توارت"": 63, ""تواروا"": 11}"	final ى cut off
-حَادِّيّ	حَادِي عَشَر	cut-off	218	ADJ	"{""الحادية"": 216, ""الحاديةَ"": 1, ""الحـادية"": 1}"	"forms are الحادية عشرة ""eleventh"""
+حَادِّيّ	حَادٍ	cut-off	218	ADJ	"{""الحادية"": 216, ""الحاديةَ"": 1, ""الحـادية"": 1}"	"forms are الحادية عشرة ""eleventh"""
 سُعُودِيّة	السُّعُودِيَّة	article	218	NOUN	"{""السعوديه"": 114, ""السعودية"": 62, ""سعوديه"": 30}"	broken vowelling; the forms are mainly the country name
 سُورِيَّة	سُورِيّ	inflected-or-glued	218	NOUN	"{""السوريات"": 119, ""سوريه"": 35, ""سورية"": 16}"	regular feminine of the nisba adjective
 شِيكُولَة	شُوكُولَاتَة	other	218	NOUN	"{""الشيكولاته"": 199, ""شيكولاته"": 18, ""شيكولة"": 1}"	nonstandard cut-off spelling of chocolate
@@ -13848,7 +13847,7 @@ lemma	correct	category	frequency	pos	forms	reason
 تِلَاجَة	ثَلَّاجَة	other	91	NOUN	"{""التلاجة"": 88, ""لتلاجة"": 1, ""تلاجة"": 1}"	dialect spelling
 جَبْرُوة	جَبَرُوت	other	91	NOUN	"{""جبروته"": 53, ""جبروتها"": 19, ""جبروتك"": 8}"	wrong lemma for forms with pronouns
 جِنْسِيّة	جِنْسِيَّة	vowels	91	ADJ	"{""الجنسية"": 84, ""جنسية"": 4, ""الجنسيّة"": 3}"	"missing fatḥa; ""nationality"""
-حَادِّيَّة	حَادِي عَشَر	other	91	NOUN	"{""الحادية"": 91}"	feminine ordinal الحادية with a wrong shadda; final lemma of the chain
+حَادِّيَّة	حَادٍ	other	91	NOUN	"{""الحادية"": 91}"	feminine ordinal الحادية with a wrong shadda; final lemma of the chain
 حَجِير	حُجَيْرَة	cut-off	91	NOUN	"{""حجيرة"": 56, ""الحجيرات"": 21, ""الحجير"": 6}"	"written forms are mostly حجيرة ""cell, compartment"""
 حَدِيبِيَّة	الحُدَيْبِيَة	article	91	NOUN	"{""الحديبية"": 87, ""الحديبيّة"": 1, ""الحُدَيبية"": 1}"	wrong vowels; name known from religious history
 حَشَى	حَشَا	other	91	VERB	"{""حشى"": 20, ""تحشى"": 9, ""الحشى"": 8}"	misspelt verb
@@ -18135,7 +18134,7 @@ lemma	correct	category	frequency	pos	forms	reason
 جُوعِيّ	جَائِع	other	68	NOUN	"{""الجوعى"": 60, ""الجوعي"": 5, ""جوعى"": 3}"	misread plural جَوْعَى
 جِنِيَّة	جِنِّيّ	inflected-or-glued	68	NOUN	"{""الجنيات"": 21, ""الجنية"": 19, ""لجنية"": 11}"	missing shadda; regular feminine and plural go under the masculine
 جِيَاشَ	جَيَّاش	vowels	68	NOUN	"{""جياشة"": 35, ""الجياشة"": 25, ""جيّاشة"": 6}"	missing shadda, wrong ending
-حَادِ	حَادِي عَشَر	cut-off	68	NOUN	"{""حادي"": 49, ""حادين"": 3, ""حاديك"": 2}"	"cut-off حادي, final lemma is the ordinal ""eleventh"""
+حَادِ	حَادٍ	cut-off	68	NOUN	"{""حادي"": 49, ""حادين"": 3, ""حاديك"": 2}"	"cut-off حادي, final lemma is the ordinal ""eleventh"""
 حَجَب	مُحَجَّب	cut-off	68	ADJ	"{""المحجبة"": 26, ""محجبات"": 17, ""محجبة"": 11}"	"written forms are ""veiled"""
 حَسَنَ	حَسَنًا	cut-off	68	INTJ	"{""حسن"": 64, ""حسننا"": 2, ""حسنٌ"": 1}"	interjection missing its ending
 حَصَلَيّ	حَصَلَ	inflected-or-glued	68	NOUN	"{""احصلي"": 66, ""حصلي"": 1, ""احـصــلي"": 1}"	mostly the imperative احصلي
@@ -31952,7 +31951,7 @@ lemma	correct	category	frequency	pos	forms	reason
 جِنِّيَة	جِنِّيّ	inflected-or-glued	35	NOUN	"{""الجنية"": 34, ""الجِنِّيَةِ"": 1}"	missing shadda; regular feminine goes under the masculine
 جِهْز	جِهَاز	other	35	NOUN	"{""الجهز"": 5, ""جهزها"": 4, ""جهازها"": 3}"	garbled form of جِهَاز
 حَآْل	حَال	hamza-or-ending-letter	35	NOUN	"{""حآل"": 24, ""حـآل"": 2, ""حآلِه"": 1}"	decorative madda misspelling
-حَادِّيَّ	حَادِي عَشَر	cut-off	35	NOUN	"{""الحادية"": 35}"	"garbled reading of الحادية, the ordinal ""eleventh"""
+حَادِّيَّ	حَادٍ	cut-off	35	NOUN	"{""الحادية"": 35}"	"garbled reading of الحادية, the ordinal ""eleventh"""
 حَبَّاك	حَبَا	inflected-or-glued	35	PROPN	"{""حباك"": 31, ""حـباك"": 1, ""حَبَاك"": 1}"	verb with pronoun ending (حَبَاكَ)
 حَرْفَان	حَرْف	inflected-or-glued	35	NOUN	"{""الحرفان"": 23, ""حرفان"": 11, ""الحرفانِ"": 1}"	dual
 حَشِى	حَشَا	other	35	VERB	"{""تحشى"": 15, ""حشى"": 5, ""تُحشى"": 4}"	wrong vowels and ى

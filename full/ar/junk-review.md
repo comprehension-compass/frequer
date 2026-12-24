@@ -1,7 +1,7 @@
 # ar (Modern Standard Arabic): the first list, and how every entry was checked
 
 2026-12-24, lemma release 1.24.0 (honeyeater-lemmatiser #56, #57), runtime Honeyeater `089b1f989`.
-`snapshots/ar.json`: **29,642 entries** (sha256 `5d7b4ec065d5`), 184,765,367 tokens in 458,926 documents (HPLT v2
+`snapshots/ar.json`: **29,642 entries** (sha256 `82ed55c6c9af`), 184,765,367 tokens in 458,926 documents (HPLT v2
 184.4M, Tatoeba 0.34M). `load_lemmas ar --dry-run`: 29,642 ranked entries, 0 skipped, 4,193 unit headwords (26
 constructions), 12 homograph keys. Honeyeater has no `ar` Language row yet, so the dry run used a local one with the
 pattern in `corpora/ar.yaml`.
@@ -56,10 +56,13 @@ All under the standing instruction to settle what has a clearly better option; t
    but with a standard word beside them (شَات, سِيرْفَر) drop too: the closest call, worth a look.
 8. Places are decided in review (no `reference/learnable-names/ar.json`): countries, capitals and well-known cities stay,
    small towns and districts drop.
+9. *The eleventh* is حَادِيَ عَشَرَ, as the labelled sentences and the release write it and as ثَانِيَ عَشَرَ is; the first
+   build had it as حَادِي عَشَر. Its first word counted alone (*الحادية*) goes to حَادٍ (corrected 2026-12-24, after #16; `report.md`
+   is the first build's).
 
 ## For the next lemma release
 
-`lemmatiser-fixes.tsv` (made by `lemmatiser_fixes.py`): 50,471 wrong lemmas with the right one, 6.4 million of the
+`lemmatiser-fixes.tsv` (made by `lemmatiser_fixes.py`): 50,470 wrong lemmas with the right one, 6.4 million of the
 184.8 million words counted. The merges correct the list but not the reader, which still writes the wrong headword.
 Loading them into the word speller's respelling table would correct the app too.
 
