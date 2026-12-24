@@ -29726,3 +29726,11 @@ Audi A6	drop	car brand and model in Latin script
 вы	keep	personal pronoun, everyday word
 он	keep	personal pronoun, everyday word
 мы	keep	personal pronoun, everyday word
+# 2026-12-24 recount with lemma release 1.25.0: lower-cased place names go to the capitalised name, which the names list decides
+питер	merge:Питер	place name written in lower case
+припять	merge:Припять	place name written in lower case
+терек	merge:Терек	place name written in lower case
+вятка	merge:Вятка	place name written in lower case
+днепропетровск	merge:Днепропетровск	place name written in lower case
+заполярье	merge:Заполярье	place name written in lower case
+Терек	pending-names	river, on the names list (was merge:терек)
