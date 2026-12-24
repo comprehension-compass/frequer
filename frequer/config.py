@@ -51,6 +51,9 @@ class Hygiene(Strict):
     spam_doc_pattern: str = ""
     spam_doc_min: int = 3
     spam_doc_share: float = 0.005
+    #: Page furniture cut out of a line before its tests, its own words not text (Finnish: Wikipedia's section edit
+    #: links, ``[muokkaa | muokkaa wikitekstiä]``, put *muokata* "edit" among the first 200 words). Empty: off.
+    strip_pattern: str = ""
 
 
 class JunkConfig(Strict):

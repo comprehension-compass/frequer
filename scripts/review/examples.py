@@ -57,32 +57,61 @@ text = "\n".join(lines)
 # A language that lower-cases its forms (de) must be searched in lower case too, or a capitalised noun never matches.
 if load_manifest(cfg["lang"]).language.lowercase_forms:
     text = text.lower()
+text_lines = text.split("\n")
 starts, pos_ = [], 0
 for ln in lines:
     starts.append(pos_)
     pos_ += len(ln) + 1
 cand: dict[int, set[str]] = defaultdict(set)
 LINES = cfg.get("candidate_lines", 12)  # per lemma, each from a different document
-for q in queue:
-    seen, n = set(), 0
-    for form in sorted(q["forms"], key=lambda f: -q["forms"][f]):
-        # A combination's tokens may be written apart or joined (ne "को रूप मा" is written "को रूपमा").
-        spaced = re.compile(" ?".join(map(re.escape, form.split(" ")))) if " " in form else None
 
-        def find(start: int, form: str = form, spaced: re.Pattern[str] | None = spaced) -> int:
-            if spaced is None:
-                return text.find(form, start)
-            m = spaced.search(text, start)
-            return m.start() if m else -1
 
-        i = find(0)
-        while i >= 0 and n < LINES:
-            li = bisect.bisect_right(starts, i) - 1
-            if docs[li] not in seen and len(lines[li]) <= 300:
-                seen.add(docs[li])
-                cand[li].add(q["lemma"])
-                n += 1
-            i = find(starts[li] + len(lines[li]) + 1) if li + 1 < len(starts) else -1
+def search_text() -> None:
+    """Every form as a substring: for a language written without spaces, or whose words join."""
+    for q in queue:
+        seen, n = set(), 0
+        for form in sorted(q["forms"], key=lambda f: -q["forms"][f]):
+            # A combination's tokens may be written apart or joined (ne "को रूप मा" is written "को रूपमा").
+            spaced = re.compile(" ?".join(map(re.escape, form.split(" ")))) if " " in form else None
+
+            def find(start: int, form: str = form, spaced: re.Pattern[str] | None = spaced) -> int:
+                if spaced is None:
+                    return text.find(form, start)
+                m = spaced.search(text, start)
+                return m.start() if m else -1
+
+            i = find(0)
+            while i >= 0 and n < LINES:
+                li = bisect.bisect_right(starts, i) - 1
+                if docs[li] not in seen and len(lines[li]) <= 300:
+                    seen.add(docs[li])
+                    cand[li].add(q["lemma"])
+                    n += 1
+                i = find(starts[li] + len(lines[li]) + 1) if li + 1 < len(starts) else -1
+
+
+def search_words() -> None:
+    """Whole words only, through one index of the sample (``"whole_words": true``): far faster for spaced text."""
+    word = re.compile(r"[^\W_]+(?:[-:'’][^\W_]+)*")
+    want = {form.split(" ")[0] for q in queue for form in q["forms"]}
+    index: dict[str, list[int]] = defaultdict(list)
+    for li, line in enumerate(text_lines):
+        if len(line) <= 300:
+            for w in set(word.findall(line)) & want:
+                index[w].append(li)
+    for q in queue:
+        seen: set[str] = set()
+        for form in sorted(q["forms"], key=lambda f: -q["forms"][f]):
+            tokens = form.split(" ")
+            for li in index.get(tokens[0], ()):
+                if len(seen) >= LINES:
+                    break
+                if docs[li] not in seen and (len(tokens) == 1 or " ".join(tokens) in text_lines[li]):
+                    seen.add(docs[li])
+                    cand[li].add(q["lemma"])
+
+
+search_words() if cfg.get("whole_words") else search_text()
 rt = Runtime(load_manifest(cfg["lang"]).language, lemma_dir=Path(cfg["lemma_dir"]), wheel=Path(cfg["wheel"]))
 found: dict[str, list[str]] = defaultdict(list)
 for li, sent in rt.sentences_many((li, lines[li]) for li in sorted(cand)):

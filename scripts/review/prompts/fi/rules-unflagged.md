@@ -49,4 +49,16 @@ planets, deities, scriptures and holidays `keep`; people, other companies, brand
 **Slurs, codes, spam and template text** `drop`. Everyday swear words `keep`.
 A rare but real word or compound `keep`.
 
+**Settled after round 1** (2026-12-24):
+- Broken or inflected place names (*Hervantaa, Antaly, Uudenkaupunki*) `merge:` the correct name; the list of places then decides it. A piece of a longer place
+  name (*Francisco, Sao, Myers*) `drop`. Airports and street names `drop`. A place that is also an attraction (*Särkänniemi*) `pending-names`.
+- One card per word whatever its capitals. Acronyms Finnish uses as everyday words are lower case, alone and in compounds: tv, wc, cd, dvd, pc, dna, alv, cv, dj, led,
+  hiv, wlan, wifi (tv-sarja, cd-levy, led-valo); others keep capitals: EU, USB, PDF, HD, SIM, NHL, names of institutions (THL, STUK). `merge:` a second spelling into that one.
+- An institution's name has its capital (Maahanmuuttovirasto, Kela, Säteilyturvakeskus): a lower-case twin merges into it.
+- Unions, professional associations and authorities known nationally `keep` (Lääkäriliitto, SAK, HSL); regional bodies `drop`. The best-known leagues `keep` (SM-liiga,
+  Veikkausliiga, NHL); clubs, events and TV formats `drop`. Major biblical figures `drop` as people, except Jeesus.
+- A capitalised word that is both a name and a common word: the written forms outrank examples marked "same spelling, not checked".
+- A compound of a brand and a common noun (*Android-laite, Facebook-sivu*) `keep` when it is an everyday compound. Month ranges (*tammi-maaliskuu*) `drop`.
+- A broken form that mixes two words merges into the more frequent one.
+
 When the rules don't settle a case, still decide, and add a line `# question <lemma>: <what is unclear>`.

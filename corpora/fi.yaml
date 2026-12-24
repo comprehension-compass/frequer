@@ -35,8 +35,11 @@ hygiene:
   langid_min_prob: 0.5
   # Adult-site, online-casino and quick-loan pages, a few percent of the words in part of the web text (4,200
   # documents tried on 2026-12-24): with them, porno and kasino rank among the first 2,500 words, and much of the
-  # text is scrambled. Only site vocabulary counts, so people discussing sex or gambling stay in.
-  spam_doc_pattern: '\b(?:porno\w*|seksiseura\w*|seksitreff\w*|seksivideo\w*|panoseura\w*|sormipeli\w*|suihinot\w*|alastonkuv\w*|escorts?|milfs?|(?:netti|online-?|live-?|mobiili)?[ck]asino\w*|kolikkopel\w*|ilmaiskierrok\w*|talletusbonu\w*|pikavip\w*|vippi\w*|pikalain\w*)\b'
+  # text is scrambled. Machine-made hotel and flight pages go too (*hotelli* and *kohde* were in the first
+  # 50 words). Only site vocabulary counts, so people discussing sex or gambling stay in.
+  spam_doc_pattern: '\b(?:porno\w*|seksiseura\w*|seksitreff\w*|seksivideo\w*|panoseura\w*|sormipeli\w*|suihinot\w*|alastonkuv\w*|escorts?|milfs?|(?:netti|online-?|live-?|mobiili)?[ck]asino\w*|kolikkopel\w*|ilmaiskierrok\w*|talletusbonu\w*|pikavip\w*|vippi\w*|pikalain\w*|kamelinvarvas\w*|rakkauspallo\w*|live-orgasmi\w*|anaalitap\w*|\w*vibraattori\w*|dildo\w*|striptease\w*|(?:lähikuva|roolipeli|tupakoiva|tanssiminen|zoomaus|valokuva|öljy)(?=,)|hotel(?:li|le|lei)\w* kohteessa|hotels\.com\w*|momondo\w*|ääntäminen käyttäjältä)\b'
+  # Wikipedia's section edit links: *muokata* was in the first 150 words and *wikiteksti* a word of its own.
+  strip_pattern: '\[ ?muokkaa\b[^\]]*\]'
 parts: 100
 checks:
   review_top_n: 10000
@@ -73,7 +76,9 @@ sources:
     shard_chars: 16000000
     stride: 50
     stride_offsets: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
-    max_chars_per_url: 40000000  # about 45M tokens over the ten passes: web shops and spam weigh more here than in HPLT
+    max_chars_per_url: 20000000  # about 25M tokens over the ten passes: web shops and spam weigh more here than in HPLT
+    # Single sentences, not documents, so spam and hotel-page sentences are cut one by one.
+    hygiene: {min_chars: 20, max_chars: 600, min_alpha_ratio: 0.6, gap_filter: true, langid_min_prob: 0.5, strip_pattern: '^.*(?:(?i:\b(?:porno\w*|seksiseura\w*|seksitreff\w*|seksivideo\w*|panoseura\w*|sormipeli\w*|suihinot\w*|alastonkuv\w*|escorts?|milfs?|(?:netti|online-?|live-?|mobiili)?[ck]asino\w*|kolikkopel\w*|ilmaiskierrok\w*|talletusbonu\w*|pikavip\w*|vippi\w*|pikalain\w*|kamelinvarvas\w*|rakkauspallo\w*|live-orgasmi\w*|anaalitap\w*|\w*vibraattori\w*|dildo\w*|striptease\w*|(?:lähikuva|roolipeli|tupakoiva|tanssiminen|zoomaus|valokuva|öljy)(?=,)|hotel(?:li|le|lei)\w* kohteessa|hotels\.com\w*|momondo\w*|ääntäminen käyttäjältä)\b)|\bkohteessa\b|\bkohdetta\b|\bkohteen? [A-Z]|\bSINUN luokka\b|\bautovuokraamo\b|\bLennot\b|\bHotellit lähellä\b).*$|\[ ?muokkaa\b[^\]]*\]'}
   - name: hplt-v2-fi-2
     kind: hplt
     licence: CC0-1.0
