@@ -33,6 +33,10 @@ recount. Each rule writes a flag with its evidence:
                ``frequer/propn_usage.py``). Like ``propn_band`` it sends the lemma to review whatever its other
                flags, never drops it alone.
 
+``respelled``  Another lemma with the same letters, marks aside (:func:`strip_accents`, then every ``fold_maps`` letter
+               map), is at least ``respelled_ratio`` times as frequent. For lemmas written with vowel marks the text
+               leaves out (Arabic): the rarer one is often a misreading of the same word (*حِكُومَة* beside *حُكُومَة*).
+
 ``number``     (``number_rule``) drops rather than flags: a lemma the app's own number check calls a number it ignores
                (``frequer/numbers.py``: ``lexicon.lemma_defaults``; 千九百九十八). Core number words, base words
                (百, *mil*) and counter or date forms (一つ, 二十日) are not dropped, as in the app.
@@ -72,7 +76,7 @@ from frequer.config import MANIFEST_DIR, JunkConfig
 from frequer.counts import LemmaStats, Merged
 from frequer.snapshot import unit_kind
 
-RULES = ("diversity", "citation", "foreign", "shape", "propn_band", "propn_usage")
+RULES = ("diversity", "citation", "foreign", "shape", "propn_band", "propn_usage", "respelled")
 #: Rules that send a lemma to review within ``review_top`` whatever its other flags.
 PROPN_REVIEW = ("propn_band", "propn_usage")
 VOWELS = set("aeiouáéíóúüàèìòùâêîôûäëïöy")
@@ -378,6 +382,24 @@ def dictionary_verdict(entries: Sequence[str], tagged_propn: bool) -> tuple[str,
     return "review", f"tagged PROPN; the dictionary {'has only common entries' if kinds else 'lacks it'}"
 
 
+def respelled(candidates: Sequence[Candidate], cfg: JunkConfig) -> dict[str, str]:
+    """``{lemma: evidence}`` for the respelled rule."""
+    table: dict[int, str] = {}
+    for m in cfg.fold_maps:
+        table |= str.maketrans(dict(m))
+    groups: dict[str, list[Candidate]] = defaultdict(list)
+    for c in candidates:
+        if not is_unit(c.lemma) and not c.unit:
+            groups[strip_accents(base_of(c.lemma)).translate(table)].append(c)
+    out: dict[str, str] = {}
+    for group in groups.values():
+        top = max(group, key=lambda c: c.freq)
+        for c in group:
+            if base_of(c.lemma) != base_of(top.lemma) and top.freq >= cfg.respelled_ratio * c.freq:
+                out[c.lemma] = f"same letters as {top.lemma}, {top.freq / c.freq:,.0f} times as frequent"
+    return out
+
+
 def compute_flags(
     candidates: Sequence[Candidate], cfg: JunkConfig, *, total_docs: int,
     zipf: Callable[[str, str], float] | None, lang: str, kept: frozenset[str],
@@ -407,6 +429,9 @@ def compute_flags(
             if len(ratios) >= cfg.diversity_min_band:
                 ratios.sort()
                 out.diversity_bands[f"{2 ** band}-{2 ** (band + 1) - 1}"] = round(ratios[int(0.02 * len(ratios))], 2)
+    if "respelled" in on:
+        for lemma, evidence in respelled(candidates, cfg).items():
+            out.add(lemma, "respelled", evidence)
     verb_shape = re.compile(cfg.verb_citation_pattern) if cfg.verb_citation_pattern else None
     own: Callable[[str], float] | None = (lambda w: zipf(w, lang)) if zipf is not None else None
     surface: Counter[str] = Counter()
