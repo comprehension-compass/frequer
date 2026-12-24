@@ -22,7 +22,8 @@ word is a lemma. Nothing is reduced to its three-letter root. So these are right
   singular (كُتُب → كِتَاب, نِسَاء → اِمْرَأَة, مَعْلُومَات → مَعْلُومَة, أَخْبَار → خَبَر, اِنْتِخَابَات → اِنْتِخَاب, أَوْسَاط → وَسَط).
 - **A feminine noun or adjective that follows the regular pattern is under the masculine** (مُدَرِّسَة → مُدَرِّس, جَدِيدَة →
   جَدِيد); a woman or girl named by another word has her own (بِنْت, أُخْت, أُمّ, فَتَاة), and so does a noun in ـة with a
-  meaning of its own (مَدْرَسَة, مَكْتَبَة, جَامِعَة).
+  meaning of its own (مَدْرَسَة, مَكْتَبَة, جَامِعَة) and **the name of a
+  language** (عَرَبِيَّة "Arabic", فَرَنْسِيَّة "French", تُرْكِيَّة "Turkish").
 - **Comparatives** are under their adjective (أَكْبَر → كَبِير), except أَفْضَل, أَحْسَن, أَكْثَر, أَقَلّ, أَدْنَى, أَقْصَى, آخَر.
 - **Adverbs in ـً that dictionaries list**: أَيْضًا, جِدًّا, دَائِمًا, رَسْمِيًّا, يَوْمِيًّا, سَابِقًا, لَاحِقًا, نِسْبِيًّا, شَخْصِيًّا. Others are
   under their adjective or noun.

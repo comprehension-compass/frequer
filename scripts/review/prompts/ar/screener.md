@@ -14,7 +14,7 @@ only:
   that do not fit the POS tag or the written forms (a verb must be the "he" form of the past);
 - a misspelling kept in the lemma: a missing or wrong hamza, ى for ي, ه for ة;
 - a front word or *ال* left on a common word (وَالعَمَل, بِالعَمَل, الكِتَاب), or a pronoun ending left on;
-- an inflected form filed as a lemma: a plain plural, a dual, a regular feminine, a verb in the present, a comparative other than
+- an inflected form filed as a lemma: a plain plural, a dual, a regular feminine (but the name of a language, فَرَنْسِيَّة "French", is right), a verb in the present, a comparative other than
   أَفْضَل, أَحْسَن, أَكْثَر, أَقَلّ, أَدْنَى, أَقْصَى, آخَر;
 - pieces of words, two words glued together, garbled text;
 - dialect words (مُش, عَايِز, شُو), foreign words that are not established loans, Persian or Urdu words;
