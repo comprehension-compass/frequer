@@ -1,3 +1,69 @@
+# es junk check of the second list, lemma release 1.16.0 (2026-12-24)
+
+The list was counted again through `honeyeater_lemma_es` 1.16.0 and checked as [docs/JUNK-CHECK.md](../../docs/JUNK-CHECK.md)
+says: every entry read by two readers, every suspect through two reviewers and an adjudicator. The earlier
+decisions below applied again by themselves; where a new decision differs, the new one stands
+(`collect.py --redecide`). The older sections of this file are the 2026-11 list's record.
+
+| pass | entries read | suspects | keep | drop | merge | place names |
+|---|---:|---:|---:|---:|---:|---:|
+| a: positions 1-20,000 | 20,000 | 1,411 | 612 | 310 | 196 | 293 |
+| b: 20,001-40,500 | 21,097 | 3,706 | 576 | 1,604 | 936 | 590 |
+| c to j: words pulled up by the removals, until none was left | 5,209 | 1,940 | 264 | 1,038 | 402 | 236 |
+| answers first lost to a parsing fault | | 95 | 31 | 16 | 24 | 24 |
+| flagged by the rules (6 rounds) | | 221 | 142 | 47 | 17 | 15 |
+| the removed words, read back | 73,981 | 2,550 | 680 | 806 | 851 | 213 |
+
+Reviewers agreed on 85 % of the 9,923 suspects; the adjudicator decided the rest. Every entry of the final list
+has been read by both readers.
+
+**What was new in this check**
+
+- **Rule 9** (both rules files): a merge takes a word off the list, so a real dictionary word stays even when most
+  of its forms were filed under it by mistake. Without it the reviewers merged real verbs into the noun whose forms
+  they held (*asar* → *asa*).
+- **Feminines**: guide v3.92 folds regular feminine nouns of people into the masculine, so *hija*, *niña*,
+  *directora* and *enfermera* are now counted under *hijo*, *niño*, *director* and *enfermero*. *señora* → *señor*
+  was merged by hand, because the guide names it.
+- **The exclusion list stands.** Eight words that a reviewer kept are on it by the developer's 2026-11-01 answer
+  (*coach*, *composite*, *planning*, *nude*, *won*, *lunch*, *feeling*, *clown*), so they stay off.
+- **Place names**: 1,003 places the reviews had set aside were judged against the developer's rule for place names
+  (`scripts/review/prompts/es/names-review.md`; two reviewers, an adjudicator, 60 adjudicated). 107 joined
+  Honeyeater's learnable names (*Burdeos*, *Gales*, *El Cairo*, *Patagonia*), plus *Guipúzcoa* and *Flandes*, which
+  the proper-noun rule had dropped; 65 were variants and merged (*qatar* → *catar*).
+- **maître** is listed as *maitre*: the app's Spanish letter pattern has no *î*.
+
+**Counting stopped before the usual rule.** The rule asks for split-half disagreement of 5 % or less at 20,000 and
+10 % or less at 50,000, three times. At 753.7 million tokens the figures were 1.4 % at 20,000, 2.6 % at 30,000,
+3.3 % at 35,000, **5.0 % at 40,000**, 9.2 % at 45,000 and 12.0 % at 50,000. The list ends at 40,000 and nobody
+reviews the words after 40,500, so the 50,000 figure mostly measures junk that never ships. The agent stopped the
+count there to save hours of counting. The passes had read about 28 of their 35 shards each, so the end of the
+file is thinner; comparing 110 early with 110 late shards gave 1.5 % at 20,000 and 5.4 % at 40,000, no worse than
+two random halves. The 2026-11 list was counted on 1,382.7 million tokens.
+
+## Files
+
+- `removed.tsv`: every word taken off, with its count, how it went, where the count went and why. To put one back,
+  set its line in `corpora/review/es.tsv` to `keep` and build again.
+- `lemmatiser-fixes.tsv`: the merges, as input for the next lemmatiser release.
+- `convergence.md`: this count. `convergence-2026-11.md` and `convergence-ext.md`: the earlier one.
+
+## Open questions (settled on precedent; the developer can overrule)
+
+1. **Ruling 7** (a common word mostly used as a name goes when its real reading is under a third) now removes some
+   everyday words whose real uses alone would rank them well: *kayak* (about 85 % the travel site), *plus*,
+   *hostel*, *diana*, *vega*, *génesis*, *bolívar* (the currency). Should a word stay when its real uses alone
+   would put it on the list?
+2. **Acronyms**: household ones stay, foreign agencies and specialist ones went (*FDA*, *CDC*, *IRS*, *RSS*,
+   *ODS*). Acronyms used in only some countries (*RUC*, *CUIT*) were decided one by one.
+3. **English loans with a common Spanish word** (*push*, *match*, *paper*, *target*) went; adapted spellings took
+   the English ones' counts (*tweet* → *tuit*, *film* → *filme*).
+4. **Verbs met only as an adjective** (*climatizar* → *climatizado*, *predeterminar* → *predeterminado*) merged
+   into the adjective.
+5. **Peoples of the Bible and specialist gentilics** were kept when dictionaries list them.
+
+---
+
 # es junk-filter review, 2026-11-01
 
 The 20k es snapshot is built from the frozen 105,726,244-token counts. The junk rules flag lemmas

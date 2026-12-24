@@ -1,4 +1,10 @@
-> **Current snapshot (2026-11-06): the 40k list (developer ruling), on the extended counts, 1,382,684,047 tokens**
+> **Current snapshot (2026-12-24): the second 40k list, lemma release 1.16.0**, 753,727,126 tokens (257 ParaCrawl r9
+> shards and Tatoeba). `snapshots/es.json`: 40,000 lemmas, every one read by two readers, plus 77 learnable names
+> after the cut. Frequency at rank 1k / 5k / 10k / 20k / 30k / 40k: 89,566 / 9,547 / 2,487 / 452 / 122 / 42. `load_lemmas es --dry-run`: 40,077 ranked,
+> 0 skipped, 3,164 unit headwords, 51 homograph keys [sha256 e14fd7f2d48a]. The check, the early stop and the open questions
+> are at the top of `junk-review.md`; every word taken off is in `removed.tsv`.
+
+> **First 40k snapshot (2026-11-06, replaced 2026-12-24): the 40k list (developer ruling), on the extended counts, 1,382,684,047 tokens**
 > (ten stride-28 passes of ParaCrawl r9 plus Tatoeba; the split-half stop fired at 1.32B). `snapshots/es.json`:
 > 40,000 reviewed lemmas + 63 learnable names after the cut (17 counted, 46 never counted with bare entries; 6 filed
 > under another lemma are reported in the header; 183 multi-word names wait for lemma release 1.6,
