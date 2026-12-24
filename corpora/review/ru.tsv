@@ -1361,7 +1361,7 @@
 Мариуполь	pending-names	city
 Ангела Меркель	drop	person
 покупный	keep	standard dictionary adjective form (покупной)
-Генпрокуратура	keep	nationally known state institution
+Генпрокуратура	merge:генпрокуратура	Same institution; the twin is more frequent (1,399 vs 1,125) (was keep: nationally known state institution)
 Спаситель	merge:спаситель	common noun (saviour) tagged as a name because it is capitalised for Christ
 Феодосия	pending-names	city
 Джонс	drop	surname
@@ -1808,7 +1808,7 @@ Google Chrome	drop	Latin script, brand
 Ла	drop	name/fragment, no examples
 ПВА	keep	ordinary acronym for glue (клей ПВА)
 Эрмитаж	keep	nationally famous institution (museum)
-Козерог	keep	zodiac sign, common sense in everyday use
+Козерог	merge:козерог	Same zodiac word, kept in lower case as with телец. (was keep: zodiac sign, common sense in everyday use)
 Меркурий	keep	planet name, common word
 Брюс	drop	personal name
 тазобедренний	merge:тазобедренный	misspelt ending
@@ -1967,7 +1967,7 @@ Google Chrome	drop	Latin script, brand
 Жанна	drop	first name
 Луиза	drop	first name
 мелирование	keep	real word, a hair-colouring term
-Дума	keep	Duma, a nationally known institution
+Дума	merge:дума	Same word; the capital only marks reference to a particular duma (was keep: Duma, a nationally known institution)
 отдыхный	merge:отдых	broken lemma, written as отдых
 беспроводний	merge:беспроводной	misspelt ending
 ездыа	merge:езда	garbled letters, written as езды
@@ -2234,7 +2234,7 @@ Google Chrome	drop	Latin script, brand
 эректильный	keep	real medical adjective, ordinary reading
 Западно-Сибирскый	merge:западно-сибирский	misspelt ending of a real adjective
 Косово	pending-names	region/country
-Премьер-лига	keep	famous sports institution and established term (was drop: sports league name)
+Премьер-лига	merge:премьер-лига	Same word; the dictionary headword is lower-case (was keep: famous sports institution and established term (was drop: sports league name))
 НКВД	keep	nationally known institution (historical)
 роутёр	merge:роутер	ё wrongly inserted; written роутер
 включный	merge:включить	forms are the short participle включён of perfective включить
@@ -2385,7 +2385,7 @@ Google Chrome	drop	Latin script, brand
 РР	drop	two-letter abbreviation
 Абрамович	drop	surname
 Белов	drop	surname
-Всевышний	keep	established word for God
+Всевышний	merge:всевышний	Same word for God; the twin is more frequent (1,519 vs 940) (was keep: established word for God)
 ГБОУ	keep	school form people write (call 6) (was drop: minor organisation acronym)
 ХМАО	pending-names	region name acronym
 резолютивний	merge:резолютивный	misspelt ending
@@ -2421,7 +2421,7 @@ Google Chrome	drop	Latin script, brand
 пометкий	merge:пометка	noun mis-lemmatised as an adjective
 ККТ	drop	technical acronym
 Александр Захарченко	drop	person
-Богородица	keep	common religious word, in everyday use
+Богородица	merge:богородица	Same word; the twin is more frequent (3,590 vs 785) (was keep: common religious word, in everyday use)
 Всеволод	drop	first name
 Энн	drop	first name
 веб-сайты	merge:веб-сайт	plural form of an established loan
@@ -2446,7 +2446,7 @@ Google Chrome	drop	Latin script, brand
 картриджейа	merge:картридж	genitive plural of картридж, lemma garbled
 среднегодовый	keep	real adjective; lemma is standard dictionary form
 Антуан	drop	personal name
-Дева	keep	common word дева (maiden) / Virgo, everyday sense; capitalised
+Дева	merge:дева	Same word as дева; the Virgin and zodiac uses are capitalised senses of it (was keep: common word дева (maiden) / Virgo, everyday sense; capitalised)
 ОМВД	drop	local police department acronym, not a national institution
 АСТ	drop	publisher/company acronym, no examples
 Ак	drop	name/fragment, no evidence
@@ -3509,7 +3509,7 @@ The New York Times	drop	Latin-script title, company
 Полина	drop	first name
 Сергиев	merge:Сергиев Посад	cut-off place name (was pending-names: part of the town name Сергиев Посад)
 бен	drop	name fragment
-фаст-фуд	keep	established hyphenated loan
+фаст-фуд	merge:фастфуд	фастфуд is the current dictionary spelling (was keep: established hyphenated loan)
 Боливия	pending-names	country
 аккредитив	keep	real financial term
 физико-математический	keep	real hyphenated adjective
@@ -3621,7 +3621,7 @@ The New York Times	drop	Latin-script title, company
 The Guardian	drop	Latin-script title, brand
 ВМ	drop	short abbreviation
 ЗЫ	drop	forum slang
-Масленица	keep	holiday
+Масленица	merge:масленица	Holiday name is normally lower-case in Russian. (was keep: holiday)
 Петренко	drop	surname
 Татоэба	drop	website
 инёт	merge:интернет	colloquial инет for интернет, spelling broken (was merge:инет: broken lemma with a wrong ё; forms инете/инету belong to the slang word инет)
@@ -4473,7 +4473,7 @@ The Wall Street Journal	drop	title/company, Latin script
 уполномочённый	merge:уполномоченный	lexicalised noun, wrongly written with ё
 Гумилев	drop	surname
 Мазд	drop	Mazda car brand
-Центробанк	keep	nationally known institution (Central Bank)
+Центробанк	merge:центробанк	Same institution; the twin is more frequent (2,269 vs 1,198) (was keep: nationally known institution (Central Bank))
 взлетно-посадочный	merge:взлётно-посадочный	missing ё (was keep: real hyphenated adjective)
 переездыа	merge:переезд	garbled lemma, form переезды
 плотво	merge:плотва	citation; плотва is the lemma
@@ -4830,7 +4830,7 @@ World of Warcraft	drop	Latin-script brand name
 Бекхэм	drop	surname
 Горка	merge:горка	common noun (small hill) mistagged
 Линкольн	drop	person name
-веб-мастер	keep	real hyphenated established loan
+веб-мастер	merge:вебмастер	Same word; the solid twin is more frequent (2,038 vs 666) (was keep: real hyphenated established loan)
 выигрышао	merge:выигрыш	garbled lemma, form выигрыша
 духовно-нравственний	merge:духовно-нравственный	misspelt ending
 канцтовар	merge:канцтовары	plural-only noun, lemma cut-off
@@ -4862,7 +4862,7 @@ World of Warcraft	drop	Latin-script brand name
 Доминикан	pending-names	country name (Доминикана)
 ИМТ	drop	Abbreviation of a phrase (индекс массы тела) (was keep: body mass index, used in everyday health texts)
 НВ	drop	two-letter code
-аллах	keep	name of God, met in ordinary reading
+аллах	merge:Аллах	Deity's name is capitalised (was keep: name of God, met in ordinary reading)
 вышедшой	merge:выйти	non-lexicalised participle, misspelt lemma
 превосходний	merge:превосходный	misspelt adjective ending
 Бибер	drop	person name
@@ -5085,7 +5085,7 @@ World of Warcraft	drop	Latin-script brand name
 РСПП	drop	lobby organisation, not a nationally known institution
 СА	drop	ambiguous acronym with no examples
 Сергей Миронов	drop	person
-Телец	keep	zodiac sign (call 8) (was merge:телец: common word (calf, Taurus) capitalised as a zodiac sign)
+Телец	merge:телец	Same zodiac word, kept in lower case. (was keep: zodiac sign (call 8) (was merge:телец: common word (calf, Taurus) capitalised as a zodiac sign))
 укладкий	merge:укладка	the form укладкой belongs to the noun укладка
 укрывный	merge:укрывной	standard adjective lemma is укрывной
 Абрамова	drop	surname
@@ -5299,7 +5299,7 @@ New York Times	drop	Latin-script title/brand
 Дача	merge:дача	common word; capital comes from a forum title
 Иисусу	merge:Иисус	dative form of a deity name (was drop: personal name, here a dative form (see question))
 Ладен	drop	surname
-Сейм	keep	national parliament, known by its name
+Сейм	merge:сейм	dictionary spelling of the parliament is lower case (was keep: national parliament, known by its name)
 Сильвия	drop	first name
 надоель	merge:надоесть	broken lemma; forms are надоели/надоело
 Гарвард	keep	nationally famous university (was drop: university, not a Russian national institution)
@@ -5336,7 +5336,7 @@ New York Times	drop	Latin-script title/brand
 Твери	pending-names	city Tver (genitive)
 Тихонова	drop	surname
 Филарет	drop	personal name
-Ханты-Мансийский	keep	adjective of a major region (was pending-names: region name adjective)
+Ханты-Мансийский	merge:ханты-мансийский	Adjective takes lower case as a lemma; the capital comes from official names. (was keep: adjective of a major region (was pending-names: region name adjective))
 Щербакова	drop	surname
 Юлию	drop	first name
 Берем	merge:брать	"берем" is a form of брать, not a name
@@ -5403,7 +5403,7 @@ New York Times	drop	Latin-script title/brand
 Решетников	drop	surname
 грозовый	keep	standard dictionary lemma of грозовые/грозовых
 деревцео	merge:деревце	stray letter appended to деревце
-джек-пот	keep	established hyphenated loan
+джек-пот	merge:джекпот	Same word; the solid twin is more frequent (1,751 vs 462) (was keep: established hyphenated loan)
 достатк	merge:достаток	cut-off lemma, forms are достаток
 интернет-реклама	keep	real hyphenated word
 решетк	merge:решётка	cut-off lemma, ё is always written
@@ -5881,7 +5881,7 @@ New York Times	drop	Latin-script title/brand
 Терек	merge:терек	capitalised common word used as a club name (rule 11) (was pending-names: river name; the examples use the club named after it)
 Уго	drop	personal name
 метк	merge:метка	cut-off noun lemma
-промо-код	keep	real hyphenated established compound
+промо-код	merge:промокод	Dictionary spelling is solid. (was keep: real hyphenated established compound)
 санитарно-технический	keep	real hyphenated adjective
 соломкий	merge:соломка	noun соломка (cut strips) filed under a broken adjective lemma
 Алексей Миллер	drop	person name
@@ -6250,7 +6250,7 @@ The Times	drop	Latin-script title, not counted
 Мефодия	drop	personal name (saint)
 Министерство обороны России	keep	nationally known institution
 ПТК	drop	technical or company acronym
-Писание	keep	Scripture, religious vocabulary (was merge:писание: common word (Scripture) capitalised by the tagger)
+Писание	merge:писание	Same headword, with Scripture as a capitalised sense of it; the twin is more frequent (2,565 vs 652) (was keep: Scripture, religious vocabulary (was merge:писание: common word (Scripture) capitalised by the tagger))
 Санта	drop	fictional figure/name
 Эмираты	pending-names	place name (the Emirates)
 каспийскый	merge:каспийский	misspelt ending
@@ -6385,7 +6385,7 @@ The Times	drop	Latin-script title, not counted
 Куин	drop	surname, fictional character
 НАБУ	drop	Ukrainian minor institution acronym
 Олесй	drop	first name (Олеся)
-Олимп	pending-names	mountain name; the figurative use is still the name
+Олимп	merge:олимп	Same word, the figurative sense coming from the mountain; the twin is more frequent (1,992 vs 528) (was pending-names: mountain name; the figurative use is still the name)
 Санчес	drop	surname
 Юань	merge:юань	currency is the main sense (was keep: currency, common word in everyday use)
 броевь	merge:бровь	garbled lemma, form бровями
@@ -6961,7 +6961,7 @@ Amnesty International	drop	Latin-script organisation name
 Умаров	drop	Person's surname
 выходна	merge:выходной	Written выходной
 косый	keep	Standard dictionary lemma
-санкт-петербург	pending-names	place name (city), hyphenated but real
+санкт-петербург	merge:Санкт-Петербург	Lower-cased city name. (was pending-names: place name (city), hyphenated but real)
 чешуйк	merge:чешуйка	cut-off lemma, nominative singular чешуйка
 Джен	drop	personal first name
 Кортни	drop	personal first name
@@ -7854,9 +7854,9 @@ Fox News	drop	Latin script, brand
 Леночка	drop	personal name (diminutive)
 Метрика	merge:метрика	common word (birth record, metric)
 Мытищах	merge:Мытищи	place name under an oblique case
-О	keep	ordinary preposition (was drop: abbreviation "о.", ambiguous)
+О	merge:о	Capitalised form of the preposition (was keep: ordinary preposition (was drop: abbreviation "о.", ambiguous))
 Определим	merge:определить	conjugated form of a verb
-ПИН-код	keep	real hyphenated word, ordinary in daily life
+ПИН-код	merge:пин-код	dictionary spelling is lower case (was keep: real hyphenated word, ordinary in daily life)
 ПРООН	drop	specialist UN agency
 Панама	pending-names	country/city, as the forms show
 Пифагор	drop	historical person
@@ -9233,7 +9233,7 @@ Dow Jones	drop	Latin-script brand
 депрессивний	merge:депрессивный	misspelt adjective ending
 дм	drop	unit symbol
 единичний	merge:единичный	misspelt adjective ending
-естественно-научный	keep	real hyphenated adjective
+естественно-научный	merge:естественнонаучный	Same adjective; the solid twin is more frequent (584 vs 270) (was keep: real hyphenated adjective)
 искушенний	merge:искушённый	lexicalised adjective, ё written
 июньо	merge:июнь	forms are июнь
 культурно-досуговый	keep	real hyphenated adjective
@@ -11205,7 +11205,7 @@ Wall Street Journal	drop	Latin-script foreign title
 антенн	merge:антенна	oblique case
 клинически	keep	real adverb (the NOUN tag is wrong)
 надежности	merge:надёжность	oblique case, missing ё
-госдума	keep	Госдума is a major national institution
+госдума	merge:Госдума	Same institution in lower case; Госдума is the standard spelling (was keep: Госдума is a major national institution)
 свечу	merge:свеча	accusative case
 пришться	merge:прийтись	broken lemma, past forms of прийтись
 гура	merge:гуру	forms are mostly гуру; the lemma is cut-off
@@ -11504,7 +11504,7 @@ Wall Street Journal	drop	Latin-script foreign title
 блять	keep	real vulgar interjection with its own spelling and forms
 шайбы	merge:шайба	plural form of шайба
 наушника	merge:наушник	oblique and plural forms of наушник
-приморье	pending-names	region name Приморье
+приморье	merge:Приморье	Wrongly lower-cased region name (was pending-names: region name Приморье)
 закрыв	merge:закрыть	gerund of закрыть
 планшета	merge:планшет	oblique and plural forms of планшет
 удостоверяющий	merge:удостоверять	participle, not lexicalised
@@ -11568,7 +11568,7 @@ Wall Street Journal	drop	Latin-script foreign title
 приготовлить	merge:приготовить	broken lemma; the forms are participles of приготовить
 числится	merge:числиться	conjugated form
 решеток	merge:решётка	oblique form, missing ё
-узи	keep	everyday acronym (УЗИ, ultrasound)
+узи	merge:УЗИ	УЗИ is the dictionary spelling (was keep: everyday acronym (УЗИ, ultrasound))
 Юридический	merge:юридический	wrongly capitalised
 летящий	merge:лететь	participle under its verb
 микроэлемента	merge:микроэлемент	oblique form
@@ -11625,7 +11625,7 @@ Wall Street Journal	drop	Latin-script foreign title
 сказанный	merge:сказать	participle
 корректирующий	keep	terminological adjective (корректирующее бельё, массаж)
 техасский	keep	adjective from a major region (rule 9)
-тюмень	pending-names	city name, wrongly lower-cased
+тюмень	merge:Тюмень	Lower-cased city name. (was pending-names: city name, wrongly lower-cased)
 растущий	merge:расти	participle
 ванить	merge:ваниль	broken lemma; the forms are of ваниль
 зрачка	merge:зрачок	oblique form; nominative зрачок
@@ -12911,7 +12911,7 @@ Wall Street Journal	drop	Latin-script foreign title
 промытый	merge:промыть	participle under verb
 разрушающий	merge:разрушать	participle under verb
 скулы	merge:скула	plural of a regular noun; the singular скула exists
-Богоматерь	keep	religious object of worship, capitalised
+Богоматерь	merge:богоматерь	Same word; the twin is more frequent (622 vs 228) (was keep: religious object of worship, capitalised)
 владык	merge:владыка	genitive plural form
 конфорок	merge:конфорка	genitive plural form
 мимолетный	merge:мимолётный	missing ё
@@ -13563,7 +13563,7 @@ Wall Street Journal	drop	Latin-script foreign title
 очи	keep	own lemma, plural poetic noun with distinct meaning
 помещенный	merge:поместить	participle under its verb (missing ё also: помещённый)
 сша	merge:США	wrongly lower-cased country abbreviation; names list decides
-белгород	pending-names	place name, wrongly lower-case; names list decides
+белгород	merge:Белгород	Lower-cased city name. (was pending-names: place name, wrongly lower-case; names list decides)
 креатинина	merge:креатинин	oblique case lemma
 особняком	keep	adverb особняком, lexicalised (tag NOUN is wrong)
 подкормок	merge:подкормка	oblique plural lemma
@@ -14735,11 +14735,11 @@ Wall Street Journal	drop	Latin-script foreign title
 рулета	merge:рулет	oblique form
 санузле	merge:санузел	oblique case (prepositional)
 тумб	merge:тумба	oblique/plural forms of тумба
-уфа	pending-names	city Уфа
+уфа	merge:Уфа	Lower-cased city name, the narrow majority over УФАС (was pending-names: city Уфа)
 юзать	keep	established colloquial verb with its own forms
 Кладем	merge:класть	conjugated form, wrongly capitalised
 акуть	merge:акула	broken lemma, forms are акула
-беларусь	pending-names	country name
+беларусь	merge:Беларусь	Lower-cased country name. (was pending-names: country name)
 блокированный	merge:блокировать	participle, not lexicalised
 вылеть	merge:вылить	forms are imperative вылейте
 кофты	merge:кофта	plural of кофта
@@ -15186,7 +15186,7 @@ Wall Street Journal	drop	Latin-script foreign title
 свт	drop	abbreviation (святитель)
 совершенствуються	merge:совершенствоваться	misspelling
 страза	merge:страз	forms are mostly the plural стразы; the singular страз is the dictionary lemma
-тольятти	pending-names	city name, written in lower case
+тольятти	merge:Тольятти	city name in lower case (was pending-names: city name, written in lower case)
 травмирующий	merge:травмировать	participle of an ordinary verb, not lexicalised
 трендовой	merge:трендовый	oblique form of the adjective
 фолловер	keep	established loan
@@ -16159,7 +16159,7 @@ SARS-CoV-2	drop	abbreviation/technical designation
 влагозащищенный	merge:влагозащищённый	missing ё
 вологодская	merge:вологодский	feminine form of the adjective
 воронежская	merge:воронежский	feminine form of the adjective
-дтп	keep	everyday acronym ДТП, like ЖКХ and ОСАГО
+дтп	merge:ДТП	Lower-cased form of the abbreviation. (was keep: everyday acronym ДТП, like ЖКХ and ОСАГО)
 излагаються	merge:излагаться	misspelling
 коммерсантъ	keep	major national newspaper (rule 2)
 комьюнити	keep	established loanword
@@ -16380,7 +16380,7 @@ SARS-CoV-2	drop	abbreviation/technical designation
 вяжить	merge:вязать	broken lemma; forms are conjugated and a participle of вязать
 желтухи	merge:желтуха	genitive form
 заготовки	merge:заготовка	plural or oblique form
-ип	keep	ИП is an everyday acronym (rule 6)
+ип	merge:ИП	abbreviation in lower case (was keep: ИП is an everyday acronym (rule 6))
 классико	merge:классик	broken lemma; majority form is классик
 комн	drop	abbreviation with no examples
 кролика	merge:кролик	oblique form
@@ -17453,7 +17453,7 @@ SARS-CoV-2	drop	abbreviation/technical designation
 Разведите	merge:развести	Capitalised imperative
 Чисто	merge:чисто	Wrongly capitalised common word
 автошин	merge:автошина	Genitive plural
-будда	keep	Deity per rule 7
+будда	merge:Будда	Object of worship, normally capitalised. (was keep: Deity per rule 7)
 включается	merge:включаться	Conjugated form of -ся verb
 вложения	merge:вложение	Oblique forms under singular lemma
 ворд	drop	Brand/software name (rule 1)
@@ -17989,7 +17989,7 @@ SARS-CoV-2	drop	abbreviation/technical designation
 Новокуйбышевск	pending-names	city
 Осман	drop	person's name
 Подставка	merge:подставка	common noun mistaken for a name
-СМС-сообщение	keep	real hyphenated compound
+СМС-сообщение	merge:смс-сообщение	Same word; the lower-case twin is more frequent (424 vs 328) (was keep: real hyphenated compound)
 ССБТ	drop	technical acronym (labour-safety standards system), specialists only
 Салех	drop	personal name
 Сим	drop	personal name or biblical figure, no examples, ambiguous
@@ -18473,7 +18473,7 @@ God of War	drop	Latin-script title of a work
 Горный	merge:горный	mostly the common adjective (горный хрусталь); the surname is the minority
 Григоренко	drop	surname
 Дек	drop	no examples, two readings (дек. "December" / дека)
-Джерси	pending-names	Нью-Джерси / Jersey is a place; fabric sense is the minority
+Джерси	merge:джерси	capitalised shade name of the common word (was pending-names: Нью-Джерси / Jersey is a place; fabric sense is the minority)
 ЖК-телевизор	keep	real hyphenated word
 ЗУБР	merge:зубр	brand use of a common word
 Колготки	merge:колготки	plural-only common noun, lower-cased
@@ -20248,7 +20248,7 @@ Visual Basic	drop	Latin-script programming language
 денежна	merge:денежный	form денежной, adjective денежный
 звеный	merge:звено	form звеном is noun звено
 ливийскый	merge:ливийский	misspelt ending; Libya is a country so keep adjective
-минпромторг	keep	federal ministry (Минпромторг) an adult reads about
+минпромторг	merge:Минпромторг	ministry name in lower case (was keep: federal ministry (Минпромторг) an adult reads about)
 нефтехимическый	merge:нефтехимический	misspelt ending
 ошиповка	keep	real word (studding of tyres), forms regular
 пний	merge:пень	plural/oblique of пень
@@ -20908,7 +20908,7 @@ Visual Basic	drop	Latin-script programming language
 кабачковой	merge:кабачковый	oblique form
 ледника	merge:ледник	oblique form
 метал	merge:металл	forms are a misspelling of металл
-минсельхоз	keep	federal ministry (rule 3)
+минсельхоз	merge:Минсельхоз	Ministry name is normally capitalised. (was keep: federal ministry (rule 3))
 неаполитанский	keep	Naples is a well-known city (rule 9)
 неистовой	merge:неистовый	oblique form
 облепиховой	merge:облепиховый	oblique form
@@ -21446,7 +21446,7 @@ Visual Basic	drop	Latin-script programming language
 выполняють	merge:выполнять	participle forms under their verb
 гроздья	merge:гроздь	plural; forms include singular cases
 десятилетние	merge:десятилетний	adjective, plural form
-иваново	pending-names	place name
+иваново	merge:Иваново	Lower-cased city name. (was pending-names: place name)
 кальяна	merge:кальян	oblique case form
 клееной	merge:клееный	adjective in the oblique case
 кодека	merge:кодек	oblique case form
@@ -21484,7 +21484,7 @@ Visual Basic	drop	Latin-script programming language
 канву	merge:канва	accusative form
 косая	merge:косой	feminine form of косой
 маффина	merge:маффин	plural/oblique form; established loan
-меджлис	keep	foreign state's top institution (rule 4)
+меджлис	merge:Меджлис	Same word, mostly the assembly; the twin is more frequent (452 vs 268) (was keep: foreign state's top institution (rule 4))
 обижаються	merge:обижаться	misspelling of обижаются; -ся verb lemma
 ослабляеться	merge:ослабляться	misspelling; -ся verb lemma
 официал	keep	established colloquial noun (official dealer), all forms consistent
@@ -21818,7 +21818,7 @@ Visual Basic	drop	Latin-script programming language
 риэлтерский	merge:риелторский	non-standard spelling (was keep: regular adjective)
 роллетный	keep	regular adjective from a common loan
 саш	drop	forms are the name Саша; minority саше "sachet" logged for lemmatiser
-северокавказский	keep	adjective from a major region (rule 9)
+северокавказский	merge:северо-кавказский	Same adjective; the hyphenated twin is more frequent (2,065 vs 286) (was keep: adjective from a major region (rule 9))
 сжавть	merge:сжать	broken lemma; form сжав is a gerund of сжать
 снятать	merge:снять	broken lemma; form снятая is a participle of снять
 сограждан	merge:согражданин	genitive plural; the nominative singular is согражданин
@@ -22054,7 +22054,7 @@ Visual Basic	drop	Latin-script programming language
 внятной	merge:внятный	oblique form
 волять	merge:воля	forms are mainly воля
 джейлбрейк	keep	established loan
-егэ	keep	everyday acronym (rule 6)
+егэ	merge:ЕГЭ	acronym in lower case (was keep: everyday acronym (rule 6))
 засоленный	keep	lexicalised adjective (засоленные грунты)
 затею	merge:затея	oblique form
 инактивированный	keep	terminological participle kept as an adjective
@@ -22108,7 +22108,7 @@ Visual Basic	drop	Latin-script programming language
 приподнятой	merge:приподнятый	oblique form
 раздель	merge:разделить	forms mostly разделить
 розацеа	keep	common medical term
-русь	keep	historical state
+русь	merge:Русь	Lower-cased historical name. (was keep: historical state)
 составляющего	merge:составлять	participle under its verb
 сургут	merge:Сургут	city name, lower-case; names list decides
 уник	drop	mostly the team name УНИКС, otherwise garbled (was keep: real slang noun with examples)
@@ -22446,7 +22446,7 @@ Visual Basic	drop	Latin-script programming language
 карпатский	merge:Карпаты	majority form карпат belongs to the place name (was keep: adjective from a major region (Carpathians))
 крут	merge:крутой	short form of the adjective
 линзы	merge:линза	plural/oblique form
-липецк	pending-names	place name
+липецк	merge:Липецк	city name in lower case (was pending-names: place name)
 марж	merge:маржа	oblique form, nominative is маржа
 маунт	drop	gaming jargon, not an established loan, no examples
 мечтаний	merge:мечтание	genitive plural
@@ -22901,7 +22901,7 @@ Visual Basic	drop	Latin-script programming language
 бездну	merge:бездна	accusative form
 билайн	drop	ordinary company brand
 бородавки	merge:бородавка	plural of an ordinary noun with no separate meaning
-бундестаг	keep	foreign state's top institution
+бундестаг	merge:Бундестаг	Same institution; the twin is marginally more frequent (268 vs 265) (was keep: foreign state's top institution)
 вертикальное	merge:вертикальный	neuter form of the adjective
 всеравно	merge:всё равно	misspelling
 зависший	merge:зависнуть	participle under its verb
@@ -25017,7 +25017,7 @@ Creative Commons	drop	Latin-script name, brand/organisation
 принтованный	keep	adjective, regular lexical item
 застеленный	merge:застелить	participle under its verb
 счастие	keep	archaic variant but distinct literary lemma
-голодомор	keep	common historical term
+голодомор	merge:Голодомор	Same word; the twin is marginally more frequent (228 vs 221) (was keep: common historical term)
 сквош	keep	established loan (tag ADV is wrong)
 разочаруться	keep	-ся verb own lemma
 туринский	keep	well-known city adjective (Турин)
@@ -25196,7 +25196,7 @@ Creative Commons	drop	Latin-script name, brand/organisation
 кабмина	merge:кабмин	oblique form
 краснооктябрьский	drop	adjective from a district or small-town name
 лимонада	merge:лимонад	oblique form
-марс	keep	planet; the forms also cover other senses
+марс	merge:Марс	Lower-cased planet name. (was keep: planet; the forms also cover other senses)
 межпозвонковой	merge:межпозвонковый	oblique form
 мерс	drop	slang name of a car brand (was keep: colloquial common noun for a car, with plural forms)
 мультитач	keep	established loan
@@ -25410,7 +25410,7 @@ Creative Commons	drop	Latin-script name, brand/organisation
 Селиверстов	drop	surname
 Спиваков	drop	person surname (conductor)
 Стрип	drop	the examples are names (Meryl Streep, the Las Vegas Strip), and no common-noun use is shown; стрип-клуб is a separate hyphenated lemma
-Сунна	keep	religious scripture-like vocabulary (Islamic tradition), alongside Коран
+Сунна	merge:сунна	Same word; the twin is more frequent (257 vs 228) (was keep: religious scripture-like vocabulary (Islamic tradition), alongside Коран)
 ТЗК	drop	specialist acronym, low diversity, no examples
 Тир	merge:тир	common word (shooting range / тире forms mixed), majority тир
 УралПолит	drop	minor media outlet
@@ -26345,7 +26345,7 @@ Falcon Heavy	drop	product name, Latin script, concentrated in few documents
 Лаборатория Касперского	drop	ordinary private company
 таок	merge:таков	misspelt lemma of таков
 уникали-зация	drop	line-break splitter junk from one document
-ВУЗ	keep	acronym used as an ordinary word, listed in the rules
+ВУЗ	merge:вуз	вуз is the dictionary spelling (was keep: acronym used as an ordinary word, listed in the rules)
 ткач	keep	real everyday noun with its own forms (ткачей, ткачи, ткач); the surname Ткачёв is misfiled
 электровоз	keep	real noun
 С	drop	abbreviation or unit symbol (с., °С), not the preposition
@@ -26770,7 +26770,7 @@ Apple TV	drop	product name in Latin script
 Ротшильд	drop	surname
 бочар	drop	occurrences are the surname Бочаров
 нерентабельный	keep	real adjective
-совет министров	keep	state institution referred to by name
+совет министров	merge:Совет министров	Same term; the capitalised form is the usual official name. (was keep: state institution referred to by name)
 Конте	drop	surname and name fragments
 Орды	merge:орда	plural of the common noun
 Приключение	merge:приключение	capitalised common noun
@@ -27199,7 +27199,7 @@ The World	drop	Latin-script foreign words
 Януш	drop	first name
 газпром	merge:Газпром	household-name state corporation, needs its capital
 документально-художественный	keep	real hyphenated adjective
-дунай	pending-names	river
+дунай	merge:Дунай	river name in lower case is the majority reading (was pending-names: river)
 казимир	drop	personal name
 мотивировочный	keep	real legal adjective
 мужчина-Рак	drop	horoscope template compound, not a headword
@@ -27340,7 +27340,7 @@ The Beatles	drop	Latin-script title of a band
 Матфей	drop	personal name (evangelist or bishop)
 Пиренеи	pending-names	mountains
 Простатилен	drop	drug brand
-Сатана	keep	religious vocabulary, kept with its capital like Бог and Господь; the examples write it so
+Сатана	merge:сатана	same word, lower-case headword (was keep: religious vocabulary, kept with its capital like Бог and Господь; the examples write it so)
 гранулятор	keep	real noun
 духовно-просветительский	keep	real hyphenated adjective
 кОМПАНИЯИнформационный	drop	glued words with broken case
@@ -27506,7 +27506,7 @@ The Washington Post	drop	Latin-script foreign newspaper title
 Шакиров	drop	surname
 бондарь	drop	forms are mostly the surname Бондарев
 кожемяка	drop	surname Кожемяко
-крымско-татарский	keep	real ethnic adjective
+крымско-татарский	merge:крымскотатарский	dictionary spelling is solid (was keep: real ethnic adjective)
 марьянник	keep	real plant name
 низколегированный	keep	standard technical adjective (low-alloy steel)
 рапира	keep	common noun (rapier)
@@ -27550,7 +27550,7 @@ The Washington Post	drop	Latin-script foreign newspaper title
 Аликс	drop	personal name
 Амвросий	drop	person (saint)
 ВАДА	drop	mixed forms, specialist foreign agency or wadi
-Вермахт	keep	well-known historical institution
+Вермахт	merge:вермахт	dictionary spelling is lower case (was keep: well-known historical institution)
 Дацик	drop	surname
 Дир	drop	name or fragment
 Елховский	drop	adjective from a small place
@@ -27827,7 +27827,7 @@ The Washington Post	drop	Latin-script foreign newspaper title
 купидон	keep	common noun (cupid)
 лебяжий	keep	real adjective (swan's)
 мимоход	merge:мимоходом	the word in use is the adverb
-нидерланды	pending-names	country name
+нидерланды	merge:Нидерланды	country name in lower case (was pending-names: country name)
 околоушный	keep	standard dictionary form of the adjective
 пикули	keep	real word (small pickles), shown in the examples
 приказный	keep	real adjective and historical noun
@@ -28085,7 +28085,7 @@ The Washington Post	drop	Latin-script foreign newspaper title
 сирена	keep	ordinary noun, only the tag is wrong
 детки	keep	diminutive plural named in the guide
 деформировать	keep	real verb, and its participles belong under it
-сбербанк	keep	household-name bank (rule 1)
+сбербанк	merge:Сбербанк	Company name is capitalised (was keep: household-name bank (rule 1))
 джин	keep	real noun (gin, genie)
 Знак	merge:знак	wrongly capitalised common word
 гранд	keep	real noun, with plural forms showing common-noun use
@@ -28266,7 +28266,7 @@ The Washington Post	drop	Latin-script foreign newspaper title
 вой	keep	ordinary noun "howl"
 размягчить	keep	real verb, and its participles belong to it
 скручить	merge:скрутить	non-word, forms are participles of скрутить
-меркурий	keep	planet (rule 8)
+меркурий	merge:Меркурий	Planet or god name wrongly lower-cased (was keep: planet (rule 8))
 сплит	keep	established loan (training split, split system); declined as a common noun, and two of three examples show it
 сум	keep	currency of Uzbekistan, a dictionary word
 пасти	keep	real verb "to graze"
@@ -28736,7 +28736,7 @@ The Washington Post	drop	Latin-script foreign newspaper title
 дохуя	keep	real obscene adverb, only the tag is wrong
 изречь	keep	real verb, only the tag is wrong
 люцерна	keep	real plant noun; only the POS tag is wrong
-неаполь	pending-names	city name written in lowercase
+неаполь	merge:Неаполь	Lower-cased city name. (was pending-names: city name written in lowercase)
 незапертый	keep	participle with не- is its own word
 неплатежеспособность	merge:неплатёжеспособность	missing ё
 нормируться	merge:нормироваться	misspelt infinitive
@@ -29395,7 +29395,7 @@ S&P 500	drop	foreign index name
 содержащуюся	merge:содержаться	inflected participle
 укушенный	merge:укусить	participle that only says what was done
 щебеночный	merge:щебёночный	missing ё
-экспо	keep	established indeclinable loan for an exhibition
+экспо	merge:Экспо	Same word; the twin is more frequent (534 vs 258) (was keep: established indeclinable loan for an exhibition)
 Шелковый	merge:шёлковый	wrongly capitalised adjective, missing ё
 баф	drop	slang and trade jargon, not an established loan
 побитый	merge:побить	participle that says what was done
@@ -29546,7 +29546,7 @@ S&P 500	drop	foreign index name
 кочубеевский	drop	adjective from a small locality
 волкодав	keep	common noun for a wolfhound
 оборонно-промышленний	merge:оборонно-промышленный	misspelt adjective ending
-День святого Валентина	keep	holiday name
+День святого Валентина	merge:День Святого Валентина	Same holiday, with only the dative split off here; the twin is more frequent (1,102 vs 225) (was keep: holiday name)
 Рональд Рейган	drop	person
 Фирсов	drop	surname
 Фёдор Смолов	drop	person
@@ -29637,3 +29637,86 @@ Audi A6	drop	car brand and model in Latin script
 холти	merge:холдем	Broken lemma; nearly all occurrences are the established loan холдем
 # 2026-12-24 recount with lemma release 1.25.0: ведом and ведомый pointed at each other
 ведомый	keep	forms of ведомый (about 2,000 of 3,264) outnumber ведома (1,222); ведом merges here, ведома is logged for the lemmatiser (was merge:ведом)
+# 2026-12-24 recount with lemma release 1.25.0: one word listed in two spellings (kept as the lemmatiser writes it most often)
+прическа	merge:причёска	Same word without ё; причёска is the dictionary spelling
+Господь	merge:господь	Same word; the twin is the spelling the lemmatiser writes most often (15,632 vs 4,879)
+Орёл	pending-names	The city, a different word from орёл "eagle"
+волга	merge:Волга	Wrongly lower-cased river name; the car Волга is also capitalised
+Грозный	pending-names	City (or Ivan's epithet), a name distinct from the adjective грозный
+чили	keep	Chili pepper, a different word from the country Чили
+рождество	merge:Рождество	The holiday is capitalised
+Верховная рада	merge:Верховная Рада	Same institution; standard capitalisation in Russian news
+курган	keep	Common noun "burial mound", a different word from the city Курган
+спид	merge:СПИД	Forms are mostly the disease, whose dictionary spelling is СПИД
+загс	merge:ЗАГС	Same word; the twin is more frequent (3,079 vs 1,344), though lower case is the dictionary spelling
+пасха	merge:Пасха	Mostly the holiday, which is capitalised; the dessert пасха is the minority
+кремль	keep	Lower-case кремль "citadel" is its own dictionary word, distinct from the Moscow Кремль
+воз	keep	"Cartload, cart", a different word from the acronym ВОЗ
+Скорая помощь	merge:скорая помощь	Common noun wrongly capitalised
+минздрав	merge:Минздрав	Ministry name is capitalised
+троица	keep	"Trio", the lower-case dictionary word, distinct from the holiday and dogma Троица
+кабмин	merge:Кабмин	Same word; the twin is more frequent (2,473 vs 975)
+минфин	merge:Минфин	Ministry name is capitalised
+пермь	merge:Пермь	Wrongly lower-cased city name
+вебсайт	merge:веб-сайт	веб-сайт is the dictionary spelling
+харьков	merge:Харьков	Lower-cased city name; the capitalised lemma is the correct spelling.
+дом культуры	merge:Дом Культуры	Same term, with only the form «дома культуры» split off here; the twin is more frequent (1,208 vs 678)
+вебкамера	merge:веб-камера	Dictionary spelling is hyphenated.
+Лист#leaf	merge:лист#leaf	Capitalised duplicate of the same lemma key.
+Замок#lock	merge:замок#lock	Capitalised duplicate of the same lemma key.
+тверь	merge:Тверь	Lower-cased city name.
+крым	merge:Крым	Lower-cased region name.
+библия	merge:Библия	Scripture title is normally capitalised.
+госдеп	merge:Госдеп	Institution name is normally capitalised.
+госавтоинспекция	merge:Госавтоинспекция	Agency name is normally capitalised.
+штрихкод	merge:штрих-код	Same word; the hyphenated twin is more frequent (1,188 vs 515)
+киров	merge:Киров	Lower-cased proper name.
+демоверсия	merge:демо-версия	Same word; the hyphenated twin is more frequent (748 vs 441)
+генштаб	merge:Генштаб	Institution name, normally capitalised.
+нёбо	keep	"Palate" is a different word from небо "sky".
+амур	keep	The examples show the fish (белый амур), a common noun distinct from the river Амур.
+гидрометцентр	merge:Гидрометцентр	Same word; the twin is more frequent (933 vs 384)
+избирательная комиссия	merge:Избирательная комиссия	Same term, with only the form «избирательной комиссии» split off here; the twin is more frequent (976 vs 366)
+пенза	merge:Пенза	city name in lower case
+шоурум	merge:шоу-рум	dictionary spelling is hyphenated
+бутан	keep	the gas, a different word from the country «Бутан»
+холокост	merge:Холокост	examples mean the WWII genocide, which is capitalised
+реформация	merge:Реформация	the historical movement is capitalised
+жк-дисплей	merge:ЖК-дисплей	abbreviation part should be capitalised
+успение	merge:Успение	church feast is capitalised
+калуга	merge:Калуга	city name in lower case is the majority reading
+промоакция	merge:промо-акция	Same word; the hyphenated twin is more frequent (476 vs 246)
+рига	merge:Рига	forms and examples are the city, not the barn
+ярославль	merge:Ярославль	city name in lower case
+Благовещение	merge:благовещение	Same feast; the twin is more frequent (277 vs 237)
+египет	merge:Египет	country name in lower case
+машино-место	merge:машиноместо	Same word; the solid twin is more frequent (463 vs 225)
+госдепартамент	merge:Госдепартамент	Same institution; the twin is more frequent (415 vs 224)
+саха	merge:Саха	Same word split by case; mostly the Yakut self-name or Sakha; stray сах (measure) forms are a minority
+доха	merge:Доха	Mostly the city: tagged PROPN, and «дохи» (116 of 219) fits the genitive missing from the twin «Доха» («из Дохи»); the fur coat «доха» is a different, real word but the minority here, so log it for the lemmatiser (call 12)
+чернобыль	merge:Чернобыль	Uses refer to the place (or the game title), not the plant чернобыль
+панама	keep	The hat is an ordinary dictionary word, distinct from the country Панама
+экономкласс	merge:эконом-класс	Spelling variant; the hyphenated form is the dictionary one and far more frequent
+# 2026-12-24 recount with lemma release 1.25.0: last arrivals (pend10)
+Китай-город	pending-names	Moscow historic district, a place name
+Ромеро	drop	surname of people
+зоотовар	keep	real word; standard singular dictionary form, usually used in the plural
+кикимора	keep	common noun for a folklore creature, mistagged as a name
+мэн	drop	mostly fragments of personal names (Мэт, Мэни)
+А. С.	drop	personal initials
+Мирча Луческу	drop	person's name
+Сестрорецк	pending-names	town near St Petersburg
+Учебно-методическое	merge:учебно-методический	neuter form of the adjective, wrongly capitalised
+Чао	drop	examples show only names (Чао Прайя, Чао Чжоу, Ада Чао)
+поликистозный	keep	real medical adjective in its standard dictionary form
+# 2026-12-24 recount with lemma release 1.25.0: last arrivals (cand10)
+малиновский	drop	Surname Малиновский (and a district named for the surname) filed as an adjective, not a common word
+шпаклевочный	merge:шпаклёвочный	Missing ё; dictionary spelling is шпаклёвочный
+дубленка	merge:дублёнка	Missing ё; dictionary spelling is дублёнка
+мелочевка	merge:мелочёвка	Missing ё; dictionary spelling is мелочёвка
+# 2026-12-24 recount with lemma release 1.25.0: last arrivals (pend11)
+пуско-наладка	keep	real hyphenated technical noun (commissioning), judged like any other word; examples are ordinary business use
+# 2026-12-24 recount with lemma release 1.25.0: one word listed in two spellings, second pass
+бад	merge:БАД	Same word as БАД, declined and written in lower case
+алматы	merge:Алматы	Lower-case spelling of the city name; the names list decides Алматы
+пятидесятница	merge:Пятидесятница	Same church feast, and dictionaries capitalise it
