@@ -216,3 +216,19 @@ registry; 莫 at 3,910 and 瓦 at 14,107 replace the two names, nothing else mov
 `40061 ranked entries — 0 existing rows re-ranked, 40061 new, 0 demoted, 0 skipped; 176 unit headwords (11
 constructions), 171 homograph keys [sha256 55368013854a]`. The other one-example single-character mappings
 (肾→甚至, 目→目的, 恩→嗯, 墨→墨西哥, 乐→了) are left to the next release (developer).
+
+## 13. Recount and junk check through lemma release 1.20.0 (2026-12-24)
+
+1. Runtime: Honeyeater `292d9d3`, the 1.20.0 count candidate (honeyeater-lemmatiser #47 labels, #59 results;
+   sha256 `8404b8fe0509b5f081f0e1e9d0828317ca293fdf93dfada739f057b88b608bf0`), frequer at this branch.
+2. Count: 5 parts through the shared folder (`--folder`), part 0 here with co-occurrence, parts 1-4 in four helper
+   sessions. Converged at 451,693,757 tokens (3/3; split-half 20k 4.2 %, 50k 8.3 %). The helpers' last shards
+   copied after STOP were received before the build.
+3. Build: 518,527,050 tokens in 660,590 documents; 143,515 ranked lemma types; 40,080 entries.
+4. Junk check (`docs/JUNK-CHECK.md`; `junk-review.md` §2026-12-24): prompts to guide v3.97; flagged round;
+   every entry read by two screeners; suspects through two reviewers and an Opus adjudicator; cascade until a
+   pass found nothing unread; removals read; restored words re-read. Applied with `collect.py` (`--redecide` for
+   the screens and removals).
+5. Snapshot `snapshots/zh.json`: 40,080 entries; `load_lemmas zh --dry-run`: 40080 ranked entries, 0 skipped,
+   210 unit headwords (11 constructions), 180 homograph keys. Against the 2026-11-14 snapshot: 36,033 entries in
+   both.

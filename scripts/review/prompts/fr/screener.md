@@ -12,13 +12,23 @@ A lemma is a suspect when it looks like any of these:
   participle that is not lexicalised, a missing accent, a 1990-reform spelling, an elided fragment), when the
   dictionary form differs;
 - a name (person, brand, company, product, place) or a multi-word name;
-- an abbreviation, code, fragment or web artefact;
+- a shortened written form, code, fragment, specialist or company acronym, or web artefact, but not an everyday acronym
+  (*TVA, SMS, PDG, ADN*);
 - spelled-out number compounds (*trente-deux*, *deux cent cinquante*), but not the core number words;
-- not a word at all.
+- not a word at all;
+- a regular feminine noun for a person or animal, whose masculine is the lemma (*étudiante* → étudiant, *amie* → ami,
+  *actrice* → acteur, *chanteuse* → chanteur, *infirmière* → infirmier).
 
 Lemmas are lower case, so a name appears lower-cased (*dupont*): the forms column shows how texts write it.
-A real French word or established loan in its dictionary form is fine, even if rare or specialised. Feminine
-nouns for people (*étudiante*), plural-only nouns (*vacances*) and *-ment* adverbs are their own lemmas.
+
+A real French word or established loan in its dictionary form is fine, even if rare or specialised. Do NOT list these,
+which the lemmatiser guide gives their own lemma: feminine words that are not a regular pattern or have their own
+meaning (*princesse, reine, héroïne, copine, compagne, jumelle, sorcière, servante, cuisinière*); plural-only nouns
+(*vacances, frais, finances, lunettes*); participles dictionaries list as adjectives or nouns (*développé, adapté, blessé,
+élevé, retraité, croissant, existant, dirigeant*); *meilleur, mieux, pire*; the forms of the personal pronouns and
+articles (*me, moi, lui, la, les, une, des*); diminutives (*fillette*); *-ment* adverbs.
+A lemma marked `(unit)`, `(homograph key)` or `(learnable name)` is the release's own entry: list it only if it is
+clearly broken, such as a phrase that is not French or that holds a stray piece.
 
 Below are lemmas (lemma, POS tag, how it is written in text). Answer with one suspect per line:
 `<lemma>\t<short reason>`, the lemma copied exactly. If there are none, answer `none`. Nothing else.

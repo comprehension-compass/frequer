@@ -139,3 +139,67 @@ only in the lemmas of these four words. *Le* always became *le* and *Ce* always 
 
 A new French count needs a runtime that has the fix: raise `HE_COMMIT` for `fr` in `scripts/remote-part.sh` to a
 Honeyeater commit with #1257. The shards on `fr-shards-p*` still hold the misread counts.
+
+## Recount with lemma release 1.17.0 and a reading of every entry (2026-12-24)
+
+`band-report.md`, `band-samples.md` and `names-review/` are still those of the 1.13.0 list.
+
+The developer asked for new lists after the new lemma models, and to "QA check all of the frequency list, removing junk
+words". French was counted again from the start with `honeyeater_lemma_fr` 1.17.0 and Honeyeater 3c8e43b:
+**485,681,582 tokens** (315M last time), in five parts of the same sources. The check follows `docs/JUNK-CHECK.md`.
+
+**Convergence.** Split-half disagreement ended at 1.6 % (top 5k), 2.1 % (10k), 3.1 % (20k) and 12.3 % (50k). The 20k bar
+(5 %) was met from 221M tokens on. The 50k bar (10 %) was not met: names and the words earlier reviews dropped are now
+filtered before ranking, so rank 50,000 is a much rarer word than before (41 occurrences against 84 at 309M last time).
+The list stops at 40,000, and the four remote parts had read everything the manifest allows, so counting ended there. The
+last of the local part (28 of its 75 HPLT shards) was not counted.
+
+**What was read.** The review began on the count at about 300M tokens and moved to the full count when it finished.
+
+| step | words | result |
+|---|---|---|
+| Flagged by the rules, round 1 and 2 | 2,579 | 264 keep, 1,401 drop, 664 merge, 250 to the names list |
+| Every entry of the list read by two readers | 40,500 | 5,069 suspects |
+| Suspects decided (`suspects`, `suspects2`) | 4,301 | under the unflagged rules, with example sentences |
+| New arrivals read, twelve passes until nothing was new | 7,351 | 3,225 suspects, decided the same way |
+| Every removed word read | 45,878 | 2,151 looked wrong, 2,038 of them reviewed, 982 put back |
+
+47,851 different words were read in all, and every word on the final list was read by both readers except the 108 that
+Honeyeater's reviewed names list appends. `removed.tsv` holds every removed word at least as frequent as the last
+word on the list, with its count and the reason.
+
+**Calls 24 to 28**, in both rules files. 24 carries the definitions cleanup's foreign-word rule over. The others make the
+French rules agree with rules that already bind:
+
+- **25, everyday acronyms stay** (*SMS, PDG, TVA*). The flagged rules and `docs/JUNK-CHECK.md` already said so, but the
+  unflagged rules said "abbreviations drop" and the reviewers followed that. It replaces call A of the 2026-12-06
+  definitions cleanup, which dropped acronyms because the definitions model gave them no senses: Honeyeater's definitions
+  for them may need a hand.
+- **26, a real word with forms of its own stays** even if other words inflated its count (*clocher* beside *cloche*).
+  Call 11 used to merge it away. The orchestrator applied it to nine more words the reviewers had merged (*filtrer,
+  teindre, feuilleter, bomber, motoriser, tortiller, ensoleiller, cintrer, verni*).
+- **27, spelled-out compound numbers above 30 drop**, as before.
+- **28, a pronominal verb is an entry of its own** (guide v3.93). Earlier rounds merged the elided ones into the plain verb
+  (*s'appeler* into *appeler*) while *se lever* stayed; 177 went back.
+
+Homograph keys the guide does not have (*lainage#Fem, bd#flight, cordelette#Masc*: 88 entries) were merged into the plain
+word or dropped; the screeners pass keyed entries as the model's own, so this was done from the guide's list of pairs.
+
+**Against the 1.13.0 list**: 3,583 words in and 3,583 out. Most of what left is guide changes: regular feminines now sit under
+the masculine (*étudiante*), participles that only say "has been V-ed" under their verb, and phrases under their new headword
+(*mettre en place quelque chose* is now *mettre en place*). What came in is mainly pronominal verbs, new phrases and
+everyday acronyms.
+
+**The list**: `snapshots/fr.json`, 40,120 entries (sha256 d6d71cb5da98); Honeyeater's `load_lemmas fr --dry-run` takes them all,
+0 skipped. The orchestrator read 60 random entries from each band of 10,000 of the final list: no broken words or names, and
+only a few doubtful loans (*changeable*, *leash*, *featuring*).
+Eleven merges pointed at a word that is itself merged (*fet* to *fêt* to *fête*) and were sent to the end of the chain.
+*ile-de-france* is still there with a count of 0 because Honeyeater's names list holds it beside *île-de-france*.
+
+**For the next lemma release** (`lemmatiser-fixes.tsv`, every merge, classified by `lemmatiser_fixes.py`). The model still cuts
+rare words that are not in its dictionaries (*zurichoi*, *indisciplin*, *adaptab*), makes up infinitives for rare participles and
+nouns (*croyoir*, *citatier*), and now files *mutuelle* (the insurer) under *mutuel*. The merges correct the list, but not
+the reader. Checking an unseen word's lemma against a dictionary before accepting it would catch most of them.
+
+**Left for the developer, none blocking.** Vulgar words are kept as words (*pute*, *salope*, call 24), since "slurs" is read as
+slurs against groups. The reviewers' other `# question` lines are settled by the calls above.
