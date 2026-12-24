@@ -9,7 +9,7 @@ language:
   fold_case: false
   lowercase_forms: false
   readings: false
-  top_n: 40000  # as es, zh and ru (developer rulings 2026-11-02 to 2026-12-03)
+  top_n: 40000  # 2026-12-05 (developer): 40k, as every language
   forms_kept: 5
   append_learnable_names: false  # Honeyeater has no reference/learnable-names/ne.json
   # Junk rules: zh's set for a script with neither case nor accents. Every PROPN-majority lemma (the release's own
