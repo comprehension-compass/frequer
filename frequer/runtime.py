@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import hashlib
 import importlib.util
+import inspect
 import json
 import logging
 import os
@@ -297,6 +298,24 @@ class Runtime:
         words = [t.text for t in analysis.tokens if not t.is_space]
         return self._assemble(out[0].tokens, inventory, keys, groups, (words, analysis.release))
 
+    def _spell(self, words: list[str], offsets: list[int], i: int) -> Any:
+        """The number speller on word ``i``, told its neighbours as the sentence stage tells them
+        (Honeyeater ``nlp.sentence_stage._spelled_numbers``). Runtimes pinned before Honeyeater's
+        ``Neighbours`` take only the next word."""
+        after = words[i + 1] if i + 1 < len(words) else ""
+        if "near" not in inspect.signature(self.backend.spell_number).parameters:
+            return self.backend.spell_number(words[i], following=after)
+        from nlp.interface import Neighbours
+
+        near = Neighbours(
+            before=words[i - 1] if i else "",
+            after=after,
+            joined=bool(after) and offsets[i + 1] == offsets[i] + len(words[i]),
+            rest=tuple(words[i + 2 : i + 5]),
+            earlier=tuple(words[max(i - 4, 0) : max(i - 1, 0)]),
+        )
+        return self.backend.spell_number(words[i], near)
+
     def _assemble(
         self,
         tokens: Sequence[Any],  # content.structure.StructureToken
@@ -305,7 +324,6 @@ class Runtime:
         groups: dict[tuple[int, str, int], tuple[int, ...]],
         last: tuple[list[str], Any],
     ) -> AnalysedSentence:
-        from nlp.interface import Neighbours
         from nlp.lemma_step import split_key
 
         words, analysis = last
@@ -365,14 +383,7 @@ class Runtime:
             if kind in COMBINATIONS:
                 # The combination counts next to its member words, not instead of them.
                 for i in idx:
-                    near = Neighbours(
-                        before=words[i - 1] if i else "",
-                        after=words[i + 1] if i + 1 < len(words) else "",
-                        joined=i + 1 < len(words) and offsets[i + 1] == offsets[i] + len(words[i]),
-                        rest=tuple(words[i + 2 : i + 5]),
-                        earlier=tuple(words[max(i - 4, 0) : max(i - 1, 0)]),
-                    )
-                    spelled = self.backend.spell_number(words[i], near)
+                    spelled = self._spell(words, offsets, i)
                     word = spelled.lemma if spelled is not None else lemmas[i]
                     if split_key(word)[0] in SKIP_LEMMAS:
                         continue
