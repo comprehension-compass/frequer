@@ -18,6 +18,7 @@ import gzip
 import json
 import re
 from collections import defaultdict
+from collections.abc import Iterator
 from pathlib import Path
 
 from common import load, read_tsv, routed_rows, write_queue
@@ -62,26 +63,53 @@ for ln in lines:
     starts.append(pos_)
     pos_ += len(ln) + 1
 cand: dict[int, set[str]] = defaultdict(set)
-for q in queue:  # up to 12 candidate lines per lemma, each from a different document
-    seen, n = set(), 0
+# "whole_words" (Latin script): only whole words are candidates, found through an index. Otherwise a short form such
+# as *of* is only ever tried inside longer words, and every form costs a scan of the sample.
+whole = bool(cfg.get("whole_words"))
+WORD = re.compile(r"\w(?:[\w'\u2019.-]*\w)?")
+index: dict[str, list[int]] = defaultdict(list)
+if whole:
+    first = {m[0] for q in queue for f in q["forms"] if (m := WORD.search(f))}
+    for li, ln in enumerate(text.split("\n")):
+        for w in set(WORD.findall(ln)) & first:
+            index[w].append(li)
+
+
+def lines_with(form: str) -> Iterator[int]:
+    """The sample lines that hold the written form, in order."""
+    if whole:
+        head = WORD.search(form)
+        for li in index.get(head[0], ()) if head else ():
+            if " " not in form or form in text[starts[li]:starts[li] + len(lines[li])]:
+                yield li
+        return
+    # A combination's tokens may be written apart or joined (ne "को रूप मा" is written "को रूपमा").
+    spaced = re.compile(" ?".join(map(re.escape, form.split(" ")))) if " " in form else None
+    at = 0
+    while True:
+        if spaced is None:
+            i = text.find(form, at)
+        else:
+            i = m.start() if (m := spaced.search(text, at)) else -1
+        if i < 0:
+            return
+        li = bisect.bisect_right(starts, i) - 1
+        yield li
+        if li + 1 >= len(starts):
+            return
+        at = starts[li] + len(lines[li]) + 1
+
+
+tries = 6 if whole else 12  # candidate lines per lemma, each from a different document
+for q in queue:
+    seen: set[str] = set()
     for form in sorted(q["forms"], key=lambda f: -q["forms"][f]):
-        # A combination's tokens may be written apart or joined (ne "को रूप मा" is written "को रूपमा").
-        spaced = re.compile(" ?".join(map(re.escape, form.split(" ")))) if " " in form else None
-
-        def find(start: int, form: str = form, spaced: re.Pattern[str] | None = spaced) -> int:
-            if spaced is None:
-                return text.find(form, start)
-            m = spaced.search(text, start)
-            return m.start() if m else -1
-
-        i = find(0)
-        while i >= 0 and n < 12:
-            li = bisect.bisect_right(starts, i) - 1
+        for li in lines_with(form):
+            if len(seen) >= tries:
+                break
             if docs[li] not in seen and len(lines[li]) <= 300:
                 seen.add(docs[li])
                 cand[li].add(q["lemma"])
-                n += 1
-            i = find(starts[li] + len(lines[li]) + 1) if li + 1 < len(starts) else -1
 rt = Runtime(load_manifest(cfg["lang"]).language, lemma_dir=Path(cfg["lemma_dir"]), wheel=Path(cfg["wheel"]))
 found: dict[str, list[str]] = defaultdict(list)
 for li, sent in rt.sentences_many((li, lines[li]) for li in sorted(cand)):

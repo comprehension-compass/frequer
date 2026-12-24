@@ -41,6 +41,8 @@ language's `full/<lang>/junk-review.md`, in the same commit. The es, de and ja f
 * **Examples.** `sample.py` re-streams a cleaned corpus sample (the same hygiene and shard code as the count);
   `examples.py` finds candidate lines by surface form and keeps those in which the production sentence stage
   files that lemma (up to 3 per lemma, from different documents).
+  `"whole_words": true` in the config (Latin script) looks only for whole words: much faster, and short lemmas get
+  examples instead of misses inside longer words.
 * **Two independent reviewers** (A and B) see the rules and batches of 40 lemmas, each with rank, frequency, POS,
   the flags with their evidence (or the screeners' notes), written forms and examples; never each other's
   answers. A lemma an answer skips or mangles is asked again once.
