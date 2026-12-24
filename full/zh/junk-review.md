@@ -35,3 +35,49 @@ coordinator, session_01LCaNDxgx4QeyJKvxvbEYHU). Each call says what it rests on.
 | 2026-11-07 | Rounds 7-10: the cascade to a clean window (29, 5, 2, 2 flagged; 44, 9, 4, 2 suspects among 113, 28, 12, 4 new keeps). Fused free phrases (通过培训, 飞奔而去) drop as mis-cuts the guide splits (R3), in line with calls 18 and 22. Nothing pending in the 40.5k window; the last two keeps to enter it (签证官, 耐用性) were read by the coordinator, not screened. Kept rank 40,000 = raw rank 44,739 (擦身而过, f 726). | protocol |
 | 2026-11-07 | **Call 25**: deities and objects of worship keep as religious vocabulary (上帝, 真主, 佛祖, 观音, 耶稣, 玉帝, 女娲); people, historical or legendary, drop. The names export (`learnable-names.tsv`) showed five round-1 keeps made before call 4 that round 1r's selection missed; re-decided by coordinator call: 习近平, 川普, 莎士比亚, 所罗门, 炎帝 drop. | call 4; the purpose of the people ruling |
 | 2026-11-14 | Rounds 16-20: the recount through lemma release 1.7.0 (`steps.md` §12). No rule changed; 2,890 lemmas decided under the recorded calls. New classes collected for the developer (`questions-lemma-1.7.0.txt`): potential and resultative complements beyond call 6, Taiwan-transliteration place names, level prefix + institution, demonstrative + measure, reduplicated verbs, city nicknames, lower-tier leagues. | protocol |
+
+## 2026-12-24 junk check: counts through lemma release 1.20.0 (`docs/JUNK-CHECK.md`)
+
+The developer asked for new frequency lists and a check of **every** entry ("calculate new frequency lists, then QA
+check all of the frequency list, removing junk words"). The record of what was done is `steps.md` §13; the
+removed words are `removed.tsv`, the merges for the next release `lemmatiser-fixes.tsv`, the run's scripts,
+config and the reviewers' questions `junk-check-2026-12-24/`.
+
+**Rules brought up to guide v3.97 first** (`scripts/review/prompts/zh/`, rules 26-31, and the screener): the
+developer's headword rule (2026-12-24, all languages); parties and religions are common words, 国务院 keeps for
+the US State Department too; clipped forms the guide splits (访华, 留美) merge into the verb; Taiwan spellings one
+character off a mainland name merge into it, longer renderings are names of their own; separable verbs, frames
+and fixed-term phrases are units; near-variants of a set phrase take the main form. The noun + noun examples of
+the word-cut rule were replaced (the guide now cuts 网络安全, 户外广告-type strings in two), and whole person names
+(one word since v3.67) drop like their pieces did. These restate guide rulings; no new review call was made.
+
+| step | read | suspects or pending | decided |
+|---|---:|---:|---|
+| flagged, window to 40.5k (round 1) | 2,668 pending | 2,668 | keep 1,853, drop 776, merge 39 (16 adjudicated, 2 queried) |
+| every entry, positions 1-40,500 (screen 1) | 40,500 | 2,419 (1,537 not already flagged) | keep 858, drop 505, merge 174 (122 adjudicated, 8 queried) |
+| new arrivals (rounds and screens 2-7) | 1,888 | 401 flagged, 399 suspects | keep 209, drop 269, merge 25 |
+| removals (`--pool removed`) | 5,982 | 245 (198 ranked) | 130 restored, 68 drops confirmed (31 adjudicated, 17 queried) |
+
+Queries the orchestrator sent back: merges whose target was a bare form where the list holds only keyed lemmas
+(去 → 去#qù, 出 → 出#chū, 冲 → 冲#rush, 扎 → 扎#zhā, 过 → 过#guò, 重 → 重#zhòng), 作好 (the guide cuts 做好, so
+merge:做), 麻麻, 阿, 国务院发展研究; and the adult words, so that one rule decides them all (ordinary vulgar and
+sexual vocabulary keeps: 屄, 肏, 口交, 熟女, 性福; porn-site jargon only spam makes frequent drops: 撸管, 伦理片,
+小穴, 肉棒, 巨乳).
+
+**Complete.** Every lemma of the built list is in a finished screen's `input.txt` apart from 68 places and
+language names that the build appends from Honeyeater's reviewed `reference/learnable-names/zh.json`; those 68
+were read by two screeners outside the runner (`junk-check-2026-12-24/appended-names-screen-*.txt`). Their notes
+(county-level cities 延吉, 定州, 瑞金, 明光; 哈市; 陇 and 赣 alone; 葡萄牙语 counted from 葡; 阿塞语) belong to
+that list's owner and are left for Honeyeater's names review, not decided here. `load_lemmas zh --dry-run`: 0
+skipped. 50 random entries from each band of 10,000 read by the orchestrator: 2 of 200 doubtful (九彩, 丹鼎, web
+fiction), no junk class.
+
+**For the next lemma release** (`lemmatiser-fixes.tsv`, 238 merges): a clipped character expanded into the wrong
+full form (洞府 counted as 洞政府, 学府 as 学政府, 人参 as 人参议院, 汉 as 汉大利亚 / 汉洲 / 汉国, 蒲 as 蒲亭);
+fused neighbours (V + 着/出/起, 别/不/没 + V, degree adverb + adjective, word + 的/地); cut-off pieces of
+成语; variant spellings. Reviewers also saw readings mixed under one key (倒#dǎo with 倒 dào, 数#shù with shǔ,
+刮#blow with "scrape") and 马 counted under 马达加斯加 (136 of its 498 counts).
+
+**Questions** (`junk-check-2026-12-24/questions.txt`, 804 lines): all inside classes the calls already settle by
+pattern (borderline institutions, second-tier leagues, royal titles, readings to check). None is a new class
+for the developer.
