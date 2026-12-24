@@ -31,7 +31,8 @@ REASONS = ("length", "alpha", "gap", "exact_dup", "near_dup", "traditional", "la
 #: Hygiene fields added after the es/de/ja counts: left out of a shard's config hash while at their default,
 #: so those counts keep their identity.
 LATE_DEFAULTS: dict[str, object] = {"simplified_only": False, "traditional_doc_share": 0.2, "langid_aliases": [],
-                                    "spam_doc_pattern": "", "spam_doc_min": 3, "spam_doc_share": 0.005}
+                                    "spam_doc_pattern": "", "spam_doc_min": 3, "spam_doc_share": 0.005,
+                                    "strip_pattern": ""}
 
 
 def clean_line(line: str) -> str:
@@ -102,9 +103,9 @@ class LineFilter:
             self._t2s = opencc.OpenCC("t2s").convert
 
     def accept(self, raw: str) -> str | None:
-        line = clean_line(raw)
-        self.last_drop = None
         cfg = self.cfg
+        line = clean_line(re.sub(cfg.strip_pattern, " ", raw) if cfg.strip_pattern else raw)
+        self.last_drop = None
         if not cfg.min_chars <= len(line) <= cfg.max_chars:
             return self._drop("length", line)
         if alpha_ratio(line) < cfg.min_alpha_ratio:

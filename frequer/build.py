@@ -106,8 +106,10 @@ def build_language(manifest: Manifest, counts_dir: Path, out_dir: Path, opts: Bu
         # did, a name filed under another lemma by that lemma, uncounted single tokens bare.
         every = rank_rows(rows, opts.score)
         row_of = {r.lemma: r for r in every}
+        rejected = {k for k, (d, _why) in flt.review.decisions.items() if d == "drop" or d.startswith("merge:")
+                    } if flt.review else set()
         plan = names.plan(flt.learnable.spellings, [r.lemma for r in chosen], [r.lemma for r in every],
-                          runtime.lemma_of_word, cfg.fold_case, split=runtime.splits)
+                          runtime.lemma_of_word, cfg.fold_case, split=runtime.splits, rejected=rejected)
         chosen += [row_of[k] for k in plan.appended() if k in row_of]
     entries = snapshot.build_entries(chosen, result.merged, manifest, citation)
     if plan is not None:
