@@ -19,6 +19,7 @@
 五百	38968	NUM	number-drop			{"500": 31226, "五百": 7741, "五 百": 1}
 苏	38516	PROPN	review-drop		surname or clipped name; hardly a word on its own (was keep: also Jiangsu/Soviet/revive; real word component, 苏 used in ordinary words)	{"苏": 38516}
 刘	35902	PROPN	review-drop		surname only	{"刘": 35901, " 刘": 1}
+乐	34265	NOUN	merged	乐#lè	Bare entry duplicates the keyed word; the example (乐享) is lè (was keep: real word (joy/music), also surname)	{"乐": 34265}
 九十	33948	NUM	number-drop			{"90": 31087, "九十": 2860, "九 十": 1}
 三百	33234	NUM	number-drop			{"300": 25526, "三百": 7708}
 一千	33044	NUM	number-drop			{"1000": 21209, "一千": 11408, "1,000": 426}
@@ -51,7 +52,6 @@
 三十二	15840	NUM	number-drop			{"32": 14679, "三十二": 1160, "③②": 1}
 二〇〇〇	15514	NUM	review-drop		digit-by-digit year	{"2000": 15512, "二〇〇〇": 2}
 吴	15327	PROPN	review-drop		surname only	{"吴": 15327}
-讯	15091	NOUN	review-drop		bound form (本报讯, 通讯, 讯飞); no standalone modern use; the examples are compounds and names	{"讯": 15091}
 二〇一八	14891	NUM	review-drop		spelled-out year	{"2018": 14890, "二〇一八": 1}
 十万	14671	NUM	number-drop			{"十万": 14017, "100000": 498, "100,000": 154}
 一百五十	14645	NUM	number-drop			{"150": 13961, "一百五十": 684}
@@ -78,7 +78,6 @@
 二〇一九	11710	NUM	review-drop		spelled-out year	{"2019": 11710}
 三十八	11621	NUM	number-drop			{"38": 11131, "三十八": 490}
 二〇〇三	11568	NUM	review-drop		digit-by-digit year	{"2003": 11562, "二〇〇三": 6}
-苑	11342	NOUN	review-drop		examples are all pieces of estate or personal names; bound in words like 文苑 (was keep: real noun (garden, park; 文苑); modern housing-estate suffix a reader meets constantly)	{"苑": 11342}
 九十九	11280	NUM	number-drop			{"99": 10266, "九十九": 1014}
 郑	11195	PROPN	review-drop		surname only (also Zhengzhou abbreviation, rare)	{"郑": 11195}
 太阳城	10954	NOUN	review-drop		gambling spam site name	{"太阳城": 10950, "太 阳 城": 4}
@@ -93,7 +92,6 @@
 五十五	10238	NUM	number-drop			{"55": 9912, "五十五": 325, "⑤⑤": 1}
 切尔西	10197	PROPN	review-drop		football club	{"切尔西": 10189, "切尔 西": 4, "切 尔西": 4}
 魏	10176	PROPN	review-drop		surname/dynasty-state name only, no everyday sense	{"魏": 10176}
-纪	10079	NOUN	review-drop		no examples; modern use is only inside words (世纪, 纪律, 侏罗纪)	{"纪": 10079}
 南宫	10035	PROPN	review-drop		fictional character names, compound surname	{"南宫": 10034, "南 宫": 1}
 五十八	9846	NUM	number-drop			{"58": 9650, "五十八": 195, "⑤⑧": 1}
 三十七	9638	NUM	number-drop			{"37": 9084, "三十七": 554}
@@ -128,7 +126,6 @@
 曹操	7636	PROPN	review-drop		historical person	{"曹操": 7635, "曹 操": 1}
 几千	7510	NUM	review-drop		spelled number built only from number words (was keep: 几 + 千 core number words; ordinary word "several thousand")	{"几千": 7510}
 五月天	7444	PROPN	review-drop		band name/spam site text	{"五月天": 7435, "五 月 天": 8, "五月 天": 1}
-孩	7405	NOUN	review-drop		bound; occurs inside 孩子, 小孩; no examples (was keep: dictionary standalone noun, used colloquially on its own (这孩真乖))	{"孩": 7405}
 习	7392	PROPN	review-drop		tagged as a surname use (was keep: literary standalone verb "practise" (学而时习之, 自幼习武); merging into 学习 has no basis)	{"习": 7392}
 邓	7368	PROPN	review-drop		surname alone, counts are the name	{"邓": 7368}
 湖人	7348	PROPN	review-drop		sports club	{"湖人": 4307, "湖 人": 3041}
@@ -155,7 +152,6 @@
 曼城	6610	PROPN	review-drop		sports club	{"曼城": 6608, "曼 城": 2}
 一点二	6609	NUM	review-drop		spelled-out number (written 1.2)	{"1.2": 6565, "一点二": 44}
 天龙	6597	NOUN	review-drop		counts are personal names, company names and a truck model; the common sense is rare	{"天龙": 6596, "天 龙": 1}
-植	6564	VERB	review-drop		bound character (植物, 种植, 植入), no clear host word	{"植": 6564}
 仪	6554	NOUN	review-drop		no modern standalone use; bound in 仪器 and 仪式; call 10	{"仪": 6554}
 奥巴马	6539	PROPN	review-drop		person name	{"奥巴马": 5036, "奥": 1491, "欧巴马": 11}
 四十七	6529	NUM	number-drop			{"47": 6219, "四十七": 310}
@@ -180,9 +176,7 @@
 利兹联	6019	PROPN	review-drop		sports club	{"利兹联": 6019}
 阿	6012	PROPN	review-drop		bound prefix, never a word on its own; tagged PROPN, with no examples beyond the name-piece reading (was keep: ordinary prefix (阿姨) and transliteration; real word)	{"阿": 6012}
 梅西	6004	PROPN	review-drop		person name	{"梅西": 5998, "梅 西": 6}
-惠	5999	VERB	review-drop		only a name piece and bound in modern use (恩惠, 实惠, 惠顾); no standalone sense in the examples	{"惠": 5999}
 赵海	5987	NOUN	review-drop		fictional character's name	{"赵海": 5987}
-呈现出	5972	VERB	merged	呈现	transparent verb + 出 complement (call 6)	{"呈现出": 5970, "呈 现出": 2}
 东路	5932	NOUN	review-drop		street-name piece; minor place	{"东路": 5930, "东 路": 2}
 叶枫	5918	PROPN	review-drop		fictional character name	{"叶枫": 5918}
 七十二	5916	NUM	number-drop			{"72": 4519, "七十二": 1397}
@@ -191,7 +185,6 @@
 一点一	5877	NUM	review-drop		spelled-out decimal number	{"1.1": 4408, "一点一": 1469}
 三万	5855	NUM	number-drop			{"三万": 4519, "30000": 1208, "30,000": 128}
 双目的	5834	NOUN	merged	双目	broken lemma; the text writes 双目 "both eyes"	{"双目": 5834}
-嘉	5814	VERB	review-drop		bound (嘉奖, 嘉宾) and a name piece	{"嘉": 5814}
 威	5807	NOUN	review-drop		no modern standalone use; bound in 威力 and 威风	{"威": 5807}
 婷婷	5799	VERB	review-drop		given name	{"婷婷": 5798, "婷 婷": 1}
 六十四	5792	NUM	number-drop			{"64": 5377, "六十四": 414, "⑥④": 1}
@@ -214,7 +207,6 @@
 秦朗	5405	PROPN	review-drop		person name	{"秦朗": 5405}
 秦风	5404	PROPN	review-drop		fiction and film character name	{"秦风": 5404}
 刘飞	5402	PROPN	review-drop		person name	{"刘飞": 5402}
-籍	5391	NOUN	review-drop		bound in modern use (党籍, 国籍, 祖籍)	{"籍": 5302, "藉": 89}
 叶默	5351	PROPN	review-drop		fictional character name	{"叶默": 5351}
 玛丽	5300	PROPN	review-drop		given name, no common sense	{"玛丽": 5300}
 霍雨浩	5300	PROPN	review-drop		fictional character name, low diversity	{"霍雨浩": 5300}
@@ -231,7 +223,7 @@
 李家	5078	PROPN	review-drop		family name plus 家, minor name/mis-name	{"李家": 5078}
 皱着眉头	5077	PROPN	merged	皱眉	verb, particle and noun glued into a phrase (was keep: word cut by the release, ordinary phrase (frowning))	{"皱着眉头": 5077}
 黄丹	5077	PROPN	review-drop		rare chemical term, counts from template product listings	{"黄丹": 5077}
-检	5065	VERB	review-drop		Clipped or bound form of 检查/检察, not a word on its own (was keep: real verb: to inspect (was drop: bound; only occurs inside compounds (检查, 体检)))	{"检": 5065}
+蒙	5059	VERB	merged	蒙#méng	Bare duplicate of the only keyed word listed (was keep: real word (cover, Mongolia abbreviation, 蒙受))	{"蒙": 5059}
 洪	5034	PROPN	review-drop		surname; otherwise mostly inside words (was keep: real word "flood, vast", also common surname)	{"洪": 5034}
 两千五百	5019	NUM	review-drop		spelled number beyond core	{"2500": 4787, "两千五百": 164, "2,500": 68}
 六十八	4978	NUM	number-drop			{"68": 4857, "六十八": 120, "⑥⑧": 1}
@@ -250,7 +242,6 @@
 赵恒	4807	PROPN	review-drop		person name (a Song emperor)	{"赵恒": 4807}
 李克强	4798	PROPN	review-drop		person name	{"李克强": 4795, "李克 强": 3}
 一点八	4769	NUM	review-drop		spelled-out decimal number	{"1.8": 4751, "一点八": 18}
-展现出	4763	VERB	merged	展现	call 6: transparent verb + 出 complement	{"展现出": 4761, "展 现出": 2}
 七千	4753	NUM	number-drop			{"7000": 3856, "七千": 826, "7,000": 71}
 电影网	4752	NOUN	review-drop		website template text	{"电影网": 4752}
 三分之一	4690	NUM	review-drop		spelled number built only from number words (like 百分之五十)	{"三分之一": 4680, "三分一": 7, "三分 之一": 2}
@@ -278,7 +269,6 @@
 基	4415	NOUN	review-drop		mostly bound (地基, 基础); no standalone use shown and no examples	{"基": 4415}
 三四	4381	NUM	review-drop		coordinator: approximate number pair built only from number words, as 七八 (redecided; was keep)	{"三四": 4369, "三 四": 7, "34": 5}
 北路	4358	PROPN	review-drop		street name, minor place	{"北路": 4358}
-荣	4341	NOUN	review-drop		mostly a name or compound piece	{"荣": 4341}
 厉	4319	NOUN	review-drop		bound in modern use; otherwise a surname (was keep: real word "severe, fierce", also literary use)	{"厉": 4319}
 孔子	4314	PROPN	review-drop		person; call 4 says people drop	{"孔子": 4313, "孔 子": 1}
 西路	4301	PROPN	review-drop		street-name fragment	{"西路": 4300, "西 路": 1}
@@ -294,6 +284,7 @@
 康	4181	VERB	review-drop		no modern standalone use; occurs only inside words (健康, 康复) or as a name; call 10	{"康": 4181}
 一九九五	4179	NUM	review-drop		digit-by-digit year	{"1995": 4140, "一九九五": 39}
 杨明	4173	PROPN	review-drop		person name	{"杨明": 4173}
+转	4149	VERB	review-drop		Bare entry mixes 转#zhuǎn and 转#zhuàn, both listed (was keep: real word, to turn)	{"转": 4149}
 催情药	4137	NOUN	review-drop		Adult term whose frequency comes from web spam (was keep: ordinary word (aphrodisiac) met in news and fiction (was drop: adult jargon that web spam makes frequent))	{"催情药": 4137}
 一百四十	4119	NUM	number-drop			{"140": 3988, "一百四十": 131}
 马丁	4117	PROPN	review-drop		personal name	{"马丁": 4116, "马 丁": 1}
@@ -310,7 +301,6 @@
 预	4007	VERB	review-drop		bound prefix only (预备, 预计); no standalone use	{"预": 4007}
 孙悟空	4003	PROPN	review-drop		fictional or literary figure; people drop (call 4)	{"孙悟空": 4003}
 杨晨	4003	PROPN	review-drop		person name	{"杨晨": 4003}
-年期	3999	NOUN	review-drop		mis-cut pieces of 更年期 and number + 年期 tenor forms (一年期, 五年期), not a word on its own	{"年期": 3998, "年 期": 1}
 三百五十	3984	NUM	number-drop			{"350": 3885, "三百五十": 99}
 傅	3984	PROPN	review-drop		surname only, piece of names	{"傅": 3984}
 九十六	3979	NUM	number-drop			{"96": 3860, "九十六": 119}
@@ -348,7 +338,6 @@
 蔡	3717	PROPN	review-drop		surname only in modern use	{"蔡": 3717}
 四五	3715	NUM	review-drop		spelled number built only from number words	{"四五": 3701, "四 五": 13, "45": 1}
 五百二十	3706	NUM	number-drop			{"520": 3697, "五百二十": 9}
-堡	3704	NOUN	review-drop		no examples; occurs only inside words and names (城堡, 汉堡, place names)	{"堡": 3704}
 托尼	3701	PROPN	review-drop		person name	{"托尼": 3701}
 二点二	3699	NUM	review-drop		spelled-out decimal number	{"2.2": 3689, "⒉②": 8, "二点二": 2}
 王辰	3699	PROPN	review-drop		person name	{"王辰": 3698, "王 辰": 1}
@@ -359,9 +348,9 @@
 八百八十八	3632	NUM	number-drop			{"888": 3621, "八百八十八": 11}
 小鬼子	3630	NOUN	review-drop		ethnic slur	{"小鬼子": 3630}
 九十二	3625	NUM	number-drop			{"92": 3549, "九十二": 76}
+余	3620	NOUN	merged	余#surplus	Bare duplicate of the keyed word (was keep: real word (remainder, surplus))	{"余": 3620}
 轩	3617	NOUN	review-drop		mainly names and compounds; standalone sense is archaic (was keep: literary word: pavilion or high (轩昂))	{"轩": 3617}
 五六	3596	NUM	review-drop		spelled-out number, not core	{"五六": 3594, "56": 1, "五 六": 1}
-国安	3595	NOUN	review-drop		sports club name, though also state security	{"国安": 3594, "国 安": 1}
 乔治	3584	PROPN	review-drop		given name	{"乔治": 3584}
 雪儿	3563	NOUN	review-drop		given name, character name	{"雪儿": 3563}
 静静的	3563	PROPN	merged	静静	adjective plus 的 glued together (was keep: segmenter's word, ordinary adverbial form)	{"静静的": 3563}
@@ -384,6 +373,7 @@
 门罗	3442	PROPN	review-drop		personal name	{"门罗": 3442}
 剑宗	3433	NOUN	review-drop		fictional sect name	{"剑宗": 3433}
 一九九二	3424	NUM	review-drop		digit-by-digit year	{"1992": 3345, "一九九二": 79}
+周	3415	PROPN	review-drop		Bare entry is tagged as a name (surname or dynasty); the week word is already listed as 周#week, and merging would add name counts to it (was keep: ordinary word "week" and a surname)	{"周": 3415}
 托马斯	3412	PROPN	review-drop		personal name	{"托马斯": 3412}
 楚南	3398	NOUN	review-drop		fictional character name, low diversity	{"楚南": 3398}
 史密斯	3385	PROPN	review-drop		foreign personal name	{"史密斯": 3381, "史 密斯": 2, "史密 斯": 2}
@@ -415,7 +405,6 @@
 尼克	3217	PROPN	review-drop		given name	{"尼克": 3217}
 南桥	3206	PROPN	review-drop		minor town; "southbridge chip" sense is rare jargon	{"南桥": 3206}
 炎	3198	VERB	review-drop		bound suffix "inflammation" (发炎, 肺炎); no standalone modern use and no examples	{"炎": 3198}
-中文网	3178	NOUN	review-drop		website name	{"中文网": 3164, "中 文 网": 9, "中 文网": 5}
 乔丹	3177	PROPN	review-drop		person name	{"乔丹": 3176, "乔 丹": 1}
 小宝	3170	NOUN	review-drop		given name/nickname, spam examples	{"小宝": 3170}
 八十一	3167	NUM	number-drop			{"81": 2656, "八十一": 511}
@@ -427,14 +416,13 @@
 罗伯特	3161	PROPN	review-drop		personal name	{"罗伯特": 3160, "罗 伯特": 1}
 霍华德	3160	PROPN	review-drop		foreign personal name	{"霍华德": 3160}
 马刺	3156	PROPN	review-drop		sports club name (San Antonio Spurs); 马刺 as spur is rare	{"马刺": 3156}
+服	3155	NOUN	merged	服#fú	Bare duplicate; the example (server) is fú (was keep: standalone word (服药, 不服, 我服了))	{"服": 3155}
 盘古	3141	PROPN	review-drop		mythological figure's name; people and characters drop	{"盘古": 3140, "盘 古": 1}
 一九九〇	3138	NUM	review-drop		digit-by-digit year	{"1990": 3137, "一九九〇": 1}
 九十三	3127	NUM	number-drop			{"93": 3044, "九十三": 83}
 龙华	3124	PROPN	review-drop		district (Shenzhen, Shanghai), not nationally famous; one example is a cut name	{"龙华": 3122, "龙 华": 2}
-媒	3123	NOUN	review-drop		examples are pieces of 日媒/外媒 used for 媒体; standalone 媒 is rare and no single word carries the counts	{"媒": 3123}
 陆辰	3121	NOUN	review-drop		fiction character name	{"陆辰": 3121}
 大发	3106	NOUN	review-drop		name piece (姜大发) and gambling-site use	{"大发": 3106}
-宇	3102	NOUN	review-drop		examples are the minor company name 天地华宇 (minor companies drop, so no merge); standalone 宇 is rare	{"宇": 3102}
 武神	3092	NOUN	review-drop		counts are web-novel titles; the common "war god" sense doesn't show	{"武神": 3092}
 肉棒	3088	NOUN	review-drop		sex jargon made frequent only by spam	{"肉棒": 3088}
 绿色版	3085	NOUN	review-drop		software template phrase	{"绿色版": 3085}
@@ -528,7 +516,6 @@
 飘渺	2687	ADJ	merged	缥缈	variant spelling of 缥缈 (call 7)	{"飘渺": 2687}
 司马	2686	PROPN	review-drop		compound surname; the official-title sense is historical, not modern use	{"司马": 2686}
 AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, "ac 米兰": 53, "Ac 米兰": 6}
-虞	2673	NOUN	review-drop		name-only character in examples (surname/given name), no ordinary modern use	{"虞": 2673}
 九千	2670	NUM	number-drop			{"9000": 2146, "九千": 481, "9,000": 43}
 热火	2662	NOUN	review-drop		counts are the Miami Heat club; common sense not in the examples	{"热火": 2661, "热 火": 1}
 总的	2659	NOUN	merged	总	总 + 的 string, like 书目的; 总 carries the counts	{"总的": 2659}
@@ -578,7 +565,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 天佑	2512	NOUN	review-drop		character name in fan fiction	{"天佑": 2512}
 李世民	2508	PROPN	review-drop		historical person name	{"李世民": 2508}
 一百三十八	2507	NUM	number-drop			{"138": 2493, "一百三十八": 14}
-反映出	2507	VERB	merged	反映	transparent verb + 出 (call 6)	{"反映 出": 2505, "反应 出": 1, "反 映 出": 1}
 贾	2506	PROPN	review-drop		surname only	{"贾": 2506}
 甄诚	2504	ADV	review-drop		person name	{"甄诚": 2504}
 官政府	2503	NOUN	merged	官府	broken lemma; every occurrence is written 官府	{"官府": 2503}
@@ -600,7 +586,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 九十四	2443	NUM	number-drop			{"94": 2387, "九十四": 56}
 阅读网	2439	VERB	review-drop		minor website	{"阅读网": 2439}
 陆羽	2430	NOUN	review-drop		historical person name	{"陆羽": 2430}
-警	2427	NOUN	review-drop		call 10: bound in modern use (警察, 报警, 火警), no examples	{"警": 2427}
 三五	2426	NUM	review-drop		approximate number pair (call 12) (was keep: word meaning "three or five, a few")	{"三五": 2426}
 宝安	2423	NOUN	review-drop		Shenzhen district, not nationally famous in the 海淀/浦东 sense	{"宝安": 2422, "宝 安": 1}
 尼克斯	2422	PROPN	review-drop		sports club (New York Knicks)	{"尼克斯": 2422}
@@ -640,7 +625,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 在心	2322	NOUN	review-drop		Mis-cut out of 放在心上 and 记在心里	{"在心": 2322}
 叶泽涛	2320	PROPN	review-drop		fictional character name	{"叶泽涛": 2320}
 巫崖	2319	VERB	review-drop		fictional character name	{"巫崖": 2319}
-澡	2317	NOUN	merged	洗澡	piece of the separable verb 洗澡 (洗个澡, 洗澡澡)	{"澡": 2317}
+折	2312	NOUN	review-drop		Bare entry mixes 折#break and 折#fold, both listed (was keep: real word (fold, discount, break) used on its own)	{"折": 2312}
 艾伦	2312	PROPN	review-drop		person name	{"艾伦": 2309, "艾 伦": 3}
 六点五	2305	NUM	review-drop		spelled-out decimal	{"6.5": 2292, "六点五": 13}
 萧易	2305	NOUN	review-drop		fictional character name	{"萧易": 2305}
@@ -681,6 +666,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 巴黎圣日耳曼	2220	PROPN	review-drop		sports club	{"巴黎 圣日耳曼": 2217, "巴 黎 圣日耳曼": 2, "巴黎 圣 日耳曼": 1}
 被誉	2219	VERB	review-drop		mis-cut 被 + 誉(为); the real unit 誉为 or 被誉为 crosses the cut	{"被誉": 2219}
 卓	2212	NOUN	merged	安卓	cut-off piece of 安卓 in the only example	{"卓": 2212}
+大意	2207	ADJ	merged	大意#dàyi	Bare examples show the "careless" reading (was keep: ordinary word)	{"大意": 2207}
 一九八五	2206	NUM	review-drop		digit-by-digit year	{"1985": 2180, "一九八五": 26}
 季枫	2205	NOUN	review-drop		fictional character name	{"季枫": 2205}
 骚货	2201	NOUN	review-drop		slur	{"骚货": 2201}
@@ -719,7 +705,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 林动	2109	PROPN	review-drop		fictional character name	{"林动": 2109}
 安德森	2105	PROPN	review-drop		personal name	{"安德森": 2104, "安 德森": 1}
 一九八〇	2100	NUM	review-drop		spelled-out year	{"1980": 2100}
-躬	2100	NOUN	review-drop		Essentially bound (鞠躬, 躬身), with no examples showing other use (was keep: real literary word "bow, personally")	{"躬": 2100}
 白家	2098	ADJ	review-drop		surname + 家, name piece	{"白家": 2098}
 霎	2098	NOUN	merged	霎时	examples are mainly pieces of 霎时间 (was keep: real character in 霎时, literary use; low confidence)	{"霎": 2098}
 柳擎宇	2093	NOUN	review-drop		fictional character	{"柳擎宇": 2093}
@@ -736,6 +721,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 两百八十	2074	NUM	review-drop		spelled-out number not in core set	{"280": 2062, "两百八十": 12}
 王宇	2070	NOUN	review-drop		person name	{"王宇": 2069, "王 宇": 1}
 怡	2068	VERB	review-drop		piece of names/hotel names, not standalone word in modern use	{"怡": 2068}
+散	2068	VERB	merged	散#sàn	Bare duplicate of the keyed word (was keep: standalone word "scatter, disperse")	{"散": 2068}
 精度高	2059	NOUN	merged	精度	Noun plus adjective mis-cut (was keep: release's word cut of two whole words; it does not cross a word boundary, so it is not a mis-cut)	{"精度高": 2059}
 龙城	2058	NOUN	review-drop		nickname of minor places and fiction name	{"龙城": 2058}
 二〇二三	2055	NUM	review-drop		digit-by-digit year	{"2023": 2053, "二〇二三": 2}
@@ -750,6 +736,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 绿城	2033	PROPN	review-drop		Greentown is a developer and football club, not a household name; the 绿城 nickname for Nanning is rare in the counts	{"绿城": 2033}
 滞	2030	NOUN	review-drop		piece of longer word (受滞/停滞), not standalone	{"滞": 2030}
 七点五	2023	NUM	review-drop		spelled-out number	{"7.5": 2018, "七点五": 5}
+着	2018	VERB	review-drop		Bare entry mixes keyed words (着#zhe, 着#comp) (was keep: particle)	{"着": 2018}
 一点七	2013	NUM	review-drop		spelled decimal number	{"1.7": 1991, "一点七": 22}
 紫金	2010	NOUN	review-drop		minor company/place/fiction name; common sense (purple gold) rare	{"紫金": 2010}
 郝	2010	VERB	review-drop		surname only	{"郝": 2010}
@@ -762,7 +749,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 一百八十八	1989	NUM	number-drop			{"188": 1978, "一百八十八": 11}
 下子	1988	VERB	merged	一下子	cut-off piece of 一下子	{"下子": 1988}
 五点零	1988	NUM	review-drop		spelled number	{"5.0": 1984, "五点零": 4}
-鞠	1987	VERB	review-drop		surname/name character, no ordinary standalone use	{"鞠": 1987}
 规	1984	VERB	review-drop		bound character (规定, 违规, 圆规), no modern standalone use, no clear host word	{"规": 1984}
 陆家	1980	NOUN	review-drop		surname + 家, or a minor town	{"陆家": 1980}
 三十万	1979	NUM	number-drop			{"三十万": 1836, "300000": 116, "300,000": 27}
@@ -773,6 +759,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 神武	1969	ADJ	review-drop		game/equipment-set name in the counts; the literary adjective (英明神武) is rare	{"神武": 1968, "神 武": 1}
 姬动	1964	NOUN	review-drop		fictional character name	{"姬动": 1964}
 科恩	1962	PROPN	review-drop		foreign personal name	{"科恩": 1961, "科 恩": 1}
+分子	1960	NOUN	review-drop		Bare entry mixes 分子#fènzǐ and 分子#fēnzǐ	{"分子": 1950, "分 子": 10}
 泰妍	1960	PROPN	review-drop		person name (singer)	{"泰妍": 1960}
 一百一十四	1958	NUM	number-drop			{"114": 1945, "一百一十四": 13}
 死灵	1958	ADJ	review-drop		piece of the game term 死灵法师	{"死灵": 1958}
@@ -783,6 +770,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 宝安区	1951	PROPN	review-drop		district, minor place	{"宝安区": 1951}
 唐浩	1948	PROPN	review-drop		fiction character name	{"唐浩": 1948}
 霍	1948	PROPN	review-drop		surname only	{"霍": 1948}
+干吗	1939	ADV	merged	干嘛	Same word in two spellings; 干嘛 is the more frequent in the labels and text	{"干嘛": 1001, "干吗": 938}
 两百七十三	1938	NUM	review-drop		spelled number built from number words	{"273": 1936, "两百七十三": 2}
 李奇	1938	PROPN	review-drop		person name (character), low diversity	{"李奇": 1938}
 夏阳	1936	NOUN	review-drop		person/character name	{"夏阳": 1936}
@@ -794,6 +782,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 三百零四	1920	NUM	review-drop		spelled number built from number words, written 304	{"304": 1913, "三百零四": 7}
 四点一	1916	NUM	review-drop		spelled decimal number	{"4.1": 1910, "四点一": 6}
 紫阳	1915	NOUN	review-drop		minor place names (road, county) and flower name pieces	{"紫阳": 1915}
+来	1914	ADJ	review-drop		Bare entry mixes several keyed words (was keep: common standalone word; no examples (call 10))	{"来": 1914}
 黑水	1914	NOUN	review-drop		county or town name plus titles and brand pieces; common sense not shown	{"黑水": 1914}
 五百万	1911	NUM	number-drop			{"五百万": 1874, "5000000": 31, "5,000,000": 6}
 通州	1911	VERB	review-drop		district, not nationally famous enough (call 1) (was keep: call 1: nationally famous as Beijing's municipal sub-centre)	{"通州": 1911}
@@ -924,6 +913,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 三点四	1697	NUM	review-drop		spelled number built from number words (written 3.4)	{"3.4": 1695, "三点四": 2}
 打开门	1697	VERB	merged	打开	verb + object mis-cut (was keep: whole verb + whole object; not a mis-cut under the definition, so the release's cut stands)	{"打开门": 1697}
 朵朵	1695	NOUN	review-drop		given name/nickname	{"朵朵": 1695}
+人家	1694	PRON	review-drop		Bare entry mixes 人家#rénjia and 人家#rénjiā	{"人家": 1693, "人 家": 1}
 莎士比亚	1693	PROPN	review-drop		coordinator: a person (call 4; redecided, was keep)	{"莎士比亚": 1134, "莎": 559}
 六百五十	1692	NUM	number-drop			{"650": 1670, "六百五十": 22}
 摩根	1691	PROPN	review-drop		name piece; the household-name firms are 摩根大通 and 摩根士丹利, not 摩根 alone	{"摩根": 1690, "摩 根": 1}
@@ -935,7 +925,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 两百三十	1688	NUM	review-drop		spelled-out number beyond the core words	{"230": 1664, "两百三十": 24}
 杜兰德	1688	PROPN	review-drop		person name (Durand), few documents	{"杜兰德": 1688}
 李阳	1687	PROPN	review-drop		person name	{"李阳": 1684, "李 阳": 3}
-机率	1686	NOUN	merged	几率	variant spelling of 几率	{"机率": 1686}
 一千一百	1685	NUM	number-drop			{"1100": 1562, "一千一百": 84, "1,100": 39}
 凯恩	1684	PROPN	review-drop		personal name	{"凯恩": 1684}
 希	1684	NOUN	review-drop		name piece	{"希": 1684}
@@ -952,6 +941,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 韩冈	1680	PROPN	review-drop		fiction character name	{"韩冈": 1680}
 东城区	1679	PROPN	review-drop		district, minor place	{"东城区": 1679}
 蓬莱	1677	PROPN	review-drop		county-level city, not nationally famous (was keep: well-known city and legendary place)	{"蓬莱": 1676, "蓬 莱": 1}
+谷	1677	NOUN	merged	谷#valley	Bare duplicate of the keyed word (was keep: standalone noun (valley, grain))	{"谷": 1677}
 未央	1676	NOUN	review-drop		counts are 未央区 (district), titles and names; literary sense rare	{"未央": 1676}
 刘海瑞	1675	PROPN	review-drop		person name	{"刘海瑞": 1675}
 涵	1674	VERB	review-drop		given-name character, rare alone	{"涵": 1674}
@@ -1046,7 +1036,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 唐风	1577	NOUN	review-drop		name (person/business); Tang style rare	{"唐风": 1577}
 完颜	1577	VERB	review-drop		surname/name, spam examples	{"完颜": 1577}
 纳什	1577	VERB	review-drop		person name	{"纳什": 1577}
-布鲁斯	1574	NOUN	review-drop		person name	{"布鲁斯": 1574}
 等奖	1574	NOUN	merged	一等奖	cut-off piece of 一等奖	{"等奖": 1574}
 伟德	1573	VERB	review-drop		gambling site name	{"伟德": 1573}
 柳家	1572	NOUN	review-drop		surname plus 家, minor family name	{"柳家": 1572}
@@ -1198,7 +1187,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 冰冰	1420	NOUN	review-drop		given name	{"冰冰": 1420}
 妹纸	1419	VERB	merged	妹子	variant internet spelling	{"妹纸": 1419}
 安吉	1418	PROPN	review-drop		minor place/name, county and personal names	{"安吉": 1418}
-环球网	1417	PROPN	review-drop		news website, not a household-name platform	{"环球网": 1408, "环 球 网": 9}
 卿	1415	NOUN	review-drop		name/title character, examples are given names	{"卿": 1415}
 林青瑶	1412	PROPN	review-drop		fiction character name	{"林青瑶": 1412}
 陛	1411	ADV	merged	陛下	cut-off piece of 陛下 (was keep: standalone literary word (as in 陛下 only); rule 10 literary use)	{"陛": 1411}
@@ -1468,7 +1456,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 李牧	1219	PROPN	review-drop		person name	{"李牧": 1219}
 古飞	1218	NOUN	review-drop		fiction character name	{"古飞": 1218}
 叶轩	1217	PROPN	review-drop		fictional character name, low diversity	{"叶轩": 1217}
-水城	1217	NOUN	review-drop		piece of the gambling-spam name 威尼斯水城; the counts are not the common sense	{"水城": 1216, "水 城": 1}
 何林	1216	VERB	review-drop		person's name	{"何林": 1216}
 萧风	1215	VERB	review-drop		fictional character name	{"萧风": 1215}
 厨	1214	PROPN	review-drop		bound piece of words such as 后厨; one example is too little to merge on (was keep: real character, kitchen/cook, bound but real)	{"厨": 1214}
@@ -1525,6 +1512,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 凯利	1183	PROPN	review-drop		foreign person name	{"凯利": 1183}
 林雷	1182	PROPN	review-drop		fiction character name	{"林雷": 1182}
 六阶	1181	VERB	review-drop		number + measure word	{"六阶": 1181}
+发	1181	VERB	merged	发#fā	Bare duplicate of the only keyed entry listed (was keep: very common standalone verb and measure word)	{"发": 1181}
 姗姗	1181	VERB	review-drop		examples are all given names; the literary sense lives in 姗姗来迟	{"姗姗": 1181}
 支那	1181	NOUN	review-drop		slur	{"支那": 1181}
 林默	1181	PROPN	review-drop		person name	{"林默": 1181}
@@ -1743,7 +1731,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 勒布朗	1070	NOUN	review-drop		person name	{"勒布朗": 1068, "勒布 朗": 1, "勒 布朗": 1}
 夏飞	1070	NOUN	review-drop		Fictional character name	{"夏飞": 1070}
 构	1070	VERB	review-drop		No examples; bound morpheme with no clear modern standalone use and no single carrying word	{"构": 1070}
-北区	1069	NOUN	review-drop		minor place/district	{"北区": 1051, "北 区": 18}
 周明	1068	NOUN	review-drop		person name	{"周明": 1068}
 天和	1068	PROPN	review-drop		Name-tagged; the example is a variant of the 天时地利人和 phrase, and no common word is in everyday use	{"天和": 1063, "天 和": 5}
 巴特勒	1068	PROPN	review-drop		person/university name	{"巴特勒": 1067, "巴 特勒": 1}
@@ -1754,7 +1741,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 高低温	1067	NOUN	review-drop		product template text (test chambers)	{"高低温": 1067}
 杜甫	1066	PROPN	review-drop		person name	{"杜甫": 1066}
 八点一	1065	NUM	review-drop		spelled-out number	{"8.1": 1055, "八点一": 10}
-侨	1064	NOUN	review-drop		bound morpheme (华侨, 侨民); examples are mostly names (was keep: real word in 华侨/侨民, used in formal prose)	{"侨": 1064}
 潇潇	1064	NOUN	review-drop		given name	{"潇潇": 1064}
 元枫	1063	NOUN	review-drop		Character name	{"元枫": 1063}
 呼延	1063	VERB	review-drop		fictional surname/character name	{"呼延": 1063}
@@ -1817,6 +1803,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 火箭队	1035	PROPN	review-drop		sports club	{"火箭队": 1035}
 轩辕鹏	1035	NOUN	review-drop		character name	{"轩辕鹏": 1035}
 伍德	1034	PROPN	review-drop		transliterated name	{"伍德": 1034}
+卷	1034	NOUN	review-drop		Bare duplicate covering several keyed words (was keep: real noun, verb and measure word)	{"卷": 1034}
 楚易	1034	PROPN	review-drop		fiction character name	{"楚易": 1034}
 百度网	1034	NOUN	merged	百度网盘	mis-cut; every example is 百度网盘 (Baidu Netdisk), which carries the counts	{"百度网": 1034}
 磨擦	1034	NOUN	merged	摩擦	variant spelling of 摩擦	{"磨擦": 1034}
@@ -1844,7 +1831,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 白浆	1025	NOUN	review-drop		Counts come from adult spam; the ordinary sense is rare (was keep: real word "milky sap or liquid" (plant latex, 白浆土); judge the word, not the spam examples)	{"白浆": 1025}
 古月	1024	PROPN	review-drop		surname/name, no common sense in use	{"古月": 1024}
 奥特曼	1024	PROPN	review-drop		fictional character/franchise title	{"奥特曼": 1024}
-网路	1024	NOUN	merged	网络	Taiwan variant of 网络	{"网路": 1019, "网 路": 5}
 方炎	1023	NOUN	review-drop		fiction character name	{"方炎": 1023}
 金城	1023	PROPN	review-drop		minor place/name	{"金城": 1023}
 四百二十	1022	NUM	number-drop			{"420": 1009, "四百二十": 13}
@@ -1918,6 +1904,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 协	990	VERB	review-drop		call 10: only occurs inside words (协助, 协会), no examples	{"协": 990}
 郭拙诚	990	NOUN	review-drop		fictional character name, low diversity	{"郭拙诚": 990}
 顺义	990	ADJ	review-drop		Beijing district, not nationally famous like 海淀/浦东/朝阳	{"顺义": 989, "顺 义": 1}
+完	989	VERB	merged	完#comp	Bare duplicate of the only keyed entry listed (was keep: real word, finish; common complement)	{"完": 989}
 颜良	989	VERB	review-drop		historical person name	{"颜良": 989}
 帝豪	988	NOUN	review-drop		Geely product line/model and minor names (call 3)	{"帝豪": 986, "帝 豪": 2}
 李睿	988	PROPN	review-drop		personal name	{"李睿": 987, "李 睿": 1}
@@ -1938,7 +1925,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 菲菲	980	PROPN	review-drop		given name	{"菲菲": 979, "菲 菲": 1}
 谢家	980	PROPN	review-drop		surname + 家: a family, fictional household or village-name piece	{"谢家": 980}
 天龙八部	979	PROPN	review-drop		counts are the Jin Yong title/game, not a canonical schoolbook work; Buddhist sense is rare	{"天龙八部": 979}
-小五	979	NOUN	review-drop		Nickname or character name	{"小五": 978, "小 五": 1}
 第三十二	979	NUM	review-drop		Spelled ordinal above 第三十 (was keep: ordinal within 第一 to 第三十 rule? beyond range, but see question)	{"第三十二": 548, "第32": 431}
 莱芜	979	VERB	review-drop		former prefecture-level city, now a Jinan district; not nationally famous	{"莱芜": 979}
 一九七七	978	NUM	review-drop		digit-by-digit year	{"1977": 975, "一九七七": 3}
@@ -2210,6 +2196,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 宁缺	882	NOUN	review-drop		cut of 宁缺毋滥 or a fiction name, not a word on its own	{"宁缺": 882}
 王凯	882	NOUN	review-drop		Whole person name	{"王凯": 881, "王 凯": 1}
 鞑子	882	ADJ	review-drop		slur	{"鞑子": 882}
+烟	881	NOUN	review-drop		Bare duplicate covering several keyed words (was keep: standalone word, "smoke, cigarette")	{"烟": 881}
 白洁	881	NOUN	review-drop		person name	{"白洁": 880, "白 洁": 1}
 超拽	881	NOUN	merged	拽	Degree adverb plus adjective (call 22)	{"超拽": 881}
 陈道临	881	PROPN	review-drop		person name	{"陈道临": 881}
@@ -2331,6 +2318,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 一二三	849	NUM	review-drop		spelled number sequence (was keep: real word "one two three", also 一二三产业)	{"一二三": 665, "123": 184}
 洛天	849	PROPN	review-drop		fiction character name	{"洛天": 849}
 王石	849	PROPN	review-drop		person	{"王石": 847, "王 石": 2}
+系	849	NOUN	review-drop		Bare duplicate covering several keyed words (was keep: standalone word (department; system))	{"系": 849}
 麟	849	VERB	review-drop		piece of a name (开麟), not a standalone word	{"麟": 849}
 了眼	848	VERB	review-drop		mis-cut 了 + 眼	{"了眼": 848}
 手摸	848	NOUN	review-drop		mis-cut subject + verb (手 + 摸); no part plainly carries the counts	{"手摸": 848}
@@ -2472,7 +2460,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 学习网	802	NOUN	review-drop		generic website name	{"学习网": 802}
 张烨	802	PROPN	review-drop		person name	{"张烨": 802}
 波波	802	PROPN	review-drop		given name/nickname	{"波波": 802}
-稽	802	VERB	review-drop		no examples; in modern use occurs mainly inside words (稽查, 滑稽)	{"稽": 802}
 透漏	802	VERB	merged	透露	variant spelling of 透露	{"透漏": 802}
 阿什利	802	PROPN	review-drop		personal name	{"阿什利": 802}
 麻衣	802	NOUN	review-drop		name/fragment	{"麻衣": 802}
@@ -2815,7 +2802,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 许乐	724	NOUN	review-drop		character name	{"许乐": 724}
 龙翔	724	NOUN	review-drop		given name / minor place / game name	{"龙翔": 724}
 剑魂	723	NOUN	review-drop		game class name, not a genre word	{"剑魂": 723}
-同〜一起	723	X	review-drop		template pattern, not a real unit	{"同 一起": 723}
 李逸风	723	PROPN	review-drop		character name	{"李逸风": 723}
 川普	722	PROPN	review-drop		coordinator: a person (call 4; redecided, was keep)	{"川普": 722}
 风翔	722	NOUN	review-drop		character name, low diversity	{"风翔": 722}
@@ -2866,7 +2852,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 沃特福德	713	PROPN	review-drop		sports club / small foreign place	{"沃特福德": 713}
 诺坎普	713	PROPN	review-drop		stadium, named facility	{"诺坎普": 712, "诺 坎普": 1}
 两百一十八	712	NUM	review-drop		spelled number not core	{"218": 712}
-国务	712	NOUN	merged	国务院	cut-off piece of 国务院	{"国务": 712}
 天柱	712	NOUN	review-drop		county name, a qimen star name and a personal name; no common use	{"天柱": 712}
 李凌	712	PROPN	review-drop		person name	{"李凌": 712}
 林晨	712	PROPN	review-drop		fictional character name	{"林晨": 712}
@@ -2936,7 +2921,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 拉菲	700	NOUN	review-drop		brand/personal name, minor product	{"拉菲": 700}
 林夕	700	PROPN	review-drop		person name	{"林夕": 700}
 林寒	700	PROPN	review-drop		fiction character name	{"林寒": 700}
-资讯网	700	NOUN	review-drop		generic website name template	{"资讯网": 697, "资 讯 网": 3}
 一九〇〇	699	NUM	review-drop		spelled-out year	{"1900": 698, "一九〇〇": 1}
 一九四二	699	NUM	review-drop		digit-by-digit year	{"1942": 658, "一九四二": 41}
 九百二十五	699	NUM	number-drop			{"925": 699}
@@ -3114,6 +3098,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 周泽	665	NOUN	review-drop		fictional character name	{"周泽": 664, "周 泽": 1}
 安溪	665	VERB	review-drop		county-level place, not nationally famous enough (was keep: nationally famous county (安溪铁观音))	{"安溪": 665}
 第四十一	665	NUM	number-drop			{"第41": 335, "第四十一": 330}
+云	664	NOUN	merged	云#cloud	Bare duplicate tagged NOUN; the cloud noun is the keyed word, and nothing shows a separate literary "say" use (was keep: cloud, ordinary word)	{"云": 664}
 图片网	664	NOUN	review-drop		generic website name	{"图片网": 664}
 灵珠	664	NOUN	review-drop		fictional item/name (Nezha)	{"灵珠": 664}
 熟妇	664	NOUN	review-drop		adult jargon made frequent by spam	{"熟妇": 663, "熟 妇": 1}
@@ -3517,6 +3502,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 国泰君安	607	PROPN	review-drop		securities firm, not a household-name company (call 3)	{"国泰君安": 607}
 李杰	607	PROPN	review-drop		person name	{"李杰": 606, "李 杰": 1}
 一九三〇	606	NUM	review-drop		digit-by-digit year	{"1930": 605, "一九三〇": 1}
+上	606	PROPN	review-drop		Bare duplicate covering several keyed words (was keep: core localiser and verb; the PROPN tag does not change this)	{"上": 606}
 八千五百	606	NUM	number-drop			{"8500": 575, "8,500": 18, "八千五百": 13}
 奚	606	VERB	review-drop		surname only	{"奚": 606}
 小玲	606	NOUN	review-drop		given name	{"小玲": 606}
@@ -3571,6 +3557,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 护国	599	VERB	review-drop		name fragment (street/temple), no standalone use	{"护国": 599}
 拉尔夫	599	PROPN	review-drop		foreign personal name	{"拉尔夫": 599}
 插穴	599	NOUN	review-drop		Adult jargon that only spam makes frequent	{"插穴": 599}
+同人	598	NOUN	merged	同仁	All counts are written 同仁, which is listed (was keep: standard dictionary headword, also written 同仁)	{"同仁": 598}
 宝龙	598	NOUN	review-drop		minor company (developer), not a household name; call 3	{"宝龙": 598}
 李彦宏	598	PROPN	review-drop		person name	{"李彦宏": 597, "李彦 宏": 1}
 杨浦区	598	PROPN	review-drop		district, minor place	{"杨浦区": 597, "杨浦 区": 1}
@@ -4029,7 +4016,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 两百四十五	540	NUM	review-drop		spelled-out number beyond the core words	{"245": 537, "②④⑤": 2, "两百四十五": 1}
 冲冲	540	VERB	merged	冲#rush	reduplicated verb 冲 "rush, charge" in all the examples; the list holds that sense as 冲#rush (was keep: real reduplicated word (冲冲冲) in everyday use)	{"冲冲": 540}
 夫斯基亚	540	PROPN	review-drop		cut piece of a foreign person's name	{"夫斯基亚": 540}
-导报	540	NOUN	review-drop		piece of regional newspaper titles	{"导报": 538, "导 报": 2}
 戏志才	540	PROPN	review-drop		historical or fictional person	{"戏志才": 540}
 条件者	540	NOUN	merged	条件	mis-cut of 符合条件 + 者	{"条件者": 540}
 热热	540	NOUN	merged	热	reduplication of the adjective 热	{"热热": 540}
@@ -4258,7 +4244,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 凤鸣	517	NOUN	review-drop		name fragment, street name in examples	{"凤鸣": 517}
 圣教	517	NOUN	review-drop		fantasy-novel sect name, counts are names	{"圣教": 517}
 泰瑞莎	517	PROPN	review-drop		fiction character name	{"泰瑞莎": 517}
-真不愧是	517	NOUN	merged	不愧是	adverb 真 glued to the real word 不愧是	{"真不愧是": 517}
+真不愧是	517	NOUN	merged	不愧	adverb 真 glued to the real word 不愧是	{"真不愧是": 517}
 英朗	517	NOUN	review-drop		car model	{"英朗": 517}
 蓝宇	517	NOUN	review-drop		company name or film title	{"蓝宇": 517}
 金鹏	517	PROPN	review-drop		minor company/brand name	{"金鹏": 517}
@@ -4314,7 +4300,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 奇侠传	512	PROPN	review-drop		mis-cut of a game title (仙剑奇侠传)	{"奇侠传": 512}
 朱厚照	512	PROPN	review-drop		historical person	{"朱厚照": 512}
 沈非	512	NOUN	review-drop		person name, low diversity	{"沈非": 512}
-泳	512	VERB	review-drop		bound morpheme; the example is a loan compound (竞泳); no standalone use	{"泳": 512}
 大岭	511	ADV	review-drop		minor place	{"大岭": 511}
 悦达起亚	511	PROPN	review-drop		joint-venture car company, minor/lesser brand	{"悦达起亚": 511}
 服部	511	NOUN	review-drop		surname/name	{"服部": 511}
@@ -4334,7 +4319,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 道尘子	510	PROPN	review-drop		fictional/person name	{"道尘子": 510}
 马小乐	510	PROPN	review-drop		person or character name	{"马小乐": 510}
 小敏	509	NOUN	review-drop		given name	{"小敏": 509}
-描绘出	509	VERB	merged	描绘	transparent verb + 出 mis-cut	{"描绘出": 509}
 淫语	509	NOUN	review-drop		adult jargon only spam makes frequent	{"淫语": 509}
 祖玛	509	PROPN	review-drop		game name/name	{"祖玛": 509}
 苏唐	509	PROPN	review-drop		name, no examples	{"苏唐": 509}
@@ -4347,7 +4331,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 杜羽	508	PROPN	review-drop		character name	{"杜羽": 508}
 肖强	508	NOUN	review-drop		person name	{"肖强": 508}
 赛亚	508	VERB	review-drop		cut piece of names (赛亚人, 以赛亚)	{"赛亚": 508}
-配戴	508	VERB	merged	佩戴	variant spelling of 佩戴	{"配戴": 508}
 酷讯	508	NOUN	review-drop		minor website and company name	{"酷讯": 508}
 阿尔托莉雅	508	PROPN	review-drop		fictional character name	{"阿尔托莉雅": 508}
 雪姬	508	NOUN	review-drop		character name	{"雪姬": 508}
@@ -4378,6 +4361,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 登州	505	VERB	review-drop		minor historical place	{"登州": 505}
 第五十二	505	NUM	number-drop			{"第52": 255, "第五十二": 249, "第 五十二": 1}
 能自拔	505	ADJ	merged	不能自拔	cut piece of 不能自拔	{"能自拔": 505}
+表	505	VERB	review-drop		Bare duplicate covering several keyed words (was keep: common standalone word (watch, table, to express))	{"表": 505}
 九点七	504	NUM	review-drop		spelled-out decimal number	{"9.7": 502, "九点七": 2}
 兴庆	504	NOUN	review-drop		district, not nationally famous	{"兴庆": 504}
 刘云山	504	PROPN	review-drop		person name	{"刘云山": 504}
@@ -4716,7 +4700,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 劲地	472	VERB	merged	一个劲	mis-cut of 一个劲 + 地	{"劲地": 472}
 哈兰德	472	PROPN	review-drop		person name	{"哈兰德": 464, "哈兰 德": 5, "哈 兰德": 3}
 四千三百	472	NUM	number-drop			{"4300": 444, "四千三百": 20, "4,300": 8}
-太皇	472	NOUN	review-drop		cut piece of longer titles	{"太皇": 472}
 小杰	472	NOUN	review-drop		given name	{"小杰": 472}
 徐朗	472	NOUN	review-drop		character name	{"徐朗": 472}
 方志诚	472	NOUN	review-drop		character name	{"方志诚": 472}
@@ -5046,6 +5029,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 荣昌	448	NOUN	review-drop		District of Chongqing and company names; not nationally famous	{"荣昌": 448}
 赫	448	NOUN	review-drop		piece of a name	{"赫": 448}
 赵雅	448	PROPN	review-drop		person name	{"赵雅": 448}
+过	448	VERB	review-drop		Bare duplicate covering several keyed words (was keep: common standalone word)	{"过": 448}
 何炅	447	PROPN	review-drop		person	{"何炅": 447}
 吉格斯	447	PROPN	review-drop		person name (also a game character)	{"吉格斯": 447}
 塞纳	447	PROPN	review-drop		examples are the Toyota Sienna (car model drops); not plainly 塞纳河	{"塞纳": 447}
@@ -5087,12 +5071,12 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 海沧	444	NOUN	review-drop		district of Xiamen	{"海沧": 444}
 社厅	444	NOUN	merged	人社厅	cut-off piece of 人社厅	{"社厅": 444}
 苏萌	444	PROPN	review-drop		fictional character name	{"苏萌": 444}
+落	444	VERB	review-drop		Bare duplicate covering several keyed words (was keep: standalone verb, to fall)	{"落": 444}
 凤九	443	NOUN	review-drop		fictional character name	{"凤九": 443}
 十六七	443	NUM	review-drop		spelled approximate number	{"十六七": 443}
 周逸	443	NOUN	review-drop		person or character name	{"周逸": 443}
 地拉	443	NOUN	merged	拉	mis-cut adverbial 地 + verb 拉 (兴奋地拉), not 地拉那; the verb carries the counts	{"地拉": 443}
 大奶妹	443	NOUN	review-drop		vulgar slang driven by porn spam	{"大奶妹": 443}
-太平公主	443	NOUN	review-drop		historical person	{"太平公主": 443}
 弗雷德	443	PROPN	review-drop		person name (Fred)	{"弗雷德": 441, "弗 雷德": 2}
 恒通	443	NOUN	review-drop		minor company name	{"恒通": 443}
 洛璃	443	PROPN	review-drop		fictional character name	{"洛璃": 443}
@@ -5158,7 +5142,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 科曼	439	NOUN	review-drop		personal name	{"科曼": 439}
 萧朝	439	NOUN	review-drop		name or cut piece of a name	{"萧朝": 439}
 蒂亚戈	439	PROPN	review-drop		foreign person name	{"蒂亚戈": 438, "蒂亚 戈": 1}
-迁往	439	VERB	merged	迁	verb + 往 complement, transparent	{"迁往": 439}
 青浦区	439	PROPN	review-drop		Shanghai district, not nationally famous (calls 1 and 2)	{"青浦区": 439}
 飞奔而去	439	NOUN	review-drop		free phrase, not a word	{"飞奔而去": 439}
 中不足	438	NOUN	merged	美中不足	cut-off piece of the 成语 美中不足	{"中不足": 438}
@@ -5168,6 +5151,7 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 孟凡	438	NOUN	review-drop		personal name	{"孟凡": 438}
 权健	438	NOUN	review-drop		minor company and sports club	{"权健": 438}
 杨邪	438	PROPN	review-drop		character name	{"杨邪": 438}
+游	438	VERB	review-drop		Bare duplicate covering several keyed words (was keep: real standalone verb (swim, travel))	{"游": 438}
 第四十八	438	NUM	number-drop			{"第48": 235, "第四十八": 203}
 苏梦欣	438	PROPN	review-drop		character name	{"苏梦欣": 438}
 豪沃	438	NOUN	review-drop		truck brand, lesser product	{"豪沃": 438}
@@ -5362,7 +5346,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 景行	425	NOUN	review-drop		name in examples (桑景行) and a literary quote fragment; not everyday word	{"景行": 425}
 李可	425	PROPN	review-drop		person name	{"李可": 425}
 玄阴	425	NOUN	review-drop		piece of fictional sect and title names	{"玄阴": 425}
-疲于	425	VERB	merged	疲	verb + 于 mis-cut (rule 6)	{"疲于": 425}
 石井	425	NOUN	review-drop		minor place/surname	{"石井": 425}
 祺	425	PROPN	review-drop		name piece (传祺, 张建祺), not a standalone word	{"祺": 425}
 苏三	425	PROPN	review-drop		name, and other counts are cross-boundary mis-cuts	{"苏三": 425}
@@ -5453,7 +5436,6 @@ AC米兰	2675	PROPN	review-drop		Latin letters, sports club	{"AC 米兰": 2616, 
 袁家	420	NOUN	review-drop		surname + 家	{"袁家": 420}
 金泰熙	420	PROPN	review-drop		person name	{"金泰熙": 420}
 阿道夫	420	PROPN	review-drop		person name, also a minor brand	{"阿道夫": 420}
-〜起	419	X	merged	起	garbled form with tilde, written as 起	{"起": 419}
 三百一十二	419	NUM	number-drop			{"312": 414, "三百一十二": 5}
 丽都	419	PROPN	review-drop		minor hotel/place name	{"丽都": 419}
 云子	419	NOUN	review-drop		name; common sense rare, counts are names	{"云子": 419}

@@ -25,7 +25,7 @@
 台湾	keep	territory
 红	keep	red, ordinary word
 培训	keep	real word "training"
-云	keep	cloud, ordinary word
+云	merge:云#cloud	Bare duplicate tagged NOUN; the cloud noun is the keyed word, and nothing shows a separate literary "say" use (was keep: cloud, ordinary word)
 叶	keep	leaf, ordinary word
 安装	keep	real word "install"
 幸运	keep	real word "lucky"
@@ -63,7 +63,7 @@
 静	keep	real word quiet
 娱乐城	drop	casino spam, name-like facility
 加拿大	keep	country
-乐	keep	real word (joy/music), also surname
+乐	merge:乐#lè	Bare entry duplicates the keyed word; the example (乐享) is lè (was keep: real word (joy/music), also surname)
 天津	keep	municipality
 微博	keep	everyday platform
 成都	keep	major city
@@ -179,7 +179,7 @@
 盈	keep	real word (surplus, full), literary use
 癫痫	keep	named disease, real word
 顺	keep	real word (smooth, along)
-余	keep	real word (remainder, surplus)
+余	merge:余#surplus	Bare duplicate of the keyed word (was keep: real word (remainder, surplus))
 焊接	keep	ordinary word, to weld
 神通	keep	real word (supernatural power)
 陕西	keep	Chinese province
@@ -239,7 +239,7 @@
 百家乐	keep	generic word for the card game baccarat; real word despite gambling-spam examples
 盆	keep	real word "basin/pot", measure word
 婴	drop	bound character, occurs inside 婴儿, 男婴 (was keep: real word in compounds and formal prose "infant")
-蒙	keep	real word (cover, Mongolia abbreviation, 蒙受)
+蒙	merge:蒙#méng	Bare duplicate of the only keyed word listed (was keep: real word (cover, Mongolia abbreviation, 蒙受))
 孟	drop	surname (was keep: real word "eldest/first" in formal use and name element)
 江苏省	keep	Chinese province
 许可证	keep	ordinary word "permit"
@@ -1647,7 +1647,7 @@
 珍稀	keep	real adjective "rare, precious"
 江海	keep	real word "rivers and seas"; examples mixed but common sense present
 翻白眼	keep	ordinary verb phrase "roll one's eyes", segmenter's word
-虞	drop	name-only character in examples (surname/given name), no ordinary modern use
+虞	keep	The guide's own lemma, "worry" (逃亡之虞) (was drop: name-only character in examples (surname/given name), no ordinary modern use)
 东北地区	keep	major region name
 希拉里	drop	person name
 随心所欲	keep	成语
@@ -1839,7 +1839,7 @@
 防护罩	keep	real word "protective cover"
 嗤	keep	onomatopoeia/interjection in ordinary use
 南城	drop	minor place name (district)
-躬	drop	Essentially bound (鞠躬, 躬身), with no examples showing other use (was keep: real literary word "bow, personally")
+躬	keep	The guide's own lemma (鞠了躬) (was drop: Essentially bound (鞠躬, 躬身), with no examples showing other use (was keep: real literary word "bow, personally"))
 江泽民	drop	person name
 恼	keep	real word "annoyed, vexed"
 金融资产	keep	real term "financial assets"
@@ -2062,7 +2062,7 @@
 仪器设备	keep	real word, segmenter's cut
 宝山	drop	minor district name
 桌面壁纸	keep	real compound word, spammy examples but real
-布鲁斯	drop	person name
+布鲁斯	keep	Standard word for blues music; the labels give it as NOUN 5 of 8 times, though many examples are the name Bruce (was drop: personal name Bruce in the examples; "blues" is rare (was keep: Standard word for blues music; the labels give it as NOUN 5 of 8 times, though many examples are the name Bruce (was drop: person name)))
 兰州市	keep	provincial capital city
 小看	keep	real verb "to look down on"
 拉开帷幕	keep	established expression "to raise the curtain"
@@ -2195,7 +2195,7 @@
 呜	keep	onomatopoeia/interjection
 首府	keep	ordinary word capital of region
 令狐	drop	surname/name only
-侨	drop	bound morpheme (华侨, 侨民); examples are mostly names (was keep: real word in 华侨/侨民, used in formal prose)
+侨	keep	Standalone in formal or spoken use (老侨), per the labelled sentences (was drop: bound morpheme (华侨, 侨民); examples are mostly names (was keep: real word in 华侨/侨民, used in formal prose))
 忆	keep	real standalone character, memory, literary
 挑战者	keep	ordinary word
 桑拿	keep	ordinary word sauna
@@ -2416,7 +2416,7 @@
 阿龙	drop	person or character name
 剁	keep	real verb, "to chop"; 剁手 is common
 丧	keep	real word (mourning, 丧气, "depressed" slang)
-泳	drop	bound morpheme; the example is a loan compound (竞泳); no standalone use
+泳	keep	Stands alone when 游泳 is split (游一次泳) (was drop: occurs only inside words (游泳, 蛙泳, 泳池) (was keep: Stands alone when 游泳 is split (游一次泳) (was drop: bound morpheme; the example is a loan compound (竞泳); no standalone use)))
 制砂机	keep	real industrial noun, spammy examples do not matter
 后土	keep	established term for the earth deity and "earth" (皇天后土)
 令狐冲	drop	fictional character
@@ -2552,7 +2552,7 @@
 强迫症	keep	named disease/ordinary word
 流动人口	keep	segmenter's word
 蓄	keep	real standalone word (store up), literary/formal use
-鞠	drop	surname/name character, no ordinary standalone use
+鞠	keep	The guide's own lemma (鞠了躬) (was drop: surname or a piece of 鞠躬 (was keep: The guide's own lemma (鞠了躬) (was drop: surname/name character, no ordinary standalone use)))
 温家宝	drop	person name
 苏瑜浩	drop	person name
 重机枪	keep	real word
@@ -3252,7 +3252,7 @@
 洛阳市	keep	well-known city, one word as the release cut it
 鼓浪屿	keep	well-known landmark island
 一缕缕	keep	ordinary word "wisp by wisp"
-周	keep	ordinary word "week" and a surname
+周	drop	Bare entry is tagged as a name (surname or dynasty); the week word is already listed as 周#week, and merging would add name counts to it (was keep: ordinary word "week" and a surname)
 耽	keep	literary and formal standalone use (耽于 "indulge in")
 格力电器	keep	household-name company
 贞	drop	broken (呈 mis-written) and a given-name piece
@@ -3334,7 +3334,7 @@
 炭	keep	real standalone word, charcoal
 证券日报	keep	well-known national newspaper
 业务培训	keep	segmenter's word, ordinary vocabulary
-完	keep	real word, finish; common complement
+完	merge:完#comp	Bare duplicate of the only keyed entry listed (was keep: real word, finish; common complement)
 曜	drop	name/brand piece (天曜), rare alone
 阳光板	keep	real word, polycarbonate sheet; spammy but real
 宇智波	drop	fictional character/clan name from fan fiction
@@ -3809,7 +3809,7 @@
 李宇浩	drop	fictional character name
 盛况	keep	ordinary word "grand occasion"
 缅	drop	cut-off piece of 缅甸 / name fragment, examples are broken text
-北区	drop	minor place/district
+北区	keep	Ordinary noun for a north section or zone, as in the residential-estate example (was drop: minor place/district)
 心惊胆战	keep	established 成语
 榨油机	keep	real word (oil press), segmenter's cut
 胃镜	keep	real medical word (gastroscope)
@@ -5913,7 +5913,7 @@
 看起来	keep	ordinary phrase word
 齐	keep	adjective "neat, complete" and verb
 凡	keep	literary function word "every, all"
-讯	drop	bound form (本报讯, 通讯, 讯飞); no standalone modern use; the examples are compounds and names
+讯	keep	The guide's own lemma; used in news datelines (本报讯) (was drop: bound form (本报讯, 通讯, 讯飞); no standalone modern use; the examples are compounds and names)
 怀	keep	noun "bosom" and verb "harbour, be pregnant"
 众	keep	literary standalone "multitude, many" (寡不敌众, 观者甚众)
 世	keep	standalone in formal and literary use (问世, 名扬于世, 一生一世)
@@ -5943,7 +5943,7 @@
 灵	keep	standalone adjective (effective, 很灵)
 获	keep	formal-prose verb used alone (获奖, 获批)
 君	keep	real word (ruler, polite "you", -kun)
-荣	drop	mostly a name or compound piece
+荣	keep	The guide's own lemma (以…为荣) (was drop: mostly a name or compound piece)
 清洗	keep	ordinary verb or noun
 二〇〇八	drop	spelled-out year
 控	keep	standalone verb (控油, 控糖, 控住) and productive suffix (萝莉控)
@@ -5957,7 +5957,7 @@
 端	keep	standalone verb or noun (to carry, end)
 恒	keep	literary standalone "constant, always" (人恒爱之); a real word keeps even when the examples are names (恒大)
 二〇二〇	drop	spelled-out year
-谷	keep	standalone noun (valley, grain)
+谷	merge:谷#valley	Bare duplicate of the keyed word (was keep: standalone noun (valley, grain))
 虎	keep	standalone noun (tiger)
 二〇一九	drop	spelled-out year
 第五	keep	ordinal within 第一 to 第三十, stays
@@ -6022,7 +6022,7 @@
 池	keep	real word "pond, pool", seen in 内存池
 二〇〇〇	drop	digit-by-digit year
 保	keep	standalone verb "protect, guarantee" (保你满意)
-宇	drop	examples are the minor company name 天地华宇 (minor companies drop, so no merge); standalone 宇 is rare
+宇	keep	The guide's own lemma, "space, universe" (was drop: only inside words (宇宙, 庙宇) or names (was keep: The guide's own lemma, "space, universe" (was drop: examples are the minor company name 天地华宇 (minor companies drop, so no merge); standalone 宇 is rare)))
 兵	keep	real word "soldier"
 阵法	keep	real noun "battle formation"
 胡	keep	surname that is also an ordinary word (literary "why", 胡+V "recklessly"); surname examples don't decide
@@ -6257,7 +6257,7 @@
 炎	drop	bound suffix "inflammation" (发炎, 肺炎); no standalone modern use and no examples
 异	keep	standalone formal adjective/verb "different, differ" (异于常人, 无异)
 奔驰	keep	common verb "gallop" as well as the brand
-媒	drop	examples are pieces of 日媒/外媒 used for 媒体; standalone 媒 is rare and no single word carries the counts
+媒	keep	The guide's own lemma (我媒) (was drop: examples are pieces of 日媒/外媒 used for 媒体; standalone 媒 is rare and no single word carries the counts)
 液	drop	Bound morpheme with no standalone use shown (was keep: noun for liquid with its own dictionary word use (was drop: bound; only occurs inside compounds (液体, 血液); no examples))
 计	keep	standalone verb and noun "count; scheme" (不计成本, 以万计, 中计)
 险	keep	standalone adjective "dangerous, risky" (好险, 险些)
@@ -6282,7 +6282,7 @@
 殿下	keep	real title "Your Highness"
 宜	keep	standalone formal verb "should, be suitable" (不宜, 宜早不宜迟)
 丽	drop	name piece; only occurs inside words (美丽, 高丽); no standalone modern use
-检	drop	Clipped or bound form of 检查/检察, not a word on its own (was keep: real verb: to inspect (was drop: bound; only occurs inside compounds (检查, 体检)))
+检	keep	The guide's own lemma (应检尽检) (was drop: Clipped or bound form of 检查/检察, not a word on its own (was keep: real verb: to inspect (was drop: bound; only occurs inside compounds (检查, 体检))))
 针	keep	real standalone word/measure (needle, 打针)
 三国	keep	Three Kingdoms, era name / ordinary word
 绕	keep	real verb (to wind around, detour)
@@ -6449,7 +6449,7 @@
 扎	keep	real verb (扎马步, 扎针)
 除了…外	keep	construction headword with slots
 新手	keep	ordinary word
-纪	drop	no examples; modern use is only inside words (世纪, 纪律, 侏罗纪)
+纪	keep	The guide's own lemma (依纪依法) (was drop: no examples; modern use is only inside words (世纪, 纪律, 侏罗纪))
 战神	keep	ordinary word (god of war)
 淫	keep	a learner meets it in ordinary reading (富贵不能淫, 淫雨; news 卖淫, 淫秽); not a slur
 二点五	drop	spelled-out number built only from number words
@@ -6457,7 +6457,7 @@
 邓	drop	surname alone, counts are the name
 拦	keep	real verb (拦住, 拦下)
 撸	keep	ordinary slang verb (撸串, 撸猫) despite spam examples
-卷	keep	real noun, verb and measure word
+卷	drop	Bare duplicate covering several keyed words (was keep: real noun, verb and measure word)
 第二节	drop	ordinal + measure word glued, a number + measure drop
 贺	drop	surname, no standalone modern use
 跃	keep	standalone verb in formal prose (跃入水中, 一跃而起)
@@ -6505,7 +6505,7 @@
 一九九九	drop	digit-by-digit year
 妖族	keep	segmenter's word
 什么时候	keep	ordinary word; typo variant already merged
-籍	drop	bound in modern use (党籍, 国籍, 祖籍)
+籍	keep	The guide's own lemma, well attested (河南籍) (was drop: bound in modern use (党籍, 国籍, 祖籍))
 叔	keep	kinship term used on its own
 弯	keep	real word (bend; curve)
 热水	keep	ordinary word
@@ -6535,10 +6535,10 @@
 思	keep	literary standalone verb "think, long for" (学而不思, 思之再三); the particle tag is wrong
 丝丝	keep	real word, wisps / trace of
 西门	keep	common sense "west gate" shows in the examples (登高公园西门)
-嘉	drop	bound (嘉奖, 嘉宾) and a name piece
+嘉	keep	The guide's own lemma; literary "to commend" (was drop: The example is a piece of a company name (大嘉); standalone "fine, praise" is rare in modern use and the counts are mostly names (was keep: The guide's own lemma; literary "to commend" (was drop: bound (嘉奖, 嘉宾) and a name piece)))
 复	keep	literary adverb "again" (复又, 不复存在) and verb "reply" (请复)
 咋	keep	colloquial standalone interrogative "how/why", pronoun-like
-折	keep	real word (fold, discount, break) used on its own
+折	drop	Bare entry mixes 折#break and 折#fold, both listed (was keep: real word (fold, discount, break) used on its own)
 壁	keep	noun "wall", used alone in literary prose (壁上, 一壁 in the example)
 良	keep	standalone grade word (优、良、中、差) and literary adjective "good"
 小于	keep	ordinary word, "less than"
@@ -6583,7 +6583,7 @@
 摄	keep	standalone verb in photo credits (XX摄), as the examples show
 芯	keep	standalone noun "core, wick, chip" (表芯, 缺芯)
 益	keep	standalone literary noun/adverb "benefit; more" (益, 多多益善)
-孩	drop	bound; occurs inside 孩子, 小孩; no examples (was keep: dictionary standalone noun, used colloquially on its own (这孩真乖))
+孩	keep	The guide's own lemma (八孩) (was drop: bound; occurs inside 孩子, 小孩; no examples (was keep: dictionary standalone noun, used colloquially on its own (这孩真乖)))
 一点六	drop	spelled decimal number
 尸	keep	standalone noun (收尸, 一具尸); judged as a word, not by its spam examples
 驾	keep	measure word for vehicles and a literary verb (驾车, 大驾)
@@ -6716,7 +6716,7 @@
 修罗	keep	established Buddhist term for a class of beings (asura, 修罗场), not a person's name
 扬州	keep	well-known Chinese city
 大桥	keep	ordinary word
-大意	keep	ordinary word
+大意	merge:大意#dàyi	Bare examples show the "careless" reading (was keep: ordinary word)
 霜	keep	real word (frost) and a surname
 双臂	keep	ordinary word
 泥	keep	real word (mud)
@@ -6792,7 +6792,7 @@
 山庄	keep	ordinary noun: mountain villa (was drop: named facility feel, but common noun; question below)
 巧	keep	real standalone adjective (skillful, coincidental)
 一九九七	drop	digit-by-digit year
-堡	drop	no examples; occurs only inside words and names (城堡, 汉堡, place names)
+堡	keep	The guide's own lemma, "fort" (was drop: occurs only inside words and place names (was keep: The guide's own lemma, "fort" (was drop: no examples; occurs only inside words and names (城堡, 汉堡, place names))))
 孔子	drop	person; call 4 says people drop
 赫	drop	piece of a name
 中小	keep	the release's word (small and medium-sized: 中小城市, 中小学), not a mis-cut
@@ -6916,7 +6916,7 @@
 冬	keep	real word (winter), standalone in formal prose
 四级	keep	word in its own right (CET-4 exam, 四级调研员 civil-service grade), not a transparent number + measure
 伏	keep	real word (volt measure, to crouch)
-苑	drop	examples are all pieces of estate or personal names; bound in words like 文苑 (was keep: real noun (garden, park; 文苑); modern housing-estate suffix a reader meets constantly)
+苑	keep	The guide's own lemma; literary and estate-name noun (was drop: examples are all pieces of estate or personal names; bound in words like 文苑 (was keep: real noun (garden, park; 文苑); modern housing-estate suffix a reader meets constantly))
 企事业	keep	segmenter's word (established abbreviation 企业事业); doesn't cross a word boundary
 愁	keep	real verb (to worry)
 缘	keep	real word (fate, edge), literary use
@@ -7126,7 +7126,7 @@
 爹爹	keep	real word "dad" in ordinary use despite spam examples
 三家	drop	number + measure word glued; the calls confirm (call 8)
 五六	drop	spelled-out number, not core
-惠	drop	only a name piece and bound in modern use (恩惠, 实惠, 惠顾); no standalone sense in the examples
+惠	keep	The guide's own lemma; verb "to benefit" (was drop: only a name piece and bound in modern use (恩惠, 实惠, 惠顾); no standalone sense in the examples)
 二点四	drop	spelled-out decimal
 零点一	drop	spelled-out decimal
 桌椅	keep	segmenter's word, ordinary compound
@@ -7201,7 +7201,7 @@
 美乳	drop	adult jargon that web spam makes frequent
 黄山	keep	famous mountain landmark
 总面积	keep	ordinary word, segmenter's cut
-年期	drop	mis-cut pieces of 更年期 and number + 年期 tenor forms (一年期, 五年期), not a word on its own
+年期	keep	The guide's own lemma for loan and bond tenor (10年期) (was drop: mis-cut of number + 年 + 期 (一年期, 5年期) (was keep: The guide's own lemma for loan and bond tenor (10年期) (was drop: mis-cut pieces of 更年期 and number + 年期 tenor forms (一年期, 五年期), not a word on its own)))
 誉	keep	call 10: dictionary standalone literary use (誉之为, 毁誉), not only a piece of 荣誉
 光柱	keep	real word (light beam), not only game term
 惧	keep	used alone as a verb in formal prose (不惧险阻, 何惧); call 10
@@ -7241,7 +7241,7 @@
 二点一	drop	spelled decimal number beyond core words, also digits
 经营范围	keep	ordinary business term, segmenter's word
 歼	keep	standalone formal or military verb (全歼, 被歼) and fighter prefix (歼-20); real word
-植	drop	bound character (植物, 种植, 植入), no clear host word
+植	keep	The guide's own lemma; verb "to plant" (深植) (was drop: bound character (植物, 种植, 植入), no clear host word)
 态	drop	bound character (状态, 表态, 液态), no clear host word
 唔	keep	interjection
 咯	keep	sentence-final particle
@@ -7350,7 +7350,7 @@
 径	keep	real word (path), literary
 邀	keep	real word (invite)
 十月	keep	calendar name, month
-国安	drop	sports club name, though also state security
+国安	keep	Common sense "state security" is in everyday use, besides the club name (was drop: sports club name, though also state security)
 小雅	drop	a given name in porn-spam examples; the Shijing section title isn't a canonical schoolchild work
 砖	keep	real word (brick)
 猴	keep	real word (monkey)
@@ -7391,7 +7391,7 @@
 铅	keep	real word (lead, metal)
 一百零一	drop	spelled number beyond core
 冷热	keep	real word
-展现出	merge:展现	call 6: transparent verb + 出 complement
+展现出	keep	The guide's labels consistently give it as one verb (6 times), which wins over the older call 6 merge (was merge:展现: call 6: transparent verb + 出 complement)
 意想	keep	意想 is the release's cut, as in 意想不到
 抓捕	keep	real word
 大作	keep	real word (major work)
@@ -7610,7 +7610,7 @@
 关羽	drop	historical person name
 肉棒	drop	sex jargon made frequent only by spam
 殆尽	keep	established formal word "nearly exhausted" (现汉 entry); not a fragment
-中文网	drop	website name
+中文网	keep	Ordinary noun, "Chinese-language website", as the release cuts it (was drop: site-name template text (was keep: Ordinary noun, "Chinese-language website", as the release cuts it (was drop: website name)))
 被誉	drop	mis-cut 被 + 誉(为); the real unit 誉为 or 被誉为 crosses the cut
 咒	keep	real standalone word (curse, spell)
 大不	merge:大不了	cut-off piece of 大不了, which plainly carries the counts
@@ -7752,7 +7752,7 @@
 大喝一声	keep	segmenter's word, set phrase
 所指	keep	real word, ordinary vocabulary
 心得体会	keep	established fixed expression
-〜起	merge:起	garbled form with tilde, written as 起
+〜起	keep	construction with a slot (从〜起), where 〜 marks the slot and is not garbling (was merge:起: garbled form with tilde, written as 起)
 紧握	keep	real verb
 最新更新	keep	segmenter's word, ordinary vocabulary
 闯进	keep	real verb+complement word
@@ -7787,7 +7787,7 @@
 上山	keep	ordinary verb-object word
 枝	keep	real measure word and noun (branch)
 康熙	keep	era name
-警	drop	call 10: bound in modern use (警察, 报警, 火警), no examples
+警	keep	The guide's own lemma (警匪) (was drop: call 10: bound in modern use (警察, 报警, 火警), no examples)
 一九八五	drop	digit-by-digit year
 歇	keep	real standalone verb (rest)
 莉	drop	given-name character only
@@ -8253,7 +8253,7 @@
 必死无疑	keep	established fixed expression
 单机游戏	keep	ordinary compound word, segmenter's cut
 成本低	keep	the release's cut, a constituent of whole words, not a mis-cut
-呈现出	merge:呈现	transparent verb + 出 complement (call 6)
+呈现出	keep	The guide's labels consistently give it as one verb (7 times), which wins over the older call 6 merge (was merge:呈现: transparent verb + 出 complement (call 6))
 银光	keep	real word "silvery light"
 一文	keep	fixed usage 《…》一文 "the article", also 一文钱 and 一文不值; not number + measure word
 四点三	drop	spelled number, written 4.3
@@ -8328,7 +8328,7 @@
 九州	keep	classical name for China, also Kyushu; established word
 授	keep	real literary verb "confer, teach" (授之以渔)
 清热	keep	ordinary TCM term, 'clear heat'
-服	keep	standalone word (服药, 不服, 我服了)
+服	merge:服#fú	Bare duplicate; the example (server) is fú (was keep: standalone word (服药, 不服, 我服了))
 鼓楼	keep	common noun "drum tower" in everyday use and shown in the examples (钟楼和鼓楼)
 一九七〇	drop	digit-by-digit year
 手淫	keep	ordinary adult word met in reading
@@ -8621,7 +8621,7 @@
 走低	keep	ordinary finance verb
 三分之二	drop	spelled-out fraction built only of number words
 尿道炎	keep	named disease
-机率	merge:几率	variant spelling of 几率
+机率	keep	Established word with its own reading (jīlǜ), not just a character variant of 几率 (was merge:几率: Taiwan variant spelling of 几率 (was keep: Established word with its own reading (jīlǜ), not just a character variant of 几率 (was merge:几率: variant spelling of 几率)))
 河东	keep	ordinary directional word "east of the river" (三十年河东三十年河西, 河东狮吼) and historical region; the district counts don't make it a name only
 菏泽	keep	prefecture-level city
 大乱	keep	real word (great chaos)
@@ -8915,7 +8915,7 @@
 九点九	drop	spelled number, not a core number
 人事部	keep	ordinary word (HR department)
 宝鸡	keep	well-known city in Shaanxi
-环球网	drop	news website, not a household-name platform
+环球网	keep	Nationally known news outlet that readers meet by name (was drop: news website, not a household-name platform)
 阴囊	keep	ordinary anatomical word
 亚泰	drop	minor company and football club name (call 3: clubs drop)
 十级	drop	number + measure word (call 8)
@@ -9568,7 +9568,7 @@
 不严	keep	word of the cut (密封不严, 监管不严), not a cross-boundary mis-cut
 受让	keep	ordinary legal/business verb
 权证	keep	finance word, ordinary vocabulary
-着	keep	particle
+着	drop	Bare entry mixes keyed words (着#zhe, 着#comp) (was keep: particle)
 九层	drop	number + measure glued
 代会	merge:党代会	cut-off piece; every example is 党代会
 会后	keep	ordinary word (after the meeting)
@@ -10056,7 +10056,7 @@
 秘笈	merge:秘籍	variant spelling of 秘籍 (was keep: real word, common variant of 秘籍, lemmatiser's own entry)
 南华	drop	name piece, minor name
 揭阳	keep	prefecture-level city in Guangdong (call 1)
-澡	merge:洗澡	piece of the separable verb 洗澡 (洗个澡, 洗澡澡)
+澡	keep	Stands alone when 洗澡 is split (洗个澡, 十次澡) (was merge:洗澡: piece of the separable verb 洗澡 (洗个澡, 洗澡澡))
 重汽	drop	piece of 中国重汽; not a household-name company
 飞虎	drop	counts are names and drama titles; no common standalone sense
 八荒	keep	real literary word "the eight wildernesses" (横扫八荒); the spam business name doesn't matter
@@ -10243,7 +10243,7 @@
 紧咬	keep	real verb "bite tight / keep close", used figuratively (紧咬比分)
 克不	drop	mis-cut of the spun-text 不克不及, crosses a word boundary
 数十丈	drop	number + measure glued
-游	keep	real standalone verb (swim, travel)
+游	drop	Bare duplicate covering several keyed words (was keep: real standalone verb (swim, travel))
 陕	drop	province abbreviation piece, not a word alone
 伙	keep	real word (group, mess; measure word)
 前十名	drop	number + measure phrase glued
@@ -10548,7 +10548,7 @@
 灵阵	keep	segmenter's word, a common noun of genre fiction ("spirit formation"); not a name, spam or code
 克斯	drop	piece of transliterated name
 大荒	drop	counts are mainly fiction settings and titles; the common sense is rare (was keep: real literary word ("great wilderness", the 山海经 setting), and the first example uses it)
-资讯网	drop	generic website name template
+资讯网	keep	Release's one-word cut with the bound ending 网; a common noun (was drop: site-name template text (was keep: Release's one-word cut with the bound ending 网; a common noun (was drop: generic website name template)))
 金甲	keep	real word "golden armour"
 万宝	drop	counts are names (万科/宝能 dispute, 万宝粮油 firm); common sense rare
 东街	drop	minor street name
@@ -10639,7 +10639,7 @@
 土系	keep	segmenter's word, common noun (earth element type; also soil series); not junk
 太上老君	drop	mythological name
 摘星	keep	ordinary word (hotel 摘星 "lose its star rating", figurative 摘星揽月)
-水城	drop	piece of the gambling-spam name 威尼斯水城; the counts are not the common sense
+水城	keep	Common noun ("water city"); a real word keeps even when spam supplies the examples (was drop: piece of the gambling-spam name 威尼斯水城; the counts are not the common sense)
 港区	keep	generic common noun "port area" (集装箱港区); not a place name and not junk
 觉察到	merge:觉察	call 6: transparent verb + 到 complement
 质监局	keep	established abbreviation for state quality supervision bureau, ordinary vocabulary
@@ -11357,7 +11357,7 @@
 洒下	keep	segmenter's word, verb+complement still a word
 病死	keep	ordinary word "die of illness"
 科贸	drop	piece of school and company names, not ordinary vocabulary
-网路	merge:网络	Taiwan variant of 网络
+网路	keep	Established Taiwan word with its own reading, treated by the guide as its own lemma (was merge:网络: Taiwan form of 网络 (was keep: Established Taiwan word with its own reading, treated by the guide as its own lemma (was merge:网络: Taiwan variant of 网络)))
 赤壁	keep	well-known landmark and battle site
 飞入	keep	segmenter's word, verb+complement
 飞马	keep	ordinary word "swift horse / galloping", common sense in examples
@@ -11475,7 +11475,7 @@
 苗苗	drop	given name
 切不	merge:切不可	mis-cut; 切不可 carries the counts in every example
 利亚	drop	cut piece of transliterated name
-同〜一起	drop	template pattern, not a real unit
+同〜一起	keep	Frame construction, a release unit (rule 30) (was drop: template pattern, not a real unit)
 王氏	drop	surname form (was keep: real word (Mrs. Wang / Wang clan))
 立身	keep	real word (establish oneself)
 重者	keep	real word in 轻者…重者 construction
@@ -13419,7 +13419,7 @@
 四项	drop	number + measure word
 汪汪	keep	real onomatopoeia (汪汪叫, 泪汪汪)
 刷蛋器	drop	lottery-spam tool
-国务	merge:国务院	cut-off piece of 国务院
+国务	keep	Dictionary word meaning state affairs (rule 26) (was merge:国务院: cut-off piece of 国务院)
 定位胆	drop	lottery-spam jargon
 无赦	keep	literary word, fixed in 杀无赦
 新浪博客	keep	well-known blog platform
@@ -14048,7 +14048,7 @@
 基建投资	keep	release's cut word
 大片大片	keep	reduplicated adjective phrase as release's cut, real usage
 捧起	keep	lexicalised verb + complement
-描绘出	merge:描绘	transparent verb + 出 mis-cut
+描绘出	keep	The guide's labels give it as its own lemma (3 times), treated like 呈现出 and 展现出 (was merge:描绘: transparent verb + 出 mis-cut)
 答记者问	keep	established fixed expression
 红山	drop	minor place
 艺兴	drop	given name piece
@@ -14394,7 +14394,7 @@
 混用	keep	real verb (mix use)
 老舍	drop	person
 肉盾	keep	common word (tank, meat shield) in wide use
-迁往	merge:迁	verb + 往 complement, transparent
+迁往	keep	lexicalised verb meaning "move to", used as the release's one-word cut (was merge:迁: verb + 往 complement, transparent)
 风冷	keep	real technical word (air cooling)
 中军	keep	historical military term, ordinary word
 出户	merge:足不出户	All examples are the cut-off idiom 足不出户
@@ -18672,7 +18672,7 @@ G20峰会	drop	contains Latin letters and digits
 人在	drop	mis-cut across words
 全权负责	keep	adverb + verb, the release's cut
 漠北	keep	major historical region
-疲于	merge:疲	verb + 于 mis-cut (rule 6)
+疲于	keep	Lexicalised like 忙于 and 善于 (疲于奔波, 疲于应付); the labels give it as its own lemma (was merge:疲: verb + 于 mis-cut (rule 6))
 百世	keep	household-name express company (rule 3)
 色鬼	keep	ordinary word, not a slur
 轻轻叹	merge:叹	mis-cut holding whole word 叹(气)
@@ -19840,7 +19840,7 @@ G20峰会	drop	contains Latin letters and digits
 嫌弃	keep	ordinary verb, to dislike or look down on
 肺	keep	real word, lung
 征#levy	keep	keyed word, to levy
-转	keep	real word, to turn
+转	drop	Bare entry mixes 转#zhuǎn and 转#zhuàn, both listed (was keep: real word, to turn)
 奇#jī	keep	odd (of numbers) or a remainder, in literary use
 押	keep	real word, to detain or leave as deposit
 谱	keep	real word, score, chart or 靠谱
@@ -19958,7 +19958,7 @@ G20峰会	drop	contains Latin letters and digits
 南瓜	keep	pumpkin
 煎	keep	standalone verb "pan-fry"
 妨	merge:不妨	cut-off piece of 不妨 in the example
-散	keep	standalone word "scatter, disperse"
+散	merge:散#sàn	Bare duplicate of the keyed word (was keep: standalone word "scatter, disperse")
 卵	keep	standalone noun "egg, ovum"
 朽	keep	standalone word "rot, decay", though the examples show 不朽
 漫不经心	keep	成语
@@ -19976,7 +19976,7 @@ G20峰会	drop	contains Latin letters and digits
 文革	keep	historical era (Cultural Revolution) a reader meets often
 林允儿	drop	person name
 碱	keep	real standalone word (alkali)
-来	keep	common standalone word; no examples (call 10)
+来	drop	Bare entry mixes several keyed words (was keep: common standalone word; no examples (call 10))
 锯	keep	real word (saw, to saw)
 钓	keep	real word (to fish)
 悉数	keep	real word (all, entirely); PROPN tag is wrong
@@ -20127,7 +20127,7 @@ G20峰会	drop	contains Latin letters and digits
 陈飞	drop	person name
 勇士队	drop	sports club name
 氢	keep	hydrogen, a standalone element word
-发	keep	very common standalone verb and measure word
+发	merge:发#fā	Bare duplicate of the only keyed entry listed (was keep: very common standalone verb and measure word)
 外滩	keep	famous landmark, the Bund
 陈风	drop	person or character name
 中品	keep	real word, middle grade
@@ -20261,7 +20261,7 @@ G20峰会	drop	contains Latin letters and digits
 陈平	drop	person name
 亚搏	drop	gambling site name, spam
 平顺	keep	ordinary word, "smooth"
-烟	keep	standalone word, "smoke, cigarette"
+烟	drop	Bare duplicate covering several keyed words (was keep: standalone word, "smoke, cigarette")
 陈道临	drop	person name
 爱和	drop	mis-cut of 爱 + 和 (or 爱喝 typo)
 合成树脂	keep	real term, "synthetic resin"
@@ -20295,7 +20295,7 @@ G20峰会	drop	contains Latin letters and digits
 唐天豪	drop	fictional character name
 铝合金门	merge:铝合金	mis-cut across 门窗 in 铝合金门窗; 铝合金 carries the meaning
 洛天	drop	fiction character name
-系	keep	standalone word (department; system)
+系	drop	Bare duplicate covering several keyed words (was keep: standalone word (department; system))
 万幸	keep	ordinary word, "very lucky"
 叶云	drop	character name
 吴放歌	drop	person or character name
@@ -20338,7 +20338,7 @@ G20峰会	drop	contains Latin letters and digits
 提单	keep	ordinary trade term, bill of lading
 沐辰	drop	given name
 张烨	drop	person name
-稽	drop	no examples; in modern use occurs mainly inside words (稽查, 滑稽)
+稽	keep	Literary verb used on its own (was drop: no examples; in modern use occurs mainly inside words (稽查, 滑稽))
 博览	keep	real word (read widely, 博览群书; exhibition)
 汉大利亚	merge:汉	broken lemma; every occurrence is written 汉
 仁爱	keep	ordinary word, benevolence
@@ -20589,7 +20589,7 @@ G20峰会	drop	contains Latin letters and digits
 林安然	drop	person name
 陆战	keep	ordinary word, land warfare
 龙蛇	keep	dictionary word, dragons and snakes, as in 龙蛇混杂
-上	keep	core localiser and verb; the PROPN tag does not change this
+上	drop	Bare duplicate covering several keyed words (was keep: core localiser and verb; the PROPN tag does not change this)
 大小不一	keep	fixed expression, varying in size
 徐仙	drop	character name
 高珏	drop	character name
@@ -20603,7 +20603,7 @@ G20峰会	drop	contains Latin letters and digits
 陈轩	drop	character name
 鲁修斯	drop	character name (Lucius)
 胡杨	keep	common tree name (desert poplar), though the sampled examples are a person
-同人	keep	standard dictionary headword, also written 同仁
+同人	merge:同仁	All counts are written 同仁, which is listed (was keep: standard dictionary headword, also written 同仁)
 瑞风	drop	car model
 铝制	keep	ordinary word, made of aluminium
 张恒	drop	person name
@@ -20872,7 +20872,7 @@ G20峰会	drop	contains Latin letters and digits
 达内	drop	minor training company
 张绣	drop	person name
 李逸帆	drop	person name
-表	keep	common standalone word (watch, table, to express)
+表	drop	Bare duplicate covering several keyed words (was keep: common standalone word (watch, table, to express))
 叶欢瑜	drop	character name
 赵虎	drop	person name
 汉室	keep	dynastic term, the Han imperial house
@@ -21156,7 +21156,7 @@ G20峰会	drop	contains Latin letters and digits
 石英表	keep	ordinary word, quartz watch
 维修部	keep	ordinary word, repair department
 苏杭	keep	established short form for the cities Suzhou and Hangzhou
-过	keep	common standalone word
+过	drop	Bare duplicate covering several keyed words (was keep: common standalone word)
 吉格斯	drop	person name (also a game character)
 布娃娃	keep	ordinary word, rag doll
 张大嘴巴	keep	common expression, release's cut
@@ -21186,7 +21186,7 @@ G20峰会	drop	contains Latin letters and digits
 杨康	drop	fictional character or person name
 漏网之鱼	keep	成语
 苏萌	drop	fictional character name
-落	keep	standalone verb, to fall
+落	drop	Bare duplicate covering several keyed words (was keep: standalone verb, to fall)
 周逸	drop	person or character name
 弗雷德	drop	person name (Fred)
 洛璃	drop	fictional character name
@@ -21468,7 +21468,7 @@ G20峰会	drop	contains Latin letters and digits
 发丝	keep	ordinary noun, strand of hair
 一站式	keep	real word, "one-stop"
 全本	keep	real word (complete edition), even if the examples are site template text
-反映出	merge:反映	transparent verb + 出 (call 6)
+反映出	keep	The guide's labels give it as its own lemma 20 times, which wins over the older call 6 merge (was merge:反映: transparent verb + 出 (call 6))
 从严治党	keep	established fixed expression
 人妻	keep	established word for a married woman, met in entertainment and internet writing (was drop: adult-spam term, made frequent by porn text)
 灵儿	drop	given name
@@ -21542,7 +21542,7 @@ G20峰会	drop	contains Latin letters and digits
 不足之	merge:不足之处	Cut-off piece of 不足之处
 七阶	drop	Number plus rank measure
 大亏	keep	Whole word "big loss" (吃大亏)
-小五	drop	Nickname or character name
+小五	keep	School-year term (primary five) used as a noun (was drop: Nickname or character name)
 火凤	drop	counts are mainly fictional character names; common sense is rare
 刹时	merge:霎时	variant spelling of 霎时
 王级	keep	genre rank noun, kept as web-fiction vocabulary
@@ -21729,7 +21729,7 @@ G20峰会	drop	contains Latin letters and digits
 首都机场	drop	named facility
 古魔	keep	genre common noun, not a name
 翼虎	drop	car model name
-导报	drop	piece of regional newspaper titles
+导报	keep	Common noun element for a newspaper type, cut as its own word by the guide (was drop: piece of regional newspaper titles)
 条件者	merge:条件	mis-cut of 符合条件 + 者
 热热	merge:热	reduplication of the adjective 热
 百战	keep	the release's cut, "many battles", as in 身经百战 and the verse example; not a broken word
@@ -21771,7 +21771,7 @@ G20峰会	drop	contains Latin letters and digits
 源力	keep	genre common noun
 孙尚香	drop	person or game character
 赛亚	drop	cut piece of names (赛亚人, 以赛亚)
-配戴	merge:佩戴	variant spelling of 佩戴
+配戴	keep	Dictionary headword in current use for wearing glasses, masks and the like; the labels keep it apart from 佩戴 (was merge:佩戴: variant spelling of 佩戴)
 酷讯	drop	minor website and company name
 龙渊	drop	proper name, no common sense in use
 一〇	drop	spelled number beyond the core words
@@ -21851,7 +21851,7 @@ G20峰会	drop	contains Latin letters and digits
 冥神	keep	web-fiction common noun, "underworld god"
 逆战	drop	game title in most uses
 劲地	merge:一个劲	mis-cut of 一个劲 + 地
-太皇	drop	cut piece of longer titles
+太皇	keep	Historical title element (call 5) (was drop: cut piece of longer titles)
 小杰	drop	given name
 护山	keep	real word "guard the mountain", as in 护山大阵
 金三	drop	mis-cut from 摸金 + 三人组
@@ -21938,7 +21938,7 @@ G20峰会	drop	contains Latin letters and digits
 海沧	drop	district of Xiamen
 十六七	drop	spelled approximate number
 大奶妹	drop	vulgar slang driven by porn spam
-太平公主	drop	historical person
+太平公主	keep	Name that is also an everyday slang term, shown in the examples (was drop: historical person)
 纽曼	drop	foreign surname
 中钉	merge:眼中钉	cut-off piece of 眼中钉
 圣族	drop	name of a fictional race
@@ -22501,3 +22501,8 @@ G20峰会	drop	contains Latin letters and digits
 百万	drop	spelled number built only from number words, not in the core set
 千百	keep	dictionary word for an indefinite "hundreds and thousands", not a spelled figure
 千兆	keep	ordinary technical word (gigabit)
+# 2026-12-24 label check: removed words the labelled sentences use as lemmas, and words listed twice (bare beside keyed, two spellings)
+分子	drop	Bare entry mixes 分子#fènzǐ and 分子#fēnzǐ
+干吗	merge:干嘛	Same word in two spellings; 干嘛 is the more frequent in the labels and text
+人家	drop	Bare entry mixes 人家#rénjia and 人家#rénjiā
+起	drop	Bare duplicate covering several keyed words
