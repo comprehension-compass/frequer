@@ -41,6 +41,9 @@ count there to save hours of counting. The passes had read about 28 of their 35 
 file is thinner; comparing 110 early with 110 late shards gave 1.5 % at 20,000 and 5.4 % at 40,000, no worse than
 two random halves. The 2026-11 list was counted on 1,382.7 million tokens.
 
+**Known leftover:** *del* (rank 8,243) is the contraction of *de* and *el*, kept apart only when capitalised. It was
+found after the list was loaded; the review file now merges it into *de* for the next build.
+
 ## Files
 
 - `removed.tsv`: every word taken off, with its count, how it went, where the count went and why. To put one back,

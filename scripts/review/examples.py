@@ -76,7 +76,9 @@ def sample_lines() -> Iterator[tuple[str, str]]:
 
 # A language that lower-cases its forms (de) must be searched in lower case too, or a capitalised noun never matches.
 lower = load_manifest(cfg["lang"]).language.lowercase_forms
-MAX_LINES = 12  # candidate lines per lemma, each from a different document
+# Config "example_lines" and "example_chars" bound the work of a long queue: candidate lines per lemma, each from a
+# different document, and the longest line taken.
+MAX_LINES, MAX_CHARS = int(cfg.get("example_lines", 12)), int(cfg.get("example_chars", 300))
 cand: dict[int, set[str]] = defaultdict(set)
 lines: dict[int, str] = {}
 
@@ -99,7 +101,7 @@ if cfg.get("join", " "):
                     by_word[hit.group()].append((written, q["lemma"]))
     from_docs: dict[str, set[str]] = defaultdict(set)
     for li, (doc, line) in enumerate(sample_lines()):
-        if len(line) > 300:
+        if len(line) > MAX_CHARS:
             continue
         searched = line.lower() if lower else line
         for word in set(WORD.findall(searched)) & by_word.keys():
@@ -122,7 +124,7 @@ else:
             i = text.find(f)
             while i >= 0 and n < MAX_LINES:
                 li = bisect.bisect_right(starts, i) - 1
-                if docs[li] not in seen and len(texts[li]) <= 300:
+                if docs[li] not in seen and len(texts[li]) <= MAX_CHARS:
                     seen.add(docs[li])
                     add(li, texts[li], q["lemma"])
                     n += 1
