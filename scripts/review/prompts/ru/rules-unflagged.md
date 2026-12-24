@@ -6,6 +6,32 @@ decide what happens to it. The screener's note is a hint, not a verdict; most of
 
 **Decisions** (exactly one per lemma): `keep`, `drop`, `merge:<lemma>` or `pending-names`, as in the flagged rules.
 
+**What the lemmatiser guide gives its own lemma** (guide v3.90, 2026-12-24; it wins over any older example or
+decision). The test: a word that dictionaries list as its own headword and learners learn as a separate word is a
+lemma. Nothing is reduced to a root for its own sake. So these are right as they stand, `keep`:
+- **Diminutives** dictionaries list and learners meet: водичка, песенка, минутка, листочек, птичка, котик, ручка,
+  сынок, папочка, детки, денёк, молоденький, миленький, частенько. Only one-off forms merge into the base (работка →
+  работа, ручонка → рука, рыженький → рыжий).
+- **люди, дети, родители**; plurals with their own meaning (деньги, часы, войска, средства, сведения, власти, рамки,
+  отношения, выборы, переговоры, данные, учения, стихи, выходные, нравы, беспорядки). Волосы and показания merge into
+  the singular.
+- **Participles that name a quality or a person**, as dictionaries list them: известный, открытый, уверенный,
+  заинтересованный, подходящий, соответствующий, впечатляющий, вдохновляющий, пугающий, раздражающий, растерянный,
+  упрощённый, расширенный, ускоренный, обучающий, чистящий, скрытый, запутанный, одетый; пострадавший, погибший,
+  обвиняемый, заключённый, желающий, военнослужащий, окружающий; случившееся, происходящее, сказанное, будущее,
+  мороженое. A participle that only says what was done merges into its verb (установленный → установить, указанный →
+  указать, существующий → существовать, имеющийся → иметься). With не- written on it, it is a word of its own
+  (неподтверждённый), and so is an adverb joined to a participle (вышеупомянутый, дорогостоящий).
+- **Learner forms**: лучше, хуже, больше, меньше, старше, младше, выше, ниже, дальше, раньше, позже, чаще, реже, более,
+  менее, ранее, позднее, далее, скорее; лучший, худший, больший, меньший, ближайший, старший, младший, высший,
+  наибольший, малейший; рад, должен, нужен, нужно, согласен, виден, прав, намерен, каков; ничего, нечего, некого,
+  всего; вечером, утром, ночью, днём, летом, зимой, осенью, весной, шёпотом, родом, дорогой, чудом, молча, шутя;
+  видно, слышно, похоже, разумеется, значит; здравствуйте, пожалуйста, извините.
+- **Every case form of a personal pronoun**: я, меня, мне, мной, ты, тебя, тебе, тобой, он, его, ему, им, нём, она, её,
+  ей, оно, мы, нас, нам, нами, вы, вас, вам, вами, они, их, ими, себя, себе, собой. Also это, то, всё, весь.
+- An impersonal word in -о ("it is hard") is the adjective (трудный), but the adverb (быстро, хорошо, громко) is its
+  own lemma.
+
 **The lemmatiser's conventions stand.** Aspect partners are separate lemmas (делать, сделать); -ся verbs are
 their own lemma (учиться); feminine nouns for people are their own lemma (учительница); plural-only nouns and
 plurals with their own meaning stay plural (деньги, часы, власти, данные); lexicalised participles keep their
@@ -53,7 +79,7 @@ loans keep; abbreviations and unit symbols drop; inflected forms `merge:` their 
    word is logged for the lemmatiser. All-caps lemmas with no examples follow the same majority rule only when
    one reading is plain (МИРА → мир); otherwise `drop`.
 13. Comparatives, по- comparatives (побыстрее), substantivised adjectives (слагаемое, числительное) and
-   participles follow the lemmatiser guide (comparatives under the positive adjective; participles under their
+   participles follow the lemmatiser guide (comparatives under the positive adjective, except the learner forms; participles under their
    verb unless lexicalised, with terminological ones such as профилированный, истекший kept as adjectives).
 14. Currency spellings follow the dictionary: иена (`merge:иена` from йена/Йен).
 

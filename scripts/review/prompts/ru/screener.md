@@ -14,6 +14,13 @@ Below are lemmas (lemma, POS tag, how it is written in text). Most are fine. Lis
 - names: people and characters, companies, brands, products, websites, works, teams, facilities, and place names
   (a place name is a suspect so that it is routed to the place-name list);
 - abbreviations and unit symbols (г, руб, кг, шт), codes, spam, casino or template text.
+Do NOT list these, which the lemmatiser guide gives their own lemma: diminutives dictionaries list (водичка, минутка,
+птичка, сынок); люди, дети, родители; participles that name a quality or a person (впечатляющий, растерянный,
+упрощённый, пострадавший, окружающий, случившееся); forms learned as words (лучше, раньше, лучший, ближайший, рад,
+должен, прав, ничего, всего, вечером, зимой, видно, похоже); the case forms of personal pronouns (меня, мне, его, ей,
+себе); adverbs in -о (быстро, громко).
+A lemma marked `(unit)`, `(homograph key)` or `(learnable name)` is the release's own entry: list it only if it is
+clearly broken, such as a phrase that is not Russian or that holds a stray piece.
 Do NOT list ordinary words, established loans, both aspect partners of a verb (делать, сделать), -ся verbs,
 feminine nouns for people (учительница), plural-only nouns (деньги, сутки, власти), lexicalised participles
 (известный, бывший), nationally famous institutions (Госдума, МВД, ООН), acronyms used as words (ДТП, СМИ, ВУЗ),

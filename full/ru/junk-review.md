@@ -135,3 +135,9 @@ capitalised common words 1,481; participles 1,467; cut-off lemmas 1,374; adjecti
   republics stay ignored, mid-tier US states stay out) and mid-tier US cities not learnable (Атланта, Хьюстон,
   Даллас, Сиэтл and others set to ignore). Rebuilt: 40,351 entries (40,000 + 351 names), sha256 `9d799214…`, at
   Honeyeater reference `4f45296`.
+
+## Second list, lemma release 1.15.0 (2026-12-24)
+
+The rules files follow guide v3.90: dictionary-listed diminutives, люди / дети / родители, quality and person
+participles, the learner forms and the personal pronouns' case forms keep their own lemma. Call 13 and the round-1
+diminutive rule are narrowed accordingly. The check is `docs/JUNK-CHECK.md`: every entry is read.
