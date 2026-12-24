@@ -226,7 +226,7 @@
 профилактик	merge:профилактика	cut-off/misspelt lemma, noun is профилактика
 Светлана	drop	first name
 Екатерина	drop	first name
-ТВ	merge:телевидение	abbreviation with an obvious one-word full form (was keep: acronym used as ordinary word (television))
+ТВ	keep	everyday abbreviation (was merge:телевидение: abbreviation with an obvious one-word full form (was keep: acronym used as ordinary word (television)))
 алименты	keep	plural-only noun with own meaning
 Любовь	merge:любовь	forms are all lower-case common noun (was keep: common word любовь (capitalised variant) with everyday sense; all forms lower-case)
 Газпром	keep	household-name state company people refer to by name, same precedent
@@ -1017,14 +1017,14 @@
 Диана	drop	first name, company or brand use
 общем-то	merge:в общем-то	fragment of the phrase в общем-то
 Улан-Удэ	pending-names	city
-Христов	merge:Христос	possessive adjective of Христос (Рождество Христово) (was drop: surname or possessive form of a name)
+Христов	keep	dictionary possessive adjective, religious vocabulary (was merge:Христос: possessive adjective of Христос (Рождество Христово) (was drop: surname or possessive form of a name))
 духовый	merge:духовой	misspelt ending; духовой is the written lemma
 Манчестер Юнайтед	drop	sports club
 Чувашия	pending-names	region
 коктейльй	merge:коктейль	garbled lemma
 линейк	merge:линейка	cut-off lemma
 Зеленский	drop	person surname
-соединённый	merge:соединить	non-lexicalised participle (short forms соединены/соединена); Соединённые Штаты is a separate name
+соединённый	keep	part of Соединённые Штаты, usually given its own lemma by annotators (was merge:соединить: non-lexicalised participle (short forms соединены/соединена); Соединённые Штаты is a separate name)
 МИД РФ	keep	national institution
 пряжя	merge:пряжа	misspelt lemma
 Виктор Янукович	drop	person name
@@ -3926,7 +3926,7 @@ Financial Times	drop	foreign newspaper, Latin script
 сервитут	keep	real legal term
 синдром Дауна	keep	established medical term, multi-word unit
 удобний	merge:удобный	comparative удобней of удобный
-АССР	drop	generic Soviet administrative category, no examples (was keep: Soviet acronym used as an ordinary word for a type of republic in history texts)
+АССР	keep	historical state unit, like УССР (was drop: generic Soviet administrative category, no examples (was keep: Soviet acronym used as an ordinary word for a type of republic in history texts))
 Ани	drop	personal name
 Арсений Яценюк	drop	person
 ЗП	drop	abbreviation with no examples and several readings (was merge:зарплата: common abbreviation of зарплата)
@@ -9813,27 +9813,27 @@ Wall Street Journal	drop	Latin-script foreign title
 промаох	merge:промах	garbled plural lemma
 профессорско-преподавательскый	merge:профессорско-преподавательский	misspelt ending
 # suspects 1 (two screeners over 33,981 unflagged keeps; unflagged rules)
-собой	merge:себя	instrumental of себя
+собой	keep	case form of a personal pronoun, kept by the guide (was merge:себя: instrumental of себя)
 ничего	keep	pronoun/adverb with its own lexicalised uses ("not bad", "fine"); function words keep their own lemmas, and this is not a broken case form
-тебя	merge:ты	oblique case of ты
-тебе	merge:ты	oblique case of ты
-нужен	merge:нужный	short forms of нужный
-расположенный	merge:расположить	participle, mostly short forms, not lexicalised
-нём	merge:он	oblique case of он, missing ё
-ими	merge:они	oblique case of они
+тебя	keep	case form of a personal pronoun, kept by the guide (was merge:ты: oblique case of ты)
+тебе	keep	case form of a personal pronoun, kept by the guide (was merge:ты: oblique case of ты)
+нужен	keep	listed learner form (was merge:нужный: short forms of нужный)
+расположенный	keep	lexicalised as "located", a word learners meet on its own; current annotators always give it its own lemma (was merge:расположить: participle, mostly short forms, not lexicalised)
+нём	keep	case form of a personal pronoun, listed in the guide (was merge:он: oblique case of он, missing ё)
+ими	keep	case form of a personal pronoun, listed in the guide (was merge:они: oblique case of они)
 легкий	merge:лёгкий	е spelling of лёгкий, and ё is always written; the "lungs" forms (лёгкие) are the minority word, logged for the lemmatiser
 ООО	keep	everyday acronym
-вами	merge:вы	oblique case of вы
+вами	keep	case form of a personal pronoun (was merge:вы: oblique case of вы)
 определенный	merge:определённый	е spelling of определённый
 характеристик	merge:характеристика	plural/oblique form, nominative singular is the lemma
-тем	merge:тот	case form of тот/то, not a personal pronoun (was keep: the majority reading is the lemma's own тем (тем более, чем… тем), and a function word keeps its own lemma; the minority word темам (тема) is logged for the lemmatiser)
+тем	keep	conjunction/particle of «чем … тем» and «тем более», a dictionary word separate from the case form of тот (was merge:тот: case form of тот/то, not a personal pronoun (was keep: the majority reading is the lemma's own тем (тем более, чем… тем), and a function word keeps its own lemma; the minority word темам (тема) is logged for the lemmatiser))
 расчет	merge:расчёт	missing ё
 объем	merge:объём	missing ё
 приема	merge:приём	oblique case, missing ё
-нами	merge:мы	oblique case of мы
+нами	keep	case form of a personal pronoun (was merge:мы: oblique case of мы)
 И	merge:и	wrongly capitalised function word
-мной	merge:я	oblique case of я
-виден	merge:видный	short forms of видный
+мной	keep	case form of a personal pronoun (was merge:я: oblique case of я)
+виден	keep	learner form listed in the guide (was merge:видный: short forms of видный)
 теплый	merge:тёплый	missing ё
 путём	keep	Preposition "by means of", a separate headword from путь (was merge:путь: instrumental of путь)
 надежный	merge:надёжный	missing ё
@@ -9846,13 +9846,13 @@ Wall Street Journal	drop	Latin-script foreign title
 выбранный	merge:выбрать	participle, not lexicalised
 оргать	merge:орган	broken lemma, forms are орган
 х	drop	cut-off fragment
-тобой	merge:ты	oblique case of ты
+тобой	keep	case form of a personal pronoun (was merge:ты: oblique case of ты)
 выполненный	merge:выполнить	participle, not lexicalised
 грн	drop	currency abbreviation
 шт	drop	abbreviation
 полученный	merge:получить	participle, not lexicalised
 производится	merge:производиться	conjugated form of the -ся verb
-согласен	merge:согласный	short forms of согласный
+согласен	keep	learner form listed in the guide (was merge:согласный: short forms of согласный)
 флеш	drop	mainly the Flash product name in "флеш игры", not a standalone study word (was keep: established loan (флеш-память))
 распространенный	merge:распространённый	е spelling of распространённый
 емкость	merge:ёмкость	е spelling of ёмкость
@@ -9885,9 +9885,9 @@ Wall Street Journal	drop	Latin-script foreign title
 соцсеть	keep	common noun, established everyday word
 киевский	keep	adjective from a well-known city
 прием	merge:приём	е spelling of приём
-УК	drop	abbreviation with no examples and two readings
+УК	keep	everyday acronym (УК РФ, управляющая компания) (was drop: abbreviation with no examples and two readings)
 производаться	merge:производиться	broken lemma, all forms are производится
-прав	merge:правый	short adjective forms of правый
+прав	keep	learner form listed in the guide (was merge:правый: short adjective forms of правый)
 пыть	merge:пыль	mostly пыли, broken lemma
 отчет	merge:отчёт	е spelling of отчёт
 объемный	merge:объёмный	е spelling of объёмный
@@ -9902,7 +9902,7 @@ Wall Street Journal	drop	Latin-script foreign title
 несущий	keep	participle lexicalised as a technical adjective (несущая стена)
 надежно	merge:надёжно	missing ё
 счетчик	merge:счётчик	missing ё
-АО	drop	no examples and two readings (акционерное общество, автономный округ) (was keep: everyday company form like ОАО and ЗАО)
+АО	keep	company form met in everyday life, like ООО and ОАО (was drop: no examples and two readings (акционерное общество, автономный округ) (was keep: everyday company form like ОАО and ЗАО))
 ссылку	merge:ссылка	accusative form
 поселка	merge:посёлок	oblique form with missing ё
 огне	merge:огонь	oblique form
@@ -9936,7 +9936,7 @@ Wall Street Journal	drop	Latin-script foreign title
 уральский	keep	adjective from a major region (rule 9)
 ориентировать	keep	the verb lemma itself; the forms are participles that belong under it
 приведенный	merge:привести	passive participle, not lexicalised
-настроенный	merge:настроить	passive participle and its short forms
+настроенный	keep	mostly names a state or attitude (was merge:настроить: passive participle and its short forms)
 самарский	keep	adjective from a well-known city and region (rule 9)
 решетка	merge:решётка	е spelling of решётка
 дешевой	merge:дешевый	oblique form of дешевый, missing ё
@@ -9975,7 +9975,7 @@ Wall Street Journal	drop	Latin-script foreign title
 почетный	merge:почётный	missing ё; почётный is on the list
 застежка	merge:застёжка	missing ё; застёжка is on the list
 стоящий	keep	Dictionary adjective "worthwhile" (was merge:стоять: participle, example is a plain "рядом стоящей")
-КоАП	drop	legal-code abbreviation standing for a phrase (was keep: everyday acronym tied to fines and protocols)
+КоАП	keep	administrative code that adults meet in news and fines (was drop: legal-code abbreviation standing for a phrase (was keep: everyday acronym tied to fines and protocols))
 сред	merge:среда	oblique plural form
 предоставленный	merge:предоставить	participle under its verb
 желез	merge:железа	genitive plural
@@ -10268,7 +10268,7 @@ Wall Street Journal	drop	Latin-script foreign title
 крепится	merge:крепиться	conjugated 3sg form; the -ся verb's lemma is the infinitive
 КП	drop	abbreviation with several readings
 лидирующий	merge:лидировать	participle under its verb
-ничей	merge:ничья	forms are ничья (draw), not the pronoun
+ничей	keep	dictionary pronoun learners study; ничьи is clearly its form, and ничью can be too (was merge:ничья: forms are ничья (draw), not the pronoun)
 исчерпывающий	keep	lexicalised adjective, virtually never used as a verb form
 спин	keep	Спинов is from спин (game spin, physics), not спина (was merge:спина: majority word is спина (back); спин (physics) is the minority, logged for the lemmatiser)
 председательствующий	keep	lexicalised substantivised participle (court role)
@@ -10416,7 +10416,7 @@ Wall Street Journal	drop	Latin-script foreign title
 казенный	merge:казённый	е spelling of the listed ё lemma
 полугодия	merge:полугодие	genitive form; forms mostly the locative of полугодие
 попать	merge:попасть	broken lemma; participles and gerund of попасть
-младше	merge:молодой	comparative goes under the positive adjective
+младше	keep	learner form listed in the guide (was merge:молодой: comparative goes under the positive adjective)
 нелегкий	merge:нелёгкий	е spelling of the listed ё lemma
 четкость	merge:чёткость	е spelling of the listed ё lemma
 мочи	merge:моча	genitive form
@@ -10483,7 +10483,7 @@ Wall Street Journal	drop	Latin-script foreign title
 приведить	merge:привести	broken lemma
 проволок	merge:проволока	cut-off lemma
 ебут	merge:ебать	conjugated form
-двухсторонний	merge:двусторонний	non-normative variant spelling; dictionary form is двусторонний
+двухсторонний	keep	accepted dictionary variant of двусторонний (was merge:двусторонний: non-normative variant spelling; dictionary form is двусторонний)
 имеющейся	merge:иметь	participle form
 ние	drop	cut-off suffix fragment
 выпускаемый	merge:выпускать	passive participle under its verb
@@ -10638,8 +10638,8 @@ Wall Street Journal	drop	Latin-script foreign title
 проходящий	merge:проходить	participle under its verb
 равновесия	merge:равновесие	oblique form
 чье	merge:чей	form of the pronoun чей
-сборы	merge:сбор	forms are mostly the ordinary plural of сбор (налоги и сборы, травяные сборы)
-врио	drop	abbreviation whose full form is a phrase
+сборы	keep	plural with its own meanings (training camp, packing) (was merge:сбор: forms are mostly the ordinary plural of сбор (налоги и сборы, травяные сборы))
+врио	keep	established news word that dictionaries list (was drop: abbreviation whose full form is a phrase)
 лис	merge:лиса	plural/oblique form
 Рождества	merge:рождество	oblique form, capitalisation
 нагрева	merge:нагрев	oblique form
@@ -10700,7 +10700,7 @@ Wall Street Journal	drop	Latin-script foreign title
 Ивановской	merge:ивановский	oblique, wrongly capitalised adjective
 греча	keep	real word (buckwheat), though the majority form греч looks like a different fragment
 фольги	merge:фольга	genitive form
-ПРО	merge:про	all-caps, no examples, one plain reading
+ПРО	drop	abbreviation of a phrase (противоракетная оборона), no examples (was merge:про: all-caps, no examples, one plain reading)
 требуемой	merge:требовать	oblique participle form
 твердой	merge:твёрдый	oblique form with missing ё
 прописки	merge:прописка	genitive form
@@ -10802,7 +10802,7 @@ Wall Street Journal	drop	Latin-script foreign title
 шитье	merge:шитьё	missing ё
 проживающий	merge:проживать	participle
 вносятся	merge:вноситься	conjugated -ся verb
-уставший	merge:устать	participle
+уставший	keep	learners meet it as the adjective "tired" (was merge:устать: participle)
 водой	merge:водоём	majority word is водоём; водой-то is a stray form
 взлет	merge:взлёт	missing ё
 проданный	merge:продать	participle
@@ -11007,7 +11007,7 @@ Wall Street Journal	drop	Latin-script foreign title
 скотчем	merge:скотч	instrumental of скотч
 кремлевский	merge:кремлёвский	е spelling of the ё lemma
 милосердия	merge:милосердие	genitive form
-покровский	drop	adjective from small place/monastery names, mostly Pokrovsky proper names
+покровский	keep	adjective for well-known churches and places (was drop: adjective from small place/monastery names, mostly Pokrovsky proper names)
 брестский	keep	adjective from Brest, a well-known city
 пролет	merge:пролёт	е spelling of the ё lemma
 плато	keep	regular noun, tag error
@@ -11433,7 +11433,7 @@ Wall Street Journal	drop	Latin-script foreign title
 выращенный	merge:вырастить	participle
 пеленка	merge:пелёнка	missing ё
 коль	keep	conjunction коль, a function word
-митингующий	merge:митинговать	participle
+митингующий	keep	participle used as a noun for a person (was merge:митинговать: participle)
 описываемый	merge:описывать	participle
 выходящий	merge:выходить	participle
 омск	merge:Омск	lower-case place name
@@ -12326,7 +12326,7 @@ Wall Street Journal	drop	Latin-script foreign title
 проведть	merge:провести	cut-off/broken lemma; forms of провести
 составляються	merge:составляться	misspelling of составляться
 томск	merge:Томск	wrongly lower-cased place name; nominative Томск, decided by names list
-умирающий	merge:умирать	participle, including substantivised use; not lexicalised
+умирающий	keep	names a person or quality, like пострадавший and погибший (was merge:умирать: participle, including substantivised use; not lexicalised)
 цинка	merge:цинк	oblique case lemma; nominative цинк
 чар	merge:чары	plural-only noun; genitive form lemma
 бьеться	merge:биться	misspelled lemma; forms are бьётся
@@ -12347,7 +12347,7 @@ Wall Street Journal	drop	Latin-script foreign title
 обрабатывающий	keep	terminological adjective (обрабатывающая промышленность), rule 13
 казань	merge:Казань	place name under a lower-case lemma (rule 10); names list decides the city
 проектируемый	merge:проектировать	participle under its verb
-ай	drop	mixed or garbled forms with no examples to support one word (was keep: interjection (аем/айх are stray forms))
+ай	keep	real interjection (was drop: mixed or garbled forms with no examples to support one word (was keep: interjection (аем/айх are stray forms)))
 спрея	merge:спрей	oblique form, broken lemma
 трехсторонний	merge:трёхсторонний	missing ё
 Пойдем	merge:пойти	conjugated form, wrongly capitalised
@@ -12473,7 +12473,7 @@ Wall Street Journal	drop	Latin-script foreign title
 состоящий	merge:состоять	Participle under its verb.
 специализирующихся	merge:специализироваться	Participle form under its -ся verb.
 Ярославский	merge:ярославский	wrongly capitalised; the forms are lower-case, and the adjective of a major city is kept under it (rule 9)
-александровский	drop	Adjective from small places and villages.
+александровский	keep	common adjective in well-known place and institution names (was drop: Adjective from small places and villages.)
 онлайне	merge:онлайн	Locative form of онлайн.
 употребляемый	merge:употреблять	Participle under its verb.
 оставшеться	merge:остаться	broken lemma built from participle forms; the participle goes under its verb
@@ -13382,7 +13382,7 @@ Wall Street Journal	drop	Latin-script foreign title
 карагандинский	keep	adjective from a major Kazakh city and region (rule 9)
 криптовалют	merge:криптовалюта	genitive plural
 противогрибковой	merge:противогрибковый	oblique form
-процветающий	merge:процветать	participle
+процветающий	keep	participle naming a quality (was merge:процветать: participle)
 ГКУ	drop	abbreviation, specialist jargon (like ГБУ)
 выставляються	merge:выставляться	misspelling
 найдеть	merge:найти	broken lemma; the forms are participles of найти
@@ -13608,7 +13608,7 @@ Wall Street Journal	drop	Latin-script foreign title
 взаиморасчет	merge:взаиморасчёт	missing ё
 желтой	merge:жёлтый	oblique form, missing ё
 заста	merge:застой	majority word is застой
-ладоши	merge:ладоша	plural of ладоша with no separate meaning (was keep: plural-only noun)
+ладоши	keep	plural used in «хлопать в ладоши» (was merge:ладоша: plural of ладоша with no separate meaning (was keep: plural-only noun))
 несерьезный	merge:несерьёзный	missing ё
 обозначеть	merge:обозначить	broken lemma; forms are participles of обозначить
 пансионата	merge:пансионат	genitive form
@@ -13799,7 +13799,7 @@ Wall Street Journal	drop	Latin-script foreign title
 шифера	merge:шифер	oblique case
 Агрегат	merge:агрегат	wrongly capitalised common word
 аспирантур	merge:аспирантура	cut-off/genitive plural lemma
-вдохновляющий	merge:вдохновлять	compositional participle ("that inspires"); not lexicalised
+вдохновляющий	keep	named in the guide as a lexicalised participle (was merge:вдохновлять: compositional participle ("that inspires"); not lexicalised)
 комка	merge:комок	oblique case
 обрезке	merge:обрезка	oblique case
 сверток	merge:свёрток	missing ё
@@ -15882,7 +15882,7 @@ SARS-CoV-2	drop	abbreviation/technical designation
 живьем	merge:живьём	missing ё
 загрузится	merge:загрузиться	conjugated form
 замначальника	keep	indeclinable compound noun; замначальника is the real lemma, and *замначальник does not exist
-заражённый	merge:заразить	plain participle; the short form заражены confirms participial use
+заражённый	keep	names a quality or an infected person (was merge:заразить: plain participle; the short form заражены confirms participial use)
 засекреченный	merge:засекретить	plain participle (засекреченные документы)
 застреить	merge:застрелить	garbled lemma, participle forms
 квартплат	merge:квартплата	cut-off or genitive plural
@@ -15997,7 +15997,7 @@ SARS-CoV-2	drop	abbreviation/technical designation
 поглощенный	merge:поглотить	participle
 поджелудочной	merge:поджелудочный	oblique adjective form, mis-tagged as VERB
 полой	merge:полый	oblique adjective form
-проигравший	merge:проиграть	participle
+проигравший	keep	participle used as a noun for a person (was merge:проиграть: participle)
 прос	merge:просо	oblique or cut-off noun forms
 путан	merge:путана	plural or oblique form
 содержащийся	merge:содержаться	participle of -ся verb
@@ -16119,7 +16119,7 @@ SARS-CoV-2	drop	abbreviation/technical designation
 мазе	merge:мазь	broken lemma
 мотеть	merge:моча	broken lemma; only form is мочу
 никотиновой	merge:никотиновый	oblique form
-нуждающийся	merge:нуждаться	participle under its verb
+нуждающийся	keep	dictionary participle naming a person, like желающий (was merge:нуждаться: participle under its verb)
 оказывающий	merge:оказывать	participle under its verb
 опать	merge:опасть	broken lemma; forms are from опасть
 отводящий	keep	terminological adjective (трубопровод, ортез)
@@ -21654,7 +21654,7 @@ Visual Basic	drop	Latin-script programming language
 счас	merge:сейчас	colloquial misspelling
 текстур	merge:текстура	genitive plural
 типо	merge:типа	misspelling
-торжествующий	merge:торжествовать	participle under its verb
+торжествующий	keep	participle naming a quality (was merge:торжествовать: participle under its verb)
 трехлитровой	merge:трёхлитровый	oblique form, missing ё
 трикотажной	merge:трикотажный	oblique form
 четырь	merge:четыре	oblique/cut-off numeral
@@ -27274,7 +27274,7 @@ The Beatles	drop	Latin-script title of a band
 Шувалова	drop	surname
 бугай	merge:Буг	largest share of forms is the river Буг
 велотранспортный	keep	real adjective, standard citation form
-вишь	merge:Виши	majority of forms is the city Виши
+вишь	keep	real dictionary particle, shown in the examples; the Виши forms are a lemmatiser mix-up with only a narrow lead (was merge:Виши: majority of forms is the city Виши)
 каменеть	drop	about three quarters of the forms are the surname Каменев; the real verb is a small minority
 курултай	keep	established loan for a representative assembly
 рондо	keep	real musical term
@@ -27985,7 +27985,7 @@ The Washington Post	drop	Latin-script foreign newspaper title
 котельный	merge:котельная	forms and examples are mainly the noun котельная
 рада	keep	Верховная Рада, a foreign top institution
 клеть	merge:клещ	majority forms and examples are клещ
-обязоваться	merge:обязываться	non-existent infinitive; обязуется is the imperfective present that dictionaries give under обязываться
+обязоваться	keep	dictionary verb that matches обязуется (was merge:обязываться: non-existent infinitive; обязуется is the imperfective present that dictionaries give under обязываться)
 ом	keep	name of the unit from school physics, not a symbol
 тор	keep	real noun (torus); majority form is тор
 Чёрный	merge:чёрный	wrongly capitalised common adjective
@@ -28022,7 +28022,7 @@ The Washington Post	drop	Latin-script foreign newspaper title
 Владимирская	merge:владимирский	capitalised feminine form of an adjective from a well-known city
 говно	keep	real vulgar noun; only the tag is wrong
 уплаченный	merge:уплатить	participle saying what was done
-бита	merge:бит	бит is the majority form, likely the unit of information
+бита	keep	real noun (bat, screwdriver bit); биты and битами fit it, and «бит» is also its genitive plural (was merge:бит: бит is the majority form, likely the unit of information)
 панкреатит	keep	ordinary noun; only the tag is wrong
 украшенный	merge:украсить	participle saying what was done
 спа	keep	established loan (spa); сп and спе are a minority
@@ -28516,7 +28516,7 @@ The Washington Post	drop	Latin-script foreign newspaper title
 аська	drop	slang name for the ICQ product, treated like other brands
 разрекламировать	keep	ordinary verb, and the participle forms belong to it
 скопить	keep	ordinary verb; the surname forms are a minority
-экий	merge:эк	most forms are the separate word эк (rule 12)
+экий	keep	real exclamatory pronoun (экий, экой, эк) (was merge:эк: most forms are the separate word эк (rule 12))
 Китайская Народная Республика	pending-names	place name (country)
 высь	keep	real dictionary noun, though many forms are cut pieces
 змий	keep	real word (зелёный змий)
@@ -29254,7 +29254,7 @@ S&P 500	drop	foreign index name
 сросшийся	merge:срастись	participle that says what happened
 врядли	merge:вряд ли	misspelling of вряд ли written solid
 заземлённый	merge:заземлить	participle that says what was done
-собравшийся	merge:собраться	non-lexicalised participle; majority form is from собраться
+собравшийся	keep	«собравшиеся» names the people present, like пострадавший; собравшимися is the majority form (was merge:собраться: non-lexicalised participle; majority form is from собраться)
 спазма	merge:спазм	forms belong to the standard спазм
 стоим	merge:стоять	conjugated form; стоять is the likelier reading
 попугать	merge:попугай	majority of forms belong to the noun
@@ -29720,3 +29720,9 @@ Audi A6	drop	car brand and model in Latin script
 бад	merge:БАД	Same word as БАД, declined and written in lower case
 алматы	merge:Алматы	Lower-case spelling of the city name; the names list decides Алматы
 пятидесятница	merge:Пятидесятница	Same church feast, and dictionaries capitalise it
+# 2026-12-24 recount with lemma release 1.25.0: named in the rules as a lexicalised participle
+раздражающий	keep	named in the guide as a lexicalised participle (was merge:раздражать)
+# 2026-12-24 recount with lemma release 1.25.0: last arrivals (pend13)
+вы	keep	personal pronoun, everyday word
+он	keep	personal pronoun, everyday word
+мы	keep	personal pronoun, everyday word
