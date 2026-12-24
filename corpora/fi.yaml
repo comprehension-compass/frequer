@@ -22,6 +22,7 @@ language:
     verb_citation_pattern: '(a|ä)$'
     fragment_finals: ''
     max_length: 40
+    names_final: true
     propn_evidence: tag
     review_top: 40500
     review_multi_flag: true
