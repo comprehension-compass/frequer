@@ -61,12 +61,13 @@ for ln in lines:
     starts.append(pos_)
     pos_ += len(ln) + 1
 cand: dict[int, set[str]] = defaultdict(set)
-for q in queue:  # up to 12 candidate lines per lemma, each from a different document
+LINES = cfg.get("candidate_lines", 12)  # per lemma, each from a different document
+for q in queue:
     seen, n = set(), 0
     for form in sorted(q["forms"], key=lambda f: -q["forms"][f]):
         f = form.replace(" ", "")
         i = text.find(f)
-        while i >= 0 and n < 12:
+        while i >= 0 and n < LINES:
             li = bisect.bisect_right(starts, i) - 1
             if docs[li] not in seen and len(lines[li]) <= 300:
                 seen.add(docs[li])
