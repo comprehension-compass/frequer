@@ -12,7 +12,8 @@ A lemma is a suspect when it looks like any of these:
   participle that is not lexicalised, a missing accent, a 1990-reform spelling, an elided fragment), when the
   dictionary form differs;
 - a name (person, brand, company, product, place) or a multi-word name;
-- an abbreviation, code, fragment or web artefact;
+- a shortened written form, code, fragment, specialist or company acronym, or web artefact, but not an everyday acronym
+  (*TVA, SMS, PDG, ADN*);
 - spelled-out number compounds (*trente-deux*, *deux cent cinquante*), but not the core number words;
 - not a word at all;
 - a regular feminine noun for a person or animal, whose masculine is the lemma (*étudiante* → étudiant, *amie* → ami,

@@ -39,15 +39,48 @@ lemma. Nothing is reduced to a root for its own sake.
 the partitive article, des, au, aux as the release files them), pronouns (*se*, *en*, *y*, *on*, *celui*,
 *lequel*), plural-only nouns (*gens*, *vacances*,
 *lunettes*), lexicalised participles (*fatigué*, *connu*, *intéressant*), *-ment* adverbs (*vraiment*) and
-diminutives with their own lemma (*fillette*) are `keep`. A pronominal verb is filed under the plain
-infinitive (*lever*, not *se lever*). Don't merge a word into a lemma just because a dictionary lists them
+diminutives with their own lemma (*fillette*) are `keep`. Don't merge a word into a lemma just because a dictionary lists them
 together; merge only when the lemma is clearly broken (a plural, a feminine adjective, a regular feminine noun, a conjugated or
 non-lexicalised participle form, a misspelling, a missing accent, a reform spelling, an elided fragment, a
 wrongly capitalised common word).
 
-**Proper nouns**, **foreign words**, **abbreviations**, **shape**, **spelled numbers** and **inflected forms**:
-as in the flagged rules (place names `pending-names`; famous institutions `keep`; other names drop; established
-loans keep; abbreviations and unit symbols drop; inflected forms `merge:` their lemma).
+**Proper nouns**:
+- Place names: `pending-names`.
+- **Famous institutions** that people refer to by name are learnable: `keep` nationally famous universities,
+  ministries, broadcasters, public bodies and household-name institutions in the French-speaking world
+  (Assemblée nationale, Sénat, Élysée, Matignon, SNCF, RATP, Sorbonne, Académie française, Radio-Canada, Sécurité
+  sociale), and major international bodies French news names in their French forms (ONU, UE, OTAN, OMS, Unesco,
+  FMI).
+- Other names drop: people (first names, surnames, historical and fictional figures: *Jean*, *Marie*,
+  *Dupont*, *Napoléon*), brands, companies, products, websites, apps, minor organisations, sports clubs, titles
+  of works, events, named facilities.
+- Common words the tagger or the capitals mistook for names stay: `keep` (a capitalised common word at the
+  start of a heading or menu: *Accueil*, *Contact*, *Recherche*, *Livraison*).
+- Holidays and calendar names stay (Noël, Pâques, Toussaint, Ramadan; months and days are common words).
+- Nationality and language nouns are common words in French (*français*, *Française* for people): `keep`.
+- A word with both a name and a common sense: `keep` when the common sense is in everyday use and shows in the
+  examples (*pierre*, *rose*, *orange*, *noël*); `drop` when the counts are
+  names and the common sense is rare.
+- Genericised brands stay only when French uses them as the ordinary word for the thing (*frigo*, *scotch*,
+  *mobylette*); otherwise `drop`.
+- Acronyms used as ordinary words stay (TVA, ADN, SMS, PDF, USB, PME, SDF, HLM, RER, CDI, CDD, SMIC, PIB, VIH,
+  sida, ovni). Company and brand acronyms drop. Technical acronyms only specialists use drop.
+
+**Foreign words**: drop English (or other-language) words that are not established in French;
+keep loans established enough that a learner would want to know French uses them (*week-end*, *parking*,
+*email*, *shopping*, *football*, *sandwich*, *blog*, *marketing*, *job*, *cool*). Real French words that look
+English stay (*place*, *pain*, *four*, *coin*, *chat*, *son*, *main*, *front*). A non-French token whose
+real-word reading is a minority of the examples drops.
+
+**Abbreviations** are not on the list for now (they are to be lemmatised to their full word later): `merge:`
+into the full word when it is obvious (*M.* → monsieur, *Mme* → madame), otherwise `drop`. Unit symbols (*kg*,
+*km*, *cm*, *h*, *min*) `drop`.
+
+**Adult and sex-industry words**: keep the ones a learner meets in ordinary reading; drop spam and jargon that
+only web spam makes frequent. Slurs: `drop` as a class.
+
+**Shape**, **spelled numbers** and **inflected forms**: keep real hyphenated words; drop web compounds, doubled words,
+codes, fragments and bare letters (except *à*, *y*, *ô*); inflected forms `merge:` their lemma.
 
 **French calls of 2026-12-04** (round-1 questions settled on the established es/de/ru rulings' pattern; binding):
 1. Parliamentary parties and the major national trade unions and media people refer to by name `keep` (RN, LFI,
@@ -102,5 +135,15 @@ loans keep; abbreviations and unit symbols drop; inflected forms `merge:` their 
    French with this spelling, as a French dictionary lists it (*week-end*, *parking*); otherwise `drop`, even when it
    appears in French text (*country*, *thread*, *guidance*). Real French words `keep`, however informal, vulgar, slangy,
    regional or rare (*nibard*, *pester*, *foultitude*).
+25. (2026-12-24) **Everyday acronyms are words, not abbreviations: `keep`** (CV, SMS, GPS, WC, BD, VTT, PDG, TVA, TGV, ONG,
+   ADN, OGM, PME, DVD, PDF, PC, TV, URSS), as the ruling for every language; the rule on abbreviations is for shortened
+   written forms (*M.*, *réf*, *tél*) and unit signs. Acronyms only specialists use, code terms (HTML, URL) and company
+   acronyms `drop`. **God and the gods, the devil, planets and holidays** in general use `keep` (*Allah, Satan, Jupiter*).
+26. (2026-12-24) **A real word with forms of its own stays** (`keep`) even when other words have inflated its count, if its own
+   forms alone are common enough for the list (about 60): *consoler* holding *console*, *clocher* holding *cloche*. This
+   replaces call 11 there. `merge:` when the forms shown are almost all the other word.
+27. (2026-12-24) Spelled-out compound numbers above 30 and their ordinals `drop` (the app does not teach them).
+28. (2026-12-24) **A pronominal verb is an entry of its own beside the plain verb** (guide v3.93, §2.2 and §10.6): *se lever*,
+   *s'agir*, *s'appeler*, *se souvenir* `keep`, elided or not. Never merge one into the plain infinitive.
 
 When the rules don't settle a case, still decide, and add a line `# question <lemma>: <what is unclear>`.

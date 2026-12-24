@@ -7,8 +7,7 @@ The flag says why it was sent; it is evidence, not a verdict.
 
 Lemmas are written as the lemmatiser writes them, **in lower case** (the list folds case, so a name appears as
 *paris*; the forms column shows how texts write it): nouns in the singular, adjectives in the masculine
-singular (*beau*, *public*), verbs in the infinitive (a pronominal verb is filed under the plain infinitive:
-*se lever* counts as *lever*), past and present participles under their verb unless lexicalised (*fatigué*,
+singular (*beau*, *public*), verbs in the infinitive (a pronominal verb keeps its *se* or *s'*: *se lever*, *s'appeler*), past and present participles under their verb unless lexicalised (*fatigué*,
 *marié*, *connu*, *intéressant*, *étonnant* keep their own lemma). **Accents and ligatures are always written**
 (*état*, *à*, *cœur*, *œuvre*), in the traditional spelling (*connaître*, *événement*, *maître*). An elided
 form is its full word (*l'* → le, *qu'* → que). A key after `#` tells two words apart (*voler#fly*,
@@ -185,5 +184,15 @@ spelt for *pêcher* or *pécher* only when the examples settle which).
    French with this spelling, as a French dictionary lists it (*week-end*, *parking*); otherwise `drop`, even when it
    appears in French text (*country*, *thread*, *guidance*). Real French words `keep`, however informal, vulgar, slangy,
    regional or rare (*nibard*, *pester*, *foultitude*).
+25. (2026-12-24) **Everyday acronyms are words, not abbreviations: `keep`** (CV, SMS, GPS, WC, BD, VTT, PDG, TVA, TGV, ONG,
+   ADN, OGM, PME, DVD, PDF, PC, TV, URSS), as the ruling for every language; the rule on abbreviations is for shortened
+   written forms (*M.*, *réf*, *tél*) and unit signs. Acronyms only specialists use, code terms (HTML, URL) and company
+   acronyms `drop`. **God and the gods, the devil, planets and holidays** in general use `keep` (*Allah, Satan, Jupiter*).
+26. (2026-12-24) **A real word with forms of its own stays** (`keep`) even when other words have inflated its count, if its own
+   forms alone are common enough for the list (about 60): *consoler* holding *console*, *clocher* holding *cloche*. This
+   replaces call 11 there. `merge:` when the forms shown are almost all the other word.
+27. (2026-12-24) Spelled-out compound numbers above 30 and their ordinals `drop` (the app does not teach them).
+28. (2026-12-24) **A pronominal verb is an entry of its own beside the plain verb** (guide v3.93, §2.2 and §10.6): *se lever*,
+   *s'agir*, *s'appeler*, *se souvenir* `keep`, elided or not. Never merge one into the plain infinitive.
 
 When the rules don't settle a case, still decide, and add a line `# question <lemma>: <what is unclear>`.
