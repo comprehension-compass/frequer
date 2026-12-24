@@ -76,7 +76,7 @@ sources:
       - https://data.hplt-project.org/two/cleaned/ara_Arab/4.jsonl.zst
       - https://data.hplt-project.org/two/cleaned/ara_Arab/5.jsonl.zst
     shard_chars: 16000000
-    stride: 100  # the model reads about 6,000 tokens a second per machine, so this stride keeps pace with the download
+    stride: 40  # a file arrives at 1.4 to 3 MB a second, so a wider stride would starve the counters
     max_chars_per_url: 1500000000  # the count stops on convergence well before this
 pilot:
   shard_chars: 2000000
