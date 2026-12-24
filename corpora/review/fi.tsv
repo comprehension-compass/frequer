@@ -259,7 +259,7 @@ Uusimaa	pending-names	Region
 Bangkok	pending-names	City
 SDP	keep	Parliamentary party
 Laura	drop	First name
-salo	merge:Salo	Mostly the city or surname, so the capitalised spelling applies (was keep: Real common noun "backwoods, forest")
+salo	keep	Judged as written, the lower-case lemma is the noun "backwoods"; the town and surname belong to Salo (was merge:Salo: Mostly the city or surname, so the capitalised spelling applies (was keep: Real common noun "backwoods, forest"))
 Island	drop	English word in names
 Anna	drop	Capitalised first name
 Martin	drop	Personal name
@@ -293,7 +293,7 @@ Belgia	pending-names	country
 Esa	drop	first name, mixed with unrelated strings
 Paula	drop	first name
 Wien	pending-names	city
-Plus	drop	part of product names (PlayStation Plus)
+Plus	merge:plus	established loan wrongly capitalised; no person or place use shown (was drop: part of product names (PlayStation Plus))
 Office	drop	software product name
 House	drop	English word in names
 Golda	drop	mostly English "golden" and "gold" in names
@@ -369,7 +369,7 @@ Syyria	pending-names	country
 Jaakko	drop	first name
 Hostel	drop	English word in business names; the Finnish word is hostelli
 Royal	drop	English word in names
-Blues	drop	examples are the sports club; forms are mixed with English "blue"
+Blues	merge:blues	established loan for the music genre; genre use and forms like bluesia outweigh the band and title names (was drop: examples are the sports club; forms are mixed with English "blue")
 Ilkka	drop	first name
 tuotetieto	keep	real compound, wrongly tagged as a name
 Rent	drop	English word
@@ -825,7 +825,7 @@ Pohjois-Savo	pending-names	region
 osa-aikainen	keep	real hyphenated adjective
 Palace	drop	English word in hotel names
 Uusi-Seelanti	pending-names	country
-Kallio	pending-names	Helsinki district in one example, and the many "kalliossa" forms fit it; the rock sense belongs to kallio
+Kallio	drop	mostly a surname and the Helsinki district; only one example is the common noun (was pending-names: Helsinki district in one example, and the many "kalliossa" forms fit it; the rock sense belongs to kallio)
 Bridge	drop	English word in product names
 Place	drop	English word
 Lasse	drop	first name
@@ -1003,7 +1003,7 @@ Full	drop	English word, mainly in "Full HD"
 jatko-osa	keep	real word, sequel
 Projects	drop	English word in product titles
 Yrjö	drop	first name
-Server	drop	English word; the Finnish loan is serveri
+Server	merge:serveri	forms belong to the established loan serveri (was drop: English word; the Finnish loan is serveri)
 Kymenlaakso	pending-names	region
 Double	drop	English word in names
 Lehtinen	drop	surname
@@ -1289,7 +1289,7 @@ Creek	drop	English word in foreign names
 D-vitamiini	keep	real hyphenated compound
 Kalajoki	pending-names	town and river
 Suomenlahti	pending-names	gulf
-Lev	merge:Levi	mostly "Levin", the genitive of the resort Levi
+Lev	drop	person's first name (was merge:Levi: mostly "Levin", the genitive of the resort Levi)
 Porto	pending-names	city
 Suite	drop	English word in product and room names
 Lady	drop	English word in names
@@ -1467,7 +1467,7 @@ Moosekse	drop	broken stem of Mooses, the personal name of a biblical figure
 täysi-ikäinen	keep	real adjective
 Tikkurila	pending-names	district of Vantaa
 sorsa	keep	common word for duck
-copyright	drop	English word from page footers
+copyright	drop	English word, not established in Finnish (was keep: established loan listed in dictionaries (was drop: English word from page footers))
 Vihti	pending-names	Finnish municipality
 Opera	drop	web browser product
 Elli	drop	first name
@@ -1485,7 +1485,7 @@ Ismo	drop	first name
 Marie	drop	first name
 Rinne	drop	surname in the examples (Antti Rinne)
 sangi	merge:sangen	broken lemma; the examples clearly show the adverb sangen "quite, very"
-Liv	merge:live	forms liven, livessä and liveen are inflections of the loan live
+Liv	drop	Name and foreign-language word in the written forms (was merge:live: forms liven, livessä and liveen are inflections of the loan live)
 Marjo	drop	first name
 Hugo	drop	personal name, also a literary award
 Raisio	pending-names	town
@@ -1499,7 +1499,7 @@ Café	drop	foreign spelling, mostly in business names
 Chrome	drop	software product
 Energy	drop	English word in names
 Talvivaara	drop	mining company in the examples
-Kalevala	drop	title of a work
+Kalevala	keep	National epic, a canonical work of the same standing as scriptures, which are kept (was drop: title of a work; the rules drop these and list no exception for the national epic (was keep: nationally famous national epic (was drop: title of a work)))
 Body	merge:body	established loan for a bodysuit, capitalised
 Stanley	drop	personal name and trophy name
 ala-aste	keep	real hyphenated compound, lower school
@@ -1526,7 +1526,7 @@ Kauniainen	pending-names	town
 Battlefield	drop	game title
 Joel	drop	first name
 Peltonen	drop	surname
-Kong	merge:Kongo	largest form is kongon and the examples are about Kongo, not Hong Kong
+Kong	drop	piece of the longer place name Hong Kong (was merge:Kongo: largest form is kongon and the examples are about Kongo, not Hong Kong)
 Taru	drop	mostly the first name; the noun's own inflected forms are rare and the examples are unchecked
 Arctic	drop	English word used in names
 Autonvuokraus	merge:autonvuokraus	common noun mistaken for a name
@@ -1644,7 +1644,7 @@ Pieksämäki	pending-names	town
 Ilkka Kanerva	drop	person's name
 Katariina	drop	first name, including in the ruler's name
 yrti	merge:yrtti	wrong stem from consonant gradation
-Maksa	merge:maksa	common noun capitalised
+Maksa	merge:maksaa	Wrongly capitalised; mostly verb forms of maksaa (was merge:maksa: common noun capitalised)
 li	drop	mostly the single letter l; splitter junk
 Antero	drop	first name
 Fingrid	keep	state grid company referred to by name
@@ -1857,7 +1857,7 @@ markkina-alue	keep	real hyphenated compound
 raja-arvo	keep	real hyphenated compound
 Mounta	drop	cut-off English "mountain" in names
 Housuprässi	merge:housuprässi	common noun capitalised in hotel listings
-Just	drop	English word or first name Justin
+Just	merge:juuri	colloquial form of juuri, mostly lower-case common use (was keep: Established colloquial word, listed in dictionaries (was drop: English word or first name Justin))
 vanhurskausi	merge:vanhurskaus	wrong lemma; nominative is vanhurskaus
 Keijo	drop	first name
 Raahen	merge:Raahe	genitive of the town name
@@ -2067,7 +2067,7 @@ FL	drop	abbreviation or code
 Monica	drop	first name or part of a place name
 Teneriffa	pending-names	island
 fr	drop	abbreviation or code
-Lord	drop	mostly the English word lord or a name; lordi is a separate lemma
+Lord	merge:lordi	Forms belong to the common noun lordi (was drop: mostly the English word lord or a name; lordi is a separate lemma)
 OAJ	keep	nationally known teachers' union, referred to by its acronym
 järjestyksenvalvoja	keep	real word, "security steward"
 kryptovaluutta	keep	real word, "cryptocurrency"
@@ -2158,7 +2158,7 @@ podcasti	merge:podcast	forms belong to the established loan podcast
 Brother	drop	TV show title (Big Brother)
 Dnro	merge:diaarinumero	obvious abbreviation of diaarinumero
 sarakke	merge:sarake	wrong stem from gradation
-Duodecim	drop	specialist society and publisher name
+Duodecim	keep	nationally known medical society and publisher (was drop: specialist society and publisher name)
 Foundation	drop	English word in organisation names
 Kiasma	keep	nationally famous museum; the capitalised spelling is the usual one, so kiasma belongs here
 Rainbow	drop	English word in product and network names
@@ -2233,7 +2233,7 @@ riita-asia	keep	real hyphenated legal term
 Benjam	drop	first name Benjamin, cut off
 Niskanen	drop	surname
 Jupiter	keep	planet name, which the rules keep
-alppi	pending-names	the Alps, a mountain range
+alppi	merge:Alpit	Forms are the plural place name Alpit; the places list then decides (was pending-names: the Alps, a mountain range)
 Carol	drop	personal name (Carolina, Carol, Carolyn)
 Huttunen	drop	surname
 porukk	merge:porukka	cut-off stem of porukka
@@ -2564,7 +2564,7 @@ Ball	drop	English word in titles
 Mustonen	drop	Surname
 Nike	drop	Brand
 hiv	keep	Acronym used as an ordinary word
-pine	merge:pinne	The pinteessä forms belong to pinne; the rest looks like English or names
+pine	drop	foreign word, names and typos (was merge:pinne: The pinteessä forms belong to pinne; the rest looks like English or names)
 Bingo	merge:bingo	Common word capitalised
 Future	drop	English word in a company name
 Holopainen	drop	Surname
@@ -2736,7 +2736,7 @@ Nivala	pending-names	town
 Rosberg	drop	surname
 Ylivieska	pending-names	town
 aikuisuusi	merge:aikuisuus	broken lemma for "adulthood"
-Alzheimer	drop	surname, used in the disease name
+Alzheimer	merge:alzheimer	everyday disease word; one card per word, lower case (was drop: surname, used in the disease name)
 Jussi Halla-aho	drop	person's name
 Metropoli	merge:metropoli	common noun capitalised
 Saunalahti	drop	telecom brand in the examples
@@ -3354,7 +3354,7 @@ Alamo	drop	car rental company
 Julie	drop	first names and other names (Julie, Julien, Juliet)
 Valkeakoski	pending-names	Finnish town
 kermaine	merge:kermainen	broken stem of the adjective "creamy"
-paasi	drop	counted forms are mainly the surname Paasio and colloquial fragments (was keep: real noun "stone slab", though many hits are other words)
+paasi	keep	Ordinary noun (stone slab) (was drop: counted forms are mainly the surname Paasio and colloquial fragments (was keep: real noun "stone slab", though many hits are other words))
 Agricola	drop	surname, game title and college name
 CD-soitin	merge:cd-soitin	cd is written in lower case in compounds (was keep: real hyphenated compound, "CD player")
 Course	drop	English word, also part of names
@@ -3498,7 +3498,7 @@ Steam-yhteisö	drop	website template text
 How	drop	English word
 Meriläinen	drop	surname
 PVC	keep	acronym used as an ordinary word (material)
-vapaa-ajantila	drop	misspelling of "vapaa-ajan tila" from hotel template text
+vapaa-ajantila	keep	Real compound (was drop: misspelling of "vapaa-ajan tila" from hotel template text)
 viimevuosi	merge:vuosi	"viime vuosi" wrongly written as one word
 Breivik	drop	surname
 Expo	drop	part of event names
@@ -3575,7 +3575,7 @@ Rocky	drop	name or English word in product names
 Ted	drop	first name
 This	drop	English word
 sovittaja	keep	real noun (arranger, mediator, atoner)
-tiedostoviite	drop	concentrated in one site's repeated software spam text
+tiedostoviite	keep	real transparent compound (file reference) (was drop: concentrated in one site's repeated software spam text)
 EOS	drop	Canon product name
 Rautio	drop	mainly a surname
 Saana	drop	first name in the examples
@@ -3732,7 +3732,7 @@ HSY	drop	regional service authority, not nationally famous
 Large	drop	English word or name
 Ninja	merge:ninja	common noun capitalised
 Organics	drop	brand and English product word
-Superior-huone	drop	hotel booking template term
+Superior-huone	merge:superior-huone	Uses are the common hotel compound itself, wrongly capitalised (was drop: hotel booking template term)
 HUS	keep	nationally known public hospital organisation; capitals are the usual spelling
 Keski-Aasia	pending-names	region
 Lucky	drop	English word within product names
@@ -3896,7 +3896,7 @@ asevelvollisuusi	merge:asevelvollisuus	broken stem
 hyötykuorma	keep	common noun "payload", mistagged as a name
 kilpirauhase	merge:kilpirauhanen	cut-off stem, "thyroid"
 myynti-ilmoitus	keep	real compound, "sales notice"
-Korisliiga	drop	name of a sports league
+Korisliiga	keep	Best-known national basketball league (was drop: name of a sports league)
 Takala	drop	surname
 työmarkkinaosapuoli	keep	real compound, "labour market party"
 valuma-alue	keep	real compound, "catchment area"
@@ -3910,7 +3910,7 @@ Juntunen	drop	surname
 LLC	drop	company form abbreviation
 Teliakselit	merge:teliakseli	capitalised plural of a common noun, "bogie axle"
 check	drop	English word
-tiedostoviittaus	drop	seen almost only in repeated error-page template text
+tiedostoviittaus	keep	real compound (was drop: seen almost only in repeated error-page template text)
 Gustaf	drop	personal name
 Platform	drop	English word in product names
 Pohjanmeri	pending-names	sea name
@@ -4069,7 +4069,7 @@ Sales	drop	English word in job titles
 Tab	drop	product name (Galaxy Tab)
 V	drop	single letter
 Christmas	drop	English word in product names and titles
-Eurooppa-liiga	drop	name of a sports competition
+Eurooppa-liiga	keep	Nationally familiar, best-known competition (was drop: name of a sports competition)
 Fusion	drop	English word, mostly in business and product names
 Low	drop	English word
 pommi-isku	keep	real hyphenated compound
@@ -4197,13 +4197,13 @@ Beijing	pending-names	city
 Mandatum	drop	financial company
 auto-onnettomuus	keep	real hyphenated compound
 hD	merge:HD	miscased acronym HD, used in ordinary text
-Basket	drop	English word, here part of a product name
+Basket	drop	checked examples are club names (Kataja Basket, Karhu Basket) (was keep: Established colloquial loan for basketball (was drop: English word, here part of a product name))
 Donner	drop	surname
 ERP	drop	specialist business acronym
 Images	drop	English word in URLs and handles
 Jamaika	pending-names	country
 Lawrence	drop	personal name
-Metsäntutkimuslaitos	drop	specialist institute that no longer exists under this name
+Metsäntutkimuslaitos	keep	Nationally known state research institute (was drop: specialist institute that no longer exists under this name)
 lisukki	merge:lisuke	wrong stem; the forms belong to lisuke
 maha-suolikanava	keep	real medical compound
 Amos	drop	personal name
@@ -4383,10 +4383,10 @@ Tonava	pending-names	river
 Wang	drop	personal name
 ehkäinev	merge:ehkäisevä	broken stem of the adjectival participle "preventive"
 iho-ongelma	keep	real hyphenated compound
-kosolta	merge:kosolti	wrong lemma for the adverb kosolti
+kosolta	drop	forms are the surname Kosola (was merge:kosolti: wrong lemma for the adverb kosolti)
 käytettäviss	merge:käytettävissä	cut-off form of the fixed expression "available"
 Beverly	pending-names	mostly part of the place name Beverly Hills
-Jumbo	drop	shopping centre name
+Jumbo	drop	mainly the shopping centre or a product name (was keep: Established loan (was drop: shopping centre name))
 Titanic	drop	name of a ship or film
 Uudenkaupunki	merge:Uusikaupunki	wrong nominative built from the genitive Uudenkaupungin
 Casablanca	pending-names	city
@@ -4625,7 +4625,7 @@ XD	drop	emoticon
 pieli	keep	dictionary headword, common in "mennä pieleen"
 Glen	drop	first name
 Kaustinen	pending-names	municipality
-Maestro	drop	used as a company, product or title name in the examples
+Maestro	drop	team and product model names (was keep: Established loan (was drop: used as a company, product or title name in the examples))
 Makkonen	drop	surname
 Marja-Leena	drop	first name
 Rajamäki	pending-names	also a place name
@@ -4669,7 +4669,7 @@ Mäkäräinen	drop	surname
 Pohjois-Irlanti	pending-names	region or country
 Tag	drop	English word in product names
 vieraanvaraisuusi	merge:vieraanvaraisuus	wrong stem of vieraanvaraisuus
-Kalmari	drop	surname in the examples (Anne Kalmari)
+Kalmari	merge:Kalmar	Forms are mostly the Swedish city Kalmar (Kalmarin, Kalmarissa), the rest a surname; not the squid (was drop: surname in the examples (Anne Kalmari))
 Layer	drop	English word, not established in Finnish
 Nicaragua	pending-names	country
 apteeki	merge:apteekki	wrong stem from consonant gradation
@@ -4794,7 +4794,7 @@ tommoni	merge:tuommoinen	spoken "tommonen" for the standard word
 turvattomuusi	merge:turvattomuus	broken lemma of "insecurity"
 vinkei	merge:vinkki	wrong stem from plural forms
 Apr	drop	English month abbreviation from dates
-Dingo	drop	capitalised name, most likely the Finnish band
+Dingo	drop	mainly the band name (was keep: Ordinary animal word, although the examples are the band (was drop: capitalised name, most likely the Finnish band))
 Greg	drop	personal or horse name
 Hilma	drop	first name
 Mobiili	merge:mobiili	common word capitalised
@@ -5069,7 +5069,7 @@ Räsäsi	drop	surname Räsänen, inflected
 A-vitamiini	keep	real hyphenated word, correctly written with capital A
 CETA	drop	broken lemma mixing unrelated short forms
 E	drop	single letter (exam grade, codes)
-Haaga-Helia	drop	name of a single school, treated as a minor organisation
+Haaga-Helia	keep	Nationally known university of applied sciences (was drop: name of a single school, treated as a minor organisation)
 Igor	drop	first name
 Ilmajoki	pending-names	municipality
 Kivistö	pending-names	district of Vantaa, supported by the local-case form "Kivistössä"; also a surname
@@ -5131,7 +5131,7 @@ Chelse	drop	name, cut off from Chelsea
 Darth	drop	fictional character's name
 Gogh	drop	surname
 Hongisto	drop	surname
-Keskisuomalainen	drop	regional newspaper, not major national media
+Keskisuomalainen	merge:keskisuomalainen	Capitalised twin, one card per word (was keep: Ordinary word and major newspaper (was drop: regional newspaper, not major national media))
 Provence	pending-names	region
 Rice	drop	surname and English word
 Week	drop	English word in names
@@ -5139,7 +5139,7 @@ Xerox	drop	company and brand name
 huhti-kesäkuu	drop	month range built from a coordination, not a word
 konepelli	merge:konepelti	wrong gradation of "car bonnet"
 Cave	drop	English word and surname
-Eurovisio	drop	event and TV format (was keep: "Eurovision" is the regular Finnish genitive (Eurovision laulukilpailu); well-known name written with a capital)
+Eurovisio	keep	Nationally famous institution (was drop: event and TV format (was keep: "Eurovision" is the regular Finnish genitive (Eurovision laulukilpailu); well-known name written with a capital))
 Geographic	drop	part of a brand title
 Hitchcock	drop	surname
 Keddy	drop	company name
@@ -5333,7 +5333,7 @@ Liquid	drop	product and company names
 Morsiussviitti	merge:morsiussviitti	common compound capitalised
 Opus	merge:opus	common noun capitalised
 PCB	drop	technical abbreviation, not an everyday word (was keep: acronym used as an ordinary word for the pollutant)
-Pyry	drop	first name as capitalised
+Pyry	drop	mainly a personal name (was keep: Ordinary noun (snow flurry) (was drop: first name as capitalised))
 Rakas	merge:rakas	common adjective capitalised
 Talent	drop	English word in team and title names
 TomTom	drop	brand
@@ -5537,7 +5537,7 @@ reite	merge:reitti	wrong stem from plural forms of reitti
 ty	drop	splitter junk and typos
 vW	drop	car brand
 öö	drop	hesitation noise, not a vocabulary word
-Asperger	drop	surname used eponymously
+Asperger	keep	Established term used as a noun (was drop: surname used eponymously)
 Baltimore	pending-names	city
 Hampaiden	merge:hammas	genitive plural of hammas
 Husqvarna	drop	brand
@@ -5678,7 +5678,7 @@ back	drop	English word
 ruohoinen	keep	real adjective "grassy", though many hits are the surname Ruohonen
 silitystarvike	keep	real, transparent compound "ironing supplies", normally plural
 under	drop	English word
-välilaskukaupunki	drop	appears only in flight-site template text
+välilaskukaupunki	keep	real compound (was drop: appears only in flight-site template text)
 Assembly	drop	English word or event name
 Beat	drop	English word or name
 Domingo	pending-names	part of the city name Santo Domingo
@@ -5708,7 +5708,7 @@ patologio	merge:patologia	wrong stem
 verkko-osoite	keep	real compound, "web address"
 Annukka	drop	first name
 EMU	keep	acronym for the EU monetary union, used as an ordinary word
-Jalava	drop	mainly a surname in the capitalised lemma
+Jalava	drop	mainly a surname or company name (was keep: Ordinary noun (elm) as well as a surname (was drop: mainly a surname in the capitalised lemma))
 Jens	drop	first name
 Keski-suomi	merge:Keski-Suomi	wrong capitalisation of a region name (was pending-names: region (Keski-Suomi))
 Kirili	drop	personal name, broken form
@@ -5725,7 +5725,7 @@ virka-apu	keep	real compound (official assistance)
 Assurra	merge:Assur	broken lemma of the biblical name Assur
 Caruna	drop	company
 Joy	drop	personal name
-Kanariansaari	pending-names	island group
+Kanariansaari	merge:Kanariansaaret	the place name is plural (was pending-names: island group)
 Kirjapaino	merge:kirjapaino	common noun capitalised
 Lastaustilavuus	merge:lastaustilavuus	common noun capitalised
 Länsi-saksa	merge:Länsi-Saksa	miscapitalised place name (was pending-names: historical country (Länsi-Saksa))
@@ -6096,7 +6096,7 @@ Vallar	pending-names	cut-off form of the place name Vallarta
 Vilho	drop	first name
 Windows-versio	drop	compound built on a product name
 merenpohjajärjestö	keep	real compound, official term for the seabed authority
-seinäviesti	drop	website template text
+seinäviesti	keep	real compound (wall post) (was drop: website template text)
 Bret	drop	personal name
 Destiny	drop	game and business name
 Doom	drop	game title
@@ -6111,7 +6111,7 @@ V-kaula-aukko	keep	real hyphenated compound, "V-neckline"
 Wan	drop	name or splinter; old spelling "wanha" is filed only as stray forms
 elimisttö	merge:elimistö	misspelt stem
 maininto	merge:maininta	wrong stem from plural "mainintoja"
-teollis	merge:teollisoikeus	hyphen piece of "teollis- ja tekijänoikeudet"
+teollis	drop	cut-off piece of a coordinated compound (was merge:teollisoikeus: hyphen piece of "teollis- ja tekijänoikeudet")
 toimintavuo	merge:toimintavuosi	cut-off compound
 ymmärretäi	merge:ymmärtää	passive negative form of the verb
 Aqua	drop	mostly names; foreign word
@@ -6482,7 +6482,7 @@ Command	drop	English word in product names
 Coolangatta	pending-names	place name
 HDR	drop	specialist display and photo acronym
 Lagoon	pending-names	part of place names (McMinns Lagoon, Mountain Lagoon)
-Perho	pending-names	municipality name
+Perho	drop	capitalised uses are the surname (Radio Aalto host, Pastori Perho) and the municipality (Perhossa), not the common word perho, and the query says to drop such entries (was keep: Ordinary noun (fly, moth) (was pending-names: municipality name))
 Pohjalainen	drop	the example is the regional newspaper, not the common word
 Sokrates	drop	historical person
 Southampton	pending-names	city
@@ -6503,7 +6503,7 @@ Cristian	drop	first name
 Form	drop	English word or address fragment
 Ideapark	drop	shopping centre company
 Indianapolis	pending-names	city
-Jymy	drop	sports club
+Jymy	drop	sports club (Sotkamon Jymy, Nurmon Jymy) (was keep: Ordinary noun (rumble, boom) (was drop: sports club))
 Kenneth	drop	first name
 Kiiskinen	drop	surname
 LKV	drop	specialist trade acronym
@@ -6808,7 +6808,7 @@ Giuseppe	drop	first name
 Hermanni	drop	first name
 It's	drop	English
 Joosua	drop	biblical person's name
-Kennelliitto	drop	minor organisation
+Kennelliitto	keep	Nationally known institution (was drop: minor organisation)
 Pascal	drop	personal name and programming language
 Skorpioni	merge:skorpioni	common word (scorpion, zodiac sign) capitalised
 Springfield	pending-names	place name
@@ -6833,7 +6833,7 @@ Mascuknen	drop	broken form of Mascus, a company's website
 Ralf	drop	first name
 Salpaus	drop	name of an education consortium, a minor organisation
 Sodexo	drop	company
-Taisto	drop	capitalised first name
+Taisto	drop	mainly a personal name (was keep: Ordinary noun (battle) (was drop: capitalised first name))
 Winston	drop	first name
 Wordi	drop	software product (Word)
 koti-ikävä	keep	real word, "homesickness"
@@ -6990,7 +6990,7 @@ opintoje	merge:opinto	possessive form cut wrongly
 ss	drop	two-letter initialism or suffix debris
 Ahokas	drop	surname
 Dior	drop	brand
-Eno	pending-names	enossa (41) against enolla (5) points to the place Eno; the "uncle" examples are unchecked
+Eno	pending-names	place name (Eno, former municipality) (was keep: Ordinary noun (maternal uncle) (was pending-names: enossa (41) against enolla (5) points to the place Eno; the "uncle" examples are unchecked))
 Esipuhe	merge:esipuhe	capitalised common noun (heading)
 Hercules	drop	mythical figure or aircraft name
 Highway	drop	English word in names and titles
@@ -7100,7 +7100,7 @@ Uudelleensijoitus	merge:uudelleensijoitus	capitalised common noun
 World of Warcraft	drop	game title
 Zalando	drop	company and web shop
 pop-up	keep	established loan
-shuttle-kuljetus	drop	hotel template text; "shuttle" is not established in Finnish (was keep: real compound, "shuttle transport")
+shuttle-kuljetus	keep	real compound on an established loan (was drop: hotel template text; "shuttle" is not established in Finnish (was keep: real compound, "shuttle transport"))
 Alfons	drop	first name (mostly Alfonso)
 Chester	pending-names	city in the examples
 Chili	merge:chili	common word capitalised
@@ -7191,11 +7191,11 @@ Malcolm	drop	first name
 Marcel	drop	first name
 Methods	drop	brand name (Method Makia) or English word
 Monsteri	drop	Monster job service, a company
-PhD-ohjelma	merge:tohtoriohjelma	Foreign abbreviation with an obvious Finnish full word (was keep: real hyphenated compound)
+PhD-ohjelma	drop	template text from study-portal listings; tohtoriohjelma is a different word, not its lemma (was merge:tohtoriohjelma: Foreign abbreviation with an obvious Finnish full word (was keep: real hyphenated compound))
 Row	drop	English word or name fragment
 Salpausselkä	pending-names	ridge formation, a place name
 Sumuvalo	merge:sumuvalo	common noun capitalised
-Uusi Seelanti	pending-names	country
+Uusi Seelanti	merge:Uusi-Seelanti	misspelled country name (was pending-names: country)
 Volga	pending-names	river
 band	drop	English word, mostly in band names
 eläimki	merge:eläin	broken stem from eläimistä
@@ -7301,7 +7301,7 @@ kantavuusi	merge:kantavuus	broken lemma
 kuolemattomuusi	merge:kuolemattomuus	broken lemma
 kuva-aihe	keep	real hyphenated compound
 olympia	merge:olympialaiset	mostly the compound piece olympia-, whose full word is olympialaiset
-portinvartijapalvelu	drop	repeated accommodation template text, apparently a translation of "concierge"
+portinvartijapalvelu	keep	real compound (was drop: repeated accommodation template text, apparently a translation of "concierge")
 työhö	merge:työ	illative or possessive form broken off
 vastaavuusi	merge:vastaavuus	broken lemma
 Aarno	drop	first name
@@ -7352,7 +7352,7 @@ Puerta	drop	part of hotel and place names in foreign text
 Seniorit	merge:seniori	plural of the common noun
 Stories	drop	English word, app feature or company name
 ilmastopäästö	keep	real compound, climate emission
-kohoteksti	drop	practically one form (kohotekstinä) in few documents, looks like product template text
+kohoteksti	keep	real compound (was drop: practically one form (kohotekstinä) in few documents, looks like product template text)
 logistiikka-ala	keep	real hyphenated compound
 marinati	merge:marinadi	wrong stem from gradation
 silmukk	merge:silmukka	cut-off lemma
@@ -7527,7 +7527,7 @@ Deutsch	drop	surname or German word
 EU-rahoitus	keep	real hyphenated compound
 Echo	drop	product or title name
 Flames	drop	sports club
-Kuru	pending-names	Finnish place name in the example
+Kuru	pending-names	place name (former municipality) (was keep: Ordinary noun (gorge) (was pending-names: Finnish place name in the example))
 Maunu	drop	first name
 Metalliväri	merge:metalliväri	common noun capitalised
 Niskane	drop	surname Niskanen, cut off
@@ -7536,7 +7536,7 @@ Number	drop	English word
 OPM	drop	specialist acronym for a ministry
 Presley	drop	surname of a person
 Rakennustekniikka	merge:rakennustekniikka	common noun capitalised
-TOI	drop	mix of the name Toini, colloquial toi and other forms
+TOI	merge:tuo	colloquial form of the pronoun tuo (was drop: mix of the name Toini, colloquial toi and other forms)
 Unknown	drop	English word or name
 Vierasesine	merge:vierasesine	common noun capitalised
 Weekend	drop	English word in event names
@@ -7654,7 +7654,7 @@ e	drop	single letter
 lintunen	keep	real diminutive "little bird"
 ruoka-apu	keep	real compound "food aid"
 suunnitelmallisuusi	merge:suunnitelmallisuus	broken lemma; "systematic planning"
-Ainola	drop	name of Sibelius's home museum
+Ainola	pending-names	place that is also an attraction (was drop: name of Sibelius's home museum)
 Akselin	merge:akseli	genitive of akseli "axle, shaft"
 Baijer	pending-names	Bavaria (Baijeri), cut-off place name
 Essayah	drop	surname
@@ -7693,7 +7693,7 @@ Independent	drop	foreign newspaper title
 Intelligent	drop	English word
 Kyllönki	drop	surname Kyllönen wrongly lemmatised
 Laturi	merge:laturi	common noun "charger, alternator"
-Laurea-ammattikorkeakoulu	drop	name of an individual school, not nationally famous enough
+Laurea-ammattikorkeakoulu	keep	Nationally known university of applied sciences (was drop: name of an individual school, not nationally famous enough)
 Manhatta	merge:Manhattan	cut-off form of the place name
 Nauvo	pending-names	place
 OTK	drop	specialist degree or company acronym
@@ -7763,7 +7763,7 @@ SMP	keep	former parliamentary party, still referred to by its acronym
 Sakura	drop	hotel or personal name
 arviomääräraha	keep	real budget term
 meiningi	merge:meininki	wrong stem
-meno-paluu	merge:menopaluu	same word as menopaluu, which is the usual spelling
+meno-paluu	keep	standard spelling; menopaluu should merge into it (was merge:menopaluu: same word as menopaluu, which is the usual spelling)
 palkallis	merge:palkallinen	cut-off adjective
 pylori	drop	Latin species epithet from Helicobacter pylori
 teho-osasto	keep	real word, intensive care unit
@@ -7817,7 +7817,7 @@ Device	drop	English word
 Durham	pending-names	place name
 Etelä-Carolina	pending-names	US state
 Foxi	drop	mostly the Fox brand, filed under a broken lemma
-Hertta	drop	first name
+Hertta	drop	mainly a personal name (Hertta Kuusinen) (was keep: Ordinary noun (hearts in cards) (was drop: first name))
 Hogan	drop	surname
 Ismael	drop	personal name
 Kuhmoinen	pending-names	municipality
@@ -8176,7 +8176,7 @@ Legal	drop	English word
 October	drop	English month name
 Olivier	drop	personal name
 Palomäki	drop	surname
-Raunio	drop	mainly a surname as capitalised
+Raunio	drop	surname (was keep: Ordinary noun (ruin) (was drop: mainly a surname as capitalised))
 Relais	drop	part of hotel names
 S-Etukortti	drop	company loyalty card product
 Smile	drop	English word in names
@@ -8453,7 +8453,7 @@ Neumann	drop	surname
 Ramirent	drop	company
 Rebekka	drop	first name (biblical figure)
 Rugby	merge:rugby	capitalised name of the sport
-Ruukki	drop	almost all bare "ruukki", which points to the company name; the examples are mixed and do not establish the common word
+Ruukki	pending-names	Examples are the former municipality of Ruukki (Siikajoki), not the ironworks (was drop: almost all bare "ruukki", which points to the company name; the examples are mixed and do not establish the common word)
 Sippola	drop	surname in the examples
 Urantia-säätiö	drop	minor organisation
 Worldwide	drop	English word in company names
@@ -9371,7 +9371,7 @@ Ellos	drop	retail company
 Environmental	drop	English word in titles
 Fil	drop	mixed fragment: French "fil", the abbreviation fil. and other forms, no single clear word
 Glory	drop	English word in titles and names
-Jaffa	pending-names	city name, though also used for a soft drink
+Jaffa	drop	mix of the city, the drink brand and other names (Jaffe, Jaffna); common use not shown to be the majority (was pending-names: city name, though also used for a soft drink)
 Jauhiainen	drop	surname
 Kasparov	drop	surname
 Katherine	drop	first name
@@ -9923,7 +9923,7 @@ Ozzy	drop	person's name
 Pyykkö	drop	surname
 Sister	drop	English word
 Solidium	drop	company name, not a household name (was keep: state company referred to by name)
-Sotka	drop	furniture brand or surname
+Sotka	keep	household-name furniture chain (was drop: furniture brand or surname)
 Tali	pending-names	Helsinki district and battle place
 call	drop	English word, mostly Call of Duty
 hm	drop	two-letter noise mixed with the HM brand
@@ -10169,7 +10169,7 @@ shampoko	merge:shampoo	broken lemma
 teollisuuskäyttö	keep	real compound
 Atomic	drop	brand or game title
 Beaver	drop	English name element
-Denim	drop	clothing brand in the examples
+Denim	merge:denim	examples are mostly the fabric or colour, wrongly capitalised (was drop: clothing brand in the examples)
 Foz	pending-names	part of the place name Foz do Iguaçu
 HB	drop	specialist abbreviation (haemoglobin etc.)
 Karthago	pending-names	ancient city
@@ -11099,12 +11099,12 @@ työehtosopimus	keep	real compound, "collective agreement"
 tiivistelmä	keep	common noun "summary", wrongly tagged as a name
 laillisuus	keep	real derived noun, "legality"
 esityslista	keep	common noun "agenda", wrongly tagged as a name
-hara	merge:hakea	the main form "hain" is the past tense of hakea in all examples; no form belongs to hara "rake"
+hara	drop	Forms and examples are mostly foreign surnames (Hart, Harman) (was merge:hakea: the main form "hain" is the past tense of hakea in all examples; no form belongs to hara "rake")
 koski	keep	common noun "rapids"
 toimeentulotuki	keep	real compound, "social assistance"
 otto	keep	common noun "taking, withdrawal", lower-case lemma
 tuloslaskelma	keep	real compound, "income statement"
-kita	merge:Kitee	the forms are mainly the town Kitee (some are kide "crystal"); no form belongs to kita "maw"
+kita	keep	Real noun "maw, jaws", as the forms and examples show (was merge:Kitee: the forms are mainly the town Kitee (some are kide "crystal"); no form belongs to kita "maw")
 yhtiöjärjestys	keep	real compound, "articles of association"
 johtosääntö	keep	real compound, "standing rules", wrongly tagged as a name
 pelisääntö	keep	dictionary word "rule of the game", mostly used in the plural
@@ -11548,7 +11548,7 @@ SÄÄNTÖMÄÄRÄINEN	merge:sääntömääräinen	common adjective in capitals
 vihanta	keep	real dictionary word "verdant" with its own forms (vihanta, vihantaa); Vihanti and vihanen are misfiled here
 Composites	drop	English word in company and product names
 Eksote	drop	regional body
-SOS-Lapsikylä	drop	name of a minor organisation
+SOS-Lapsikylä	keep	nationally known institution (was drop: name of a minor organisation)
 programm	drop	Swedish "programmet"
 Etelä-Kymenlaakso	pending-names	region name
 rakennustunnus	keep	real compound (building ID)
@@ -11773,7 +11773,7 @@ KHALL	drop	unexplained name or code, no evidence of a word
 Kehitysvammaliitto	drop	minor organisation name
 Puranen	drop	surname
 Rajaniemi	drop	surname
-Sibeliustalo	drop	name of a single venue
+Sibeliustalo	drop	name of a single venue in Lahti (was keep: nationally famous concert hall (was drop: name of a single venue))
 Siikala	drop	surname
 kaasumainen	keep	real adjective, "gaseous"
 kinnula	pending-names	Kinnula, a municipality
@@ -12051,7 +12051,7 @@ Isonkyrö	pending-names	municipality
 Lähiosoite	merge:lähiosoite	common word capitalised
 Nuppu	merge:nuppu	common noun "bud" capitalised, though the example is a person
 Ohjausryhmä	merge:ohjausryhmä	common word capitalised
-REACH-asetus	drop	specialist regulatory term built on a specialist acronym
+REACH-asetus	keep	established compound for an EU regulation (was drop: specialist regulatory term built on a specialist acronym)
 Sormunen	drop	surname
 Tyks	keep	nationally known university hospital
 käyttötarkoitusluokka	keep	real compound
@@ -12410,7 +12410,7 @@ ERP-järjestelmä	keep	real hyphenated compound in everyday business language
 HYVINKÄÄ	merge:Hyvinkää	town name in capitals; one card per word, the place list then decides
 Insinööritiede	merge:insinööritiede	common noun mistaken for a name
 Kaakkois-Suomi	pending-names	region name
-Kopiosto	drop	specialist copyright organisation, not a household name
+Kopiosto	keep	nationally known copyright organisation (was drop: specialist copyright organisation, not a household name)
 Koskenniemi	drop	surname
 Loikkanen	drop	surname
 Lundström	drop	surname
@@ -12510,7 +12510,7 @@ Eloisa	merge:eloisa	adjective "lively" capitalised
 Fabianinkatu	drop	street name
 Filha	drop	minor organisation
 Honkapohja	drop	apparent surname or minor name
-Kannus	pending-names	Finnish town
+Kannus	pending-names	town name (was keep: Ordinary noun (spur) as well as a town (was pending-names: Finnish town))
 Kansallisarkisto	keep	nationally known institution
 Kuksa	drop	name of the Scouts' member register
 MAAHANtuoja	merge:maahantuoja	common noun with stray capitals
@@ -12665,7 +12665,7 @@ Kraft	drop	surname or company
 MSc	drop	specialist degree abbreviation
 Moab	pending-names	place name (biblical land and Utah town)
 Omnia	drop	vocational school, a minor organisation
-Oscar-gaala	drop	named event
+Oscar-gaala	drop	name of one specific event, not an everyday compound (was keep: established compound for a widely known event (was drop: named event))
 Pickala	pending-names	place name
 Pietarinen	drop	surname
 Projektisuunnittelija	merge:projektisuunnittelija	common noun mistaken for a name
@@ -12694,7 +12694,7 @@ Juuka	pending-names	municipality
 Kallinen	drop	surname
 Koodiviidakko	drop	company name
 LUO	merge:luoda	examples are the verb form "luo", not a name
-Luoto	pending-names	municipality in the example (Luodon kunta)
+Luoto	drop	surname (Ari Luoto) and place-name uses, not the islet (was pending-names: municipality in the example (Luodon kunta))
 Mikko Koivu	drop	person
 PERUSkurssi	merge:peruskurssi	common noun capitalised
 Ritola	drop	surname
@@ -12779,7 +12779,7 @@ erämaa-alue	keep	real hyphenated compound
 etelävaltio	keep	real compound
 hienostunus	merge:hienostunut	wrong lemma for the adjective hienostunut
 kaakkuri	keep	bird name as a lower-case common noun
-kirjastoverkkopalvelu	drop	appears to be an organisational unit's name; no running-text example
+kirjastoverkkopalvelu	keep	real compound noun (was drop: appears to be an organisational unit's name; no running-text example)
 kosteiko	merge:kosteikko	gradation undone wrongly
 milliampeeritunti	keep	real unit word written in full
 suviseuro	merge:suviseurat	plural-only name of the summer gathering
@@ -13029,7 +13029,7 @@ Taj	drop	piece of Taj Mahal
 TampereenLisätieto	drop	two words run together by the splitter
 UV-suoja	keep	everyday compound, UV keeps its capitals
 guggenheimi	drop	name of a foreign museum brand
-junkkari	drop	mainly a surname, club or brand name (was keep: lower-case dictionary word with plural forms in use; the surname examples are unchecked)
+junkkari	keep	ordinary dictionary noun (was drop: mainly a surname, club or brand name (was keep: lower-case dictionary word with plural forms in use; the surname examples are unchecked))
 kaarevuusi	merge:kaarevuus	wrong lemma form
 kaarte	merge:kaarre	wrong stem of kaarre
 kommente	merge:kommentti	broken stem
@@ -13573,7 +13573,7 @@ Rakennuskohde	merge:rakennuskohde	common noun capitalised in headings
 Register	drop	English word, part of a company name (Online Star Register)
 Rumba	drop	the examples show the music magazine, not the dance
 SPF	drop	specialist cosmetics acronym
-Scrum	drop	specialist method name in an English product title
+Scrum	merge:scrum	the forms and examples are the method term itself, inflected in Finnish (was drop: specialist method name in an English product title)
 Shepherd	drop	name or English word
 Siilo	merge:siilo	common noun "silo"; the biblical Shiloh shares the spelling
 Sunila	pending-names	place name (district in Kotka)
@@ -14879,7 +14879,7 @@ WS	drop	unclear specialist abbreviation
 Was	drop	English word
 Wired	drop	magazine or brand name
 armoto	merge:armoton	wrong stem
-beta-versio	keep	real hyphenated compound
+beta-versio	merge:betaversio	Hyphenated second spelling (was keep: real hyphenated compound)
 edunjättäjä	keep	real legal term for a benefit provider who has died
 höyrynsulu	merge:höyrynsulku	gradation undone wrongly
 kohtapuoli	merge:kohtapuoliin	fixed adverb meaning "soon"
@@ -15548,7 +15548,7 @@ Esa-Pekka	drop	first name
 Frodo	drop	fictional character
 George Bush	drop	person
 Gröhn	drop	surname
-Haaga-Heli	drop	single school, treated as a minor organisation
+Haaga-Heli	merge:Haaga-Helia	cut-off form of a nationally known institution (was drop: single school, treated as a minor organisation)
 Hainan	pending-names	island
 Havukainen	drop	surname
 Hayden	drop	personal name
@@ -15584,7 +15584,7 @@ Shared	drop	English word from URLs
 Sitruunainen	merge:sitruunainen	common adjective capitalised
 Statistical	drop	English word
 Swed	drop	English or name fragment
-Työsuojelurahasto	drop	specialist fund, not a nationally famous institution
+Työsuojelurahasto	keep	national statutory institution (was drop: specialist fund, not a nationally famous institution)
 Ulkoterassi	merge:ulkoterassi	common noun capitalised
 Vida	drop	foreign word in names
 Volvon	drop	company brand
@@ -15920,7 +15920,7 @@ Tylypahka	drop	fictional school from Harry Potter
 Waste	drop	English word in brand names
 Wilmassa	drop	school software product name, inflected
 arvopaperikeskusasetus	keep	real legal compound
-chill	drop	examples are English product names
+chill	merge:chilli	chilli forms are the established loan; bare "chill" is English (was drop: examples are English product names)
 ed	drop	ambiguous abbreviation
 heikoimpi	merge:heikko	superlative of heikko
 henkilöstökertomus	keep	real compound, staff report
@@ -16215,7 +16215,7 @@ helppokäyttyö	merge:helppokäyttöinen	broken lemma; helppokäyttöistä is fr
 huonovointisuusi	merge:huonovointisuus	broken lemma of huonovointisuus
 kerrotu	merge:kertoa	participle that only says what was told
 kukinta-aika	keep	real compound, "flowering time"
-käsikäsi	merge:käsikädessä	only occurs as the fixed adverb "hand in hand"
+käsikäsi	merge:käsi	"käsikädessä" is a misspelling of the phrase "käsi kädessä". (was merge:käsikädessä: only occurs as the fixed adverb "hand in hand")
 mac	drop	specialist acronym (MAC address) or brand
 mausteisuusi	merge:mausteisuus	broken lemma of mausteisuus
 metsäteho	drop	name of a minor company
@@ -16400,7 +16400,7 @@ jumala	keep	common noun "god"; one card, so a capitalised Jumala belongs here
 koira	keep	basic noun
 hotel	drop	English word, mostly in hotel names; Finnish is hotelli
 seurakunta	keep	real common noun
-sosiaali	drop	bound prefix (sosiaali- ja terveys-), not a standalone word
+sosiaali	keep	established combining form sosiaali- (was drop: bound prefix (sosiaali- ja terveys-), not a standalone word)
 desilitra	keep	real unit word, written out as well as dl
 pyhä	keep	common adjective and noun
 oyj	drop	company-form abbreviation with no single-word expansion
@@ -16479,7 +16479,7 @@ tuta	drop	mostly splitter junk and fragments of other words
 suites	drop	English word in hotel names
 Emma	drop	first name
 an	drop	splitter junk from codes and names
-keski	drop	mostly the cut-off prefix "Keski-" from place names, not a word alone
+keski	keep	combining form keski- "middle, central" (was drop: mostly the cut-off prefix "Keski-" from place names, not a word alone)
 mar	drop	mixed names and abbreviations
 man	drop	English word
 Aho	drop	surname
@@ -16752,7 +16752,7 @@ eye	drop	English word
 land	drop	English word in names
 special	drop	English word in titles
 ocean	drop	English word in titles
-image	drop	mostly English or code text; the established Finnish word is imago (was keep: established loan for public image, inflected in Finnish)
+image	keep	Established loan (was drop: mostly English or code text; the established Finnish word is imago (was keep: established loan for public image, inflected in Finnish))
 hertsi	keep	real Finnish word for the unit hertz
 area	drop	English word and names
 take	drop	mostly English "take" in names and phrases
@@ -16769,7 +16769,7 @@ Finn	drop	names, brands and the Finna service
 family	drop	English word in names and titles
 san	drop	piece of longer names and abbreviation junk
 Timonen	drop	surname
-vesa	drop	mostly junk "ve" and the first name Vesa (was keep: real common noun "shoot, sprout")
+vesa	keep	Real noun "shoot, sprout" (was drop: mostly junk "ve" and the first name Vesa (was keep: real common noun "shoot, sprout"))
 multi	drop	English product-name word and mixed forms
 tuisku	keep	real common noun "snow flurry"
 natural	drop	English word
@@ -16781,7 +16781,7 @@ Erika	drop	first name
 apps	drop	English word in product names
 photo	drop	English word
 fast	drop	English word in titles and phrases
-sound	drop	English word in product names
+sound	merge:soundi	The established Finnish loan is soundi (was drop: English word in product names)
 tora	drop	forms are mostly names and garbled pieces (was keep: real common noun "quarrel", though the examples show the name Tor)
 Jonathan	drop	first name
 mountain	drop	English word in names
@@ -16908,7 +16908,7 @@ winter	drop	English word in event names
 pass	drop	English word in product names
 restaurant	drop	English word in business names
 district	drop	English word in place and business names
-sammas	merge:Sampo	mostly Sammon, genitive of the company Sampo
+sammas	keep	Real noun "thrush" attested in its own forms (sammas, sammasta); "Sammon" belongs to Sampo (was merge:Sampo: mostly Sammon, genitive of the company Sampo)
 Karlsson	drop	surname
 have	drop	English word
 after	drop	English word
@@ -16973,7 +16973,7 @@ flex	drop	English word and brand names
 electronic	drop	English word, mainly a company name
 region	drop	English word
 girl	drop	English word
-luovi	merge:luova	luoviin, luovista and luovissa are forms of luova; the rest is the college name Luovi
+luovi	drop	Mainly the college name Luovi, mixed with stray forms (was merge:luova: luoviin, luovista and luovissa are forms of luova; the rest is the college name Luovi)
 medical	drop	English word in names
 partners	drop	English word in company names
 tilt	drop	English word and nickname forms
@@ -17042,7 +17042,7 @@ director	drop	English word, used in titles and product names
 low	drop	English word
 Ann	drop	first name
 expo	keep	established loan, inflected as a Finnish noun
-nila	drop	mixed junk, mostly forms of the brand Nivea
+nila	keep	Real noun "phloem", despite noisy forms (was drop: mixed junk, mostly forms of the brand Nivea)
 Yhdistyksenlisätieto	drop	template text run together
 kill	drop	English word, game titles and jargon
 help	drop	English word
@@ -17100,7 +17100,7 @@ heat	drop	English word in phrases and product names
 Siri	drop	first name and product name
 secret	drop	English word in titles
 Saila	drop	first name, mixed with English "sail"
-neva	pending-names	examples mainly the river Neva
+neva	keep	Real noun "open bog" (was pending-names: examples mainly the river Neva)
 Tomas	drop	first name
 council	drop	English word in organisation names
 review	drop	English word in publication names
@@ -17133,7 +17133,7 @@ com	drop	web domain fragment
 conference	drop	English word in event names
 päätösvaltaisuuslisätieto	drop	words run together in a meeting-minutes template
 spring	drop	English word in names
-medium	drop	English word, size and product labels
+medium	keep	Established loan (was drop: English word, size and product labels)
 secure	drop	English word in technical names
 Stockholm	pending-names	city name
 index	drop	English spelling, mostly from URLs (index.php); the Finnish word is indeksi
@@ -17155,7 +17155,7 @@ books	drop	English word in company names
 class	drop	English word
 industrial	drop	English word
 quest	drop	English word, mostly game titles
-millimooli	drop	occurrences are almost all the unit symbol mmol
+millimooli	keep	Full unit noun, not a symbol (was drop: occurrences are almost all the unit symbol mmol)
 downtown	drop	English word, found in hotel names and titles
 platform	drop	English word in product names
 hat	drop	English word, mostly the brand Red Hat
@@ -17278,7 +17278,7 @@ dining	drop	English word, mainly in "fine dining"
 theft	drop	part of a game title
 know	drop	English word
 rasi	drop	mixed splinters and a surname, no real Finnish word
-sigma	drop	mainly brand and product names
+sigma	keep	Greek letter and statistical symbol (was drop: mainly brand and product names)
 short	drop	English word
 carbon	drop	English word and product names
 crazy	drop	English word and titles
@@ -17467,7 +17467,7 @@ redirect	drop	web template text
 healing	drop	English word, not established
 kaisla	keep	real word (bulrush)
 sokka	keep	real word (locking pin)
-piippo	drop	mostly a surname in the counted text; the plant name is marginal (was keep: real word (woodrush), also a surname)
+piippo	keep	Ordinary plant name (wood rush) (was drop: mostly a surname in the counted text; the plant name is marginal (was keep: real word (woodrush), also a surname))
 JAlisätieto	merge:ja	"ja" + "Lisätiedot" glued together; "ja" is the more frequent word
 tiera	drop	the evidence points to the company Tiera; the common noun is rare
 dry	drop	English word in product names
@@ -17495,7 +17495,7 @@ toto	drop	band name and surname del Toro
 yellow	drop	English word in names and titles
 passio	keep	real Finnish word, though much of the count is English "passion"
 publishing	drop	English word in company names
-Hilla	drop	first name
+Hilla	drop	mainly a personal name (was keep: Ordinary noun (cloudberry) (was drop: first name))
 voilisätieto	drop	splitter junk
 archive	drop	English word, mostly Internet Archive
 inka	keep	Inca, an ordinary Finnish word (inkat)
@@ -17532,7 +17532,7 @@ gongi	keep	real word "gong", though the examples are mostly the surname Gong
 again	drop	English word
 liiketoiminnanlisätieto	drop	template heading run together, not a real compound
 woman	drop	English word
-apulanta	drop	examples are mainly the band name (was keep: real word "artificial fertiliser", also a band name)
+apulanta	keep	Ordinary noun (fertiliser) (was drop: examples are mainly the band name (was keep: real word "artificial fertiliser", also a band name))
 essential	drop	English word in brand and product names
 memory	drop	English word in product names
 ride	drop	English word in names
@@ -17575,7 +17575,7 @@ thunder	drop	English word in nicknames and titles
 keep	drop	English word
 working	drop	English word
 marjainen	keep	real adjective meaning "berry-flavoured"
-yliopistolisätieto	merge:yliopisto	glued yliopisto + Lisätiedot; yliopisto is the more frequent word
+yliopistolisätieto	drop	glued template text (was merge:yliopisto: glued yliopisto + Lisätiedot; yliopisto is the more frequent word)
 exe	drop	file extension
 kajo	keep	real word meaning "glimmer", despite surname and verb noise
 editor	drop	English word in interface and job titles
@@ -17590,7 +17590,7 @@ transport	drop	English word
 construction	drop	English word in company and product names
 virantoimitus	keep	real compound meaning "performance of official duties"
 poutapilvi	keep	real compound meaning "fair-weather cloud"
-hallituksenlisätieto	merge:hallitus	glued hallituksen + Lisätiedot; hallitus is the more frequent word
+hallituksenlisätieto	drop	glued template text (was merge:hallitus: glued hallituksen + Lisätiedot; hallitus is the more frequent word)
 takuuehto	keep	real compound meaning "warranty term"
 välisei	merge:väliseinä	cut-off stem
 hypoallergenic	drop	English word in hotel listings
@@ -17734,7 +17734,7 @@ biotiede	keep	real compound, "life science"
 ikäjohtaminen	keep	established term, "age management"
 manne	drop	ethnic slur, also used as a first name
 sopimusluonnos	keep	real compound, "draft agreement"
-eeden	pending-names	Eden, a biblical place name
+eeden	keep	used as a word for paradise (was pending-names: Eden, a biblical place name)
 feb	drop	English month abbreviation
 aarnio	drop	surname
 mukanalisätieto	merge:mukana	"mukana" glued to "Lisätiedot"; merged into the more frequent word
@@ -17753,7 +17753,7 @@ syfilis	keep	real disease name
 Liikenne ja matkailu	drop	category heading, not a lexical unit
 browse	drop	English word from website template
 software	drop	English word
-esplanadi	drop	examples refer to the Helsinki street and its park; street names drop (was keep: dictionary common noun, "esplanade")
+esplanadi	keep	ordinary loan noun (was drop: examples refer to the Helsinki street and its park; street names drop (was keep: dictionary common noun, "esplanade"))
 jäljempänälisätieto	merge:lisätieto	"jäljempänä" glued to "Lisätiedot"; lisätieto is the more frequent word
 teräsmies	keep	real compound, "man of steel, iron man"
 valtaoja	drop	surname (Esko Valtaoja)
@@ -17974,7 +17974,7 @@ Toimintapelit	merge:toimintapeli	capitalised plural of a common noun
 korkeakoulukirjasto	keep	real compound
 virkanainen	keep	real compound
 ammatillisenlisätieto	merge:lisätieto	glued "ammatillisen" + "lisätiedot"
-palsa	drop	examples show the surname Palsa; the mire term is specialist and not evidenced (was keep: common word (permafrost mound), lemma is lower case)
+palsa	keep	real geography term (permafrost peat mound) (was drop: examples show the surname Palsa; the mire term is specialist and not evidenced (was keep: common word (permafrost mound), lemma is lower case))
 satunnaismuuttuja	keep	real term (random variable)
 työttömyysvakuutusrahasto	keep	real compound
 Arimax	drop	brand of boiler
@@ -18018,7 +18018,7 @@ jytä	keep	colloquial word for heavy rock
 koontinäyttö	keep	real compound, "dashboard"
 kulju	pending-names	examples are a place and surnames, so the place list decides
 tietoalisätieto	drop	glued template text
-jakki	drop	mostly the organisation acronym JAKK and noise
+jakki	keep	real noun "yak", also "jack plug" (was drop: mostly the organisation acronym JAKK and noise)
 leukanivel	keep	real compound, "jaw joint"
 särkkä	keep	common noun, "sandbank"
 tiibet	merge:Tiibet	place name needing its capital
@@ -18038,7 +18038,7 @@ riippa	keep	real noun, "drag, burden"
 snacks	keep	established loan with Finnish inflection (snacksit, snackseja, snacksien)
 vasoa	drop	examples are a housing provider (Vaso) and a code (VAO), not the verb "to calve"
 luksi	keep	unit of illuminance written as a full word
-prima	drop	mixture of English Primal, names and foreign fragments (was keep: dictionary word "first-rate", also in prima ballerina)
+prima	keep	established word for first-class (was drop: mixture of English Primal, names and foreign fragments (was keep: dictionary word "first-rate", also in prima ballerina))
 siira	keep	woodlouse
 tic	drop	mostly the name Tico, Tic Tac Toe and list noise; Finnish normally uses tic-oire
 Jojo	drop	capitalised lemma is used as a name in the examples
@@ -18048,7 +18048,7 @@ hieta	keep	fine sand
 LED-merkkivalo	merge:led-merkkivalo	led is lower case in compounds
 frankki	keep	franc, or Frank
 jäsenlisätieto	drop	splitter junk, two words glued together
-playboy	drop	examples are the magazine and brand
+playboy	keep	established loan (was drop: examples are the magazine and brand)
 puheviestintä	keep	speech communication
 testiliuska	keep	test strip
 arviointisuunnitelmalisätieto	drop	splitter junk, two words glued together
@@ -18118,7 +18118,7 @@ käyttöönotto-opas	keep	real hyphenated compound
 prosenttialisätieto	merge:prosentti	fused "prosenttia" and "lisätiedot"
 vepsäläinen	keep	common noun for a Veps person, though also a surname and a furniture shop
 contra	drop	mix of brand and game names (Conti, Contra)
-kallas	drop	the evidence is the surname Kallas
+kallas	keep	real dictionary word, though the examples are a surname (was drop: the evidence is the surname Kallas)
 sake	keep	established loan for the Japanese drink
 äänenvaimenin	merge:äänenvaimennin	wrong stem; äänenvaimentimen has the nominative äänenvaimennin
 asiakkaidenlisätieto	drop	template junk: heading "Lisätiedot" glued to the preceding word
@@ -18179,7 +18179,7 @@ Liideri	merge:liideri	capitalised common noun
 ilmailukerho	keep	real compound, "flying club"
 ilmanlisätieto	drop	template junk: ilman + heading "Lisätiedot"
 kaikkienlisätieto	drop	template junk: kaikkien + heading "Lisätiedot"
-leivonen	drop	mainly a surname in the examples
+leivonen	keep	ordinary bird name (lark) (was drop: mainly a surname in the examples)
 nitro	keep	common word, including the heart medication
 vasama	keep	dictionary word, "bolt, arrow"
 viestintälisätieto	drop	template junk: viestintä + heading "Lisätiedot"
@@ -18190,7 +18190,7 @@ POlisätieto	drop	template junk: code PO + heading "Lisätiedot"
 PSK	drop	specialist or club acronym
 Sointu	drop	first name in the examples
 happening	keep	established loan
-Deluxe-sviitti	drop	hotel booking template text, almost only in the basic form as a room label
+Deluxe-sviitti	merge:deluxe-sviitti	ordinary compound with a heading capital, not a name (was drop: hotel booking template text, almost only in the basic form as a room label)
 Vuokra-alue	merge:vuokra-alue	capitalised common noun
 sovelletu	merge:soveltaa	broken participle of soveltaa
 talmud	merge:Talmud	scripture, written with a capital like Raamattu and Koraani
@@ -18211,7 +18211,7 @@ turvallisuuslukkiutumaton	drop	words run together in spec or template text
 työpöydälli	merge:työpöytä	wrong stem from "työpöydällesi"
 vehmas	keep	real adjective meaning lush
 Lumia-puhelin	keep	everyday brand plus common noun compound
-kiertuelippu	drop	ticket-site template text
+kiertuelippu	keep	real, transparent compound (was drop: ticket-site template text)
 ravinainen	drop	rare compound, apparently a group name, with no usage examples
 vj	drop	examples are a company or brand name
 PLEXTALK	drop	product brand
@@ -18323,7 +18323,7 @@ lupajärjestelmä	keep	real compound, wrongly tagged as name
 osakeindeksiobligaatio	keep	real financial compound
 TASA-ARVOsuunnitelma	merge:tasa-arvosuunnitelma	common compound with wrong capitals
 kultala	drop	mostly surname and other names
-sorva	merge:sorvi	broken stem; sorvissa, sorvin and sorvoja point to sorvi, with some forms of sorvata mixed in
+sorva	keep	real headword (rudd, a fish), written as sorva 36 times; sorvissa belongs to sorvi and the verb forms to sorvata (was merge:sorvi: broken stem; sorvissa, sorvin and sorvoja point to sorvi, with some forms of sorvata mixed in)
 vastamäki	keep	ordinary word
 ALUMINIUM	drop	foreign spelling in a company name
 Kaupparekisterinumero	merge:kaupparekisterinumero	common compound capitalised
@@ -18397,7 +18397,7 @@ siirtola	keep	real word (colony, settlement), though some hits are a surname
 telekopio	keep	real word (fax copy)
 SÄÄNTÖKIRJA	merge:sääntökirja	capitalisation variant of a common compound
 gerbera	keep	real flower name; the Gerber surname hits don't change the lemma
-hamara	drop	written forms are mostly the names Hamari and Hamar; the common noun is barely attested
+hamara	keep	real word (blunt side of a blade) (was drop: written forms are mostly the names Hamari and Hamar; the common noun is barely attested)
 kirkkokadu	drop	broken form of the street name Kirkkokatu; street names drop
 muutoksetlisätieto	drop	template text run together (muutokset + lisätiedot)
 pk-yrittäjyys	keep	real hyphenated compound
@@ -18448,7 +18448,7 @@ harsia	keep	Real verb (to baste)
 hermeneutiikka	keep	Real academic term
 istumalentopallo	keep	Real compound (sitting volleyball)
 lämpöässä	drop	Heat pump brand
-preventio	drop	occurrences are mostly the English word "prevention"; the Finnish loan is barely attested
+preventio	keep	established loan in medical and social fields (was drop: occurrences are mostly the English word "prevention"; the Finnish loan is barely attested)
 pääomaturva	keep	Real finance compound
 seurataso	keep	Real compound, usually inflected
 yleistälisätieto	drop	template text run together (yleistä + lisätiedot)
@@ -18488,10 +18488,10 @@ broilerisuikale	keep	real food compound
 kasvonpiirre	keep	real word, usually in the plural
 metioniini	keep	real word (methionine)
 oletlisätieto	drop	template text run together (olet + lisätiedot)
-paljakka	pending-names	mostly the place Paljakka in the examples (was keep: dictionary word for treeless fell terrain, though the examples are names)
+paljakka	keep	ordinary noun (treeless fell top) (was pending-names: mostly the place Paljakka in the examples (was keep: dictionary word for treeless fell terrain, though the examples are names))
 rakkausruno	keep	real compound
 rasko	drop	company name (Raskone)
-skanssi	pending-names	forms and examples refer to Skanssi, a district and shopping centre in Turku
+skanssi	keep	ordinary noun (redoubt) (was pending-names: forms and examples refer to Skanssi, a district and shopping centre in Turku)
 tarkoittaalisätieto	drop	template junk: "tarkoittaa" glued to the heading "Lisätiedot"
 Atk-päivä	drop	name of an event (Atk-päivät)
 Infopank	drop	website name (Infopankki)
@@ -18500,7 +18500,7 @@ Rantakari	drop	surname
 Suurpelto	pending-names	district of Espoo
 VL	drop	insider abbreviation, not an everyday acronym
 Xenon-valo	merge:xenon-valo	common compound, lower case
-kankare	drop	surname in the examples
+kankare	keep	ordinary noun (hillock) (was drop: surname in the examples)
 olivatlisätieto	drop	template junk: "olivat" glued to "Lisätiedot"
 piip	keep	onomatopoeic interjection for a beep
 tässälisätieto	drop	template junk: "tässä" glued to "Lisätiedot"
@@ -18641,7 +18641,7 @@ Ammattistartti	merge:ammattistartti	Common noun (preparatory study programme) wr
 Hurley	drop	Surname
 ISONKYRÖN	merge:Isokyrö	Inflected place name in capitals
 JÄTEVESIjärjestelmä	merge:jätevesijärjestelmä	Real compound with stray capitals
-Liiketoiminta-aluekatsaus	drop	annual-report heading, found in one form only and with no example
+Liiketoiminta-aluekatsaus	merge:liiketoiminta-aluekatsaus	ordinary compound with a heading capital, not a name (was drop: annual-report heading, found in one form only and with no example)
 Moottorikerho	merge:moottorikerho	Common noun wrongly capitalised
 Oppituki-hanke	drop	Name of a specific project, template text
 Pirkko-Liisa	drop	First name
@@ -18674,7 +18674,7 @@ kuinkalisätieto	drop	Glued template junk
 kuuluvatlisätieto	drop	Glued template junk
 lauantai-illa	merge:lauantai-ilta	Wrong stem from consonant gradation
 maikka	keep	Colloquial word for a teacher
-mitra	drop	Occurrences are mainly personal names
+mitra	keep	ordinary word (mitre) (was drop: Occurrences are mainly personal names)
 murikka	keep	Real word for a lump or rock
 odysseia	keep	dictionary word for an odyssey, also the title of Homer's work
 sandwich	keep	established loan used in Finnish sentences
@@ -18821,7 +18821,7 @@ Väli-suomi	merge:Väli-Suomi	region name with a wrong capital; the places list 
 anestesiologia	keep	real word
 huonetilat	merge:huonetila	ordinary plural of huonetila
 julkaisemi	merge:julkaista	agent participle of julkaista
-luomuviinimatka	drop	compound from one site's travel advertising
+luomuviinimatka	keep	real compound (was drop: compound from one site's travel advertising)
 palvelupolu	merge:palvelupolku	wrong stem from consonant gradation
 seoksenlisätieto	drop	glued template heading
 tuuliWatti	drop	company name
@@ -18835,7 +18835,7 @@ Hintsa	drop	surname
 KK-kartoitus	drop	specialist acronym compound, concentrated in few documents
 Kalvosarja	merge:kalvosarja	capitalised common noun
 Karppanen	drop	surname
-Laajakaista-Internet-yhteys	drop	one unvarying form in all 188 uses and no example, so template text; Finnish uses laajakaistayhteys
+Laajakaista-Internet-yhteys	merge:laajakaista-internet-yhteys	ordinary compound wrongly capitalised, not a name (was drop: one unvarying form in all 188 uses and no example, so template text; Finnish uses laajakaistayhteys)
 Lukio-opinnot	merge:lukio-opinnot	capitalised common word; opinnot is a plural with its own meaning
 MAISEMAselvitys	merge:maisemaselvitys	common noun with stray capitals
 MPY	drop	company acronym
@@ -18894,7 +18894,7 @@ alkaenlisätieto	drop	splitter junk (alkaen + lisätiedot)
 edustajistovaali	merge:edustajistovaalit	elections are used in the plural, like vaalit
 henkilöstönlisätieto	drop	splitter junk
 jottalisätieto	drop	splitter junk
-kumu	drop	name of an art museum in Tallinn
+kumu	drop	all examples are the Kumu museum in Tallinn; the common noun "boom" is rare and not shown (was keep: ordinary noun (dull rumble) (was drop: name of an art museum in Tallinn))
 liito-oravaselvitys	keep	real compound (flying squirrel survey)
 multainen	keep	real adjective (soil-covered)
 nyky-suomi	merge:nyky-Suomi	present-day Finland; Suomi takes a capital
@@ -19014,7 +19014,7 @@ verkko-ostaa	merge:verkko-ostaminen	only -minen forms occur, and a -minen noun s
 vuosillelisätieto	drop	glued template text
 Asha	drop	name and phone model
 Educa	drop	event name
-Finlandiatalo	drop	name of a single building
+Finlandiatalo	merge:Finlandia-talo	misspelling of the famous institution's name (was drop: name of a single building)
 Harmanen	drop	surname
 Henrietta	drop	first name
 KEMIKAALIilmoitus	merge:kemikaali-ilmoitus	common compound with odd capitals and a missing hyphen
@@ -19059,7 +19059,7 @@ kobra	keep	real word, "cobra"
 mahdollisuudetlisätieto	drop	template words glued together
 mainonnan eettinen neuvosto	keep	multi-word unit, nationally known body
 vastaalisätieto	drop	template words glued together
-veikkaussivu	drop	betting-spam compound; almost all uses are the one form veikkaussivujen
+veikkaussivu	keep	real compound (was drop: betting-spam compound; almost all uses are the one form veikkaussivujen)
 vuoteenlisätieto	drop	template words glued together
 Centria-ammattikorkeakoulu	drop	regional institution
 Cessna	drop	brand name
@@ -19129,12 +19129,12 @@ Comptel	drop	company name, not a household name
 # round 14 (what the removals pulled in)
 Erottaja	pending-names	Same entry repeated; same decision
 # check of every entry: the words two readers doubted
-muassa	drop	bound piece of "muun muassa", which has its own entry
+muassa	keep	fixed form in "muun muassa" (was drop: bound piece of "muun muassa", which has its own entry)
 osoite	keep	ordinary noun "address"; only the POS tag is wrong
 eniten	keep	listed exception among superlatives
 aiempi	keep	dictionary headword with no basic adjective to merge into
 ell	merge:ellei	cut-off piece of ellei/ellet
-ventti	drop	entry is almost entirely the symbol or abbreviation "v"
+ventti	merge:vuosi	15,608 of 15,678 uses are the abbreviation "v" (vuotta/vuotias), not the card game (was drop: entry is almost entirely the symbol or abbreviation "v")
 Lisää	merge:lisää	wrongly capitalised common word
 luo	keep	postposition "to (someone)"
 sit	merge:sitten	colloquial form of sitten
@@ -19194,7 +19194,7 @@ MITÄ	merge:mikä	capitalised partitive of mikä
 with	drop	English word
 size	drop	English word
 premium	keep	established loan, as in premium-luokka
-sisä	drop	combining piece, not a standalone word
+sisä	keep	stem sisä- "inner", used in compounds and possessive forms (was drop: combining piece, not a standalone word)
 mama	drop	mostly forms of the slur mamu; mama itself is foreign or part of names
 email	drop	English word; Finnish uses sähköposti
 business	drop	English word
@@ -19245,7 +19245,7 @@ sangen	keep	real adverb
 ehdottoman	merge:ehdoton	genitive form of ehdoton
 Jossain	merge:jokin	capitalised, inflected pronoun
 ali	keep	real adverb and postposition
-asteinen	drop	bound compound piece (-asteinen)
+asteinen	keep	real adjective "-degree, -stage" (was drop: bound compound piece (-asteinen))
 juhlien	merge:juhla	genitive plural
 kuntamarkkinat	drop	specific event
 emä	keep	real noun (mother animal); em and emmä are noise
@@ -19301,7 +19301,7 @@ näkemä	merge:nähdä	infinitive and participle forms of nähdä
 koste	merge:kostea	wrong stem; all forms are plural cases of kostea
 Koli	pending-names	place name, also an attraction
 sopa	merge:sopia	forms are mostly sopisivat, sopien and sovin, from the verb sopia
-puutua	merge:puuttua	Most forms are puuttua (puututa, puututtiin) or its misspelling
+puutua	keep	Real verb "to go numb" with its own forms possible (puutuminen, puutumista); only "puututa" belongs to puuttua (was merge:puuttua: Most forms are puuttua (puututa, puututtiin) or its misspelling)
 haettaa	merge:hakea	Not a real verb; forms are passives of hakea
 mahdu	merge:mahtua	Broken verb stem
 aukea	merge:aueta	Forms are the verb, whose dictionary form is aueta
@@ -19491,7 +19491,7 @@ kohda	merge:kohta	wrong stem
 käsittelevä	merge:käsitellä	participle that only says what is being done
 tiedotTeho	drop	garbled run-together text
 ratkaisevan	merge:ratkaiseva	genitive form of a quality participle
-kyttä	merge:kytätä	examples and the main form are the verb kytätä
+kyttä	keep	Established slang noun "cop" with its own headword (was merge:kytätä: examples and the main form are the verb kytätä)
 säädettävä	merge:säätää	participle that only says what can or must be adjusted
 vaka	merge:vakaa	vakaita and vakain are vakaa, as the examples confirm
 protected	drop	English word from email-masking template text
@@ -19512,7 +19512,7 @@ ohimennä	merge:ohimenevä	No such verb; the participle names a quality
 Yhdessä	merge:yhdessä	Wrongly capitalised adverb
 lukuinen	merge:lukuisa	Wrong dictionary form
 tuoksuinen	keep	Used as a separate word after a genitive (hyvän tuoksuinen)
-vuotinen	drop	Cut-off compound part (-vuotinen)
+vuotinen	keep	Real adjective element "-year, lasting years", useful to learners though usually written in compounds (was drop: Cut-off compound part (-vuotinen))
 kaita	keep	real adjective "narrow" (tie on kaita), also a verb "to tend"; not a broken form
 vastavalmistua	merge:vastavalmistunut	No such verb; the participle names a person or quality
 Tapahtua	merge:tapahtua	Wrongly capitalised; mixes the verb and tapahtuma, so it goes to the more frequent verb
@@ -19539,7 +19539,7 @@ saataa	merge:saada	no such verb; forms are mainly the participle saatava
 Oulunkaari	pending-names	area name
 vuottaParas	drop	two words run together
 kärsä	keep	real noun (trunk, snout) written as itself; a different word from kärsiä
-kasi	merge:kahdeksan	colloquial form of the number eight
+kasi	keep	Established colloquial noun for the figure eight, inflected as its own word (was merge:kahdeksan: colloquial form of the number eight)
 toteama	merge:todeta	forms of todeta
 törmä	merge:törmätä	mainly forms of törmätä
 pelkistetty	keep	participle naming a quality (austere, minimal)
@@ -19580,7 +19580,7 @@ illoin	keep	dictionary adverb (aamuin illoin)
 iik	keep	interjection
 kevää	merge:kevät	wrong stem
 suka	merge:sukka	wrong stem; the forms and all examples are sukka
-viritä	merge:virittää	examples are imperatives of virittää
+viritä	keep	Separate verb with its own headword (was merge:virittää: examples are imperatives of virittää)
 moro	keep	colloquial greeting with no standard twin form
 altaa	merge:allas	wrong stem; all forms are of allas
 pinne	keep	real word (pinteessä, pinneillä)
@@ -19673,7 +19673,7 @@ käyttöönottaa	drop	Non-standard fusion of the phrase ottaa käyttöön
 vuor	merge:vuori	Broken stem
 rikollisen	merge:rikollinen	Inflected form
 siirrettää	merge:siirtää	Non-existent verb; participles of siirtää
-mustalainen	drop	Term for Roma widely considered a slur
+mustalainen	keep	Dated dictionary word, now often considered offensive (was drop: Term for Roma widely considered a slur)
 säilä	keep	real noun (blade, sabre) with many forms of its own; a different word from säilyä
 aloitteleva	merge:aloitella	Participle of aloitella, not on the quality or person list
 twist	keep	loan listed in dictionaries and inflected as Finnish ("modernilla twistillä")
@@ -19706,7 +19706,7 @@ nääs	keep	colloquial particle
 tapaa	merge:tavata	conjugated form
 kuore	merge:kuori	forms are of kuori
 laskettaa	merge:laskea	forms are passives and participles of laskea
-punikki	drop	political slur
+punikki	keep	Historical dictionary word for a Civil War "Red" (was drop: political slur)
 Matkailu	merge:matkailu	wrongly capitalised common word
 eKr	drop	abbreviation of a phrase, with no single full word to merge into
 hosting	drop	English word, not established in Finnish
@@ -19821,8 +19821,8 @@ sanottaa	merge:sanoa	forms are inflections of sanoa
 Sisällä	merge:sisällä	wrongly capitalised common word
 gourmet	keep	established loan
 please	drop	English word
-brie	merge:britti	mixed entry where britti forms outnumber brie
-mikin	merge:mikki	most frequent form is mainly the genitive of mikki
+brie	keep	Established loan for the cheese and the most frequent single form; the brit- forms belong to britti (was merge:britti: mixed entry where britti forms outnumber brie)
+mikin	merge:mikäkin	Forms are mihinkin, from the pronoun mikäkin (milloin mihinkin) (was merge:mikki: most frequent form is mainly the genitive of mikki)
 sovellettapa	merge:soveltaa	broken stem of the participle sovellettava
 kirjanpitola	merge:kirjanpitolaki	cut-off stem
 tinka	keep	headword behind the fixed expression viime tingassa
@@ -19902,7 +19902,7 @@ vissi	merge:vissiin	examples are all the colloquial adverb vissiin
 määrittelemä	merge:määritellä	agent participle that only says what was done
 layout	keep	loan in established use in Finnish
 näitä	merge:tämä	partitive plural of tämä
-coaching	drop	English word, weakly established beside valmennus
+coaching	keep	Established loan in working life (was drop: English word, weakly established beside valmennus)
 häivä	keep	real noun, and most forms belong to it despite the verb tag
 turpota	merge:turvota	non-existent verb; the dictionary form is turvota
 vuotiaat	merge:vuotias	plural compound piece of -vuotias
@@ -19928,7 +19928,7 @@ Yritys	merge:yritys	wrongly capitalised compound fragment
 euroopas	merge:Eurooppa	broken form of a place name
 title	drop	English word not established in Finnish
 englanninkieli	merge:englanti	misspelling of "englannin kieli"
-huikka	merge:huikata	mixed verb and noun forms; filed as the verb
+huikka	keep	real noun "a swig", separate from huikata (was merge:huikata: mixed verb and noun forms; filed as the verb)
 hyppäää	merge:hypätä	garbled verb; plain -minen and participle forms
 osaamista	merge:osaaminen	possessive partitive of osaaminen
 uhma	keep	real noun (defiance), supported by the examples; uhmata forms are mixed in
@@ -20181,10 +20181,10 @@ tavattaa	merge:tavata	forms of tavata
 tuoni	keep	real word (death, tuonen), a different word from tuoda
 useammin	merge:usein	comparative with add-on
 kertoimia	merge:kerroin	plural partitive
-lutka	drop	slur
+lutka	keep	vulgar dictionary word, treated as an everyday swear word (was drop: slur)
 copy	drop	English word
 hape	merge:happi	wrong stem
-näyttis	merge:näytönohjain	slang clipping with a standard word
+näyttis	keep	Established colloquial word with its own inflection, like leffa and kännykkä (was merge:näytönohjain: slang clipping with a standard word)
 Kalliokoski	drop	mainly a surname of people
 esiintyminen	keep	-minen noun with its own senses (performance, appearance, occurrence)
 menevä	keep	dictionary adjective (lively, outgoing), as in menevälle viikarille
@@ -20245,9 +20245,9 @@ kanariansaari	merge:Kanariansaaret	broken place name
 kysytty	merge:kysyä	participle that only says what was done
 iMac	drop	product name
 mielihalu	keep	ordinary compound
-ristetä	merge:risteä	wrong verb lemma
+ristetä	keep	correct dictionary form for "risteää, risteävät" (was merge:risteä: wrong verb lemma)
 valtaapitävä	keep	participle that names a person
-vuokatti	pending-names	place name
+vuokatti	merge:Vuokatti	Lower-case spelling of the place name Vuokatti; the list of places decides it (was pending-names: place name)
 etuvoimanottoakseli	keep	real technical compound
 karsea	keep	ordinary adjective
 majesteetti	keep	real noun; the forms are possessive and case forms of it
@@ -20298,7 +20298,7 @@ ovathan	merge:olla	verb form with the add-on -han
 paikko	merge:paikka	wrong stem
 pyyhkäisemä	merge:pyyhkäistä	inflected verb form
 rastiin	merge:rasti	illative of rasti, used in "ristiin rastiin"
-summarum	drop	cut-off piece of the Latin phrase "summa summarum"
+summarum	keep	only occurs in the established expression "summa summarum"; merging into summa would hide its meaning (was drop: cut-off piece of the Latin phrase "summa summarum")
 arvottu	merge:arpoa	participle that only says what was done
 jumalinen	merge:jumala	jumalista in the examples is "about gods"; true jumalinen forms are few
 karsta	keep	real common noun
@@ -20464,7 +20464,7 @@ immeinen	merge:ihminen	dialectal form of a standard word
 julkaistava	merge:julkaista	participle that only says what is to be done
 oltais	merge:olla	spoken form of oltaisiin, a passive conditional of olla
 taloussanoma	merge:Taloussanomat	broken lower-case singular of a major national media name
-kaarne	merge:kaarre	kaarteessa, kaarteet, kaarteesta are forms of kaarre
+kaarne	keep	real headword ("raven"); only the kaarre forms belong elsewhere (was merge:kaarre: kaarteessa, kaarteet, kaarteesta are forms of kaarre)
 keikko	merge:keikka	wrong stem
 lipoa	keep	real verb, "to lick"
 minnekä	merge:minnekään	mostly the misspelling minnekkään
@@ -20487,7 +20487,7 @@ hour	drop	English word
 metsähallitus	merge:Metsähallitus	institution name takes a capital
 raskaampa	merge:raskas	comparative of raskas
 suotaa	merge:suoda	nonexistent lemma for forms of suoda
-viikkoinen	drop	bound element of compounds such as kaksiviikkoinen
+viikkoinen	keep	real adjective (kaksiviikkoinen, viikkoinen) (was drop: bound element of compounds such as kaksiviikkoinen)
 tykkäää	merge:tykätä	misspelled lemma
 MUUTA	merge:muu	capitalised inflected form
 Seurauksena	merge:seuraus	capitalised inflected form
@@ -20591,7 +20591,7 @@ oy:tä	merge:osakeyhtiö	inflected abbreviation with an obvious full word
 tojo	drop	slang for the Toyota brand
 ehkäiseä	merge:ehkäistä	non-existent verb
 ensikerta	merge:kerta	misspelling of the two words ensi kerta
-kivistö	pending-names	examples are a surname, but kivistöön and kivistössä point to the district Kivistö
+kivistö	keep	real noun "stony ground" (was pending-names: examples are a surname, but kivistöön and kivistössä point to the district Kivistö)
 street	drop	English word
 tyttäresi	merge:tytär	possessive form of tytär
 uudempa	merge:uusi	broken comparative of uusi
@@ -20638,7 +20638,7 @@ uloin	keep	dictionary headword with no basic positive adjective to merge into
 vaihemaakuntaata	merge:vaihemaakuntakaava	broken stem
 ajatuksi	merge:ajatus	broken stem
 menevi	merge:mennä	broken form of a participle that only says what is done
-videochat	drop	English compound made frequent by adult-site template text
+videochat	merge:videochatti	the forms are inflections of videochatti (was drop: English compound made frequent by adult-site template text)
 helteellä	merge:helle	inflected form
 jalkainen	merge:jalkaisin	mainly the adverb jalkaisin, wrongly reduced
 kerrota	merge:kertoa	forms of kertoa
@@ -20728,7 +20728,7 @@ asiakkaalle	merge:asiakas	case form
 paahdaa	merge:paahtaa	wrong stem
 pose	merge:poski	mixed lemma; poskeensa and poskeeni outnumber the slang pose "jail"
 suvussa	merge:suku	case form
-tempoa	merge:tempo	mostly the partitive of tempo
+tempoa	keep	real verb "to jerk, tug", though many counted forms are tempo (was merge:tempo: mostly the partitive of tempo)
 valkopesureiksiEi	drop	garbled run-together text
 vastaantuleva	keep	participle naming a quality (oncoming)
 välimuistaa	merge:välimuisti	non-existent verb; forms are of välimuisti
@@ -20818,7 +20818,7 @@ Lapsi	merge:lapsi	capitalised or hyphenated piece of the common word
 helpoimma	merge:helppo	superlative with a broken stem
 iPhonea	drop	product name
 ilmastoohjelma	merge:ilmasto-ohjelma	missing hyphen
-jenkkilä	pending-names	colloquial place name for the USA
+jenkkilä	keep	established colloquial word with its own form (was pending-names: colloquial place name for the USA)
 kertoo	merge:kertoa	conjugated verb with an add-on
 kirjotus	merge:kirjoitus	spoken spelling
 kohdla	merge:kohdemaa	forms are the genitive of kohdemaa
@@ -20936,9 +20936,9 @@ jämijärvi	pending-names	municipality name
 laitteeseesi	merge:laite	possessive case form
 show'n	merge:show	genitive form
 sivuinen	keep	real adjective, mostly met in compounds such as 28-sivuinen
-valio	merge:Valio	Mostly the household-name company (was keep: real word, and Valio is a household-name company)
+valio	keep	real noun, and Valio is a household-name company; one card (was merge:Valio: Mostly the household-name company (was keep: real word, and Valio is a household-name company))
 vetota	merge:vedota	wrong dictionary form
-virtuaali	drop	combining form virtuaali- cut off from compounds
+virtuaali	keep	established loan, common in compounds (was drop: combining form virtuaali- cut off from compounds)
 Shannon	drop	personal name
 kaiuttia	merge:kaiutin	nonexistent verb, forms of kaiutin
 sidottaa	merge:sitoa	forms belong to sitoa
@@ -20947,7 +20947,7 @@ Aamu	merge:aamu	wrongly capitalised common word
 ecu	keep	inflected as a noun (ecua, ecuina), the former European currency unit
 julkisala	drop	cut from the name phrase "julkisalan", not a word of its own
 jäljestä	keep	listed adverb/postposition form (jäljestä päin, koiran jäljestä)
-kyykkä	merge:kyykätä	tagged and exemplified as the verb
+kyykkä	keep	real noun for the throwing game (was merge:kyykätä: tagged and exemplified as the verb)
 käytetäänkin	merge:käyttää	conjugated verb with -kin
 sidottua	merge:sitoa	participle that only says what was done
 taipala	merge:taival	wrong stem
@@ -21038,7 +21038,7 @@ leivottu	merge:leipoa	participle that only says what was done
 naselenija	drop	foreign word
 pitemmällä	merge:pitkä	comparative case form
 sinutkin	merge:sinä	inflected pronoun with -kin
-suihkuta	merge:suihkuttaa	mostly forms of suihkuttaa mixed with suihkuta
+suihkuta	keep	separate verb "to spurt" (was merge:suihkuttaa: mostly forms of suihkuttaa mixed with suihkuta)
 tiiviimmä	merge:tiivis	comparative with a broken stem
 varpaa	merge:varvas	wrong stem
 Kuolla	merge:kuollut	the only form is kuolleen, "dead", as in Kuolleenmeren and kuolleen duunarin
@@ -21091,7 +21091,7 @@ tavastia	drop	music club name; clubs are dropped
 tiesithä	merge:tietää	verb form with add-on -hän
 viittata	merge:viitata	wrong stem of viitata
 antti	drop	personal name
-finlayson	keep	household-name Finnish company
+finlayson	merge:Finlayson	Lower-case twin of a company name (was keep: household-name Finnish company)
 itsethää	merge:itsetehty	garbled lemma; all forms are itsetehty
 iäkkää	merge:iäkäs	broken stem
 juoksete	merge:juosta	mostly juokset, a form of juosta
@@ -21330,7 +21330,7 @@ avaamattoma	merge:avaamaton	wrong stem
 elpyminen	merge:elpyä	-minen noun naming the action of the verb
 hete	merge:hede	heteet, heteitä and heteiden are plurals of hede "stamen", as the examples show
 hetkeksi	merge:hetki	inflected form with an add-on
-horo	drop	slur
+horo	keep	everyday vulgar swear word (was drop: slur)
 joho	merge:jokin	broken form of johonkin
 kohdasta	merge:kohta	inflected form of kohta
 munakasru	merge:munakasrulla	cut-off piece
@@ -21381,7 +21381,7 @@ otavamedia	drop	company name
 penthouse	keep	established loan
 siunaama	merge:siunata	agent participle that only says what was done
 työpaikallaan	merge:työpaikka	case form with possessive ending
-veks	merge:pois	colloquial form of pois
+veks	keep	colloquial word of its own, not a sound variant of pois (was merge:pois: colloquial form of pois)
 Järvi-Pohjanmaa	pending-names	place name
 burana	drop	medicine brand
 googletta	merge:googlettaa	broken verb stem
@@ -21442,7 +21442,7 @@ hyödynnät	merge:hyödyntää	conjugated form
 kumpainen	keep	dictionary variant pronoun
 lapsella	merge:lapsi	inflected form
 lexus	drop	car brand
-majeure	drop	piece of the foreign phrase force majeure
+majeure	keep	established loan in "force majeure" (was drop: piece of the foreign phrase force majeure)
 noukin	keep	real word "pick-up device"; noukkimen is its genitive
 nämähän	merge:tämä	plural of tämä with the add-on -hän
 palkkaaa	merge:palkata	broken lemma; forms of palkata
@@ -21560,7 +21560,7 @@ järjestetdä	merge:järjestää	broken stem of a participle form
 kelpaako	merge:kelvata	verb form with question clitic
 kivenlahti	pending-names	district name
 kodi	merge:koti	wrong stem
-lasipalatsi	pending-names	Helsinki landmark building
+lasipalatsi	merge:Lasipalatsi	famous Helsinki venue takes its capital (was pending-names: Helsinki landmark building)
 lääkela	merge:lääkelaki	cut-off stem
 menestyneä	merge:menestynyt	superlative of menestynyt
 myydyimä	merge:myydä	superlative of the participle myyty
@@ -21625,13 +21625,13 @@ Suomen kirjailijaliitto	keep	Nationally known professional association
 Vastata	merge:vastaava	tagged ADJ and nearly all vastaavat; vastaava is its own lemma
 alttiimpia	merge:altis	Inflected comparative
 katsokaas	merge:katsoa	Imperative with add-on
-keraami	merge:keraaminen	Forms mostly belong to the adjective
+keraami	keep	real noun "ceramic material" (was merge:keraaminen: Forms mostly belong to the adjective)
 koruton	keep	Real adjective
 kytäjä	pending-names	Place name
 luitko	merge:lukea	Conjugated verb with question particle
 mahollinen	merge:mahdollinen	Spoken spelling
 myynninedistäminen	keep	Established compound term, "sales promotion"
-palvi	merge:palvella	over half the forms are palvelleen; palvi itself is only a small share
+palvi	keep	real headword (smoke-cured meat), shown in an example; palvelleen belongs to palvella (was merge:palvella: over half the forms are palvelleen; palvi itself is only a small share)
 pella	merge:pelto	Broken stem, mostly pelloilta
 pienimmä	merge:pieni	Broken superlative stem
 pintakäsitellä	keep	Real compound verb
@@ -21689,7 +21689,7 @@ mielipiteitä	merge:mielipide	plural partitive with possessive endings
 napsautt	merge:napsauttaa	truncated stem
 olenkohan	merge:olla	conjugated verb with clitics
 purkukela	keep	real compound (unloading reel on farm wagons)
-raskaansarja	merge:raskassarja	inflected first part; the compound is raskassarja
+raskaansarja	merge:raskas sarja	genitive of the two-word expression raskas sarja written together; raskassarja is not the standard form (was merge:raskassarja: inflected first part; the compound is raskassarja)
 reilunkokoinen	merge:kokoinen	phrase "reilun kokoinen" run together
 tiimpä	merge:niinpä	misspelling niimpä of niinpä
 tuleeka	merge:tulla	conjugated tulla with -kaan
@@ -21706,7 +21706,7 @@ pursu	merge:pursua	pursuu, pursua, pursuvat, pursuten are forms of the verb purs
 since	drop	English word
 tarjottavana	merge:tarjota	inflected participle that only says what is done
 teili	merge:te	colloquial teil and other forms of te
-toppa	merge:toppatakki	mixed forms; toppatakin is the most frequent and the word learners meet
+toppa	keep	separate headword (padding; sokeritoppa), not a form of toppatakki; toppatakin belongs to toppatakki (was merge:toppatakki: mixed forms; toppatakin is the most frequent and the word learners meet)
 vuotta	merge:vuosi	partitive of vuosi
 aero	drop	brand or cut-off prefix
 arkiilta	merge:arki-ilta	misspelling without the hyphen
@@ -21718,7 +21718,7 @@ itseruskettaa	merge:itseruskettava	forms are the participle naming a quality (se
 kevyemmä	merge:kevyt	broken comparative stem
 kierteli	merge:kierrellä	conjugated form
 kylmäsavulohta	merge:kylmäsavulohi	partitive form
-lerppa	drop	mostly a forum nickname or vulgar slang
+lerppa	keep	real colloquial word (was drop: mostly a forum nickname or vulgar slang)
 myyvä	merge:myydä	plain participle
 oriola	drop	company that is not a household name
 parisuhtee	merge:parisuhde	broken stem
@@ -21789,7 +21789,7 @@ minunkaa	merge:minä	Pronoun with a clitic.
 otteluvoittaa	merge:otteluvoitto	Broken lemma for otteluvoitto.
 pidempi	merge:pitkä	Comparative of pitkä.
 pienemmä	merge:pieni	Comparative of pieni.
-skola	drop	Swedish word, largely from school names; only marginal slang for koulu
+skola	keep	slang word of its own, not a form of koulu (was drop: Swedish word, largely from school names; only marginal slang for koulu)
 taidanpa	merge:taitaa	Conjugated verb with a clitic.
 tehtyäsi	merge:tehdä	Verb form with a possessive ending.
 tekemiä	merge:tehdä	Participle of tehdä.
@@ -21883,7 +21883,7 @@ kunnatlisätieto	drop	template text glued together
 kuuluulisätieto	drop	template text glued together
 osakesäästötili	keep	real compound, equity savings account
 rikosoikeusapula	merge:rikosoikeusapulaki	wrong stem from "rikosoikeusapulain"
-tampere-talo	drop	name of a single venue, not a nationally used institution name
+tampere-talo	merge:Tampere-talo	institution's name takes its capital (was drop: name of a single venue, not a nationally used institution name)
 transaminaasi	keep	real medical term
 yhteistyönlisätieto	drop	template text glued together
 Benso	drop	surname Benson, wrongly cut
@@ -21909,11 +21909,11 @@ Tennispalatsi	drop	name of a building
 Terhi-Anna	drop	first name
 Universitylisätieto	drop	glued splitter junk
 arviointilisätieto	drop	glued heading junk
-harjoitteluverkosto	drop	only one inflected form in few documents, template text
+harjoitteluverkosto	keep	real compound (was drop: only one inflected form in few documents, template text)
 labradori	keep	common noun for a dog breed
-madeira	pending-names	island name in the examples
+madeira	merge:Madeira	Lower-case twin of the island name (was pending-names: island name in the examples)
 mahdollisuudenlisätieto	drop	glued heading junk
-markkinointijakelu	drop	concentrated template text, never written in its basic form
+markkinointijakelu	keep	real compound (was drop: concentrated template text, never written in its basic form)
 pop-musiikki	merge:popmusiikki	same word, standard spelling has no hyphen
 rajakylä	pending-names	district name
 säästösyy	keep	real compound, usually in the plural (säästösyistä)
@@ -21980,7 +21980,7 @@ oikeudetlisätieto	merge:oikeus	two words run together; oikeus is the more frequ
 olenlisätieto	merge:olla	two words run together; olla is the more frequent
 otetaanlisätieto	merge:ottaa	two words run together; ottaa is the more frequent
 sittenlisätieto	drop	splitter junk, "sitten" glued to a "Lisätiedot" label
-tanhu	drop	examples are the surname Tanhua and a name-like use
+tanhu	keep	ordinary word (folk dance) (was drop: examples are the surname Tanhua and a name-like use)
 vähittäismarkkinat	keep	real plural compound, "retail market"
 AWD	drop	specialist and product acronym
 Askainen	pending-names	place name
@@ -22062,7 +22062,7 @@ Vähäkyrö	pending-names	place name
 Wolley	drop	unidentified proper name
 YAMK-tutkinto	keep	real hyphenated compound, a Finnish degree type
 ammattiaine	keep	real compound, "vocational subject"
-hanti	drop	mostly forms of the personal name Han; the Khanty sense is a small minority
+hanti	keep	ordinary word for the Khanty people and language (was drop: mostly forms of the personal name Han; the Khanty sense is a small minority)
 hely	keep	real word, "trinket"
 kanta-Häme	merge:Kanta-Häme	region name with a wrong lower-case initial
 loiske	keep	real word, "splash"
@@ -22133,7 +22133,7 @@ Teboili	drop	company brand
 Tiedosto-valikko	merge:tiedostovalikko	capitalised interface label for the common compound (file menu)
 Volkkari	drop	nickname for a car brand
 avantouimari	keep	real compound, ice swimmer
-ensialku	merge:ensialkuun	occurs only as the fixed adverb "at first"
+ensialku	merge:alku	"ensialkuun" is a misspelling of the phrase "ensi alkuun". (was merge:ensialkuun: occurs only as the fixed adverb "at first")
 feedback	drop	English word not established in Finnish
 io	drop	fragment and species-name abbreviation
 jk	drop	initials or abbreviation with no obvious full word
@@ -22221,7 +22221,7 @@ kokemuksialisätieto	drop	template text run together
 korityö	keep	real compound, bodywork
 käytösoire	keep	real compound (behavioural symptom)
 myyntisaaminen	keep	accounting term (trade receivable) with its own sense, usually plural
-raivio	drop	examples are the surname Raivio
+raivio	drop	used mainly as a surname (was keep: Real noun for a cleared patch of land; "raivioiden" shows common-noun use, though some uses are the surname (was drop: examples are the surname Raivio))
 rangaistusaika	keep	real compound (term of sentence)
 sanankäänne	keep	real word (turn of phrase)
 skientologi	keep	real word (Scientologist)
@@ -22269,11 +22269,11 @@ Zach	drop	first name
 ainevalinta	keep	real compound, choice of school subjects
 henkilöidenlisätieto	merge:henkilö	two words run together; goes to the more frequent one
 jonkinsortti	merge:jokin	"jonkin sortin" run together; goes to the more frequent word
-korundi	drop	examples and case forms point to the Korundi culture house, not the mineral
+korundi	keep	Ordinary noun for the mineral corundum, also used as the name of a Rovaniemi culture house (was drop: examples and case forms point to the Korundi culture house, not the mineral)
 lag	drop	English word; examples are not Finnish usage
 maapinta-alas	merge:maapinta-ala	case form wrongly lemmatised
 oikeudenkäyntiavustajalautakunta	keep	real compound naming an authority
-pipana	drop	mostly the name Pipa filed under a wrong lemma
+pipana	merge:pipa	145 of the 161 listed forms are pipa/pipan "beanie"; pipana itself has only about 16, so the mixed lemma goes to the more frequent word (was drop: mostly the name Pipa filed under a wrong lemma)
 pkyritys	merge:pk-yritys	missing hyphen
 päivänjatko	keep	real compound, common in farewells
 sintrata	merge:Sintra	mostly forms of the Portuguese town; the real verb sintrata is a small minority
@@ -22670,3 +22670,46 @@ lätti	keep	common word "pigsty", mistagged as a name
 männistö	keep	common word "pine stand", lemma is lower case
 pelikasino	keep	real compound "gambling casino"
 rajoitustoimi	keep	real compound "restrictive measure", mostly used in the plural
+# removed words read back
+toistakymmentä	keep	Ordinary quantity expression, "more than ten"
+toistasataa	keep	ordinary quantity expression
+neljäskymmenes	keep	ordinal of a tens number, dictionary headword
+viideskymmenes	keep	ordinal of a round ten
+# check of every entry: words that moved up
+sanelea	merge:sanella	wrong stem; "sanelemana" and "sanelemia" are agent participles of sanella
+siihenasti	drop	archaic joined spelling of the two-word phrase "siihen asti", from old Bible text; no single right lemma to merge into
+sonera	merge:Sonera	household-name Finnish telecom company, kept under its capitalised name
+# round 44 (what the check pulled in)
+teollisoikeus	keep	real legal compound (industrial property right); singular is the standard citation form, though the text mostly has the plural
+# check of every entry: words that moved up
+alzheimer	keep	everyday name of the disease, not just the person
+superior-huone	drop	hotel jargon built on an unestablished English word
+chilli	merge:chili	nonstandard spelling of chili
+scrum	keep	established working-life and IT term
+pipa	drop	unclear mix of names and garbled forms
+# entries that differ only by capitals, hyphens or spaces (2)
+kunnon	keep	Established word meaning "proper, decent"
+tuli	keep	Common noun "fire"
+pesu	keep	Common noun "wash"
+keskisuomalainen	keep	Derived word, "Central Finnish"
+vaahtera	keep	Common noun "maple"
+menopaluu	merge:meno-paluu	Same word written twice; the standard spelling takes a hyphen (meno-paluu)
+kunnanosa	keep	Real compound
+työsuojelurahasto	merge:Työsuojelurahasto	Lower-case twin of an institution name
+PISA	keep	Acronym for the school assessment, distinct from the city
+korisliiga	merge:Korisliiga	Lower-case twin of the league name
+kennelliitto	merge:Kennelliitto	Lower-case twin of an association name
+Finlayson	keep	Household-name Finnish company
+HIV-tartunta	merge:hiv-tartunta	hiv is written in lower case
+Kunnanosa	merge:kunnanosa	Capitalised twin of a common noun
+TULI	merge:tulla	Tagged VERB and the examples show the past tense of tulla ("tuli selkärankaa", "tuli hajatukea"), not the noun tuli "fire"
+Vaahtera	merge:vaahtera	Capitalised twin of a common noun
+betaversio	keep	Standard spelling
+israel	merge:Israel	Lower-case twin of the country name
+paraguay	merge:Paraguay	Lower-case twin of the country name
+pe-su	drop	Weekday range (Friday to Sunday), not "pesu"
+r-kioski	merge:R-kioski	Lower-case twin of the company name
+KUNNON	merge:kunnon	All-capitals twin
+Selvitysalue	merge:selvitysalue	Capitalised twin of a common noun
+# last checks by hand
+kymijoki	merge:Kymijoki	Lower-case spelling of the river name Kymijoki; the list of places decides it
