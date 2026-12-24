@@ -59,7 +59,12 @@ Commands run as in `scripts/review/README.md`; `$C` is the language's config.
    again under a new name with `--skip-read every`, which reads only the entries nobody has read. Repeat until a pass finds nothing pending and every entry has been read.
 5. **Read the removals.** `screen.py $C removed --pool removed` lists removals that look wrong, such as an old merge
    that today's guide no longer allows. Decide them as in step 3 and apply with `--redecide`.
-6. **Prove that it is complete.** Every lemma on the built list is in the `input.txt` of a finished screen.
+6. **Check what readers miss.** Three quick checks, each found faults on the Russian list after every entry had been
+   read: (a) count how often the lemmatiser's committed labels (`train`, `gold` and `heldout` `final` files) give each
+   removed lemma its own lemma, and review every removed non-name with two or more, because an old merge may predate the
+   guide (ru *тебя*, *нужен*); (b) compare entries without capitals, hyphens and accents, and review the pairs, keeping
+   the spelling the lemmatiser writes most often (ru *Пермь* / *пермь*); (c) read the most frequent removals yourself.
+7. **Prove that it is complete.** Every lemma on the built list is in the `input.txt` of a finished screen.
    `load_lemmas --dry-run` skips 0. Then look yourself at 50 random entries from each band of 10,000 and say what
    you found.
 

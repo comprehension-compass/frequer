@@ -1,9 +1,15 @@
-"""Lemmatiser-fix log: every merge decision in corpora/review/ru.tsv, classified. Input for the next ru release."""
-import csv, sys, json, re
-review, routed, out = sys.argv[1:4]
+"""Lemmatiser-fix log: every merge decision in corpora/review/ru.tsv that this count still holds, classified.
+Input for the next ru release.
+
+    python full/ru/lemmatiser_fixes.py corpora/review/ru.tsv full/ru/removed.tsv full/ru/lemmatiser-fixes.tsv
+"""
+import csv, sys, re
+review, removed, out = sys.argv[1:4]
 freq = {}
-for r in csv.DictReader(open(routed), delimiter='\t'):
-    freq[r['lemma']] = (r.get('rank') or r.get('# rank',''), r.get('freq',''), r.get('pos',''), r.get('forms',''))
+for line in open(removed):
+    p = line.rstrip('\n').split('\t')
+    if not line.startswith('#'):
+        freq[p[0]] = (p[1], p[2], p[6])
 last = {}
 for line in open(review):
     if line.startswith('#') or not line.strip(): continue
@@ -20,13 +26,13 @@ def cls(lem, tgt):
     if re.search(r'(ть|ти|чь)(ся|сь)?$', tgt): return 'participle-or-verb-form'
     return 'inflected-or-misfiled'
 w = csv.writer(open(out,'w'), delimiter='\t', lineterminator='\n')
-w.writerow(['lemma','correct','category','rank','frequency','pos','forms','reason'])
+w.writerow(['lemma','correct','category','frequency','pos','forms','reason'])
 rows=[]
 for lem,p in last.items():
-    if len(p) > 1 and p[1].startswith('merge:'):
-        tgt = p[1][6:]; rk,fq,pos,forms = freq.get(lem, ('','','',''))
-        rows.append([lem,tgt,cls(lem,tgt),rk,fq,pos,forms,p[2] if len(p)>2 else ''])
-rows.sort(key=lambda r: int(r[3]) if r[3].isdigit() else 10**9)
+    if len(p) > 1 and p[1].startswith('merge:') and lem in freq:
+        tgt = p[1][6:]
+        rows.append([lem,tgt,cls(lem,tgt),*freq[lem],p[2] if len(p)>2 else ''])
+rows.sort(key=lambda r: -int(r[3]))
 w.writerows(rows)
 from collections import Counter
 print(len(rows), Counter(r[2] for r in rows).most_common())
