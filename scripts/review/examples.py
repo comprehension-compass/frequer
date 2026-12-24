@@ -16,6 +16,7 @@ import argparse
 import bisect
 import gzip
 import json
+import re
 from collections import defaultdict
 from pathlib import Path
 
@@ -65,15 +66,23 @@ LINES = cfg.get("candidate_lines", 12)  # per lemma, each from a different docum
 for q in queue:
     seen, n = set(), 0
     for form in sorted(q["forms"], key=lambda f: -q["forms"][f]):
-        f = form.replace(" ", "")
-        i = text.find(f)
+        # A combination's tokens may be written apart or joined (ne "को रूप मा" is written "को रूपमा").
+        spaced = re.compile(" ?".join(map(re.escape, form.split(" ")))) if " " in form else None
+
+        def find(start: int, form: str = form, spaced: re.Pattern[str] | None = spaced) -> int:
+            if spaced is None:
+                return text.find(form, start)
+            m = spaced.search(text, start)
+            return m.start() if m else -1
+
+        i = find(0)
         while i >= 0 and n < LINES:
             li = bisect.bisect_right(starts, i) - 1
             if docs[li] not in seen and len(lines[li]) <= 300:
                 seen.add(docs[li])
                 cand[li].add(q["lemma"])
                 n += 1
-            i = text.find(f, starts[li] + len(lines[li]) + 1) if li + 1 < len(starts) else -1
+            i = find(starts[li] + len(lines[li]) + 1) if li + 1 < len(starts) else -1
 rt = Runtime(load_manifest(cfg["lang"]).language, lemma_dir=Path(cfg["lemma_dir"]), wheel=Path(cfg["wheel"]))
 found: dict[str, list[str]] = defaultdict(list)
 for li, sent in rt.sentences_many((li, lines[li]) for li in sorted(cand)):
