@@ -18,9 +18,10 @@ import gzip
 import json
 import re
 from collections import defaultdict
+from collections.abc import Iterator
 from pathlib import Path
 
-from common import load, read_tsv, routed_rows, write_queue
+from common import REMOVED_COLUMNS, load, read_tsv, routed_rows, write_queue
 
 from frequer.config import load_manifest
 from frequer.runtime import Runtime
@@ -46,42 +47,63 @@ for rank, lemma, action, freq, pos, forms, flags, kept in routed_rows(cfg):
         queue.append({"rank": int(rank), "lemma": lemma, "freq": int(freq), "pos": pos,
                       "forms": json.loads(forms),
                       "flags": f"screeners: {notes[lemma]}" if lemma in notes else flags, "action": action})
-lines: list[str] = []
-docs: list[str] = []
-for p in sorted((cfg["work"] / "sample/work").glob("*.tsv.gz")):
-    with gzip.open(p, "rt", encoding="utf-8") as fp:
-        for raw in fp:
-            doc, _part, text = raw.rstrip("\n").split("\t", 2)
-            lines.append(text)
-            docs.append(f"{p.name}:{doc}")
-text = "\n".join(lines)
+if only:  # a merged lemma is not in routed.tsv; removed.tsv has it (screen.py --pool removed)
+    routed = {q["lemma"] for q in queue}
+    for r in read_tsv(cfg["work"] / "removed.tsv", REMOVED_COLUMNS) if (cfg["work"] / "removed.tsv").exists() else ():
+        if r["lemma"] in only - routed:
+            flags = f"screeners: {notes[r['lemma']]}" if r["lemma"] in notes else r["reason"]
+            queue.append({"rank": 0, "lemma": r["lemma"], "freq": int(r["freq"]), "pos": r["pos"],
+                          "forms": json.loads(r["forms"]), "flags": flags, "action": r["how"]})
+
+
+def sample_lines() -> Iterator[tuple[str, str]]:
+    """``(document, line)`` over the cleaned sample."""
+    for p in sorted((cfg["work"] / "sample/work").glob("*.tsv.gz")):
+        with gzip.open(p, "rt", encoding="utf-8") as fp:
+            for raw in fp:
+                doc, _part, text = raw.rstrip("\n").split("\t", 2)
+                yield f"{p.name}:{doc}", text
+
+
 # A language that lower-cases its forms (de) must be searched in lower case too, or a capitalised noun never matches.
-if load_manifest(cfg["lang"]).language.lowercase_forms:
-    text = text.lower()
-starts, pos_ = [], 0
-for ln in lines:
-    starts.append(pos_)
-    pos_ += len(ln) + 1
-cand: dict[int, set[str]] = defaultdict(set)
+lower = load_manifest(cfg["lang"]).language.lowercase_forms
 MAX_LINES = 12  # candidate lines per lemma, each from a different document
+cand: dict[int, set[str]] = defaultdict(set)
+lines: dict[int, str] = {}
+
+
+def add(li: int, line: str, lemma: str) -> None:
+    lines[li] = line
+    cand[li].add(lemma)
+
+
 if cfg.get("join", " "):
-    # Words are separated by spaces: match whole words only (a short word is inside many others), in one pass.
+    # Words are separated by spaces: match whole words only (a short word is inside many others), in one pass that
+    # keeps only the candidate lines.
     by_word: dict[str, list[tuple[str, str]]] = defaultdict(list)  # first word of a form -> (form, lemma)
     for q in queue:
         for form in q["forms"]:
             if hit := WORD.search(form):
                 by_word[hit.group()].append((form, q["lemma"]))
     from_docs: dict[str, set[str]] = defaultdict(set)
-    for li, line in enumerate(text.split("\n")):
+    for li, (doc, line) in enumerate(sample_lines()):
         if len(line) > 300:
             continue
-        for word in set(WORD.findall(line)) & by_word.keys():
+        searched = line.lower() if lower else line
+        for word in set(WORD.findall(searched)) & by_word.keys():
             for form, lemma in by_word[word]:
-                if len(from_docs[lemma]) < MAX_LINES and docs[li] not in from_docs[lemma] and (
-                        form == word or re.search(rf"(?<!\w){re.escape(form)}(?!\w)", line)):
-                    from_docs[lemma].add(docs[li])
-                    cand[li].add(lemma)
+                if len(from_docs[lemma]) < MAX_LINES and doc not in from_docs[lemma] and (
+                        form == word or re.search(rf"(?<!\w){re.escape(form)}(?!\w)", searched)):
+                    from_docs[lemma].add(doc)
+                    add(li, line, lemma)
 else:
+    docs, texts = map(list, zip(*sample_lines(), strict=True))
+    text = "\n".join(texts)
+    text = text.lower() if lower else text
+    starts, at = [], 0
+    for ln in texts:
+        starts.append(at)
+        at += len(ln) + 1
     for q in queue:
         seen, n = set(), 0
         for form in sorted(q["forms"], key=lambda f: -q["forms"][f]):
@@ -89,11 +111,11 @@ else:
             i = text.find(f)
             while i >= 0 and n < MAX_LINES:
                 li = bisect.bisect_right(starts, i) - 1
-                if docs[li] not in seen and len(lines[li]) <= 300:
+                if docs[li] not in seen and len(texts[li]) <= 300:
                     seen.add(docs[li])
-                    cand[li].add(q["lemma"])
+                    add(li, texts[li], q["lemma"])
                     n += 1
-                i = text.find(f, starts[li] + len(lines[li]) + 1) if li + 1 < len(starts) else -1
+                i = text.find(f, starts[li] + len(texts[li]) + 1) if li + 1 < len(starts) else -1
 rt = Runtime(load_manifest(cfg["lang"]).language, lemma_dir=Path(cfg["lemma_dir"]), wheel=Path(cfg["wheel"]))
 found: dict[str, list[str]] = defaultdict(list)
 for li, sent in rt.sentences_many((li, lines[li]) for li in sorted(cand)):
