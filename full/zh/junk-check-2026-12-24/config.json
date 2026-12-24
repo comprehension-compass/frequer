@@ -1,0 +1,6 @@
+{"lang": "zh", "language_name": "Mandarin Chinese", "work": "/tmp/claude-0/zh/rev", "counts": "/tmp/claude-0/zh/fq/data/zh/counts",
+ "honeyeater": "/tmp/claude-0/zh/fq/he", "reference": "/tmp/claude-0/zh/he-ref",
+ "lemma_dir": "/tmp/claude-0/zh/fq/site/honeyeater_lemma_zh", "wheel": "/tmp/claude-0/zh/fq/honeyeater_lemma_zh-1.20.0-py3-none-any.whl",
+ "window": 40500, "join": "", "sample": {"hplt-v2-zh": {"urls": [3, 23, 43, 63], "max_chars": 25000000}},
+ "rules": "prompts/zh/rules-flagged.md", "screener": "prompts/zh/screener.md",
+ "reviewer_model": "sonnet", "adjudicator_model": "opus", "parallel": 8}

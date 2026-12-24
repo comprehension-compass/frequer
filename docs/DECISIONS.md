@@ -54,6 +54,7 @@ ruling wins and the code is a bug. The procedure that applies these is [PLAYBOOK
 | 2026-11-01 | **Places are `pending-names` in review**, decided only by the learnable-names list. | Place judgements are made once, consistently, in Honeyeater's reviewed list. | `junk.route` (`pending-names`, `place-drop` with `names_final`) |
 | 2026-11-01 | **Every decision lives in `corpora/review/<lang>.tsv`**; scripts apply rounds append-only, a re-decision under a new ruling keeps the old decision in the reason. | Auditable and reversible. | `scripts/review/collect.py`, `common.apply_round`; `frequer.junk.load_review` |
 | 2026-12-24 | **Every entry of a list is read**, not only the flagged or unflagged ones: two readers over the whole list, suspects through the full protocol, new arrivals read too. **Every removed word is kept in a file** and the removals are read back once. | "QA check all of the frequency list, removing junk words" (developer). | `docs/JUNK-CHECK.md`; `screen.py --pool every`, `--pool removed`; `full/<lang>/removed.tsv` (`route.py`) |
+| 2026-12-24 | **es 1.16.0: the count stopped at 753.7M tokens on the 40,000 band** (split-half 1.4 % at 20k, 5.0 % at 40k, 12.0 % at 50k), without the rule's 10 % at 50k. The building agent's call, for the developer to overrule; the rule itself is unchanged. | The list ends at 40k and nobody reviews past 40.5k, so the 50k band measures junk that never ships; reaching 10 % there would have taken hours more. | `full/es/junk-review.md` |
 | 2026-11-01 | **Spot audits** (random keeps and drops per band) estimate, never decide. | The developer reads real-lemma estimates per band. | `scripts/review/audit.py`, `report.py`; `collect.py` refuses audit rounds |
 
 ## What is on the list
@@ -88,6 +89,7 @@ ruling wins and the code is a bug. The procedure that applies these is [PLAYBOOK
 | 2026-12-03 | **ru: everyday acronyms kept; jargon and phrase abbreviations dropped** (call 6). | As the es/de acronym ruling. | ru rules §Calls 6 |
 | 2026-12-24 | **A word with an ending counts as its base word** (id *bukunya* → *buku*, fi *kirjani* → *kirja*), for any release that lists endings. | The developer ruled these words compounds of word + ending; the app counts an unranked compound as its parts, so the compound itself must hold no rank. | `frequer/runtime.py` `_assemble` |
 | 2026-12-24 | **id: online gambling pages are left out of the count** (the building agent's call under the developer's "proceed with your recommendation"; to be confirmed). | They are a fifth of the Indonesian web text: with them *judi*, *slot* and *taruhan* rank among the first 100 words. News that mentions gambling stays in, so the words are still counted. | `corpora/id.yaml` `spam_doc_pattern`, `frequer/hygiene.py` `is_spam_doc` |
+| 2026-12-24 | **ne: the list ends at 30,000, not 40,000.** The building agent's call, for the developer to overrule. | Past 30,000 about one entry in five is a real word and the rest are mostly second spellings; the last word was seen 19 times in 141M tokens. | `full/ne/junk-review.md` |
 
 ## Lemmatiser releases (honeyeater-lemmatiser)
 

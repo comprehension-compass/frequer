@@ -1,0 +1,438 @@
+{
+ "checkpoints": [
+  {
+   "tokens": 120107375,
+   "shards": 45,
+   "sources": {
+    "paracrawl-en-es": 116780289,
+    "tatoeba-spa": 3327086
+   },
+   "mix": "full",
+   "bands": {
+    "5000": {
+     "change": null,
+     "median_shift": null,
+     "freq_at_n": 1519,
+     "split_half": 0.0124
+    },
+    "10000": {
+     "change": null,
+     "median_shift": null,
+     "freq_at_n": 398,
+     "split_half": 0.0195
+    },
+    "20000": {
+     "change": null,
+     "median_shift": null,
+     "freq_at_n": 76,
+     "split_half": 0.04075
+    },
+    "50000": {
+     "change": null,
+     "median_shift": null,
+     "freq_at_n": 6,
+     "split_half": 0.2039
+    }
+   },
+   "passes": 0
+  },
+  {
+   "tokens": 128869229,
+   "shards": 48,
+   "sources": {
+    "paracrawl-en-es": 125542143,
+    "tatoeba-spa": 3327086
+   },
+   "mix": "full",
+   "bands": {
+    "5000": {
+     "change": 0.0018,
+     "median_shift": 4,
+     "freq_at_n": 1630,
+     "split_half": 0.0122
+    },
+    "10000": {
+     "change": 0.0029,
+     "median_shift": 11,
+     "freq_at_n": 426,
+     "split_half": 0.0194
+    },
+    "20000": {
+     "change": 0.005,
+     "median_shift": 33.0,
+     "freq_at_n": 81,
+     "split_half": 0.03915
+    },
+    "50000": {
+     "change": 0.02866,
+     "median_shift": 192,
+     "freq_at_n": 6,
+     "split_half": 0.19972
+    }
+   },
+   "passes": 0
+  },
+  {
+   "tokens": 163917467,
+   "shards": 60,
+   "sources": {
+    "paracrawl-en-es": 160590381,
+    "tatoeba-spa": 3327086
+   },
+   "mix": "full",
+   "bands": {
+    "5000": {
+     "change": 0.0028,
+     "median_shift": 9.0,
+     "freq_at_n": 2074,
+     "split_half": 0.0096
+    },
+    "10000": {
+     "change": 0.0043,
+     "median_shift": 21,
+     "freq_at_n": 542,
+     "split_half": 0.0165
+    },
+    "20000": {
+     "change": 0.0088,
+     "median_shift": 59.0,
+     "freq_at_n": 103,
+     "split_half": 0.03435
+    },
+    "50000": {
+     "change": 0.05392,
+     "median_shift": 290.0,
+     "freq_at_n": 8,
+     "split_half": 0.18454
+    }
+   },
+   "passes": 0
+  },
+  {
+   "tokens": 190198184,
+   "shards": 69,
+   "sources": {
+    "paracrawl-en-es": 186871098,
+    "tatoeba-spa": 3327086
+   },
+   "mix": "full",
+   "bands": {
+    "5000": {
+     "change": 0.0024,
+     "median_shift": 5.0,
+     "freq_at_n": 2409,
+     "split_half": 0.0108
+    },
+    "10000": {
+     "change": 0.0031,
+     "median_shift": 14,
+     "freq_at_n": 629,
+     "split_half": 0.0159
+    },
+    "20000": {
+     "change": 0.00655,
+     "median_shift": 40,
+     "freq_at_n": 119,
+     "split_half": 0.0307
+    },
+    "50000": {
+     "change": 0.03778,
+     "median_shift": 215,
+     "freq_at_n": 9,
+     "split_half": 0.1753
+    }
+   },
+   "passes": 0
+  },
+  {
+   "tokens": 233996630,
+   "shards": 84,
+   "sources": {
+    "paracrawl-en-es": 230669544,
+    "tatoeba-spa": 3327086
+   },
+   "mix": "full",
+   "bands": {
+    "5000": {
+     "change": 0.0028,
+     "median_shift": 6.0,
+     "freq_at_n": 2967,
+     "split_half": 0.0098
+    },
+    "10000": {
+     "change": 0.0035,
+     "median_shift": 15,
+     "freq_at_n": 771,
+     "split_half": 0.0144
+    },
+    "20000": {
+     "change": 0.00655,
+     "median_shift": 44,
+     "freq_at_n": 146,
+     "split_half": 0.0274
+    },
+    "50000": {
+     "change": 0.04466,
+     "median_shift": 223,
+     "freq_at_n": 11,
+     "split_half": 0.17088
+    }
+   },
+   "passes": 0
+  },
+  {
+   "tokens": 274879615,
+   "shards": 98,
+   "sources": {
+    "paracrawl-en-es": 271552529,
+    "tatoeba-spa": 3327086
+   },
+   "mix": "full",
+   "bands": {
+    "5000": {
+     "change": 0.006,
+     "median_shift": 6.0,
+     "freq_at_n": 3473,
+     "split_half": 0.0076
+    },
+    "10000": {
+     "change": 0.0106,
+     "median_shift": 15.0,
+     "freq_at_n": 893,
+     "split_half": 0.0131
+    },
+    "20000": {
+     "change": 0.02785,
+     "median_shift": 63,
+     "freq_at_n": 160,
+     "split_half": 0.0257
+    },
+    "50000": {
+     "change": 0.0424,
+     "median_shift": 346.0,
+     "freq_at_n": 12,
+     "split_half": 0.16252
+    }
+   },
+   "passes": 0
+  },
+  {
+   "tokens": 307001373,
+   "shards": 109,
+   "sources": {
+    "paracrawl-en-es": 303674287,
+    "tatoeba-spa": 3327086
+   },
+   "mix": "full",
+   "bands": {
+    "5000": {
+     "change": 0.0014,
+     "median_shift": 4,
+     "freq_at_n": 3879,
+     "split_half": 0.0086
+    },
+    "10000": {
+     "change": 0.0017,
+     "median_shift": 9,
+     "freq_at_n": 997,
+     "split_half": 0.0124
+    },
+    "20000": {
+     "change": 0.00435,
+     "median_shift": 27,
+     "freq_at_n": 178,
+     "split_half": 0.025
+    },
+    "50000": {
+     "change": 0.02894,
+     "median_shift": 150,
+     "freq_at_n": 13,
+     "split_half": 0.15422
+    }
+   },
+   "passes": 0
+  },
+  {
+   "tokens": 353712852,
+   "shards": 125,
+   "sources": {
+    "paracrawl-en-es": 350385766,
+    "tatoeba-spa": 3327086
+   },
+   "mix": "full",
+   "bands": {
+    "5000": {
+     "change": 0.002,
+     "median_shift": 4.0,
+     "freq_at_n": 4468,
+     "split_half": 0.0076
+    },
+    "10000": {
+     "change": 0.0022,
+     "median_shift": 9.0,
+     "freq_at_n": 1147,
+     "split_half": 0.0112
+    },
+    "20000": {
+     "change": 0.0043,
+     "median_shift": 28.0,
+     "freq_at_n": 206,
+     "split_half": 0.02325
+    },
+    "50000": {
+     "change": 0.0318,
+     "median_shift": 155.0,
+     "freq_at_n": 15,
+     "split_half": 0.14688
+    }
+   },
+   "passes": 0
+  },
+  {
+   "tokens": 409177661,
+   "shards": 144,
+   "sources": {
+    "paracrawl-en-es": 405850575,
+    "tatoeba-spa": 3327086
+   },
+   "mix": "full",
+   "bands": {
+    "5000": {
+     "change": 0.0014,
+     "median_shift": 3,
+     "freq_at_n": 5167,
+     "split_half": 0.0072
+    },
+    "10000": {
+     "change": 0.0019,
+     "median_shift": 9,
+     "freq_at_n": 1331,
+     "split_half": 0.0099
+    },
+    "20000": {
+     "change": 0.0041,
+     "median_shift": 27.0,
+     "freq_at_n": 237,
+     "split_half": 0.02045
+    },
+    "50000": {
+     "change": 0.03052,
+     "median_shift": 151.0,
+     "freq_at_n": 17,
+     "split_half": 0.14016
+    }
+   },
+   "passes": 0
+  },
+  {
+   "tokens": 473440638,
+   "shards": 166,
+   "sources": {
+    "paracrawl-en-es": 470113552,
+    "tatoeba-spa": 3327086
+   },
+   "mix": "full",
+   "bands": {
+    "5000": {
+     "change": 0.0016,
+     "median_shift": 3.0,
+     "freq_at_n": 5985,
+     "split_half": 0.0066
+    },
+    "10000": {
+     "change": 0.0017,
+     "median_shift": 8,
+     "freq_at_n": 1541,
+     "split_half": 0.0092
+    },
+    "20000": {
+     "change": 0.00415,
+     "median_shift": 25,
+     "freq_at_n": 274,
+     "split_half": 0.01805
+    },
+    "50000": {
+     "change": 0.02984,
+     "median_shift": 138.0,
+     "freq_at_n": 20,
+     "split_half": 0.14684
+    }
+   },
+   "passes": 0
+  },
+  {
+   "tokens": 540590885,
+   "shards": 189,
+   "sources": {
+    "paracrawl-en-es": 537263799,
+    "tatoeba-spa": 3327086
+   },
+   "mix": "full",
+   "bands": {
+    "5000": {
+     "change": 0.0004,
+     "median_shift": 3.0,
+     "freq_at_n": 6846,
+     "split_half": 0.0062
+    },
+    "10000": {
+     "change": 0.0022,
+     "median_shift": 8.0,
+     "freq_at_n": 1754,
+     "split_half": 0.0089
+    },
+    "20000": {
+     "change": 0.00555,
+     "median_shift": 23,
+     "freq_at_n": 312,
+     "split_half": 0.01585
+    },
+    "50000": {
+     "change": 0.06244,
+     "median_shift": 207.0,
+     "freq_at_n": 21,
+     "split_half": 0.14162
+    }
+   },
+   "passes": 0
+  },
+  {
+   "tokens": 601916538,
+   "shards": 210,
+   "sources": {
+    "paracrawl-en-es": 598589452,
+    "tatoeba-spa": 3327086
+   },
+   "mix": "full",
+   "bands": {
+    "5000": {
+     "change": 0.0014,
+     "median_shift": 2,
+     "freq_at_n": 7617,
+     "split_half": 0.0056
+    },
+    "10000": {
+     "change": 0.0016,
+     "median_shift": 6.0,
+     "freq_at_n": 1953,
+     "split_half": 0.0082
+    },
+    "20000": {
+     "change": 0.003,
+     "median_shift": 19.0,
+     "freq_at_n": 347,
+     "split_half": 0.0155
+    },
+    "50000": {
+     "change": 0.03564,
+     "median_shift": 103.0,
+     "freq_at_n": 22,
+     "split_half": 0.13718
+    }
+   },
+   "passes": 0
+  }
+ ],
+ "decision": "continue",
+ "stopped_at": null
+}
