@@ -104,14 +104,16 @@ def main(argv: list[str] | None = None) -> None:
     sh = sub.add_parser("ship", help="push this part's finished shard counts to its git branch (remote parts)")
     sh.add_argument("lang")
     sh.add_argument("--data-dir", type=Path, default=Path(os.environ.get("FREQUER_DATA", "data")))
-    sh.add_argument("--repo", type=Path, required=True, help="a scratch clone used for the shard branch")
+    sh.add_argument("--repo", type=Path, help="a scratch clone used for the shard branch")
+    sh.add_argument("--folder", type=Path, help="a folder every part can reach, instead of git branches")
     sh.add_argument("--part", required=True, help="i/N, as given to count")
     sh.add_argument("--prefix", help="branch prefix (default <lang>-shards-)")
     sh.add_argument("--count-pid", type=int, help="the count's pid (started with setsid); ship until it ends")
     sh.add_argument("--interval", type=int, default=120)
     co = sub.add_parser("coordinate", help="receive remote parts' shards, take checkpoints, stop on convergence")
     _common(co)
-    co.add_argument("--repo", type=Path, required=True, help="a scratch clone used to fetch the shard branches")
+    co.add_argument("--repo", type=Path, help="a scratch clone used to fetch the shard branches")
+    co.add_argument("--folder", type=Path, help="the folder the parts ship to, instead of git branches")
     co.add_argument("--parts", type=int, required=True, help="N, as in --part i/N")
     co.add_argument("--prefix")
     co.add_argument("--out-dir", type=Path)
@@ -153,7 +155,7 @@ def main(argv: list[str] | None = None) -> None:
         i, _n = parse_part(args.part)
         transport.ship(args.lang, args.data_dir / args.lang / "counts", args.repo,
                        prefix=args.prefix or f"{args.lang}-shards-", part=i, count_pid=args.count_pid,
-                       interval=args.interval)
+                       interval=args.interval, folder=args.folder)
     elif args.cmd == "coordinate":
         prefix = args.prefix or f"{args.lang}-shards-"
         if args.cleanup:
@@ -177,7 +179,8 @@ def main(argv: list[str] | None = None) -> None:
 
         why = transport.coordinate(args.lang, args.data_dir / args.lang / "counts", args.repo, prefix=prefix,
                                    parts=args.parts, local_pid=args.local_pid, checkpoint=checkpoint,
-                                   interval=args.interval, log=lambda m: print(m, flush=True))
+                                   interval=args.interval, folder=args.folder,
+                                   log=lambda m: print(m, flush=True))
         print(json.dumps({"ended": why}))
     elif args.cmd == "pipeline":
         from frequer import pipeline
