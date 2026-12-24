@@ -15,6 +15,35 @@ form is its full word (*l'* → le, *qu'* → que). A key after `#` tells two wo
 *voler#steal*). Multi-word entries (*parce que*, *il y a*, *venir de + infinitif*) are the release's units:
 `keep` unless clearly broken.
 
+**What the lemmatiser guide gives its own lemma** (guide v3.93, 2026-12-24; it wins over any older example or
+decision). The test: a word that dictionaries list as its own headword and learners learn as a separate word is a
+lemma. Nothing is reduced to a root for its own sake.
+- **Regular feminine nouns for people and animals take the masculine** (this replaces "feminine nouns are their own
+  lemmas"): `merge:` *étudiante* → étudiant, *amie* → ami, *employée* → employé, *avocate* → avocat, *infirmière* →
+  infirmier, *musicienne* → musicien, *chanteuse* → chanteur, *actrice* → acteur, *directrice* → directeur, *épouse* →
+  époux, *veuve* → veuf, *cheffe* → chef, *mariée* → marié, *chatte* → chat. These stay, `keep`: *-esse* (*princesse,
+  déesse, hôtesse, maîtresse, tigresse*), *-elle* from *-eau* (*jumelle, chamelle*), other words (*femme, mère, fille,
+  sœur, reine, impératrice, héroïne, copine, compagne, nièce, marraine, louve, vache, poule*), feminine words with a
+  meaning of their own (*sorcière, prostituée, lesbienne, servante, gouvernante, ménagère, couturière, dauphine, sage-femme,
+  belle, folle, bonne*), and things (*cuisinière, portière, tondeuse, cafetière, imprimante, première, directive,
+  matrice, composante, entrée*). A feminine whose masculine is not a word learners meet is `keep`.
+- **Participles dictionaries list as adjectives or nouns** are words of their own: `keep` *développé, adapté, blessé,
+  caché, détaillé, écrit, éloigné, interdit, limité, protégé, sécurisé, sophistiqué, abandonné, imprimé, informé, élevé,
+  engagé, spécialisé, privilégié, concerné, satisfait, qualifié, varié, retraité, diplômé, croissant, existant, menaçant,
+  montant, souriant, environnant, dirigeant, militant, exigeant, innovant*. One that only says "that has been V-ed" or
+  "V-ing" with no entry of its own merges into its verb: *cité, tué, élu, annoncé, proposé, enregistré, arrêté, dessiné,
+  édité, touché* → citer, tuer, élire ...
+- **Plural-only nouns**: *gens, vacances, fiançailles, funérailles, obsèques, environs, alentours, mœurs, frais, lunettes,
+  toilettes, finances, préparatifs, agissements, dires, pleurs, intempéries, législatives, ciseaux, archives, ténèbres,
+  arrhes, félicitations, petits-enfants, grands-parents*.
+- **Learner forms**: *meilleur, mieux, pire, moindre; ça, cela, ceci; certains, quelques-uns; voilà, voici; bonjour,
+  bonsoir, merci, salut*; each personal pronoun form (*je, me, moi, tu, te, toi, il, le, lui, elle, la, on, nous, vous,
+  ils, elles, les, leur, eux, se, soi, en, y*); the articles *le, la, les, un, une, des, du*; *moi-même* and the other
+  *-même* forms, *eux-mêmes* with its s; *celui-ci, celui-là*.
+- **Diminutives** dictionaries list (*fillette, maisonnette*) and *-ment* adverbs.
+- **Spelling**: accents and ligatures always; the traditional spelling (*connaître, événement, maître, oignon*), except
+  *plateforme* (*plate-forme* merges into it); *clé*, not *clef*; *paie*, not *paye*.
+
 **Decisions** (exactly one per lemma):
 - `keep`: a real French word (or an established loan) a learner would want on the list.
 - `drop`: junk for a learner's list (see below).
@@ -91,11 +120,11 @@ spelt for *pêcher* or *pécher* only when the examples settle which).
   singular (*beau*, *public*, *nouveau*).
 - A conjugated verb form filed as a lemma (*fait*, *dit*, *sont*): `merge:` the infinitive, only when the
   examples show the verb and no noun or adjective of the same spelling (*fait* "fact" is a noun: `keep`).
-- A participle that is not lexicalised: `merge:` its verb (*développé* → développer); a lexicalised one with a
+- A participle that is not lexicalised: `merge:` its verb (*annoncé* → annoncer); a lexicalised one with a
   dictionary meaning of its own stays `keep` (*fatigué*, *occupé*, *marié*, *connu*, *intéressant*,
   *étonnant*, *passionnant*).
-- Feminine nouns for people are their own lemmas (*étudiante*, *amie*, *actrice*, *chanteuse*, *avocate*):
-  `keep`. A noun used for both genders stays one (*ministre*, *élève*).
+- A regular feminine noun for a person or animal (*étudiante*, *amie*, *actrice*, *chanteuse*): `merge:` the masculine,
+  as the guide block above says. A noun used for both genders stays one (*ministre*, *élève*).
 - Adverbs in *-ment* are their own lemmas (*rapidement*, *vraiment*): `keep`.
 - An elided or clitic form filed as a lemma (*qu*, *jusqu*, *lorsqu*, *-moi*): `merge:` the full word (que,
   jusque, lorsque, moi).
