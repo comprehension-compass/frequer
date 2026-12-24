@@ -3,8 +3,8 @@
  "scope": "full",
  "tokens": 184765367,
  "documents": 458926,
- "lemma_types_ranked": 77366,
- "snapshot_entries": 29912,
+ "lemma_types_ranked": 77105,
+ "snapshot_entries": 29642,
  "stages": [
   {
    "stage": "fetch_decode",
@@ -80,14 +80,14 @@
   }
  ],
  "build_seconds": {
-  "merge": 198.12,
-  "rank": 15.49,
-  "snapshot": 3.6,
-  "cooc": 91.27,
-  "report": 173.11
+  "merge": 225.9,
+  "rank": 15.11,
+  "snapshot": 4.22,
+  "cooc": 105.73,
+  "report": 164.92
  },
  "worker_peak_rss_mb": 1959,
- "build_process_peak_rss_mb": 1714,
+ "build_process_peak_rss_mb": 1729,
  "host_tokens": 0,
  "occurrence_kinds": {
   "word": 168761286,
@@ -108,14 +108,14 @@
    "n4": 162910
   },
   "shipped_rows": 400000,
-  "table_bytes": 8325825,
+  "table_bytes": 8325826,
   "queue_rows": 2000
  },
  "checks": {
-  "form_ratio": 4598,
+  "form_ratio": 4597,
   "plural": 0,
-  "consistency": 1272,
-  "short": 12,
+  "consistency": 1282,
+  "short": 13,
   "case": 0
  },
  "excluded_from_top_n": 0,

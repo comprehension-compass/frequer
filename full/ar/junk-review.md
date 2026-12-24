@@ -1,8 +1,8 @@
 # ar (Modern Standard Arabic): the first list, and how every entry was checked
 
 2026-12-24, lemma release 1.24.0 (honeyeater-lemmatiser #56, #57), runtime Honeyeater `089b1f989`.
-`snapshots/ar.json`: **29,912 entries** (sha256 `039e3598cf85`), 184,765,367 tokens in 458,926 documents (HPLT v2
-184.4M, Tatoeba 0.34M). `load_lemmas ar --dry-run`: 29,912 ranked entries, 0 skipped, 4,197 unit headwords (26
+`snapshots/ar.json`: **29,642 entries** (sha256 `5d7b4ec065d5`), 184,765,367 tokens in 458,926 documents (HPLT v2
+184.4M, Tatoeba 0.34M). `load_lemmas ar --dry-run`: 29,642 ranked entries, 0 skipped, 4,193 unit headwords (26
 constructions), 12 homograph keys. Honeyeater has no `ar` Language row yet, so the dry run used a local one with the
 pattern in `corpora/ar.yaml`.
 
@@ -11,12 +11,12 @@ pattern in `corpora/ar.yaml`.
 Five machines, one HPLT file each (`--part i/5` through the shared folder). It stopped by the rule, 3 of 3 full-mix
 checkpoints: split-half 4.5 % at 20k and 9.1 % at 50k (`convergence.md`).
 
-## Why 29,912 and not 40,000
+## Why 29,642 and not 40,000
 
 Every real word counted 20 times or more is on the list. The Arabic lemmatiser has to write vowels the text leaves
 out. It is right for 95 % of running words, but a rare word it never saw often comes out with wrong vowels, so
 past rank 25,000 nine in ten entries are misspellings of words already on the list. Those were merged into the right
-word (55,805 merges in all, 3.5 % of all counted words) and nothing real is left to fill the places they held. A deeper
+word (56,072 merges in all, 3.5 % of all counted words) and nothing real is left to fill the places they held. A deeper
 count would add more misspellings than words.
 
 ## What was read
@@ -25,12 +25,14 @@ count would add more misspellings than words.
 |---|---:|---|
 | Five passes while the count grew, each on the entries that were new to the window | about 113,000 | 87,600 decisions |
 | Every entry of the final list, two readers | 32,557 | 3,825 suspects; 3,347 decided again (679 only had a wrong tag or an opening sukūn, which are no faults) |
-| New arrivals, until a pass brought none | 518 | 46 decided |
+| New arrivals, until a pass brought none | 591 | 82 decided |
 | Removed forms counted 30 times or more, two readers | 55,051 | 3,354 decided again, 972 changed |
-| Entries with the same letters as a more frequent entry | 2,280 | about 1,000 merged |
+| Entries with the same letters as a more frequent entry | 2,280 | about 1,000 merged, with the pairs below |
+| Entries nearly the same but for a long vowel or a hamza (loans: بَنْغْلَادِيش written five ways) | 493 and 30 phrases | about 330 merged |
+| Removed lemmas the labelled sentences use twice or more, names aside | 142 | about 50 put back |
 
-116,359 different entries were read, and every entry on the final list was read by two readers. In the end: 5,576 keeps,
-30,150 drops (mostly names), 55,805 merges. The removed forms counted 20 to 29 times (21,800) were not read back a
+116,359 different entries were read, and every entry on the final list was read by two readers. In the end: 5,647 keeps,
+30,150 drops (mostly names), 56,072 merges. The removed forms counted 20 to 29 times (22,000) were not read back a
 second time; two readers had agreed on each, or an adjudicator had decided it.
 `removed.tsv` holds every removed form at least as frequent as the last word on the list.
 
@@ -57,7 +59,7 @@ All under the standing instruction to settle what has a clearly better option; t
 
 ## For the next lemma release
 
-`lemmatiser-fixes.tsv` (made by `lemmatiser_fixes.py`): 50,253 wrong lemmas with the right one, 6.5 million of the
+`lemmatiser-fixes.tsv` (made by `lemmatiser_fixes.py`): 50,471 wrong lemmas with the right one, 6.4 million of the
 184.8 million words counted. The merges correct the list but not the reader, which still writes the wrong headword.
 Loading them into the word speller's respelling table would correct the app too.
 
