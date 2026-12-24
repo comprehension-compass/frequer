@@ -30,6 +30,10 @@ case "$LANG_CODE" in   # the lemma release each language counts with (its wheel 
   de) WHEEL=honeyeater_lemma_de-1.5.1-py3-none-any.whl
       WHEEL_SHA=f14d4d64be671ac155c5dc6f9c67d98e851ee9e507e27c2705ad0338c27f7822
       SYNC_GROUP=() ;;
+  ne) WHEEL=honeyeater_lemma_ne-1.19.0-py3-none-any.whl
+      WHEEL_SHA=a452e8cd092f7fed962edd6ba626240585f3390fd7bd45e7c38a0267d183b97e
+      HE_COMMIT=7a13c663ac3b9e1b5a5688ee2ce92f5212d46030   # Honeyeater main: tokens cut by a release, word rules (#1272); not pinned yet
+      SYNC_GROUP=() ;;
   *)  echo "no wheel recorded for $LANG_CODE" >&2; exit 1 ;;
 esac
 SPACY_DE=de_core_news_sm-3.8.0-py3-none-any.whl   # the German backend's model (senter); a GitHub-release wheel

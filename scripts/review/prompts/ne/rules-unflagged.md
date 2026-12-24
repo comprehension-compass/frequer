@@ -9,7 +9,7 @@ Lemmas are written as the lemmatiser writes them: nouns in the singular with no 
 the infinitive in -नु. Nepali has no capitals, so a name looks like any word. A key after `#` tells two words apart
 (पूर्व#east, पूर्व#former).
 
-**What the lemmatiser guide gives its own lemma** (guide v3.93, 2026-12-24, §11; it wins over any other instinct). The
+**What the lemmatiser guide gives its own lemma** (guide v3.97, 2026-12-24, §11; it wins over any other instinct). The
 test: a word that dictionaries list as its own headword and learners learn as a separate word is a lemma. Nothing is
 reduced to a root for its own sake. So these are right as they stand, `keep`:
 - **Verbs** are the infinitive in -नु (गर्नु, जानु, हुनु). Causatives (गराउनु, सिकाउनु, बनाउनु) are their own verbs. So are
