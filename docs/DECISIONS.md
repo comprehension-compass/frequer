@@ -89,6 +89,7 @@ ruling wins and the code is a bug. The procedure that applies these is [PLAYBOOK
 | 2026-12-03 | **ru: everyday acronyms kept; jargon and phrase abbreviations dropped** (call 6). | As the es/de acronym ruling. | ru rules §Calls 6 |
 | 2026-12-24 | **A word with an ending counts as its base word** (id *bukunya* → *buku*, fi *kirjani* → *kirja*), for any release that lists endings. | The developer ruled these words compounds of word + ending; the app counts an unranked compound as its parts, so the compound itself must hold no rank. | `frequer/runtime.py` `_assemble` |
 | 2026-12-24 | **id: online gambling pages are left out of the count** (the building agent's call under the developer's "proceed with your recommendation"; to be confirmed). | They are a fifth of the Indonesian web text: with them *judi*, *slot* and *taruhan* rank among the first 100 words. News that mentions gambling stays in, so the words are still counted. | `corpora/id.yaml` `spam_doc_pattern`, `frequer/hygiene.py` `is_spam_doc` |
+| 2026-12-24 | **ne: the list ends at 30,000, not 40,000.** The building agent's call, for the developer to overrule. | Past 30,000 about one entry in five is a real word and the rest are mostly second spellings; the last word was seen 19 times in 141M tokens. | `full/ne/junk-review.md` |
 
 ## Lemmatiser releases (honeyeater-lemmatiser)
 
