@@ -29,7 +29,15 @@ language:
     review_top: 40500
     review_multi_flag: true
     number_rule: true
-hygiene: {min_chars: 20, max_chars: 600, min_alpha_ratio: 0.6, gap_filter: true, langid_min_prob: 0.5}
+hygiene:
+  min_chars: 20
+  max_chars: 600
+  min_alpha_ratio: 0.6
+  gap_filter: true
+  langid_min_prob: 0.5
+  # Advertising pages of cleaning, removal and pest-control companies, one to three percent of the web text (13,500
+  # documents read on 2026-12-24): they put company, cleaning and insect among the first 200 words.
+  spam_doc_pattern: 'شرك(?:[ةه]|ات) (?:ال|لل)?(?:تنظيف|نظافة|نقل|رش|مكافحة|كشف|عزل|تسليك|غسيل)|نقل (?:ال)?(?:عفش|[أا]ثاث)|مكافحة (?:ال)?حشرات|كشف (?:ال)?تسربات'
 parts: 100
 checks:
   review_top_n: 10000
