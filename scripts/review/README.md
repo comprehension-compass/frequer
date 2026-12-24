@@ -24,7 +24,7 @@ models (`sonnet` for screeners and reviewers, `opus` for the adjudicator; `claud
 |---|---|
 | `prompts/common/reviewer.md`, `adjudicator.md`, `system.md` | the wrappers: lemma entries, answer format, `{placeholders}` |
 | `prompts/<lang>/rules-flagged.md` | the binding rules for flagged rounds (es, de, ja) |
-| `prompts/<lang>/rules-unflagged.md` | the rules for screened suspects (es) |
+| `prompts/<lang>/rules-unflagged.md` | the rules for screened suspects (es, ru, ja) |
 | `prompts/<lang>/screener.md` | triage of unflagged keeps (es, ja) |
 | `prompts/<lang>/institutions-screen.md`, `institutions-review.md` | the institutions re-decision (es) |
 | `prompts/TEMPLATE/` | a new language's starting point, with the cross-language rulings folded in |
