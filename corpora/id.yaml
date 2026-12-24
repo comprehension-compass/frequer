@@ -27,7 +27,18 @@ language:
     review_top: 40500
     review_multi_flag: true
     number_rule: true
-hygiene: {min_chars: 20, max_chars: 600, min_alpha_ratio: 0.6, gap_filter: true, langid_min_prob: 0.5}
+# py3langid calls 4% of the Indonesian lines Malay (22 read: ordinary Indonesian); HPLT has already labelled
+# each segment ind_Latn.
+hygiene:
+  min_chars: 20
+  max_chars: 600
+  min_alpha_ratio: 0.6
+  gap_filter: true
+  langid_min_prob: 0.5
+  langid_aliases: [ms]
+  # Online gambling pages, a fifth of the web text (16,000 documents read by this pattern on 2026-12-24): with them,
+  # judi, slot and taruhan rank among the first 100 words. News that mentions gambling stays.
+  spam_doc_pattern: '\b(?:(?:per|pen)?judi(?:an)?|slot|togel|poker|taruhan|bandarq+|[ck]asino|jackpot|sbobet|sportsbook|domino ?qq|baccarat|roulette|parlay|gacor|maxwin|idnplay)\b'
 parts: 100
 checks:
   review_top_n: 10000
