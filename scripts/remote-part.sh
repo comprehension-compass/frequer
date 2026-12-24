@@ -14,7 +14,7 @@ case "$LANG_CODE" in   # the lemma release each language counts with (its wheel 
       SYNC_GROUP=(--group nlp-models) ;;   # the Japanese dictionary
   es) WHEEL=honeyeater_lemma_es-1.16.0-py3-none-any.whl   # in SHARE/wheels
       WHEEL_SHA=f9cdc5e09325223dd5e28bc0145c9d6f7c088cdbfc728ad11a710619ddbd902d
-      HE_COMMIT=a5a53a0a3b236e5d81538f612bd39cfdd2b3fcd7   # Honeyeater main d1f1b4e + es homographs at guide v3.92
+      HE_COMMIT=f9da3adefcc8496a921ba41715e2bcbacfa6e127   # Honeyeater main 71bde13 + es homographs at guide v3.92
       SYNC_GROUP=() ;;
   zh) WHEEL=honeyeater_lemma_zh-1.7.0-py3-none-any.whl
       WHEEL_SHA=8adc08559c648c2e77fcc2b124ccb39252bf635b7f989e66561c2c52422fd321
