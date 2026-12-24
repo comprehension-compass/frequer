@@ -16,6 +16,7 @@ import argparse
 import bisect
 import gzip
 import json
+import re
 from collections import defaultdict
 from pathlib import Path
 
@@ -24,6 +25,7 @@ from common import load, read_tsv, routed_rows, write_queue
 from frequer.config import load_manifest
 from frequer.runtime import Runtime
 
+WORD = re.compile(r"\w+")
 ap = argparse.ArgumentParser()
 ap.add_argument("config")
 ap.add_argument("out")
@@ -61,18 +63,37 @@ for ln in lines:
     starts.append(pos_)
     pos_ += len(ln) + 1
 cand: dict[int, set[str]] = defaultdict(set)
-for q in queue:  # up to 12 candidate lines per lemma, each from a different document
-    seen, n = set(), 0
-    for form in sorted(q["forms"], key=lambda f: -q["forms"][f]):
-        f = form.replace(" ", "")
-        i = text.find(f)
-        while i >= 0 and n < 12:
-            li = bisect.bisect_right(starts, i) - 1
-            if docs[li] not in seen and len(lines[li]) <= 300:
-                seen.add(docs[li])
-                cand[li].add(q["lemma"])
-                n += 1
-            i = text.find(f, starts[li] + len(lines[li]) + 1) if li + 1 < len(starts) else -1
+MAX_LINES = 12  # candidate lines per lemma, each from a different document
+if cfg.get("join", " "):
+    # Words are separated by spaces: match whole words only (a short word is inside many others), in one pass.
+    by_word: dict[str, list[tuple[str, str]]] = defaultdict(list)  # first word of a form -> (form, lemma)
+    for q in queue:
+        for form in q["forms"]:
+            if hit := WORD.search(form):
+                by_word[hit.group()].append((form, q["lemma"]))
+    from_docs: dict[str, set[str]] = defaultdict(set)
+    for li, line in enumerate(text.split("\n")):
+        if len(line) > 300:
+            continue
+        for word in set(WORD.findall(line)) & by_word.keys():
+            for form, lemma in by_word[word]:
+                if len(from_docs[lemma]) < MAX_LINES and docs[li] not in from_docs[lemma] and (
+                        form == word or re.search(rf"(?<!\w){re.escape(form)}(?!\w)", line)):
+                    from_docs[lemma].add(docs[li])
+                    cand[li].add(lemma)
+else:
+    for q in queue:
+        seen, n = set(), 0
+        for form in sorted(q["forms"], key=lambda f: -q["forms"][f]):
+            f = form.replace(" ", "")
+            i = text.find(f)
+            while i >= 0 and n < MAX_LINES:
+                li = bisect.bisect_right(starts, i) - 1
+                if docs[li] not in seen and len(lines[li]) <= 300:
+                    seen.add(docs[li])
+                    cand[li].add(q["lemma"])
+                    n += 1
+                i = text.find(f, starts[li] + len(lines[li]) + 1) if li + 1 < len(starts) else -1
 rt = Runtime(load_manifest(cfg["lang"]).language, lemma_dir=Path(cfg["lemma_dir"]), wheel=Path(cfg["wheel"]))
 found: dict[str, list[str]] = defaultdict(list)
 for li, sent in rt.sentences_many((li, lines[li]) for li in sorted(cand)):

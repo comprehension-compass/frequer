@@ -61,5 +61,11 @@ Specialist acronyms drop; ordinals only ever written as digits drop.
 8. **Unit entries** (several words: *por supuesto, darse cuenta de algo*), patterns with *…* or *+ infinitivo*, and keyed
    words (*real#royal*) come from the lemmatiser: `keep` unless clearly broken (template text, English, a phrase
    that is no unit, or its parts read wrongly).
+9. **A merge takes the word off the list**, because every form counted under it moves. So a real dictionary word that
+   learners meet in its own right stays, even when most of its counted forms belong to a neighbour the lemmatiser
+   confuses it with: *asar* (forms mostly *asa*), *duchar* (*ducha*), *posar* (*posada*), *rizar* (*rizado*), *jubilar*
+   (*jubilado*). The app files those forms the same way, so the verb is where the learner finds them. Merge such a word
+   only when it hardly exists on its own (*microfiber*, *clorurar*, *espinar* for *espino*). Note the misfiled forms in
+   the reason.
 
 When the rules don't settle a case, still decide, and add a line `# question <lemma>: <what is unclear>`.
