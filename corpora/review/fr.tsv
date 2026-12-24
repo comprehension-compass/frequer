@@ -125,7 +125,7 @@ scpi	drop	specialist investment acronym, concentrated in a few documents
 roubaix	pending-names	city
 corner	keep	established football loan; also French verb/cornée forms
 roll	drop	English, only in rock'n'roll/fragments
-court-métrage	keep	real hyphenated noun
+court-métrage	merge:court métrage	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated noun)
 ninja	keep	common word in French, used as ordinary noun
 vita	drop	name/brand, no common use
 men	drop	English word/acronym, not French
@@ -171,8 +171,8 @@ blizzard	keep	established loan for snowstorm; the common sense shows in the exam
 dlc	keep	everyday acronym (date limite de consommation) (was drop: Abbreviation (was keep: DLC used as ordinary word (date limite de consommation, downloadable content)))
 shoah	keep	common historical term in French
 superman	drop	fictional figure/brand
-vingt-cinquième	drop	Compound ordinal built regularly from the number, mostly written 25e/25ème (was keep: ordinal 25, within 1-30)
-moyen-âge	keep	widespread hyphenated spelling of Moyen Âge, a real word learners meet
+vingt-cinquième	keep	spelled ordinal within 1-30, like the others kept (was drop: Compound ordinal built regularly from the number, mostly written 25e/25ème (was keep: ordinal 25, within 1-30))
+moyen-âge	merge:moyen âge	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: widespread hyphenated spelling of Moyen Âge, a real word learners meet)
 mw	drop	unit symbol
 over	drop	English, not established
 wp	drop	WordPress abbreviation
@@ -193,7 +193,7 @@ shoot	keep	established loan (shooting, photo shoot)
 mustang	keep	common noun for the wild horse, shown in the examples (was drop: counts are the car and brand; the horse sense is rare)
 gong	keep	common word
 cao	keep	common acronym for conception assistée par ordinateur (was drop: technical acronym only specialists use)
-main-d’œuvre	keep	real hyphenated French word
+main-d’œuvre	merge:main-d'œuvre	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated French word)
 efficient	keep	real French word (efficient/efficiente)
 heavy	drop	English, not established
 mooc	keep	ordinary acronym/noun in French education
@@ -209,7 +209,7 @@ perfect	drop	English word, not established
 eos	drop	brand/company name (Canon EOS) and minor names
 oil	drop	English word, not established
 spring	drop	English word/brand
-basketball	keep	established loan
+basketball	merge:basket-ball	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 tiger	drop	brand/shop name
 blabla	keep	real French colloquial word
 outre-atlantique	keep	real hyphenated word
@@ -404,7 +404,7 @@ invest	drop	English / brand names
 headband	keep	Loan used in French fashion vocabulary (was drop: English word not established in French (bandeau is the French word))
 csi	drop	TV series/acronym, not a learner word
 resume	drop	English word; French résumé is a different spelling
-e-book	keep	established loan, a real hyphenated word
+e-book	merge:ebook	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan, a real hyphenated word)
 vsi	drop	crusher model code, technical acronym
 much	drop	English, only in "too much" (borderline loan but not a word on its own)
 jul	drop	person name (rapper) / abbreviation of juillet, no example
@@ -674,7 +674,7 @@ poutou	drop	surname (politician), no common sense in examples
 calvado	merge:calvados	lemma cut off; calvados is the word (singular in -s)
 hawk	drop	English, name/product
 saw	drop	English, film title
-bouche-à-oreille	keep	real hyphenated noun
+bouche-à-oreille	merge:bouche à oreille	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated noun)
 ite	drop	technical acronym
 survey	drop	English, not established
 bati	merge:bâti	mostly lower case; bâti written without its accent
@@ -796,7 +796,7 @@ rosny	pending-names	place name (Rosny-sous-Bois etc.)
 yankee	keep	established French word for American
 calendar	drop	English word not established in French
 homme-femme	drop	hyphenated web compound
-pas-à-pas	keep	real hyphenated word in French
+pas-à-pas	merge:pas à pas	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word in French)
 anti-malware	keep	Standard computing term, like antivirus (was drop: hyphenated web/tech compound, specialist)
 gtc	drop	technical acronym
 pais	drop	foreign newspaper name (El País)
@@ -1056,7 +1056,7 @@ millénium	drop	mostly a title or name (was keep: variant of millénaire/common 
 slice	drop	English word, not established in French
 worker	drop	English word, not established in French
 breteuil	pending-names	place name (town/street)
-déjà-vu	keep	real hyphenated French noun
+déjà-vu	merge:déjà vu	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated French noun)
 gods	drop	English word / band name
 non-retour	keep	real hyphenated noun (point de non-retour)
 paje	keep	family benefit acronym parents use (was drop: abbreviation (was keep: well-known French public childcare benefit (Prestation d'accueil du jeune enfant)))
@@ -1167,7 +1167,7 @@ outlander	drop	title of a work/series
 saint-gilles-croix-de-vie	pending-names	town in Vendée
 thora	merge:torah	variant spelling of Torah (was keep: common word (Torah), religious text in everyday use)
 zentiva	drop	company/brand, few documents
-anti-choc	keep	real French hyphenated adjective
+anti-choc	merge:antichoc	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real French hyphenated adjective)
 boutons-pression	merge:bouton-pression	plural of the compound noun bouton-pression
 dude	drop	English slang not established in French
 idrac	drop	business school, minor institution
@@ -1181,7 +1181,7 @@ couvre-sol	keep	real French compound noun
 fiba	keep	International Basketball Federation, major international sports body named in French (was drop: sports federation acronym, minor/specialist)
 itun	drop	brand (iTunes), broken lemma
 nutri	drop	brand prefix, not a French word
-présente	merge:présent	all-capitals form of présent/présenter; adjective feminine in the examples
+présente	keep	noun with its own meaning (par la présente, this letter), shown in the example (was merge:présent: all-capitals form of présent/présenter; adjective feminine in the examples)
 slime	keep	established loan, common toy word in French
 valenciennois	drop	demonym of a town well under 100,000 people (was keep: demonym common word, also names the region (Valenciennois))
 autumn	drop	English word, not established in French
@@ -1202,7 +1202,7 @@ oui-oui	drop	character name, title of works
 spicy	drop	English word, not established in French
 xm	drop	brand acronym, two-letter
 cedar	drop	English word/tree name, not established French
-feed-back	keep	established loan, real hyphenated word
+feed-back	merge:feedback	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan, real hyphenated word)
 kin	drop	name/fragment, no French word reading
 miquel	drop	surname
 packing	drop	English, not established in French
@@ -1218,7 +1218,7 @@ sita	drop	personal name / company
 tunisia	drop	English token, not French (French is Tunisie)
 adt	drop	technical acronym
 bem	drop	Portuguese word / acronym fragment
-co-working	keep	established loan in French usage, real hyphenated word
+co-working	merge:coworking	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan in French usage, real hyphenated word)
 fema	drop	acronym/name, not a French word
 lieux-dit	merge:lieu-dit	plural form of lieu-dit
 nsf	drop	technical/brand acronym
@@ -1538,7 +1538,7 @@ electronic	drop	English, not established
 pare-brise	keep	real hyphenated word
 seven	drop	English word/product name
 omc	keep	major international body (OMC)
-cardio-vasculaire	keep	real hyphenated adjective
+cardio-vasculaire	merge:cardiovasculaire	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective)
 retail	drop	English jargon, not established
 périphéric	merge:périphérique	cut-off lemma, forms are périphériques
 rfi	keep	well-known French broadcaster
@@ -1672,7 +1672,7 @@ ex-ministre	keep	real hyphenated word
 ssii	drop	technical acronym for specialists
 clear	drop	English/brand
 blade	drop	English/brand
-sans-fil	keep	real hyphenated word
+sans-fil	merge:sans fil	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word)
 lover	keep	French verb se lover, shown in examples
 fight	drop	English
 buffalo	pending-names	city
@@ -1946,7 +1946,7 @@ cdn	drop	technical acronym/code
 kaiser	drop	surname/brand; common sense rare
 amoled	drop	technical acronym
 plm	drop	specialist/company acronym
-base-ball	keep	established loan, real hyphenated word
+base-ball	merge:baseball	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan, real hyphenated word)
 honey	drop	English word/name
 charlot	drop	name (Chaplin's nickname)/surname
 pcd	drop	technical acronym, few documents
@@ -2053,7 +2053,7 @@ celi	keep	Everyday acronym in Canadian French (was drop: acronym (call A) (was k
 gigabyte	drop	examples are all the hardware brand; French uses gigaoctet
 pontet	pending-names	place name (Le Pontet)
 atmos	drop	brand/product name
-e-sport	keep	established loan, real word
+e-sport	merge:esport	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan, real word)
 issn	drop	technical acronym only specialists use
 sous-domaine	keep	real compound noun
 benefit	drop	English word/brand not established in French
@@ -2179,7 +2179,7 @@ hide	drop	English word/name, not established in French
 riel	drop	examples are personal names; currency sense is rare
 aide-soignante	keep	Feminine noun for a person, real hyphenated word
 debray	drop	Surname
-hors-ligne	keep	standard hyphenated word for "offline" (was drop: hyphen only glues hors and ligne (was keep: Real hyphenated word, common in French usage))
+hors-ligne	merge:hors ligne	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard hyphenated word for "offline" (was drop: hyphen only glues hors and ligne (was keep: Real hyphenated word, common in French usage)))
 oni	drop	Japanese demon/name, mostly names or brand, not established
 tig	keep	everyday acronym (travail d'intérêt général, also TIG welding) (was drop: Technical acronym (soudure TIG), specialists only)
 buddha	merge:bouddha	English or variant spelling of bouddha
@@ -2231,7 +2231,7 @@ ultima	drop	brand/name, not a common French word
 fisac	drop	minor public fund acronym used by specialists
 nut	drop	English word, not French
 tourer	drop	English car-model/trim term, not established
-anti-adhésif	keep	real hyphenated adjective
+anti-adhésif	merge:antiadhésif	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective)
 canto	drop	name/foreign word, rare in French
 dnb	keep	DNB (diplôme national du brevet) is a well-known French exam acronym in everyday use
 lévitique	drop	title of a biblical book (was keep: common word (Leviticus/adjective), a book of the Bible)
@@ -2273,7 +2273,7 @@ ons	drop	acronym/fragment, no examples
 retailer	drop	English word, not established
 traîneal	merge:traîneau	plural traîneaux filed under a broken lemma; real word traîneau
 alfresco	drop	brand/software name
-check-point	keep	established loan (checkpoint), hyphenated
+check-point	merge:checkpoint	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan (checkpoint), hyphenated)
 e-carte	keep	real hyphenated word, e-carte cadeau in common use
 lips	drop	English word, band names
 setting	drop	English word, not established
@@ -2287,7 +2287,7 @@ dudu	drop	name/abbreviation, not a common word
 mof	keep	widely known French title, Meilleur Ouvrier de France (was drop: specialist trade title acronym, mixed with stray "moves" tokens (was keep: Meilleur Ouvrier de France, used as an ordinary title noun ("le chef X, MOF") and widely known))
 saint-jean-baptiste	drop	saint name/church/place name, not a common word
 sénéchal	keep	real historical common word (sénéchal), names are minority sense
-appareil-photo	keep	real hyphenated common word
+appareil-photo	merge:appareil photo	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated common word)
 dbz	drop	Dragon Ball Z, title of work
 lbo	drop	technical finance acronym only specialists use
 moq	drop	technical trade acronym for specialists
@@ -2462,7 +2462,7 @@ lvm	drop	technical acronym
 non-recevoir	keep	real term, fin de non-recevoir
 rig	drop	English, not established
 translate	drop	English button/function name
-anti-calcaire	keep	real hyphenated adjective
+anti-calcaire	merge:anticalcaire	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective)
 chromatiqu	merge:chromatique	cut-off lemma, forms chromatiques
 euipo	drop	specialist EU agency (was keep: EU intellectual property office, EU body named by acronym (was drop: minor EU agency acronym, specialist))
 gorafi	drop	satirical website name
@@ -2535,7 +2535,7 @@ soap-passion	drop	website name
 vix	pending-names	place name (Vix, Côte-d'Or archaeological site)
 azul	drop	name; Spanish/Berber word, not French
 bordj	pending-names	place name element (Algerian towns)
-comeback	keep	established loan in French
+comeback	merge:come-back	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan in French)
 ej	drop	code/fragment
 handy	drop	brand/name, English word
 lallemand	drop	surname/company
@@ -2588,7 +2588,7 @@ aronia	keep	common noun (berry)
 bitch	drop	English word/slur
 choux-fleur	merge:chou-fleur	plural variant of chou-fleur
 dso	drop	company acronym
-grand-maître	keep	real hyphenated word (chess, order)
+grand-maître	merge:grand maître	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word (chess, order))
 kallou	drop	name/no evidence
 ofce	drop	specialist institute acronym (was keep: Observatoire français des conjonctures économiques, well-known economic institute (was drop: minor research institute))
 romorantin	pending-names	town (Romorantin-Lanthenay)
@@ -2629,9 +2629,9 @@ services-conseils	merge:service-conseil	plural of an ordinary compound noun (was
 tiers-payant	keep	real term in French health system
 wilds	drop	English game title
 yé	drop	fragment
-anti-démocratique	keep	real hyphenated adjective
+anti-démocratique	merge:antidémocratique	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective)
 bind	drop	English/technical
-co-entreprise	keep	real word
+co-entreprise	merge:coentreprise	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real word)
 gnv	drop	abbreviation (was keep: gaz naturel pour véhicules, an ordinary acronym in French transport news like GPL)
 imprimabl	merge:imprimable	cut-off lemma
 multifonctions	merge:multifonction	plural/variant of multifonction
@@ -2719,7 +2719,7 @@ soixante-cinq	drop	compound number above 30, not a ten
 stand	keep	established French word
 world	drop	English word, brand/titles
 afp	keep	famous news agency, public body of household name
-wi-fi	keep	established loan
+wi-fi	merge:wifi	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 moi-même	keep	real hyphenated pronoun
 soixante-quatre	drop	higher compound number, only 0-30, tens, cent, mille etc. stay
 dix-huitième	keep	ordinal 1-30, ordinary word
@@ -2744,7 +2744,7 @@ orient	keep	ordinary dictionary noun (l'Orient), with many lowercase forms (was 
 sam	drop	first name/acronym
 report	keep	real French noun (postponement)
 javascript	drop	product/language name, specialist term
-marqué	merge:marquer	mostly participle "marqué par", not distinct lexicalised use
+marqué	keep	Lexicalised participle listed as an adjective (pronounced, marked) (was merge:marquer: mostly participle "marqué par", not distinct lexicalised use)
 trading	keep	established loan
 system	drop	English, names of systems
 lcd	keep	ordinary word in "écran LCD" (was drop: abbreviation (was keep: ordinary acronym for screens (écran LCD)))
@@ -2988,7 +2988,7 @@ aof	drop	press agency/acronym, company
 discovery	drop	English, brand/title
 poudlard	drop	fictional place in a work
 craft	drop	English, not established
-presqu’île	keep	common noun (peninsula)
+presqu’île	merge:presqu'île	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: common noun (peninsula))
 domino	keep	common word (domino, effet domino)
 pj	keep	Everyday acronym for police judiciaire and pièce jointe (was drop: specialist abbreviation (pièce jointe, protection juridique))
 pol	drop	fragment/name, no example
@@ -3077,7 +3077,7 @@ iec	drop	Norme technique, acronyme de spécialistes
 reer	keep	everyday Quebec savings-plan acronym (was drop: abbreviation (Quebec savings plan) (was keep: Régime enregistré d'épargne-retraite, acronyme courant au Canada))
 dommages-intérêts	keep	Plurale tantum juridique usuel
 vhs	keep	Everyday acronym for the video format (was drop: abbreviation (was keep: Acronyme devenu mot ordinaire))
-anti-oxydant	keep	Vrai mot composé (variante de antioxydant)
+anti-oxydant	merge:antioxydant	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Vrai mot composé (variante de antioxydant))
 yo	drop	Interjection anglaise/jargon
 apl	keep	everyday acronym for a housing benefit (was drop: Abbreviation (was keep: Aide personnalisée au logement, acronyme courant))
 epfl	keep	Nationally famous university in French-speaking Switzerland
@@ -3309,7 +3309,7 @@ dae	drop	acronym/code, specialist
 mach	keep	established word for speed (Mach 2), not a unit symbol (was drop: names and specialist term)
 ucl	keep	UCL is UCLouvain, a nationally famous Belgian university; the football "Champions League" reading is a minority in the examples
 creil	pending-names	town name
-haut-de-gamme	keep	real hyphenated word (haut de gamme)
+haut-de-gamme	merge:haut de gamme	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word (haut de gamme))
 oi	drop	fragment/foreign interjection
 ikéa	drop	brand
 rhino	drop	software/product name
@@ -3422,7 +3422,7 @@ hôtel-restaurant	keep	real hyphenated compound
 produitsr	merge:produit	broken lemma, text is Produits
 cmr	drop	technical acronym
 huis-clos	keep	real hyphenated word (huis clos)
-rétro-éclairage	keep	real hyphenated word
+rétro-éclairage	merge:rétroéclairage	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word)
 apel	drop	minor organisation/surname
 este	drop	name (Este family/place) or foreign; Spanish/Italian este, not French
 kaamelott	drop	title of a work
@@ -3511,7 +3511,7 @@ demi-lune	keep	real hyphenated noun
 labor	drop	English/name, not French
 médard	drop	person name
 smo	drop	technical marketing acronym
-éco-quartier	keep	real hyphenated noun
+éco-quartier	merge:écoquartier	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated noun)
 faux-semblant	keep	real hyphenated noun
 moutier	pending-names	place names (Moutier in Switzerland, Moûtiers in Savoie) mixed with a surname; the common sense "monastery" is archaic
 quarante-septième	drop	higher compound ordinal
@@ -3543,7 +3543,7 @@ nis	drop	no examples; mostly the all-capitals acronym NIS, with no evidence of a
 chau	merge:chaux	Forms and examples are mostly chaux (lime) (was drop: surname/name, no evidence of common sense)
 ima	drop	acronym/name, no examples
 mystic	drop	English word, names and brand uses
-strip-tease	keep	established French loan, real hyphenated word
+strip-tease	merge:striptease	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established French loan, real hyphenated word)
 anp	drop	minor organisation acronym (Algerian army/news agency)
 german	drop	English word, not established in French
 puff	keep	Established recent loan for the disposable e-cigarette (was drop: English/brand use (disposable vape), not established)
@@ -3681,7 +3681,7 @@ fci	drop	abbreviation (was keep: Fédération cynologique internationale, a majo
 là-même	drop	nonstandard form of "par là même"
 nw	drop	code/abbreviation
 schwarz	drop	surname/German word, shop spam
-ultra-fin	keep	real hyphenated adjective (ultra-fin, ultra-fine), ordinary word
+ultra-fin	merge:ultrafin	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective (ultra-fin, ultra-fine), ordinary word)
 basf	drop	company name
 driving	drop	English word, not established in French
 hon	drop	non-French token, names/fragments
@@ -3717,7 +3717,7 @@ lyrics	keep	loan listed in French dictionaries, with enough lowercase forms of i
 porte-carte	keep	real French hyphenated noun
 saver	drop	English word
 tartuffe	keep	common noun (hypocrite) in everyday use, beyond the Molière title
-vingt-et-un	drop	compound number above 30? no: 21 is within 0-30, so keep per rules
+vingt-et-un	merge:vingt et un	one standard spelling, as the labels write it (was keep: standard reformed hyphenation of a number not above 30 (was drop: compound number above 30? no: 21 is within 0-30, so keep per rules))
 bump	drop	English word, not established
 dinner	drop	English word
 géneral	merge:général	accent misspelling of général
@@ -3810,7 +3810,7 @@ huard	keep	Canadian French common word (loon, also the dollar nickname)
 marisa	drop	first name
 octopus	drop	English/brand, not established
 rouvray	pending-names	place name (also surname; town Rouvray)
-trompe-l’œil	keep	real French noun
+trompe-l’œil	merge:trompe-l'œil	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real French noun)
 balme	pending-names	mostly place names (La Balme, grotte de la Balme); the common noun "rock shelter" is regional
 compte-titre	merge:compte-titres	dictionary form is compte-titres (was keep: real finance term (compte-titres))
 exam	keep	established colloquial French clipping of examen ("j'ai un exam demain")
@@ -3864,7 +3864,7 @@ manuka	keep	name of plant/honey used as common noun in French shops
 posca	drop	brand of markers
 sensorieau	merge:sensoriel	feminine sensorielle filed under garbled lemma; masculine sensoriel
 uip	drop	company/technical acronym
-électro-acoustique	keep	real hyphenated adjective (guitare électro-acoustique)
+électro-acoustique	merge:électroacoustique	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective (guitare électro-acoustique))
 arnoux	drop	surname/company name
 chaville	pending-names	town name
 epsilon	keep	Greek letter and maths term, common sense in examples
@@ -3911,9 +3911,9 @@ deuté	drop	single-name fragment, few documents
 immatur	merge:immature	adjective cut off; masculine is immature
 lal	drop	technical acronym
 modi	drop	person name
-pullover	keep	ordinary French word for clothing
+pullover	merge:pull-over	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: ordinary French word for clothing)
 smartbox	drop	brand
-ultra-moderne	keep	real hyphenated adjective
+ultra-moderne	merge:ultramoderne	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective)
 ages	drop	name/English, no French sense
 camellia	merge:camélia	variant spelling of the flower name camélia (was drop: given name/brand; common word is camélia)
 demi-sœur	keep	real hyphenated word
@@ -4002,7 +4002,7 @@ fluidique	keep	real adjective, spread just under threshold but real word
 housing	drop	English word not established in French
 lpc	drop	specialist acronym
 milena	drop	first name
-post-moderne	keep	real hyphenated adjective
+post-moderne	merge:postmoderne	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective)
 romani	keep	language name, common word
 standalone	drop	English, not established
 wod	drop	jargon/acronym, no examples
@@ -4061,7 +4061,7 @@ ue	keep	major international body (Union européenne)
 mac	drop	brand (Apple Mac)
 max	keep	everyday clipping of maximum ("au max"), well attested in lowercase (was drop: mostly name/abbreviation of maximum, not a standard word)
 youtube	drop	website/brand
-c’est-à-dire	keep	real multi-word/hyphenated unit
+c’est-à-dire	merge:c'est-à-dire	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real multi-word/hyphenated unit)
 marc	keep	common word (marc de café, marc de raisin) alongside name; examples are mainly names but sense is everyday
 tunisie	pending-names	country
 cinquante-cinq	drop	compound number above 30, not a ten
@@ -4368,7 +4368,7 @@ luxury	drop	English brand/word not established in French
 farm	drop	English word, names (Chalk Farm)
 ist	keep	everyday health acronym (infection sexuellement transmissible) (was drop: Fragment/acronym, no real word)
 mtv	drop	Brand/channel acronym
-chef-d’œuvre	keep	Real hyphenated French noun
+chef-d’œuvre	merge:chef-d'œuvre	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Real hyphenated French noun)
 fu	drop	Name/fragment
 toro	drop	Surname/name (del Toro), not common French word
 réal	keep	real dictionary word (the currency, the old coin), shown by lowercase réal, réals and réaux; the first name only inflates the count (call 13) (was drop: Name/abbreviation, no clear common word)
@@ -4394,7 +4394,7 @@ grille-pain	keep	Real hyphenated French noun
 middle	drop	English word in titles
 ever	drop	English word in brand names
 psn	drop	Brand/technical acronym
-vingt-neuvième	drop	Ordinal above 30? No: 29 is within 1-30, but forms are mostly 29e; ordinary ordinal
+vingt-neuvième	keep	spelled ordinal within 1-30, like the others kept (was drop: Ordinal above 30? No: 29 is within 1-30, but forms are mostly 29e; ordinary ordinal)
 jb	drop	initials of a person's name, not a word a learner needs
 par-delà	keep	Real hyphenated French preposition
 camel	keep	Established colour adjective (cuir camel) in French
@@ -4678,7 +4678,7 @@ erdre	pending-names	river name
 kami	drop	Japanese term, not established in French
 rtx	drop	brand product code
 clic-clac	keep	real French noun (sofa bed)
-hors-norme	keep	real hyphenated adjective
+hors-norme	merge:hors norme	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective)
 besse	pending-names	place name
 ink	drop	English word, brand names
 voiron	pending-names	town in Isère
@@ -4688,7 +4688,7 @@ dgs	drop	acronym (call A) (was keep: Direction générale de la santé, national
 piedr	merge:pied	broken lemma, forms are pied
 subway	drop	brand/English; métro sense not French
 double-cliquez	merge:double-cliquer	conjugated imperative of double-cliquer
-néo-nazi	keep	real hyphenated word
+néo-nazi	merge:néonazi	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word)
 cotonnier	keep	real word (cotton plant/related), common sense in forms
 row	drop	English token
 ccleaner	drop	software brand
@@ -4829,7 +4829,7 @@ flush	keep	poker term, quinte flush; established loan
 papillomaviru	merge:papillomavirus	cut-off lemma; forms are papillomavirus, a real word (medical term in everyday health news)
 sous-dossier	keep	real hyphenated word
 centres-ville	merge:centre-ville	plural of centre-ville
-fait-maison	keep	real hyphenated word, used as noun/adjective
+fait-maison	merge:fait maison	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word, used as noun/adjective)
 observab	merge:observable	cut-off lemma, plural observables
 ata	drop	no examples, acronym/name, unclear
 fighting	drop	English, not established
@@ -4927,7 +4927,7 @@ nappa	drop	fictional character name
 sdi	drop	technical acronym
 void	drop	English word, names and titles
 fontenay-sous-bois	pending-names	place name
-pickup	keep	established loan (pick-up truck)
+pickup	merge:pick-up	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan (pick-up truck))
 unis	merge:uni	all-caps plural of the adjective uni (Nations unies, États-Unis headings); no evidence of a brand
 aussie	drop	English slang not established in French
 clp	drop	technical acronym, products
@@ -5163,7 +5163,7 @@ type-c	drop	technical web compound (USB Type-C)
 bbb	drop	rating/brand code
 contre-amiral	keep	real French rank noun, hyphenated compound
 exodus	drop	title/brand (Kodi addon, K-pop album); not French common word
-hydro-alcoolique	keep	real hyphenated adjective, common since hand gel
+hydro-alcoolique	merge:hydroalcoolique	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective, common since hand gel)
 masseux	merge:masseur	regular feminine masseuse takes the masculine (was merge:masseuse: broken lemma; only masseuse(s) is written, and feminine nouns for people are their own lemmas)
 président-candidat	keep	real hyphenated political term used regularly in French press
 solis	drop	surname/brand
@@ -5240,7 +5240,7 @@ materials	drop	English word/company name
 pnns	drop	abbreviation of a programme (was keep: Programme national nutrition santé, French public health programme named by acronym (was drop: specialist health-programme acronym, not a household name))
 sextant	keep	real French word (navigation instrument)
 toggle	drop	English UI jargon, not established
-anti-reflet	keep	real hyphenated word
+anti-reflet	merge:antireflet	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word)
 bébert	drop	first name/nickname
 falcas	drop	unknown token, 2 documents
 inami	keep	Belgian national public body (was drop: institution acronym, call A (was keep: Belgian national health insurance body (was drop: Belgian health insurance body, minor/specialist)))
@@ -5280,7 +5280,7 @@ madre	drop	Spanish word, brand/place part
 pcmcia	drop	technical acronym
 réduitegite	drop	scraped junk
 siv	drop	specialist acronym
-technopôle	keep	common noun for science park
+technopôle	merge:technopole	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: common noun for science park)
 wps	drop	technical acronym (Wi-Fi setup), not ordinary word
 astrolabe	keep	common word (instrument), in everyday examples
 carousel	drop	English word not established in French
@@ -5305,7 +5305,7 @@ primitivisme	keep	real French word, valid noun despite low diversity
 srl	drop	company-form abbreviation
 tnp	drop	abbreviation (was keep: Théâtre national populaire, a nationally famous institution usually named by acronym (was drop: minor organisation acronym))
 vms	drop	technical acronym
-anti-aérien	keep	real hyphenated French adjective
+anti-aérien	merge:antiaérien	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated French adjective)
 blocks	drop	English word not established in French
 chs	drop	minor organisation acronym
 ecully	pending-names	place name (commune near Lyon)
@@ -5372,7 +5372,7 @@ buro	drop	brand name
 dasen	drop	minor administrative acronym
 faluche	keep	real word: student cap
 liming	drop	mining-spam token
-multi-site	keep	real hyphenated word, ordinary usage
+multi-site	merge:multisite	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word, ordinary usage)
 pixels	merge:pixel	plural of established loan pixel
 rancho	drop	mostly place/hotel names, rare common sense
 semi-professionnel	keep	real hyphenated adjective
@@ -5421,7 +5421,7 @@ u	drop	single letter
 renault	drop	brand/company
 suitele	drop	web template fragment ("Lire la suite" + Le)
 set	keep	established French word (set de table, set au tennis)
-petit-déjeuner	keep	real hyphenated noun
+petit-déjeuner	merge:petit déjeuner	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated noun)
 seine	pending-names	river name
 quarante-six	drop	compound number beyond tens and 0-30
 soixante-douze	drop	compound number beyond tens and 0-30
@@ -5561,7 +5561,7 @@ living	drop	English word/titles
 gran	drop	fragment/name, not a French word
 chain	drop	English word, supply chain jargon
 true	drop	English word
-crypto-monnaie	keep	established French term, hyphenated real compound
+crypto-monnaie	merge:cryptomonnaie	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established French term, hyphenated real compound)
 check	drop	English poker/web jargon, not established
 posted	drop	English web template word
 velcro	keep	genericised brand used as ordinary word for the fastener
@@ -5824,7 +5824,7 @@ demanderesse	keep	real French feminine noun (legal), own lemma
 cae	drop	abbreviation (call A) (was keep: Conseil d'analyse économique, a French public body, with examples naming it (also Canadian CAE) (was drop: organisation acronym, minor))
 officer	drop	English, not established in French
 grub	drop	technical software term (GRUB bootloader)
-e-mailing	keep	established loan in French marketing usage
+e-mailing	merge:emailing	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan in French marketing usage)
 ras-le-bol	keep	real hyphenated French noun
 hacking	keep	established loan used in French news
 autun	pending-names	town
@@ -6121,7 +6121,7 @@ sku	drop	technical shop jargon
 dgac	drop	abbreviation of a specialist agency (was keep: national public body, French civil aviation authority)
 megadrive	drop	product name
 tagada	keep	everyday word for the strawberry candy, used generically
-ayurvéda	keep	common noun (Ayurvéda, a medical tradition), used in running text
+ayurvéda	merge:ayurveda	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: common noun (Ayurvéda, a medical tradition), used in running text)
 flare	drop	English fashion/brand term, not established in French
 marshmallow	keep	established loan, common confection word
 rambo	drop	fictional character name
@@ -6216,7 +6216,7 @@ superior	drop	English word
 ard	drop	acronym/name, no learner word
 cult	drop	English word, brand/name
 hyacinthe	drop	first name
-multi-joueur	keep	established gaming term, real hyphenated word
+multi-joueur	merge:multijoueur	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established gaming term, real hyphenated word)
 quarante-huitième	drop	higher compound ordinal
 sangoku	drop	fictional character
 toolbar	drop	English word not established
@@ -6343,11 +6343,11 @@ wikisource	drop	Website
 chèques-cadeaux	merge:chèque-cadeau	Plural of the real hyphenated compound chèque-cadeau
 déviér	merge:dévier	Broken lemma; forms show verb dévier
 hands	drop	English word, no examples
-micro-blogging	keep	established loan (was drop: Not established in French (French uses microblogage); hyphenated web compound)
+micro-blogging	merge:microblogging	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan (was drop: Not established in French (French uses microblogage); hyphenated web compound))
 quarterback	keep	Established sports loan listed in French dictionaries (was drop: English sports term not established in French)
 talking	drop	English word in Facebook boilerplate
 best-sellers	merge:best-seller	Plural of established loan best-seller
-hold’em	keep	established poker loan (Texas hold'em) (was drop: Poker jargon, English)
+hold’em	merge:hold'em	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established poker loan (Texas hold'em) (was drop: Poker jargon, English))
 lorie	drop	First name/singer
 opt	drop	fragment or abbreviation (was keep: Office des postes et télécommunications, public body (New Caledonia/Polynesia), usual acronym (was drop: Technical acronym/English fragment))
 sfu	drop	Website/minor organisation acronym
@@ -6421,7 +6421,7 @@ dma	drop	technical acronym
 iard	drop	insurance-industry jargon acronym
 mère-enfant	keep	real hyphenated compound (lien mère-enfant)
 proxi	drop	brand name
-simili-cuir	keep	real hyphenated noun
+simili-cuir	merge:similicuir	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated noun)
 turpin	drop	surname
 believe	drop	English word/brand
 dansplu	merge:dans	glued scrape artefact "dans" + "Plus en détail"; the real word is dans
@@ -6471,7 +6471,7 @@ chet	drop	first name
 elm	drop	name/fragment, no examples
 multi-touch	drop	English tech compound
 sous-louer	keep	real French verb
-anti-corrosion	keep	real hyphenated French compound
+anti-corrosion	merge:anticorrosion	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated French compound)
 close-up	keep	Loan listed in French dictionaries (was drop: English term used only in magic jargon)
 emalu	drop	brand, shop text
 lightbox	drop	English web jargon
@@ -6664,7 +6664,7 @@ linde	drop	company/surname
 mkii	drop	product code
 persia	drop	agency/game name
 slick	keep	Established loan for a treadless racing tyre (was drop: English, not established)
-time-lapse	keep	established loan in French video usage
+time-lapse	merge:timelapse	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan in French video usage)
 wtcc	drop	racing championship acronym
 brunoy	pending-names	town in Essonne
 dulce	drop	Spanish word, only in "dulce de leche"
@@ -6890,12 +6890,12 @@ skin	drop	English, product names
 ibn	drop	part of personal names
 sarthe	pending-names	département/river
 round	keep	established loan listed in French dictionaries (was drop: English word not established)
-plug-in	keep	established loan
+plug-in	merge:plugin	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 gm	drop	company/technical acronym
 qr	keep	everyday acronym in "code QR" (was drop: abbreviation fragment of code QR (was keep: QR code is in everyday use))
 aa	drop	battery size/fragment, not a word
 suitepublié	drop	template scrape fragment
-saint valentin	keep	calendar holiday
+saint valentin	merge:saint-valentin	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: calendar holiday)
 class	drop	English word, brand names
 gazette	keep	common word (newspaper), everyday sense
 frelon	keep	real French word
@@ -6910,7 +6910,7 @@ about	drop	English word not established
 candy	drop	brand/name
 removed	drop	English word, web template text
 gaillard	keep	common word (strapping fellow) with everyday use
-long-métrage	keep	real hyphenated word
+long-métrage	merge:long métrage	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word)
 cpam	keep	well-known public body (Sécurité sociale)
 ufr	keep	everyday university acronym (was drop: Abbreviation (was keep: university unit name familiar in French higher education))
 feedback	keep	established loan
@@ -6937,7 +6937,7 @@ bike	drop	English word not established in French
 rush	keep	established loan (rush) in French
 e-réputation	keep	established French term, hyphenated compound in real use
 build	drop	English gaming/software jargon, not established
-extrême-droite	drop	Nonstandard hyphen gluing two listed words; the standard form is extrême droite (call 21) (was keep: real hyphenated French word)
+extrême-droite	merge:extrême droite	hyphenated spelling of a listed phrase (was drop: Nonstandard hyphen gluing two listed words; the standard form is extrême droite (call 21) (was keep: real hyphenated French word))
 ens	keep	École normale supérieure, national grande école (was drop: acronym (École normale supérieure) mostly; no real-word reading)
 win	drop	English word, not established in French
 cse	keep	CSE (comité social et économique) is an everyday workplace institution in France
@@ -7180,7 +7180,7 @@ bs	drop	two-letter abbreviation/author initials
 mills	drop	surname
 feature	drop	English, not established in French
 usb-c	keep	ordinary consumer term built on USB (was drop: technical code (was keep: Everyday technical acronym, like USB))
-popcorn	keep	established loan, everyday food word
+popcorn	merge:pop-corn	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan, everyday food word)
 biocoop	drop	brand/company
 stay	drop	English word/brand names
 mnla	drop	minor organisation (Malian rebel movement)
@@ -7337,7 +7337,7 @@ hedge	drop	English finance jargon, not established
 staging	drop	English, only in "home staging"
 dpc	drop	technical acronym for specialists (développement professionnel continu)
 peel	drop	English/names, brand or Metro station
-anti-rides	keep	real hyphenated French adjective
+anti-rides	merge:antirides	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated French adjective)
 fnsea	keep	famous national farmers' union, household name in French news
 property	drop	English word, not established
 fest	drop	name/English fragment, no French word evidence
@@ -7546,7 +7546,7 @@ cyberpunk	keep	established genre loan; lowercase genre use shows in examples alo
 molotov	keep	everyday expression cocktail Molotov (was drop: proper name; examples show the brand Molotov TV (was keep: cocktail Molotov is common word, though TV brand counts high))
 treatment	drop	English word, not established
 cctp	drop	specialist technical acronym
-license	drop	English spelling in English titles (Open Database License); not a French misspelling of licence
+license	merge:licence	English-influenced misspelling of "licence" in French text (was drop: English spelling in English titles (Open Database License); not a French misspelling of licence)
 py	drop	two-letter code/name, no examples
 tourtereal	merge:tourtereau	plural-only form tourtereaux, singular is tourtereau
 assessment	drop	English word, not established
@@ -7594,7 +7594,7 @@ tefal	drop	brand
 daemon	drop	English word/character name
 lev	drop	name, no example
 resf	drop	acronym (call A) (was keep: Réseau éducation sans frontières, nationally known network (was drop: minor organisation acronym))
-alena	keep	ALENA, French name of NAFTA, major trade agreement in French news
+alena	merge:aléna	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: ALENA, French name of NAFTA, major trade agreement in French news)
 crap	merge:craps	the lemma is broken; the word is the dice game "craps" (was drop: English word, casino spam (craps))
 ids	drop	English abbreviation
 overwatch	drop	game title
@@ -7606,7 +7606,7 @@ sous-ministre	keep	Real hyphenated word (Canadian administration)
 asian	drop	English word, not established in French
 climax	keep	Established loan, used in examples
 ifs	drop	Acronym/company name, not a common word (if "yew" plural is minor)
-néo-classique	keep	Real hyphenated adjective
+néo-classique	merge:néoclassique	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Real hyphenated adjective)
 snapshot	drop	English, not established in French
 ü	drop	Single letter, not a French word
 epo	keep	everyday acronym for the doping hormone (was drop: abbreviation (was keep: érythropoïétine as in doping news, an acronym ordinary readers meet))
@@ -7702,7 +7702,7 @@ oulfa	drop	dating website
 sous-continent	keep	real hyphenated noun
 afssa	keep	French national public health/food safety agency (was drop: defunct minor public agency acronym)
 bro	drop	English slang, not established
-extra-conjugal	keep	real adjective, dictionary form masculine
+extra-conjugal	merge:extraconjugal	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real adjective, dictionary form masculine)
 kérastase	drop	brand
 using	drop	English word
 cnss	keep	Caisse nationale de sécurité sociale (Morocco), public body in francophone world (was drop: foreign/minor social security body acronym (Moroccan fund))
@@ -7751,7 +7751,7 @@ ants	keep	national agency that adults deal with for ID and licences (was drop: a
 ensa	drop	minor institution acronym
 non-officiel	keep	real hyphenated adjective
 tdp	drop	minor acronym
-anti-bruit	keep	real hyphenated adjective
+anti-bruit	merge:antibruit	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective)
 calc	drop	software name/fragment
 diver	drop	English word/fragment
 igf	drop	minor acronym
@@ -7770,12 +7770,12 @@ domicile-travail	drop	hyphen only glues two words that are each on the list (cal
 inter-entreprise	keep	real hyphenated adjective (stages inter-entreprises)
 nanny	drop	English word, not established in French
 pré-saison	keep	real hyphenated word
-socio-professionnel	keep	real hyphenated adjective
+socio-professionnel	merge:socioprofessionnel	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective)
 vacher	keep	real word (vacher, cowherd; examples mix with surname)
 bonus-malus	keep	real term used in French insurance
 edp	drop	acronym/site, specialist
 knit	drop	English word/brand
-néo-libéral	keep	real hyphenated adjective
+néo-libéral	merge:néolibéral	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective)
 registry	drop	English word, not established
 transcript	drop	English word, not established
 ws	drop	two-letter code, airline code
@@ -8088,7 +8088,7 @@ presse-papiers	keep	real hyphenated noun (clipboard)
 rnm	drop	minor registry acronym
 tiers-lieux	merge:tiers-lieu	plural filed as lemma; the singular tiers-lieu exists
 évacuér	merge:évacuer	garbled lemma, form is évacué
-anti-raciste	keep	real hyphenated adjective
+anti-raciste	merge:antiraciste	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective)
 bestway	drop	company name
 coppélius	drop	name, concentrated in 2 documents
 esim	keep	everyday tech acronym (was drop: acronym/technical abbreviation (call A) (was keep: consumer telecom term (eSIM) used like SIM in French product text; real word despite spammy spread))
@@ -8246,10 +8246,10 @@ rmc	keep	national French broadcaster (RMC)
 hachette	keep	ordinary noun (hatchet); lowercase forms are above 60 despite the publisher, call 26 (was drop: publisher/company brand; common sense (hachette) rare)
 nano	drop	product/brand name, prefix-like
 clémence	keep	common word (clemency) in everyday use alongside the first name
-co-fondateur	keep	real hyphenated word
+co-fondateur	merge:cofondateur	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word)
 consumer	keep	French verb consumer (consumé, consumer "burn up"); English uses are a minority
 parcoursup	keep	nationally known public platform, household name in France
-en-dessous	drop	hyphen only glues two listed words (call 21) (was keep: real hyphenated adverb)
+en-dessous	merge:en dessous	hyphenated spelling of the adverb en dessous (was drop: hyphen only glues two listed words (call 21) (was keep: real hyphenated adverb))
 israel	merge:israël	accent merge; the place-name list then decides (was pending-names: country name (Israël without its diaeresis))
 albi	pending-names	city
 mimi	keep	common adjective/noun "mimi" (cute), shown in examples
@@ -8287,7 +8287,7 @@ din	drop	German standard acronym, technical; examples are norm names
 snow	drop	English word or name (Jon Snow), not established in French
 heart	drop	English word in titles and product names
 lauren	drop	first name
-agro-alimentaire	keep	real hyphenated French word
+agro-alimentaire	merge:agroalimentaire	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated French word)
 chrysler	drop	brand
 ludiqu	merge:ludique	cut-off lemma, forms are ludiques
 atari	drop	brand
@@ -8357,7 +8357,7 @@ brabant	pending-names	region/province
 traffic	merge:trafic	English spelling of French trafic (web traffic) used in French text
 legend	drop	English word/surname
 nfl	drop	US sports league
-extra-terrestre	keep	real hyphenated noun
+extra-terrestre	merge:extraterrestre	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated noun)
 gun	drop	English word/surname
 toxic	merge:toxique	forms are mostly toxiques; French adjective toxique
 anc	drop	acronym, ambiguous (South African party), not a learner word
@@ -8510,7 +8510,7 @@ vox	drop	brand (Vox amp), party name
 bou	drop	no examples; fragment
 charleston	keep	common sense (dance, hi-hat) shows in examples
 github	drop	website/brand
-mini-bar	keep	real hyphenated loan word
+mini-bar	merge:minibar	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated loan word)
 msf	keep	Médecins sans frontières, household-name organisation
 desk	drop	English, not established in French
 structural	merge:structural	see question
@@ -8843,7 +8843,7 @@ moringa	keep	real common noun for the plant, common sense in examples
 tafta	drop	treaty or event acronym, not a major international body
 bloc-notes	keep	real hyphenated noun
 eureka	drop	mostly a name/variety; interjection rare in examples
-maison-mère	keep	real hyphenated noun
+maison-mère	merge:maison mère	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated noun)
 yam	drop	no evidence; name/brand mix, rare common sense
 feeder	drop	English word not established in French
 metformine	keep	real drug name, ordinary medical word
@@ -8995,7 +8995,7 @@ fcpi	drop	technical financial acronym
 infra-rouge	keep	real hyphenated word
 rtp	drop	technical acronym
 umps	drop	acronym/political label (call A) (was keep: known French political term in news)
-co-production	keep	real hyphenated word
+co-production	merge:coproduction	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word)
 hist	drop	abbreviation/fragment
 raz-de-marée	keep	real hyphenated word
 yachting	keep	established loan
@@ -9051,7 +9051,7 @@ padd	drop	technical urbanism acronym (PADD), specialist
 ssp	drop	minor union acronym
 aikido	merge:aïkido	missing diaeresis (was keep: established loan for a martial art, ordinary common noun)
 chick	drop	English, not established in French
-flash-back	keep	established hyphenated loan
+flash-back	merge:flashback	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established hyphenated loan)
 medal	drop	English, part of a title
 zafira	drop	car brand
 coc	drop	technical certificate acronym
@@ -9163,7 +9163,7 @@ gfdl	drop	technical licence acronym
 maga	drop	slogan/acronym, name
 scfp	keep	major Canadian trade union (CUPE) (call 1) (was drop: minor organisation (union acronym), garbled example)
 tribute	drop	English word, hotel/brand name, not established in French
-anti-pollution	keep	real hyphenated French compound, used as adjective/noun
+anti-pollution	merge:antipollution	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated French compound, used as adjective/noun)
 bestseller	merge:best-seller	variant of the standard hyphenated spelling (was keep: established loan)
 contre-visite	keep	real French hyphenated word (vehicle inspection, medical)
 exotic	drop	English word, not established
@@ -9211,7 +9211,7 @@ breath	drop	English word, not established
 ddb	drop	company/publisher acronym
 filiere	merge:filière	accent-less spelling of filière
 include	drop	English/code token, not French
-multi-plateforme	keep	real hyphenated French word in common use
+multi-plateforme	merge:multiplateforme	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated French word in common use)
 risc	drop	technical acronym for specialists
 spell	drop	English word, not established
 valleyfield	pending-names	town name (Salaberry-de-Valleyfield)
@@ -10005,7 +10005,7 @@ lubumbashi	pending-names	city in DR Congo
 been	drop	English word, not established in French
 spd	drop	German party acronym, foreign political party
 create	drop	English/SQL token, not French
-rock’n’roll	keep	established loan
+rock’n’roll	merge:rock'n'roll	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 cese	keep	Conseil économique, social et environnemental, French national public body
 viet	drop	name/fragment, no learnable common word
 marant	drop	designer surname/brand
@@ -10086,7 +10086,7 @@ basse-cour	keep	real hyphenated French noun
 load	drop	English word, not established in French
 royer	drop	surname
 hole	drop	English word / name (Harry Hole)
-anti-dérapant	keep	real hyphenated adjective, ordinary use
+anti-dérapant	merge:antidérapant	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective, ordinary use)
 hug	drop	Abbreviation of a regional hospital body, or an English word (was keep: Hôpitaux universitaires de Genève, major public hospital body named by acronym (was drop: HUG is Geneva hospitals, minor institution; English word))
 tison	keep	common noun (brand of firewood), though counts are mostly surnames
 dgi	keep	Nationally known tax administration (was drop: Abbreviation (was keep: Direction générale des impôts, national tax body (was drop: technical/administrative acronym)))
@@ -10184,7 +10184,7 @@ bolduc	keep	common word (bolduc, ribbon) shows in examples
 intra-muros	keep	real hyphenated word
 poi	drop	technical acronym / party acronym, minor
 babe	drop	name and porn tags; not established
-eye-liner	keep	established loan, hyphenated
+eye-liner	merge:eyeliner	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan, hyphenated)
 powershell	drop	software product
 atex	drop	technical acronym only specialists use
 digg	drop	website
@@ -10287,7 +10287,7 @@ ligier	drop	car brand
 waste	drop	English word, not established; mostly brand/company names
 eso	drop	acronym of a minor organisation/school
 mailly	drop	surname/brand (champagne), person name
-show-room	keep	established loan, real hyphenated word
+show-room	merge:showroom	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan, real hyphenated word)
 vanilla	drop	English word, not established in French (vanille is French)
 disease	drop	English word in titles of works and organisations
 oud	keep	real word (oud, the instrument) used in French; no examples but forms include ouds
@@ -10433,7 +10433,7 @@ khalife	merge:calife	Variant spelling of calife (was keep: common word (caliph/r
 ofii	keep	Office français de l'immigration et de l'intégration, public body (was drop: minor public body, specialist acronym)
 terror	drop	English word
 calor	drop	brand/name
-extra-scolaire	keep	real hyphenated adjective
+extra-scolaire	merge:extrascolaire	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective)
 iwatch	drop	product name
 mdd	drop	technical acronym
 pune	pending-names	city in India
@@ -10470,7 +10470,7 @@ non-responsabilité	keep	real hyphenated noun
 push-up	keep	established loan
 stealth	drop	English word/brand
 vivarte	drop	company name
-checklist	keep	established loan in French use
+checklist	merge:check-list	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan in French use)
 filler	drop	English/cosmetic jargon
 loud	drop	English word/surname
 papier-peint	drop	nonstandard hyphen gluing papier and peint (was keep: real hyphenated word (was merge:papier peint: hyphenated variant of the standard spelling papier peint))
@@ -10536,7 +10536,7 @@ alpina	drop	brand name
 bidouil	merge:bidouille	cut-off lemma; written bidouille
 everywhere	drop	English, not established in French
 hors-bord	keep	real hyphenated noun
-multi-fonction	keep	real hyphenated word, common in product text
+multi-fonction	merge:multifonction	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word, common in product text)
 porcher	drop	Mostly a surname or brand; "swineherd" is rare. (was merge:porche: examples show porche (porch) as majority; Porcher is a surname)
 sagittarius	drop	Latin/astronomy name, concentrated in few documents
 aromathérapi	merge:aromathérapie	cut-off lemma
@@ -10605,7 +10605,7 @@ ciné-concert	keep	real hyphenated French compound, ordinary noun
 divina	drop	name (Divina Frau-Meigs) and brand; no common sense
 hyperfocale	keep	real photography term, a noun with several forms
 latanoprost	drop	drug name, specialist term from few documents
-néo-conservateur	keep	real hyphenated word, political term
+néo-conservateur	merge:néoconservateur	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word, political term)
 rufus	drop	personal name and Latin species epithet
 swot	drop	technical business acronym, not an ordinary word
 youhou	keep	interjection used in ordinary speech
@@ -10700,7 +10700,7 @@ pods	drop	English vape term, not established in French
 rrq	drop	acronym (call A) (was keep: Régime de rentes du Québec, famous Quebec public body (call 2) (was drop: minor organisation acronym (Régime de rentes du Québec), specialist))
 sustainability	drop	English word, not established in French
 ultra-libéral	keep	real hyphenated French adjective
-yo-yo	keep	real French word, established
+yo-yo	merge:yoyo	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real French word, established)
 avia	drop	brand/name
 cades	drop	specialist public agency acronym, also a signature format (was keep: French public body (Caisse d'amortissement de la dette sociale) (was drop: minor organisation acronym, low diversity))
 delft	pending-names	city in the Netherlands
@@ -10739,7 +10739,7 @@ partnership	drop	English, not established
 ranbaxy	drop	company, low diversity
 snes-fsu	drop	sectoral teachers' union, not one of the major national confederations (call 1) (was keep: main national secondary teachers' union, routinely named in French news (call 1) (was drop: minor union acronym))
 éntreprises	merge:entreprise	garbled accent of entreprises, plural of entreprise
-by-pass	keep	established loan (pontage/by-pass)
+by-pass	merge:bypass	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan (pontage/by-pass))
 cncrusher	drop	company brand
 dey	drop	name
 ex-épouse	keep	real hyphenated word
@@ -10758,7 +10758,7 @@ dplg	drop	technical acronym only specialists use
 flexipan	drop	brand
 irrégulièr	merge:irrégulier	cut-off lemma, feminine irrégulière of irrégulier
 monosodique	keep	ordinary adjective (glutamate monosodique) (was drop: technical chemical term, low diversity)
-pom-pom	keep	established loan (pom-pom girl)
+pom-pom	merge:pompom	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan (pom-pom girl))
 shaolin	drop	proper name, rare common sense
 terms	drop	English, not established
 voodoo	drop	English spelling of vaudou, mostly in names (was keep: common word (vaudou variant in use) with everyday sense; mostly name/brand though)
@@ -10801,7 +10801,7 @@ skeleton	keep	dictionary name of the Olympic sport (was drop: English word/name,
 tvd	drop	unclear acronym, specialist/no examples
 acted	drop	NGO/brand name, English
 amoa	drop	technical project-management acronym
-anti-ride	keep	standard French cosmetic adjective/noun (anti-rides)
+anti-ride	merge:antirides	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard French cosmetic adjective/noun (anti-rides))
 avl	drop	unclear acronym, no examples
 blédina	drop	brand
 campagnolo	drop	brand
@@ -10979,7 +10979,7 @@ korg	drop	Brand name
 metatrader	drop	Software product name
 morro	pending-names	Place name (El Morro fortress or headland), no common French word in the examples
 pem	drop	Technical acronym, unclear and not a common word
-post-natal	keep	Real French hyphenated adjective (post-natal, post-natale)
+post-natal	merge:postnatal	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Real French hyphenated adjective (post-natal, post-natale))
 prezi	drop	Software or app name
 raseteur	keep	Real French noun (Camargue bullfighting), a real word despite the low spread
 ripaille	keep	Real French word (faire ripaille), not only the Château de Ripaille
@@ -11034,7 +11034,7 @@ sontplu	drop	broken template fragment ("sont Plus en détail")
 supertooth	drop	brand, low diversity
 treasury	drop	English word, not established in French
 ubb	drop	sports club (Union Bordeaux Bègles) / minor acronym
-vingt-et-unième	drop	higher compound ordinal (21st) not in kept set... ordinals 1-30 decide normally
+vingt-et-unième	merge:vingt et unième	one standard spelling, as the labels write it (was keep: standard hyphenated ordinal of a number not above 30 (was drop: higher compound ordinal (21st) not in kept set... ordinals 1-30 decide normally))
 éco-responsabilité	keep	standard prefixed noun (écoresponsabilité) used in news and varied texts (call 6)
 among	drop	English word not established in French
 barbeau	keep	common noun (cornflower/barbel fish) plus surname; common sense real
@@ -11171,7 +11171,7 @@ ratchet	drop	game title/pet name, not French
 samsic	drop	company name
 snep	drop	minor union/organisation
 sous-vide	keep	established culinary term
-terre-à-terre	keep	real hyphenated adjective
+terre-à-terre	merge:terre à terre	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective)
 verrout	merge:verrou	forms are verrous, plural of verrou
 action-rpg	drop	gaming jargon compound
 aro	drop	name/unclear fragment, no evidence of a word
@@ -11254,7 +11254,7 @@ entre-aide	merge:entraide	variant spelling of entraide
 fnaca	drop	minor association
 gde	merge:grand	real-estate abbreviation of grande; the full word is obvious
 hcard	drop	technical term, few documents
-juke-box	keep	established loan
+juke-box	merge:jukebox	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 linear	drop	English word not established in French
 lope	drop	name/spam text
 mcv	drop	technical acronym
@@ -11272,7 +11272,7 @@ units	drop	English word
 villefranche-sur-mer	pending-names	town
 zazou	keep	dictionary noun and adjective (was drop: name, rare common sense)
 agv	drop	technical acronym
-anti-démarrage	keep	standard car term outside shop text (was drop: shop-text compound)
+anti-démarrage	merge:antidémarrage	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard car term outside shop text (was drop: shop-text compound))
 aur	drop	fragment/name
 bff	drop	slang acronym, no examples
 cewe	drop	company/brand
@@ -11324,7 +11324,7 @@ kari	drop	personal name
 maurey	drop	surname (Hervé Maurey)
 minato	drop	name (Japanese place/character), no French common sense
 nist	drop	US agency, technical acronym
-néo-libéralisme	keep	standard French word
+néo-libéralisme	merge:néolibéralisme	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard French word)
 pathogè	merge:pathogène	cut-off lemma, forms are pathogènes
 porte-étendard	keep	real hyphenated French noun
 quatre-vingt-quatrième	drop	higher ordinal, written 84e
@@ -11342,7 +11342,7 @@ bomba	drop	foreign word/name, not established in French
 burgundy	drop	English exonym
 celecoxib	drop	drug name in spam text, low diversity
 citadel	drop	English word/brand
-contre-plaqué	keep	real French noun (plywood)
+contre-plaqué	merge:contreplaqué	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real French noun (plywood))
 deli	drop	English/brand, not established
 dori	drop	name/fish brand fragment, doris mixed
 dwr	drop	technical acronym in shop text
@@ -11401,7 +11401,7 @@ tryba	drop	brand
 wheeling	keep	established loan for a wheelie (was drop: English, not established)
 aaaaah	drop	interjection with elongated letters, not a word
 afar	keep	people and language noun (les Afars, l'afar); nationality and language nouns are common words
-anti-allergique	keep	standard prefixed compound, used in medical/pharmacy text
+anti-allergique	merge:antiallergique	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard prefixed compound, used in medical/pharmacy text)
 bcr	drop	company/technical acronym
 butcher	drop	English word/name
 chaudass	merge:chaudasse	broken lemma; chaudasse is the standard written form but slang adult; keep dictionary form
@@ -11472,7 +11472,7 @@ avant-après	keep	real compound noun (un avant-après) with its standard hyphen 
 bigre	keep	real French interjection
 braid	drop	English word, hair-shop text
 bébéconfort	drop	brand name
-cheese-cake	keep	established loan (cheesecake), spelling variant in use
+cheese-cake	merge:cheesecake	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan (cheesecake), spelling variant in use)
 cong	drop	name/fragment, not French
 cushion	drop	English word, not established in French; shop text
 diagral	drop	brand
@@ -11754,7 +11754,7 @@ genappe	pending-names	Belgian town
 haaa	drop	interjection spelling, not a word
 intra-entrepris	merge:intra-entreprise	cut-off lemma, forms show intra-entreprise
 lexie	keep	linguistic term, real word
-milk-shake	keep	established loan, real word in examples
+milk-shake	merge:milkshake	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan, real word in examples)
 motobineuse	keep	real French garden tool, everyday common noun
 polypeptide	keep	real word, standard science term
 post-rock	keep	real music-genre compound used in French
@@ -11893,7 +11893,7 @@ ssa	drop	unclear acronym, specialist/minor
 tvq	keep	everyday Quebec sales tax acronym, like TVA (was drop: tax abbreviation (was keep: Quebec sales tax acronym, everyday word in Quebec))
 woluwe	pending-names	place name (Brussels communes)
 amilova	drop	name/username
-auto-construction	keep	real hyphenated French word
+auto-construction	merge:autoconstruction	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated French word)
 avant-veille	keep	real French word
 blanket	drop	English word, or Michael Jackson's child's name
 cd-r	keep	acronym used as an ordinary word, like CD and DVD (was drop: technical acronym, obsolete)
@@ -11914,7 +11914,7 @@ nir	drop	name/fragment, mixed with verb forms
 perego	drop	brand/surname (Peg Perego)
 pokhoudeniya	drop	non-French transliterated spam, low diversity
 putin	drop	person's name
-r'n'b	keep	established music-genre loan; R'n'B is a usual French spelling
+r'n'b	merge:rnb	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established music-genre loan; R'n'B is a usual French spelling)
 revert	drop	English word, Belgian asbl name and web jargon
 serin	keep	real French word (the bird, serin; serine also a form)
 snj	drop	union acronym, call A (was keep: national journalists' union, named by acronym (was drop: minor union (Syndicat national des journalistes), not a major national one))
@@ -11941,7 +11941,7 @@ kok	pending-names	river name in the examples
 madrigal	keep	common noun (musical form), plural madrigaux seen
 mediterranee	merge:méditerranée	accent-less spelling of the proper name Méditerranée
 msx	drop	computer brand/product
-off-shore	keep	established loan (offshore) in French finance and oil usage
+off-shore	merge:offshore	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan (offshore) in French finance and oil usage)
 pbx	drop	technical acronym
 problemes	merge:problème	accent-less plural written in capitals
 publi-reportage	keep	real French noun (advertorial)
@@ -12071,13 +12071,13 @@ ocz	drop	brand
 omtv	drop	channel/spam, low diversity
 parametrage	merge:paramétrage	accent merge, unaccented spelling of paramétrage
 plate-bande	keep	real hyphenated word
-poste-frontière	keep	real hyphenated word
+poste-frontière	merge:poste frontière	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word)
 puzzlesr	merge:puzzle	garbled lemma, forms puzzles
 reserves	drop	English/all-caps junk; French réserve would be a separate lemma
 ruthénois	pending-names	demonym of Rodez/Rouergue; place-linked name, no common sense
 scea	drop	company acronym (Sony Computer Entertainment America)
 singl	merge:single	citation; "singles" is the plural of single (music)
-tensio-actif	keep	real technical word (surfactant) in ordinary use in product texts
+tensio-actif	merge:tensioactif	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real technical word (surfactant) in ordinary use in product texts)
 unfp	drop	acronym (call A) (was keep: players' union of French professional football, named by acronym (was drop: professional union of football players, minor organisation))
 view#Masc	drop	English word not established in French
 watching	drop	English, only in "speed watching"
@@ -12113,7 +12113,7 @@ usiminas	drop	company, one document
 washi	keep	established loan for Japanese paper (washi tape) in examples
 xixe-xxe	drop	century range code
 électro-aimant	keep	real word
-anti-dopage	keep	standard French compound
+anti-dopage	merge:antidopage	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard French compound)
 asca	drop	minor organisation/acronym, no examples
 athis	pending-names	place name (Athis-Mons / Athis-Val de Rouvre)
 boobs	drop	English slang, not established in French
@@ -12392,7 +12392,7 @@ ipi	drop	Minor professional acronym
 kota	drop	Brand/name in examples, no French common sense
 mib	drop	Note spelling/acronym fragment, no real word
 mtp	drop	Technical acronym/code
-netiquette	keep	Established French word for online etiquette
+netiquette	merge:nétiquette	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Established French word for online etiquette)
 odb	drop	Acronym/name, no examples, not a word
 pause-café	keep	real hyphenated French compound
 semi-transparent	keep	standard prefixed adjective, real word with inflections
@@ -12562,7 +12562,7 @@ procurion	drop	single-document spam/brand
 rag	drop	English word/acronym, not established in French
 rvi	drop	technical acronym, specialists only
 sfa	drop	brand acronym
-super-aliment	keep	standard French compound word in use (superaliment), real word
+super-aliment	merge:superaliment	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard French compound word in use (superaliment), real word)
 tet	drop	name/Vietnamese holiday-less, mostly names/acronyms; no common French word
 tna	drop	theatre/organisation acronym, minor
 unfpa	drop	UN agency not routinely named (was keep: UN Population Fund, international body named in French (was drop: UN agency not routinely named in French news))
@@ -12589,7 +12589,7 @@ semi-ouvert	keep	standard French compound adjective
 spanish	drop	English word
 tether	drop	English word/brand (Tether crypto)
 troop	drop	English word/brand
-uqàm	keep	nationally famous Quebec university
+uqàm	merge:uqam	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: nationally famous Quebec university)
 xsub	drop	single-document code/brand
 ad-hoc	merge:ad hoc	non-standard hyphenation of the loan ad hoc (call 21) (was keep: real hyphenated word (ad hoc, established Latin loan))
 anti-infectieuse	merge:anti-infectieux	feminine of anti-infectieux; standard medical compound
@@ -12621,7 +12621,7 @@ xxv	drop	Roman numeral, not a word
 anf	drop	company/specialist acronym
 atmosphere	drop	English not established in French
 backyard	drop	English not established in French
-bi-turbo	keep	standard technical compound in car vocabulary, not only shop text
+bi-turbo	merge:biturbo	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard technical compound in car vocabulary, not only shop text)
 bueno	drop	Spanish word, examples are a misspelt place name
 coire	pending-names	Swiss city (Chur)
 disaster	drop	English not established in French
@@ -12671,7 +12671,7 @@ stance	keep	Real French noun (stanza), stances in poetry (was drop: English word
 voix-off	drop	nonstandard hyphen gluing two listed words (call 21) (was keep: real French hyphenated noun)
 xie	drop	surname
 anti-balaka	drop	militia name, minor organisation
-auto-formation	keep	real French hyphenated compound
+auto-formation	merge:autoformation	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real French hyphenated compound)
 aye	drop	English interjection
 boiler	keep	established in Belgian/Swiss French as water heater (call 12)
 cera	drop	name/surname (Michael Cera) and EPO CERA; not a common word
@@ -12757,7 +12757,7 @@ rau	drop	surname
 sdm	drop	company/acronym, specialist
 sleeper	drop	English, brand/name uses
 sous-titrés	merge:sous-titrer	non-lexicalised participle of sous-titrer
-story-board	keep	established loan in film vocabulary
+story-board	merge:storyboard	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan in film vocabulary)
 that's	drop	English phrase
 tsn	drop	Canadian sports channel, minor/specialist
 vert-doré	drop	single-document hyphenated compound
@@ -12829,7 +12829,7 @@ workers	drop	English word
 admd	drop	minor organisation acronym
 airborne	drop	English word
 asco	drop	company/brand name
-back-up	keep	established loan in French
+back-up	merge:backup	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan in French)
 cadum	drop	brand
 cnis	drop	acronym (call A) (was keep: Conseil national de l'information statistique, French public body (was drop: specialist acronym))
 coraline	drop	first name/title of work
@@ -12860,7 +12860,7 @@ utp	drop	technical acronym
 villeneuvois	drop	demonym of small towns (call 14) (was pending-names: example uses Villeneuvois as an area name; place-derived)
 wink	drop	English, not established
 écart-type	keep	real statistics term
-agro-écologique	keep	real hyphenated standard adjective
+agro-écologique	merge:agroécologique	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated standard adjective)
 arabo-musulmane	merge:arabo-musulman	adjective filed under feminine form
 autistiqu	merge:autistique	cut-off lemma
 bij	drop	brand/code
@@ -12938,7 +12938,7 @@ embiellage	keep	real technical noun, in French dictionaries
 ffmpeg	drop	software name
 fpc	drop	minor/specialist acronym
 gitlab	drop	brand/website
-hyper-centre	keep	real term in everyday French (urban centre), variant of hypercentre
+hyper-centre	merge:hypercentre	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real term in everyday French (urban centre), variant of hypercentre)
 kefid	drop	unknown name/brand
 lovoo	drop	app/brand
 maître-cylindre	keep	real automotive term (master cylinder)
@@ -13006,7 +13006,7 @@ holstein	pending-names	place name spelt like the cattle breed; no example shows 
 koo	drop	name, no examples
 matic	drop	brand fragment
 micky	drop	first name/nickname
-multi-support	keep	standard French term (assurance vie multi-supports)
+multi-support	merge:multisupport	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard French term (assurance vie multi-supports))
 non-ferreux	keep	standard technical adjective (métaux non ferreux), standard French
 oiseau-mouche	keep	real French word (hummingbird); low diversity from an organisation name, but the word is genuine
 pdif	drop	technical acronym (S/PDIF) used only by specialists
@@ -13127,13 +13127,13 @@ pajemploi	keep	household-name public childcare service (URSSAF) (was drop: speci
 perform	drop	English, not established
 pnd	drop	technical acronym (GPS navigation devices)
 rah	drop	interjection/name, not a learner word
-polaroïd	merge:polaroïd	placeholder
+polaroïd	merge:polaroid	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was merge:polaroïd: placeholder)
 sahoo	drop	film title, 2 documents
 sector	drop	English word
 tou-te-s	drop	inclusive-writing web compound
 wrong	drop	English word
 aguicheux	merge:aguicheur	broken lemma; aguicheuse is the feminine of aguicheur (was keep: standard masculine dictionary form, seen only feminine)
-anti-brouillard	keep	standard fog-light term
+anti-brouillard	merge:antibrouillard	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard fog-light term)
 auxois	pending-names	region name
 bitter	keep	established loan for a drink, listed in French dictionaries and shown in the example (call 24) (was drop: English word, not established)
 calient	drop	broken lemma for Spanish caliente, which is not established in French; no French target
@@ -13206,7 +13206,7 @@ amigo	drop	Spanish word not established in French; brand uses
 asti	pending-names	town and wine, but no example shows the product (call 4)
 briard	keep	dog breed, common noun
 cdos	drop	minor sports committee acronym
-cross-over	keep	established loan (crossover)
+cross-over	merge:crossover	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan (crossover))
 dots	drop	English word, shop text
 emerging	drop	English word, fund name
 ficp	keep	everyday banking acronym ("fiché FICP") (was drop: abbreviation (was keep: banking blacklist file, widely known in French credit))
@@ -13269,7 +13269,7 @@ reus	drop	surname of footballer; town name minority
 scorer	keep	established French verb (sports, esp. Quebec); dictionary word, standard infinitive
 sor	drop	fragment/acronym with no clear word
 tek	drop	brand fragment
-turn-over	keep	established loan in French business usage
+turn-over	merge:turnover	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan in French business usage)
 wad	drop	English word, not established in French
 amlodipine	drop	drug name, specialist term
 ballerin	merge:ballerine	cut-off lemma; forms are ballerine, a feminine noun for a dancer/shoe
@@ -13364,7 +13364,7 @@ repeat	drop	English word not established in French
 russo-ukrainien	keep	standard French adjective, widely used
 snu	keep	acronym of the Service national universel, a public scheme named in French news (was drop: abbreviation (SNU) (was keep: Service national universel, national public programme; "Snus" variants may be noise (was drop: Service national universel is minor; forms mostly snus (Swedish tobacco))))
 stratus	keep	cloud type, common word
-think-tank	keep	established loan
+think-tank	merge:think tank	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 tzr	drop	technical acronym
 usda	drop	foreign (US) agency
 yutz	pending-names	town in Moselle
@@ -13381,7 +13381,7 @@ fouras	pending-names	town in Charente-Maritime
 gaulthérie	keep	real plant name
 gpao	drop	technical acronym
 hurt	drop	English, song title
-inter-régional	keep	standard French adjective
+inter-régional	merge:interrégional	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard French adjective)
 komatsu	drop	brand/company
 messidor	keep	revolutionary calendar month name
 odt	drop	file format, technical acronym
@@ -13438,7 +13438,7 @@ liter	drop	forms are mostly English lite/liters; the rare French liter is not sh
 lève-vitre	keep	real French car term (lève-vitre)
 mecha	drop	Japanese loan/fandom term, not established in French
 nps	drop	Net Promoter Score / party acronym, specialist
-pour-cent	keep	real hyphenated word (pour-cent) used as noun
+pour-cent	merge:pour cent	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word (pour-cent) used as noun)
 pré-réservation	keep	standard French prefixed compound
 required	drop	English word
 satt	drop	minor organisation acronym
@@ -13640,7 +13640,7 @@ wonka	drop	fictional character name
 amb	drop	abbreviation/unclear acronym, no examples
 arpp	drop	abbreviation of a specialist body (was keep: French advertising regulator, nationally known (was drop: advertising self-regulation body, specialist))
 azéri	keep	language/nationality noun
-bla-bla	keep	real hyphenated French word
+bla-bla	merge:blabla	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated French word)
 bricomarché	drop	brand
 ceramic	drop	English word/brand, not established
 cnb	drop	acronym, call A (was keep: Conseil national des barreaux, national legal body (was drop: minor organisation or specialist acronym))
@@ -13957,7 +13957,7 @@ warlock	drop	fictional character/English word
 acadomia	drop	company brand
 airdrop	drop	Apple feature/brand
 alter-ego	merge:alter ego	nonstandard hyphenation (was keep: real noun (alter ego); hyphenated variant of a multi-word form, see question)
-anti-chrétien	keep	standard prefixed adjective outside shop text
+anti-chrétien	merge:antichrétien	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard prefixed adjective outside shop text)
 audenge	pending-names	commune in Gironde
 bmi	drop	technical acronym/English, specialist use
 bravissimo	keep	common interjection, mostly lower case
@@ -14038,7 +14038,7 @@ vice-doyen	keep	real academic title
 zé	drop	fragment/name, no real French word
 acadienn	merge:acadien	feminine forms of acadien
 aniline	keep	real chemistry noun, common word
-aphp	keep	Assistance Publique–Hôpitaux de Paris, famous public body
+aphp	merge:ap-hp	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Assistance Publique–Hôpitaux de Paris, famous public body)
 aufeminin	drop	website/brand
 betfair	drop	betting brand
 bouchain	keep	common noun (bouchain, boat chine) shows in example; also town
@@ -14252,7 +14252,7 @@ sgi	drop	minor acronym/company
 spo	drop	minor acronym
 tbc	drop	local transit network brand
 tille	pending-names	mostly the river Tille (Is-sur-Tille) or a surname; the common noun is rare
-web-marketing	keep	established compound (webmarketing), a distinct sense from marketing
+web-marketing	merge:webmarketing	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established compound (webmarketing), a distinct sense from marketing)
 abroad	drop	English word not established in French
 agdal	pending-names	district/place name (Marrakech, Rabat)
 anon	drop	English abbreviation/name, not French
@@ -14330,7 +14330,7 @@ niçoi	merge:niçois	cut-off lemma; Niçois demonym
 notebooks	merge:notebook	Plural of an established computing loan (was drop: English word, not standard French (call B) (was keep: established loan (notebook computer)))
 parfumr	merge:parfumer	broken lemma; verb parfumer (forms parfumant); parfums noun minority
 pmsi	drop	specialist acronym (was keep: French national hospital information programme, public body people name (was drop: specialist acronym))
-pré-opératoire	keep	real hyphenated French adjective
+pré-opératoire	merge:préopératoire	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated French adjective)
 reuter	drop	person/company name
 ritaline	drop	specialist drug brand name (was keep: everyday medicine)
 routing	drop	English technical term, not established
@@ -14379,7 +14379,7 @@ proces	merge:procès	unaccented, in "procès verbal"
 radioélectriqu	merge:radioélectrique	cut-off lemma, feminine plural forms
 roulier	keep	common word (navire roulier, roll-on ship) vs surname minority in counts
 sac-à-dos	merge:sac à dos	hyphenated spelling of the multi-word unit (was keep: real word, a hyphenated variant of sac à dos, see question)
-show-biz	keep	established clipped loan
+show-biz	merge:showbiz	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established clipped loan)
 slk	drop	company acronym
 sous-payer	keep	real verb, standard prefixed compound
 taaf	drop	abbreviation whose full name is not a known release unit (call 9) (was keep: known French public body (Terres australes et antarctiques françaises))
@@ -14429,7 +14429,7 @@ ténéré	pending-names	Ténéré is a desert region in the Sahara (also a Yamah
 usi	drop	Unclear acronym or name, no examples
 wizz	drop	Brand name (Wizz Air) and onomatopoeia in jewelry ad text; not a learnable word
 adem	drop	Personal name or minor acronym, no examples
-anti-buée	keep	Standard French compound (anti-fog), used outside shop text too
+anti-buée	merge:antibuée	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Standard French compound (anti-fog), used outside shop text too)
 août-septembre	drop	Ad-hoc date range compound
 assurance-santé	keep	established Canadian French term (régime d'assurance-santé), call 12
 beep	drop	English word, and mostly an acronym (BeeP) in the examples
@@ -14459,7 +14459,7 @@ obsidian	drop	Company name (game studio); the common word is obsidienne
 oust	keep	ordinary French interjection (was drop: English interjection and brand slogan, not French)
 pha	drop	Unclear acronym or name, no examples
 politico-religieux	keep	Real French adjective used in political and historical writing
-post-colonial	keep	Standard French adjective (postcolonial) used in academic text
+post-colonial	merge:postcolonial	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Standard French adjective (postcolonial) used in academic text)
 prc	drop	Technical acronym, only specialists use it
 rak	drop	Name or unclear token (maybe Ras al-Khaimah), no examples
 roll-up	keep	established loan for a display banner (was drop: English event and shop-text jargon)
@@ -14473,7 +14473,7 @@ yama	drop	name/brand, no common sense shown
 adults	drop	English, not established in French
 alimentarius	drop	Latin fragment of Codex Alimentarius, specialist
 anno	drop	name/Latin fragment, no French use
-appart-hôtel	keep	established French term for an aparthotel
+appart-hôtel	merge:apparthôtel	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established French term for an aparthotel)
 benigno	drop	first name (Aquino), low diversity
 bni	drop	company/bank acronym
 bvb	drop	sports club (Borussia Dortmund)
@@ -14502,7 +14502,7 @@ neuron	merge:neurone	forms are mostly neurones; neuron is a broken form of neuro
 nursing	keep	Loan listed in French dictionaries (was drop: English word, not a French dictionary entry in ordinary use (call B) (was keep: established loan in French (nursing in care contexts)))
 officinale	merge:officinal	feminine adjective (was keep: real French adjective (plante officinale), tagged PROPN by error)
 oxygene	merge:oxygène	unaccented spelling of oxygène
-placoplatre	keep	genericised brand used as ordinary French word for plasterboard
+placoplatre	merge:placoplâtre	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: genericised brand used as ordinary French word for plasterboard)
 psu	drop	acronym, specialist/administrative
 reflection	drop	English, not established
 scf	drop	minor organisation acronym
@@ -14522,7 +14522,7 @@ cnpp	drop	minor organisation acronym
 cord	drop	English word/name, not French
 degree	drop	English, not established
 e-pub	drop	file-format jargon, a product or format name
-entre-tuer	keep	real French verb (s'entre-tuer), standard dictionary form
+entre-tuer	merge:entretuer	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real French verb (s'entre-tuer), standard dictionary form)
 ex-conseiller	drop	ad-hoc ex- compound
 fanzin	merge:fanzine	spelling cut off; forms are fanzine
 freelancer	drop	English form and site name; French uses freelance (was keep: established loan (freelance) in French use)
@@ -14636,7 +14636,7 @@ pomodoro	drop	Italian word, used as the name of a method (was keep: well-known t
 promise	drop	English word not established in French
 relookér	merge:relooker	participle form relooké written; infinitive is relooker
 rpdc	merge:corée du nord	abbreviation of République populaire démocratique de Corée, place name
-sado-maso	keep	ordinary adult word met in reading
+sado-maso	merge:sadomaso	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: ordinary adult word met in reading)
 sigil	drop	jargon/occult term, names and rare common sense
 smm	drop	technical/company acronym
 sous-traitantes	merge:sous-traitant	feminine plural filed as lemma
@@ -14648,7 +14648,7 @@ zeb	drop	name/slang, rare common sense
 afep	drop	acronym of a little-known body (was keep: employers' organisation (was drop: business lobby, specialist body))
 anti-vih	keep	standard medical prefixed adjective, VIH kept
 avold	merge:saint-avold	only part of the multi-word place name Saint-Avold (call 15)
-bfm-tv	keep	major national channel
+bfm-tv	merge:bfmtv	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: major national channel)
 btr	drop	brand/technical acronym
 caribe	pending-names	place name (Caribbean/Caribe)
 chez-moi	keep	real noun, examples show "mon chez-moi"
@@ -14661,7 +14661,7 @@ dvb-t	drop	technical acronym only specialists use
 elephorm	drop	company/brand
 far-west	keep	established French term
 finland	merge:finlande	English exonym of Finlande; forms include finlande
-gastro-oesophagien	keep	real medical adjective, standard (reflux gastro-œsophagien)
+gastro-oesophagien	merge:gastro-œsophagien	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real medical adjective, standard (reflux gastro-œsophagien))
 grossistes	merge:grossiste	plural filed as lemma
 hdj	drop	specialist acronym/brand
 incompri	merge:incompris	lemma is a cut-off of incompris (lexicalised adjective)
@@ -14989,7 +14989,7 @@ sek	drop	currency code, specialist
 signs	drop	English word
 technorati	drop	website/brand
 ultra-haute	drop	ad-hoc ultra- compound, shop/tech text
-vidéo-protection	keep	official French term for CCTV, real word
+vidéo-protection	merge:vidéoprotection	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: official French term for CCTV, real word)
 zdf	drop	German broadcaster, not French-speaking body
 aconit	keep	real plant name, common sense in examples
 amé	drop	fragment, no clear word
@@ -15094,7 +15094,7 @@ eit	drop	minor acronym
 erea	drop	specialist school-type acronym (établissement régional d'enseignement adapté), not a household-name body
 externes	merge:externe	plural of externe, tagger mistook heading for name
 fbs	drop	minor acronym
-frou-frou	keep	real French word, hyphenated noun
+frou-frou	merge:froufrou	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real French word, hyphenated noun)
 goodwill	keep	established loan in business/finance French
 hdpe	drop	technical acronym, shop text
 hun	keep	Ordinary historical people noun (les Huns) (was drop: mostly name/foreign; Huns historical people name, minor)
@@ -15115,7 +15115,7 @@ selo	drop	name, no common sense
 soum	drop	name/fragment
 starboard	drop	brand, English
 sve	drop	unclear acronym
-tout-le-monde	keep	real French hyphenated expression (noun use, "Monsieur Tout-le-Monde")
+tout-le-monde	merge:tout le monde	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real French hyphenated expression (noun use, "Monsieur Tout-le-Monde"))
 tsm	drop	technical/company acronym
 valorem	drop	Latin fragment of "ad valorem", not a standalone word
 webapp	drop	English tech jargon, not established
@@ -15173,7 +15173,7 @@ aquacol	merge:aquacole	cut-off lemma, forms are aquacoles
 badaboum	keep	French onomatopoeia
 bihar	pending-names	Indian state
 boudeux	merge:boudeur	adjective filed under feminine boudeuse, masculine is boudeur
-cash-back	keep	established retail and banking loan (was drop: English commercial term, shop text)
+cash-back	merge:cashback	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established retail and banking loan (was drop: English commercial term, shop text))
 contrôle-commande	keep	real hyphenated technical compound (was drop: engineering jargon that only specialists use)
 cua	drop	minor regional college acronym (CUA), not nationally famous
 diversity	drop	English word, not established in French
@@ -15211,7 +15211,7 @@ zan	drop	policy acronym (zéro artificialisation nette) of specialist use, mixed
 actuariell	merge:actuariel	cut-off lemma; forms are actuarielles
 anti-spyware	drop	shop/software-text compound, ad hoc
 arri	drop	brand/company name (camera maker), mixed fragments
-aéro-club	keep	real hyphenated noun
+aéro-club	merge:aéroclub	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated noun)
 bnssa	drop	abbreviation/diploma (call A) (was keep: national lifeguard certificate, everyday diploma in France)
 brise-vent	keep	real compound noun (windbreak), tag ADV is an error
 ceps	drop	almost all the specialist acronym CEPS; the plural of cep is marginal (was keep: common word (cèpe plural form ceps) is minority; but CEPS is a national public body)
@@ -15270,7 +15270,7 @@ ex-colonie	keep	standard French prefixed compound, real word
 fallacieus	merge:fallacieux	cut-off lemma, forms fallacieuses
 fluconazole	drop	specialist drug name
 giallo	drop	Italian film genre/name, not established in French
-grand-public	keep	real hyphenated word (grand public, le grand-public)
+grand-public	merge:grand public	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word (grand public, le grand-public))
 hooks	drop	English surname/word, not French
 inapplicabl	merge:inapplicable	cut-off lemma, forms inapplicables
 irbesartan	drop	specialist drug name
@@ -15512,7 +15512,7 @@ anas	drop	Italian roads agency; examples show a person's name
 adami	drop	specialist collecting society acronym (was keep: French performers' rights society named in credits)
 port-royal	drop	abbey/place/hospital, a place
 zay	drop	person name piece
-al-jazeera	keep	major broadcaster named in French media
+al-jazeera	merge:al jazeera	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: major broadcaster named in French media)
 euromed	drop	region/programme, not a single institution
 hewlett	drop	piece of company name Hewlett Packard
 perrache	drop	Lyon station, a place
@@ -15577,7 +15577,7 @@ saint-cyr	keep	École spéciale militaire de Saint-Cyr, famous national military
 halles	merge:halle	plural of halle (was drop: Les Halles, a place/market)
 atlético	drop	sports club
 bilderberg	drop	informal conference group, not a public institution
-médiapart	keep	major French media outlet
+médiapart	merge:mediapart	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: major French media outlet)
 agefiph	drop	specialist agency acronym (was keep: national public body for employment of disabled people)
 paris-sorbonne	keep	famous university
 nikkei	drop	Japanese media/index, rarely named as institution in French
@@ -15633,7 +15633,7 @@ snecma	drop	Aero-engine company, ordinary company (now Safran)
 envisat	drop	A satellite, a product, not an institution
 irobot	drop	Company/brand
 opcalia	drop	Training funding body, minor and now defunct
-charlie-hebdo	keep	Nationally famous satirical weekly, major media people name
+charlie-hebdo	merge:charlie hebdo	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Nationally famous satirical weekly, major media people name)
 tribunal pénal international pour l'ex-yougoslavie	keep	ICTY, major international body French refers to by name
 duperré	drop	Applied-arts school, minor; also appears as a place/school name
 europe	pending-names	continent name (was drop: Continent/place; mostly geographic, not the institution)
@@ -15651,7 +15651,7 @@ emmaüs	keep	household-name French charity movement; the biblical place is a min
 diderot	drop	Mostly the philosopher; university is a minor use
 goncourt	keep	Académie/Prix Goncourt, famous French literary institution
 congress	drop	Mostly "Mobile World Congress" and other events, not the US Congress
-maison-blanche	keep	White House, constantly named in French news as the US presidency
+maison-blanche	merge:maison blanche	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: White House, constantly named in French news as the US presidency)
 attac	drop	activist association, not a party, union or media outlet (was keep: Well-known French altermondialist association/organisation named by people)
 saint-siège	keep	Holy See, institution named in French news
 blanquer	drop	Person (former education minister)
@@ -15952,7 +15952,7 @@ rockefeller	drop	Mostly a person/family name
 eu	drop	examples missing; forms "Eu" are the past participle/element, not UE
 brocéliande	drop	forest, a place
 météo-france	keep	national weather service
-cédéao	keep	ECOWAS, major regional body named in French
+cédéao	merge:cedeao	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: ECOWAS, major regional body named in French)
 cergy-pontoise	drop	mostly the place name, only part of a university name
 snuipp-fsu	drop	Sector union, not one of the major national confederations (was keep: major national teachers' union)
 vidéotron	drop	telecom company/brand
@@ -15996,7 +15996,7 @@ cevipof	drop	acronym of a specialist research centre (was keep: well-known Scien
 etalab	drop	specialist public body (was keep: French government open-data agency named in news)
 solocal	drop	ordinary company
 globo	drop	Brazilian broadcaster, famous outside French world; examples mixed
-fécafoot	keep	Cameroon national football federation, named in French-language news
+fécafoot	merge:fecafoot	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Cameroon national football federation, named in French-language news)
 surfrider	drop	NGO foundation, not national public institution
 catacombes	keep	ordinary word, normally used in the plural (was drop: a site/venue (place))
 qods	drop	Iranian Guard unit, military, not an institution of the learner type
@@ -16280,7 +16280,7 @@ cognac	keep	common noun for the spirit; examples show the product (call 4)
 folle	merge:fou	feminine adjective
 aléas	merge:aléa	plural filed as lemma
 ebook	keep	established loan
-disposé	merge:disposer	examples show the non-lexicalised participle (disposées, caméras disposées)
+disposé	keep	Listed adjective (disposé à, bien disposé); the unaccented form is only a typing slip (was merge:disposer: examples show the non-lexicalised participle (disposées, caméras disposées))
 mare	keep	common noun (pond)
 focal	merge:focale	feminine noun dominates the forms
 cardio	keep	everyday clipping (call 5)
@@ -16770,7 +16770,7 @@ acquiesce	merge:acquiescer	conjugated form
 foetal	merge:fœtal	variant spelling
 arg	drop	fragment or abbreviation
 grrrr	drop	onomatopoeia
-pin’s	keep	established French word for a badge (un pin's), examples show generic use; the curly apostrophe is only a typographic variant, and "Pin's" is a capitalised variant of the same word
+pin’s	merge:pin's	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established French word for a badge (un pin's), examples show generic use; the curly apostrophe is only a typographic variant, and "Pin's" is a capitalised variant of the same word)
 avèrer	merge:avérer	misspelling, wrong accent
 enculeuse	merge:enculeur	regular feminine noun takes the masculine (was keep: feminine noun for a person, kept by the lemmatiser's convention)
 putter	keep	established golf loan
@@ -17238,7 +17238,7 @@ enregistreuse	merge:enregistreur	feminine form (caisse enregistreuse)
 faiblarde	merge:faiblard	feminine adjective form
 jle	drop	glued j'le, two pronouns, no content word
 maladroiter	merge:maladroit	bogus verb; the form is the feminine adjective maladroite
-jusqu'à	merge:jusque	elided fragment of jusque
+jusqu'à	keep	fixed phrase the lemmatiser returns whole; the labelling guide and the hand-labelled sentences give it an entry of its own (was merge:jusque: elided fragment of jusque)
 mm	drop	unit symbol
 plateforme	keep	reform spelling now standard; dominant form
 b	drop	single letter
@@ -17304,7 +17304,7 @@ inscriver	merge:inscrire	misformed lemma from participle inscrivant
 sticker	keep	established loan
 nana	keep	real colloquial word
 faq	keep	acronym used as an ordinary word on websites (was drop: abbreviation)
-donne	merge:donner	inflected form of donner
+donne	keep	real noun, as in "changer la donne" (was merge:donner: inflected form of donner)
 ndlr	drop	abbreviation
 mamie	keep	real everyday word
 strass	keep	established common noun
@@ -17761,7 +17761,7 @@ intermediaire	merge:intermédiaire	missing accent
 viticol	merge:viticole	truncated form
 lookbook	keep	established fashion loan
 résolucomment	drop	glued web artefact, no obvious content word
-antispam	keep	standard prefixed compound
+antispam	merge:anti-spam	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard prefixed compound)
 eune	drop	not a word
 noircisser	merge:noircir	misformed verb, forms are noircir
 remixe	merge:remix	mostly the plural remixes of the noun remix (was keep: French noun/verb spelling of remix)
@@ -18293,7 +18293,7 @@ j	drop	elided fragment or single letter
 s'adresser	keep	pronominal verb with an entry of its own (guide v3.93; call 28) (was merge:adresser: the pronominal verb is filed under the plain infinitive)
 cap	keep	common noun (cap); CAP diploma also kept under call 3
 os	keep	common noun (bone) is the majority
-terminé	merge:terminer	plain participle, not a separate dictionary word (was keep: lexicalised participle)
+terminé	keep	lexicalised adjective (c'est terminé); the labelling guide and the hand-labelled sentences give it an entry of its own (was merge:terminer: plain participle, not a separate dictionary word (was keep: lexicalised participle))
 atteint	keep	lexicalised participle
 précisément	keep	-ment adverb; the variant spellings are noise
 auparavant	keep	valid adverb
@@ -18336,7 +18336,7 @@ id	drop	abbreviation/code
 manuellement	keep	-ment adverb
 mix	keep	established loan
 foudre	keep	real noun
-d'habitude	merge:habitude	elided multi-word fragment, not a release unit
+d'habitude	keep	fixed phrase the lemmatiser returns whole; the labelling guide and the hand-labelled sentences give it an entry of its own (was merge:habitude: elided multi-word fragment, not a release unit)
 plutot	merge:plutôt	missing accent
 s'excuser	keep	pronominal verb with an entry of its own (guide v3.93; call 28) (was merge:excuser: clitic fragment)
 oise	pending-names	place name (département/river)
@@ -18456,14 +18456,14 @@ im	drop	abbreviation fragment
 creme	merge:crème	missing accent
 paf	keep	real interjection (et puis paf !); the acronym PAF is the minority
 wok	keep	established loan
-d'ordinaire	merge:ordinaire	elided fragment
+d'ordinaire	keep	fixed phrase the lemmatiser returns whole; the labelling guide and the hand-labelled sentences give it an entry of its own (was merge:ordinaire: elided fragment)
 vigoureusement	keep	-ment adverb
 cabas	keep	real noun
 liker	keep	established slang verb
 quarantième	keep	ordinal, 40e/40ème are its forms
 reboot	keep	established loan
 sommelier	keep	real noun
-répété	merge:répéter	participle forms that are not lexicalised
+répété	keep	Participle listed as an adjective (repeated) (was merge:répéter: participle forms that are not lexicalised)
 mordant	keep	real adjective/noun
 roser	merge:rosé	not a verb, forms are rosé/rosée
 imc	keep	everyday health acronym (indice de masse corporelle) (was drop: abbreviation)
@@ -18864,7 +18864,7 @@ communicationplus	merge:communication	glued token, content word communication
 lacter	merge:lacté	wrong lemma, adjective lacté
 quete	merge:quête	missing accent
 commetter	merge:commettre	misspelling lemma, forms are participle of commettre
-kenyan	keep	standard demonym adjective for a country
+kenyan	merge:kényan	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard demonym adjective for a country)
 stricto	drop	Latin fragment of stricto sensu, not a word
 vernie	merge:verni	feminine participle form
 deobtenir	merge:obtenir	glued token de+obtenir
@@ -18924,7 +18924,7 @@ représentative	merge:représentatif	feminine adjective
 capitals	drop	English word/team name
 mem	drop	mixed fragment and web artefact (was keep: Hebrew letter name, real word)
 pétal	merge:pétale	misread form of pétale
-antiride	keep	standard antirides compound
+antiride	merge:antirides	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard antirides compound)
 entretiens	merge:entretien	plural
 intrusives	merge:intrusif	feminine plural
 oenologue	merge:œnologue	spelling variant
@@ -18967,7 +18967,7 @@ bolyat	drop	not a word
 entêtante	merge:entêtant	feminine form
 lenseignement	merge:enseignement	elided fragment
 plongéer	merge:plongée	invented verb lemma from the noun
-backoffice	keep	established loan, web spelling
+backoffice	merge:back-office	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan, web spelling)
 eet	drop	not a word
 iraquien	merge:irakien	variant spelling
 nois	merge:noise	forms are mostly "noise" (chercher noise) (was drop: fragment of English "noise")
@@ -19371,7 +19371,7 @@ mo	drop	unit symbol
 gout	merge:goût	missing accent
 s'informer	keep	pronominal verb with an entry of its own (guide v3.93; call 28) (was merge:informer: pronominal verb filed under the plain infinitive)
 zen	keep	established loan
-startup	keep	established loan
+startup	merge:start-up	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 kabyle	keep	ethnic/language adjective, like a major-region demonym
 hormis	keep	real preposition
 compris	keep	lexicalised participle (y compris, charges comprises)
@@ -19490,7 +19490,7 @@ eme	drop	Fragment of the ordinal suffix -ème.
 pourplus	drop	Web artefact.
 plisser	keep	Real verb (plisse, plissé); the examples show adjectival use of the participle, but the verb is genuine.
 lorrain	keep	Demonym of a major region.
-jubiler	merge:jubilé	Forms are mostly the noun jubilé; the verb jubiler is the minority and logged.
+jubiler	split:jubiler|jubilé=jubilé,Jubilé,JUBILÉ	the noun jubilé, filed under the verb, gets its own count; the verb keeps its forms (was keep: its own verb forms (jubile) pass about 60, despite the "jubilé" inflation (call 26) (was merge:jubilé: Forms are mostly the noun jubilé; the verb jubiler is the minority and logged.))
 pizzeria	keep	Established loan.
 poivré	keep	Real adjective (menthe poivrée).
 déodorant	keep	Common noun; the VERB tag is wrong.
@@ -20337,7 +20337,7 @@ renaisser	merge:renaître	forms renaissant are from renaître
 sociéte	merge:société	missing accent
 tripotée	keep	lexicalised noun (une tripotée de)
 yakitori	keep	established culinary loan
-antitabac	keep	standard prefixed compound
+antitabac	merge:anti-tabac	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard prefixed compound)
 bilangue	keep	standard school term (classe bilangue)
 cassien	drop	personal name (Jean Cassien)
 clémenti	merge:clémentine	wrong lemma, forms are clémentine
@@ -20388,7 +20388,7 @@ manager	keep	established loan
 coordonnée	keep	plural-heavy noun, real word
 score	keep	established loan
 sixième	keep	ordinal, real word; digit forms are variants
-voiler	merge:voilà	about 7,750 of 9,338 tokens are voilà; the verb voiler is the minority and is logged
+voiler	split:voiler|voilà=voila,Voila,VOILA	unaccented voilà goes to voilà; the verb keeps its own forms (was keep: Real verb with its own forms (voilées) despite voilà inflating it (was merge:voilà: about 7,750 of 9,338 tokens are voilà; the verb voiler is the minority and is logged))
 pme	keep	everyday acronym, named in the rules (was drop: abbreviation)
 cool	keep	established loan
 s'étendre	keep	pronominal verb with an entry of its own (guide v3.93; call 28) (was merge:étendre: pronominal verb is filed under the plain infinitive)
@@ -20468,7 +20468,7 @@ blockchain	keep	established tech loan
 fai	keep	common acronym for an internet service provider (was drop: abbreviation (fournisseur d'accès))
 règlementation	merge:réglementation	reform spelling variant
 cabriolet	keep	real noun; the ADJ tag is wrong
-s'efforcer	merge:efforcer	pronominal verbs are filed under the plain infinitive (was keep: pronominal verb with an entry of its own (guide v3.93; call 28) (was merge:efforcer: pronominal verb is filed under the plain infinitive))
+s'efforcer	keep	pronominal verb with an entry of its own (guide v3.93; call 28) (was merge:efforcer: pronominal verbs are filed under the plain infinitive (was keep: pronominal verb with an entry of its own (guide v3.93; call 28) (was merge:efforcer: pronominal verb is filed under the plain infinitive)))
 techno	keep	everyday clipping (music genre)
 tailleur	keep	real noun, homograph is fine
 résistante	merge:résistant	feminine adjective form
@@ -20499,7 +20499,7 @@ ecoutez	merge:écouter	missing accent, conjugated form
 éliminatoire	keep	real word
 électorat	keep	real noun, accent variants only
 heu	keep	hesitation interjection
-saute	merge:sauter	inflected verb form
+saute	split:saute|sauter=saute,Saute,SAUTE,sautais	the verb forms go to sauter; the noun keeps sautes (d'humeur) (was keep: real noun (saute d'humeur, de température); the form sautes supports it despite inflation from sauter (was merge:sauter: inflected verb form))
 ayant	merge:avoir	participle form of avoir; the noun exists only inside ayant droit / ayant cause (was drop: only appears in ayant(s) droit, which is not a release unit; no single-word target (call 9))
 vivier	keep	real noun; "vivions" is a minority form for the lemmatiser
 ecoles	merge:école	missing accent, plural
@@ -20655,7 +20655,7 @@ chene	merge:chêne	missing accent
 héro	merge:héros	clipped/misspelt form of héros
 cranter	keep	crantée lexicalised adjective (roue crantée)
 streamer	keep	established loan, verb and noun in use
-popup	keep	established web loan
+popup	merge:pop-up	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established web loan)
 nue	keep	La nue (tomber des nues) is its own headword, tagged as a noun. (was merge:nu: feminine form)
 parano	keep	everyday clipping
 streetwear	keep	established loan
@@ -20714,7 +20714,7 @@ teasing	keep	established loan
 salvatrice	merge:salvateur	feminine adjective
 snood	keep	established loan for the neck scarf
 bbw	drop	abbreviation, web artefact
-prud’hommes	keep	plural-only noun, real word
+prud’hommes	merge:prud'homme	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: plural-only noun, real word)
 lmd	keep	Acronym of the standard French degree system (Licence-Master-Doctorat); everyday diploma vocabulary (call 3) (was drop: abbreviation)
 démoli	merge:démolir	non-lexicalised participle
 abo	keep	everyday clipping of abonnement
@@ -21268,7 +21268,7 @@ pnh	drop	abbreviation
 randomisée	merge:randomisé	feminine form
 substantifique	keep	real word, as in "substantifique moelle"
 ajusté	merge:ajuster	participle; the "fitted" sense is the verb's own sense
-bélarusse	merge:biélorusse	variant spelling of the demonym
+bélarusse	keep	real country demonym and language name, a distinct word from biélorusse rather than a misspelling (was merge:biélorusse: variant spelling of the demonym)
 collegien	merge:collégien	missing accent; the common noun is the majority use, the town is minority
 dunks	merge:dunk	English plural of an established basketball loan
 espèrant	merge:espérer	accent misspelling of "espérant"
@@ -21500,7 +21500,7 @@ emblée	keep	dictionary word, seen only in "d'emblée"; no unit to merge into (f
 normale	keep	lexicalised noun la normale ("retour à la normale")
 cosy	keep	established loan
 firmware	keep	established loan
-l'emporter	merge:emporter	elided pronominal fragment
+l'emporter	keep	fixed phrase the lemmatiser returns whole; the labelling guide and the hand-labelled sentences give it an entry of its own (was merge:emporter: elided pronominal fragment)
 cgv	keep	everyday acronym on shopping sites (was drop: abbreviation)
 fièrement	keep	-ment adverb; fierement is a minor variant
 tuerie	keep	real noun
@@ -21529,8 +21529,8 @@ idee	merge:idée	missing accent
 skate	keep	established loan
 kwh	drop	unit symbol
 boycott	keep	established loan, standard French
-jusqu'alors	merge:alors	Token holding two words; alors is the content word (was drop: elided fragment, no multi-word release unit on list)
-d'antan	merge:antan	Token holding two words; antan is the content word (was drop: elided fragment, no multi-word release unit on list)
+jusqu'alors	keep	complete fixed adverb meaning "until then", not a broken form of alors (was merge:alors: Token holding two words; alors is the content word (was drop: elided fragment, no multi-word release unit on list))
+d'antan	keep	fixed phrase the lemmatiser returns whole; the labelling guide and the hand-labelled sentences give it an entry of its own (was merge:antan: Token holding two words; antan is the content word (was drop: elided fragment, no multi-word release unit on list))
 derniere	merge:dernier	missing accent, feminine form
 blender	keep	established loan
 française	merge:français	feminine/inflected form
@@ -21891,7 +21891,7 @@ jadore	merge:adorer	elided fragment j'adore
 reposter	keep	established verb neologism, forms are of reposter
 bluffée	merge:bluffer	non-lexicalised participle form
 paramédicale	merge:paramédical	feminine adjective form
-chti	keep	established regional word (ch'ti), known nationally
+chti	merge:ch'ti	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established regional word (ch'ti), known nationally)
 vhu	drop	abbreviation
 futuna	pending-names	place name (island) (was merge:wallis-et-futuna: examples show only the multi-word name Wallis-et-Futuna (call 15))
 brushless	drop	English technical term, not established in French, call 24 (was keep: established technical loan)
@@ -21928,7 +21928,7 @@ profesionnel	merge:professionnel	misspelling
 thérapeut	merge:thérapeute	truncated form; examples show thérapeute
 daffaire	merge:affaire	elided fragment (d'affaire)
 pancanadien	keep	standard Canadian French adjective for the country (call 12/14)
-roadtrip	keep	established loan
+roadtrip	merge:road-trip	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 tease	merge:teaser	conjugated form of the French loan verb teaser
 fichue	merge:fichu	feminine form of fichu
 accédant	keep	lexicalised participle/noun (primo-accédant)
@@ -21962,7 +21962,7 @@ locle	pending-names	place name Le Locle
 putt	keep	established golf loan in French
 ventirad	keep	established French computing term (ventilateur + radiateur)
 confonder	merge:confondre	misspelling/participle form of confondre; confondant is lexicalised but lemma is broken
-macérât	keep	real word (macérat, cosmetics/pharmacy), accented variant standard
+macérât	merge:macérat	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real word (macérat, cosmetics/pharmacy), accented variant standard)
 regulierement	merge:régulièrement	missing accents
 attirante	merge:attirant	feminine/plural form of attirant
 diamanter	merge:diamanté	participle adjective diamanté is the majority form
@@ -22193,7 +22193,7 @@ fanboy	keep	established loan
 ipods	drop	brand name
 létranger	merge:étranger	elided fragment
 pein	merge:peine	fragment; peine is the majority form
-shônen	keep	established manga loan
+shônen	merge:shonen	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established manga loan)
 vandal	merge:vandale	vandale is the dictionary form for both genders; Vandal is the English/name spelling
 bld	drop	abbreviation of boulevard
 dentreprise	merge:entreprise	elided fragment of d'entreprise
@@ -22202,7 +22202,7 @@ lamer	merge:lamé	broken lemma; lamé is the largest real word among the forms (
 reconnaitront	merge:reconnaître	conjugated form, reform spelling
 sièger	merge:siéger	missing accent, conjugated forms
 amoxicillin	merge:amoxicilline	English form of an everyday medicine
-ch’ti	keep	established regional word
+ch’ti	merge:ch'ti	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established regional word)
 encastrabl	merge:encastrable	truncated form
 luxuriante	merge:luxuriant	feminine adjective
 performandre	merge:performant	non-word built from performante
@@ -22272,7 +22272,7 @@ jpense	merge:penser	elided fragment j'pense
 mgf	drop	abbreviation
 prsent	merge:présent	missing accents, garbled
 s'insulter	keep	pronominal verb with an entry of its own (guide v3.93; call 28) (was merge:insulter: reflexive filed under plain infinitive)
-shojo	keep	established loan (manga category), examples show the common noun
+shojo	merge:shôjo	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan (manga category), examples show the common noun)
 voplaît	merge:s'il vous plaît	web fragment of "s'il vous plaît", release unit on the list (call 9, 18)
 alpagas	merge:alpaga	plural
 boutonnée	merge:boutonner	feminine participle; no examples show the figurative adjective sense
@@ -22483,7 +22483,7 @@ ml	drop	unit symbol
 présidente	keep	feminine noun for people
 ios	drop	product name
 lol	keep	established French internet interjection (was drop: web abbreviation)
-teinter	merge:teinte	the noun teinte is the majority word; the verb teinter is logged for the lemmatiser
+teinter	split:teinter|teinte=teinte,Teinte	the noun teinte, filed under the verb, gets its own count; the verb keeps its forms (was keep: Real verb with ample forms of its own (teinté, teintée), despite noun teinte inflating it (was merge:teinte: the noun teinte is the majority word; the verb teinter is logged for the lemmatiser))
 luxembourg	pending-names	place name
 change	keep	real noun (taux de change) per the NOUN tag; verb forms logged for the lemmatiser
 violet	keep	real colour word
@@ -22902,7 +22902,7 @@ prun	merge:prune	fragment of prune
 extrudé	keep	lexicalised technical participle in common use (polystyrène extrudé)
 opportune	merge:opportun	feminine adjective form
 décorative	merge:décoratif	feminine adjective form
-rétroéclairé	keep	lexicalised participle in product usage
+rétroéclairé	merge:rétro-éclairé	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: lexicalised participle in product usage)
 arcueil	pending-names	place name
 ornée	merge:orné	feminine participle form
 tif	keep	colloquial French word for hair, with enough forms of its own (was drop: abbreviation/file format and slang fragment)
@@ -23479,7 +23479,7 @@ copywriter	keep	established loan for a job title (was drop: English word; French
 diligente	merge:diligent	feminine form
 enrobe	merge:enrober	conjugated form
 formationsplus	merge:formation	glued "Plus en détail" web artefact; content word obvious (call 18)
-hadîth	keep	established Arabic loan
+hadîth	merge:hadith	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established Arabic loan)
 kétoconazole	drop	specialist drug name
 mene	merge:mener	unaccented "mène" (menes = mènes), accent merge
 mémory	drop	English/brand
@@ -23568,7 +23568,7 @@ s'effondrer	keep	pronominal verb with an entry of its own (guide v3.93; call 28)
 assassin	keep	real noun; feminine assassine is a form of it
 mademoiselle	keep	real word with its own lemma; Melle/plurals are forms
 boite	merge:boîte	missing circumflex
-s'emparer	merge:emparer	pronominal verbs are filed under the plain infinitive (was keep: pronominal verb with an entry of its own (guide v3.93; call 28) (was merge:emparer: pronominal verb filed under plain infinitive))
+s'emparer	keep	pronominal verb with an entry of its own (guide v3.93; call 28) (was merge:emparer: pronominal verbs are filed under the plain infinitive (was keep: pronominal verb with an entry of its own (guide v3.93; call 28) (was merge:emparer: pronominal verb filed under plain infinitive)))
 semi	keep	real word (un semi) with its own forms (was drop: prefix fragment, ad-hoc compounds (semis is a different word))
 vive	keep	interjection (vive le...), established word form
 macro	keep	everyday clipping (macro, programming/photo)
@@ -24132,7 +24132,7 @@ appetit	merge:appétit	missing accent
 différentiation	keep	separate headword from différenciation (was merge:différenciation: variant spelling)
 ladministration	merge:administration	elided fragment
 simpa	merge:sympa	misspelling/variant
-anticorruption	keep	standard prefixed French (call 6)
+anticorruption	merge:anti-corruption	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard prefixed French (call 6))
 conjonctive	keep	real noun (eye membrane) shown in the examples; a different word from conjonctif
 kot	keep	Belgian word (call 12)
 sannois	pending-names	small town and surname (call 22)
@@ -24379,7 +24379,7 @@ virtualisés	merge:virtualiser	plural of a non-lexicalised participle ("serveurs
 companie	merge:compagnie	misspelling
 différentesplus	merge:différent	glued token, différentes + "Plus (d'infos)"; content word obvious (call 18)
 guar	keep	real noun (gomme de guar) (was drop: specialised foreign word)
-kpop	keep	established loan
+kpop	merge:k-pop	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 maximisez	merge:maximiser	conjugated form
 plastoc	keep	everyday slang clipping of plastique
 récupèrer	merge:récupérer	wrong accent
@@ -24618,7 +24618,7 @@ dq	drop	two-letter code
 electoral	merge:électoral	accent merge, unaccented spelling of électoral
 evere	pending-names	Brussels municipality
 fati	drop	first name
-flash-ball	keep	standard French word for the police weapon, widely used
+flash-ball	merge:flashball	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard French word for the police weapon, widely used)
 gdm	drop	minor organisation
 gisi	drop	low diversity, unknown acronym
 goretex	drop	brand
@@ -24641,7 +24641,7 @@ ppcr	drop	specialist acronym (civil service scheme)
 pubg	drop	video game title
 quine	keep	common word for lotto/bingo game in examples
 roquebrune-sur-argen	pending-names	town, cut-off lemma (Roquebrune-sur-Argens)
-r’n’b	keep	established music genre loan
+r’n’b	merge:rnb	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established music genre loan)
 sfaxien	keep	demonym of Sfax, a city of over 100,000 (calls 14/23); the club inflation is logged (call 13)
 snel	drop	surname/organisation, not a French word
 sponge	drop	English word not established in French
@@ -24714,7 +24714,7 @@ can-am	drop	brand/racing series
 choke	drop	English word, specialist hunting term not established
 cmg	drop	unknown company acronym
 corallique	drop	single-document, specialist term
-cyber-harcèlement	keep	standard French compound, outside shop text
+cyber-harcèlement	merge:cyberharcèlement	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard French compound, outside shop text)
 demi-dieux	merge:demi-dieu	plural of demi-dieu, standard hyphenated noun
 dkv	drop	company/brand acronym
 dvi-d	drop	technical connector term, shop text
@@ -24736,7 +24736,7 @@ mipim	drop	trade-fair event name
 moyen-oriental	keep	standard hyphenated adjective
 okcupid	drop	website/app brand
 païs	drop	not French spelling, name fragment
-piou-piou	keep	real French word for soldier/chick sound
+piou-piou	merge:pioupiou	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real French word for soldier/chick sound)
 pockemul	drop	software name
 pro-gbagbo	drop	ad-hoc political compound with a person's name
 quatre-vingt-dix-neuvième	drop	ordinal above 30
@@ -24862,7 +24862,7 @@ suggest	drop	English word, not established in French
 tailli	merge:taillis	Broken lemma; taillis is the real noun (copse)
 tigra	drop	Car model name (Opel Tigra)
 trinité-sur-mer	pending-names	Place name (commune)
-ultra-libéralisme	keep	Standard French prefixed compound, not shop text
+ultra-libéralisme	merge:ultralibéralisme	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Standard French prefixed compound, not shop text)
 vinicol	merge:vinicole	Broken lemma; adjective vinicole
 wba	drop	Boxing body acronym, specialist
 yarn	drop	English word/name, not established in French
@@ -24900,7 +24900,7 @@ jcpoa	drop	technical acronym, specialist
 kamishibaï	keep	Japanese storytelling theatre, established loanword in French education
 lax	drop	airport code
 lig	drop	fragment/name
-mah-jong	keep	real word, standard hyphenated spelling
+mah-jong	merge:mahjong	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real word, standard hyphenated spelling)
 matricul	merge:matricule	cut-off lemma, forms are matricule(s)
 mi-mollet	keep	standard French compound (mi-mollet) used in fashion
 misakki	drop	low diversity, name/spam
@@ -25037,7 +25037,7 @@ multiverse	drop	English, game name
 oiiq	drop	minor professional order acronym (Quebec nurses), specialist
 paladru	pending-names	lake/village place name
 percentile	keep	real statistical term used in French
-play-back	keep	established loan
+play-back	merge:playback	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 porte-encen	merge:porte-encens	truncated lemma; porte-encens is the word
 pré-assemblé	merge:préassembler	hyphenated participle form of préassembler (was drop: ad-hoc prefixed shop-text compound)
 rageu	merge:rageux	forms all rageux; the standard form of the word (slang adjective)
@@ -25099,7 +25099,7 @@ mech	drop	foreign vaping jargon
 metasploit	drop	software product
 mini-maison	drop	ad-hoc compound
 moko	drop	names (dog, film character)
-multi-sport	keep	standard prefixed compound
+multi-sport	merge:multisport	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard prefixed compound)
 naturalia	drop	brand
 nva	drop	acronym, call A (was keep: N-VA, Belgian parliamentary party (calls 1 and 2))
 oip	drop	minor organisation
@@ -25296,7 +25296,7 @@ enseignant-e-s	merge:enseignant	Inclusive-writing spelling of enseignant
 fazer	drop	Yamaha model name / Portuguese verb, not French
 framing	drop	English term not established in French
 gay-friendly	keep	Established loan in French usage
-gri-gri	keep	Real French word (grigri, amulet), standard hyphenated spelling
+gri-gri	merge:grigri	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Real French word (grigri, amulet), standard hyphenated spelling)
 hdz	drop	Foreign political party (Croatia), not French
 implantabl	merge:implantable	Cut-off lemma, texts write implantables
 jdle	drop	Minor publication
@@ -25365,7 +25365,7 @@ regia	drop	Latin species epithet/Italian name, not French
 résumér	merge:résumer	broken lemma; forms are résumé, but verb/noun... see question
 santé-sécurité	drop	ad-hoc web compound of two listed words
 short-list	keep	established loan (shortlist) in French
-speed-dating	keep	established loan
+speed-dating	merge:speed dating	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 swell	drop	English word/brand, not established
 thémi	drop	cut-off lemma of Thémis, a journal title/name
 tricky	drop	English word, used as a name
@@ -25554,11 +25554,11 @@ xxxxxx	drop	placeholder token
 élèves-ingénieur	merge:élève-ingénieur	plural compound, citation form
 actinide	keep	real chemistry word known in schooling
 akai	drop	brand
-antimalware	keep	established computing term (was drop: English-style technical/product term)
-auto-contrôle	keep	standard hyphenated word (auto-contrôle), real French noun
+antimalware	merge:anti-malware	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established computing term (was drop: English-style technical/product term))
+auto-contrôle	merge:autocontrôle	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard hyphenated word (auto-contrôle), real French noun)
 baka	drop	Japanese/slang name-like token, no French example
 beac	drop	Central African regional bank acronym, specialist body (not national)
-bio-informatique	keep	real hyphenated word (bioinformatique variant), standard noun
+bio-informatique	merge:bioinformatique	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word (bioinformatique variant), standard noun)
 bozo	drop	mainly a first name in the examples (was keep: common informal word (bozo), everyday use)
 cannellonis	keep	common food word (cannelloni), capitalised only from recipe headings
 cdpq	keep	famous Quebec public body (Caisse de dépôt et placement du Québec), call 2
@@ -25825,7 +25825,7 @@ nowel	drop	no examples; name or joke spelling, merge into noël not evidenced
 opah	drop	specialist acronym (housing improvement scheme)
 panurge	drop	character name, even in the set phrase "mouton de Panurge" (was keep: common-noun use in "mouton de Panurge" idiom)
 phaser	drop	English/sci-fi word, not established in French
-post-doctoral	keep	standard French hyphenated adjective
+post-doctoral	merge:postdoctoral	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard French hyphenated adjective)
 péri-scolaire	merge:périscolaire	standard spelling is unhyphenated
 rameal	merge:rameau	broken lemma, forms are rameaux
 reves	merge:rêve	accentless spelling of rêves
@@ -25948,7 +25948,7 @@ amico	drop	surname/stage name
 anti-criminalité	keep	standard compound (brigade anti-criminalité, BAC) used outside shop text
 aqpa	drop	minor organisation
 asphodèle	keep	common plant word, shows in examples
-auto-partage	keep	standard hyphenated noun (carsharing)
+auto-partage	merge:autopartage	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard hyphenated noun (carsharing))
 backer	drop	English word not established
 bouil	merge:bouille	lemma cut off; form is bouille (noun, face)
 cadi	keep	common word (qadi/cadi judge), minority name use
@@ -25980,7 +25980,7 @@ otp	drop	technical acronym
 phar	drop	fragment, cut mid-word
 plenty	drop	English word, not established
 potato	drop	English word, not established
-pré-établi	keep	real hyphenated word, standard spelling variant (préétabli)
+pré-établi	merge:préétabli	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word, standard spelling variant (préétabli))
 qubec	merge:québec	accent lost, Québec
 reglements	merge:règlement	unaccented plural of règlement
 sabi	drop	name/foreign token
@@ -26111,7 +26111,7 @@ zeitgeist	drop	German word, not established as French (was keep: established loa
 afmps	keep	Belgian national medicines agency, the counterpart of ANSM (call 2)
 amino	drop	foreign/prefix fragment, no examples
 anglicane	merge:anglican	feminine adjective, masculine singular
-anti-social	keep	standard French prefixed compound
+anti-social	merge:antisocial	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard French prefixed compound)
 asnl	drop	football club
 awt	drop	technical acronym (Java)
 bas-âge	drop	hyphen only glues bas and âge, as in "en bas âge" (was keep: standard hyphenated noun (en bas âge))
@@ -26139,7 +26139,7 @@ homestead	drop	English word/name
 hypochondre	merge:hypocondre	variant spelling (was keep: real French word, noun/adjective despite verb tag)
 ilo	drop	acronym/name, not a French word
 juillet-septembre	drop	ad-hoc date range compound
-lampe-torche	keep	real French word, standard hyphenated spelling
+lampe-torche	merge:lampe torche	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real French word, standard hyphenated spelling)
 lfh	drop	federation/league acronym (call A) (was keep: national handball league (call 16))
 lotta	drop	first name
 marvelous	drop	English word/brand
@@ -26156,7 +26156,7 @@ ondulée	merge:ondulé	feminine adjective filed under wrong form
 padirac	pending-names	place name (gouffre/village)
 physali	merge:physalis	citation form is physalis, the real word
 porte-serviette	merge:porte-serviettes	singular -serviette is the reform spelling; traditional form is porte-serviettes
-pré-adolescent	keep	real hyphenated word, standard French
+pré-adolescent	merge:préadolescent	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word, standard French)
 rhc	drop	specialist acronym/news agency (Radio Habana Cuba), not famous
 rtk	drop	technical acronym/unknown
 shipsta	drop	brand, one document
@@ -26184,7 +26184,7 @@ bpe	drop	technical acronym
 cardio-pulmonaire	keep	real hyphenated medical adjective
 cecr	drop	abbreviation (was keep: CEFR acronym that learners meet routinely with levels (A1–C2), like DELF/DALF)
 chora	pending-names	place name (Chora Sfakion, Chora Mykonos)
-combi-short	keep	ordinary fashion noun with a standard hyphenated spelling (was drop: shop-text compound)
+combi-short	merge:combishort	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: ordinary fashion noun with a standard hyphenated spelling (was drop: shop-text compound))
 corsi	drop	surname, no common sense
 cuevas	drop	surname/Spanish word, not French
 dcm	drop	technical acronym
@@ -26238,7 +26238,7 @@ wwoofing	keep	established loan for farm volunteering (was drop: brand/organisati
 zrr	drop	technical acronym (zone de revitalisation rurale), specialist only
 acse	drop	minor agency acronym (ACSE), no examples of common use
 altruist	merge:altruiste	only plural "altruistes" seen; adjective altruiste
-anti-patinage	keep	standard automotive term (traction control), not just shop text (was drop: shop-text/technical compound)
+anti-patinage	merge:antipatinage	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard automotive term (traction control), not just shop text (was drop: shop-text/technical compound))
 atylia	drop	brand/company name
 bajo	drop	Spanish word, film title
 beaujon	drop	hospital/person name, not a learner word
@@ -26485,7 +26485,7 @@ gipa	drop	specialist acronym, few documents
 goals	drop	English word, only in "stretch goals"
 has-been	keep	established loan in French
 hts	drop	company/technical acronym
-inch'allah	keep	established interjection
+inch'allah	merge:inchallah	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established interjection)
 interarme	merge:interarmes	lemma cut off; the invariable adjective is interarmes
 isu	drop	minor acronym of a master's specialty
 kitten	drop	English word, fictional character
@@ -26565,7 +26565,7 @@ vaporeu	merge:vaporeux	masculine singular is vaporeux; lemma cut off
 wcw	drop	acronym/brand, foreign
 ésavl-arbal	drop	garbled all-caps heading fragment in 2 documents
 anap	drop	minor agency, specialist body
-anti-microbien	keep	standard French prefixed adjective
+anti-microbien	merge:antimicrobien	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard French prefixed adjective)
 archicad	drop	software brand
 assisteur	keep	real French noun for an assistance provider (was drop: rare jargon, few documents)
 avallonnais	drop	small-town demonym (Avallon, ~6,000 people; calls 14, 23)
@@ -26674,7 +26674,7 @@ zelko	drop	surname
 abes	drop	minor public agency (specialist)
 aipr	drop	technical acronym
 angeline	drop	first name
-après-coup	keep	real hyphenated word (après coup, psychoanalytic noun)
+après-coup	merge:après coup	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word (après coup, psychoanalytic noun))
 ashwagandha	keep	established name of a medicinal plant (was drop: rare herbal supplement name, shop text)
 banker	drop	English word, mostly Coldwell Banker brand
 bisousrépondresupprimerréponse	drop	glued blog comment junk
@@ -26773,7 +26773,7 @@ non-dualité	keep	standard prefixed compound, real philosophical term
 nudge	keep	established loan in French dictionaries (was drop: behavioural-economics jargon, not established as an ordinary French word (was keep: established loan in behavioural economics, examples show common use))
 olt	pending-names	river Olt / place name part (Saint-Geniez-d'Olt)
 opendata	drop	English web compound, not established as one word
-pan-européen	keep	standard prefixed adjective, real word outside shop text
+pan-européen	merge:paneuropéen	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard prefixed adjective, real word outside shop text)
 pitchoun	keep	real Provençal-origin French colloquial word (small child), examples show common use
 presse-étoupe	keep	real technical noun, standard hyphenated spelling
 préjudiciell	merge:préjudiciel	cut-off lemma, texts write préjudicielles (préjudiciel)
@@ -26887,7 +26887,7 @@ hdg	drop	unexplained acronym, no examples
 hpl	drop	technical acronym, shop text
 inferna	merge:infernal	feminine plural of infernal
 jiraya	drop	fictional character name
-k-bis	keep	everyday French business-registration document
+k-bis	merge:kbis	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: everyday French business-registration document)
 kuni	drop	title fragment/name
 lidentité	merge:identité	glued l'identité
 magica	drop	name/brand, part of place-promo text
@@ -27024,7 +27024,7 @@ gaap	drop	technical acronym
 gourma	pending-names	region/place name in Mali
 gsrl	drop	code/acronym
 hand-ball	merge:handball	variant spelling of handball
-hors-service	keep	real hyphenated adjective
+hors-service	merge:hors service	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated adjective)
 hétérosexuell	merge:hétérosexuel	citation, feminine plural
 improve	drop	English
 jld	drop	specialist acronym
@@ -27035,7 +27035,7 @@ long-temps	merge:longtemps	old spelling of longtemps
 lrft	drop	code, one document
 mandorle	keep	art-history noun (was drop: counts are the brand La Mandorle; the art-history sense is rare)
 means	drop	English
-micro-brasserie	keep	standard hyphenated compound (microbrasserie), everyday word; hyphen is a normal spelling
+micro-brasserie	merge:microbrasserie	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard hyphenated compound (microbrasserie), everyday word; hyphen is a normal spelling)
 montplaisir	pending-names	place/neighbourhood name (Montplaisir, Grenoble/Lyon); also a surname, names list decides
 # round 10 (cascade)
 mpl	drop	minor acronym, no examples
@@ -27079,7 +27079,7 @@ anson	drop	surname/name
 antic	drop	name/fragment
 apétit	merge:appétit	misspelling of appétit
 astérisme	keep	real astronomy word, in ordinary French vocabulary
-auto-promotion	keep	standard hyphenated noun
+auto-promotion	merge:autopromotion	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard hyphenated noun)
 azay-le-rideau	pending-names	town name
 badland	drop	mostly names/English, not established French
 bazzill	drop	brand (scrapbooking paper)
@@ -27197,7 +27197,7 @@ milfs	drop	adult web-spam jargon
 muett	merge:muet	feminine forms filed under broken lemma; masculine singular is muet
 nadaud	drop	surname; no known town for call 22
 niortaise	keep	demonym of Niort (about 60,000 people) is a small town, so drop per call 14
-néo-colonialisme	keep	real hyphenated French noun, standard spelling
+néo-colonialisme	merge:néocolonialisme	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated French noun, standard spelling)
 ogec	drop	minor organisation (Catholic school management body)
 overnight	drop	English, not established in French
 passereal	merge:passereau	plural passereaux filed under broken lemma; bird noun
@@ -27410,7 +27410,7 @@ dyneema	drop	brand name of fibre
 ekwateur	drop	company brand
 epilogue	merge:épilogue	Missing accent (was keep: common French word, everyday sense)
 europea	drop	foreign (Spanish/Latin) form, brand/name use, not French
-fausse-couche	keep	ordinary word for miscarriage (was drop: standard spelling is spaced; the hyphen only glues two listed words (call 21))
+fausse-couche	merge:fausse couche	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: ordinary word for miscarriage (was drop: standard spelling is spaced; the hyphen only glues two listed words (call 21)))
 ffxiii	drop	video game title code
 formatter	drop	English word/software term, not established
 gau	drop	name/acronym, not a learner word
@@ -27769,7 +27769,7 @@ vdn	drop	local road abbreviation (Voie de dégagement nord), not learnable
 vpl	drop	unclear acronym, no examples
 wawa	drop	name/onomatopoeia, no common sense shown
 wlm	drop	software brand acronym (Windows Live Messenger)
-ébola	keep	well-known disease name in everyday news use
+ébola	merge:ebola	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: well-known disease name in everyday news use)
 a-z	drop	hyphenated web fragment
 acca	drop	minor body acronym (hunting association), local
 aful	drop	minor organisation acronym
@@ -27971,7 +27971,7 @@ information-documentation	drop	Hyphenated glue of two words, a curriculum/label 
 ioc	drop	English acronym (IOC), not French usage; French form is CIO
 # round 11 (cascade)
 jamboree	keep	common noun (scout gathering), used in French
-ju-jitsu	keep	real sport word, standard hyphenated spelling
+ju-jitsu	merge:jujitsu	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real sport word, standard hyphenated spelling)
 laghouat	pending-names	Algerian city
 leb	drop	unclear acronym/name, no evidence
 lgpl	drop	technical software licence acronym
@@ -28176,7 +28176,7 @@ pis-aller	keep	real hyphenated French noun
 porcinet	drop	mostly the character Piglet, as the capitals and both examples show; the common sense is rare (was keep: common word (piglet), also Winnie character but common sense in use)
 post-hardcore	drop	music-genre jargon compound
 prophet	drop	English word/name, not French
-pré-traitement	keep	standard French noun, hyphenated spelling
+pré-traitement	merge:prétraitement	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard French noun, hyphenated spelling)
 recommandécouleur	drop	glued web token, one document
 rrh	drop	specialist HR acronym
 saitek	drop	brand
@@ -28268,7 +28268,7 @@ pear	drop	English word/acronym
 pleasant	drop	English word/place name
 porte-filtre	keep	real compound noun (coffee and photo filter holder), standard spelling
 praga	drop	brand/foreign name
-prud'hommes	keep	conseil de prud'hommes, familiar institution word
+prud'hommes	merge:prud'homme	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: conseil de prud'hommes, familiar institution word)
 préformage	drop	specialist term, low diversity
 recouvrance	pending-names	Brest district; common word rare
 saarinen	drop	surname
@@ -28358,7 +28358,7 @@ otbba	drop	single-document acronym, unknown
 outreach	drop	English, not established in French
 pataterie	drop	restaurant chain (was keep: real word (chip shop, Belgian/northern French), examples show common use)
 pdie	drop	unknown acronym, no examples
-pit-bull	keep	established loan, real hyphenated word
+pit-bull	merge:pitbull	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan, real hyphenated word)
 premieres	merge:premier	all-caps unaccented spelling of première(s), feminine plural of premier
 pré-industriel	keep	real standard hyphenated adjective
 qr-code	keep	established everyday term
@@ -28439,8 +28439,8 @@ phev	drop	technical acronym
 plank	drop	English word/software name
 prn	drop	unclear acronym
 psych	drop	English clipping, not established
-queue-de-cheval	keep	standard hyphenated hairstyle noun
-re-création	keep	real noun, distinct from récréation (was drop: ad-hoc hyphenated compound)
+queue-de-cheval	merge:queue de cheval	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard hyphenated hairstyle noun)
+re-création	merge:recréation	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real noun, distinct from récréation (was drop: ad-hoc hyphenated compound))
 rgs	drop	specialist acronym
 rugged	drop	English word/brand
 sauteus	merge:sauteur	sauteuses is the feminine plural of sauteur
@@ -28629,7 +28629,7 @@ poitevin	keep	demonym of a major historical region (call 14)
 vallonner	merge:vallonné	all the main forms are the adjective vallonné (was keep: valid infinitive; the vallonné forms are lexicalised)
 balinais	keep	demonym of a well-known island and province (call 14)
 ioder	merge:iodé	forms are the adjective iodé (was keep: valid infinitive; the iodé forms are lexicalised)
-coauteur	keep	standard spelling in current dictionaries
+coauteur	merge:co-auteur	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard spelling in current dictionaries)
 filant	keep	listed adjective (étoile filante) (was merge:filer: non-lexicalised participle form)
 sellier	keep	real word (saddler) with lowercase majority; the name uses are logged
 carabin	drop	counts are mainly the Carabins sports team and carabine; the student sense is rare (was merge:carabine: majority word and examples show carabine; carabin and Carabins are logged for the lemmatiser)
@@ -28948,7 +28948,7 @@ auss	merge:aussi	truncated fragment
 bienplus	drop	web artefact
 bôme	keep	real nautical noun, examples show the common word
 chaqu	merge:chaque	truncated fragment
-s'agir	merge:agir	pronominal verbs are filed under the plain infinitive (was keep: pronominal verb with an entry of its own (guide v3.93; call 28) (was merge:agir: pronominal verb filed under the plain infinitive; elided fragment))
+s'agir	keep	pronominal verb with an entry of its own (guide v3.93; call 28) (was merge:agir: pronominal verbs are filed under the plain infinitive (was keep: pronominal verb with an entry of its own (guide v3.93; call 28) (was merge:agir: pronominal verb filed under the plain infinitive; elided fragment)))
 axer	keep	real verb; AXA inflation to be logged for the lemmatiser (call 13)
 licencier	keep	real verb
 présidentielle	keep	lexicalised elliptical noun (la présidentielle)
@@ -29409,7 +29409,7 @@ méli	drop	fragment or name, as in Méli-Mélo
 obu	merge:obus	broken singular back-formation; counted text is almost all obus
 prédecesseur	merge:prédécesseur	misspelling
 réglab	merge:réglable	truncated form; almost all counts are réglables
-teambuilding	keep	established loan in business French
+teambuilding	merge:team-building	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan in business French)
 vinexpo	drop	trade-fair name
 étreint	merge:étreinte	the form is the feminine noun étreinte, wrongly filed as an adjective
 blafarder	merge:blafard	adjective wrongly filed as a verb
@@ -29464,7 +29464,7 @@ affligeante	merge:affligeant	feminine form
 associativre	merge:associatif	garbled token, written associative (feminine of associatif)
 carbonée	merge:carboné	feminine form
 chére	merge:cher	feminine adjective misspelt (chère); masculine is cher
-coresponsable	keep	standard spelling (was merge:corresponsable: variant spelling)
+coresponsable	merge:co-responsable	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard spelling (was merge:corresponsable: variant spelling))
 décontract	keep	everyday clipping of décontracté, call 5
 exhorbitant	merge:exorbitant	misspelling of exorbitant
 ghassoul	keep	established loan (Moroccan clay used in cosmetics)
@@ -29538,7 +29538,7 @@ sott	merge:sot	sottes/sotte are forms of sot; SOTT is a site name
 trippant	keep	Quebec slang adjective, established there (call 12)
 vigeur	merge:vigueur	misspelling of vigueur
 émojis	merge:émoji	plural form
-anticancer	keep	standard French adjective; the VERB tag doesn't change the decision
+anticancer	merge:anti-cancer	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard French adjective; the VERB tag doesn't change the decision)
 batîment	merge:bâtiment	misspelling of bâtiment
 canalisé	merge:canaliser	non-lexicalised participle
 chevêche	keep	real word (the little owl); the tag doesn't change the decision
@@ -29621,7 +29621,7 @@ hydrojet	keep	Generic spa term in the examples, not a brand use.
 kystes	merge:kyste	Plural.
 martiner	drop	Surname Martinez and first names, not a word.
 momentaner	merge:momentané	Lemma built wrongly from the adjective momentané.
-oneshot	keep	Established loan (one-shot in comics and tabletop roleplaying).
+oneshot	merge:one-shot	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Established loan (one-shot in comics and tabletop roleplaying).)
 phenom	drop	Foreign word and brand (aircraft model), not an established loan.
 prem's	keep	everyday slang clipping of premier (call 5)
 quimpérois	drop	Demonym of a small town (about 63,000 people).
@@ -29757,7 +29757,7 @@ résid	drop	fragment
 tois	merge:toiser	conjugated form of toiser
 webcast	keep	established loan
 étuérir	merge:étui	not a word, forms are étuis
-bénéf	keep	everyday clipping (bénef variant)
+bénéf	merge:bénef	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: everyday clipping (bénef variant))
 comptesplus	drop	web artefact
 démolisser	merge:démolir	nonexistent verb, forms of démolir
 fibro	keep	clipping of fibrociment, not brand-only
@@ -29799,7 +29799,7 @@ gaché	merge:gâcher	misspelling of the participle gâché
 iranienne	merge:iranien	feminine form of demonym
 malodorante	merge:malodorant	feminine adjective form
 obstinent	merge:obstiner	conjugated form (s'obstiner filed under the plain infinitive)
-postbac	keep	standard word for post-baccalauréat, though tagged verb
+postbac	merge:post-bac	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard word for post-baccalauréat, though tagged verb)
 rapée	merge:râpé	feminine participle with missing accent
 régénère	merge:régénérer	conjugated form
 sourcés	merge:sourcer	plural participle with no lexicalised meaning; merge to the verb
@@ -30007,7 +30007,7 @@ lester	keep	verb lester (lesté, lestée) is the majority; "Lester" name inflate
 stratifier	merge:stratifié	forms are mainly the lexicalised adjective stratifié (was keep: real verb; forms are mostly the lexicalised adjective stratifié, as in "parquet stratifié")
 sectorielle	merge:sectoriel	feminine adjective
 ressurgir	merge:resurgir	variant spelling
-nourri	merge:nourrir	non-lexicalised participle, only "nourris" attested
+nourri	keep	Listed adjective with its own sense (des tirs nourris, des échanges nourris) (was merge:nourrir: non-lexicalised participle, only "nourris" attested)
 entendeur	keep	real noun, though used almost only in "à bon entendeur"
 bée	keep	adjective of "bouche bée", its own headword (was merge:béer: frozen participle of béer (bouche bée))
 sarcelle	keep	ordinary noun (teal) (was pending-names: "Sarcelles" is the town; the examples show no bird)
@@ -30271,7 +30271,7 @@ pichenette	keep	real word
 poussage	keep	real noun (pushing; navigation par poussage), attested in the example
 quadras	merge:quadra	plural of the clipping quadra
 retranscrir	merge:retranscrire	misspelt infinitive
-sidecar	keep	established loan
+sidecar	merge:side-car	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 sérial	merge:serial	accented variant of the loan serial (film serial), shown in the example
 tortellini	keep	established food loan
 webisode	keep	established loan
@@ -30357,7 +30357,7 @@ bondage	keep	loan in French use
 stupéfaire	keep	lexicalised participle (stupéfait)
 exclu	keep	lexicalised participle/noun
 subwoofer	keep	established loan
-aérospatiale	merge:aérospatial	Mostly the feminine of the adjective (was keep: noun l'aérospatiale (the industry) in all the examples)
+aérospatiale	keep	the noun "l'aérospatiale" is a headword in its own right (was merge:aérospatial: Mostly the feminine of the adjective (was keep: noun l'aérospatiale (the industry) in all the examples))
 coaché	merge:coacher	non-lexicalised participle
 mondaine	merge:mondain	feminine form; the adjective use is the majority
 longboard	keep	established loan
@@ -30365,7 +30365,7 @@ mancunien	keep	demonym of a well-known city (Manchester)
 batiste	keep	fabric noun, examples show the common word
 canut	keep	Common noun for Lyon silk workers; regional but standard French
 aixois	keep	Demonym of Aix-en-Provence (city over 100,000), calls 14 and 23
-babyfoot	keep	Common spelling of the word, attested as a noun; no rule forces a merge
+babyfoot	merge:baby-foot	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Common spelling of the word, attested as a noun; no rule forces a merge)
 crooner	keep	Established English loan; the noun forms are what count, the VERB tag is logged for the lemmatiser
 estampillé	merge:estampiller	Non-lexicalised participle
 trébuchant	merge:trébucher	Participle, only frozen in a set phrase
@@ -30647,7 +30647,7 @@ accueilplus	drop	web artefact, glued brand/menu text
 avecque	merge:avec	archaic variant spelling of avec; merge into the standard form
 cadastré	keep	lexicalised participle/adjective (terrain cadastré, parcelle cadastrée)
 chesneau	pending-names	surname and also a rare common word (young oak/chêne); names list decides
-d'urgence	merge:urgence	elided phrase, content word urgence (was keep: multi-word release unit ("d'urgence", urgently), not broken)
+d'urgence	keep	fixed phrase the lemmatiser returns whole; the labelling guide and the hand-labelled sentences give it an entry of its own (was merge:urgence: elided phrase, content word urgence (was keep: multi-word release unit ("d'urgence", urgently), not broken))
 découvez	merge:découvrir	misspelling of découvrez, inflected form of découvrir
 entrevues	merge:entrevue	plural of entrevue
 fise	drop	acronym
@@ -30723,7 +30723,7 @@ broyé	merge:broyer	ordinary participle uses ("broyé et conservé", "piment bro
 ambrer	merge:ambré	adjective filed under a verb-like infinitive; lemma broken
 assaisonné	merge:assaisonner	ordinary participle uses
 oenologique	merge:œnologique	missing ligature
-intramuros	keep	Latin loan used as adverb/adjective; the hyphenated form is not a listed unit, so it is judged as a word
+intramuros	merge:intra-muros	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Latin loan used as adverb/adjective; the hyphenated form is not a listed unit, so it is judged as a word)
 shôjo	keep	established manga loan
 découvrable	keep	real adjective; the unaccented form is only a variant spelling
 carolo	keep	demonym of Charleroi (about 200k people), call 14
@@ -31005,7 +31005,7 @@ parcque	merge:parce que	misspelling of a release unit
 poour	merge:pour	misspelling
 prsentation	merge:présentation	missing letter, misspelling
 resortir	merge:ressortir	misspelling of ressortir
-rétrogaming	keep	established gaming loan, naturalised spelling
+rétrogaming	merge:retrogaming	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established gaming loan, naturalised spelling)
 smala	keep	French slang word, in dictionaries
 sécrété	merge:sécréter	non-lexicalised participle
 tripier	keep	real word (tripe trade, "produits tripiers")
@@ -31478,7 +31478,7 @@ intellectual	drop	English, not established
 jat	drop	minor name/ethnic group acronym, not learner vocabulary
 juan-les-pins	pending-names	place name (resort town)
 karr	drop	surname
-kilowatt-heure	keep	real hyphenated unit noun in everyday use (electricity bills)
+kilowatt-heure	merge:kilowattheure	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated unit noun in everyday use (electricity bills))
 laval-sur-doulon	pending-names	place name (commune)
 lits-bébé	drop	shop-text plural compound (lit bébé)
 ludix	drop	brand/name
@@ -31591,7 +31591,7 @@ e-cloth	drop	brand, one document, English
 encounter	drop	English word not established
 engouffrar	merge:engouffrer	conjugated form (engouffra) of engouffrer
 escuyer	drop	archaic spelling/surname, low diversity
-ex-æquo	keep	real hyphenated French expression
+ex-æquo	merge:ex-aequo	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated French expression)
 exportabl	merge:exportable	cut-off lemma, forms are exportables
 fha	drop	US housing agency acronym
 flavor	drop	English word not established
@@ -31894,7 +31894,7 @@ enp	drop	minor acronym
 esiee	drop	engineering school, not nationally famous grande école
 extra-judiciaire	merge:extrajudiciaire	hyphenated variant of the standard extrajudiciaire
 faux-filet	keep	real French word (cut of beef), standard hyphen
-food-truck	keep	established loan
+food-truck	merge:foodtruck	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 friendship	drop	English, mostly titles/names
 fusilli	keep	pasta name used as a common noun
 gel-crème	keep	standard cosmetics compound (was drop: shop-text compound)
@@ -32028,7 +32028,7 @@ faca	drop	Acronym of Central African armed forces, specialist
 fistula	drop	Latin word, medical jargon in few documents
 fluxbb	drop	Software product
 fone	drop	Non-French token, Portuguese/English in shop text
-france-info	keep	Famous national broadcaster
+france-info	merge:franceinfo	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Famous national broadcaster)
 fts	drop	Technical acronym, specialists only
 garde-chasse	keep	Real hyphenated French noun
 genere	merge:générer	unaccented verb form (se génère); minority "Genere :" menu use is an Italian/misspelt genre
@@ -32426,7 +32426,7 @@ vétérinaires	merge:vétérinaire	plural of vétérinaire; examples show common
 wotlk	drop	game abbreviation
 xtc	drop	band/drug slang acronym, not everyday word
 ypf	drop	company brand (Argentine oil)
-à-peu-près	keep	real noun (un à-peu-près), standard hyphenation
+à-peu-près	merge:à peu près	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real noun (un à-peu-près), standard hyphenation)
 abacus	drop	name or brand; the French word is abaque or boulier
 addicted	drop	English word not established in French
 affective	merge:affectif	examples show the French feminine (sciences affectives) under a capitalised heading
@@ -32457,7 +32457,7 @@ dcmp	drop	minor acronym
 dmr	drop	technical radio acronym
 dra	drop	abbreviation or fragment
 dépecér	merge:dépecer	participle of dépecer, broken lemma
-ee-lv	keep	Nationally known parliamentary party (was drop: acronym/party abbreviation (call A) (was keep: parliamentary party (Europe Écologie Les Verts)))
+ee-lv	merge:eelv	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Nationally known parliamentary party (was drop: acronym/party abbreviation (call A) (was keep: parliamentary party (Europe Écologie Les Verts))))
 entrepriseplu	drop	web template text
 ex-miss	drop	ad-hoc ex- compound
 fain	drop	surname, rare common sense
@@ -32716,7 +32716,7 @@ seron	drop	surname, no common sense
 shq	drop	Quebec housing agency, specialist/regional body (Société d'habitation du Québec)
 savagnin	keep	grape variety/Jura wine, common noun for the wine or grape
 segunda	drop	Spanish league name, not French
-sex-toy	keep	established loan met in ordinary reading
+sex-toy	merge:sextoy	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan met in ordinary reading)
 skfk	drop	single-document code, low diversity
 schilling	keep	ordinary French noun for the former Austrian currency (was drop: mostly capitalised name; currency sense is rare (was keep: former Austrian currency, common noun))
 semi-naturel	drop	ad-hoc prefixed compound (call 6)
@@ -33460,7 +33460,7 @@ tourel	merge:tourelle	fragment of tourelle, lemma broken
 valeure	merge:valeur	misspelling of valeur
 zener	drop	eponym (Zener diode), name/specialist term
 aigü	merge:aigu	1990-reform spelling of aigu
-antigouvernemental	keep	standard prefixed adjective (call 6)
+antigouvernemental	merge:anti-gouvernemental	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard prefixed adjective (call 6))
 beffrois	merge:beffroi	plural form
 busserole	keep	real common plant noun (bearberry), used in products
 capacitive	merge:capacitif	feminine adjective form
@@ -33747,7 +33747,7 @@ trainspotting	drop	title of work
 tspt	drop	specialist acronym
 uninstall	drop	English, not established in French
 valacyclovir	drop	specialist drug name, few documents
-vidéo-clip	keep	real hyphenated word
+vidéo-clip	merge:vidéoclip	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word)
 vixen	drop	English/brand name
 wbt	drop	unknown acronym
 wsws	drop	website/organisation
@@ -34527,7 +34527,7 @@ donon	pending-names	place name (mountain in Vosges)
 ecclésiale	merge:ecclésial	feminine form
 fde	drop	abbreviation
 frêre	merge:frère	misspelling
-globetrotter	keep	established loan
+globetrotter	merge:globe-trotter	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 hippy	merge:hippie	spelling variant
 incitative	merge:incitatif	feminine form
 intras	drop	unclear fragment
@@ -35420,7 +35420,7 @@ sonnaille	keep	real word (animal bell)
 surmulot	keep	real animal word
 tripotage	keep	real word
 à corps perdu	keep	fixed expression, release unit
-antimoustique	keep	standard prefixed compound (like antivol)
+antimoustique	merge:anti-moustique	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: standard prefixed compound (like antivol))
 avoir l'audace de + infinitif	merge:audace	broken unit with a grammar note; audace is the content word (was drop: entry polluted by a grammar note (was keep: multi-word release unit on the list))
 bioaccumulation	keep	standard scientific noun
 cahotique	merge:chaotique	misspelling of chaotique
@@ -35980,7 +35980,7 @@ hydroxychloroquine	keep	Medicine name widely known to the general public (was dr
 haute-corse	pending-names	département
 rhone-alpes	merge:rhône-alpes	region written without its accent
 florade	drop	concentrated in a single document
-data center	keep	established loan in French
+data center	merge:datacenter	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan in French)
 jenna	drop	first name
 pres	merge:près	unaccented près in all-capitals text
 andrieu	drop	surname
@@ -36018,7 +36018,7 @@ pepsi	drop	brand
 waze	drop	app
 toul	pending-names	town
 gencif	merge:gencive	broken lemma for gencive
-sweatshirt	keep	established loan
+sweatshirt	merge:sweat-shirt	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established loan)
 textuell	merge:textuel	broken lemma for textuel
 charcuteri	merge:charcuterie	cut-off lemma
 excalibur	drop	legendary sword or game name
@@ -36401,7 +36401,7 @@ ardéchoi	merge:ardéchois	cut-off lemma of the demonym
 bandelett	merge:bandelette	cut-off lemma
 contagieur	merge:contagieux	broken lemma; feminine of contagieux
 développeuse	merge:développeur	regular feminine of a person noun
-féria	keep	real word for a festival
+féria	merge:feria	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real word for a festival)
 interpersonnell	merge:interpersonnel	cut-off lemma; feminine plural
 jem	drop	name or fragment (El Jem)
 reinette	keep	apple variety, a dictionary word
@@ -37059,7 +37059,7 @@ kke	drop	minor foreign party acronym for this list
 marsault	drop	mostly a surname
 mawlid	keep	religious holiday name
 mlafin	drop	garbled token from two documents
-moto-cross	keep	real hyphenated word
+moto-cross	merge:motocross	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real hyphenated word)
 motorstorm	drop	video game title
 multi-facett	drop	broken, ad-hoc prefixed compound
 nacho	keep	established food loan (nachos), a common noun (was drop: mostly the first name; only one plural food form)
@@ -37124,7 +37124,7 @@ rimonabant	drop	specialist drug name
 rld	drop	unclear acronym
 sbe	drop	unclear acronym
 temps-là	merge:temps	glued "ce temps-là"; content word is temps
-ultra-portable	keep	established noun for a very light laptop, used in reviews
+ultra-portable	merge:ultraportable	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: established noun for a very light laptop, used in reviews)
 vertueur	merge:vertueux	feminine forms of vertueux
 votevoir	drop	glued web interface text
 waregem	pending-names	Belgian town
@@ -37487,7 +37487,7 @@ fondu	keep	listed adjective (melted); "glace fondue" shows its feminine (was mer
 étudiante	merge:étudiant	regular feminine noun
 déniveler	merge:dénivelé	forms are the noun dénivelé
 pons	pending-names	both a small town and a surname
-dédié	merge:dédier	Participle that only means "that has been dedicated"
+dédié	keep	dictionaries list it as an adjective (site dédié, formulaire dédié) (was merge:dédier: Participle that only means "that has been dedicated")
 féérique	merge:féerique	Variant spelling of féerique
 jeunette	keep	Familiar noun whose masculine jeunet is rarely met by learners
 faire tout son possible	keep	Established expression; the missing "son" is a matching problem
@@ -37749,7 +37749,7 @@ améliorir	merge:améliorer	not a word; participle of améliorer
 bailler	merge:bâiller	missing circumflex in the majority use
 gab	drop	abbreviation
 jeux-concours	merge:jeu-concours	plural
-en savoir plus	drop	web link boilerplate, a phrase rather than a word
+en savoir plus	merge:savoir	menu phrase, not a lemma; the content word is "savoir" (was drop: web link boilerplate, a phrase rather than a word)
 gardes	merge:garde	plural of garde
 cop 21	drop	event name with a number
 normer	merge:normé	forms are the adjective normé
@@ -37821,7 +37821,7 @@ asphalter	keep	real verb; participle forms belong under the infinitive
 cancre	keep	ordinary noun
 duplessis	drop	surname
 mattifier	merge:matifier	misspelling
-allégrement	keep	traditional spelling of a -ment adverb
+allégrement	merge:allègrement	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: traditional spelling of a -ment adverb)
 canal de suez	pending-names	place name
 dinette	merge:dînette	missing accent
 enfournez	merge:enfourner	conjugated form
@@ -38280,7 +38280,7 @@ les houches	pending-names	place name
 mamel	merge:mamelle	truncated lemma, forms are mamelle
 m’ir	merge:me	broken lemma from elided M’
 rachelle	drop	personal name
-remastériser	keep	real verb, correctly filed under the infinitive
+remastériser	merge:remasteriser	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: real verb, correctly filed under the infinitive)
 solenneller	merge:solennel	bogus lemma from the feminine solennelle
 splatoon	drop	video game title
 vergetures	merge:vergeture	plural of a noun that has a singular
@@ -38397,7 +38397,7 @@ côter	merge:côté	majority of forms are "côtés"
 diois	pending-names	region name (le Diois), as in the example
 déminéralisé	keep	lexicalised adjective (eau déminéralisée)
 démonstratrice	merge:démonstrateur	regular feminine noun
-en fuite	merge:fuite	transparent prepositional phrase built on fuite (was drop: compositional prepositional phrase, not a lemma)
+en fuite	keep	fixed phrase the lemmatiser returns whole; the labelling guide and the hand-labelled sentences give it an entry of its own (was merge:fuite: transparent prepositional phrase built on fuite (was drop: compositional prepositional phrase, not a lemma))
 forumer	drop	English-style form; French uses forumeur
 golfe d'aden	pending-names	place name
 google traduction	drop	product name
@@ -39897,7 +39897,7 @@ villeurbanne	pending-names	place name
 prémices	keep	plural-mostly French noun, correctly filed
 dudit	keep	contracted determiner with its own lemma; forms are its inflections
 charts	keep	established plural loan for music rankings
-playoff	keep	sports loan established in French
+playoff	merge:play-off	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: sports loan established in French)
 sainte-anne	pending-names	place name, also used in church and hospital names
 ambroise	drop	first name or surname
 notre-dame-des-landes	pending-names	place name
@@ -40295,7 +40295,7 @@ styrie	pending-names	place name
 tolino	drop	product name
 totallement	merge:totalement	misspelling
 tyrrhénienne	merge:tyrrhénien	feminine adjective
-véto	keep	all forms are vétos, the everyday clipping of vétérinaire; not the word veto
+véto	merge:veto	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: all forms are vétos, the everyday clipping of vétérinaire; not the word veto)
 épousaille	merge:épousailles	singular of a plural-only noun
 anticapitalist	merge:anticapitaliste	truncated lemma
 aultre	merge:autre	archaic spelling
@@ -41879,7 +41879,7 @@ taël	drop	almost all capitalised, likely a name; currency sense is rare
 paris-roubaix	drop	named sporting event
 ecolabel	merge:écolabel	missing accent
 béatitudes	merge:béatitude	Plural of the ordinary noun béatitude
-crit’air	keep	Nationally known vehicle sticker used as an everyday term
+crit’air	merge:crit'air	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Nationally known vehicle sticker used as an everyday term)
 molières	drop	Name of an awards ceremony, so an event name
 verrines	merge:verrine	Plural of the food noun verrine
 vignobles	merge:vignoble	Plural of vignoble
@@ -41925,7 +41925,7 @@ neandertal	merge:néandertal	unaccented spelling of a term in general use (un N�
 revêtements	merge:revêtement	plural of revêtement
 pépinières	merge:pépinière	plural of a common noun mistagged as a name
 saxons	merge:saxon	plural of a people's name
-club house	keep	Established loan for a sports club's social building
+club house	merge:club-house	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: Established loan for a sports club's social building)
 harpagon	drop	Counts are the Molière character or names; the common noun "miser" is rare
 interclubs	keep	Ordinary word for competitions between clubs
 charybde	drop	Mythological or bookshop name; survives mainly inside one idiom
@@ -41978,7 +41978,7 @@ bobines	merge:bobine	plural of bobine
 parti démocrate	keep	famous parliamentary party that French news names
 bénélux	pending-names	name of a group of countries, treated as a place name
 glucides	merge:glucide	plural of a common noun
-el nino	keep	widely known name of a climate phenomenon
+el nino	merge:el niño	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling (was keep: widely known name of a climate phenomenon)
 glyphes	merge:glyphe	plural of a common noun
 syndrome de down	keep	ordinary medical term
 tout-paris	keep	established expression "le Tout-Paris", a dictionary headword
@@ -42079,7 +42079,7 @@ reels	drop	Instagram product name, English
 regis	drop	first name Régis
 rencontres	merge:rencontre	capitalised plural of the noun
 renee	drop	first name Renée
-renverse	merge:renverser	mostly verb forms; the noun "renverse" is rare
+renverse	keep	Noun learned in "tomber à la renverse" (was merge:renverser: mostly verb forms; the noun "renverse" is rare)
 sacre	keep	noun (coronation), its own headword
 sauve	merge:sauf	tagged adjective, the feminine in "saine et sauve"
 signes	merge:signe	plural of the noun
@@ -42183,3 +42183,92 @@ felicitation	merge:félicitations	its earlier target is itself merged into this 
 dalai	merge:dalaï-lama	its earlier target is itself merged into this word
 cret	merge:crête	its earlier target is itself merged into this word
 fev	merge:février	its earlier target is itself merged into this word
+# check of removed words against the hand-labelled sentences
+jeune afrique	keep	widely cited pan-African French-language magazine (calls 1 and 2)
+# second spellings of a listed word
+email	merge:e-mail	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+mot clé	merge:mot-clé	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+bande annonce	merge:bande-annonce	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+végan	merge:vegan	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+hip hop	merge:hip-hop	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+écoresponsable	merge:éco-responsable	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+libre échange	merge:libre-échange	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+congéler	merge:congeler	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+burkinabé	merge:burkinabè	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+cowboy	merge:cow-boy	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+recéler	merge:receler	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+téléréalité	merge:télé-réalité	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+libre service	merge:libre-service	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+allégement	merge:allègement	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+buccodentaire	merge:bucco-dentaire	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+émoji	merge:emoji	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+contreproductif	merge:contre-productif	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+microentreprise	merge:micro-entreprise	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+minisérie	merge:mini-série	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+antistress	merge:anti-stress	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+ultrarapide	merge:ultra-rapide	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+postproduction	merge:post-production	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+ultraléger	merge:ultra-léger	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+musculosquelettique	merge:musculo-squelettique	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+prud’homme	merge:prud'homme	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+coécrire	merge:co-écrire	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+préinscription	merge:pré-inscription	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+postopératoire	merge:post-opératoire	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+piétement	merge:piètement	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+tiers monde	merge:tiers-monde	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+écoconception	merge:éco-conception	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+babysitting	merge:baby-sitting	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+antipoussière	merge:anti-poussière	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+hors sujet	merge:hors-sujet	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+talk show	merge:talk-show	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+autoédition	merge:auto-édition	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+minigolf	merge:mini-golf	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+chouia	merge:chouïa	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+écoconstruction	merge:éco-construction	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+raz de marée	merge:raz-de-marée	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+postélectoral	merge:post-électoral	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+prorusse	merge:pro-russe	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+écocitoyen	merge:éco-citoyen	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+infobulle	merge:info-bulle	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+minijupe	merge:mini-jupe	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+postdoctorant	merge:post-doctorant	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+cyclocross	merge:cyclo-cross	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+cocréation	merge:co-création	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+ultralibéral	merge:ultra-libéral	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+superpouvoir	merge:super-pouvoir	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+autoguérison	merge:auto-guérison	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+kakemono	merge:kakémono	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+prud’homal	merge:prud'homal	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+autohypnose	merge:auto-hypnose	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+codéveloppement	merge:co-développement	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+préélectoral	merge:pré-électoral	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+préquel	merge:prequel	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+automassage	merge:auto-massage	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+strip-teaseur	merge:stripteaseur	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+néogothique	merge:néo-gothique	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+bêtabloquant	merge:bêta-bloquant	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+antisystème	merge:anti-système	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+microalgue	merge:micro-algue	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+enfant-soldat	merge:enfant soldat	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+nid de poule	merge:nid-de-poule	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+antimusulman	merge:anti-musulman	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+cardiorespiratoire	merge:cardio-respiratoire	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+psychocorporel	merge:psycho-corporel	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+neurolinguistique	merge:neuro-linguistique	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+climatosceptique	merge:climato-sceptique	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+multiniveaux	merge:multi-niveaux	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+pizzaïolo	merge:pizzaiolo	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+préautorisation	merge:pré-autorisation	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+ultraconservateur	merge:ultra-conservateur	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+antidrogue	merge:anti-drogue	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+empiétement	merge:empiètement	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+# second spelling (viet-nam)
+# new arrivals read (pass 17), suspects
+vingt et un	keep	21 is not above 30, so the compound-number drop (rule 27) does not apply
+vingt et unième	keep	ordinal of 21, not above 30, so rule 27 does not apply
+anilingus	drop	adult-site jargon under the adult-words rule: rare, not met in ordinary reading, no example to show otherwise, and all 80 forms are the variant "anulingus"
+# second spellings and mixed words among the new arrivals
+gastroentérologue	merge:gastro-entérologue	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+postdoc	merge:post-doc	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+thromboembolique	merge:thrombo-embolique	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+répartie	merge:repartie	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling

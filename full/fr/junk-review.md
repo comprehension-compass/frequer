@@ -190,7 +190,7 @@ the masculine (*étudiante*), participles that only say "has been V-ed" under th
 (*mettre en place quelque chose* is now *mettre en place*). What came in is mainly pronominal verbs, new phrases and
 everyday acronyms.
 
-**The list**: `snapshots/fr.json`, 40,120 entries (sha256 d6d71cb5da98); Honeyeater's `load_lemmas fr --dry-run` takes them all,
+**The list**: `snapshots/fr.json`, 40,116 entries (sha256 f9abb5381cc9, after the two checks below); Honeyeater's `load_lemmas fr --dry-run` takes them all,
 0 skipped. The orchestrator read 60 random entries from each band of 10,000 of the final list: no broken words or names, and
 only a few doubtful loans (*changeable*, *leash*, *featuring*).
 Eleven merges pointed at a word that is itself merged (*fet* to *fêt* to *fête*) and were sent to the end of the chain.
@@ -203,3 +203,24 @@ the reader. Checking an unseen word's lemma against a dictionary before acceptin
 
 **Left for the developer, none blocking.** Vulgar words are kept as words (*pute*, *salope*, call 24), since "slurs" is read as
 slurs against groups. The reviewers' other `# question` lines are settled by the calls above.
+
+## Two checks behind the reading (2026-12-24)
+
+**Removed words against the hand-labelled sentences.** 41,126 labelled sentences (training, gold and held-out). 415 removed
+words that are not single proper nouns have two or more sentences giving them as their own lemma. Nearly all are multi-word
+names, numbers above 30, foreign words and fragments, rightly out. The doubtful ones (63) were read again by two reviewers and
+an adjudicator, told how many labelled sentences each has; the orchestrator settled the ones the guide already answers.
+**32 entries came back**: phrases the lemmatiser returns whole (*jusqu'à, d'habitude, l'emporter, d'antan, d'ordinaire,
+jusqu'alors, en fuite, d'urgence*); three pronominal verbs an earlier round had put back and a later one merged again (*s'agir,
+s'efforcer, s'emparer*); adjectives the guide lists (*terminé, disposé, marqué, nourri*); two ordinals under 30; and words
+merged into a more frequent neighbour (*teinter, voiler, jubiler, saute, renverse, donne*). *voiler*, *teinter*, *jubiler* and
+*saute* held two words, so `split:` decisions send *voila, teinte, jubilé* and the verb forms of *sauter* where they belong.
+
+**Entries that differ only in capitals, hyphen, space, apostrophe or accent.** 309 entries were a second spelling of
+another entry (*c’est-à-dire* with a curly apostrophe, *email*, *anti-oxydant*, *téléréalité*) and are merged into one: the
+spelling the labels prefer, otherwise the more frequent, with a few set by hand (*petit déjeuner, long métrage, macérat*).
+Real pairs stay (*tache/tâche, foret/forêt, face à face/face-à-face*, participles beside nouns). 24 second spellings of names stay
+too (*taiwan, nigéria, hong-kong*): Honeyeater's names list holds both, and every name on it gets an entry. They go when that
+list is cleaned.
+
+The words that moved up into the freed places were read like the rest until nothing was new.

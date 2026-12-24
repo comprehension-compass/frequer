@@ -1,6 +1,6 @@
 # Review report: fr (full)
 
-- Ranking score: `frequency`; 76,203 candidate lemmas ranked.
+- Ranking score: `frequency`; 75,894 candidate lemmas ranked.
 - Tokens counted: 485,681,582 in 1,427,774 documents, 326 shards, 100 dispersion parts.
 - Lemma release: `honeyeater_lemma_fr` 1.17.0 (sha256 `14a4e43c1cdde86b`); fallback `spacy-list`, units on; honeyeater `3c8e43bbf6b8`.
 
@@ -27,31 +27,31 @@ Counted occurrences by kind: compound 4,016,856 (0.83%), compound1 4,154,489 (0.
 
 | headword | found | documents | snapshot rank |
 |---|---|---|---|
-| `également` | 347,720 | 225,840 | 102 |
+| `également` | 347,720 | 225,840 | 101 |
 | `vraiment` | 150,307 | 94,707 | 303 |
-| `s'agir` | 124,055 | 92,137 | - |
+| `s'agir` | 124,055 | 92,137 | 722 |
 | `seulement` | 114,788 | 89,929 | 392 |
-| `se trouver` | 82,745 | 60,700 | 625 |
-| `rapidement` | 80,440 | 65,136 | 633 |
-| `simplement` | 76,453 | 61,381 | 678 |
-| `directement` | 74,075 | 60,336 | 715 |
-| `États-Unis` | 64,641 | 39,845 | 660 |
-| `facilement` | 61,782 | 50,164 | 879 |
-| `particulièrement` | 61,193 | 52,011 | 880 |
-| `se rendre` | 57,503 | 46,695 | 1185 |
-| `actuellement` | 56,012 | 47,250 | 975 |
-| `uniquement` | 55,856 | 45,922 | 980 |
-| `quelque chose` | 53,292 | 39,007 | 1020 |
-| `se passer` | 46,982 | 37,376 | 1224 |
-| `se retrouver` | 45,402 | 38,893 | 1200 |
-| `généralement` | 44,257 | 34,500 | 1227 |
-| `parfaitement` | 43,520 | 36,797 | 1252 |
-| `se sentir` | 42,247 | 31,735 | 1289 |
-| `finalement` | 41,765 | 35,176 | 1301 |
-| `s'inscrire` | 41,517 | 34,597 | 1373 |
-| `régulièrement` | 40,101 | 35,130 | 1328 |
-| `gratuitement` | 39,961 | 30,972 | 1344 |
-| `tellement` | 39,183 | 30,717 | 1371 |
+| `se trouver` | 82,745 | 60,700 | 626 |
+| `rapidement` | 80,440 | 65,136 | 635 |
+| `simplement` | 76,453 | 61,381 | 679 |
+| `directement` | 74,075 | 60,336 | 716 |
+| `États-Unis` | 64,641 | 39,845 | 661 |
+| `facilement` | 61,782 | 50,164 | 881 |
+| `particulièrement` | 61,193 | 52,011 | 882 |
+| `se rendre` | 57,503 | 46,695 | 1187 |
+| `actuellement` | 56,012 | 47,250 | 977 |
+| `uniquement` | 55,856 | 45,922 | 981 |
+| `quelque chose` | 53,292 | 39,007 | 1021 |
+| `se passer` | 46,982 | 37,376 | 1226 |
+| `se retrouver` | 45,402 | 38,893 | 1201 |
+| `généralement` | 44,257 | 34,500 | 1229 |
+| `parfaitement` | 43,520 | 36,797 | 1254 |
+| `se sentir` | 42,247 | 31,735 | 1291 |
+| `finalement` | 41,765 | 35,176 | 1303 |
+| `s'inscrire` | 41,517 | 34,597 | 1374 |
+| `régulièrement` | 40,101 | 35,130 | 1330 |
+| `gratuitement` | 39,961 | 30,972 | 1346 |
+| `tellement` | 39,183 | 30,717 | 1372 |
 
 ### Top construction units
 
@@ -63,8 +63,8 @@ Counted occurrences by kind: compound 4,016,856 (0.83%), compound1 4,154,489 (0.
 | `pouvoir + infinitif` | 1,688,769 | 603,006 | 36 |
 | `être + participe passé (passif)` | 1,576,072 | 591,106 | 37 |
 | `en + participe présent` | 674,112 | 373,670 | 56 |
-| `faire + infinitif` | 400,592 | 246,342 | 91 |
-| `aller + infinitif` | 383,154 | 203,415 | 95 |
+| `faire + infinitif` | 400,592 | 246,342 | 90 |
+| `aller + infinitif` | 383,154 | 203,415 | 94 |
 | `il faut + infinitif` | 232,453 | 144,558 | 173 |
 | `ne … que` | 182,718 | 129,688 | 236 |
 | `ne … plus` | 164,443 | 116,182 | 267 |
@@ -73,45 +73,45 @@ Counted occurrences by kind: compound 4,016,856 (0.83%), compound1 4,154,489 (0.
 | `ne … jamais` | 118,047 | 84,545 | 413 |
 | `plus/moins … que` | 116,610 | 89,583 | 427 |
 | `laisser + infinitif` | 96,661 | 70,607 | 518 |
-| `depuis + durée` | 95,143 | 78,724 | 525 |
-| `venir de + infinitif` | 75,616 | 59,510 | 690 |
-| `commencer à + infinitif` | 56,604 | 44,737 | 968 |
-| `il y a + durée` | 53,076 | 41,307 | 1061 |
-| `continuer à + infinitif` | 36,881 | 31,226 | 1428 |
-| `ne … personne` | 35,145 | 27,671 | 1490 |
-| `continuer de + infinitif` | 23,940 | 20,601 | 2062 |
-| `aussi … que` | 21,160 | 19,111 | 2280 |
-| `cesser de + infinitif` | 19,626 | 16,973 | 2448 |
+| `depuis + durée` | 95,143 | 78,724 | 526 |
+| `venir de + infinitif` | 75,616 | 59,510 | 691 |
+| `commencer à + infinitif` | 56,604 | 44,737 | 969 |
+| `il y a + durée` | 53,076 | 41,307 | 1062 |
+| `continuer à + infinitif` | 36,881 | 31,226 | 1429 |
+| `ne … personne` | 35,145 | 27,671 | 1493 |
+| `continuer de + infinitif` | 23,940 | 20,601 | 2066 |
+| `aussi … que` | 21,160 | 19,111 | 2282 |
+| `cesser de + infinitif` | 19,626 | 16,973 | 2451 |
 
 ### Top phrase units
 
 | headword | found | documents | snapshot rank |
 |---|---|---|---|
-| `il y a` | 343,642 | 192,687 | 108 |
+| `il y a` | 343,642 | 192,687 | 107 |
 | `lors de` | 206,087 | 147,203 | 203 |
 | `afin de` | 200,804 | 144,018 | 212 |
 | `ainsi que` | 178,123 | 134,397 | 241 |
 | `un peu` | 174,277 | 114,825 | 247 |
-| `jusqu'à` | 170,448 | 123,995 | - |
+| `jusqu'à` | 170,448 | 123,995 | 252 |
 | `grâce à` | 163,519 | 122,516 | 268 |
-| `en détail` | 161,090 | 8,535 | 272 |
-| `parce que` | 127,987 | 77,569 | 142 |
+| `en détail` | 161,090 | 8,535 | 273 |
+| `parce que` | 127,987 | 77,569 | 141 |
 | `à partir de` | 125,771 | 91,565 | 372 |
 | `avant de` | 118,904 | 92,475 | 406 |
 | `alors que` | 112,563 | 86,236 | 437 |
 | `en effet` | 110,595 | 84,944 | 441 |
 | `par exemple` | 108,125 | 76,805 | 450 |
-| `pour que` | 91,497 | 72,842 | 545 |
-| `près de` | 90,110 | 71,051 | 554 |
-| `autour de` | 89,613 | 71,868 | 556 |
+| `pour que` | 91,497 | 72,842 | 546 |
+| `près de` | 90,110 | 71,051 | 555 |
+| `autour de` | 89,613 | 71,868 | 557 |
 | `avoir besoin de quelque chose` | 78,886 | 60,741 | 650 |
 | `en ligne` | 78,877 | 51,106 | 649 |
-| `auprès de` | 77,605 | 60,126 | 665 |
-| `profiter de quelque chose` | 76,146 | 60,608 | 681 |
-| `en cas de` | 75,941 | 46,889 | 685 |
-| `dans le cadre de` | 75,716 | 57,149 | 687 |
-| `tel que` | 70,537 | 55,392 | 754 |
-| `à travers` | 69,173 | 56,671 | 767 |
+| `auprès de` | 77,605 | 60,126 | 666 |
+| `profiter de quelque chose` | 76,146 | 60,608 | 682 |
+| `en cas de` | 75,941 | 46,889 | 686 |
+| `dans le cadre de` | 75,716 | 57,149 | 688 |
+| `tel que` | 70,537 | 55,392 | 756 |
+| `à travers` | 69,173 | 56,671 | 769 |
 
 ## Co-occurrence (association) table
 
@@ -186,92 +186,92 @@ Counted occurrences by kind: compound 4,016,856 (0.83%), compound1 4,154,489 (0.
 
 ## Rank shifts against the live snapshot (`reference/lemmas/fr.json`)
 
-Live list 40,120 lemmas, this build 76,203; 38,197 shared. Spearman rank correlation on the shared lemmas 0.977; median rank ratio 1.04x.
-Overlap of this build's top-k with the live top-k: top 1,000 98.3%, top 5,000 95.9%, top 20,000 92.2%.
+Live list 40,120 lemmas, this build 75,894; 37,896 shared. Spearman rank correlation on the shared lemmas 0.977; median rank ratio 1.04x.
+Overlap of this build's top-k with the live top-k: top 1,000 98.2%, top 5,000 95.9%, top 20,000 92.0%.
 
 ### Biggest risers (rank improves)
 
 | lemma | live rank | new rank | change |
 |---|---|---|---|
-| `france` | 40001 | 110 | -39,891 |
+| `france` | 40001 | 109 | -39,892 |
 | `paris` | 40002 | 258 | -39,744 |
-| `europe` | 40003 | 587 | -39,416 |
-| `états-unis` | 40004 | 660 | -39,344 |
-| `canada` | 40005 | 1062 | -38,943 |
-| `bruxelles` | 40006 | 2322 | -37,684 |
-| `intégré` | 37141 | 3557 | -33,584 |
-| `épargner` | 30547 | 4496 | -26,051 |
-| `sécurisé` | 26385 | 2586 | -23,799 |
-| `détaillé` | 25679 | 2844 | -22,835 |
-| `limité` | 24125 | 2437 | -21,688 |
-| `chat` | 24092 | 4844 | -19,248 |
-| `protégé` | 22352 | 3878 | -18,474 |
-| `verni` | 20542 | 4988 | -15,554 |
-| `existant` | 15462 | 2163 | -13,299 |
+| `europe` | 40003 | 588 | -39,415 |
+| `états-unis` | 40004 | 661 | -39,343 |
+| `canada` | 40005 | 1063 | -38,942 |
+| `bruxelles` | 40006 | 2324 | -37,682 |
+| `intégré` | 37141 | 3559 | -33,582 |
+| `épargner` | 30547 | 4498 | -26,049 |
+| `sécurisé` | 26385 | 2589 | -23,796 |
+| `détaillé` | 25679 | 2845 | -22,834 |
+| `limité` | 24125 | 2440 | -21,685 |
+| `chat` | 24092 | 4842 | -19,250 |
+| `protégé` | 22352 | 3882 | -18,470 |
+| `verni` | 20542 | 4986 | -15,556 |
+| `existant` | 15462 | 2165 | -13,297 |
 
 ### Biggest fallers (rank worsens)
 
 | lemma | live rank | new rank | change |
 |---|---|---|---|
-| `rennes` | 3922 | 63351 | +59,429 |
-| `assistante` | 4720 | 45412 | +40,692 |
-| `grand public` | 4044 | 34462 | +30,418 |
-| `la plupart de` | 2564 | 26985 | +24,421 |
-| `infirmière` | 4480 | 25275 | +20,795 |
-| `correspondre à quelque chose` | 3884 | 24441 | +20,557 |
-| `teint` | 4317 | 22419 | +18,102 |
-| `à venir` | 3756 | 18741 | +14,985 |
-| `dans tous les cas` | 4940 | 19600 | +14,660 |
-| `contribuer à quelque chose` | 4432 | 19052 | +14,620 |
-| `vie privée` | 4039 | 18549 | +14,510 |
-| `participer à quelque chose` | 3806 | 18204 | +14,398 |
-| `voler` | 3198 | 16507 | +13,309 |
-| `réduit` | 4626 | 16023 | +11,397 |
-| `wi-fi` | 3675 | 14470 | +10,795 |
+| `rennes` | 3922 | 63045 | +59,123 |
+| `assistante` | 4720 | 45106 | +40,386 |
+| `grand public` | 4044 | 28996 | +24,952 |
+| `la plupart de` | 2564 | 26981 | +24,417 |
+| `correspondre à quelque chose` | 3884 | 24470 | +20,586 |
+| `teint` | 4317 | 22439 | +18,122 |
+| `à venir` | 3756 | 18765 | +15,009 |
+| `dans tous les cas` | 4940 | 19629 | +14,689 |
+| `contribuer à quelque chose` | 4432 | 19080 | +14,648 |
+| `vie privée` | 4039 | 18573 | +14,534 |
+| `participer à quelque chose` | 3806 | 18224 | +14,418 |
+| `voler` | 3198 | 16519 | +13,321 |
+| `réduit` | 4626 | 16036 | +11,410 |
+| `nations unies` | 4813 | 14807 | +9,994 |
+| `livre` | 2756 | 11870 | +9,114 |
 
 ### Newly in the top 5,000
 
 | lemma | live rank | new rank | change |
 |---|---|---|---|
-| `france` | 40001 | 110 | -39,891 |
+| `france` | 40001 | 109 | -39,892 |
+| `jusqu'à` | - | 252 | - |
 | `paris` | 40002 | 258 | -39,744 |
-| `europe` | 40003 | 587 | -39,416 |
-| `états-unis` | 40004 | 660 | -39,344 |
-| `certains` | - | 835 | - |
-| `canada` | 40005 | 1062 | -38,943 |
-| `millimètre` | 9634 | 1144 | -8,490 |
-| `mettre en place` | - | 1192 | - |
-| `même si` | 8895 | 1325 | -7,570 |
-| `s'inscrire` | - | 1373 | - |
-| `au niveau de` | - | 1398 | - |
-| `etc` | - | 1404 | - |
-| `pc` | - | 1501 | - |
-| `concernant` | 5002 | 1514 | -3,488 |
-| `s'assurer` | - | 1695 | - |
+| `europe` | 40003 | 588 | -39,415 |
+| `états-unis` | 40004 | 661 | -39,343 |
+| `s'agir` | - | 722 | - |
+| `certains` | - | 837 | - |
+| `canada` | 40005 | 1063 | -38,942 |
+| `millimètre` | 9634 | 1145 | -8,489 |
+| `mettre en place` | - | 1194 | - |
+| `même si` | 8895 | 1327 | -7,568 |
+| `s'inscrire` | - | 1374 | - |
+| `au niveau de` | - | 1399 | - |
+| `etc` | - | 1405 | - |
+| `pc` | - | 1504 | - |
 
 ### Dropped out of the live top 5,000
 
 | lemma | live rank | new rank | change |
 |---|---|---|---|
 | `en savoir plus` | 1844 | - | - |
-| `amuser` | 2318 | 5355 | +3,037 |
+| `email` | 1963 | - | - |
+| `amuser` | 2318 | 5353 | +3,035 |
 | `amie` | 2366 | - | - |
-| `tant … que` | 2473 | 7366 | +4,893 |
-| `avérer` | 2498 | 9384 | +6,886 |
-| `la plupart de` | 2564 | 26985 | +24,421 |
-| `console` | 2707 | 6089 | +3,382 |
-| `terminé` | 2712 | - | - |
-| `en ce qui concerne` | 2723 | 5468 | +2,745 |
-| `compliquer` | 2742 | 8756 | +6,014 |
-| `livre` | 2756 | 11853 | +9,097 |
+| `tant … que` | 2473 | 7375 | +4,902 |
+| `avérer` | 2498 | 9397 | +6,899 |
+| `la plupart de` | 2564 | 26981 | +24,417 |
+| `console` | 2707 | 6091 | +3,384 |
+| `en ce qui concerne` | 2723 | 5466 | +2,743 |
+| `compliquer` | 2742 | 8769 | +6,027 |
+| `livre` | 2756 | 11870 | +9,114 |
 | `mettre à jour quelque chose` | 2902 | - | - |
 | `inquiéter` | 2906 | 5859 | +2,953 |
-| `à compter de` | 2907 | 8969 | +6,062 |
+| `à compter de` | 2907 | 8982 | +6,075 |
 | `directrice` | 2968 | - | - |
 
 ## Ported frequer checks
 
-### Form-ratio outliers (1,257)
+### Form-ratio outliers (1,253)
 
 A surface form far more frequent than the lemma's median form.
 
@@ -287,7 +287,7 @@ A surface form far more frequent than the lemma's median form.
 | 8 | `en` | 7,011,402 | median form 103.5; `en` 6,335,155 (61209x), `En` 634,128 (6127x) |
 | 9 | `un` | 6,714,774 | median form 26.5; `un` 5,711,617 (215533x), `Un` 435,913 (16450x), `1` 417,204 (15744x), `une` 103,653 (3911x) |
 | 10 | `avoir` | 6,324,278 | median form 23; `a` 2,767,224 (120314x), `ont` 794,611 (34548x), `ai` 724,089 (31482x), `avoir` 400,117 (17396x) |
-| 11 | `ce` | 5,724,181 | median form 34; `ce` 1,837,589 (54047x), `cette` 874,739 (25728x), `ces` 531,360 (15628x), `c'` 423,593 (12459x) |
+| 11 | `ce` | 5,724,257 | median form 34; `ce` 1,837,589 (54047x), `cette` 874,739 (25728x), `ces` 531,360 (15628x), `c'` 423,593 (12459x) |
 | 12 | `pour` | 5,334,202 | median form 17; `pour` 4,748,028 (279296x), `Pour` 562,739 (33102x), `POUR` 22,451 (1321x) |
 | 13 | `que` | 5,273,213 | median form 59; `que` 3,621,666 (61384x), `qu’` 777,718 (13182x), `qu'` 688,667 (11672x), `Que` 91,727 (1555x) |
 | 14 | `une` | 4,840,708 | median form 17; `une` 4,429,277 (260546x), `Une` 397,866 (23404x) |
@@ -303,7 +303,7 @@ A surface form far more frequent than the lemma's median form.
 | 26 | `par` | 2,484,957 | median form 24; `par` 2,353,596 (98066x), `Par` 123,965 (5165x) |
 | 27 | `tout` | 2,271,028 | median form 2; `tout` 900,305 (450152x), `tous` 537,013 (268506x), `toutes` 293,655 (146828x), `toute` 283,359 (141680x) |
 
-_1,232 more not shown._
+_1,228 more not shown._
 
 ### Singular/plural mismatch (85)
 
@@ -313,65 +313,65 @@ Lemma looks like a plural whose stripped form maps to another listed lemma.
 |---|---|---|---|
 | 7 | `les` | 8,677,938 | `le` lemmatises to `le` (rank 3) |
 | 23 | `des` | 2,909,633 | `de` lemmatises to `de` (rank 1) |
-| 29 | `plus` | 2,237,211 | `plu` lemmatises to `pleuvoir` (rank 3,611) |
-| 39 | `mais` | 1,227,653 | `mai` lemmatises to `mai` (rank 493) |
+| 29 | `plus` | 2,237,211 | `plu` lemmatises to `pleuvoir` (rank 3,613) |
+| 39 | `mais` | 1,227,653 | `mai` lemmatises to `mai` (rank 492) |
 | 62 | `ils` | 587,069 | `il` lemmatises to `il` (rank 19) |
-| 103 | `fois` | 349,080 | `foi` lemmatises to `foi` (rank 2,319) |
-| 117 | `sous` | 321,634 | `sou` lemmatises to `sou` (rank 12,933) |
-| 148 | `mois` | 251,182 | `moi` lemmatises to `moi` (rank 147) |
-| 191 | `vers` | 217,693 | `ver` lemmatises to `ver` (rank 7,672) |
+| 102 | `fois` | 349,080 | `foi` lemmatises to `foi` (rank 2,321) |
+| 116 | `sous` | 321,634 | `sou` lemmatises to `sou` (rank 12,948) |
+| 148 | `mois` | 251,182 | `moi` lemmatises to `moi` (rank 146) |
+| 191 | `vers` | 217,693 | `ver` lemmatises to `ver` (rank 7,685) |
 | 192 | `six` | 216,401 | `si` lemmatises to `si` (rank 41) |
-| 198 | `nombreux` | 209,618 | `nombreu` lemmatises to `nombreu` (rank 44,571) |
+| 198 | `nombreux` | 209,618 | `nombreu` lemmatises to `nombreu` (rank 44,265) |
 | 202 | `elles` | 206,166 | `elle` lemmatises to `elle` (rank 49) |
-| 209 | `cours` | 201,300 | `cour` lemmatises to `cour` (rank 1,536) |
-| 258 | `paris` | 167,557 | `pari` lemmatises to `pari` (rank 1,856) |
-| 390 | `accès` | 121,974 | `accè` lemmatises to `accè` (rank 71,630) |
-| 408 | `près` | 118,646 | `prè` lemmatises to `prè` (rank 54,818) |
-| 503 | `eux` | 97,209 | `eu` lemmatises to `avoir` (rank 10) |
-| 638 | `anglais` | 80,035 | `anglai` lemmatises to `anglai` (rank 46,038) |
-| 835 | `certains` | 64,182 | `certain` lemmatises to `certain` (rank 143) |
-| 854 | `taux` | 63,012 | `tau` lemmatises to `tau` (rank 25,137) |
-| 1060 | `fonds` | 51,399 | `fond` lemmatises to `fondre` (rank 2,423) |
-| 1166 | `fils` | 46,850 | `fil` lemmatises to `fil` (rank 761) |
-| 1223 | `dos` | 44,685 | `do` lemmatises to `do` (rank 5,885) |
-| 1278 | `sérieux` | 42,513 | `sérieu` lemmatises to `sérieu` (rank 57,495) |
-| 1462 | `chinois` | 35,754 | `chinoi` lemmatises to `chinoi` (rank 74,381) |
+| 209 | `cours` | 201,300 | `cour` lemmatises to `cour` (rank 1,539) |
+| 258 | `paris` | 167,557 | `pari` lemmatises to `pari` (rank 1,859) |
+| 390 | `accès` | 121,974 | `accè` lemmatises to `accè` (rank 71,322) |
+| 408 | `près` | 118,646 | `prè` lemmatises to `prè` (rank 54,512) |
+| 502 | `eux` | 97,209 | `eu` lemmatises to `avoir` (rank 10) |
+| 640 | `anglais` | 80,035 | `anglai` lemmatises to `anglai` (rank 45,732) |
+| 837 | `certains` | 64,182 | `certain` lemmatises to `certain` (rank 142) |
+| 856 | `taux` | 63,012 | `tau` lemmatises to `tau` (rank 25,163) |
+| 1061 | `fonds` | 51,399 | `fond` lemmatises to `fondre` (rank 2,426) |
+| 1167 | `fils` | 46,850 | `fil` lemmatises to `fil` (rank 763) |
+| 1225 | `dos` | 44,685 | `do` lemmatises to `do` (rank 5,885) |
+| 1280 | `sérieux` | 42,513 | `sérieu` lemmatises to `sérieu` (rank 57,189) |
+| 1464 | `chinois` | 35,754 | `chinoi` lemmatises to `chinoi` (rank 74,072) |
 
 _60 more not shown._
 
-### Lemma consistency (432)
+### Lemma consistency (435)
 
 Lemma that, met alone, lemmatises to another listed lemma (single words, so a hint, not a verdict).
 
 | rank | lemma | freq | detail |
 |---|---|---|---|
 | 23 | `des` | 2,909,633 | alone, `des` lemmatises to `de` (rank 1) |
-| 109 | `produit` | 340,059 | alone, `produit` lemmatises to `produire` (rank 700) |
+| 108 | `produit` | 340,059 | alone, `produit` lemmatises to `produire` (rank 701) |
 | 150 | `du` | 249,967 | alone, `du` lemmatises to `de` (rank 1) |
 | 213 | `fait` | 200,782 | alone, `fait` lemmatises to `faire` (rank 32) |
 | 217 | `compte` | 198,155 | alone, `compte` lemmatises to `compter` (rank 458) |
-| 232 | `recherche` | 184,737 | alone, `recherche` lemmatises to `rechercher` (rank 726) |
-| 251 | `rencontre` | 172,863 | alone, `rencontre` lemmatises to `rencontrer` (rank 606) |
-| 258 | `paris` | 167,557 | alone, `paris` lemmatises to `pari` (rank 1,856) |
-| 289 | `donnée` | 155,382 | alone, `donnée` lemmatises to `donner` (rank 99) |
-| 325 | `marché` | 143,037 | alone, `marché` lemmatises to `marcher` (rank 1,248) |
+| 232 | `recherche` | 184,737 | alone, `recherche` lemmatises to `rechercher` (rank 728) |
+| 251 | `rencontre` | 172,863 | alone, `rencontre` lemmatises to `rencontrer` (rank 607) |
+| 258 | `paris` | 167,557 | alone, `paris` lemmatises to `pari` (rank 1,859) |
+| 289 | `donnée` | 155,382 | alone, `donnée` lemmatises to `donner` (rank 98) |
+| 325 | `marché` | 143,037 | alone, `marché` lemmatises to `marcher` (rank 1,250) |
 | 326 | `aide` | 142,680 | alone, `aide` lemmatises to `aider` (rank 257) |
-| 373 | `marque` | 125,665 | alone, `marque` lemmatises to `marquer` (rank 960) |
+| 373 | `marque` | 125,665 | alone, `marque` lemmatises to `marquer` (rank 1,041) |
 | 379 | `demande` | 123,779 | alone, `demande` lemmatises to `demander` (rank 233) |
 | 410 | `offre` | 118,506 | alone, `offre` lemmatises to `offrir` (rank 172) |
-| 459 | `risque` | 106,621 | alone, `risque` lemmatises to `risquer` (rank 1,547) |
-| 538 | `porte` | 92,038 | alone, `porte` lemmatises to `porter` (rank 261) |
-| 542 | `contenu` | 91,734 | alone, `contenu` lemmatises to `contenir` (rank 612) |
-| 567 | `mort` | 88,565 | alone, `mort` lemmatises to `mourir` (rank 1,232) |
-| 634 | `privé` | 80,496 | alone, `privé` lemmatises to `priver` (rank 3,643) |
-| 684 | `sortie` | 75,998 | alone, `sortie` lemmatises to `sortir` (rank 359) |
-| 706 | `véhicule` | 74,729 | alone, `véhicule` lemmatises to `véhiculer` (rank 6,525) |
-| 728 | `mise` | 72,608 | alone, `mise` lemmatises to `mettre` (rank 71) |
-| 731 | `règle` | 72,376 | alone, `règle` lemmatises to `régler` (rank 1,779) |
-| 743 | `été` | 71,233 | alone, `été` lemmatises to `être` (rank 6) |
-| 788 | `entrée` | 67,412 | alone, `entrée` lemmatises to `entrer` (rank 741) |
+| 459 | `risque` | 106,621 | alone, `risque` lemmatises to `risquer` (rank 1,550) |
+| 539 | `porte` | 92,038 | alone, `porte` lemmatises to `porter` (rank 261) |
+| 543 | `contenu` | 91,734 | alone, `contenu` lemmatises to `contenir` (rank 613) |
+| 568 | `mort` | 88,565 | alone, `mort` lemmatises to `mourir` (rank 1,234) |
+| 636 | `privé` | 80,496 | alone, `privé` lemmatises to `priver` (rank 3,645) |
+| 685 | `sortie` | 75,998 | alone, `sortie` lemmatises to `sortir` (rank 359) |
+| 707 | `véhicule` | 74,729 | alone, `véhicule` lemmatises to `véhiculer` (rank 6,533) |
+| 730 | `mise` | 72,608 | alone, `mise` lemmatises to `mettre` (rank 71) |
+| 733 | `règle` | 72,376 | alone, `règle` lemmatises to `régler` (rank 1,782) |
+| 745 | `été` | 71,233 | alone, `été` lemmatises to `être` (rank 6) |
+| 790 | `entrée` | 67,412 | alone, `entrée` lemmatises to `entrer` (rank 743) |
 
-_407 more not shown._
+_410 more not shown._
 
 ### Short lemmas (76)
 
@@ -386,7 +386,7 @@ Check these are real words.
 | 5 | `et` | 10,862,022 | `et` -> `et`, `Et` -> `et`, `ET` -> `et`, `-et` -> `et`, `ets` -> `et` |
 | 8 | `en` | 7,011,402 | `en` -> `en`, `En` -> `en`, `EN` -> `en`, `-en` -> `en`, `eN` -> `en` |
 | 9 | `un` | 6,714,774 | `un` -> `un`, `1` -> `un`, `Un` -> `un`, `une` -> `une`, `uns` -> `un` |
-| 11 | `ce` | 5,724,181 | `ce` -> `ce`, `c'` -> `?`, `C'` -> `?`, `cette` -> `ce`, `cet` -> `ce` |
+| 11 | `ce` | 5,724,257 | `ce` -> `ce`, `c'` -> `?`, `C'` -> `?`, `cette` -> `ce`, `cet` -> `ce` |
 | 17 | `ne` | 3,222,390 | `ne` -> `ne`, `n'` -> `?`, `Ne` -> `ne`, `n’` -> `?`, `N’` -> `?` |
 | 19 | `il` | 3,102,552 | `Il` -> `il`, `il` -> `il`, `IL` -> `il`, `-il` -> `il`, `-t-il` -> `?` |
 | 22 | `je` | 2,953,348 | `je` -> `je`, `j'` -> `?`, `Je` -> `je`, `J'` -> `?`, `JE` -> `je` |
@@ -398,8 +398,8 @@ Check these are real words.
 | 73 | `an` | 486,115 | `an` -> `an`, `ans` -> `an`, `An` -> `an`, `annes` -> `an`, `Ans` -> `an` |
 | 75 | `me` | 483,200 | `m'` -> `?`, `ME` -> `me`, `me` -> `me`, `m’` -> `?`, `Me` -> `me` |
 | 79 | `ça` | 435,859 | `ça` -> `ça`, `Ca` -> `ça`, `ÇA` -> `ça`, `Ça` -> `ça`, `-ça` -> `ça` |
-| 85 | `tu` | 413,574 | `Tu` -> `tu`, `tu` -> `tu`, `-tu` -> `tu`, `TU` -> `tu`, `T'` -> `?` |
-| 88 | `où` | 396,114 | `où` -> `où`, `Où` -> `où`, `OÙ` -> `où`, `OÚ` -> `où`, `oú` -> `où` |
+| 84 | `tu` | 413,574 | `Tu` -> `tu`, `tu` -> `tu`, `-tu` -> `tu`, `TU` -> `tu`, `T'` -> `?` |
+| 87 | `où` | 396,114 | `où` -> `où`, `Où` -> `où`, `OÙ` -> `où`, `OÚ` -> `où`, `oú` -> `où` |
 | 150 | `du` | 249,967 | `du` -> `de`, `Du` -> `de`, `DU` -> `du`, `-du` -> `du`, `dU` -> `du` |
 | 229 | `là` | 186,773 | `là` -> `là`, `Là` -> `là`, `LÀ` -> `là`, `-là` -> `là`, `-Là` -> `là` |
 | 264 | `te` | 165,928 | `te` -> `te`, `t'` -> `?`, `t’` -> `?`, `Te` -> `te`, `TE` -> `te` |
@@ -415,9 +415,9 @@ _none_
 
 ### wordfreq comparison
 
-Top 1000 lemmas shared with wordfreq's (its forms lemmatised through the runtime): 740 (74.0%).
+Top 1000 lemmas shared with wordfreq's (its forms lemmatised through the runtime): 739 (73.9%).
 
-Ours only: `avoir + participe passé`, `des`, `ne … pas`, `être + participe passé (temps composé)`, `pouvoir + infinitif`, `être + participe passé (passif)`, `en + participe présent`, `jusque`, `faire + infinitif`, `aller + infinitif`, `également`, `il y a`, `parce que`, `du`, `il faut + infinitif`, `lors de`, `afin de`, `fait`, `compte`, `souhaiter`, `recherche`, `ne … que`, `ainsi que`, `un peu`, `gratuit`
+Ours only: `avoir + participe passé`, `des`, `ne … pas`, `être + participe passé (temps composé)`, `pouvoir + infinitif`, `être + participe passé (passif)`, `en + participe présent`, `faire + infinitif`, `aller + infinitif`, `également`, `il y a`, `parce que`, `jusque`, `du`, `il faut + infinitif`, `lors de`, `afin de`, `fait`, `compte`, `souhaiter`, `recherche`, `ne … que`, `ainsi que`, `un peu`, `gratuit`
 
 wordfreq only: `c`, `j`, `s`, `t`, `mourir`, `parce`, `pari`, `ca`, `marcher`, `jean`, `ci`, `quelqu'un`, `truc`, `dessus`, `p`, `the`, `i`, `frère`, `courir`, `mec`, `ah`, `nord`, `e`, `etc`, `sud`
 
@@ -426,60 +426,60 @@ wordfreq only: `c`, `j`, `s`, `t`, `mourir`, `parce`, `pari`, `ca`, `marcher`, `
 | rank | lemma | freq | signal |
 |---|---|---|---|
 | 73 | `an` | 486,115 | wordfreq zipf en 6.5 vs fr 5.4 |
-| 621 | `but` | 82,593 | wordfreq zipf en 6.6 vs fr 5.3 |
-| 704 | `or` | 75,070 | wordfreq zipf en 6.5 vs fr 5.3 |
-| 1002 | `support` | 54,586 | wordfreq zipf en 5.5 vs fr 4.3 |
-| 1474 | `four` | 35,458 | wordfreq zipf en 5.5 vs fr 4.3 |
-| 1772 | `lot` | 28,714 | wordfreq zipf en 5.6 vs fr 4.4 |
-| 1834 | `multiple` | 27,578 | wordfreq zipf en 4.9 vs fr 3.6 |
-| 2097 | `vol#theft` | 23,493 | wordfreq zipf en 4.0 vs fr 2.8 |
-| 2368 | `business` | 20,345 | wordfreq zipf en 5.6 vs fr 4.4 |
-| 2392 | `look` | 20,173 | wordfreq zipf en 5.8 vs fr 4.1 |
-| 2424 | `led` | 19,832 | wordfreq zipf en 5.1 vs fr 3.8 |
-| 2560 | `vol#flight` | 18,593 | wordfreq zipf en 4.3 vs fr 3.0 |
-| 2841 | `live` | 15,947 | wordfreq zipf en 5.5 vs fr 4.5 |
-| 2986 | `case` | 14,900 | wordfreq zipf en 5.5 vs fr 4.2 |
-| 3278 | `senior` | 13,039 | wordfreq zipf en 4.9 vs fr 3.8 |
-| 3289 | `open` | 12,940 | wordfreq zipf en 5.5 vs fr 4.3 |
-| 3380 | `stand` | 12,459 | wordfreq zipf en 5.1 vs fr 4.0 |
-| 3553 | `store` | 11,561 | wordfreq zipf en 5.0 vs fr 3.8 |
-| 3697 | `job` | 10,770 | wordfreq zipf en 5.5 vs fr 4.4 |
-| 3714 | `team` | 10,688 | wordfreq zipf en 5.7 vs fr 4.4 |
-| 3906 | `data` | 9,813 | wordfreq zipf en 5.3 vs fr 4.0 |
-| 3936 | `show` | 9,712 | wordfreq zipf en 5.7 vs fr 4.5 |
-| 4020 | `set` | 9,365 | wordfreq zipf en 5.6 vs fr 4.0 |
-| 4053 | `app` | 9,270 | wordfreq zipf en 4.9 vs fr 3.9 |
-| 4241 | `start-up` | 8,688 | wordfreq zipf en 5.5 vs fr 3.9 |
+| 622 | `but` | 82,593 | wordfreq zipf en 6.6 vs fr 5.3 |
+| 705 | `or` | 75,070 | wordfreq zipf en 6.5 vs fr 5.3 |
+| 1003 | `support` | 54,586 | wordfreq zipf en 5.5 vs fr 4.3 |
+| 1476 | `four` | 35,458 | wordfreq zipf en 5.5 vs fr 4.3 |
+| 1775 | `lot` | 28,714 | wordfreq zipf en 5.6 vs fr 4.4 |
+| 1837 | `multiple` | 27,578 | wordfreq zipf en 4.9 vs fr 3.6 |
+| 2101 | `vol#theft` | 23,493 | wordfreq zipf en 4.0 vs fr 2.8 |
+| 2372 | `business` | 20,345 | wordfreq zipf en 5.6 vs fr 4.4 |
+| 2395 | `look` | 20,173 | wordfreq zipf en 5.8 vs fr 4.1 |
+| 2427 | `led` | 19,832 | wordfreq zipf en 5.1 vs fr 3.8 |
+| 2564 | `vol#flight` | 18,593 | wordfreq zipf en 4.3 vs fr 3.0 |
+| 2842 | `live` | 15,947 | wordfreq zipf en 5.5 vs fr 4.5 |
+| 2990 | `case` | 14,900 | wordfreq zipf en 5.5 vs fr 4.2 |
+| 3280 | `senior` | 13,039 | wordfreq zipf en 4.9 vs fr 3.8 |
+| 3291 | `open` | 12,940 | wordfreq zipf en 5.5 vs fr 4.3 |
+| 3383 | `stand` | 12,459 | wordfreq zipf en 5.1 vs fr 4.0 |
+| 3555 | `store` | 11,561 | wordfreq zipf en 5.0 vs fr 3.8 |
+| 3699 | `job` | 10,770 | wordfreq zipf en 5.5 vs fr 4.4 |
+| 3716 | `team` | 10,688 | wordfreq zipf en 5.7 vs fr 4.4 |
+| 3721 | `start-up` | 10,659 | wordfreq zipf en 5.5 vs fr 3.9 |
+| 3909 | `data` | 9,813 | wordfreq zipf en 5.3 vs fr 4.0 |
+| 3939 | `show` | 9,712 | wordfreq zipf en 5.7 vs fr 4.5 |
+| 4022 | `set` | 9,365 | wordfreq zipf en 5.6 vs fr 4.0 |
+| 4055 | `app` | 9,270 | wordfreq zipf en 4.9 vs fr 3.9 |
 
 ## Proper-noun candidates
 
 | rank | lemma | freq | signal |
 |---|---|---|---|
-| 110 | `france` | 340,009 | PROPN 97%, capitalised forms 97% |
+| 109 | `france` | 340,009 | PROPN 97%, capitalised forms 97% |
 | 258 | `paris` | 167,557 | PROPN 100%, capitalised forms 100% |
 | 283 | `monsieur` | 157,309 | PROPN 2%, capitalised forms 90% |
-| 587 | `europe` | 86,109 | PROPN 98%, capitalised forms 97% |
-| 660 | `états-unis` | 77,844 | PROPN 98%, capitalised forms 99% |
-| 976 | `québec` | 56,003 | PROPN 96%, capitalised forms 98% |
-| 1037 | `jean` | 52,423 | PROPN 83%, capitalised forms 83% |
-| 1062 | `canada` | 51,284 | PROPN 96%, capitalised forms 96% |
-| 1101 | `suisse` | 49,705 | PROPN 60%, capitalised forms 63% |
-| 1311 | `de plus` | 41,391 | PROPN 0%, capitalised forms 98% |
-| 1330 | `chine` | 40,520 | PROPN 98%, capitalised forms 93% |
-| 1482 | `pro` | 35,360 | PROPN 63%, capitalised forms 63% |
-| 1592 | `allemagne` | 32,632 | PROPN 97%, capitalised forms 97% |
-| 1603 | `lyon` | 32,270 | PROPN 94%, capitalised forms 94% |
-| 1624 | `afrique` | 31,852 | PROPN 99%, capitalised forms 95% |
-| 1701 | `montréal` | 30,196 | PROPN 97%, capitalised forms 98% |
-| 1780 | `belgique` | 28,669 | PROPN 93%, capitalised forms 93% |
-| 1988 | `russie` | 24,937 | PROPN 98%, capitalised forms 98% |
-| 2014 | `israël` | 24,548 | PROPN 99%, capitalised forms 99% |
-| 2047 | `espagne` | 24,165 | PROPN 96%, capitalised forms 96% |
-| 2049 | `celsius` | 24,156 | PROPN 4%, capitalised forms 100% |
-| 2051 | `maroc` | 24,127 | PROPN 90%, capitalised forms 90% |
-| 2055 | `italie` | 24,029 | PROPN 98%, capitalised forms 98% |
-| 2086 | `marseille` | 23,654 | PROPN 95%, capitalised forms 95% |
-| 2098 | `japon` | 23,492 | PROPN 95%, capitalised forms 95% |
+| 588 | `europe` | 86,109 | PROPN 98%, capitalised forms 97% |
+| 661 | `états-unis` | 77,844 | PROPN 98%, capitalised forms 99% |
+| 978 | `québec` | 56,003 | PROPN 96%, capitalised forms 98% |
+| 1038 | `jean` | 52,423 | PROPN 83%, capitalised forms 83% |
+| 1063 | `canada` | 51,284 | PROPN 96%, capitalised forms 96% |
+| 1102 | `suisse` | 49,705 | PROPN 60%, capitalised forms 63% |
+| 1313 | `de plus` | 41,391 | PROPN 0%, capitalised forms 98% |
+| 1332 | `chine` | 40,520 | PROPN 98%, capitalised forms 93% |
+| 1485 | `pro` | 35,360 | PROPN 63%, capitalised forms 63% |
+| 1597 | `allemagne` | 32,632 | PROPN 97%, capitalised forms 97% |
+| 1607 | `lyon` | 32,270 | PROPN 94%, capitalised forms 94% |
+| 1628 | `afrique` | 31,852 | PROPN 99%, capitalised forms 95% |
+| 1704 | `montréal` | 30,196 | PROPN 97%, capitalised forms 98% |
+| 1783 | `belgique` | 28,669 | PROPN 93%, capitalised forms 93% |
+| 1991 | `russie` | 24,937 | PROPN 98%, capitalised forms 98% |
+| 2017 | `israël` | 24,548 | PROPN 99%, capitalised forms 99% |
+| 2050 | `espagne` | 24,165 | PROPN 96%, capitalised forms 96% |
+| 2052 | `celsius` | 24,156 | PROPN 4%, capitalised forms 100% |
+| 2054 | `maroc` | 24,127 | PROPN 90%, capitalised forms 90% |
+| 2059 | `italie` | 24,029 | PROPN 98%, capitalised forms 98% |
+| 2090 | `marseille` | 23,654 | PROPN 95%, capitalised forms 95% |
+| 2102 | `japon` | 23,492 | PROPN 95%, capitalised forms 95% |
 
 ## Alternative ranking scores
 
@@ -497,82 +497,82 @@ How each score reorders the default's top 5,000. Dispersion is over hash buckets
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `en attendant` | 5672 | 4649 | -1,023 | 5,904 | 5,679 | 0.985 | 0.061 |
-| `se contenter` | 5922 | 4918 | -1,004 | 5,541 | 5,235 | 0.985 | 0.059 |
-| `petit à petit` | 5934 | 4934 | -1,000 | 5,521 | 5,215 | 0.987 | 0.052 |
-| `à plusieurs reprises` | 5840 | 4840 | -1,000 | 5,653 | 5,330 | 0.985 | 0.056 |
-| `tout juste` | 5543 | 4552 | -991 | 6,116 | 5,872 | 0.986 | 0.053 |
-| `suitele` | 4919 | 26198 | +21,279 | 7,247 | 308 | 0.915 | 0.362 |
-| `cbd` | 4705 | 15842 | +11,137 | 7,864 | 794 | 0.935 | 0.245 |
-| `calque` | 3632 | 10110 | +6,478 | 11,645 | 1,708 | 0.944 | 0.225 |
-| `concasseur` | 1031 | 6253 | +5,222 | 53,078 | 3,674 | 0.976 | 0.093 |
-| `concassage` | 2807 | 7353 | +4,546 | 16,624 | 2,861 | 0.975 | 0.095 |
+| `en attendant` | 5671 | 4649 | -1,022 | 5,904 | 5,679 | 0.985 | 0.061 |
+| `se contenter` | 5920 | 4917 | -1,003 | 5,541 | 5,235 | 0.985 | 0.059 |
+| `petit à petit` | 5932 | 4933 | -999 | 5,521 | 5,215 | 0.987 | 0.052 |
+| `à plusieurs reprises` | 5837 | 4840 | -997 | 5,653 | 5,330 | 0.985 | 0.056 |
+| `tout juste` | 5541 | 4553 | -988 | 6,116 | 5,872 | 0.986 | 0.053 |
+| `suitele` | 4920 | 26221 | +21,301 | 7,247 | 308 | 0.915 | 0.362 |
+| `cbd` | 4707 | 15856 | +11,149 | 7,864 | 794 | 0.935 | 0.245 |
+| `calque` | 3634 | 10124 | +6,490 | 11,645 | 1,708 | 0.944 | 0.225 |
+| `concasseur` | 1032 | 6259 | +5,227 | 53,078 | 3,674 | 0.976 | 0.093 |
+| `concassage` | 2809 | 7362 | +4,553 | 16,624 | 2,861 | 0.975 | 0.095 |
 
 ### `juilland_u`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
 | `à ce jour` | 4957 | 4919 | -38 | 7,168 | 6,757 | 0.988 | 0.049 |
-| `aussi bien … que` | 5008 | 4971 | -37 | 7,081 | 6,653 | 0.989 | 0.046 |
-| `soigneusement` | 4979 | 4942 | -37 | 7,125 | 6,490 | 0.988 | 0.047 |
-| `aisé` | 5013 | 4978 | -35 | 7,072 | 6,562 | 0.987 | 0.053 |
-| `avoir tendance à + infinitif` | 4245 | 4211 | -34 | 9,084 | 8,184 | 0.990 | 0.041 |
-| `suitele` | 4919 | 5174 | +255 | 7,247 | 308 | 0.915 | 0.362 |
-| `excel` | 4143 | 4349 | +206 | 9,364 | 3,236 | 0.920 | 0.270 |
-| `décret` | 2041 | 2179 | +138 | 24,565 | 10,559 | 0.919 | 0.122 |
-| `foncier` | 4265 | 4395 | +130 | 9,036 | 4,789 | 0.941 | 0.116 |
-| `amendement` | 3125 | 3251 | +126 | 14,428 | 3,286 | 0.932 | 0.273 |
+| `soigneusement` | 4979 | 4943 | -36 | 7,125 | 6,490 | 0.988 | 0.047 |
+| `passionnant` | 4303 | 4268 | -35 | 8,955 | 8,016 | 0.989 | 0.044 |
+| `aussi bien … que` | 5006 | 4971 | -35 | 7,081 | 6,653 | 0.989 | 0.046 |
+| `avoir tendance à + infinitif` | 4248 | 4213 | -35 | 9,084 | 8,184 | 0.990 | 0.041 |
+| `suitele` | 4920 | 5172 | +252 | 7,247 | 308 | 0.915 | 0.362 |
+| `excel` | 4145 | 4353 | +208 | 9,364 | 3,236 | 0.920 | 0.270 |
+| `décret` | 2044 | 2182 | +138 | 24,565 | 10,559 | 0.919 | 0.122 |
+| `foncier` | 4268 | 4397 | +129 | 9,036 | 4,789 | 0.941 | 0.116 |
+| `amendement` | 3127 | 3253 | +126 | 14,428 | 3,286 | 0.932 | 0.273 |
 
 ### `juilland_u_corrected`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
 | `à ce jour` | 4957 | 4919 | -38 | 7,168 | 6,757 | 0.988 | 0.049 |
-| `soigneusement` | 4979 | 4942 | -37 | 7,125 | 6,490 | 0.988 | 0.047 |
-| `aussi bien … que` | 5008 | 4972 | -36 | 7,081 | 6,653 | 0.989 | 0.046 |
-| `aisé` | 5013 | 4978 | -35 | 7,072 | 6,562 | 0.987 | 0.053 |
-| `passionnant` | 4300 | 4266 | -34 | 8,955 | 8,016 | 0.989 | 0.044 |
-| `suitele` | 4919 | 5174 | +255 | 7,247 | 308 | 0.915 | 0.362 |
-| `excel` | 4143 | 4349 | +206 | 9,364 | 3,236 | 0.920 | 0.270 |
-| `décret` | 2041 | 2180 | +139 | 24,565 | 10,559 | 0.919 | 0.122 |
-| `foncier` | 4265 | 4395 | +130 | 9,036 | 4,789 | 0.941 | 0.116 |
-| `amendement` | 3125 | 3251 | +126 | 14,428 | 3,286 | 0.932 | 0.273 |
+| `soigneusement` | 4979 | 4943 | -36 | 7,125 | 6,490 | 0.988 | 0.047 |
+| `passionnant` | 4303 | 4268 | -35 | 8,955 | 8,016 | 0.989 | 0.044 |
+| `aisé` | 5011 | 4977 | -34 | 7,072 | 6,562 | 0.987 | 0.053 |
+| `aussi bien … que` | 5006 | 4972 | -34 | 7,081 | 6,653 | 0.989 | 0.046 |
+| `suitele` | 4920 | 5172 | +252 | 7,247 | 308 | 0.915 | 0.362 |
+| `excel` | 4145 | 4353 | +208 | 9,364 | 3,236 | 0.920 | 0.270 |
+| `décret` | 2044 | 2183 | +139 | 24,565 | 10,559 | 0.919 | 0.122 |
+| `foncier` | 4268 | 4397 | +129 | 9,036 | 4,789 | 0.941 | 0.116 |
+| `amendement` | 3127 | 3253 | +126 | 14,428 | 3,286 | 0.932 | 0.273 |
 
 ### `dp_adjusted`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `s'intéresser` | 5086 | 4959 | -127 | 6,908 | 6,515 | 0.989 | 0.045 |
-| `aussi bien … que` | 5008 | 4890 | -118 | 7,081 | 6,653 | 0.989 | 0.046 |
-| `librement` | 4407 | 4298 | -109 | 8,632 | 7,774 | 0.990 | 0.039 |
-| `strictement` | 4529 | 4423 | -106 | 8,336 | 7,231 | 0.988 | 0.046 |
+| `s'intéresser` | 5084 | 4959 | -125 | 6,908 | 6,515 | 0.989 | 0.045 |
+| `aussi bien … que` | 5006 | 4891 | -115 | 7,081 | 6,653 | 0.989 | 0.046 |
+| `librement` | 4409 | 4301 | -108 | 8,632 | 7,774 | 0.990 | 0.039 |
+| `strictement` | 4531 | 4425 | -106 | 8,336 | 7,231 | 0.988 | 0.046 |
 | `soigneusement` | 4979 | 4873 | -106 | 7,125 | 6,490 | 0.988 | 0.047 |
-| `suitele` | 4919 | 6248 | +1,329 | 7,247 | 308 | 0.915 | 0.362 |
-| `excel` | 4143 | 4849 | +706 | 9,364 | 3,236 | 0.920 | 0.270 |
-| `cbd` | 4705 | 5341 | +636 | 7,864 | 794 | 0.935 | 0.245 |
-| `amendement` | 3125 | 3709 | +584 | 14,428 | 3,286 | 0.932 | 0.273 |
-| `interprétation` | 2175 | 2688 | +513 | 22,871 | 10,921 | 0.924 | 0.267 |
+| `suitele` | 4920 | 6249 | +1,329 | 7,247 | 308 | 0.915 | 0.362 |
+| `excel` | 4145 | 4849 | +704 | 9,364 | 3,236 | 0.920 | 0.270 |
+| `cbd` | 4707 | 5339 | +632 | 7,864 | 794 | 0.935 | 0.245 |
+| `amendement` | 3127 | 3711 | +584 | 14,428 | 3,286 | 0.932 | 0.273 |
+| `interprétation` | 2178 | 2690 | +512 | 22,871 | 10,921 | 0.924 | 0.267 |
 
 ### `cd_blend`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `propice` | 5412 | 4911 | -501 | 6,363 | 6,000 | 0.986 | 0.060 |
-| `spécifiquement` | 5452 | 4955 | -497 | 6,292 | 5,910 | 0.988 | 0.048 |
-| `faire part de quelque chose` | 5455 | 4958 | -497 | 6,286 | 5,912 | 0.984 | 0.061 |
-| `concrètement` | 5428 | 4932 | -496 | 6,338 | 5,972 | 0.988 | 0.050 |
-| `se vouloir` | 5369 | 4878 | -491 | 6,424 | 6,095 | 0.986 | 0.058 |
-| `suitele` | 4919 | 12011 | +7,092 | 7,247 | 308 | 0.915 | 0.362 |
-| `cbd` | 4705 | 8858 | +4,153 | 7,864 | 794 | 0.935 | 0.245 |
-| `calque` | 3632 | 6117 | +2,485 | 11,645 | 1,708 | 0.944 | 0.225 |
-| `concasseur` | 1031 | 2803 | +1,772 | 53,078 | 3,674 | 0.976 | 0.093 |
-| `concassage` | 2807 | 4555 | +1,748 | 16,624 | 2,861 | 0.975 | 0.095 |
+| `propice` | 5410 | 4911 | -499 | 6,363 | 6,000 | 0.986 | 0.060 |
+| `faire part de quelque chose` | 5453 | 4958 | -495 | 6,286 | 5,912 | 0.984 | 0.061 |
+| `spécifiquement` | 5450 | 4955 | -495 | 6,292 | 5,910 | 0.988 | 0.048 |
+| `concrètement` | 5426 | 4932 | -494 | 6,338 | 5,972 | 0.988 | 0.050 |
+| `se vouloir` | 5367 | 4878 | -489 | 6,424 | 6,095 | 0.986 | 0.058 |
+| `suitele` | 4920 | 12027 | +7,107 | 7,247 | 308 | 0.915 | 0.362 |
+| `cbd` | 4707 | 8872 | +4,165 | 7,864 | 794 | 0.935 | 0.245 |
+| `calque` | 3634 | 6118 | +2,484 | 11,645 | 1,708 | 0.944 | 0.225 |
+| `concasseur` | 1032 | 2806 | +1,774 | 53,078 | 3,674 | 0.976 | 0.093 |
+| `concassage` | 2809 | 4556 | +1,747 | 16,624 | 2,861 | 0.975 | 0.095 |
 
 
 
 ## Junk-filter heuristics
 
-Rules on: diversity, citation, foreign, shape, propn_band; accent merges at ratio 5.0. Window: the 73,769 ranked lemmas (after the exclusion list) that fill the top 40,000. Actions: keep 25,261, place-drop 1,673, propn-drop 16,496, review-drop 15,600, review-keep 14,739.
+Rules on: diversity, citation, foreign, shape, propn_band; accent merges at ratio 5.0. Window: the 74,637 ranked lemmas (after the exclusion list) that fill the top 40,000. Actions: keep 25,311, place-drop 1,712, propn-drop 16,975, review-drop 15,950, review-keep 14,689.
 
 ### Hits and overlap (window)
 
@@ -580,31 +580,39 @@ Diagonal: lemmas the rule flags; off-diagonal: lemmas both rules flag.
 
 | | diversity | citation | foreign | shape | propn_band | propn_usage |
 |---|---:|---:|---:|---:|---:|---:|
-| diversity | 1,682 | 14 | 32 | 89 | 423 | 0 |
-| citation | 14 | 107 | 1 | 33 | 0 | 0 |
-| foreign | 32 | 1 | 4,774 | 185 | 2,894 | 0 |
-| shape | 89 | 33 | 185 | 4,091 | 442 | 0 |
-| propn_band | 423 | 0 | 2,894 | 442 | 13,390 | 0 |
+| diversity | 1,753 | 15 | 32 | 96 | 432 | 0 |
+| citation | 15 | 114 | 1 | 36 | 0 | 0 |
+| foreign | 32 | 1 | 4,829 | 167 | 2,946 | 0 |
+| shape | 96 | 36 | 167 | 3,997 | 434 | 0 |
+| propn_band | 432 | 0 | 2,946 | 434 | 13,628 | 0 |
 | propn_usage | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Proper nouns dropped alone (capitalised in >= 90% of running text): 16,496.
+Proper nouns dropped alone (capitalised in >= 90% of running text): 16,975.
 
 ### Low diversity
 
-Documents reached / documents expected at random, below 0.3 (frequency >= 20): 1,682 in the window. For comparison, each log2-frequency band's 2nd percentile: 16-31: 0.08, 32-63: 0.1, 64-127: 0.18, 128-255: 0.29, 256-511: 0.35, 512-1023: 0.39, 1024-2047: 0.42, 2048-4095: 0.41, 4096-8191: 0.42, 8192-16383: 0.41, 16384-32767: 0.43, 32768-65535: 0.41, 65536-131071: 0.44, 131072-262143: 0.37.
+Documents reached / documents expected at random, below 0.3 (frequency >= 20): 1,753 in the window. For comparison, each log2-frequency band's 2nd percentile: 16-31: 0.08, 32-63: 0.1, 64-127: 0.18, 128-255: 0.29, 256-511: 0.35, 512-1023: 0.39, 1024-2047: 0.42, 2048-4095: 0.41, 4096-8191: 0.42, 8192-16383: 0.41, 16384-32767: 0.43, 32768-65535: 0.41, 65536-131071: 0.44, 131072-262143: 0.37.
 
-Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277), `concasseur` (1031), `tom` (1086), `broyeur` (1766), `casino` (1932), `répondresupprimer` (2237), `adobe` (2601), `concassage` (2807), `amendement` (3125), `more` (3209), `salope` (3367), `mg` (3424), `porno` (3604), `calque` (3632), `serrure` (4098), `rapporteur` (4325), `read` (4533), `cbd` (4705), `suitele` (4919), `voyance` (5171), `allah` (5178), `pokémon` (5180), `bitcoin` (5333), `escort` (5771), `vpn` (6016), `serrurier` (6307), `reblogué` (6960), `serbe` (6970), `requérant` (7467), `cialis` (7591), `couvreur` (7837), `psoriasis` (8134), `viagra` (8176), `e-liquide` (8199), `acrobat` (8669), `naruto` (9141)
+Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277), `concasseur` (1032), `tom` (1088), `broyeur` (1769), `casino` (1935), `répondresupprimer` (2239), `adobe` (2605), `concassage` (2809), `amendement` (3127), `more` (3211), `salope` (3369), `mg` (3426), `porno` (3606), `calque` (3634), `serrure` (4100), `rapporteur` (4329), `read` (4535), `cbd` (4707), `suitele` (4920), `voyance` (5169), `allah` (5176), `pokémon` (5178), `bitcoin` (5331), `escort` (5769), `vpn` (6015), `serrurier` (6309), `reblogué` (6968), `serbe` (6978), `requérant` (7477), `cialis` (7600), `couvreur` (7845), `psoriasis` (8147), `viagra` (8189), `e-liquide` (8212), `acrobat` (8681), `naruto` (9152)
 
-### Accent merges (11,842)
+### Accent merges (12,146)
 
 | from | into | frequency moved | evidence |
 |---|---|---:|---|
+| `jubiler` | `jubilé` | 681 | review: split (JUBILÉ, Jubilé, jubilé) |
+| `voiler` | `voilà` | 11,648 | review: split (VOILA, Voila, voila) |
+| `saute` | `sauter` | 1,690 | review: split (SAUTE, Saute, sautais, saute) |
+| `teinter` | `teinte` | 5,644 | review: split (Teinte, teinte) |
 | `model` | `modèle` | 4,311 | review: merge |
 | `eden` | `éden` | 2,149 | review: merge |
+| `court-métrage` | `court métrage` | 1,974 | review: merge |
 | `ma` | `mon` | 2,311 | review: merge |
 | `microorganisme` | `micro-organisme` | 1,368 | review: merge |
 | `rent` | `rente` | 1,033 | review: merge |
+| `moyen-âge` | `moyen âge` | 1,453 | review: merge |
 | `hifi` | `hi-fi` | 1,224 | review: merge |
+| `main-d’œuvre` | `main-d'œuvre` | 1,489 | review: merge |
+| `basketball` | `basket-ball` | 1,166 | review: merge |
 | `qc` | `québec` | 1,183 | review: merge |
 | `amenagement` | `aménagement` | 981 | review: merge |
 | `tonu` | `tonus` | 972 | review: merge |
@@ -616,6 +624,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `recouvr` | `recouvrir` | 28 | review: merge |
 | `vinyl` | `vinyle` | 917 | review: merge |
 | `gal` | `gale` | 948 | review: merge |
+| `e-book` | `ebook` | 628 | review: merge |
 | `bisounour` | `bisounours` | 340 | review: merge |
 | `genie` | `génie` | 506 | review: merge |
 | `rocail` | `rocaille` | 331 | review: merge |
@@ -638,6 +647,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `energetique` | `énergétique` | 321 | review: merge |
 | `nantaise` | `nantais` | 293 | review: merge |
 | `étoit` | `être` | 286 | review: merge |
+| `bouche-à-oreille` | `bouche à oreille` | 331 | review: merge |
 | `bati` | `bâti` | 302 | review: merge |
 | `dcoration` | `décoration` | 224 | review: merge |
 | `antibactérienn` | `antibactérien` | 226 | review: merge |
@@ -647,12 +657,13 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `ayants-droit` | `ayant droit` | 163 | review: merge |
 | `yeti` | `yéti` | 238 | review: merge |
 | `thoren` | `thorens` | 249 | review: merge |
+| `pas-à-pas` | `pas à pas` | 272 | review: merge |
 | `mains-libre` | `mains-libres` | 124 | review: merge |
 | `coulissante` | `coulissant` | 247 | review: merge |
-| `jeux-concour` | `jeux-concours` | 241 | review: merge |
+| `jeux-concour` | `jeu-concours` | 241 | review: merge |
 | `e-liquides` | `e-liquide` | 36 | review: merge |
 | `syphili` | `syphilis` | 233 | review: merge |
-| `écoresponsabl` | `écoresponsable` | 43 | review: merge |
+| `écoresponsabl` | `éco-responsable` | 43 | review: merge |
 | `nettoyante` | `nettoyant` | 124 | review: merge |
 | `vendee` | `vendée` | 206 | review: merge |
 | `maitris` | `maîtriser` | 105 | review: merge |
@@ -662,6 +673,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `whiskey` | `whisky` | 194 | review: merge |
 | `memento` | `mémento` | 193 | review: merge |
 | `tami` | `tamis` | 905 | review: merge |
+| `déjà-vu` | `déjà vu` | 207 | review: merge |
 | `maîtres-mot` | `maître-mot` | 186 | review: merge |
 | `surnaturell` | `surnaturel` | 251 | review: merge |
 | `perceux` | `perceuse` | 970 | review: merge |
@@ -669,10 +681,12 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `surmatela` | `surmatelas` | 41 | review: merge |
 | `mineurs` | `mineur` | 141 | review: merge |
 | `thora` | `torah` | 165 | review: merge |
+| `anti-choc` | `antichoc` | 141 | review: merge |
 | `boutons-pression` | `bouton-pression` | 179 | review: merge |
-| `présente` | `présent` | 354 | review: merge |
+| `feed-back` | `feedback` | 162 | review: merge |
 | `webmasters` | `webmaster` | 132 | review: merge |
 | `damour` | `amour` | 153 | review: merge |
+| `co-working` | `coworking` | 152 | review: merge |
 | `lieux-dit` | `lieu-dit` | 154 | review: merge |
 | `cliquabl` | `cliquable` | 26 | review: merge |
 | `greve` | `grève` | 161 | review: merge |
@@ -696,8 +710,9 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `securite` | `sécurité` | 1,865 | review: merge |
 | `francaise` | `français` | 2,389 | review: merge |
 | `qq` | `quelque` | 1,619 | review: merge |
-| `ste` | `sainte` | 1,465 | review: merge |
+| `ste` | `saint` | 1,465 | review: merge |
 | `dr` | `docteur` | 1,448 | review: merge |
+| `cardio-vasculaire` | `cardiovasculaire` | 1,235 | review: merge |
 | `omega` | `oméga` | 1,224 | review: merge |
 | `demoisel` | `demoiselle` | 1,430 | review: merge |
 | `ciali` | `cialis` | 270 | review: merge |
@@ -708,6 +723,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `procedure` | `procédure` | 944 | review: merge |
 | `élasthan` | `élasthanne` | 803 | review: merge |
 | `election` | `élection` | 737 | review: merge |
+| `sans-fil` | `sans fil` | 701 | review: merge |
 | `pruneal` | `pruneau` | 123 | review: merge |
 | `chart` | `charts` | 642 | review: merge |
 | `amand` | `amande` | 1,029 | review: merge |
@@ -718,10 +734,12 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `flashér` | `flasher` | 421 | review: merge |
 | `elephant` | `éléphant` | 443 | review: merge |
 | `main-d'oeuvre` | `main-d'œuvre` | 378 | review: merge |
+| `base-ball` | `baseball` | 318 | review: merge |
 | `frs` | `franc` | 327 | review: merge |
 | `bourgeoi` | `bourgeois` | 236 | review: merge |
 | `pliabl` | `pliable` | 195 | review: merge |
 | `éco-responsables` | `éco-responsable` | 314 | review: merge |
+| `e-sport` | `esport` | 293 | review: merge |
 | `hommes-femme` | `hommes-femmes` | 199 | review: merge |
 | `rooibo` | `rooibos` | 243 | review: merge |
 | `biel` | `bielle` | 204 | review: merge |
@@ -731,6 +749,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `microphon` | `microphone` | 35 | review: merge |
 | `porcelain` | `porcelaine` | 35 | review: merge |
 | `tent` | `tente` | 366 | review: merge |
+| `hors-ligne` | `hors ligne` | 248 | review: merge |
 | `buddha` | `bouddha` | 248 | review: merge |
 | `grece` | `grèce` | 236 | review: merge |
 | `metropole` | `métropole` | 254 | review: merge |
@@ -740,7 +759,10 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `reduc` | `réduc` | 221 | review: merge |
 | `anti-douleur` | `antidouleur` | 57 | review: merge |
 | `revenus` | `revenu` | 417 | review: merge |
+| `anti-adhésif` | `antiadhésif` | 213 | review: merge |
 | `traîneal` | `traîneau` | 163 | review: merge |
+| `check-point` | `checkpoint` | 181 | review: merge |
+| `appareil-photo` | `appareil photo` | 199 | review: merge |
 | `est-ce-pas` | `n'est-ce pas` | 192 | review: merge |
 | `bruxelloise` | `bruxellois` | 171 | review: merge |
 | `il-vous-plaît` | `s'il vous plaît` | 132 | review: merge |
@@ -751,6 +773,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `kilometre` | `kilomètre` | 150 | review: merge |
 | `mobilisabl` | `mobilisable` | 230 | review: merge |
 | `portes-fenêtre` | `porte-fenêtre` | 123 | review: merge |
+| `anti-calcaire` | `anticalcaire` | 184 | review: merge |
 | `chromatiqu` | `chromatique` | 62 | review: merge |
 | `patineux` | `patineur` | 217 | review: merge |
 | `ether` | `éther` | 222 | review: merge |
@@ -758,10 +781,12 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `porte-clefs` | `porte-clés` | 104 | review: merge |
 | `immanquabl` | `immanquable` | 154 | review: merge |
 | `temps-réel` | `temps réel` | 155 | review: merge |
+| `comeback` | `come-back` | 151 | review: merge |
 | `rides` | `ride` | 3,715 | review: merge |
 | `marihuana` | `marijuana` | 111 | review: merge |
 | `fusions-acquisition` | `fusion-acquisition` | 113 | review: merge |
 | `choux-fleur` | `chou-fleur` | 148 | review: merge |
+| `grand-maître` | `grand maître` | 131 | review: merge |
 | `ultra-violet` | `ultraviolet` | 152 | review: merge |
 | `éngagée` | `engager` | 170 | review: merge |
 | `orageus` | `orageux` | 239 | review: merge |
@@ -769,11 +794,13 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `hiphop` | `hip-hop` | 143 | review: merge |
 | `frangipan` | `frangipane` | 154 | review: merge |
 | `services-conseils` | `service-conseil` | 53 | review: merge |
+| `anti-démocratique` | `antidémocratique` | 168 | review: merge |
+| `co-entreprise` | `coentreprise` | 116 | review: merge |
 | `multifonctions` | `multifonction` | 159 | review: merge |
 | `sheriff` | `shérif` | 147 | review: merge |
 | `co-signé` | `cosigner` | 98 | review: merge |
 | `aids` | `sida` | 135 | review: merge |
-| `marqué` | `marquer` | 4,665 | review: merge |
+| `wi-fi` | `wifi` | 1,006 | review: merge |
 | `éxtrait` | `extrait` | 43 | review: merge |
 | `cie` | `compagnie` | 3,630 | review: merge |
 | `creation` | `création` | 2,283 | review: merge |
@@ -787,6 +814,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `après-vent` | `après-vente` | 1,969 | review: merge |
 | `equipé` | `équiper` | 837 | review: merge |
 | `idf` | `île-de-france` | 812 | review: merge |
+| `presqu’île` | `presqu'île` | 586 | review: merge |
 | `fé` | `fée` | 287 | review: merge |
 | `cds` | `cd` | 783 | review: merge |
 | `modifiabl` | `modifiable` | 351 | review: merge |
@@ -794,6 +822,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `acces` | `accès` | 636 | review: merge |
 | `étien` | `étienne` | 144 | review: merge |
 | `elagage` | `élagage` | 699 | review: merge |
+| `anti-oxydant` | `antioxydant` | 566 | review: merge |
 | `cowboys` | `cow-boy` | 583 | review: merge |
 | `hétéroclit` | `hétéroclite` | 642 | review: merge |
 | `ets` | `établissement` | 676 | review: merge |
@@ -806,12 +835,13 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `emeraude` | `émeraude` | 417 | review: merge |
 | `inert` | `inerte` | 563 | review: merge |
 | `systemes` | `système` | 421 | review: merge |
-| `chefs-d’œuvre` | `chef-d’œuvre` | 459 | review: merge |
+| `chefs-d’œuvre` | `chef-d'œuvre` | 459 | review: merge |
 | `trois-quart` | `trois-quarts` | 427 | review: merge |
 | `cdt` | `cordialement` | 426 | review: merge |
 | `hygiene` | `hygiène` | 402 | review: merge |
 | `écail` | `écaille` | 122 | review: merge |
 | `mirabel` | `mirabelle` | 390 | review: merge |
+| `haut-de-gamme` | `haut de gamme` | 369 | review: merge |
 | `entre-eux` | `entre` | 337 | review: merge |
 | `usuell` | `usuel` | 357 | review: merge |
 | `rév` | `révérend` | 301 | review: merge |
@@ -821,6 +851,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `faits` | `fait` | 280 | review: merge |
 | `non-sen` | `non-sens` | 285 | review: merge |
 | `cairns` | `cairn` | 276 | review: merge |
+| `rétro-éclairage` | `rétroéclairage` | 303 | review: merge |
 | `toulousaine` | `toulousain` | 666 | review: merge |
 | `hiv` | `vih` | 306 | review: merge |
 | `pontuel` | `ponctuel` | 258 | review: merge |
@@ -834,12 +865,14 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `conflictuell` | `conflictuel` | 302 | review: merge |
 | `arceal` | `arceau` | 48 | review: merge |
 | `debit` | `débit` | 264 | review: merge |
+| `éco-quartier` | `écoquartier` | 229 | review: merge |
 | `elegance` | `élégance` | 229 | review: merge |
 | `items` | `item` | 292 | review: merge |
 | `precise` | `préciser` | 260 | review: merge |
 | `chau` | `chaux` | 1,598 | review: merge |
+| `strip-tease` | `striptease` | 215 | review: merge |
 | `coup-franc` | `coup franc` | 234 | review: merge |
-| `anti-adhésive` | `anti-adhésif` | 193 | review: merge |
+| `anti-adhésive` | `antiadhésif` | 193 | review: merge |
 | `unhcr` | `hcr` | 206 | review: merge |
 | `pastill` | `pastille` | 99 | review: merge |
 | `generalites` | `généralité` | 243 | review: merge |
@@ -851,19 +884,25 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `infux` | `infuser` | 203 | review: merge |
 | `en-deçà` | `en deçà` | 232 | review: merge |
 | `oyé` | `oyez` | 177 | review: merge |
-| `chef-d’oeuvre` | `chef-d’œuvre` | 208 | review: merge |
+| `ultra-fin` | `ultrafin` | 241 | review: merge |
+| `chef-d’oeuvre` | `chef-d'œuvre` | 208 | review: merge |
 | `shaman` | `chaman` | 203 | review: merge |
 | `evénementiel` | `événementiel` | 134 | review: merge |
+| `vingt-et-un` | `vingt et un` | 195 | review: merge |
 | `géneral` | `général` | 19 | review: merge |
 | `pellets` | `pellet` | 77 | review: merge |
 | `doit-être` | `devoir` | 182 | review: merge |
 | `cannel` | `cannelle` | 350 | review: merge |
 | `vehicules` | `véhicule` | 169 | review: merge |
 | `méta-donnée` | `métadonnée` | 200 | review: merge |
+| `trompe-l’œil` | `trompe-l'œil` | 176 | review: merge |
 | `compte-titre` | `compte-titres` | 141 | review: merge |
 | `fourreal` | `fourreau` | 161 | review: merge |
+| `électro-acoustique` | `électroacoustique` | 143 | review: merge |
 | `divoire` | `côte d'ivoire` | 131 | review: merge |
 | `laquee` | `laqué` | 105 | review: merge |
+| `pullover` | `pull-over` | 137 | review: merge |
+| `ultra-moderne` | `ultramoderne` | 143 | review: merge |
 | `camellia` | `camélia` | 168 | review: merge |
 | `aupres` | `auprès` | 123 | review: merge |
 | `dorigin` | `origine` | 131 | review: merge |
@@ -875,8 +914,10 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `hasardeus` | `hasardeux` | 71 | review: merge |
 | `repérab` | `repérable` | 32 | review: merge |
 | `eléphant` | `éléphant` | 121 | review: merge |
+| `post-moderne` | `postmoderne` | 117 | review: merge |
 | `vues` | `vue` | 542 | review: merge |
 | `débour` | `débours` | 162 | review: merge |
+| `c’est-à-dire` | `c'est-à-dire` | 15,256 | review: merge |
 | `rdv` | `rendez-vous` | 7,019 | review: merge |
 | `ile-de-france` | `île-de-france` | 5,141 | review: merge |
 | `vitamin` | `vitamine` | 114 | review: merge |
@@ -890,12 +931,13 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `electro` | `électro` | 1,128 | review: merge |
 | `stories` | `story` | 745 | review: merge |
 | `tutorial` | `tutoriel` | 1,077 | review: merge |
+| `chef-d’œuvre` | `chef-d'œuvre` | 756 | review: merge |
 | `bergère` | `berger` | 649 | review: merge |
 | `aid` | `aïd` | 660 | review: merge |
 | `actus` | `actu` | 1,057 | review: merge |
 | `médicamenteus` | `médicamenteux` | 456 | review: merge |
 | `vénu` | `vénus` | 59 | review: merge |
-| `etudiante` | `étudiante` | 675 | review: merge |
+| `etudiante` | `étudiant` | 675 | review: merge |
 | `execution` | `exécution` | 445 | review: merge |
 | `pathologiqu` | `pathologique` | 81 | review: merge |
 | `energétique` | `énergétique` | 517 | review: merge |
@@ -906,9 +948,11 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `ylang` | `ylang-ylang` | 374 | review: merge |
 | `kal` | `kale` | 319 | review: merge |
 | `elève` | `élève` | 368 | review: merge |
+| `hors-norme` | `hors norme` | 288 | review: merge |
 | `sixtie` | `sixties` | 84 | review: merge |
 | `piedr` | `pied` | 343 | review: merge |
 | `double-cliquez` | `double-cliquer` | 386 | review: merge |
+| `néo-nazi` | `néonazi` | 133 | review: merge |
 | `coline` | `colline` | 351 | review: merge |
 | `samurai` | `samouraï` | 313 | review: merge |
 | `quantitative` | `quantitatif` | 682 | review: merge |
@@ -920,11 +964,13 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `vergers` | `verger` | 342 | review: merge |
 | `seventie` | `seventies` | 275 | review: merge |
 | `centres-ville` | `centre-ville` | 350 | review: merge |
+| `fait-maison` | `fait maison` | 264 | review: merge |
 | `intgre` | `intègre` | 179 | review: merge |
 | `écrémér` | `écrémé` | 218 | review: merge |
 | `morill` | `morille` | 129 | review: merge |
 | `univ` | `université` | 239 | review: merge |
 | `mutualist` | `mutualiste` | 327 | review: merge |
+| `pickup` | `pick-up` | 270 | review: merge |
 | `unis` | `uni` | 213 | review: merge |
 | `flatteux` | `flatteur` | 625 | review: merge |
 | `precedent` | `précédent` | 289 | review: merge |
@@ -942,30 +988,37 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `elaboré` | `élaborer` | 189 | review: merge |
 | `capital-action` | `capital-actions` | 69 | review: merge |
 | `elections` | `élection` | 186 | review: merge |
+| `hydro-alcoolique` | `hydroalcoolique` | 199 | review: merge |
 | `masseux` | `masseur` | 269 | review: merge |
-| `longs-métrage` | `long-métrage` | 200 | review: merge |
+| `longs-métrage` | `long métrage` | 200 | review: merge |
 | `païenn` | `païen` | 203 | review: merge |
 | `adrénalin` | `adrénaline` | 44 | review: merge |
 | `prévisionnell` | `prévisionnel` | 164 | review: merge |
 | `oû` | `où` | 151 | review: merge |
 | `contre-productive` | `contre-productif` | 151 | review: merge |
+| `anti-reflet` | `antireflet` | 188 | review: merge |
 | `mtallique` | `métallique` | 112 | review: merge |
 | `morbid` | `morbide` | 169 | review: merge |
 | `camomil` | `camomille` | 204 | review: merge |
 | `co-produit` | `coproduit` | 157 | review: merge |
 | `galante` | `galant` | 83 | review: merge |
+| `technopôle` | `technopole` | 153 | review: merge |
+| `anti-aérien` | `antiaérien` | 168 | review: merge |
 | `ratatouil` | `ratatouille` | 79 | review: merge |
 | `depeche` | `dépêche` | 175 | review: merge |
 | `câline` | `câlin` | 136 | review: merge |
 | `mrd` | `milliard` | 124 | review: merge |
 | `poussett` | `poussette` | 278 | review: merge |
+| `multi-site` | `multisite` | 63 | review: merge |
 | `pixels` | `pixel` | 90 | review: merge |
 | `telescope` | `télescope` | 127 | review: merge |
 | `terminu` | `terminus` | 593 | review: merge |
 | `usa` | `états-unis` | 13,454 | review: merge |
+| `petit-déjeuner` | `petit déjeuner` | 8,287 | review: merge |
 | `equipe` | `équipe` | 5,099 | review: merge |
 | `préchauffez` | `préchauffer` | 56 | review: merge |
 | `pilot` | `pilote` | 772 | review: merge |
+| `crypto-monnaie` | `cryptomonnaie` | 1,553 | review: merge |
 | `urin` | `urine` | 31 | review: merge |
 | `copeal` | `copeau` | 282 | review: merge |
 | `reference` | `référence` | 1,163 | review: merge |
@@ -981,6 +1034,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `favorite` | `favori` | 550 | review: merge |
 | `experts-comptable` | `expert-comptable` | 580 | review: merge |
 | `clientele` | `clientèle` | 517 | review: merge |
+| `e-mailing` | `emailing` | 591 | review: merge |
 | `activites` | `activité` | 452 | review: merge |
 | `hk` | `hong-kong` | 524 | review: merge |
 | `cakes` | `cake` | 581 | review: merge |
@@ -1010,14 +1064,16 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `sensoriell` | `sensoriel` | 617 | review: merge |
 | `okay` | `ok` | 341 | review: merge |
 | `sté` | `société` | 277 | review: merge |
+| `ayurvéda` | `ayurveda` | 282 | review: merge |
 | `pû` | `pouvoir` | 260 | review: merge |
-| `e-books` | `e-book` | 271 | review: merge |
+| `e-books` | `ebook` | 271 | review: merge |
 | `cris` | `cri` | 301 | review: merge |
 | `volumineus` | `volumineux` | 434 | review: merge |
 | `cartes-cadeaux` | `carte-cadeau` | 250 | review: merge |
 | `chirurgiens-dentiste` | `chirurgien-dentiste` | 193 | review: merge |
 | `mi-longue` | `mi-long` | 213 | review: merge |
 | `noêl` | `noël` | 215 | review: merge |
+| `multi-joueur` | `multijoueur` | 204 | review: merge |
 | `colibris` | `colibri` | 262 | review: merge |
 | `sauteux` | `sauteuse` | 290 | review: merge |
 | `lave-main` | `lave-mains` | 194 | review: merge |
@@ -1027,13 +1083,17 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `porte-document` | `porte-documents` | 143 | review: merge |
 | `caddy` | `caddie` | 240 | review: merge |
 | `chèques-cadeaux` | `chèque-cadeau` | 31 | review: merge |
+| `micro-blogging` | `microblogging` | 122 | review: merge |
+| `hold’em` | `hold'em` | 200 | review: merge |
 | `chefs-d'oeuvre` | `chef-d'œuvre` | 211 | review: merge |
 | `co-voiturage` | `covoiturage` | 226 | review: merge |
 | `mi-longs` | `mi-long` | 240 | review: merge |
 | `pondeux` | `pondeuse` | 152 | review: merge |
 | `réduite` | `réduit` | 169 | review: merge |
+| `simili-cuir` | `similicuir` | 190 | review: merge |
 | `eponge` | `éponge` | 183 | review: merge |
 | `cdrom` | `cd-rom` | 207 | review: merge |
+| `anti-corrosion` | `anticorrosion` | 179 | review: merge |
 | `contre-partie` | `contrepartie` | 158 | review: merge |
 | `zest` | `zeste` | 378 | review: merge |
 | `chitosan` | `chitosane` | 136 | review: merge |
@@ -1050,6 +1110,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `salarié-e-s` | `salarié` | 175 | review: merge |
 | `tle` | `terminale` | 144 | review: merge |
 | `audio-visuel` | `audiovisuel` | 137 | review: merge |
+| `time-lapse` | `timelapse` | 138 | review: merge |
 | `sultane` | `sultan` | 143 | review: merge |
 | `en-cour` | `en-cours` | 89 | review: merge |
 | `acquiesçar` | `acquiescer` | 104 | review: merge |
@@ -1063,8 +1124,12 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `explicit` | `explicite` | 42 | review: merge |
 | `jr` | `junior` | 2,078 | review: merge |
 | `fig` | `figure` | 2,029 | review: merge |
+| `plug-in` | `plugin` | 1,887 | review: merge |
+| `saint valentin` | `saint-valentin` | 1,652 | review: merge |
 | `beaux-art` | `beaux-arts` | 1,535 | review: merge |
 | `followers` | `follower` | 744 | review: merge |
+| `long-métrage` | `long métrage` | 1,484 | review: merge |
+| `extrême-droite` | `extrême droite` | 1,289 | review: merge |
 | `generation` | `génération` | 1,071 | review: merge |
 | `theatre` | `théâtre` | 972 | review: merge |
 | `tail` | `taille` | 3,249 | review: merge |
@@ -1078,6 +1143,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `mezzanin` | `mezzanine` | 614 | review: merge |
 | `edito` | `édito` | 363 | review: merge |
 | `cod` | `code` | 1,172 | review: merge |
+| `popcorn` | `pop-corn` | 509 | review: merge |
 | `pré-commande` | `précommande` | 318 | review: merge |
 | `éntretien` | `entretien` | 649 | review: merge |
 | `mamy` | `mamie` | 402 | review: merge |
@@ -1089,6 +1155,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `matieres` | `matière` | 414 | review: merge |
 | `offlin` | `offline` | 423 | review: merge |
 | `sacrée` | `sacré` | 479 | review: merge |
+| `anti-rides` | `antirides` | 103 | review: merge |
 | `soit-disant` | `soi-disant` | 355 | review: merge |
 | `competences` | `compétence` | 2,157 | review: merge |
 | `belle-soeur` | `belle-sœur` | 306 | review: merge |
@@ -1103,10 +1170,13 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `electriques` | `électrique` | 276 | review: merge |
 | `cà` | `ça` | 391 | review: merge |
 | `gauloi` | `gaulois` | 44 | review: merge |
+| `license` | `licence` | 568 | review: merge |
 | `tourtereal` | `tourtereau` | 161 | review: merge |
 | `curist` | `curiste` | 128 | review: merge |
+| `alena` | `aléna` | 242 | review: merge |
 | `crap` | `craps` | 249 | review: merge |
 | `machines-outil` | `machine-outil` | 278 | review: merge |
+| `néo-classique` | `néoclassique` | 208 | review: merge |
 | `gitane` | `gitan` | 219 | review: merge |
 | `ouvron` | `ouvrir` | 136 | review: merge |
 | `electroniques` | `électronique` | 254 | review: merge |
@@ -1115,12 +1185,16 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `glue` | `glu` | 114 | review: merge |
 | `evoque` | `évoquer` | 224 | review: merge |
 | `hypothécaires` | `hypothécaire` | 199 | review: merge |
+| `extra-conjugal` | `extraconjugal` | 172 | review: merge |
 | `cozy` | `cosy` | 204 | review: merge |
 | `deception` | `déception` | 220 | review: merge |
 | `laveux` | `laveuse` | 474 | review: merge |
+| `anti-bruit` | `antibruit` | 221 | review: merge |
 | `sociabl` | `sociable` | 45 | review: merge |
 | `modeles` | `modèle` | 178 | review: merge |
 | `c-à-d` | `c'est-à-dire` | 136 | review: merge |
+| `socio-professionnel` | `socioprofessionnel` | 219 | review: merge |
+| `néo-libéral` | `néolibéral` | 242 | review: merge |
 | `codes-barre` | `code-barres` | 217 | review: merge |
 | `representation` | `représentation` | 179 | review: merge |
 | `specialite` | `spécialité` | 148 | review: merge |
@@ -1139,6 +1213,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `phytothérapi` | `phytothérapie` | 126 | review: merge |
 | `timbres-poste` | `timbre-poste` | 117 | review: merge |
 | `tiers-lieux` | `tiers-lieu` | 171 | review: merge |
+| `anti-raciste` | `antiraciste` | 62 | review: merge |
 | `piece` | `pièce` | 4,991 | review: merge |
 | `tres` | `très` | 3,169 | review: merge |
 | `watts` | `watt` | 1,452 | review: merge |
@@ -1146,17 +1221,21 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `medium` | `médium` | 2,064 | review: merge |
 | `different` | `différent` | 2,501 | review: merge |
 | `mt` | `mont` | 1,756 | review: merge |
+| `co-fondateur` | `cofondateur` | 1,607 | review: merge |
+| `en-dessous` | `en dessous` | 1,559 | review: merge |
 | `israel` | `israël` | 1,529 | review: merge |
 | `present` | `présent` | 1,271 | review: merge |
 | `nov` | `novembre` | 1,478 | review: merge |
 | `cabin` | `cabine` | 133 | review: merge |
 | `extreme` | `extrême` | 1,264 | review: merge |
+| `agro-alimentaire` | `agroalimentaire` | 1,008 | review: merge |
 | `ny` | `new york` | 1,178 | review: merge |
 | `allo` | `allô` | 1,081 | review: merge |
 | `dre` | `docteur` | 1,166 | review: merge |
 | `vitral` | `vitrail` | 1,125 | review: merge |
 | `eclipse` | `éclipse` | 987 | review: merge |
 | `traffic` | `trafic` | 287 | review: merge |
+| `extra-terrestre` | `extraterrestre` | 414 | review: merge |
 | `toxic` | `toxique` | 129 | review: merge |
 | `exclusive` | `exclusif` | 2,118 | review: merge |
 | `cafe` | `café` | 837 | review: merge |
@@ -1168,6 +1247,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `immond` | `immonde` | 655 | review: merge |
 | `parce-que` | `parce que` | 562 | review: merge |
 | `scandinaf` | `scandinave` | 680 | review: merge |
+| `mini-bar` | `minibar` | 444 | review: merge |
 | `desdit` | `dudit` | 910 | review: merge |
 | `chip` | `chips` | 1,587 | review: merge |
 | `limpuissance` | `impuissance` | 562 | review: merge |
@@ -1186,6 +1266,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `dvds` | `dvd` | 306 | review: merge |
 | `gaillarde` | `gaillard` | 291 | review: merge |
 | `anti-bactérien` | `antibactérien` | 242 | review: merge |
+| `maison-mère` | `maison mère` | 281 | review: merge |
 | `intimist` | `intimiste` | 277 | review: merge |
 | `en-dehors` | `en dehors` | 172 | review: merge |
 | `etancheite` | `étanchéité` | 192 | review: merge |
@@ -1199,10 +1280,12 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `blindée` | `blindé` | 184 | review: merge |
 | `hi-tech` | `high-tech` | 224 | review: merge |
 | `co-directeur` | `codirecteur` | 196 | review: merge |
+| `co-production` | `coproduction` | 187 | review: merge |
 | `discrete` | `discret` | 248 | review: merge |
 | `apparaitr` | `apparaître` | 187 | review: merge |
 | `immuabl` | `immuable` | 163 | review: merge |
 | `aikido` | `aïkido` | 184 | review: merge |
+| `flash-back` | `flashback` | 163 | review: merge |
 | `lazuli` | `lapis-lazuli` | 238 | review: merge |
 | `sécheux` | `sécheuse` | 119 | review: merge |
 | `eleves` | `élève` | 219 | review: merge |
@@ -1211,12 +1294,14 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `jusquici` | `jusque` | 167 | review: merge |
 | `colorimétriqu` | `colorimétrique` | 175 | review: merge |
 | `vice-championne` | `vice-champion` | 124 | review: merge |
+| `anti-pollution` | `antipollution` | 137 | review: merge |
 | `bestseller` | `best-seller` | 179 | review: merge |
 | `persienn` | `persienne` | 28 | review: merge |
 | `saynèt` | `saynète` | 76 | review: merge |
 | `enchain` | `enchaîner` | 67 | review: merge |
 | `pivoin` | `pivoine` | 222 | review: merge |
 | `filiere` | `filière` | 187 | review: merge |
+| `multi-plateforme` | `multiplateforme` | 133 | review: merge |
 | `new-yorkaise` | `new-yorkais` | 156 | review: merge |
 | `lisbon` | `lisbonne` | 193 | review: merge |
 | `bordereal` | `bordereau` | 212 | review: merge |
@@ -1269,22 +1354,26 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `elixir` | `élixir` | 430 | review: merge |
 | `orleans` | `orléans` | 606 | review: merge |
 | `remboursabl` | `remboursable` | 27 | review: merge |
+| `rock’n’roll` | `rock'n'roll` | 388 | review: merge |
 | `francs-maçon` | `franc-maçon` | 359 | review: merge |
 | `put` | `pute` | 722 | review: merge |
 | `preference` | `préférence` | 341 | review: merge |
 | `années-lumière` | `année-lumière` | 378 | review: merge |
 | `beaux-parent` | `beaux-parents` | 350 | review: merge |
 | `sirene` | `sirène` | 313 | review: merge |
+| `anti-dérapant` | `antidérapant` | 438 | review: merge |
 | `émal` | `émail` | 355 | review: merge |
-| `equipee` | `équipé` | 263 | review: merge |
+| `equipee` | `équiper` | 263 | review: merge |
 | `propoli` | `propolis` | 468 | review: merge |
 | `antagonist` | `antagoniste` | 194 | review: merge |
 | `lingett` | `lingette` | 177 | review: merge |
 | `prefecture` | `préfecture` | 255 | review: merge |
+| `eye-liner` | `eyeliner` | 297 | review: merge |
 | `aoû` | `août` | 227 | review: merge |
 | `électrovan` | `électrovanne` | 231 | review: merge |
 | `table-ronde` | `table ronde` | 286 | review: merge |
 | `mi-parcour` | `mi-parcours` | 99 | review: merge |
+| `show-room` | `showroom` | 185 | review: merge |
 | `plates-bande` | `plate-bande` | 218 | review: merge |
 | `dinosaur` | `dinosaure` | 140 | review: merge |
 | `porte-feuille` | `portefeuille` | 164 | review: merge |
@@ -1292,26 +1381,34 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `cow-boys` | `cow-boy` | 250 | review: merge |
 | `médico-sociale` | `médico-social` | 109 | review: merge |
 | `khalife` | `calife` | 219 | review: merge |
+| `extra-scolaire` | `extrascolaire` | 201 | review: merge |
 | `epée` | `épée` | 109 | review: merge |
 | `porte-jarretelle` | `porte-jarretelles` | 52 | review: merge |
+| `checklist` | `check-list` | 240 | review: merge |
 | `matriel` | `matériel` | 210 | review: merge |
 | `ultra-légère` | `ultra-léger` | 172 | review: merge |
 | `cerceal` | `cerceau` | 160 | review: merge |
+| `multi-fonction` | `multifonction` | 201 | review: merge |
 | `alp` | `alpe` | 161 | review: merge |
 | `belles-lettre` | `belles-lettres` | 156 | review: merge |
 | `pint` | `pinte` | 324 | review: merge |
 | `ageratum` | `agératum` | 112 | review: merge |
+| `néo-conservateur` | `néoconservateur` | 153 | review: merge |
 | `commissaires-priseur` | `commissaire-priseur` | 180 | review: merge |
 | `pré-enregistré` | `préenregistré` | 134 | review: merge |
 | `supportabl` | `supportable` | 121 | review: merge |
 | `libert` | `liberté` | 146 | review: merge |
-| `crypto-monnaies` | `crypto-monnaie` | 683 | review: merge |
+| `crypto-monnaies` | `cryptomonnaie` | 683 | review: merge |
 | `batiments` | `bâtiment` | 125 | review: merge |
 | `demi-soeur` | `demi-sœur` | 131 | review: merge |
 | `frigorigèn` | `frigorigène` | 100 | review: merge |
+| `yo-yo` | `yoyo` | 165 | review: merge |
 | `collie` | `colley` | 200 | review: merge |
 | `éntreprises` | `entreprise` | 66 | review: merge |
+| `by-pass` | `bypass` | 157 | review: merge |
+| `pom-pom` | `pompom` | 128 | review: merge |
 | `antirouil` | `antirouille` | 181 | review: merge |
+| `anti-ride` | `antirides` | 75 | review: merge |
 | `deliberation` | `délibération` | 136 | review: merge |
 | `hauts-de-sein` | `hauts-de-seine` | 126 | review: merge |
 | `acceleration` | `accélération` | 109 | review: merge |
@@ -1331,9 +1428,11 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `merciii` | `merci` | 128 | review: merge |
 | `non-recour` | `non-recours` | 123 | review: merge |
 | `cocasx` | `cocasse` | 87 | review: merge |
+| `post-natal` | `postnatal` | 113 | review: merge |
 | `thailand` | `thaïlande` | 133 | review: merge |
 | `supplementaires` | `supplémentaire` | 125 | review: merge |
 | `dessin-animé` | `dessin animé` | 108 | review: merge |
+| `vingt-et-unième` | `vingt et unième` | 102 | review: merge |
 | `géo-localisation` | `géolocalisation` | 98 | review: merge |
 | `tourangelle` | `tourangeau` | 101 | review: merge |
 | `antennes-relais` | `antenne-relais` | 117 | review: merge |
@@ -1348,7 +1447,8 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `stations-service` | `station-service` | 127 | review: merge |
 | `etoffe` | `étoffe` | 91 | review: merge |
 | `long-courriers` | `long-courrier` | 108 | review: merge |
-| `pré-vent` | `pré-vente` | 80 | review: merge |
+| `pré-vent` | `prévente` | 80 | review: merge |
+| `terre-à-terre` | `terre à terre` | 119 | review: merge |
 | `bxl` | `bruxelles` | 114 | review: merge |
 | `pitta` | `pita` | 102 | review: merge |
 | `sunnah` | `sunna` | 91 | review: merge |
@@ -1361,14 +1461,18 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `ayurvédiqu` | `ayurvédique` | 79 | review: merge |
 | `entre-aide` | `entraide` | 113 | review: merge |
 | `gde` | `grand` | 109 | review: merge |
+| `juke-box` | `jukebox` | 104 | review: merge |
 | `tréteal` | `tréteau` | 49 | review: merge |
+| `anti-démarrage` | `antidémarrage` | 83 | review: merge |
 | `céphalé` | `céphalée` | 33 | review: merge |
 | `décour` | `décours` | 90 | review: merge |
 | `inter-universitaire` | `interuniversitaire` | 90 | review: merge |
 | `obès` | `obèse` | 64 | review: merge |
 | `americaine` | `américain` | 215 | review: merge |
 | `consommabl` | `consommable` | 68 | review: merge |
+| `néo-libéralisme` | `néolibéralisme` | 112 | review: merge |
 | `assurances-vie` | `assurance-vie` | 103 | review: merge |
+| `contre-plaqué` | `contreplaqué` | 110 | review: merge |
 | `employés` | `employé` | 97 | review: merge |
 | `grosso-modo` | `grosso modo` | 107 | review: merge |
 | `inapt` | `inapte` | 69 | review: merge |
@@ -1378,12 +1482,14 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `canadienne-français` | `canadien-français` | 86 | review: merge |
 | `departementales` | `départemental` | 77 | review: merge |
 | `méconnaîtr` | `méconnaître` | 19 | review: merge |
+| `anti-allergique` | `antiallergique` | 84 | review: merge |
 | `chaudass` | `chaudasse` | 194 | review: merge |
 | `co-propriétaire` | `copropriétaire` | 94 | review: merge |
 | `disparaitr` | `disparaître` | 102 | review: merge |
 | `inter-entrepris` | `inter-entreprise` | 226 | review: merge |
 | `sucrées` | `sucré` | 106 | review: merge |
 | `ebene` | `ébène` | 86 | review: merge |
+| `cheese-cake` | `cheesecake` | 84 | review: merge |
 | `in-situ` | `in situ` | 98 | review: merge |
 | `lourdingu` | `lourdingue` | 22 | review: merge |
 | `clé-en-main` | `clé en main` | 101 | review: merge |
@@ -1401,6 +1507,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `hamaméli` | `hamamélis` | 140 | review: merge |
 | `nordist` | `nordiste` | 109 | review: merge |
 | `intra-entrepris` | `intra-entreprise` | 110 | review: merge |
+| `milk-shake` | `milkshake` | 139 | review: merge |
 | `pré-production` | `préproduction` | 122 | review: merge |
 | `états-uni` | `états-unis` | 31 | review: merge |
 | `brownies` | `brownie` | 49 | review: merge |
@@ -1416,12 +1523,15 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `garde-à-vue` | `garde à vue` | 122 | review: merge |
 | `lhôtel` | `hôtel` | 82 | review: merge |
 | `salle-de-bain` | `salle de bains` | 70 | review: merge |
+| `auto-construction` | `autoconstruction` | 110 | review: merge |
 | `larrivée` | `arrivée` | 92 | review: merge |
+| `r'n'b` | `rnb` | 110 | review: merge |
 | `fou-rire` | `fou rire` | 107 | review: merge |
 | `mediterranee` | `méditerranée` | 112 | review: merge |
+| `off-shore` | `offshore` | 69 | review: merge |
 | `problemes` | `problème` | 108 | review: merge |
 | `quanta` | `quantum` | 116 | review: merge |
-| `brodeux` | `brodeuse` | 139 | review: merge |
+| `brodeux` | `brodeur` | 139 | review: merge |
 | `plastifiez` | `plastifier` | 77 | review: merge |
 | `v'là` | `voilà` | 134 | review: merge |
 | `allumeux` | `allumeuse` | 21 | review: merge |
@@ -1429,8 +1539,11 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `çi` | `ci` | 117 | review: merge |
 | `invariabl` | `invariable` | 111 | review: merge |
 | `parametrage` | `paramétrage` | 101 | review: merge |
+| `poste-frontière` | `poste frontière` | 99 | review: merge |
+| `tensio-actif` | `tensioactif` | 112 | review: merge |
 | `fablabs` | `fablab` | 63 | review: merge |
 | `titres-service` | `titre-service` | 83 | review: merge |
+| `anti-dopage` | `antidopage` | 108 | review: merge |
 | `camping-caristes` | `camping-cariste` | 86 | review: merge |
 | `individualist` | `individualiste` | 90 | review: merge |
 | `pylô` | `pylône` | 109 | review: merge |
@@ -1451,6 +1564,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `carrieres` | `carrière` | 137 | review: merge |
 | `artistes-interprète` | `artiste-interprète` | 97 | review: merge |
 | `bidouill` | `bidouille` | 70 | review: merge |
+| `netiquette` | `nétiquette` | 81 | review: merge |
 | `evaluations` | `évaluation` | 325 | review: merge |
 | `luxembourgeoise` | `luxembourgeois` | 92 | review: merge |
 | `nombr` | `nombre` | 95 | review: merge |
@@ -1465,13 +1579,17 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `efpèce` | `espèce` | 82 | review: merge |
 | `fourrier` | `fourrière` | 269 | review: merge |
 | `écheveal` | `écheveau` | 60 | review: merge |
+| `super-aliment` | `superaliment` | 136 | review: merge |
 | `court-terme` | `court terme` | 125 | review: merge |
+| `uqàm` | `uqam` | 113 | review: merge |
 | `ad-hoc` | `ad hoc` | 134 | review: merge |
 | `anti-infectieuse` | `anti-infectieux` | 30 | review: merge |
 | `gardes-frontière` | `garde-frontière` | 126 | review: merge |
 | `psychothérapeut` | `psychothérapeute` | 150 | review: merge |
+| `bi-turbo` | `biturbo` | 90 | review: merge |
 | `exqui` | `exquis` | 93 | review: merge |
 | `polypes` | `polype` | 57 | review: merge |
+| `auto-formation` | `autoformation` | 105 | review: merge |
 | `hertzienn` | `hertzien` | 144 | review: merge |
 | `rez-de` | `rez-de-chaussée` | 110 | review: merge |
 | `intemporell` | `intemporel` | 411 | review: merge |
@@ -1484,13 +1602,16 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `modernist` | `moderniste` | 124 | review: merge |
 | `méteo` | `météo` | 127 | review: merge |
 | `sous-titrés` | `sous-titrer` | 115 | review: merge |
+| `story-board` | `storyboard` | 100 | review: merge |
 | `coronarienn` | `coronarien` | 85 | review: merge |
 | `anti-inflammatoires` | `anti-inflammatoire` | 150 | review: merge |
 | `caratéristique` | `caractéristique` | 107 | review: merge |
 | `diaphan` | `diaphane` | 169 | review: merge |
 | `millisecond` | `milliseconde` | 97 | review: merge |
+| `back-up` | `backup` | 98 | review: merge |
 | `hightech` | `high-tech` | 108 | review: merge |
 | `pyrénéenne` | `pyrénéen` | 91 | review: merge |
+| `agro-écologique` | `agroécologique` | 108 | review: merge |
 | `arabo-musulmane` | `arabo-musulman` | 36 | review: merge |
 | `autistiqu` | `autistique` | 106 | review: merge |
 | `complaisr` | `complaisant` | 171 | review: merge |
@@ -1500,6 +1621,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `diurn` | `diurne` | 56 | review: merge |
 | `gvt` | `gouvernement` | 95 | review: merge |
 | `décochez` | `décocher` | 55 | review: merge |
+| `hyper-centre` | `hypercentre` | 94 | review: merge |
 | `aprés-midi` | `après-midi` | 97 | review: merge |
 | `gita` | `gitan` | 77 | review: merge |
 | `hautes-pyrenees` | `hautes-pyrénées` | 70 | review: merge |
@@ -1507,15 +1629,19 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `beaux-frère` | `beau-frère` | 97 | review: merge |
 | `cupid` | `cupide` | 169 | review: merge |
 | `déhoussabl` | `déhoussable` | 111 | review: merge |
+| `multi-support` | `multisupport` | 116 | review: merge |
 | `ludic` | `ludique` | 72 | review: merge |
 | `arene` | `arène` | 94 | review: merge |
 | `perdue` | `perdu` | 214 | review: merge |
 | `pré-inscrire` | `préinscrire` | 90 | review: merge |
 | `cdlt` | `cordialement` | 82 | review: merge |
+| `polaroïd` | `polaroid` | 159 | review: merge |
 | `aguicheux` | `aguicheur` | 113 | review: merge |
+| `anti-brouillard` | `antibrouillard` | 119 | review: merge |
 | `jy` | `y` | 152 | review: merge |
 | `fastidieus` | `fastidieux` | 127 | review: merge |
 | `est-à-dire` | `c'est-à-dire` | 130 | review: merge |
+| `cross-over` | `crossover` | 123 | review: merge |
 | `narbon` | `narbonne` | 273 | review: merge |
 | `rez-de-chaussé` | `rez-de-chaussée` | 81 | review: merge |
 | `fédéralist` | `fédéraliste` | 187 | review: merge |
@@ -1524,6 +1650,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `auto-proclamé` | `autoproclamé` | 135 | review: merge |
 | `connur` | `connaître` | 97 | review: merge |
 | `ebauche` | `ébauche` | 98 | review: merge |
+| `turn-over` | `turnover` | 131 | review: merge |
 | `ballerin` | `ballerine` | 147 | review: merge |
 | `differents` | `différent` | 110 | review: merge |
 | `pieds-noir` | `pied-noir` | 123 | review: merge |
@@ -1533,6 +1660,8 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `socioprofessionnell` | `socioprofessionnel` | 107 | review: merge |
 | `categories` | `catégorie` | 180 | review: merge |
 | `hors-pair` | `hors pair` | 130 | review: merge |
+| `think-tank` | `think tank` | 137 | review: merge |
+| `inter-régional` | `interrégional` | 142 | review: merge |
 | `palatine` | `palatin` | 101 | review: merge |
 | `quatre-quart` | `quatre-quarts` | 75 | review: merge |
 | `taiji` | `tai-chi` | 115 | review: merge |
@@ -1545,6 +1674,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `au-dela` | `au-delà` | 110 | review: merge |
 | `extra-ordinaire` | `extraordinaire` | 110 | review: merge |
 | `friabl` | `friable` | 91 | review: merge |
+| `pour-cent` | `pour cent` | 107 | review: merge |
 | `chasseurs-cueilleur` | `chasseur-cueilleur` | 76 | review: merge |
 | `crocu` | `crocus` | 27 | review: merge |
 | `mitoyenn` | `mitoyen` | 42 | review: merge |
@@ -1558,6 +1688,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `caveal` | `caveau` | 49 | review: merge |
 | `saint-dié-des-vosge` | `saint-dié-des-vosges` | 142 | review: merge |
 | `élu-e-s` | `élu` | 128 | review: merge |
+| `bla-bla` | `blabla` | 108 | review: merge |
 | `condamnabl` | `condamnable` | 66 | review: merge |
 | `fâcheus` | `fâcheux` | 75 | review: merge |
 | `ouiii` | `oui` | 97 | review: merge |
@@ -1596,6 +1727,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `argentée` | `argenté` | 136 | review: merge |
 | `tamil` | `tamoul` | 126 | review: merge |
 | `alter-ego` | `alter ego` | 91 | review: merge |
+| `anti-chrétien` | `antichrétien` | 63 | review: merge |
 | `chaussee` | `chaussée` | 75 | review: merge |
 | `citadi` | `citadin` | 178 | review: merge |
 | `co-construit` | `co-construire` | 84 | review: merge |
@@ -1605,6 +1737,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `masseurs-kinésithérapeute` | `masseur-kinésithérapeute` | 77 | review: merge |
 | `reclux` | `reclus` | 44 | review: merge |
 | `acadienn` | `acadien` | 96 | review: merge |
+| `aphp` | `ap-hp` | 80 | review: merge |
 | `ceci-dit` | `ceci dit` | 86 | review: merge |
 | `fétichist` | `fétichiste` | 94 | review: merge |
 | `napolitaine` | `napolitain` | 57 | review: merge |
@@ -1624,6 +1757,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `anti-vol` | `antivol` | 106 | review: merge |
 | `guillotin` | `guillotine` | 83 | review: merge |
 | `references` | `référence` | 120 | review: merge |
+| `web-marketing` | `webmarketing` | 81 | review: merge |
 | `arrière-petit-fil` | `arrière-petit-fils` | 53 | review: merge |
 | `biomatérial` | `biomatériau` | 62 | review: merge |
 | `frontist` | `frontiste` | 126 | review: merge |
@@ -1636,17 +1770,24 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `co-présidente` | `coprésident` | 87 | review: merge |
 | `niçoi` | `niçois` | 25 | review: merge |
 | `notebooks` | `notebook` | 92 | review: merge |
+| `pré-opératoire` | `préopératoire` | 91 | review: merge |
 | `révisabl` | `révisable` | 105 | review: merge |
 | `cedre` | `cèdre` | 87 | review: merge |
 | `goûteus` | `goûteux` | 106 | review: merge |
 | `lafrique` | `afrique` | 70 | review: merge |
 | `proces` | `procès` | 145 | review: merge |
 | `sac-à-dos` | `sac à dos` | 84 | review: merge |
+| `show-biz` | `showbiz` | 83 | review: merge |
+| `anti-buée` | `antibuée` | 65 | review: merge |
 | `departementale` | `départemental` | 106 | review: merge |
 | `mouil` | `mouiller` | 238 | review: merge |
+| `post-colonial` | `postcolonial` | 112 | review: merge |
+| `appart-hôtel` | `apparthôtel` | 73 | review: merge |
 | `neuron` | `neurone` | 79 | review: merge |
 | `officinale` | `officinal` | 52 | review: merge |
 | `oxygene` | `oxygène` | 90 | review: merge |
+| `placoplatre` | `placoplâtre` | 86 | review: merge |
+| `entre-tuer` | `entretuer` | 89 | review: merge |
 | `fanzin` | `fanzine` | 75 | review: merge |
 | `gastro-intestinale` | `gastro-intestinal` | 104 | review: merge |
 | `pré-remplie` | `pré-rempli` | 64 | review: merge |
@@ -1660,8 +1801,11 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `mobil-homes` | `mobil-home` | 138 | review: merge |
 | `participant-e-s` | `participant` | 103 | review: merge |
 | `rpdc` | `corée du nord` | 103 | review: merge |
+| `sado-maso` | `sadomaso` | 66 | review: merge |
 | `avold` | `saint-avold` | 74 | review: merge |
+| `bfm-tv` | `bfmtv` | 75 | review: merge |
 | `finland` | `finlande` | 81 | review: merge |
+| `gastro-oesophagien` | `gastro-œsophagien` | 83 | review: merge |
 | `grossistes` | `grossiste` | 41 | review: merge |
 | `pois-chiche` | `pois chiche` | 90 | review: merge |
 | `apres-midi` | `après-midi` | 85 | review: merge |
@@ -1678,7 +1822,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `pro-actif` | `proactif` | 78 | review: merge |
 | `dj's` | `dj` | 102 | review: merge |
 | `executif` | `exécutif` | 104 | review: merge |
-| `socio-professionnelles` | `socio-professionnel` | 27 | review: merge |
+| `socio-professionnelles` | `socioprofessionnel` | 27 | review: merge |
 | `coussinets` | `coussinet` | 51 | review: merge |
 | `spatio-temporelle` | `spatio-temporel` | 64 | review: merge |
 | `contre-sen` | `contresens` | 107 | review: merge |
@@ -1689,6 +1833,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `druzes` | `druze` | 51 | review: merge |
 | `maron` | `marron` | 82 | review: merge |
 | `quoy` | `quoi` | 115 | review: merge |
+| `vidéo-protection` | `vidéoprotection` | 81 | review: merge |
 | `anti-terrorisme` | `antiterrorisme` | 77 | review: merge |
 | `cessibl` | `cessible` | 74 | review: merge |
 | `crete` | `crête` | 76 | review: merge |
@@ -1702,7 +1847,9 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `orchi` | `orchis` | 80 | review: merge |
 | `testosterone` | `testostérone` | 77 | review: merge |
 | `beluga` | `béluga` | 75 | review: merge |
+| `frou-frou` | `froufrou` | 83 | review: merge |
 | `masai` | `massaï` | 98 | review: merge |
+| `tout-le-monde` | `tout le monde` | 95 | review: merge |
 | `à-dire` | `dire` | 88 | review: merge |
 | `hébraïqu` | `hébraïque` | 27 | review: merge |
 | `lécithin` | `lécithine` | 55 | review: merge |
@@ -1710,16 +1857,19 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `sharia` | `charia` | 76 | review: merge |
 | `aquacol` | `aquacole` | 27 | review: merge |
 | `boudeux` | `boudeur` | 89 | review: merge |
+| `cash-back` | `cashback` | 64 | review: merge |
 | `emprunteurs` | `emprunteur` | 88 | review: merge |
 | `inter-religieux` | `interreligieux` | 69 | review: merge |
 | `lance-missile` | `lance-missiles` | 51 | review: merge |
 | `mâchicouli` | `mâchicoulis` | 73 | review: merge |
 | `successorale` | `successoral` | 77 | review: merge |
 | `actuariell` | `actuariel` | 80 | review: merge |
+| `aéro-club` | `aéroclub` | 110 | review: merge |
 | `manipulabl` | `manipulable` | 95 | review: merge |
 | `odieus` | `odieux` | 88 | review: merge |
 | `periscolaires` | `périscolaire` | 82 | review: merge |
 | `étamin` | `étamine` | 88 | review: merge |
+| `grand-public` | `grand public` | 77 | review: merge |
 | `p-e` | `peut-être` | 74 | review: merge |
 | `tourangel` | `tourangeau` | 103 | review: merge |
 | `vidéo-conférence` | `vidéoconférence` | 100 | review: merge |
@@ -1740,9 +1890,13 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `lords` | `lord` | 336 | review: merge |
 | `départementales` | `départemental` | 127 | review: merge |
 | `epidémiologie` | `épidémiologie` | 180 | review: merge |
+| `al-jazeera` | `al jazeera` | 157 | review: merge |
 | `mémoires` | `mémoire` | 1,843 | review: merge |
 | `postes` | `poste` | 181 | review: merge |
 | `halles` | `halle` | 770 | review: merge |
+| `médiapart` | `mediapart` | 329 | review: merge |
+| `charlie-hebdo` | `charlie hebdo` | 78 | review: merge |
+| `maison-blanche` | `maison blanche` | 801 | review: merge |
 | `unedic` | `unédic` | 197 | review: merge |
 | `echos` | `écho` | 1,713 | review: merge |
 | `aides` | `aide` | 746 | review: merge |
@@ -1750,6 +1904,8 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `francs-maçons` | `franc-maçon` | 111 | review: merge |
 | `ecomusée` | `écomusée` | 80 | review: merge |
 | `comptes` | `compte` | 945 | review: merge |
+| `cédéao` | `cedeao` | 365 | review: merge |
+| `fécafoot` | `fecafoot` | 94 | review: merge |
 | `experts-comptables` | `expert-comptable` | 205 | review: merge |
 | `tics` | `tic` | 94 | review: merge |
 | `parce` | `parce que` | 130,138 | review: merge |
@@ -1760,7 +1916,6 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `pages` | `page` | 2,486 | review: merge |
 | `systeme` | `système` | 238 | review: merge |
 | `folle` | `fou` | 2,267 | review: merge |
-| `disposé` | `disposer` | 4,805 | review: merge |
 | `focal` | `focale` | 2,293 | review: merge |
 | `cuil` | `cuillère` | 1,943 | review: merge |
 | `echange` | `échange` | 1,722 | review: merge |
@@ -1812,7 +1967,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `chui` | `être` | 432 | review: merge |
 | `étre` | `être` | 420 | review: merge |
 | `dêtre` | `être` | 355 | review: merge |
-| `séniors` | `sénior` | 239 | review: merge |
+| `séniors` | `senior` | 239 | review: merge |
 | `piloti` | `pilotis` | 547 | review: merge |
 | `y'avait` | `avoir` | 433 | review: merge |
 | `avere` | `avéré` | 614 | review: merge |
@@ -1859,7 +2014,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `miniere` | `minier` | 262 | review: merge |
 | `apelle` | `appeler` | 292 | review: merge |
 | `mandir` | `mandant` | 114 | review: merge |
-| `abimés` | `abîmé` | 133 | review: merge |
+| `abimés` | `abîmer` | 133 | review: merge |
 | `allège` | `alléger` | 119 | review: merge |
 | `vraiement` | `vraiment` | 251 | review: merge |
 | `gentillement` | `gentiment` | 254 | review: merge |
@@ -1870,7 +2025,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `consoeur` | `consœur` | 266 | review: merge |
 | `ç` | `ça` | 273 | review: merge |
 | `alizés` | `alizé` | 224 | review: merge |
-| `epouse` | `épouse` | 204 | review: merge |
+| `epouse` | `époux` | 204 | review: merge |
 | `nikel` | `nickel` | 246 | review: merge |
 | `kitch` | `kitsch` | 255 | review: merge |
 | `quenel` | `quenelle` | 98 | review: merge |
@@ -1921,6 +2076,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `oléagineuse` | `oléagineux` | 204 | review: merge |
 | `acquiesce` | `acquiescer` | 151 | review: merge |
 | `foetal` | `fœtal` | 167 | review: merge |
+| `pin’s` | `pin's` | 149 | review: merge |
 | `avèrer` | `avérer` | 200 | review: merge |
 | `enculeuse` | `enculeur` | 132 | review: merge |
 | `bips` | `bip` | 79 | review: merge |
@@ -2114,7 +2270,6 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `cloitre` | `cloître` | 95 | review: merge |
 | `dactivités` | `activité` | 70 | review: merge |
 | `faiblarde` | `faiblard` | 84 | review: merge |
-| `jusqu'à` | `jusque` | 171,046 | review: merge |
 | `meme` | `même` | 13,657 | review: merge |
 | `surement` | `sûrement` | 6,640 | review: merge |
 | `colori` | `coloris` | 834 | review: merge |
@@ -2124,7 +2279,6 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `épicer` | `épicé` | 3,227 | review: merge |
 | `vitrer` | `vitré` | 2,169 | review: merge |
 | `inscriver` | `inscrire` | 3,012 | review: merge |
-| `donne` | `donner` | 2,569 | review: merge |
 | `bisous` | `bisou` | 4,619 | review: merge |
 | `forte` | `fort` | 2,375 | review: merge |
 | `espere` | `espérer` | 2,048 | review: merge |
@@ -2252,7 +2406,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `meubl` | `meuble` | 30 | review: merge |
 | `poeme` | `poème` | 234 | review: merge |
 | `chercheure` | `chercheur` | 247 | review: merge |
-| `coécrit` | `coécrire` | 156 | review: merge |
+| `coécrit` | `co-écrire` | 156 | review: merge |
 | `extensibl` | `extensible` | 334 | review: merge |
 | `hajj` | `hadj` | 232 | review: merge |
 | `requete` | `requête` | 223 | review: merge |
@@ -2268,10 +2422,11 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `redondante` | `redondant` | 41 | review: merge |
 | `ambigüité` | `ambiguïté` | 36 | review: merge |
 | `inquiete` | `inquiéter` | 181 | review: merge |
-| `perchée` | `perché` | 108 | review: merge |
+| `perchée` | `percher` | 108 | review: merge |
 | `déroulante` | `déroulant` | 52 | review: merge |
 | `intermediaire` | `intermédiaire` | 219 | review: merge |
 | `viticol` | `viticole` | 106 | review: merge |
+| `antispam` | `anti-spam` | 218 | review: merge |
 | `remixe` | `remix` | 181 | review: merge |
 | `dosé` | `doser` | 400 | review: merge |
 | `vitrée` | `vitré` | 76 | review: merge |
@@ -2358,7 +2513,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `minima` | `minimum` | 144 | review: merge |
 | `proceder` | `procéder` | 122 | review: merge |
 | `serpente` | `serpenter` | 70 | review: merge |
-| `bloggueuse` | `blogueuse` | 102 | review: merge |
+| `bloggueuse` | `blogueur` | 102 | review: merge |
 | `chevre` | `chèvre` | 120 | review: merge |
 | `distante` | `distant` | 91 | review: merge |
 | `gerant` | `gérant` | 109 | review: merge |
@@ -2497,12 +2652,10 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `dérogeer` | `déroger` | 29 | review: merge |
 | `faict` | `faire` | 93 | review: merge |
 | `malgr` | `malgré` | 77 | review: merge |
-| `terminé` | `terminer` | 19,122 | review: merge |
 | `priser` | `prisé` | 3,742 | review: merge |
 | `etait` | `être` | 5,624 | review: merge |
 | `entreprises` | `entreprise` | 2,075 | review: merge |
 | `noeud` | `nœud` | 4,628 | review: merge |
-| `d'habitude` | `habitude` | 4,056 | review: merge |
 | `plutot` | `plutôt` | 3,574 | review: merge |
 | `départementale` | `départemental` | 1,721 | review: merge |
 | `bos` | `boss` | 370 | review: merge |
@@ -2528,13 +2681,11 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `electronique` | `électronique` | 1,050 | review: merge |
 | `mixez` | `mixer` | 1,430 | review: merge |
 | `creme` | `crème` | 1,077 | review: merge |
-| `d'ordinaire` | `ordinaire` | 1,066 | review: merge |
-| `répété` | `répéter` | 2,790 | review: merge |
 | `roser` | `rosé` | 1,967 | review: merge |
 | `pancakes` | `pancake` | 656 | review: merge |
 | `deuxieme` | `deuxième` | 658 | review: merge |
 | `dautre` | `autre` | 771 | review: merge |
-| `recu` | `reçu` | 801 | review: merge |
+| `recu` | `recevoir` | 801 | review: merge |
 | `mods` | `mod` | 259 | review: merge |
 | `metre` | `mètre` | 866 | review: merge |
 | `montres` | `montre` | 841 | review: merge |
@@ -2582,14 +2733,14 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `y’en` | `en` | 386 | review: merge |
 | `bil` | `bille` | 654 | review: merge |
 | `intègrer` | `intégrer` | 373 | review: merge |
-| `abimé` | `abîmé` | 628 | review: merge |
+| `abimé` | `abîmer` | 628 | review: merge |
 | `poitier` | `poitiers` | 327 | review: merge |
 | `privee` | `privé` | 335 | review: merge |
 | `buche` | `bûche` | 404 | review: merge |
 | `gémettre` | `gémir` | 338 | review: merge |
 | `capacit` | `capacité` | 328 | review: merge |
 | `seche` | `sec` | 329 | review: merge |
-| `infirmiere` | `infirmière` | 265 | review: merge |
+| `infirmiere` | `infirmier` | 265 | review: merge |
 | `tole` | `tôle` | 316 | review: merge |
 | `textuelle` | `textuel` | 33 | review: merge |
 | `insoumise` | `insoumis` | 483 | review: merge |
@@ -2615,7 +2766,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `léloignement` | `éloignement` | 310 | review: merge |
 | `netbooks` | `netbook` | 180 | review: merge |
 | `feuillus` | `feuillu` | 103 | review: merge |
-| `homologuée` | `homologué` | 76 | review: merge |
+| `homologuée` | `homologuer` | 76 | review: merge |
 | `charnue` | `charnu` | 247 | review: merge |
 | `cougars` | `cougar` | 441 | review: merge |
 | `nuité` | `nuitée` | 367 | review: merge |
@@ -2674,8 +2825,9 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `lacter` | `lacté` | 100 | review: merge |
 | `quete` | `quête` | 192 | review: merge |
 | `commetter` | `commettre` | 21 | review: merge |
+| `kenyan` | `kényan` | 171 | review: merge |
 | `deobtenir` | `obtenir` | 205 | review: merge |
-| `metisse` | `métisse` | 191 | review: merge |
+| `metisse` | `métis` | 191 | review: merge |
 | `persiller` | `persillé` | 197 | review: merge |
 | `accrre` | `accroître` | 42 | review: merge |
 | `diapos` | `diapo` | 162 | review: merge |
@@ -2698,6 +2850,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `leve` | `lever` | 166 | review: merge |
 | `turbin` | `turbine` | 121 | review: merge |
 | `pétal` | `pétale` | 118 | review: merge |
+| `antiride` | `antirides` | 145 | review: merge |
 | `entretiens` | `entretien` | 50 | review: merge |
 | `oenologue` | `œnologue` | 143 | review: merge |
 | `scenarii` | `scénario` | 153 | review: merge |
@@ -2716,12 +2869,13 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `cagne` | `cagnes-sur-mer` | 135 | review: merge |
 | `joignabl` | `joignable` | 99 | review: merge |
 | `lenseignement` | `enseignement` | 135 | review: merge |
+| `backoffice` | `back-office` | 160 | review: merge |
 | `iraquien` | `irakien` | 25 | review: merge |
 | `nois` | `noise` | 64 | review: merge |
 | `specialisee` | `spécialisé` | 122 | review: merge |
 | `arle` | `arles` | 448 | review: merge |
 | `gache` | `gâcher` | 130 | review: merge |
-| `interpelé` | `interpellé` | 148 | review: merge |
+| `interpelé` | `interpeller` | 148 | review: merge |
 | `multicolor` | `multicolore` | 125 | review: merge |
 | `régénèrer` | `régénérer` | 133 | review: merge |
 | `égos` | `ego` | 33 | review: merge |
@@ -2829,8 +2983,8 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `matche` | `matcher` | 64 | review: merge |
 | `parallele` | `parallèle` | 143 | review: merge |
 | `pédigrée` | `pedigree` | 41 | review: merge |
-| `ultralégère` | `ultraléger` | 34 | review: merge |
-| `renovee` | `rénové` | 70 | review: merge |
+| `ultralégère` | `ultra-léger` | 34 | review: merge |
+| `renovee` | `rénover` | 70 | review: merge |
 | `banlieu` | `banlieue` | 84 | review: merge |
 | `conduit` | `conduire` | 236 | review: merge |
 | `difformer` | `difforme` | 21 | review: merge |
@@ -2872,6 +3026,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `lancéolée` | `lancéolé` | 50 | review: merge |
 | `modele` | `modèle` | 10,161 | review: merge |
 | `gout` | `goût` | 4,738 | review: merge |
+| `startup` | `start-up` | 1,971 | review: merge |
 | `ete` | `être` | 4,737 | review: merge |
 | `telecharger` | `télécharger` | 4,369 | review: merge |
 | `sophistiquer` | `sophistiqué` | 1,576 | review: merge |
@@ -2897,7 +3052,6 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `cosmo` | `cosmos` | 1,068 | review: merge |
 | `semel` | `semelle` | 3,107 | review: merge |
 | `liens` | `lien` | 690 | review: merge |
-| `jubiler` | `jubilé` | 1,101 | review: merge |
 | `déchetterie` | `déchèterie` | 1,083 | review: merge |
 | `trs` | `très` | 991 | review: merge |
 | `egalité` | `égalité` | 927 | review: merge |
@@ -3101,7 +3255,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `ballader` | `balader` | 135 | review: merge |
 | `maures` | `maure` | 69 | review: merge |
 | `dinos` | `dino` | 56 | review: merge |
-| `voyanter` | `voyante` | 22 | review: merge |
+| `voyanter` | `voyant` | 22 | review: merge |
 | `règlementé` | `réglementé` | 136 | review: merge |
 | `broie` | `broyer` | 89 | review: merge |
 | `chataigne` | `châtaigne` | 147 | review: merge |
@@ -3158,11 +3312,11 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `géné` | `gêné` | 124 | review: merge |
 | `minoré` | `minorer` | 106 | review: merge |
 | `réinventé` | `réinventer` | 39 | review: merge |
-| `caissiere` | `caissière` | 150 | review: merge |
+| `caissiere` | `caissier` | 150 | review: merge |
 | `férus` | `féru` | 19 | review: merge |
 | `lassurance` | `assurance` | 118 | review: merge |
 | `irland` | `irlande` | 64 | review: merge |
-| `sexie` | `sexies` | 110 | review: merge |
+| `sexie` | `sexy` | 110 | review: merge |
 | `accélerer` | `accélérer` | 105 | review: merge |
 | `bonsaïs` | `bonsaï` | 50 | review: merge |
 | `comprime` | `comprimé` | 134 | review: merge |
@@ -3178,7 +3332,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `adooooore` | `adorer` | 106 | review: merge |
 | `châtaigner` | `châtaignier` | 73 | review: merge |
 | `lunion` | `union` | 92 | review: merge |
-| `préremplie` | `prérempli` | 99 | review: merge |
+| `préremplie` | `préremplir` | 99 | review: merge |
 | `genevoiser` | `genevois` | 24 | review: merge |
 | `reveler` | `révéler` | 104 | review: merge |
 | `tempos` | `tempo` | 90 | review: merge |
@@ -3223,6 +3377,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `fet` | `fête` | 132 | review: merge |
 | `renaisser` | `renaître` | 57 | review: merge |
 | `sociéte` | `société` | 84 | review: merge |
+| `antitabac` | `anti-tabac` | 91 | review: merge |
 | `clémenti` | `clémentine` | 93 | review: merge |
 | `daide` | `aide` | 77 | review: merge |
 | `dégoutter` | `dégoûter` | 71 | review: merge |
@@ -3239,7 +3394,6 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `fluette` | `fluet` | 47 | review: merge |
 | `lartiste` | `artiste` | 68 | review: merge |
 | `ficher` | `fiche` | 17,606 | review: merge |
-| `voiler` | `voilà` | 13,299 | review: merge |
 | `y'a` | `il y a` | 7,190 | review: merge |
 | `dun` | `un` | 3,486 | review: merge |
 | `tags` | `tag` | 4,077 | review: merge |
@@ -3256,12 +3410,10 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `inconnue` | `inconnu` | 91 | review: merge |
 | `téléviser` | `télévisé` | 73 | review: merge |
 | `règlementation` | `réglementation` | 504 | review: merge |
-| `s'efforcer` | `efforcer` | 1,308 | review: merge |
 | `retrouvaille` | `retrouvailles` | 91 | review: merge |
 | `bebe` | `bébé` | 1,706 | review: merge |
 | `ref` | `référence` | 1,663 | review: merge |
 | `ecoutez` | `écouter` | 1,474 | review: merge |
-| `saute` | `sauter` | 2,024 | review: merge |
 | `ayant` | `avoir` | 1,400 | review: merge |
 | `ecoles` | `école` | 231 | review: merge |
 | `dure` | `durer` | 171 | review: merge |
@@ -3276,7 +3428,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `lun` | `lundi` | 940 | review: merge |
 | `ajourer` | `ajouré` | 612 | review: merge |
 | `réfléchisser` | `réfléchir` | 33 | review: merge |
-| `etant` | `étant` | 1,449 | review: merge |
+| `etant` | `être` | 1,449 | review: merge |
 | `prédéfinis` | `prédéfini` | 32 | review: merge |
 | `imparti` | `impartir` | 817 | review: merge |
 | `activite` | `activité` | 1,084 | review: merge |
@@ -3320,6 +3472,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `optionnelle` | `optionnel` | 65 | review: merge |
 | `chene` | `chêne` | 385 | review: merge |
 | `héro` | `héros` | 533 | review: merge |
+| `popup` | `pop-up` | 499 | review: merge |
 | `planete` | `planète` | 451 | review: merge |
 | `integrer` | `intégrer` | 557 | review: merge |
 | `susviser` | `susvisé` | 332 | review: merge |
@@ -3346,6 +3499,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `particulierement` | `particulièrement` | 384 | review: merge |
 | `maitrisé` | `maîtriser` | 58 | review: merge |
 | `salvatrice` | `salvateur` | 325 | review: merge |
+| `prud’hommes` | `prud'homme` | 269 | review: merge |
 | `ouvr` | `ouvrir` | 393 | review: merge |
 | `fol` | `fou` | 382 | review: merge |
 | `pétillante` | `pétillant` | 244 | review: merge |
@@ -3364,7 +3518,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `farcier` | `farcir` | 262 | review: merge |
 | `luminaires` | `luminaire` | 362 | review: merge |
 | `vile` | `vil` | 281 | review: merge |
-| `mariee` | `mariée` | 301 | review: merge |
+| `mariee` | `marié` | 301 | review: merge |
 | `méme` | `même` | 295 | review: merge |
 | `vaniller` | `vanillé` | 213 | review: merge |
 | `badigeonnez` | `badigeonner` | 327 | review: merge |
@@ -3503,7 +3657,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `satanist` | `sataniste` | 53 | review: merge |
 | `antifas` | `antifa` | 150 | review: merge |
 | `defonce` | `défonce` | 107 | review: merge |
-| `realisé` | `réalisé` | 106 | review: merge |
+| `realisé` | `réaliser` | 106 | review: merge |
 | `lagence` | `agence` | 115 | review: merge |
 | `rève` | `rêve` | 105 | review: merge |
 | `téléporté` | `téléporter` | 27 | review: merge |
@@ -3547,7 +3701,6 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `cardamone` | `cardamome` | 96 | review: merge |
 | `créee` | `créer` | 95 | review: merge |
 | `islandaise` | `islandais` | 98 | review: merge |
-| `bélarusse` | `biélorusse` | 109 | review: merge |
 | `collegien` | `collégien` | 120 | review: merge |
 | `espèrant` | `espérer` | 87 | review: merge |
 | `lusage` | `usage` | 86 | review: merge |
@@ -3619,9 +3772,8 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `electrique` | `électrique` | 3,367 | review: merge |
 | `romancer` | `romance` | 3,331 | review: merge |
 | `gite` | `gîte` | 2,852 | review: merge |
-| `bais` | `baise` | 102 | review: merge |
+| `bais` | `bai` | 102 | review: merge |
 | `boot` | `boots` | 2,925 | review: merge |
-| `l'emporter` | `emporter` | 2,115 | review: merge |
 | `cout` | `coût` | 451 | review: merge |
 | `pret` | `prêt` | 2,004 | review: merge |
 | `interdite` | `interdit` | 319 | review: merge |
@@ -3629,8 +3781,6 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `coute` | `coûter` | 2,055 | review: merge |
 | `pointue` | `pointu` | 1,394 | review: merge |
 | `idee` | `idée` | 1,624 | review: merge |
-| `jusqu'alors` | `alors` | 1,627 | review: merge |
-| `d'antan` | `antan` | 1,784 | review: merge |
 | `derniere` | `dernier` | 1,842 | review: merge |
 | `surgeler` | `surgelé` | 1,338 | review: merge |
 | `perver` | `pervers` | 2,561 | review: merge |
@@ -3753,6 +3903,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `jadore` | `adorer` | 208 | review: merge |
 | `bluffée` | `bluffer` | 86 | review: merge |
 | `paramédicale` | `paramédical` | 263 | review: merge |
+| `chti` | `ch'ti` | 180 | review: merge |
 | `dadministration` | `administration` | 218 | review: merge |
 | `mantras` | `mantra` | 106 | review: merge |
 | `moucheter` | `moucheté` | 224 | review: merge |
@@ -3769,6 +3920,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `cannibal` | `cannibale` | 313 | review: merge |
 | `profesionnel` | `professionnel` | 166 | review: merge |
 | `daffaire` | `affaire` | 175 | review: merge |
+| `roadtrip` | `road-trip` | 234 | review: merge |
 | `tease` | `teaser` | 48 | review: merge |
 | `intérargir` | `interagir` | 203 | review: merge |
 | `toiler` | `toilé` | 171 | review: merge |
@@ -3777,6 +3929,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `guette` | `guetter` | 228 | review: merge |
 | `plusieure` | `plusieurs` | 202 | review: merge |
 | `confonder` | `confondre` | 185 | review: merge |
+| `macérât` | `macérat` | 194 | review: merge |
 | `regulierement` | `régulièrement` | 205 | review: merge |
 | `diamanter` | `diamanté` | 197 | review: merge |
 | `hexagona` | `hexagonal` | 167 | review: merge |
@@ -3844,7 +3997,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `haletre` | `haletant` | 53 | review: merge |
 | `scannir` | `scanner` | 173 | review: merge |
 | `chacune` | `chacun` | 86 | review: merge |
-| `souhaitée` | `souhaité` | 145 | review: merge |
+| `souhaitée` | `souhaiter` | 145 | review: merge |
 | `prunu` | `prunus` | 36 | review: merge |
 | `siécle` | `siècle` | 122 | review: merge |
 | `concluer` | `conclure` | 38 | review: merge |
@@ -3875,12 +4028,14 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `solist` | `soliste` | 38 | review: merge |
 | `létranger` | `étranger` | 94 | review: merge |
 | `pein` | `peine` | 162 | review: merge |
+| `shônen` | `shonen` | 167 | review: merge |
 | `vandal` | `vandale` | 95 | review: merge |
 | `dentreprise` | `entreprise` | 78 | review: merge |
 | `fléchisser` | `fléchir` | 94 | review: merge |
 | `lamer` | `lamé` | 80 | review: merge |
 | `sièger` | `siéger` | 93 | review: merge |
 | `amoxicillin` | `amoxicilline` | 65 | review: merge |
+| `ch’ti` | `ch'ti` | 108 | review: merge |
 | `encastrabl` | `encastrable` | 240 | review: merge |
 | `rémunératrice` | `rémunérateur` | 27 | review: merge |
 | `bair` | `baie` | 58 | review: merge |
@@ -3905,6 +4060,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `atteind` | `atteindre` | 112 | review: merge |
 | `jpense` | `penser` | 106 | review: merge |
 | `prsent` | `présent` | 140 | review: merge |
+| `shojo` | `shôjo` | 107 | review: merge |
 | `voplaît` | `s'il vous plaît` | 70 | review: merge |
 | `boutonnée` | `boutonner` | 134 | review: merge |
 | `interessée` | `intéressé` | 89 | review: merge |
@@ -3954,7 +4110,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `fourmille` | `fourmiller` | 102 | review: merge |
 | `moisis` | `moisi` | 91 | review: merge |
 | `dedié` | `dédié` | 86 | review: merge |
-| `envouté` | `envoûté` | 73 | review: merge |
+| `envouté` | `envoûter` | 73 | review: merge |
 | `gastroentérite` | `gastro-entérite` | 61 | review: merge |
 | `lacide` | `acide` | 93 | review: merge |
 | `progré` | `progrès` | 82 | review: merge |
@@ -3981,7 +4137,6 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `n` | `ne` | 27,179 | review: merge |
 | `tv` | `télévision` | 28,456 | review: merge |
 | `tre` | `très` | 16,304 | review: merge |
-| `teinter` | `teinte` | 9,678 | review: merge |
 | `francais` | `français` | 7,497 | review: merge |
 | `boitier` | `boîtier` | 5,338 | review: merge |
 | `tierce` | `tiers` | 1,580 | review: merge |
@@ -4022,7 +4177,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `presente` | `présenter` | 673 | review: merge |
 | `rafraichissant` | `rafraîchissant` | 420 | review: merge |
 | `galement` | `également` | 725 | review: merge |
-| `playoffs` | `playoff` | 623 | review: merge |
+| `playoffs` | `play-off` | 623 | review: merge |
 | `endiabler` | `endiablé` | 498 | review: merge |
 | `nait` | `naître` | 654 | review: merge |
 | `entierement` | `entièrement` | 669 | review: merge |
@@ -4106,6 +4261,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `autoentrepreneur` | `auto-entrepreneur` | 804 | review: merge |
 | `unifamiliale` | `unifamilial` | 246 | review: merge |
 | `prun` | `prune` | 470 | review: merge |
+| `rétroéclairé` | `rétro-éclairé` | 269 | review: merge |
 | `critere` | `critère` | 239 | review: merge |
 | `métadonnées` | `métadonnée` | 120 | review: merge |
 | `soussigner` | `soussigné` | 59 | review: merge |
@@ -4355,6 +4511,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `chater` | `chatter` | 85 | review: merge |
 | `enrobe` | `enrober` | 58 | review: merge |
 | `formationsplus` | `formation` | 129 | review: merge |
+| `hadîth` | `hadith` | 81 | review: merge |
 | `mene` | `mener` | 131 | review: merge |
 | `politiqueplus` | `politique` | 89 | review: merge |
 | `scurit` | `sécurité` | 94 | review: merge |
@@ -4370,14 +4527,13 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `elevée` | `élever` | 63 | review: merge |
 | `lefficacité` | `efficacité` | 76 | review: merge |
 | `ouvrer` | `ouvrir` | 5,553 | review: merge |
-| `week` | `weekend` | 7,659 | review: merge |
+| `week` | `week-end` | 7,659 | review: merge |
 | `brune` | `brun` | 2,286 | review: merge |
 | `weekend` | `week-end` | 1,093 | review: merge |
 | `maitre` | `maître` | 869 | review: merge |
 | `premiere` | `première` | 5,557 | review: merge |
 | `probleme` | `problème` | 4,258 | review: merge |
 | `boite` | `boîte` | 2,282 | review: merge |
-| `s'emparer` | `emparer` | 1,476 | review: merge |
 | `fraiche` | `frais` | 3,187 | review: merge |
 | `blogue` | `blog` | 2,760 | review: merge |
 | `etablissement` | `établissement` | 3,189 | review: merge |
@@ -4510,7 +4666,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `etanchéité` | `étanchéité` | 228 | review: merge |
 | `fortifir` | `fortifiant` | 31 | review: merge |
 | `protégée` | `protégé` | 207 | review: merge |
-| `affin` | `affine` | 47 | review: merge |
+| `affin` | `affiner` | 47 | review: merge |
 | `usurpé` | `usurper` | 120 | review: merge |
 | `decu` | `déçu` | 226 | review: merge |
 | `envoye` | `envoyer` | 132 | review: merge |
@@ -4566,6 +4722,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `appetit` | `appétit` | 148 | review: merge |
 | `ladministration` | `administration` | 135 | review: merge |
 | `simpa` | `sympa` | 168 | review: merge |
+| `anticorruption` | `anti-corruption` | 207 | review: merge |
 | `enligne` | `en ligne` | 143 | review: merge |
 | `indéfinir` | `indéfini` | 120 | review: merge |
 | `pings` | `ping` | 168 | review: merge |
@@ -4677,6 +4834,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `rponse` | `réponse` | 94 | review: merge |
 | `companie` | `compagnie` | 99 | review: merge |
 | `différentesplus` | `différent` | 68 | review: merge |
+| `kpop` | `k-pop` | 102 | review: merge |
 | `récupèrer` | `récupérer` | 121 | review: merge |
 | `ardennaise` | `ardennais` | 51 | review: merge |
 | `cloturer` | `clôturer` | 92 | review: merge |
@@ -4751,6 +4909,8 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `auteurs-compositeur` | `auteur-compositeur` | 86 | review: merge |
 | `collectors` | `collector` | 65 | review: merge |
 | `electoral` | `électoral` | 152 | review: merge |
+| `flash-ball` | `flashball` | 86 | review: merge |
+| `r’n’b` | `rnb` | 74 | review: merge |
 | `tables-ronde` | `table ronde` | 87 | review: merge |
 | `états-nation` | `état-nation` | 76 | review: merge |
 | `belles-sœur` | `belle-sœur` | 56 | review: merge |
@@ -4758,8 +4918,10 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `delphin` | `delphine` | 63 | review: merge |
 | `multi-services` | `multiservice` | 69 | review: merge |
 | `soutenabl` | `soutenable` | 78 | review: merge |
+| `cyber-harcèlement` | `cyberharcèlement` | 75 | review: merge |
 | `demi-dieux` | `demi-dieu` | 81 | review: merge |
 | `est-a-dire` | `c'est-à-dire` | 87 | review: merge |
+| `piou-piou` | `pioupiou` | 62 | review: merge |
 | `ré-ouvert` | `rouvrir` | 66 | review: merge |
 | `ex-libri` | `ex-libris` | 26 | review: merge |
 | `laptops` | `laptop` | 73 | review: merge |
@@ -4771,8 +4933,10 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `extra-conjugale` | `extraconjugal` | 95 | review: merge |
 | `quatre-épice` | `quatre-épices` | 64 | review: merge |
 | `tailli` | `taillis` | 104 | review: merge |
+| `ultra-libéralisme` | `ultralibéralisme` | 64 | review: merge |
 | `agrégats` | `agrégat` | 28 | review: merge |
 | `athenes` | `athènes` | 56 | review: merge |
+| `mah-jong` | `mahjong` | 56 | review: merge |
 | `ouat` | `ouate` | 46 | review: merge |
 | `secrétaire-général` | `secrétaire général` | 73 | review: merge |
 | `tresigny` | `fontenay-trésigny` | 53 | review: merge |
@@ -4783,7 +4947,8 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `provence-alpes-cote-dazur` | `provence-alpes-côte d'azur` | 46 | review: merge |
 | `sélective` | `sélectif` | 120 | review: merge |
 | `fait-divers` | `fait divers` | 61 | review: merge |
-| `maquilleux` | `maquilleuse` | 90 | review: merge |
+| `maquilleux` | `maquilleur` | 90 | review: merge |
+| `play-back` | `playback` | 66 | review: merge |
 | `porte-encen` | `porte-encens` | 69 | review: merge |
 | `pré-assemblé` | `préassembler` | 60 | review: merge |
 | `sauterel` | `sauterelle` | 25 | review: merge |
@@ -4795,6 +4960,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `arabo-andalouse` | `arabo-andalou` | 50 | review: merge |
 | `décisionnelle` | `décisionnel` | 208 | review: merge |
 | `laposte` | `poste` | 67 | review: merge |
+| `multi-sport` | `multisport` | 82 | review: merge |
 | `semi-finis` | `semi-fini` | 88 | review: merge |
 | `shoa` | `shoah` | 57 | review: merge |
 | `test-achat` | `test-achats` | 25 | review: merge |
@@ -4815,6 +4981,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `privés` | `privé` | 76 | review: merge |
 | `aérobi` | `aérobie` | 38 | review: merge |
 | `enseignant-e-s` | `enseignant` | 119 | review: merge |
+| `gri-gri` | `grigri` | 120 | review: merge |
 | `implantabl` | `implantable` | 42 | review: merge |
 | `orangs-outan` | `orang-outan` | 73 | review: merge |
 | `psychanalyst` | `psychanalyste` | 81 | review: merge |
@@ -4824,6 +4991,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `casse-brique` | `casse-briques` | 66 | review: merge |
 | `cirru` | `cirrus` | 49 | review: merge |
 | `fontenay-aux-rose` | `fontenay-aux-roses` | 26 | review: merge |
+| `speed-dating` | `speed dating` | 84 | review: merge |
 | `cycliqu` | `cyclique` | 189 | review: merge |
 | `dégain` | `dégaine` | 67 | review: merge |
 | `francaises` | `français` | 66 | review: merge |
@@ -4838,6 +5006,9 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `hypersensibl` | `hypersensible` | 100 | review: merge |
 | `mi-raisin` | `mi-figue mi-raisin` | 74 | review: merge |
 | `élèves-ingénieur` | `élève-ingénieur` | 72 | review: merge |
+| `antimalware` | `anti-malware` | 63 | review: merge |
+| `auto-contrôle` | `autocontrôle` | 79 | review: merge |
+| `bio-informatique` | `bioinformatique` | 76 | review: merge |
 | `co-propriété` | `copropriété` | 65 | review: merge |
 | `coriac` | `coriace` | 37 | review: merge |
 | `glos` | `gloss` | 157 | review: merge |
@@ -4860,9 +5031,10 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `désuèt` | `désuet` | 108 | review: merge |
 | `griffes` | `griffe` | 512 | review: merge |
 | `pré-défini` | `prédéfini` | 60 | review: merge |
-| `sex-toys` | `sex-toy` | 66 | review: merge |
+| `sex-toys` | `sextoy` | 66 | review: merge |
 | `brrrr` | `brr` | 63 | review: merge |
 | `mycox` | `mycose` | 52 | review: merge |
+| `post-doctoral` | `postdoctoral` | 123 | review: merge |
 | `péri-scolaire` | `périscolaire` | 69 | review: merge |
 | `reves` | `rêve` | 74 | review: merge |
 | `auto-répondeur` | `autorépondeur` | 62 | review: merge |
@@ -4880,11 +5052,13 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `etats-membres` | `état membre` | 52 | review: merge |
 | `manceaux` | `manceau` | 57 | review: merge |
 | `tridimensionnell` | `tridimensionnel` | 79 | review: merge |
+| `auto-partage` | `autopartage` | 81 | review: merge |
 | `bouil` | `bouille` | 21 | review: merge |
 | `etrangeres` | `étranger` | 68 | review: merge |
 | `ghaza` | `gaza` | 56 | review: merge |
 | `hexagon` | `hexagone` | 127 | review: merge |
 | `inconsolabl` | `inconsolable` | 21 | review: merge |
+| `pré-établi` | `préétabli` | 73 | review: merge |
 | `qubec` | `québec` | 75 | review: merge |
 | `reglements` | `règlement` | 74 | review: merge |
 | `securise` | `sécurisé` | 81 | review: merge |
@@ -4899,13 +5073,17 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `rassoul` | `rhassoul` | 70 | review: merge |
 | `soulard` | `soûlard` | 70 | review: merge |
 | `anglicane` | `anglican` | 225 | review: merge |
+| `anti-social` | `antisocial` | 108 | review: merge |
 | `etat-nation` | `état-nation` | 84 | review: merge |
 | `hypochondre` | `hypocondre` | 60 | review: merge |
+| `lampe-torche` | `lampe torche` | 56 | review: merge |
 | `militant-e-s` | `militant` | 82 | review: merge |
 | `physali` | `physalis` | 52 | review: merge |
 | `porte-serviette` | `porte-serviettes` | 87 | review: merge |
+| `pré-adolescent` | `préadolescent` | 69 | review: merge |
 | `velizy` | `vélizy-villacoublay` | 76 | review: merge |
 | `beirut` | `beyrouth` | 89 | review: merge |
+| `combi-short` | `combishort` | 56 | review: merge |
 | `econome` | `économe` | 64 | review: merge |
 | `ingre` | `ingres` | 22 | review: merge |
 | `leurope` | `europe` | 61 | review: merge |
@@ -4913,6 +5091,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `vaisel` | `vaisselle` | 88 | review: merge |
 | `wcs` | `wc` | 80 | review: merge |
 | `altruist` | `altruiste` | 99 | review: merge |
+| `anti-patinage` | `antipatinage` | 62 | review: merge |
 | `boas` | `boa` | 99 | review: merge |
 | `question-là` | `question` | 43 | review: merge |
 | `réservabl` | `réservable` | 55 | review: merge |
@@ -4931,6 +5110,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `tendinit` | `tendinite` | 85 | review: merge |
 | `chéneal` | `chéneau` | 65 | review: merge |
 | `frutti` | `tutti frutti` | 80 | review: merge |
+| `inch'allah` | `inchallah` | 75 | review: merge |
 | `interarme` | `interarmes` | 87 | review: merge |
 | `menages` | `ménage` | 59 | review: merge |
 | `parametrer` | `paramétrer` | 86 | review: merge |
@@ -4946,8 +5126,9 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `lacé` | `lacer` | 114 | review: merge |
 | `oubliez-pas` | `oublier` | 73 | review: merge |
 | `psycho-social` | `psychosocial` | 248 | review: merge |
+| `anti-microbien` | `antimicrobien` | 65 | review: merge |
 | `copilot` | `copilote` | 76 | review: merge |
-| `defensive` | `défensive` | 71 | review: merge |
+| `defensive` | `défensif` | 71 | review: merge |
 | `diplomes` | `diplôme` | 89 | review: merge |
 | `irréell` | `irréel` | 68 | review: merge |
 | `automna` | `automnal` | 119 | review: merge |
@@ -4957,6 +5138,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `images-clé` | `image-clé` | 103 | review: merge |
 | `mercie` | `merci` | 78 | review: merge |
 | `translat` | `translater` | 53 | review: merge |
+| `après-coup` | `après coup` | 85 | review: merge |
 | `jean's` | `jean` | 69 | review: merge |
 | `noooon` | `non` | 68 | review: merge |
 | `trimbal` | `trimballer` | 50 | review: merge |
@@ -4965,6 +5147,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `dautres` | `autre` | 119 | review: merge |
 | `mi-figue` | `mi-figue mi-raisin` | 75 | review: merge |
 | `millefeuil` | `mille-feuille` | 92 | review: merge |
+| `pan-européen` | `paneuropéen` | 67 | review: merge |
 | `préjudiciell` | `préjudiciel` | 70 | review: merge |
 | `shoppez` | `shopper` | 58 | review: merge |
 | `vals` | `valser` | 171 | review: merge |
@@ -4975,6 +5158,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `multisports` | `multisport` | 88 | review: merge |
 | `deces` | `décès` | 66 | review: merge |
 | `frileus` | `frileux` | 128 | review: merge |
+| `k-bis` | `kbis` | 66 | review: merge |
 | `lidentité` | `identité` | 52 | review: merge |
 | `côte-des-neige` | `côte-des-neiges` | 92 | review: merge |
 | `ile-rousse` | `île-rousse` | 50 | review: merge |
@@ -4982,9 +5166,12 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `tsigan` | `tsigane` | 91 | review: merge |
 | `consume` | `consumer` | 27 | review: merge |
 | `hand-ball` | `handball` | 69 | review: merge |
+| `hors-service` | `hors service` | 59 | review: merge |
 | `long-temps` | `longtemps` | 32 | review: merge |
+| `micro-brasserie` | `microbrasserie` | 66 | review: merge |
 | `tees` | `tee` | 68 | review: merge |
 | `apétit` | `appétit` | 52 | review: merge |
+| `auto-promotion` | `autopromotion` | 63 | review: merge |
 | `derive` | `dériver` | 62 | review: merge |
 | `multi-tâche` | `multitâche` | 28 | review: merge |
 | `obscurantist` | `obscurantiste` | 55 | review: merge |
@@ -4994,6 +5181,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `inscrits` | `inscrit` | 54 | review: merge |
 | `manila` | `manille` | 56 | review: merge |
 | `muett` | `muet` | 235 | review: merge |
+| `néo-colonialisme` | `néocolonialisme` | 57 | review: merge |
 | `ré-ouvrir` | `rouvrir` | 65 | review: merge |
 | `thesaurus` | `thésaurus` | 73 | review: merge |
 | `béta-carotène` | `bêta-carotène` | 55 | review: merge |
@@ -5003,7 +5191,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `baillon` | `bâillon` | 56 | review: merge |
 | `co-dirigé` | `codiriger` | 63 | review: merge |
 | `dérail` | `dérailler` | 68 | review: merge |
-| `enfants-soldat` | `enfant-soldat` | 61 | review: merge |
+| `enfants-soldat` | `enfant soldat` | 61 | review: merge |
 | `famer` | `famé` | 62 | review: merge |
 | `par-contre` | `par contre` | 61 | review: merge |
 | `roan` | `roanne` | 90 | review: merge |
@@ -5012,6 +5200,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `blvd` | `boulevard` | 70 | review: merge |
 | `caroussel` | `carrousel` | 56 | review: merge |
 | `epilogue` | `épilogue` | 54 | review: merge |
+| `fausse-couche` | `fausse couche` | 67 | review: merge |
 | `physiopathologiqu` | `physiopathologique` | 53 | review: merge |
 | `toulousai` | `toulousain` | 68 | review: merge |
 | `aixoise` | `aixois` | 49 | review: merge |
@@ -5035,7 +5224,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `ouff` | `ouf` | 52 | review: merge |
 | `pré-commandé` | `précommander` | 58 | review: merge |
 | `représentant-e-s` | `représentant` | 63 | review: merge |
-| `socio-professionnelle` | `socio-professionnel` | 149 | review: merge |
+| `socio-professionnelle` | `socioprofessionnel` | 149 | review: merge |
 | `anti-musulmans` | `anti-musulman` | 69 | review: merge |
 | `enoncé` | `énoncé` | 71 | review: merge |
 | `genova` | `gênes` | 56 | review: merge |
@@ -5043,6 +5232,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `prospectu` | `prospectus` | 259 | review: merge |
 | `reglementaires` | `réglementaire` | 69 | review: merge |
 | `sous-préfète` | `sous-préfet` | 64 | review: merge |
+| `ébola` | `ebola` | 61 | review: merge |
 | `auto-proclamés` | `autoproclamé` | 64 | review: merge |
 | `calif` | `calife` | 71 | review: merge |
 | `nightclub` | `night-club` | 62 | review: merge |
@@ -5059,6 +5249,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `batie` | `bâtir` | 50 | review: merge |
 | `débroussailleux` | `débroussailleuse` | 93 | review: merge |
 | `exposants` | `exposant` | 39 | review: merge |
+| `ju-jitsu` | `jujitsu` | 61 | review: merge |
 | `mal-voyant` | `malvoyant` | 63 | review: merge |
 | `pré-payé` | `prépayé` | 44 | review: merge |
 | `kebabs` | `kebab` | 63 | review: merge |
@@ -5075,6 +5266,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `colloques` | `colloque` | 28 | review: merge |
 | `dinternet` | `internet` | 50 | review: merge |
 | `mises-à-jour` | `mise à jour` | 63 | review: merge |
+| `pré-traitement` | `prétraitement` | 81 | review: merge |
 | `steroide` | `stéroïde` | 64 | review: merge |
 | `tumeurs` | `tumeur` | 45 | review: merge |
 | `évolutive` | `évolutif` | 421 | review: merge |
@@ -5083,6 +5275,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `inscritpion` | `inscription` | 42 | review: merge |
 | `legislative` | `législatif` | 51 | review: merge |
 | `marins-pêcheur` | `marin-pêcheur` | 53 | review: merge |
+| `prud'hommes` | `prud'homme` | 441 | review: merge |
 | `sautil` | `sautiller` | 39 | review: merge |
 | `anglo-normande` | `anglo-normand` | 87 | review: merge |
 | `buildings` | `building` | 55 | review: merge |
@@ -5091,6 +5284,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `el-fitr` | `aïd` | 63 | review: merge |
 | `etats-nations` | `état-nation` | 72 | review: merge |
 | `laborer` | `labourer` | 45 | review: merge |
+| `pit-bull` | `pitbull` | 68 | review: merge |
 | `premieres` | `premier` | 53 | review: merge |
 | `soit-même` | `soi-même` | 66 | review: merge |
 | `sous-secteurs` | `sous-secteur` | 71 | review: merge |
@@ -5104,6 +5298,8 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `moments-clé` | `moment-clé` | 59 | review: merge |
 | `moufl` | `moufle` | 61 | review: merge |
 | `paraitr` | `paraître` | 45 | review: merge |
+| `queue-de-cheval` | `queue de cheval` | 70 | review: merge |
+| `re-création` | `recréation` | 63 | review: merge |
 | `vedas` | `veda` | 48 | review: merge |
 | `quotes-part` | `quote-part` | 63 | review: merge |
 | `st-jacque` | `saint-jacques` | 19 | review: merge |
@@ -5119,6 +5315,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `horizontale` | `horizontal` | 644 | review: merge |
 | `vallonner` | `vallonné` | 370 | review: merge |
 | `ioder` | `iodé` | 262 | review: merge |
+| `coauteur` | `co-auteur` | 452 | review: merge |
 | `pensé` | `pensée` | 439 | review: merge |
 | `grisé` | `griser` | 102 | review: merge |
 | `décortiqué` | `décortiquer` | 21 | review: merge |
@@ -5139,7 +5336,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `lamel` | `lamelle` | 33 | review: merge |
 | `pointuer` | `pointu` | 146 | review: merge |
 | `socièté` | `société` | 67 | review: merge |
-| `controlée` | `contrôlé` | 23 | review: merge |
+| `controlée` | `contrôler` | 23 | review: merge |
 | `entrepreunariat` | `entrepreneuriat` | 66 | review: merge |
 | `maitrises` | `maîtriser` | 58 | review: merge |
 | `pelerin` | `pèlerin` | 64 | review: merge |
@@ -5242,7 +5439,6 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `ére` | `ère` | 55 | review: merge |
 | `auss` | `aussi` | 48 | review: merge |
 | `chaqu` | `chaque` | 89 | review: merge |
-| `s'agir` | `agir` | 73,598 | review: merge |
 | `curer` | `curé` | 1,247 | review: merge |
 | `mondialiser` | `mondialisé` | 780 | review: merge |
 | `encas` | `en-cas` | 373 | review: merge |
@@ -5359,7 +5555,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `euhh` | `euh` | 57 | review: merge |
 | `gatif` | `négatif` | 61 | review: merge |
 | `pratiquesplus` | `pratique` | 64 | review: merge |
-| `stripteaseuse` | `strip-teaseur` | 56 | review: merge |
+| `stripteaseuse` | `stripteaseur` | 56 | review: merge |
 | `camioneuse` | `camionneuse` | 37 | review: merge |
 | `muni` | `munir` | 479 | review: merge |
 | `excentrer` | `excentré` | 500 | review: merge |
@@ -5390,6 +5586,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `metalleux` | `métalleux` | 63 | review: merge |
 | `prédecesseur` | `prédécesseur` | 75 | review: merge |
 | `réglab` | `réglable` | 63 | review: merge |
+| `teambuilding` | `team-building` | 94 | review: merge |
 | `composee` | `composé` | 74 | review: merge |
 | `mobilisatrice` | `mobilisateur` | 52 | review: merge |
 | `orchestrale` | `orchestral` | 24 | review: merge |
@@ -5408,6 +5605,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `règlage` | `réglage` | 67 | review: merge |
 | `carbonée` | `carboné` | 78 | review: merge |
 | `chére` | `cher` | 78 | review: merge |
+| `coresponsable` | `co-responsable` | 79 | review: merge |
 | `exhorbitant` | `exorbitant` | 80 | review: merge |
 | `lobjectif` | `objectif` | 72 | review: merge |
 | `pourez` | `pouvoir` | 26 | review: merge |
@@ -5439,6 +5637,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `pêter` | `péter` | 58 | review: merge |
 | `sott` | `sot` | 31 | review: merge |
 | `vigeur` | `vigueur` | 62 | review: merge |
+| `anticancer` | `anti-cancer` | 69 | review: merge |
 | `batîment` | `bâtiment` | 59 | review: merge |
 | `deroulant` | `déroulant` | 49 | review: merge |
 | `emoticone` | `émoticône` | 41 | review: merge |
@@ -5462,7 +5661,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `invasive` | `invasif` | 71 | review: merge |
 | `possedant` | `posséder` | 54 | review: merge |
 | `préference` | `préférence` | 56 | review: merge |
-| `remastérisé` | `remastériser` | 39 | review: merge |
+| `remastérisé` | `remasteriser` | 39 | review: merge |
 | `surbaisser` | `surbaissé` | 33 | review: merge |
 | `tièdir` | `tiédir` | 50 | review: merge |
 | `ébatter` | `ébattre` | 60 | review: merge |
@@ -5481,6 +5680,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `difficle` | `difficile` | 55 | review: merge |
 | `exitant` | `excitant` | 54 | review: merge |
 | `momentaner` | `momentané` | 123 | review: merge |
+| `oneshot` | `one-shot` | 60 | review: merge |
 | `sexuer` | `sexué` | 22 | review: merge |
 | `terré` | `terrer` | 48 | review: merge |
 | `visiteux` | `visiteur` | 65 | review: merge |
@@ -5512,6 +5712,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `geule` | `gueule` | 88 | review: merge |
 | `mémos` | `mémo` | 67 | review: merge |
 | `tois` | `toiser` | 46 | review: merge |
+| `bénéf` | `bénef` | 77 | review: merge |
 | `hévéas` | `hévéa` | 67 | review: merge |
 | `parrallèle` | `parallèle` | 73 | review: merge |
 | `postcoloniale` | `postcolonial` | 22 | review: merge |
@@ -5531,6 +5732,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `gaché` | `gâcher` | 72 | review: merge |
 | `malodorante` | `malodorant` | 64 | review: merge |
 | `obstinent` | `obstiner` | 87 | review: merge |
+| `postbac` | `post-bac` | 101 | review: merge |
 | `rapée` | `râpé` | 85 | review: merge |
 | `régénère` | `régénérer` | 60 | review: merge |
 | `ultramarine` | `ultramarin` | 35 | review: merge |
@@ -5614,7 +5816,6 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `stratifier` | `stratifié` | 895 | review: merge |
 | `sectorielle` | `sectoriel` | 187 | review: merge |
 | `ressurgir` | `resurgir` | 515 | review: merge |
-| `nourri` | `nourrir` | 351 | review: merge |
 | `juteuse` | `juteux` | 384 | review: merge |
 | `goudronné` | `goudronner` | 105 | review: merge |
 | `louloute` | `loulou` | 209 | review: merge |
@@ -5709,6 +5910,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `juqu'à` | `jusque` | 67 | review: merge |
 | `lunet` | `lunette` | 33 | review: merge |
 | `nécessairesplus` | `nécessaire` | 57 | review: merge |
+| `sidecar` | `side-car` | 62 | review: merge |
 | `sérial` | `serial` | 59 | review: merge |
 | `discour` | `discours` | 53 | review: merge |
 | `dépravée` | `dépravé` | 45 | review: merge |
@@ -5730,13 +5932,13 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `broyez` | `broyer` | 53 | review: merge |
 | `praliner` | `praliné` | 232 | review: merge |
 | `omnisport` | `omnisports` | 396 | review: merge |
-| `aérospatiale` | `aérospatial` | 578 | review: merge |
 | `coaché` | `coacher` | 326 | review: merge |
 | `mondaine` | `mondain` | 73 | review: merge |
+| `babyfoot` | `baby-foot` | 261 | review: merge |
 | `estampillé` | `estampiller` | 41 | review: merge |
 | `trébuchant` | `trébucher` | 197 | review: merge |
 | `fariné` | `fariner` | 114 | review: merge |
-| `bloggeuse` | `blogueuse` | 144 | review: merge |
+| `bloggeuse` | `blogueur` | 144 | review: merge |
 | `souillé` | `souiller` | 370 | review: merge |
 | `canoé` | `canoë` | 98 | review: merge |
 | `assurée` | `assuré` | 74 | review: merge |
@@ -5756,7 +5958,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `boit` | `boîte` | 2,614 | review: merge |
 | `rable` | `râble` | 84 | review: merge |
 | `tunisi` | `tunisie` | 276 | review: merge |
-| `ç'est` | `c'est` | 76 | review: merge |
+| `ç'est` | `ce` | 76 | review: merge |
 | `actualit` | `actualité` | 128 | review: merge |
 | `cotis` | `cotiser` | 44 | review: merge |
 | `dévelopement` | `développement` | 68 | review: merge |
@@ -5842,7 +6044,6 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `trophé` | `trophée` | 46 | review: merge |
 | `vaser` | `vase` | 21 | review: merge |
 | `avecque` | `avec` | 63 | review: merge |
-| `d'urgence` | `urgence` | 65 | review: merge |
 | `découvez` | `découvrir` | 51 | review: merge |
 | `jacquette` | `jaquette` | 50 | review: merge |
 | `lérection` | `érection` | 60 | review: merge |
@@ -5859,6 +6060,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `ambrer` | `ambré` | 426 | review: merge |
 | `assaisonné` | `assaisonner` | 375 | review: merge |
 | `oenologique` | `œnologique` | 125 | review: merge |
+| `intramuros` | `intra-muros` | 59 | review: merge |
 | `cocote` | `cocotte` | 85 | review: merge |
 | `ceste` | `ce` | 100 | review: merge |
 | `géolocalisé` | `géolocaliser` | 234 | review: merge |
@@ -5934,7 +6136,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `fesant` | `faire` | 65 | review: merge |
 | `gréve` | `grève` | 63 | review: merge |
 | `mélaminés` | `mélaminé` | 38 | review: merge |
-| `pdj` | `petit-déjeuner` | 71 | review: merge |
+| `pdj` | `petit déjeuner` | 71 | review: merge |
 | `piquenique` | `pique-nique` | 52 | review: merge |
 | `precisement` | `précisément` | 63 | review: merge |
 | `réapparu` | `réapparaître` | 91 | review: merge |
@@ -5953,6 +6155,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `poour` | `pour` | 62 | review: merge |
 | `prsentation` | `présentation` | 73 | review: merge |
 | `resortir` | `ressortir` | 62 | review: merge |
+| `rétrogaming` | `retrogaming` | 72 | review: merge |
 | `vouté` | `voûté` | 124 | review: merge |
 | `attent` | `attendre` | 46 | review: merge |
 | `cassir` | `cassant` | 42 | review: merge |
@@ -6085,7 +6288,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `pavillonnair` | `pavillonnaire` | 90 | review: merge |
 | `potentialiter` | `potentialité` | 48 | review: merge |
 | `pyroman` | `pyromane` | 46 | review: merge |
-| `ressèmer` | `resemer` | 64 | review: merge |
+| `ressèmer` | `ressemer` | 64 | review: merge |
 | `standar` | `standard` | 66 | review: merge |
 | `équip` | `équipe` | 59 | review: merge |
 | `bernoise` | `bernois` | 89 | review: merge |
@@ -6102,6 +6305,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `ergothérapeut` | `ergothérapeute` | 63 | review: merge |
 | `filtres` | `filtre` | 164 | review: merge |
 | `gallo-romai` | `gallo-romain` | 31 | review: merge |
+| `kilowatt-heure` | `kilowattheure` | 61 | review: merge |
 | `main-mise` | `mainmise` | 56 | review: merge |
 | `méthodologiques` | `méthodologique` | 763 | review: merge |
 | `ré-écrire` | `réécrire` | 50 | review: merge |
@@ -6113,6 +6317,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `cloisons` | `cloison` | 38 | review: merge |
 | `conférences-débat` | `conférence-débat` | 87 | review: merge |
 | `engouffrar` | `engouffrer` | 49 | review: merge |
+| `ex-æquo` | `ex-aequo` | 60 | review: merge |
 | `judéo-chrétienne` | `judéo-chrétien` | 23 | review: merge |
 | `quesque` | `que` | 64 | review: merge |
 | `sarcel` | `sarcelle` | 58 | review: merge |
@@ -6132,6 +6337,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `viennoi` | `viennois` | 191 | review: merge |
 | `y-a-t'il` | `il y a` | 50 | review: merge |
 | `extra-judiciaire` | `extrajudiciaire` | 54 | review: merge |
+| `food-truck` | `foodtruck` | 66 | review: merge |
 | `iil` | `il` | 53 | review: merge |
 | `langoust` | `langouste` | 29 | review: merge |
 | `sciencespo` | `sciences po` | 52 | review: merge |
@@ -6142,6 +6348,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `havraise` | `havrais` | 63 | review: merge |
 | `ingérabl` | `ingérable` | 67 | review: merge |
 | `detaillee` | `détaillé` | 63 | review: merge |
+| `france-info` | `franceinfo` | 56 | review: merge |
 | `genere` | `générer` | 68 | review: merge |
 | `lemonde` | `le monde` | 84 | review: merge |
 | `presentes` | `présent` | 53 | review: merge |
@@ -6178,10 +6385,12 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `doullen` | `doullens` | 59 | review: merge |
 | `pavée` | `pavé` | 37 | review: merge |
 | `pourrait-être` | `pouvoir` | 62 | review: merge |
-| `retro-gaming` | `rétrogaming` | 68 | review: merge |
+| `retro-gaming` | `retrogaming` | 68 | review: merge |
+| `à-peu-près` | `à peu près` | 57 | review: merge |
 | `affective` | `affectif` | 426 | review: merge |
 | `co-animée` | `animer` | 45 | review: merge |
 | `colit` | `colite` | 39 | review: merge |
+| `ee-lv` | `eelv` | 90 | review: merge |
 | `preface` | `préface` | 50 | review: merge |
 | `çe` | `ce` | 57 | review: merge |
 | `blocs-note` | `bloc-notes` | 61 | review: merge |
@@ -6198,6 +6407,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `repondr` | `répondre` | 41 | review: merge |
 | `ponpon` | `pompon` | 48 | review: merge |
 | `refonction` | `refonctionner` | 60 | review: merge |
+| `sex-toy` | `sextoy` | 37 | review: merge |
 | `couchet` | `couchette` | 69 | review: merge |
 | `dedicace` | `dédicace` | 57 | review: merge |
 | `edifiée` | `édifier` | 54 | review: merge |
@@ -6353,7 +6563,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `seur` | `sûr` | 79 | review: merge |
 | `succeptible` | `susceptible` | 48 | review: merge |
 | `tatas` | `tata` | 57 | review: merge |
-| `bizoux` | `bijoux` | 52 | review: merge |
+| `bizoux` | `bisou` | 52 | review: merge |
 | `enlaçer` | `enlacer` | 56 | review: merge |
 | `foux` | `fou` | 63 | review: merge |
 | `lassocié` | `associé` | 56 | review: merge |
@@ -6471,6 +6681,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `tourel` | `tourelle` | 122 | review: merge |
 | `valeure` | `valeur` | 50 | review: merge |
 | `aigü` | `aigu` | 149 | review: merge |
+| `antigouvernemental` | `anti-gouvernemental` | 103 | review: merge |
 | `efficacitéplus` | `efficacité` | 56 | review: merge |
 | `entirement` | `entièrement` | 61 | review: merge |
 | `insouciante` | `insouciant` | 296 | review: merge |
@@ -6580,6 +6791,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `prennant` | `prendre` | 64 | review: merge |
 | `sentimen` | `sentiment` | 70 | review: merge |
 | `stras` | `strasbourg` | 44 | review: merge |
+| `vidéo-clip` | `vidéoclip` | 71 | review: merge |
 | `bande-dessiné` | `bande dessinée` | 19 | review: merge |
 | `bien-entendu` | `bien entendu` | 52 | review: merge |
 | `candidat-e` | `candidat` | 47 | review: merge |
@@ -6683,7 +6895,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `cacas` | `caca` | 61 | review: merge |
 | `condoleance` | `condoléance` | 40 | review: merge |
 | `discretement` | `discrètement` | 52 | review: merge |
-| `dôté` | `doté` | 53 | review: merge |
+| `dôté` | `doter` | 53 | review: merge |
 | `exiguës` | `exigu` | 57 | review: merge |
 | `harmonise` | `harmoniser` | 57 | review: merge |
 | `interprête` | `interprète` | 41 | review: merge |
@@ -6698,6 +6910,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `citronelle` | `citronnelle` | 48 | review: merge |
 | `ecclésiale` | `ecclésial` | 77 | review: merge |
 | `frêre` | `frère` | 59 | review: merge |
+| `globetrotter` | `globe-trotter` | 81 | review: merge |
 | `hippy` | `hippie` | 49 | review: merge |
 | `incitative` | `incitatif` | 54 | review: merge |
 | `portemanteau` | `porte-manteau` | 87 | review: merge |
@@ -6811,7 +7024,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `grisail` | `grisaille` | 56 | review: merge |
 | `holographiqu` | `holographique` | 78 | review: merge |
 | `inratabl` | `inratable` | 31 | review: merge |
-| `petit-dejeuner` | `petit-déjeuner` | 44 | review: merge |
+| `petit-dejeuner` | `petit déjeuner` | 44 | review: merge |
 | `pluri-disciplinaire` | `pluridisciplinaire` | 54 | review: merge |
 | `pro-active` | `proactif` | 56 | review: merge |
 | `rustin` | `rustine` | 38 | review: merge |
@@ -6856,6 +7069,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `dacheter` | `acheter` | 44 | review: merge |
 | `dixaine` | `dizaine` | 47 | review: merge |
 | `impromptuer` | `impromptu` | 91 | review: merge |
+| `antimoustique` | `anti-moustique` | 69 | review: merge |
 | `avoir l'audace de + infinitif` | `audace` | 87 | review: merge |
 | `cahotique` | `chaotique` | 49 | review: merge |
 | `doigte` | `doigté` | 37 | review: merge |
@@ -6968,6 +7182,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `florida` | `floride` | 369 | review: merge |
 | `énseignement` | `enseignement` | 392 | review: merge |
 | `rhone-alpes` | `rhône-alpes` | 295 | review: merge |
+| `data center` | `datacenter` | 315 | review: merge |
 | `pres` | `près` | 353 | review: merge |
 | `fêtes` | `fête` | 308 | review: merge |
 | `auto-immunes` | `auto-immun` | 332 | review: merge |
@@ -6978,6 +7193,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `obliqu` | `oblique` | 288 | review: merge |
 | `infarctu` | `infarctus` | 286 | review: merge |
 | `gencif` | `gencive` | 322 | review: merge |
+| `sweatshirt` | `sweat-shirt` | 276 | review: merge |
 | `textuell` | `textuel` | 285 | review: merge |
 | `charcuteri` | `charcuterie` | 290 | review: merge |
 | `hautboi` | `hautbois` | 287 | review: merge |
@@ -7080,8 +7296,8 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `invitée` | `invité` | 110 | review: merge |
 | `ouaga` | `ouagadougou` | 154 | review: merge |
 | `brokers` | `broker` | 169 | review: merge |
-| `multi-sit` | `multi-site` | 158 | review: merge |
-| `presqu’îl` | `presqu’île` | 162 | review: merge |
+| `multi-sit` | `multisite` | 158 | review: merge |
+| `presqu’îl` | `presqu'île` | 162 | review: merge |
 | `probiotiqu` | `probiotique` | 200 | review: merge |
 | `cyclotourist` | `cyclotouriste` | 132 | review: merge |
 | `douill` | `douille` | 147 | review: merge |
@@ -7099,6 +7315,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `bandelett` | `bandelette` | 166 | review: merge |
 | `contagieur` | `contagieux` | 139 | review: merge |
 | `développeuse` | `développeur` | 104 | review: merge |
+| `féria` | `feria` | 146 | review: merge |
 | `interpersonnell` | `interpersonnel` | 149 | review: merge |
 | `stéphanoi` | `stéphanois` | 126 | review: merge |
 | `châtaign` | `châtaigne` | 131 | review: merge |
@@ -7165,7 +7382,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `intra-auriculaires` | `intra-auriculaire` | 114 | review: merge |
 | `rocambolesqu` | `rocambolesque` | 128 | review: merge |
 | `tutos` | `tuto` | 117 | review: merge |
-| `anulingu` | `anulingus` | 80 | review: merge |
+| `anulingu` | `anilingus` | 80 | review: merge |
 | `boîtiers` | `boîtier` | 94 | review: merge |
 | `entreprisesplu` | `entreprise` | 117 | review: merge |
 | `iséroi` | `isérois` | 100 | review: merge |
@@ -7328,6 +7545,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `allochton` | `allochtone` | 54 | review: merge |
 | `ariégeoi` | `ariégeois` | 76 | review: merge |
 | `haltes-garderie` | `halte-garderie` | 74 | review: merge |
+| `moto-cross` | `motocross` | 75 | review: merge |
 | `palavas-les-flot` | `palavas-les-flots` | 73 | review: merge |
 | `récolt` | `récolte` | 72 | review: merge |
 | `toxicoma` | `toxicomane` | 65 | review: merge |
@@ -7341,10 +7559,11 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `guyan` | `guyane` | 74 | review: merge |
 | `histamin` | `histamine` | 63 | review: merge |
 | `hitlérienn` | `hitlérien` | 50 | review: merge |
-| `proruss` | `prorusse` | 69 | review: merge |
+| `proruss` | `pro-russe` | 69 | review: merge |
 | `quebecoi` | `québécois` | 78 | review: merge |
 | `reconnue` | `reconnaître` | 74 | review: merge |
 | `temps-là` | `temps` | 83 | review: merge |
+| `ultra-portable` | `ultraportable` | 57 | review: merge |
 | `vertueur` | `vertueux` | 78 | review: merge |
 | `anti-sous-marine` | `anti-sous-marin` | 78 | review: merge |
 | `bourguignonn` | `bourguignon` | 67 | review: merge |
@@ -7433,7 +7652,6 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `désintéresser` | `désintéressé` | 876 | review: merge |
 | `étudiante` | `étudiant` | 134 | review: merge |
 | `déniveler` | `dénivelé` | 808 | review: merge |
-| `dédié` | `dédier` | 497 | review: merge |
 | `féérique` | `féerique` | 864 | review: merge |
 | `chevronner` | `chevronné` | 784 | review: merge |
 | `surdimensionner` | `surdimensionné` | 770 | review: merge |
@@ -7551,6 +7769,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `améliorir` | `améliorer` | 293 | review: merge |
 | `bailler` | `bâiller` | 292 | review: merge |
 | `jeux-concours` | `jeu-concours` | 37 | review: merge |
+| `en savoir plus` | `savoir` | 340 | review: merge |
 | `gardes` | `garde` | 283 | review: merge |
 | `normer` | `normé` | 265 | review: merge |
 | `redrer` | `redresser` | 251 | review: merge |
@@ -7581,6 +7800,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `réfléchissir` | `réfléchir` | 275 | review: merge |
 | `crémeur` | `crémeux` | 239 | review: merge |
 | `réversibl` | `réversible` | 240 | review: merge |
+| `allégrement` | `allègrement` | 230 | review: merge |
 | `dinette` | `dînette` | 206 | review: merge |
 | `enfournez` | `enfourner` | 236 | review: merge |
 | `etretat` | `étretat` | 262 | review: merge |
@@ -7767,7 +7987,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `déboiter` | `déboîter` | 105 | review: merge |
 | `occupir` | `occupant` | 141 | review: merge |
 | `placés` | `placer` | 124 | review: merge |
-| `presqu’ile` | `presqu’île` | 109 | review: merge |
+| `presqu’ile` | `presqu'île` | 109 | review: merge |
 | `gourmandix` | `gourmandise` | 116 | review: merge |
 | `migraines` | `migraine` | 116 | review: merge |
 | `soupirir` | `soupirer` | 114 | review: merge |
@@ -7801,6 +8021,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `viscérale` | `viscéral` | 116 | review: merge |
 | `mamel` | `mamelle` | 112 | review: merge |
 | `m’ir` | `me` | 118 | review: merge |
+| `remastériser` | `remasteriser` | 73 | review: merge |
 | `solenneller` | `solennel` | 127 | review: merge |
 | `vergetures` | `vergeture` | 106 | review: merge |
 | `burnou` | `burnous` | 77 | review: merge |
@@ -7871,7 +8092,6 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `costumière` | `costumier` | 91 | review: merge |
 | `côter` | `côté` | 94 | review: merge |
 | `démonstratrice` | `démonstrateur` | 119 | review: merge |
-| `en fuite` | `fuite` | 103 | review: merge |
 | `gélatin` | `gélatine` | 122 | review: merge |
 | `hydratir` | `hydratant` | 100 | review: merge |
 | `institut national de la santé` | `inserm` | 114 | review: merge |
@@ -8278,7 +8498,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `chromosomiqu` | `chromosomique` | 59 | review: merge |
 | `entrées-sorti` | `entrée-sortie` | 59 | review: merge |
 | `finissants` | `finissant` | 59 | review: merge |
-| `hors-normes` | `hors-norme` | 59 | review: merge |
+| `hors-normes` | `hors norme` | 59 | review: merge |
 | `impriméeà` | `imprimé` | 59 | review: merge |
 | `lausannoi` | `lausannois` | 59 | review: merge |
 | `mi-durs` | `mi-dur` | 59 | review: merge |
@@ -8331,6 +8551,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `inclusr` | `inclure` | 56 | review: merge |
 | `maitres` | `maître` | 56 | review: merge |
 | `mamas` | `mama` | 56 | review: merge |
+| `playoff` | `play-off` | 53 | review: merge |
 | `leaders` | `leader` | 411 | review: merge |
 | `aires` | `buenos aires` | 392 | review: merge |
 | `posée` | `poser` | 298 | review: merge |
@@ -8347,7 +8568,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `resemer` | `ressemer` | 23 | review: merge |
 | `traine` | `traîne` | 86 | review: merge |
 | `produitvoir` | `produit` | 85 | review: merge |
-| `burkinabés` | `burkinabé` | 83 | review: merge |
+| `burkinabés` | `burkinabè` | 83 | review: merge |
 | `nautiques` | `nautique` | 83 | review: merge |
 | `exigent` | `exigeant` | 82 | review: merge |
 | `grenouiller` | `grenouillère` | 82 | review: merge |
@@ -8414,7 +8635,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `envoutante` | `envoûtant` | 64 | review: merge |
 | `farineuse` | `farineux` | 64 | review: merge |
 | `folliculair` | `folliculaire` | 64 | review: merge |
-| `frou` | `frou-frou` | 64 | review: merge |
+| `frou` | `froufrou` | 64 | review: merge |
 | `glaci` | `glacis` | 64 | review: merge |
 | `maitrisées` | `maîtriser` | 64 | review: merge |
 | `permanant` | `permanent` | 64 | review: merge |
@@ -8531,6 +8752,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `réso` | `réseau` | 58 | review: merge |
 | `totallement` | `totalement` | 58 | review: merge |
 | `tyrrhénienne` | `tyrrhénien` | 58 | review: merge |
+| `véto` | `veto` | 58 | review: merge |
 | `épousaille` | `épousailles` | 58 | review: merge |
 | `anticapitalist` | `anticapitaliste` | 57 | review: merge |
 | `aultre` | `autre` | 57 | review: merge |
@@ -8613,7 +8835,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `meunière` | `meunier` | 55 | review: merge |
 | `micas` | `mica` | 55 | review: merge |
 | `papetière` | `papetier` | 55 | review: merge |
-| `postopératoir` | `postopératoire` | 55 | review: merge |
+| `postopératoir` | `post-opératoire` | 55 | review: merge |
 | `presqu’à` | `presque` | 55 | review: merge |
 | `pétunias` | `pétunia` | 55 | review: merge |
 | `reais` | `real` | 55 | review: merge |
@@ -8646,7 +8868,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `sets` | `set` | 55 | review: merge |
 | `anti-communiste` | `anticommuniste` | 54 | review: merge |
 | `emploi-retrait` | `emploi-retraite` | 54 | review: merge |
-| `faits-diver` | `fait-divers` | 54 | review: merge |
+| `faits-diver` | `fait divers` | 54 | review: merge |
 | `fenetres` | `fenêtre` | 54 | review: merge |
 | `fifti` | `fifties` | 54 | review: merge |
 | `gigas` | `giga` | 54 | review: merge |
@@ -9020,7 +9242,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `maxima` | `maximum` | 175 | review: merge |
 | `vikings` | `viking` | 174 | review: merge |
 | `spoilers` | `spoiler` | 170 | review: merge |
-| `esports` | `e-sport` | 168 | review: merge |
+| `esports` | `esport` | 168 | review: merge |
 | `normands` | `normand` | 164 | review: merge |
 | `donjons` | `donjon` | 159 | review: merge |
 | `nues` | `nu` | 146 | review: merge |
@@ -9029,9 +9251,10 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `microusb` | `usb` | 141 | review: merge |
 | `ecolabel` | `écolabel` | 137 | review: merge |
 | `béatitudes` | `béatitude` | 136 | review: merge |
+| `crit’air` | `crit'air` | 132 | review: merge |
 | `verrines` | `verrine` | 131 | review: merge |
 | `vignobles` | `vignoble` | 131 | review: merge |
-| `ch’tis` | `ch’ti` | 130 | review: merge |
+| `ch’tis` | `ch'ti` | 130 | review: merge |
 | `wisigoths` | `wisigoth` | 129 | review: merge |
 | `battles` | `battle` | 125 | review: merge |
 | `burgers` | `burger` | 125 | review: merge |
@@ -9055,6 +9278,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `revêtements` | `revêtement` | 98 | review: merge |
 | `pépinières` | `pépinière` | 96 | review: merge |
 | `saxons` | `saxon` | 93 | review: merge |
+| `club house` | `club-house` | 91 | review: merge |
 | `photocopies` | `photocopie` | 90 | review: merge |
 | `tenues` | `tenue` | 90 | review: merge |
 | `soviets` | `soviet` | 86 | review: merge |
@@ -9070,7 +9294,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `dragées` | `dragée` | 71 | review: merge |
 | `microphones` | `microphone` | 71 | review: merge |
 | `pastilles` | `pastille` | 71 | review: merge |
-| `sweatshirts` | `sweatshirt` | 71 | review: merge |
+| `sweatshirts` | `sweat-shirt` | 71 | review: merge |
 | `connectés` | `connecté` | 70 | review: merge |
 | `garderies` | `garderie` | 70 | review: merge |
 | `gothiques` | `gothique` | 70 | review: merge |
@@ -9078,6 +9302,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `tsiganes` | `tsigane` | 68 | review: merge |
 | `bobines` | `bobine` | 67 | review: merge |
 | `glucides` | `glucide` | 66 | review: merge |
+| `el nino` | `el niño` | 65 | review: merge |
 | `glyphes` | `glyphe` | 65 | review: merge |
 | `bottines` | `bottine` | 64 | review: merge |
 | `espadrilles` | `espadrille` | 64 | review: merge |
@@ -9135,7 +9360,6 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `paye` | `paie` | 818 | review: merge |
 | `portes` | `porte` | 378 | review: merge |
 | `rencontres` | `rencontre` | 350 | review: merge |
-| `renverse` | `renverser` | 228 | review: merge |
 | `sauve` | `sauf` | 308 | review: merge |
 | `signes` | `signe` | 286 | review: merge |
 | `tentes` | `tente` | 87 | review: merge |
@@ -9157,7 +9381,7 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `frégate#Fem` | `frégate` | 54 | review: merge |
 | `pv#flight` | `pv` | 42 | review: merge |
 | `rocaille#Fem` | `rocaille` | 42 | review: merge |
-| `chef-d’œuvre#Masc` | `chef-d’œuvre` | 41 | review: merge |
+| `chef-d’œuvre#Masc` | `chef-d'œuvre` | 41 | review: merge |
 | `transformateur#Fem` | `transformateur` | 40 | review: merge |
 | `lithosphère#Fem` | `lithosphère` | 35 | review: merge |
 | `porte-clé#flight` | `porte-clé` | 34 | review: merge |
@@ -9189,6 +9413,86 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 | `dalai` | `dalaï-lama` | 75 | review: merge |
 | `cret` | `crête` | 58 | review: merge |
 | `fev` | `février` | 58 | review: merge |
+| `email` | `e-mail` | 14,809 | review: merge |
+| `mot clé` | `mot-clé` | 5,511 | review: merge |
+| `bande annonce` | `bande-annonce` | 1,316 | review: merge |
+| `végan` | `vegan` | 1,005 | review: merge |
+| `hip hop` | `hip-hop` | 1,051 | review: merge |
+| `écoresponsable` | `éco-responsable` | 835 | review: merge |
+| `libre échange` | `libre-échange` | 380 | review: merge |
+| `congéler` | `congeler` | 215 | review: merge |
+| `burkinabé` | `burkinabè` | 22 | review: merge |
+| `cowboy` | `cow-boy` | 583 | review: merge |
+| `recéler` | `receler` | 1,211 | review: merge |
+| `téléréalité` | `télé-réalité` | 700 | review: merge |
+| `libre service` | `libre-service` | 580 | review: merge |
+| `allégement` | `allègement` | 588 | review: merge |
+| `buccodentaire` | `bucco-dentaire` | 178 | review: merge |
+| `émoji` | `emoji` | 130 | review: merge |
+| `contreproductif` | `contre-productif` | 153 | review: merge |
+| `microentreprise` | `micro-entreprise` | 95 | review: merge |
+| `minisérie` | `mini-série` | 87 | review: merge |
+| `antistress` | `anti-stress` | 167 | review: merge |
+| `ultrarapide` | `ultra-rapide` | 103 | review: merge |
+| `postproduction` | `post-production` | 195 | review: merge |
+| `ultraléger` | `ultra-léger` | 226 | review: merge |
+| `musculosquelettique` | `musculo-squelettique` | 137 | review: merge |
+| `prud’homme` | `prud'homme` | 461 | review: merge |
+| `coécrire` | `co-écrire` | 105 | review: merge |
+| `préinscription` | `pré-inscription` | 313 | review: merge |
+| `postopératoire` | `post-opératoire` | 353 | review: merge |
+| `piétement` | `piètement` | 354 | review: merge |
+| `tiers monde` | `tiers-monde` | 354 | review: merge |
+| `écoconception` | `éco-conception` | 151 | review: merge |
+| `babysitting` | `baby-sitting` | 230 | review: merge |
+| `antipoussière` | `anti-poussière` | 82 | review: merge |
+| `hors sujet` | `hors-sujet` | 278 | review: merge |
+| `talk show` | `talk-show` | 106 | review: merge |
+| `autoédition` | `auto-édition` | 152 | review: merge |
+| `minigolf` | `mini-golf` | 129 | review: merge |
+| `chouia` | `chouïa` | 102 | review: merge |
+| `écoconstruction` | `éco-construction` | 103 | review: merge |
+| `raz de marée` | `raz-de-marée` | 168 | review: merge |
+| `postélectoral` | `post-électoral` | 107 | review: merge |
+| `prorusse` | `pro-russe` | 71 | review: merge |
+| `écocitoyen` | `éco-citoyen` | 118 | review: merge |
+| `infobulle` | `info-bulle` | 99 | review: merge |
+| `minijupe` | `mini-jupe` | 140 | review: merge |
+| `postdoctorant` | `post-doctorant` | 82 | review: merge |
+| `cyclocross` | `cyclo-cross` | 88 | review: merge |
+| `cocréation` | `co-création` | 161 | review: merge |
+| `ultralibéral` | `ultra-libéral` | 177 | review: merge |
+| `superpouvoir` | `super-pouvoir` | 84 | review: merge |
+| `autoguérison` | `auto-guérison` | 75 | review: merge |
+| `kakemono` | `kakémono` | 80 | review: merge |
+| `prud’homal` | `prud'homal` | 161 | review: merge |
+| `autohypnose` | `auto-hypnose` | 114 | review: merge |
+| `codéveloppement` | `co-développement` | 123 | review: merge |
+| `préélectoral` | `pré-électoral` | 84 | review: merge |
+| `préquel` | `prequel` | 130 | review: merge |
+| `automassage` | `auto-massage` | 115 | review: merge |
+| `strip-teaseur` | `stripteaseur` | 29 | review: merge |
+| `néogothique` | `néo-gothique` | 123 | review: merge |
+| `bêtabloquant` | `bêta-bloquant` | 89 | review: merge |
+| `antisystème` | `anti-système` | 94 | review: merge |
+| `microalgue` | `micro-algue` | 91 | review: merge |
+| `enfant-soldat` | `enfant soldat` | 20 | review: merge |
+| `nid de poule` | `nid-de-poule` | 110 | review: merge |
+| `antimusulman` | `anti-musulman` | 67 | review: merge |
+| `cardiorespiratoire` | `cardio-respiratoire` | 80 | review: merge |
+| `psychocorporel` | `psycho-corporel` | 87 | review: merge |
+| `neurolinguistique` | `neuro-linguistique` | 64 | review: merge |
+| `climatosceptique` | `climato-sceptique` | 91 | review: merge |
+| `multiniveaux` | `multi-niveaux` | 61 | review: merge |
+| `pizzaïolo` | `pizzaiolo` | 80 | review: merge |
+| `préautorisation` | `pré-autorisation` | 79 | review: merge |
+| `ultraconservateur` | `ultra-conservateur` | 83 | review: merge |
+| `antidrogue` | `anti-drogue` | 75 | review: merge |
+| `empiétement` | `empiètement` | 67 | review: merge |
+| `gastroentérologue` | `gastro-entérologue` | 57 | review: merge |
+| `postdoc` | `post-doc` | 56 | review: merge |
+| `thromboembolique` | `thrombo-embolique` | 57 | review: merge |
+| `répartie` | `repartie` | 56 | review: merge |
 | `media` | `média` | 6,989 | accented spelling 57,996 vs 6,989 |
 | `pole` | `pôle` | 6,947 | accented spelling 38,232 vs 6,947 |
 | `ecole` | `école` | 6,459 | accented spelling 217,807 vs 6,459 |
@@ -12450,4 +12754,4 @@ Examples: `je` (22), `tu` (85), `détail` (165), `en détail` (272), `cv` (277),
 ### Single flag, not yet reviewed: 0 (kept until reviewed)
 
 
-Reviewed decisions applied in the window: 30,339 (keep 14,739, drop 15,600); review merges: 8,590.
+Reviewed decisions applied in the window: 30,639 (keep 14,689, drop 15,950); review merges: 8,894.
