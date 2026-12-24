@@ -5,7 +5,7 @@ One JSON config per language run, e.g. (paths are examples):
 
 {"lang": "ja", "language_name": "Japanese", "work": "/scratch/jarev", "counts": "/data/ja/counts",
  "honeyeater": "/checkouts/he-pinned", "reference": "/checkouts/he-reference",
- "lemma_dir": "/site/honeyeater_lemma_ja", "wheel": "/wheels/honeyeater_lemma_ja-1.5.0-py3-none-any.whl",
+ "lemma_dir": "/site/honeyeater_lemma_ja", "wheel": "/wheels/honeyeater_lemma_ja-1.18.0-py3-none-any.whl",
  "window": 30000, "join": "", "sample": {"hplt-v2-ja": {"urls": [2, 6, 11, 16, 19], "max_chars": 25000000}},
  "rules": "prompts/ja/rules-flagged.md", "screener": "prompts/ja/screener.md",
  "reviewer_model": "sonnet", "adjudicator_model": "opus", "parallel": 6}
