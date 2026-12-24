@@ -100,7 +100,7 @@ seen: Counter[str] = Counter()
 notes: dict[str, list[str]] = defaultdict(list)
 for text in res:
     for line in text.splitlines():
-        parts = line.strip().strip("`").split("\t")
+        parts = line.strip().strip("`").replace("\\t", "\t").split("\t")  # some answers spell the tab out
         if parts[0].strip() in known:
             seen[parts[0].strip()] += 1
             if len(parts) > 1 and parts[1].strip():

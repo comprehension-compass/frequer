@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import re
+import unicodedata
 from collections import Counter
 from collections.abc import Callable, Sequence
 
@@ -53,7 +54,8 @@ def exact_key(line: str) -> int:
 
 
 def alpha_ratio(line: str) -> float:
-    return sum(ch.isalpha() for ch in line) / len(line) if line else 0.0
+    """The share of letters, counting the signs written on them (Devanagari vowels are marks, not letters)."""
+    return sum(ch.isalpha() or unicodedata.category(ch) in ("Mn", "Mc") for ch in line) / len(line) if line else 0.0
 
 
 def make_classifier() -> Classifier:
