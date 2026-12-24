@@ -1,0 +1,75 @@
+# Indonesian corpus manifest. Corpus text is never committed.
+language:
+  code: id
+  tokenizer: spacy-id
+  lemma_package: honeyeater_lemma_id
+  # Latin letters, either case (names keep their capital, and so do Anda, Tuhan, Senin, Islam), with the accents a few
+  # loans and names carry, joined by a hyphen or an apostrophe (laki-laki, undang-undang, Jum'at). A word with an ending
+  # (bukunya) counts as its base word (buku): frequer/runtime.py. Honeyeater has no id Language row yet, so this is the
+  # pattern the row will carry.
+  lemma_pattern: "^[A-Za-zÀ-ÖØ-öø-ÿ]+(?:[-'’][A-Za-zÀ-ÖØ-öø-ÿ]+)*$"
+  fold_case: false
+  lowercase_forms: true
+  readings: false
+  top_n: 40000  # 2026-12-05 (developer): 40k, as every language
+  cutoff: '2026-12-05 developer: 40k for all languages'
+  forms_kept: 5
+  append_learnable_names: false  # Honeyeater has no reference/learnable-names/id.json yet
+  # Junk rules: as ru (case kept, names by the release's PROPN verdict). The citation rule exempts verbs with a
+  # prefix, which the text may write mostly in the di- passive (diterbitkan -> menerbitkan). No accent merges.
+  junk:
+    rules: [diversity, citation, foreign, shape, propn_band]
+    diversity_max_clumping: 0.3
+    verb_citation_pattern: '^(me|ber|ter)'
+    fragment_finals: ''
+    max_length: 30
+    propn_evidence: tag
+    review_top: 40500
+    review_multi_flag: true
+    number_rule: true
+hygiene: {min_chars: 20, max_chars: 600, min_alpha_ratio: 0.6, gap_filter: true, langid_min_prob: 0.5}
+parts: 100
+checks:
+  review_top_n: 10000
+  form_ratio_threshold: 1000.0
+  plural_suffixes: []
+  short_lemma_max_len: 2
+sources:
+  - name: tatoeba-ind
+    first: true  # counted before the web: every checkpoint holds it whole
+    kind: tsv
+    licence: CC-BY-2.0-FR
+    licence_url: https://tatoeba.org/en/terms_of_use
+    notes: >-
+      Tatoeba ind export (CC BY 2.0 FR; a subset is CC0). Attribution to Tatoeba contributors is the only
+      obligation. Re-generated weekly, so the sha256 is recorded per run, not pinned.
+    urls:
+      - https://downloads.tatoeba.org/exports/per_language/ind/ind_sentences.tsv.bz2
+    column: 2
+    pseudo_doc_lines: 50
+    shard_chars: 3000000
+    hygiene: {min_chars: 3, max_chars: 300, min_alpha_ratio: 0.5, gap_filter: true, langid_min_prob: 0.0}
+  - name: hplt-v2-id
+    kind: hplt
+    licence: CC0-1.0
+    licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+    notes: >-
+      HPLT v2.0 cleaned, ind_Latn (CC0 dedication over CommonCrawl / Internet Archive web text), all four files
+      (20, 42, 43 and 27 GB compressed). Streamed and never stored. Documents arrive grouped by crawl, so the files
+      are read at a stride. `count --part i/4` gives each machine one file.
+    segment_lang: ind_Latn
+    urls:
+      - https://data.hplt-project.org/two/cleaned/ind_Latn/1.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/ind_Latn/2.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/ind_Latn/3.jsonl.zst
+      - https://data.hplt-project.org/two/cleaned/ind_Latn/4.jsonl.zst
+    shard_chars: 16000000
+    stride: 40  # a file arrives at about 3 MB/s, so a wider stride would starve the counters
+    max_chars_per_url: 1500000000  # the count stops on convergence well before this
+pilot:
+  shard_chars: 2000000
+  urls: {hplt-v2-id: 4}
+  max_chars_per_url:
+    tatoeba-ind: 2000000
+    hplt-v2-id: 2000000
+observed: {}

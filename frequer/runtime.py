@@ -305,6 +305,7 @@ class Runtime:
         groups: dict[tuple[int, str, int], tuple[int, ...]],
         last: tuple[list[str], Any],
     ) -> AnalysedSentence:
+        from nlp.interface import Neighbours
         from nlp.lemma_step import split_key
 
         words, analysis = last
@@ -328,6 +329,11 @@ class Runtime:
         # adds a second occurrence of the host's lemma.
         endings = bool(self.units_release and self.units_release.settings.candidates.host_keys)
 
+        # A release that lists endings (Indonesian -nya, Finnish -ni; Honeyeater ``nlp/unit_endings.py``) makes
+        # any word that carries one a one-token compound. That compound is not a word to rank: it counts as
+        # the word the ending is written on (bukunya -> buku), which is the token's own lemma.
+        suffixes = {e.part for e in getattr(getattr(self.units_release, "settings", None), "endings", ())}
+
         def is_ending(k: int) -> bool:
             return endings and k > 0 and lemmas[k] == lemmas[k - 1] and words[k] != lemmas[k]
         for (_p, _s, offset), lemma in sorted(keys.items(), key=lambda kv: index[kv[0][2]]):
@@ -342,10 +348,14 @@ class Runtime:
                 kind = "compound1" if len(unit.tokens) == 1 else "compound"
             else:
                 kind = unit.type
+            k = idx[0]
+            if kind == "compound1" and unit is not None and unit.parts and unit.parts[-1] in suffixes:
+                if split_key(lemmas[k])[0] in SKIP_LEMMAS:
+                    continue
+                kind, lemma = "word", lemmas[k]
             entry = inventory.get(lemma)
             reading = str(getattr(entry, "reading", "") or "")
             source = getattr(entry, "reading_source", "")
-            k = idx[0]
             host = len(idx) == 1 and lemma == lemmas[k] and is_ending(k)
             sent.occurrences.append(Occurrence(
                 lemma=lemma, kind=kind, surface=" ".join(words[i] for i in idx), pos=pos_of[offset],
@@ -355,8 +365,14 @@ class Runtime:
             if kind in COMBINATIONS:
                 # The combination counts next to its member words, not instead of them.
                 for i in idx:
-                    following = words[i + 1] if i + 1 < len(words) else ""
-                    spelled = self.backend.spell_number(words[i], following=following)
+                    near = Neighbours(
+                        before=words[i - 1] if i else "",
+                        after=words[i + 1] if i + 1 < len(words) else "",
+                        joined=i + 1 < len(words) and offsets[i + 1] == offsets[i] + len(words[i]),
+                        rest=tuple(words[i + 2 : i + 5]),
+                        earlier=tuple(words[max(i - 4, 0) : max(i - 1, 0)]),
+                    )
+                    spelled = self.backend.spell_number(words[i], near)
                     word = spelled.lemma if spelled is not None else lemmas[i]
                     if split_key(word)[0] in SKIP_LEMMAS:
                         continue
