@@ -7536,7 +7536,7 @@ women's	drop	English, event/brand name
 chat	keep	real French word (cat); caps from headings
 gift	drop	English word, not established
 lts	drop	technical acronym (Ubuntu LTS)
-pays-de-la-loire	pending-names	region name
+pays-de-la-loire	merge:pays de la loire	second spelling of the same place; one spelling per place in the names list (was pending-names: region name)
 ub	drop	two-letter code, no examples
 bench	drop	English/jargon, no examples; not established
 cstb	drop	minor technical organisation
@@ -11313,7 +11313,7 @@ cacharel	drop	brand
 chop	drop	English, not established
 cndh	drop	national human rights body of a foreign country, specialist acronym
 consommabl	merge:consommable	cut-off lemma, forms consommables
-côte-d'ivoire	pending-names	country name
+côte-d'ivoire	merge:côte d'ivoire	second spelling of the same place; one spelling per place in the names list (was pending-names: country name)
 drugstore	keep	established French loan (le drugstore), common sense shows in counts
 exercise	drop	English word, example is English/typo, not French
 finlay	drop	surname/brand (Finlay crushers)
@@ -15849,7 +15849,7 @@ davos	drop	place name
 colbert	drop	mostly a surname/street name; Comité Colbert is a minor body
 cegid	drop	software company
 goethe	drop	mostly the poet, not the Goethe-Institut
-nations-unies	keep	United Nations, major international body named in French
+nations-unies	merge:nations unies	second spelling of the same place; one spelling per place in the names list (was keep: United Nations, major international body named in French)
 delcourt	drop	publisher, ordinary company
 drouot	drop	auction house/venue, a place
 sévigné	drop	marquise/school/street names
@@ -24566,7 +24566,7 @@ port-au-prince	pending-names	capital city
 nouvelle-écosse	pending-names	province
 nouvelle-france	pending-names	historical region
 saint-barthélemy	pending-names	island collectivity
-addis-abeba	pending-names	capital city
+addis-abeba	merge:addis abeba	second spelling of the same place; one spelling per place in the names list (was pending-names: capital city)
 basse-terre	pending-names	town
 saint-domingue	pending-names	city/historical colony
 nouvelle-guinée	pending-names	island
@@ -25184,17 +25184,17 @@ proche-orient	pending-names	region
 saint-malo	pending-names	city
 colombie-britannique	pending-names	province
 monte-carlo	pending-names	place
-hong-kong	pending-names	city
+hong-kong	merge:hong kong	second spelling of the same place; one spelling per place in the names list (was pending-names: city)
 extrême-orient	pending-names	region
 saint-pierre-et-miquelon	pending-names	territory
 pointe-à-pitre	pending-names	city
-viêt-nam	pending-names	country
+viêt-nam	merge:vietnam	second spelling of the same place; one spelling per place in the names list (was pending-names: country)
 terre-neuve-et-labrador	pending-names	province
-côte-d’ivoire	pending-names	country
+côte-d’ivoire	merge:côte d'ivoire	second spelling of the same place; one spelling per place in the names list (was pending-names: country)
 alsace-lorraine	pending-names	region
 saint-jacques-de-compostelle	pending-names	city
 bobo-dioulasso	pending-names	city
-belarus	pending-names	country name (was merge:biélorussie: French texts use this spelling for the country; file it under the French name for the names list (call 15))
+belarus	merge:bélarus	second spelling of the same place; one spelling per place in the names list (was pending-names: country name (was merge:biélorussie: French texts use this spelling for the country; file it under the French name for the names list (call 15)))
 porto-novo	pending-names	capital of Benin
 mangopay	drop	company brand
 matriciell	keep	standard adjective dictionary form, seen only inflected
@@ -25802,7 +25802,7 @@ midi-pyrénées	pending-names	region name
 languedoc-roussillon	pending-names	region name
 mexico	pending-names	city name (Mexico City)
 bosnie-herzégovine	pending-names	country name
-mont-blanc	pending-names	mountain name
+mont-blanc	merge:mont blanc	second spelling of the same place; one spelling per place in the names list (was pending-names: mountain name)
 nouvelle-aquitaine	pending-names	region name
 auvergne-rhône-alpes	pending-names	region name
 nouvelle-orléans	pending-names	city name
@@ -25810,11 +25810,11 @@ cap-vert	pending-names	country name
 fort-de-france	pending-names	city name
 port-louis	pending-names	city name
 congo-brazzaville	pending-names	country name
-grand-est	pending-names	region name
+grand-est	merge:grand est	second spelling of the same place; one spelling per place in the names list (was pending-names: region name)
 papouasie-nouvelle-guinée	pending-names	country name
 forêt-noire	pending-names	mountain region name; the cake sense is minor
 aigues-mortes	pending-names	town name
-burkina-faso	pending-names	country name
+burkina-faso	merge:burkina faso	second spelling of the same place; one spelling per place in the names list (was pending-names: country name)
 haut-karabakh	pending-names	region name
 andorre-la-vieille	pending-names	capital city name
 margin	drop	English word not established in French
@@ -37855,7 +37855,7 @@ comparée	merge:comparer	feminine participle used verbally
 concubine	merge:concubin	regular feminine of a person noun
 corrigeur	keep	real dictionary word, though rare
 guettre	merge:guetter	not a word; conjugated forms of guetter
-hongkong	pending-names	place name
+hongkong	merge:hong kong	second spelling of the same place; one spelling per place in the names list (was pending-names: place name)
 pirée	pending-names	place name (Le Pirée)
 sexta	drop	Spanish word or Spanish TV channel name
 chicaner	merge:chicane	Two words mixed; the noun forms (chicanes) are the clear majority
@@ -42272,3 +42272,21 @@ gastroentérologue	merge:gastro-entérologue	second spelling of the same word (h
 postdoc	merge:post-doc	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
 thromboembolique	merge:thrombo-embolique	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
 répartie	merge:repartie	second spelling of the same word (hyphen, space, apostrophe or accent only); one standard spelling
+# one spelling per place
+ecosse	merge:écosse	second spelling of the same place; one spelling per place in the names list
+guinée bissau	merge:guinée-bissau	second spelling of the same place; one spelling per place in the names list
+hanoï	merge:hanoi	second spelling of the same place; one spelling per place in the names list
+libéria	merge:liberia	second spelling of the same place; one spelling per place in the names list
+lubéron	merge:luberon	second spelling of the same place; one spelling per place in the names list
+moyen orient	merge:moyen-orient	second spelling of the same place; one spelling per place in the names list
+ndjamena	merge:n'djamena	second spelling of the same place; one spelling per place in the names list
+nigéria	merge:nigeria	second spelling of the same place; one spelling per place in the names list
+porto novo	merge:porto-novo	second spelling of the same place; one spelling per place in the names list
+saint domingue	merge:saint-domingue	second spelling of the same place; one spelling per place in the names list
+taiwan	merge:taïwan	second spelling of the same place; one spelling per place in the names list
+timor-oriental	merge:timor oriental	second spelling of the same place; one spelling per place in the names list
+vénézuela	merge:venezuela	second spelling of the same place; one spelling per place in the names list
+viêt nam	merge:vietnam	second spelling of the same place; one spelling per place in the names list
+viêtnam	merge:vietnam	second spelling of the same place; one spelling per place in the names list
+zürich	merge:zurich	second spelling of the same place; one spelling per place in the names list
+viet-nam	merge:vietnam	second spelling of the same place; one spelling per place in the names list

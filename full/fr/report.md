@@ -1,6 +1,6 @@
 # Review report: fr (full)
 
-- Ranking score: `frequency`; 75,894 candidate lemmas ranked.
+- Ranking score: `frequency`; 75,838 candidate lemmas ranked.
 - Tokens counted: 485,681,582 in 1,427,774 documents, 326 shards, 100 dispersion parts.
 - Lemma release: `honeyeater_lemma_fr` 1.17.0 (sha256 `14a4e43c1cdde86b`); fallback `spacy-list`, units on; honeyeater `3c8e43bbf6b8`.
 
@@ -186,7 +186,7 @@ Counted occurrences by kind: compound 4,016,856 (0.83%), compound1 4,154,489 (0.
 
 ## Rank shifts against the live snapshot (`reference/lemmas/fr.json`)
 
-Live list 40,120 lemmas, this build 75,894; 37,896 shared. Spearman rank correlation on the shared lemmas 0.977; median rank ratio 1.04x.
+Live list 40,120 lemmas, this build 75,838; 37,870 shared. Spearman rank correlation on the shared lemmas 0.977; median rank ratio 1.04x.
 Overlap of this build's top-k with the live top-k: top 1,000 98.2%, top 5,000 95.9%, top 20,000 92.0%.
 
 ### Biggest risers (rank improves)
@@ -204,7 +204,7 @@ Overlap of this build's top-k with the live top-k: top 1,000 98.2%, top 5,000 95
 | `sécurisé` | 26385 | 2589 | -23,796 |
 | `détaillé` | 25679 | 2845 | -22,834 |
 | `limité` | 24125 | 2440 | -21,685 |
-| `chat` | 24092 | 4842 | -19,250 |
+| `chat` | 24092 | 4843 | -19,249 |
 | `protégé` | 22352 | 3882 | -18,470 |
 | `verni` | 20542 | 4986 | -15,556 |
 | `existant` | 15462 | 2165 | -13,297 |
@@ -213,21 +213,21 @@ Overlap of this build's top-k with the live top-k: top 1,000 98.2%, top 5,000 95
 
 | lemma | live rank | new rank | change |
 |---|---|---|---|
-| `rennes` | 3922 | 63045 | +59,123 |
-| `assistante` | 4720 | 45106 | +40,386 |
-| `grand public` | 4044 | 28996 | +24,952 |
-| `la plupart de` | 2564 | 26981 | +24,417 |
-| `correspondre à quelque chose` | 3884 | 24470 | +20,586 |
-| `teint` | 4317 | 22439 | +18,122 |
-| `à venir` | 3756 | 18765 | +15,009 |
-| `dans tous les cas` | 4940 | 19629 | +14,689 |
-| `contribuer à quelque chose` | 4432 | 19080 | +14,648 |
-| `vie privée` | 4039 | 18573 | +14,534 |
-| `participer à quelque chose` | 3806 | 18224 | +14,418 |
-| `voler` | 3198 | 16519 | +13,321 |
-| `réduit` | 4626 | 16036 | +11,410 |
-| `nations unies` | 4813 | 14807 | +9,994 |
-| `livre` | 2756 | 11870 | +9,114 |
+| `rennes` | 3922 | 63009 | +59,087 |
+| `assistante` | 4720 | 45081 | +40,361 |
+| `grand public` | 4044 | 28983 | +24,939 |
+| `la plupart de` | 2564 | 26971 | +24,407 |
+| `correspondre à quelque chose` | 3884 | 24462 | +20,578 |
+| `teint` | 4317 | 22433 | +18,116 |
+| `à venir` | 3756 | 18760 | +15,004 |
+| `dans tous les cas` | 4940 | 19625 | +14,685 |
+| `contribuer à quelque chose` | 4432 | 19075 | +14,643 |
+| `vie privée` | 4039 | 18568 | +14,529 |
+| `participer à quelque chose` | 3806 | 18221 | +14,415 |
+| `voler` | 3198 | 16516 | +13,318 |
+| `réduit` | 4626 | 16033 | +11,407 |
+| `livre` | 2756 | 11873 | +9,117 |
+| `à la demande de` | 4900 | 12325 | +7,425 |
 
 ### Newly in the top 5,000
 
@@ -257,13 +257,13 @@ Overlap of this build's top-k with the live top-k: top 1,000 98.2%, top 5,000 95
 | `email` | 1963 | - | - |
 | `amuser` | 2318 | 5353 | +3,035 |
 | `amie` | 2366 | - | - |
-| `tant … que` | 2473 | 7375 | +4,902 |
+| `tant … que` | 2473 | 7377 | +4,904 |
 | `avérer` | 2498 | 9397 | +6,899 |
-| `la plupart de` | 2564 | 26981 | +24,417 |
+| `la plupart de` | 2564 | 26971 | +24,407 |
 | `console` | 2707 | 6091 | +3,384 |
 | `en ce qui concerne` | 2723 | 5466 | +2,743 |
-| `compliquer` | 2742 | 8769 | +6,027 |
-| `livre` | 2756 | 11870 | +9,114 |
+| `compliquer` | 2742 | 8770 | +6,028 |
+| `livre` | 2756 | 11873 | +9,117 |
 | `mettre à jour quelque chose` | 2902 | - | - |
 | `inquiéter` | 2906 | 5859 | +2,953 |
 | `à compter de` | 2907 | 8982 | +6,075 |
@@ -271,7 +271,7 @@ Overlap of this build's top-k with the live top-k: top 1,000 98.2%, top 5,000 95
 
 ## Ported frequer checks
 
-### Form-ratio outliers (1,253)
+### Form-ratio outliers (1,256)
 
 A surface form far more frequent than the lemma's median form.
 
@@ -303,9 +303,9 @@ A surface form far more frequent than the lemma's median form.
 | 26 | `par` | 2,484,957 | median form 24; `par` 2,353,596 (98066x), `Par` 123,965 (5165x) |
 | 27 | `tout` | 2,271,028 | median form 2; `tout` 900,305 (450152x), `tous` 537,013 (268506x), `toutes` 293,655 (146828x), `toute` 283,359 (141680x) |
 
-_1,228 more not shown._
+_1,231 more not shown._
 
-### Singular/plural mismatch (85)
+### Singular/plural mismatch (84)
 
 Lemma looks like a plural whose stripped form maps to another listed lemma.
 
@@ -317,27 +317,27 @@ Lemma looks like a plural whose stripped form maps to another listed lemma.
 | 39 | `mais` | 1,227,653 | `mai` lemmatises to `mai` (rank 492) |
 | 62 | `ils` | 587,069 | `il` lemmatises to `il` (rank 19) |
 | 102 | `fois` | 349,080 | `foi` lemmatises to `foi` (rank 2,321) |
-| 116 | `sous` | 321,634 | `sou` lemmatises to `sou` (rank 12,948) |
+| 116 | `sous` | 321,634 | `sou` lemmatises to `sou` (rank 12,951) |
 | 148 | `mois` | 251,182 | `moi` lemmatises to `moi` (rank 146) |
-| 191 | `vers` | 217,693 | `ver` lemmatises to `ver` (rank 7,685) |
+| 191 | `vers` | 217,693 | `ver` lemmatises to `ver` (rank 7,686) |
 | 192 | `six` | 216,401 | `si` lemmatises to `si` (rank 41) |
-| 198 | `nombreux` | 209,618 | `nombreu` lemmatises to `nombreu` (rank 44,265) |
+| 198 | `nombreux` | 209,618 | `nombreu` lemmatises to `nombreu` (rank 44,241) |
 | 202 | `elles` | 206,166 | `elle` lemmatises to `elle` (rank 49) |
 | 209 | `cours` | 201,300 | `cour` lemmatises to `cour` (rank 1,539) |
 | 258 | `paris` | 167,557 | `pari` lemmatises to `pari` (rank 1,859) |
-| 390 | `accès` | 121,974 | `accè` lemmatises to `accè` (rank 71,322) |
-| 408 | `près` | 118,646 | `prè` lemmatises to `prè` (rank 54,512) |
+| 390 | `accès` | 121,974 | `accè` lemmatises to `accè` (rank 71,274) |
+| 408 | `près` | 118,646 | `prè` lemmatises to `prè` (rank 54,483) |
 | 502 | `eux` | 97,209 | `eu` lemmatises to `avoir` (rank 10) |
-| 640 | `anglais` | 80,035 | `anglai` lemmatises to `anglai` (rank 45,732) |
+| 640 | `anglais` | 80,035 | `anglai` lemmatises to `anglai` (rank 45,706) |
 | 837 | `certains` | 64,182 | `certain` lemmatises to `certain` (rank 142) |
-| 856 | `taux` | 63,012 | `tau` lemmatises to `tau` (rank 25,163) |
+| 856 | `taux` | 63,012 | `tau` lemmatises to `tau` (rank 25,155) |
 | 1061 | `fonds` | 51,399 | `fond` lemmatises to `fondre` (rank 2,426) |
 | 1167 | `fils` | 46,850 | `fil` lemmatises to `fil` (rank 763) |
 | 1225 | `dos` | 44,685 | `do` lemmatises to `do` (rank 5,885) |
-| 1280 | `sérieux` | 42,513 | `sérieu` lemmatises to `sérieu` (rank 57,189) |
-| 1464 | `chinois` | 35,754 | `chinoi` lemmatises to `chinoi` (rank 74,072) |
+| 1280 | `sérieux` | 42,513 | `sérieu` lemmatises to `sérieu` (rank 57,158) |
+| 1464 | `chinois` | 35,754 | `chinoi` lemmatises to `chinoi` (rank 74,018) |
 
-_60 more not shown._
+_59 more not shown._
 
 ### Lemma consistency (435)
 
@@ -365,10 +365,10 @@ Lemma that, met alone, lemmatises to another listed lemma (single words, so a hi
 | 568 | `mort` | 88,565 | alone, `mort` lemmatises to `mourir` (rank 1,234) |
 | 636 | `privé` | 80,496 | alone, `privé` lemmatises to `priver` (rank 3,645) |
 | 685 | `sortie` | 75,998 | alone, `sortie` lemmatises to `sortir` (rank 359) |
-| 707 | `véhicule` | 74,729 | alone, `véhicule` lemmatises to `véhiculer` (rank 6,533) |
+| 707 | `véhicule` | 74,729 | alone, `véhicule` lemmatises to `véhiculer` (rank 6,535) |
 | 730 | `mise` | 72,608 | alone, `mise` lemmatises to `mettre` (rank 71) |
 | 733 | `règle` | 72,376 | alone, `règle` lemmatises to `régler` (rank 1,782) |
-| 745 | `été` | 71,233 | alone, `été` lemmatises to `être` (rank 6) |
+| 745 | `été` | 71,257 | alone, `été` lemmatises to `être` (rank 6) |
 | 790 | `entrée` | 67,412 | alone, `entrée` lemmatises to `entrer` (rank 743) |
 
 _410 more not shown._
@@ -429,7 +429,7 @@ wordfreq only: `c`, `j`, `s`, `t`, `mourir`, `parce`, `pari`, `ca`, `marcher`, `
 | 622 | `but` | 82,593 | wordfreq zipf en 6.6 vs fr 5.3 |
 | 705 | `or` | 75,070 | wordfreq zipf en 6.5 vs fr 5.3 |
 | 1003 | `support` | 54,586 | wordfreq zipf en 5.5 vs fr 4.3 |
-| 1476 | `four` | 35,458 | wordfreq zipf en 5.5 vs fr 4.3 |
+| 1477 | `four` | 35,458 | wordfreq zipf en 5.5 vs fr 4.3 |
 | 1775 | `lot` | 28,714 | wordfreq zipf en 5.6 vs fr 4.4 |
 | 1837 | `multiple` | 27,578 | wordfreq zipf en 4.9 vs fr 3.6 |
 | 2101 | `vol#theft` | 23,493 | wordfreq zipf en 4.0 vs fr 2.8 |
@@ -501,26 +501,26 @@ How each score reorders the default's top 5,000. Dispersion is over hash buckets
 | `se contenter` | 5920 | 4917 | -1,003 | 5,541 | 5,235 | 0.985 | 0.059 |
 | `petit à petit` | 5932 | 4933 | -999 | 5,521 | 5,215 | 0.987 | 0.052 |
 | `à plusieurs reprises` | 5837 | 4840 | -997 | 5,653 | 5,330 | 0.985 | 0.056 |
-| `tout juste` | 5541 | 4553 | -988 | 6,116 | 5,872 | 0.986 | 0.053 |
-| `suitele` | 4920 | 26221 | +21,301 | 7,247 | 308 | 0.915 | 0.362 |
-| `cbd` | 4707 | 15856 | +11,149 | 7,864 | 794 | 0.935 | 0.245 |
-| `calque` | 3634 | 10124 | +6,490 | 11,645 | 1,708 | 0.944 | 0.225 |
-| `concasseur` | 1032 | 6259 | +5,227 | 53,078 | 3,674 | 0.976 | 0.093 |
-| `concassage` | 2809 | 7362 | +4,553 | 16,624 | 2,861 | 0.975 | 0.095 |
+| `tout juste` | 5542 | 4553 | -989 | 6,116 | 5,872 | 0.986 | 0.053 |
+| `suitele` | 4920 | 26217 | +21,297 | 7,247 | 308 | 0.915 | 0.362 |
+| `cbd` | 4707 | 15857 | +11,150 | 7,864 | 794 | 0.935 | 0.245 |
+| `calque` | 3634 | 10125 | +6,491 | 11,645 | 1,708 | 0.944 | 0.225 |
+| `concasseur` | 1032 | 6260 | +5,228 | 53,078 | 3,674 | 0.976 | 0.093 |
+| `concassage` | 2809 | 7364 | +4,555 | 16,624 | 2,861 | 0.975 | 0.095 |
 
 ### `juilland_u`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
 | `à ce jour` | 4957 | 4919 | -38 | 7,168 | 6,757 | 0.988 | 0.049 |
+| `aussi bien … que` | 5007 | 4971 | -36 | 7,081 | 6,653 | 0.989 | 0.046 |
 | `soigneusement` | 4979 | 4943 | -36 | 7,125 | 6,490 | 0.988 | 0.047 |
 | `passionnant` | 4303 | 4268 | -35 | 8,955 | 8,016 | 0.989 | 0.044 |
-| `aussi bien … que` | 5006 | 4971 | -35 | 7,081 | 6,653 | 0.989 | 0.046 |
 | `avoir tendance à + infinitif` | 4248 | 4213 | -35 | 9,084 | 8,184 | 0.990 | 0.041 |
 | `suitele` | 4920 | 5172 | +252 | 7,247 | 308 | 0.915 | 0.362 |
 | `excel` | 4145 | 4353 | +208 | 9,364 | 3,236 | 0.920 | 0.270 |
-| `décret` | 2044 | 2182 | +138 | 24,565 | 10,559 | 0.919 | 0.122 |
-| `foncier` | 4268 | 4397 | +129 | 9,036 | 4,789 | 0.941 | 0.116 |
+| `décret` | 2045 | 2182 | +137 | 24,565 | 10,559 | 0.919 | 0.122 |
+| `foncier` | 4269 | 4397 | +128 | 9,036 | 4,789 | 0.941 | 0.116 |
 | `amendement` | 3127 | 3253 | +126 | 14,428 | 3,286 | 0.932 | 0.273 |
 
 ### `juilland_u_corrected`
@@ -530,20 +530,20 @@ How each score reorders the default's top 5,000. Dispersion is over hash buckets
 | `à ce jour` | 4957 | 4919 | -38 | 7,168 | 6,757 | 0.988 | 0.049 |
 | `soigneusement` | 4979 | 4943 | -36 | 7,125 | 6,490 | 0.988 | 0.047 |
 | `passionnant` | 4303 | 4268 | -35 | 8,955 | 8,016 | 0.989 | 0.044 |
-| `aisé` | 5011 | 4977 | -34 | 7,072 | 6,562 | 0.987 | 0.053 |
-| `aussi bien … que` | 5006 | 4972 | -34 | 7,081 | 6,653 | 0.989 | 0.046 |
+| `aussi bien … que` | 5007 | 4972 | -35 | 7,081 | 6,653 | 0.989 | 0.046 |
+| `aisé` | 5012 | 4977 | -35 | 7,072 | 6,562 | 0.987 | 0.053 |
 | `suitele` | 4920 | 5172 | +252 | 7,247 | 308 | 0.915 | 0.362 |
 | `excel` | 4145 | 4353 | +208 | 9,364 | 3,236 | 0.920 | 0.270 |
-| `décret` | 2044 | 2183 | +139 | 24,565 | 10,559 | 0.919 | 0.122 |
-| `foncier` | 4268 | 4397 | +129 | 9,036 | 4,789 | 0.941 | 0.116 |
+| `décret` | 2045 | 2183 | +138 | 24,565 | 10,559 | 0.919 | 0.122 |
+| `foncier` | 4269 | 4397 | +128 | 9,036 | 4,789 | 0.941 | 0.116 |
 | `amendement` | 3127 | 3253 | +126 | 14,428 | 3,286 | 0.932 | 0.273 |
 
 ### `dp_adjusted`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `s'intéresser` | 5084 | 4959 | -125 | 6,908 | 6,515 | 0.989 | 0.045 |
-| `aussi bien … que` | 5006 | 4891 | -115 | 7,081 | 6,653 | 0.989 | 0.046 |
+| `s'intéresser` | 5085 | 4959 | -126 | 6,908 | 6,515 | 0.989 | 0.045 |
+| `aussi bien … que` | 5007 | 4891 | -116 | 7,081 | 6,653 | 0.989 | 0.046 |
 | `librement` | 4409 | 4301 | -108 | 8,632 | 7,774 | 0.990 | 0.039 |
 | `strictement` | 4531 | 4425 | -106 | 8,336 | 7,231 | 0.988 | 0.046 |
 | `soigneusement` | 4979 | 4873 | -106 | 7,125 | 6,490 | 0.988 | 0.047 |
@@ -557,14 +557,14 @@ How each score reorders the default's top 5,000. Dispersion is over hash buckets
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `propice` | 5410 | 4911 | -499 | 6,363 | 6,000 | 0.986 | 0.060 |
-| `faire part de quelque chose` | 5453 | 4958 | -495 | 6,286 | 5,912 | 0.984 | 0.061 |
-| `spécifiquement` | 5450 | 4955 | -495 | 6,292 | 5,910 | 0.988 | 0.048 |
-| `concrètement` | 5426 | 4932 | -494 | 6,338 | 5,972 | 0.988 | 0.050 |
-| `se vouloir` | 5367 | 4878 | -489 | 6,424 | 6,095 | 0.986 | 0.058 |
-| `suitele` | 4920 | 12027 | +7,107 | 7,247 | 308 | 0.915 | 0.362 |
-| `cbd` | 4707 | 8872 | +4,165 | 7,864 | 794 | 0.935 | 0.245 |
-| `calque` | 3634 | 6118 | +2,484 | 11,645 | 1,708 | 0.944 | 0.225 |
+| `propice` | 5411 | 4911 | -500 | 6,363 | 6,000 | 0.986 | 0.060 |
+| `faire part de quelque chose` | 5454 | 4958 | -496 | 6,286 | 5,912 | 0.984 | 0.061 |
+| `spécifiquement` | 5451 | 4955 | -496 | 6,292 | 5,910 | 0.988 | 0.048 |
+| `concrètement` | 5427 | 4932 | -495 | 6,338 | 5,972 | 0.988 | 0.050 |
+| `se vouloir` | 5368 | 4878 | -490 | 6,424 | 6,095 | 0.986 | 0.058 |
+| `suitele` | 4920 | 12029 | +7,109 | 7,247 | 308 | 0.915 | 0.362 |
+| `cbd` | 4707 | 8874 | +4,167 | 7,864 | 794 | 0.935 | 0.245 |
+| `calque` | 3634 | 6119 | +2,485 | 11,645 | 1,708 | 0.944 | 0.225 |
 | `concasseur` | 1032 | 2806 | +1,774 | 53,078 | 3,674 | 0.976 | 0.093 |
 | `concassage` | 2809 | 4556 | +1,747 | 16,624 | 2,861 | 0.975 | 0.095 |
 
@@ -572,30 +572,31 @@ How each score reorders the default's top 5,000. Dispersion is over hash buckets
 
 ## Junk-filter heuristics
 
-Rules on: diversity, citation, foreign, shape, propn_band; accent merges at ratio 5.0. Window: the 74,637 ranked lemmas (after the exclusion list) that fill the top 40,000. Actions: keep 25,311, place-drop 1,712, propn-drop 16,975, review-drop 15,950, review-keep 14,689.
+Rules on: diversity, citation, foreign, shape, propn_band; accent merges at ratio 5.0. Window: the 74,684 ranked lemmas (after the exclusion list) that fill the top 40,000. Actions: keep 25,301, place-drop 1,713, propn-drop 17,000, review-drop 15,971, review-keep 14,699.
 
 ### Hits and overlap (window)
 
 Diagonal: lemmas the rule flags; off-diagonal: lemmas both rules flag.
 
-| | diversity | citation | foreign | shape | propn_band | propn_usage |
-|---|---:|---:|---:|---:|---:|---:|
-| diversity | 1,753 | 15 | 32 | 96 | 432 | 0 |
-| citation | 15 | 114 | 1 | 36 | 0 | 0 |
-| foreign | 32 | 1 | 4,829 | 167 | 2,946 | 0 |
-| shape | 96 | 36 | 167 | 3,997 | 434 | 0 |
-| propn_band | 432 | 0 | 2,946 | 434 | 13,628 | 0 |
-| propn_usage | 0 | 0 | 0 | 0 | 0 | 0 |
+| | diversity | citation | foreign | shape | propn_band | propn_usage | respelled |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| diversity | 1,757 | 15 | 32 | 96 | 433 | 0 | 0 |
+| citation | 15 | 114 | 1 | 36 | 0 | 0 | 0 |
+| foreign | 32 | 1 | 4,832 | 169 | 2,949 | 0 | 0 |
+| shape | 96 | 36 | 169 | 3,996 | 437 | 0 | 0 |
+| propn_band | 433 | 0 | 2,949 | 437 | 13,647 | 0 | 0 |
+| propn_usage | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| respelled | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Proper nouns dropped alone (capitalised in >= 90% of running text): 16,975.
+Proper nouns dropped alone (capitalised in >= 90% of running text): 17,000.
 
 ### Low diversity
 
-Documents reached / documents expected at random, below 0.3 (frequency >= 20): 1,753 in the window. For comparison, each log2-frequency band's 2nd percentile: 16-31: 0.08, 32-63: 0.1, 64-127: 0.18, 128-255: 0.29, 256-511: 0.35, 512-1023: 0.39, 1024-2047: 0.42, 2048-4095: 0.41, 4096-8191: 0.42, 8192-16383: 0.41, 16384-32767: 0.43, 32768-65535: 0.41, 65536-131071: 0.44, 131072-262143: 0.37.
+Documents reached / documents expected at random, below 0.3 (frequency >= 20): 1,757 in the window. For comparison, each log2-frequency band's 2nd percentile: 16-31: 0.08, 32-63: 0.1, 64-127: 0.18, 128-255: 0.29, 256-511: 0.35, 512-1023: 0.39, 1024-2047: 0.42, 2048-4095: 0.41, 4096-8191: 0.42, 8192-16383: 0.41, 16384-32767: 0.43, 32768-65535: 0.41, 65536-131071: 0.44, 131072-262143: 0.37.
 
-Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277), `concasseur` (1032), `tom` (1088), `broyeur` (1769), `casino` (1935), `répondresupprimer` (2239), `adobe` (2605), `concassage` (2809), `amendement` (3127), `more` (3211), `salope` (3369), `mg` (3426), `porno` (3606), `calque` (3634), `serrure` (4100), `rapporteur` (4329), `read` (4535), `cbd` (4707), `suitele` (4920), `voyance` (5169), `allah` (5176), `pokémon` (5178), `bitcoin` (5331), `escort` (5769), `vpn` (6015), `serrurier` (6309), `reblogué` (6968), `serbe` (6978), `requérant` (7477), `cialis` (7600), `couvreur` (7845), `psoriasis` (8147), `viagra` (8189), `e-liquide` (8212), `acrobat` (8681), `naruto` (9152)
+Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277), `concasseur` (1032), `tom` (1088), `broyeur` (1769), `casino` (1935), `répondresupprimer` (2239), `adobe` (2605), `concassage` (2809), `amendement` (3127), `more` (3211), `salope` (3369), `mg` (3426), `porno` (3606), `calque` (3634), `serrure` (4100), `rapporteur` (4330), `read` (4535), `cbd` (4707), `suitele` (4920), `voyance` (5169), `allah` (5176), `pokémon` (5178), `bitcoin` (5332), `escort` (5769), `vpn` (6015), `serrurier` (6309), `reblogué` (6970), `serbe` (6980), `requérant` (7479), `cialis` (7602), `couvreur` (7847), `psoriasis` (8148), `viagra` (8190), `e-liquide` (8213), `acrobat` (8682), `naruto` (9153)
 
-### Accent merges (12,146)
+### Accent merges (12,170)
 
 | from | into | frequency moved | evidence |
 |---|---|---:|---|
@@ -1036,7 +1037,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `clientele` | `clientèle` | 517 | review: merge |
 | `e-mailing` | `emailing` | 591 | review: merge |
 | `activites` | `activité` | 452 | review: merge |
-| `hk` | `hong-kong` | 524 | review: merge |
+| `hk` | `hong kong` | 524 | review: merge |
 | `cakes` | `cake` | 581 | review: merge |
 | `responsabilite` | `responsabilité` | 512 | review: merge |
 | `normande` | `normand` | 661 | review: merge |
@@ -1170,6 +1171,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `electriques` | `électrique` | 276 | review: merge |
 | `cà` | `ça` | 391 | review: merge |
 | `gauloi` | `gaulois` | 44 | review: merge |
+| `pays-de-la-loire` | `pays de la loire` | 237 | review: merge |
 | `license` | `licence` | 568 | review: merge |
 | `tourtereal` | `tourtereau` | 161 | review: merge |
 | `curist` | `curiste` | 128 | review: merge |
@@ -1470,6 +1472,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `obès` | `obèse` | 64 | review: merge |
 | `americaine` | `américain` | 215 | review: merge |
 | `consommabl` | `consommable` | 68 | review: merge |
+| `côte-d'ivoire` | `côte d'ivoire` | 108 | review: merge |
 | `néo-libéralisme` | `néolibéralisme` | 112 | review: merge |
 | `assurances-vie` | `assurance-vie` | 103 | review: merge |
 | `contre-plaqué` | `contreplaqué` | 110 | review: merge |
@@ -1900,6 +1903,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `unedic` | `unédic` | 197 | review: merge |
 | `echos` | `écho` | 1,713 | review: merge |
 | `aides` | `aide` | 746 | review: merge |
+| `nations-unies` | `nations unies` | 498 | review: merge |
 | `ursulines` | `ursuline` | 104 | review: merge |
 | `francs-maçons` | `franc-maçon` | 111 | review: merge |
 | `ecomusée` | `écomusée` | 80 | review: merge |
@@ -4903,6 +4907,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `truit` | `truite` | 1,444 | review: merge |
 | `extèrieur` | `extérieur` | 73 | review: merge |
 | `locos` | `loco` | 21 | review: merge |
+| `addis-abeba` | `addis abeba` | 305 | review: merge |
 | `materiels` | `matériel` | 90 | review: merge |
 | `points-clé` | `point-clé` | 90 | review: merge |
 | `socio-culturelle` | `socioculturel` | 43 | review: merge |
@@ -4971,6 +4976,10 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `goyim` | `goy` | 69 | review: merge |
 | `longues-vue` | `longue-vue` | 53 | review: merge |
 | `meneal` | `meneau` | 54 | review: merge |
+| `hong-kong` | `hong kong` | 621 | review: merge |
+| `viêt-nam` | `vietnam` | 197 | review: merge |
+| `côte-d’ivoire` | `côte d'ivoire` | 167 | review: merge |
+| `belarus` | `bélarus` | 96 | review: merge |
 | `polynésienn` | `polynésien` | 103 | review: merge |
 | `transactionnelle` | `transactionnel` | 135 | review: merge |
 | `ultrapériphériqu` | `ultrapériphérique` | 23 | review: merge |
@@ -5033,6 +5042,9 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `pré-défini` | `prédéfini` | 60 | review: merge |
 | `sex-toys` | `sextoy` | 66 | review: merge |
 | `brrrr` | `brr` | 63 | review: merge |
+| `mont-blanc` | `mont blanc` | 1,301 | review: merge |
+| `grand-est` | `grand est` | 246 | review: merge |
+| `burkina-faso` | `burkina faso` | 115 | review: merge |
 | `mycox` | `mycose` | 52 | review: merge |
 | `post-doctoral` | `postdoctoral` | 123 | review: merge |
 | `péri-scolaire` | `périscolaire` | 69 | review: merge |
@@ -7817,6 +7829,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `comparée` | `comparer` | 223 | review: merge |
 | `concubine` | `concubin` | 234 | review: merge |
 | `guettre` | `guetter` | 208 | review: merge |
+| `hongkong` | `hong kong` | 217 | review: merge |
 | `chicaner` | `chicane` | 225 | review: merge |
 | `pillule` | `pilule` | 277 | review: merge |
 | `gifs` | `gif` | 235 | review: merge |
@@ -9493,6 +9506,20 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `postdoc` | `post-doc` | 56 | review: merge |
 | `thromboembolique` | `thrombo-embolique` | 57 | review: merge |
 | `répartie` | `repartie` | 56 | review: merge |
+| `ecosse` | `écosse` | 41 | review: merge |
+| `guinée bissau` | `guinée-bissau` | 154 | review: merge |
+| `hanoï` | `hanoi` | 595 | review: merge |
+| `libéria` | `liberia` | 464 | review: merge |
+| `lubéron` | `luberon` | 229 | review: merge |
+| `ndjamena` | `n'djamena` | 70 | review: merge |
+| `nigéria` | `nigeria` | 1,206 | review: merge |
+| `taiwan` | `taïwan` | 946 | review: merge |
+| `timor-oriental` | `timor oriental` | 44 | review: merge |
+| `vénézuela` | `venezuela` | 145 | review: merge |
+| `viêt nam` | `vietnam` | 249 | review: merge |
+| `viêtnam` | `vietnam` | 85 | review: merge |
+| `zürich` | `zurich` | 429 | review: merge |
+| `viet-nam` | `vietnam` | 62 | review: merge |
 | `media` | `média` | 6,989 | accented spelling 57,996 vs 6,989 |
 | `pole` | `pôle` | 6,947 | accented spelling 38,232 vs 6,947 |
 | `ecole` | `école` | 6,459 | accented spelling 217,807 vs 6,459 |
@@ -10392,7 +10419,6 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `simplicite` | `simplicité` | 96 | accented spelling 24,638 vs 96 |
 | `emirat` | `émirat` | 96 | accented spelling 1,308 vs 96 |
 | `murir` | `mûrir` | 96 | accented spelling 2,119 vs 96 |
-| `belarus` | `bélarus` | 96 | accented spelling 586 vs 96 |
 | `bonte` | `bonté` | 96 | accented spelling 4,587 vs 96 |
 | `tuv` | `tüv` | 96 | accented spelling 480 vs 96 |
 | `ecrou` | `écrou` | 96 | accented spelling 2,336 vs 96 |
@@ -10777,7 +10803,6 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `reze` | `rezé` | 62 | accented spelling 978 vs 62 |
 | `velos` | `vélo` | 62 | accented spelling 7,512 vs 62 |
 | `genealogique` | `généalogique` | 62 | accented spelling 2,716 vs 62 |
-| `viet-nam` | `viêt-nam` | 62 | accented spelling 394 vs 62 |
 | `precieuse` | `précieux` | 62 | accented spelling 4,729 vs 62 |
 | `etablissez` | `établir` | 62 | accented spelling 635 vs 62 |
 | `geranium` | `géranium` | 62 | accented spelling 1,604 vs 62 |
@@ -11137,7 +11162,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `self-defense` | `self-défense` | 46 | accented spelling 306 vs 46 |
 | `energique` | `énergique` | 46 | accented spelling 3,672 vs 46 |
 | `protegez` | `protéger` | 46 | accented spelling 2,158 vs 46 |
-| `extrement` | `extrêment` | 46 | accented spelling 283 vs 46 |
+| `extrement` | `extrêmement` | 46 | accented spelling 283 vs 46 |
 | `guerande` | `guérande` | 46 | accented spelling 1,470 vs 46 |
 | `multitache` | `multitâche` | 46 | accented spelling 1,031 vs 46 |
 | `createurs` | `créateur` | 46 | accented spelling 9,600 vs 46 |
@@ -11182,14 +11207,14 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `batisseur` | `bâtisseur` | 45 | accented spelling 1,218 vs 45 |
 | `entraina` | `entraîner` | 45 | accented spelling 274 vs 45 |
 | `regine` | `régine` | 45 | accented spelling 1,350 vs 45 |
-| `c-a-d` | `c-à-d` | 45 | accented spelling 272 vs 45 |
+| `c-a-d` | `c'est-à-dire` | 45 | accented spelling 272 vs 45 |
 | `repare` | `réparer` | 45 | accented spelling 2,621 vs 45 |
 | `democrate` | `démocrate` | 45 | accented spelling 7,824 vs 45 |
 | `averroes` | `averroès` | 45 | accented spelling 272 vs 45 |
 | `simplifiee` | `simplifier` | 45 | accented spelling 3,249 vs 45 |
 | `pre-requis` | `prérequis` | 45 | accented spelling 1,034 vs 45 |
 | `feliciter` | `féliciter` | 45 | accented spelling 9,943 vs 45 |
-| `debarasser` | `débarasser` | 44 | accented spelling 932 vs 44 |
+| `debarasser` | `débarrasser` | 44 | accented spelling 932 vs 44 |
 | `insere` | `insérer` | 44 | accented spelling 2,558 vs 44 |
 | `draine` | `drainer` | 44 | accented spelling 453 vs 44 |
 | `proces-verbal` | `procès-verbal` | 44 | accented spelling 5,505 vs 44 |
@@ -11269,7 +11294,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `quietude` | `quiétude` | 42 | accented spelling 3,874 vs 42 |
 | `repondra` | `répondre` | 42 | accented spelling 2,719 vs 42 |
 | `embete` | `embêter` | 42 | accented spelling 761 vs 42 |
-| `ecoeurant` | `écoeurant` | 42 | accented spelling 362 vs 42 |
+| `ecoeurant` | `écœurant` | 42 | accented spelling 362 vs 42 |
 | `meritent` | `mériter` | 42 | accented spelling 3,782 vs 42 |
 | `laayoune` | `laâyoune` | 42 | accented spelling 258 vs 42 |
 | `numerologie` | `numérologie` | 42 | accented spelling 1,325 vs 42 |
@@ -11327,7 +11352,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `litteralement` | `littéralement` | 40 | accented spelling 11,616 vs 40 |
 | `dechirer` | `déchirer` | 40 | accented spelling 6,483 vs 40 |
 | `trinite` | `trinité` | 40 | accented spelling 2,885 vs 40 |
-| `passione` | `passioné` | 40 | accented spelling 253 vs 40 |
+| `passione` | `passionné` | 40 | accented spelling 253 vs 40 |
 | `centimetre` | `centimètre` | 40 | accented spelling 80,171 vs 40 |
 | `collateral` | `collatéral` | 40 | accented spelling 1,312 vs 40 |
 | `serignan` | `sérignan` | 40 | accented spelling 224 vs 40 |
@@ -11633,7 +11658,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `home-cinema` | `home-cinéma` | 33 | accented spelling 784 vs 33 |
 | `piedestal` | `piédestal` | 33 | accented spelling 943 vs 33 |
 | `eternellement` | `éternellement` | 33 | accented spelling 2,868 vs 33 |
-| `leducation` | `léducation` | 33 | accented spelling 268 vs 33 |
+| `leducation` | `éducation` | 33 | accented spelling 268 vs 33 |
 | `dorothee` | `dorothée` | 33 | accented spelling 1,266 vs 33 |
 | `lenine` | `lénine` | 33 | accented spelling 1,814 vs 33 |
 | `intolerance` | `intolérance` | 33 | accented spelling 4,635 vs 33 |
@@ -11645,7 +11670,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `drogues` | `drogué` | 33 | accented spelling 271 vs 33 |
 | `karzai` | `karzaï` | 33 | accented spelling 328 vs 33 |
 | `epanouie` | `épanouir` | 33 | accented spelling 1,001 vs 33 |
-| `leglise` | `léglise` | 33 | accented spelling 202 vs 33 |
+| `leglise` | `église` | 33 | accented spelling 202 vs 33 |
 | `temeraire` | `téméraire` | 33 | accented spelling 1,597 vs 33 |
 | `americaines` | `américain` | 32 | accented spelling 8,638 vs 32 |
 | `managerial` | `managérial` | 32 | accented spelling 2,107 vs 32 |
@@ -11795,7 +11820,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `defiler` | `défiler` | 30 | accented spelling 8,707 vs 30 |
 | `recession` | `récession` | 30 | accented spelling 4,769 vs 30 |
 | `operateurs` | `opérateur` | 30 | accented spelling 12,299 vs 30 |
-| `appart'hotel` | `appart'hôtel` | 30 | accented spelling 232 vs 30 |
+| `appart'hotel` | `apparthôtel` | 30 | accented spelling 232 vs 30 |
 | `debrouille` | `débrouiller` | 30 | accented spelling 269 vs 30 |
 | `doue` | `doué` | 30 | accented spelling 6,783 vs 30 |
 | `etudient` | `étudier` | 30 | accented spelling 1,062 vs 30 |
@@ -11832,7 +11857,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `electromecanicien` | `électromécanicien` | 29 | accented spelling 192 vs 29 |
 | `bechir` | `béchir` | 29 | accented spelling 244 vs 29 |
 | `nefaste` | `néfaste` | 29 | accented spelling 5,156 vs 29 |
-| `lequipement` | `léquipement` | 29 | accented spelling 152 vs 29 |
+| `lequipement` | `équipement` | 29 | accented spelling 152 vs 29 |
 | `abimer` | `abîmer` | 29 | accented spelling 6,895 vs 29 |
 | `wurth` | `würth` | 29 | accented spelling 208 vs 29 |
 | `debrouiller` | `débrouiller` | 29 | accented spelling 592 vs 29 |
@@ -11881,7 +11906,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `reversion` | `réversion` | 28 | accented spelling 808 vs 28 |
 | `etau` | `étau` | 28 | accented spelling 1,586 vs 28 |
 | `decomposition` | `décomposition` | 28 | accented spelling 3,052 vs 28 |
-| `co-signe` | `co-signé` | 28 | accented spelling 192 vs 28 |
+| `co-signe` | `cosigner` | 28 | accented spelling 192 vs 28 |
 | `petunia` | `pétunia` | 28 | accented spelling 154 vs 28 |
 | `obscene` | `obscène` | 28 | accented spelling 1,026 vs 28 |
 | `hotel#Fem` | `hôtel` | 28 | accented spelling 186,828 vs 28 |
@@ -12036,7 +12061,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `pandemie` | `pandémie` | 26 | accented spelling 18,314 vs 26 |
 | `departs` | `départ` | 26 | accented spelling 4,323 vs 26 |
 | `maitena` | `maïtena` | 26 | accented spelling 142 vs 26 |
-| `oedeme` | `oedème` | 26 | accented spelling 650 vs 26 |
+| `oedeme` | `œdème` | 26 | accented spelling 650 vs 26 |
 | `machouiller` | `mâchouiller` | 26 | accented spelling 179 vs 26 |
 | `maprimerenov` | `maprimerénov` | 26 | accented spelling 352 vs 26 |
 | `gerontologie` | `gérontologie` | 26 | accented spelling 588 vs 26 |
@@ -12055,7 +12080,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `defensif` | `défensif` | 26 | accented spelling 2,850 vs 26 |
 | `tresors` | `trésor` | 26 | accented spelling 5,721 vs 26 |
 | `tulear` | `tuléar` | 26 | accented spelling 224 vs 26 |
-| `peutetre` | `peutêtre` | 26 | accented spelling 170 vs 26 |
+| `peutetre` | `peut-être` | 26 | accented spelling 170 vs 26 |
 | `medial` | `médial` | 26 | accented spelling 263 vs 26 |
 | `purete` | `pureté` | 26 | accented spelling 6,720 vs 26 |
 | `rancon` | `rançon` | 26 | accented spelling 1,907 vs 26 |
@@ -12068,7 +12093,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `eventails` | `éventail` | 26 | accented spelling 191 vs 26 |
 | `eclosion` | `éclosion` | 26 | accented spelling 2,021 vs 26 |
 | `mechoui` | `méchoui` | 26 | accented spelling 285 vs 26 |
-| `louviere` | `louvière` | 26 | accented spelling 566 vs 26 |
+| `louviere` | `la louvière` | 26 | accented spelling 566 vs 26 |
 | `incompatibilite` | `incompatibilité` | 26 | accented spelling 1,837 vs 26 |
 | `pleniere` | `plénier` | 26 | accented spelling 2,524 vs 26 |
 | `nullite` | `nullité` | 26 | accented spelling 3,659 vs 26 |
@@ -12117,7 +12142,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `ingenieurs` | `ingénieur` | 25 | accented spelling 9,456 vs 25 |
 | `ecrivons` | `écrire` | 25 | accented spelling 579 vs 25 |
 | `lachement` | `lâchement` | 25 | accented spelling 602 vs 25 |
-| `aieux` | `aïeux` | 25 | accented spelling 1,054 vs 25 |
+| `aieux` | `aïeul` | 25 | accented spelling 1,054 vs 25 |
 | `selectionneur` | `sélectionneur` | 25 | accented spelling 4,170 vs 25 |
 | `chereau` | `chéreau` | 25 | accented spelling 304 vs 25 |
 | `allegre` | `allègre` | 25 | accented spelling 557 vs 25 |
@@ -12149,7 +12174,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `ceto` | `céto` | 24 | accented spelling 168 vs 24 |
 | `decrivant` | `décrire` | 24 | accented spelling 1,780 vs 24 |
 | `ethiopienne` | `éthiopien` | 24 | accented spelling 286 vs 24 |
-| `electrovan` | `électrovan` | 24 | accented spelling 231 vs 24 |
+| `electrovan` | `électrovanne` | 24 | accented spelling 231 vs 24 |
 | `emerger` | `émerger` | 24 | accented spelling 9,114 vs 24 |
 | `declenchement` | `déclenchement` | 24 | accented spelling 5,653 vs 24 |
 | `modernite` | `modernité` | 24 | accented spelling 10,910 vs 24 |
@@ -12198,19 +12223,19 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `berbere` | `berbère` | 24 | accented spelling 2,956 vs 24 |
 | `chauffee` | `chauffer` | 24 | accented spelling 3,183 vs 24 |
 | `benodet` | `bénodet` | 24 | accented spelling 312 vs 24 |
-| `syteme` | `sytème` | 24 | accented spelling 441 vs 24 |
+| `syteme` | `système` | 24 | accented spelling 441 vs 24 |
 | `valles` | `vallès` | 24 | accented spelling 218 vs 24 |
 | `serenade` | `sérénade` | 24 | accented spelling 336 vs 24 |
 | `chretiens` | `chrétien` | 24 | accented spelling 9,105 vs 24 |
 | `debris` | `débris` | 24 | accented spelling 5,102 vs 24 |
 | `americains` | `américain` | 24 | accented spelling 21,514 vs 24 |
-| `chataigner` | `châtaigner` | 24 | accented spelling 141 vs 24 |
+| `chataigner` | `châtaignier` | 24 | accented spelling 141 vs 24 |
 | `deconnecter` | `déconnecter` | 24 | accented spelling 3,328 vs 24 |
 | `mefier` | `méfier` | 24 | accented spelling 2,038 vs 24 |
 | `premonition` | `prémonition` | 24 | accented spelling 306 vs 24 |
 | `necessiter` | `nécessiter` | 24 | accented spelling 36,606 vs 24 |
 | `evaluateur` | `évaluateur` | 24 | accented spelling 1,018 vs 24 |
-| `lete` | `lété` | 24 | accented spelling 190 vs 24 |
+| `lete` | `été` | 24 | accented spelling 190 vs 24 |
 | `surgeres` | `surgère` | 24 | accented spelling 144 vs 24 |
 | `malediction` | `malédiction` | 24 | accented spelling 3,761 vs 24 |
 | `aieul` | `aïeul` | 24 | accented spelling 523 vs 24 |
@@ -12297,7 +12322,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `representatives` | `représentatif` | 23 | accented spelling 1,581 vs 23 |
 | `metalliques` | `métallique` | 23 | accented spelling 5,310 vs 23 |
 | `regate` | `régate` | 23 | accented spelling 1,351 vs 23 |
-| `ecus` | `écus` | 23 | accented spelling 879 vs 23 |
+| `ecus` | `écu` | 23 | accented spelling 879 vs 23 |
 | `exagerer` | `exagérer` | 23 | accented spelling 2,449 vs 23 |
 | `lidocaine` | `lidocaïne` | 23 | accented spelling 218 vs 23 |
 | `epuisement` | `épuisement` | 23 | accented spelling 5,790 vs 23 |
@@ -12338,7 +12363,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `resistent` | `résister` | 22 | accented spelling 1,607 vs 22 |
 | `deshabille` | `déshabiller` | 22 | accented spelling 287 vs 22 |
 | `chalons-en-champagne` | `châlons-en-champagne` | 22 | accented spelling 556 vs 22 |
-| `dexperience` | `dexpérience` | 22 | accented spelling 121 vs 22 |
+| `dexperience` | `expérience` | 22 | accented spelling 121 vs 22 |
 | `emmenagement` | `emménagement` | 22 | accented spelling 894 vs 22 |
 | `demenage` | `déménager` | 22 | accented spelling 2,704 vs 22 |
 | `demangeaison` | `démangeaison` | 22 | accented spelling 2,718 vs 22 |
@@ -12362,11 +12387,11 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `interieures` | `intérieur` | 22 | accented spelling 4,387 vs 22 |
 | `veridique` | `véridique` | 22 | accented spelling 1,132 vs 22 |
 | `lachant` | `lâcher` | 22 | accented spelling 233 vs 22 |
-| `eparse` | `éparse` | 22 | accented spelling 140 vs 22 |
+| `eparse` | `épars` | 22 | accented spelling 140 vs 22 |
 | `cotier` | `côtier` | 22 | accented spelling 4,280 vs 22 |
 | `hellebore` | `hellébore` | 22 | accented spelling 176 vs 22 |
 | `epluche` | `éplucher` | 22 | accented spelling 535 vs 22 |
-| `linterieur` | `lintérieur` | 22 | accented spelling 412 vs 22 |
+| `linterieur` | `intérieur` | 22 | accented spelling 412 vs 22 |
 | `guerriere` | `guerrier` | 22 | accented spelling 742 vs 22 |
 | `fondee` | `fonder` | 22 | accented spelling 12,154 vs 22 |
 | `ceda` | `céder` | 22 | accented spelling 187 vs 22 |
@@ -12397,17 +12422,17 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `oree` | `orée` | 22 | accented spelling 1,838 vs 22 |
 | `jamaique` | `jamaïque` | 22 | accented spelling 1,636 vs 22 |
 | `complexite` | `complexité` | 22 | accented spelling 13,950 vs 22 |
-| `precedement` | `précédement` | 22 | accented spelling 153 vs 22 |
+| `precedement` | `précédemment` | 22 | accented spelling 153 vs 22 |
 | `faconner` | `façonner` | 22 | accented spelling 6,608 vs 22 |
 | `caithness` | `caïthness` | 22 | accented spelling 116 vs 22 |
 | `schemas` | `schéma` | 22 | accented spelling 3,655 vs 22 |
-| `europeene` | `européene` | 22 | accented spelling 119 vs 22 |
+| `europeene` | `européen` | 22 | accented spelling 119 vs 22 |
 | `echangeurs` | `échangeur` | 22 | accented spelling 405 vs 22 |
 | `reparations` | `réparation` | 22 | accented spelling 4,982 vs 22 |
 | `beneficiant` | `bénéficier` | 22 | accented spelling 5,015 vs 22 |
 | `diabetique` | `diabétique` | 22 | accented spelling 3,375 vs 22 |
 | `derivation` | `dérivation` | 22 | accented spelling 1,520 vs 22 |
-| `jeux-video` | `jeux-vidéo` | 22 | accented spelling 452 vs 22 |
+| `jeux-video` | `jeu vidéo` | 22 | accented spelling 452 vs 22 |
 | `dechirure` | `déchirure` | 22 | accented spelling 2,398 vs 22 |
 | `haiku` | `haïku` | 22 | accented spelling 755 vs 22 |
 | `decouvrent` | `découvrir` | 22 | accented spelling 3,193 vs 22 |
@@ -12482,7 +12507,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `methotrexate` | `méthotrexate` | 21 | accented spelling 274 vs 21 |
 | `decevoir` | `décevoir` | 21 | accented spelling 3,045 vs 21 |
 | `rejouir` | `réjouir` | 21 | accented spelling 4,514 vs 21 |
-| `echalotte` | `échalotte` | 21 | accented spelling 311 vs 21 |
+| `echalotte` | `échalote` | 21 | accented spelling 311 vs 21 |
 | `maat` | `maât` | 21 | accented spelling 126 vs 21 |
 | `defendent` | `défendre` | 21 | accented spelling 1,379 vs 21 |
 | `cheneau` | `chéneau` | 21 | accented spelling 205 vs 21 |
@@ -12517,14 +12542,14 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `mortalite` | `mortalité` | 21 | accented spelling 7,360 vs 21 |
 | `lineaires` | `linéaire` | 21 | accented spelling 1,545 vs 21 |
 | `geothermie` | `géothermie` | 21 | accented spelling 1,668 vs 21 |
-| `etablissementsplus` | `établissementsplus` | 21 | accented spelling 162 vs 21 |
+| `etablissementsplus` | `établissement` | 21 | accented spelling 162 vs 21 |
 | `methanisation` | `méthanisation` | 21 | accented spelling 1,293 vs 21 |
 | `hesitent` | `hésiter` | 21 | accented spelling 2,299 vs 21 |
 | `inepuisable` | `inépuisable` | 21 | accented spelling 1,917 vs 21 |
 | `bouake` | `bouaké` | 21 | accented spelling 546 vs 21 |
 | `caracterise` | `caractériser` | 20 | accented spelling 4,227 vs 20 |
 | `embuche` | `embûche` | 20 | accented spelling 1,017 vs 20 |
-| `elles-meme` | `elles-même` | 20 | accented spelling 346 vs 20 |
+| `elles-meme` | `elles-mêmes` | 20 | accented spelling 346 vs 20 |
 | `reac` | `réac` | 20 | accented spelling 498 vs 20 |
 | `reflecteur` | `réflecteur` | 20 | accented spelling 1,193 vs 20 |
 | `detestent` | `détester` | 20 | accented spelling 699 vs 20 |
@@ -12544,7 +12569,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `retinol` | `rétinol` | 20 | accented spelling 319 vs 20 |
 | `petain` | `pétain` | 20 | accented spelling 1,599 vs 20 |
 | `enneagramme` | `ennéagramme` | 20 | accented spelling 607 vs 20 |
-| `possibilte` | `possibilté` | 20 | accented spelling 177 vs 20 |
+| `possibilte` | `possibilité` | 20 | accented spelling 177 vs 20 |
 | `brassiere` | `brassière` | 20 | accented spelling 1,367 vs 20 |
 | `benabar` | `bénabar` | 20 | accented spelling 204 vs 20 |
 | `vehiculee` | `véhiculer` | 20 | accented spelling 374 vs 20 |
@@ -12554,7 +12579,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `chateaugiron` | `châteaugiron` | 20 | accented spelling 144 vs 20 |
 | `eviction` | `éviction` | 20 | accented spelling 1,868 vs 20 |
 | `abecedaire` | `abécédaire` | 20 | accented spelling 1,139 vs 20 |
-| `metalique` | `métalique` | 20 | accented spelling 200 vs 20 |
+| `metalique` | `métallique` | 20 | accented spelling 200 vs 20 |
 | `resurgence` | `résurgence` | 20 | accented spelling 1,234 vs 20 |
 | `chateauguay` | `châteauguay` | 20 | accented spelling 422 vs 20 |
 | `peridot` | `péridot` | 20 | accented spelling 179 vs 20 |
@@ -12580,12 +12605,12 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `eclatez` | `éclater` | 20 | accented spelling 109 vs 20 |
 | `infecte` | `infecter` | 20 | accented spelling 1,065 vs 20 |
 | `venerable` | `vénérable` | 20 | accented spelling 2,046 vs 20 |
-| `suplementaire` | `suplémentaire` | 20 | accented spelling 155 vs 20 |
+| `suplementaire` | `supplémentaire` | 20 | accented spelling 155 vs 20 |
 | `bucherons` | `bûcheron` | 20 | accented spelling 260 vs 20 |
 | `antechrist` | `antéchrist` | 20 | accented spelling 537 vs 20 |
 | `pronant` | `prôner` | 20 | accented spelling 536 vs 20 |
 | `visiere` | `visière` | 20 | accented spelling 1,927 vs 20 |
-| `bienetre` | `bienêtre` | 20 | accented spelling 260 vs 20 |
+| `bienetre` | `bien-être` | 20 | accented spelling 260 vs 20 |
 | `reagi` | `réagir` | 20 | accented spelling 3,330 vs 20 |
 | `eloignement` | `éloignement` | 20 | accented spelling 3,262 vs 20 |
 | `rabacher` | `rabâcher` | 20 | accented spelling 316 vs 20 |
@@ -12593,7 +12618,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `koweit` | `koweït` | 20 | accented spelling 1,426 vs 20 |
 | `pecho` | `pécho` | 20 | accented spelling 236 vs 20 |
 | `carres` | `carré` | 20 | accented spelling 7,989 vs 20 |
-| `appercu` | `apperçu` | 20 | accented spelling 227 vs 20 |
+| `appercu` | `aperçu` | 20 | accented spelling 227 vs 20 |
 | `jaunatre` | `jaunâtre` | 20 | accented spelling 1,073 vs 20 |
 | `presidents` | `président` | 20 | accented spelling 4,461 vs 20 |
 | `esperent` | `espérer` | 20 | accented spelling 2,118 vs 20 |
@@ -12671,7 +12696,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `nazare` | `nazaré` | 19 | accented spelling 172 vs 19 |
 | `allegation` | `allégation` | 19 | accented spelling 2,623 vs 19 |
 | `imperative` | `impératif` | 19 | accented spelling 559 vs 19 |
-| `differen` | `différen` | 19 | accented spelling 107 vs 19 |
+| `differen` | `différent` | 19 | accented spelling 107 vs 19 |
 | `evry-courcouronnes` | `évry-courcouronnes` | 19 | accented spelling 100 vs 19 |
 | `prevenez` | `prévenir` | 19 | accented spelling 738 vs 19 |
 | `irrevocable` | `irrévocable` | 19 | accented spelling 1,184 vs 19 |
@@ -12712,7 +12737,7 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `bruyeres` | `bruyère` | 19 | accented spelling 502 vs 19 |
 | `vetiver` | `vétiver` | 19 | accented spelling 367 vs 19 |
 | `ecoutes` | `écouter` | 19 | accented spelling 2,192 vs 19 |
-| `ocea` | `océa` | 19 | accented spelling 96 vs 19 |
+| `ocea` | `océane` | 19 | accented spelling 96 vs 19 |
 | `prechauffage` | `préchauffage` | 19 | accented spelling 765 vs 19 |
 | `preconise` | `préconiser` | 19 | accented spelling 3,157 vs 19 |
 | `realisme` | `réalisme` | 19 | accented spelling 5,915 vs 19 |
@@ -12746,6 +12771,293 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 | `fraiches` | `frais` | 19 | accented spelling 4,751 vs 19 |
 | `halterophilie` | `haltérophilie` | 19 | accented spelling 706 vs 19 |
 
+### Possible second spellings, not yet reviewed: 282
+
+Kept lemmas that differ only in accents, hyphens or spaces. Merge the rarer spelling, or mark it `keep` when it is a word of its own.
+
+- `de` / `dé`
+- `la` / `là`
+- `sur` / `sûr`
+- `des` / `dès`
+- `ou` / `où`
+- `votre` / `vôtre`
+- `mais` / `maïs`
+- `même` / `mème` / `mémé`
+- `quelque` / `quel que`
+- `monde` / `mondé`
+- `groupe` / `groupé`
+- `jeune` / `jeûne`
+- `recherche` / `recherché`
+- `image` / `imagé`
+- `côté` / `côte` / `cote` / `coté`
+- `type` / `typé`
+- `membre` / `membré`
+- `marché` / `marche`
+- `code` / `codé`
+- `risque` / `risqué`
+- `mètre` / `métré`
+- `force` / `forcé`
+- `autour de` / `au tour de`
+- `envie` / `en vie`
+- `lettre` / `lettré`
+- `style` / `stylé`
+- `élève` / `élevé`
+- `gamme` / `gammé`
+- `endroit` / `en droit`
+- `abord` / `à bord`
+- `avantage` / `avantagé`
+- `âge` / `âgé`
+- `double` / `doublé`
+- `structure` / `structuré`
+- `usage` / `usagé`
+- `chiffre` / `chiffré`
+- `police` / `policé`
+- `pâte` / `pâté`
+- `prise` / `prisé`
+- `plante` / `planté`
+- `millimètre` / `millimétré`
+- `peuple` / `peuplé`
+- `mur` / `mûr`
+- `avenir` / `à venir`
+- `e-mail` / `émail`
+- `couple` / `couplé`
+- `démarche` / `démarché`
+- `limite` / `limité`
+- `ouvrage` / `ouvragé`
+- `rose` / `rosé`
+- `outre` / `outré`
+- `sucre` / `sucré`
+- `fenêtre` / `fenêtré`
+- `norme` / `normé`
+- `étoile` / `étoilé`
+- `chine` / `chiné`
+- `arrière` / `arriéré`
+- `passé` / `passe`
+- `tâche` / `tache`
+- `réserve` / `réservé`
+- `retraite` / `retraité`
+- `paysage` / `paysagé`
+- `enjeu` / `en jeu`
+- `orange` / `orangé`
+- `couche` / `couché`
+- `poche` / `poché`
+- `désigner` / `designer`
+- `ferme` / `fermé`
+- `beurre` / `beurré`
+- `barre` / `barré`
+- `partage` / `partagé`
+- `trouble` / `troublé`
+- `masque` / `masqué`
+- `manque` / `manqué`
+- `poudre` / `poudré`
+- `diplôme` / `diplômé`
+- `phrase` / `phrasé`
+- `glace` / `glacé`
+- `en cours` / `en-cours`
+- `trace` / `tracé`
+- `séparer` / `se parer`
+- `branche` / `branché`
+- `menace` / `menacé`
+- `répartir` / `repartir`
+- `vitamine` / `vitaminé`
+- `grille` / `grillé`
+- `chasse` / `châsse`
+- `perle` / `perlé`
+- `détaillé` / `de taille`
+- `muscle` / `musclé`
+- `boucle` / `bouclé`
+- `protéine` / `protéiné`
+- `costume` / `costumé`
+- `lame` / `lamé`
+- `aile` / `ailé`
+- `épice` / `épicé`
+- `carbone` / `carboné`
+- `remarque` / `remarqué`
+- `intégré` / `intègre`
+- `aise` / `aisé`
+- `corse` / `corsé`
+- `souffle` / `soufflé`
+- `sale` / `salé`
+- `onde` / `ondé`
+- `vanille` / `vanillé`
+- `franchise` / `franchisé`
+- `drogue` / `drogué`
+- `fatigue` / `fatigué`
+- `médaille` / `médaillé`
+- `cuivre` / `cuivré`
+- `fortune` / `fortuné`
+- `piège` / `piégé`
+- `flamme` / `flammé`
+- `sublime` / `sublimé`
+- `aîné` / `aine`
+- `bombe` / `bombé`
+- `borne` / `borné`
+- `vinaigre` / `vinaigré`
+- `demeure` / `demeuré`
+- `silicone` / `siliconé`
+- `nuance` / `nuancé`
+- `serré` / `serre`
+- `mature` / `mâture` / `maturé`
+- `pêcheur` / `pécheur`
+- `péché` / `pêche`
+- `divorce` / `divorcé`
+- `chrome` / `chromé`
+- `balise` / `balisé`
+- `mat` / `mât`
+- `cure` / `curé`
+- `triple` / `triplé`
+- `quoique` / `quoi que`
+- `bronze` / `bronzé`
+- `marbre` / `marbré`
+- `grade` / `gradé`
+- `dalle` / `dallé`
+- `sinistre` / `sinistré`
+- `comte` / `comté`
+- `ride` / `ridé`
+- `cheville` / `chevillé`
+- `épuré` / `épure`
+- `facette` / `facetté`
+- `gène` / `gêne` / `gêné`
+- `pêcher` / `pécher`
+- `isolement` / `isolément`
+- `veine` / `veiné`
+- `cendre` / `cendré`
+- `attache` / `attaché`
+- `fantasme` / `fantasmé`
+- `fosse` / `fossé`
+- `palme` / `palmé`
+- `lamelle` / `lamellé`
+- `râpé` / `râpe`
+- `spirale` / `spiralé`
+- `brioche` / `brioché`
+- `recréer` / `récréer`
+- `déséquilibre` / `déséquilibré`
+- `fouille` / `fouillé`
+- `gomme` / `gommé`
+- `controversé` / `controverse`
+- `laqué` / `laque`
+- `en-tête` / `en tête` / `entêté`
+- `crête` / `crète`
+- `par-dessus` / `pardessus`
+- `hydrogène` / `hydrogéné`
+- `relève` / `relevé`
+- `feutre` / `feutré`
+- `aquarelle` / `aquarellé`
+- `colon` / `côlon`
+- `pique` / `piqué`
+- `déformation` / `de formation`
+- `soude` / `soudé`
+- `soul` / `soûl`
+- `par terre` / `parterre`
+- `frange` / `frangé`
+- `haché` / `hache`
+- `granulé` / `granule`
+- `paume` / `paumé`
+- `lustre` / `lustré`
+- `dispute` / `disputé`
+- `trempé` / `trempe`
+- `surcharge` / `surchargé`
+- `voûte` / `voûté`
+- `chlore` / `chloré`
+- `brise` / `brisé`
+- `malte` / `malté`
+- `azote` / `azoté`
+- `ambre` / `ambré`
+- `stéréotype` / `stéréotypé`
+- `ombragé` / `ombrage`
+- `naufrage` / `naufragé`
+- `prêteur` / `préteur`
+- `oxyde` / `oxydé`
+- `sacrement` / `sacrément`
+- `étoffe` / `étoffé`
+- `posé` / `pose`
+- `gaine` / `gainé`
+- `larve` / `larvé`
+- `ménopause` / `ménopausé`
+- `frise` / `frisé`
+- `tacher` / `tâcher`
+- `verge` / `vergé`
+- `denier` / `dénier`
+- `ulcère` / `ulcéré`
+- `bitume` / `bitumé`
+- `sigle` / `siglé`
+- `démesuré` / `démesure`
+- `soufre` / `soufré`
+- `surchauffe` / `surchauffé`
+- `cintre` / `cintré`
+- `nacre` / `nacré`
+- `bondé` / `bonde`
+- `praliné` / `praline`
+- `ruse` / `rusé`
+- `carie` / `carié`
+- `libellé` / `libelle`
+- `braise` / `braisé`
+- `en herbe` / `enherbé`
+- `indigne` / `indigné`
+- `zèle` / `zélé`
+- `came` / `camé`
+- `iode` / `iodé`
+- `voile` / `voilé`
+- `tourmente` / `tourmenté`
+- `enclave` / `enclavé`
+- `dauphine` / `dauphiné`
+- `rôder` / `roder`
+- `compresse` / `compressé`
+- `panache` / `panaché`
+- `déprime` / `déprimé`
+- `lobe` / `lobé`
+- `quadruple` / `quadruplé`
+- `moulure` / `mouluré`
+- `vertèbre` / `vertébré`
+- `surtaxé` / `surtaxe`
+- `ouate` / `ouaté`
+- `baraque` / `baraqué`
+- `cagoule` / `cagoulé`
+- `chronomètre` / `chronométré`
+- `alvéole` / `alvéolé`
+- `givre` / `givré`
+- `offense` / `offensé`
+- `coche` / `coché`
+- `vétuste` / `vétusté`
+- `nervure` / `nervuré`
+- `face-à-face` / `face à face`
+- `rosace` / `rosacé`
+- `quinté` / `quinte`
+- `commandite` / `commandité`
+- `mélamine` / `mélaminé`
+- `vicomte` / `vicomté`
+- `taré` / `tare`
+- `planque` / `planqué`
+- `bidouille` / `bidouillé`
+- `névrose` / `névrosé`
+- `hâter` / `hater`
+- `saccadé` / `saccade`
+- `torsade` / `torsadé`
+- `hypertrophie` / `hypertrophié`
+- `strie` / `strié`
+- `infortune` / `infortuné`
+- `bêcher` / `bécher`
+- `galbe` / `galbé`
+- `embrouille` / `embrouillé`
+- `cuirassé` / `cuirasse`
+- `défonce` / `défoncé`
+- `auréole` / `auréolé`
+- `chaloupe` / `chaloupé`
+- `indiscipliné` / `indiscipline`
+- `brême` / `brème`
+- `mole` / `môle`
+- `radiocommande` / `radiocommandé`
+- `mansardé` / `mansarde`
+- `pétiole` / `pétiolé`
+- `ouatine` / `ouatiné`
+- `basané` / `basane`
+- `quarté` / `quarte`
+- `patenté` / `patente`
+- `fripe` / `fripé`
+- `quadrillé` / `quadrille`
+- `cabossé` / `cabosse`
+- `balafré` / `balafre`
+
 ### Dropped by 2+ flags: random sample of 0 of 0 in the window
 
 | rank | lemma | flags |
@@ -12754,4 +13066,4 @@ Examples: `je` (22), `tu` (84), `détail` (165), `en détail` (273), `cv` (277),
 ### Single flag, not yet reviewed: 0 (kept until reviewed)
 
 
-Reviewed decisions applied in the window: 30,639 (keep 14,689, drop 15,950); review merges: 8,894.
+Reviewed decisions applied in the window: 30,670 (keep 14,699, drop 15,971); review merges: 8,920.

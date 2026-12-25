@@ -138,9 +138,9 @@ capitalised common words 1,481; participles 1,467; cut-off lemmas 1,374; adjecti
 
 ## Second list, lemma release 1.25.0 (2026-12-24)
 
-40,363 entries: the top 40,000 plus 363 learnable names (312 counted below the cut, 51 bare), counted in 418,744,667
-tokens (HPLT v2.0 `rus_Cyrl` and the whole Tatoeba export), with 2,004 unit headwords (27 constructions) and 51
-homograph keys. sha256 `e5fa5123…aadf083`, frequer `6977d0c`. `load_lemmas ru --dry-run`: 40,363 ranked, 0 skipped.
+40,363 entries: the top 40,000 plus 363 learnable names (311 counted below the cut, 52 bare), counted in 418,744,667
+tokens (HPLT v2.0 `rus_Cyrl` and the whole Tatoeba export), with 2,004 unit headwords (27 constructions) and 45
+homograph keys. sha256 `50fbd6c0…b30ff0f`, frequer `0129378` (rebuilt 2026-12-25 without six invented keys, below). `load_lemmas ru --dry-run`: 40,363 ranked, 0 skipped.
 The count met the usual rule at 331.8M tokens (`convergence.md`); shards finished after that are in it too.
 
 The rules files follow guide v3.90: dictionary-listed diminutives, люди / дети / родители, quality and person
@@ -157,7 +157,7 @@ is pending. Of the lemmas an earlier review had dropped or merged, 126 are back.
 | on the final list or off it | lemmas |
 |---|---:|
 | dropped | 4,863 |
-| merged into another entry | 2,344 |
+| merged into another entry | 2,350 |
 | places off the names list | 413 |
 
 **What reading alone missed**, each found by a separate check:
@@ -172,12 +172,15 @@ is pending. Of the lemmas an earlier review had dropped or merged, 126 are back.
 - *Merges that pointed at each other* (*бустер* and *бустёр*): the later decision stands.
 - *Places nobody had judged*: 152 went through the names review; 20 joined Honeyeater's list (*Питер, Средняя Азия,
   Каспий*). *Тыва* stays off with *Тува* (developer, 2026-12-03).
+- *Invented homograph keys*: the lemmatiser sometimes copies a key onto an unrelated word (*полка#link* from
+  *ссылка#link*, *лак#fist* from *кулак#fist*). Both readers passed six of them. Every key is now checked against the
+  lemmatiser's `registry/ru.tsv`; 89 decisions cover the ones below the cut too.
 - *РФ* is kept as written, like *США* and *КНР*; an earlier merge had put it under *Россия*.
 
 **My own look:** 50 random entries from each band of 10,000 (200 in all): no junk. One count is inflated, *голь* by
 forms of *голем*.
 
-**What a merge does not fix.** The 2,344 merges cover 2.3M tokens (0.5 %). The app still gives those tokens the wrong
+**What a merge does not fix.** The 2,350 merges cover 2.3M tokens (0.5 %). The app still gives those tokens the wrong
 lemma, which is off the list, until the next release. `lemmatiser-fixes.tsv` lists them by count.
 
 **Settled on precedent; the developer can overrule:** Спартак and Динамо kept as famous societies; Газпром-type state

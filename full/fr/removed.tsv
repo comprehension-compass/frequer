@@ -1937,6 +1937,7 @@ gers	1305	PROPN	place-drop		département	{"Gers": 1150, "gers": 101, "GERS": 54}
 terry	1304	PROPN	propn-drop		capitalised in 95% of running text	{"Terry": 1242, "terry": 45, "TERRY": 16}
 jamie	1303	PROPN	propn-drop		capitalised in 99% of running text	{"Jamie": 1282, "jamie": 12, "JAMIE": 9}
 platon	1303	PROPN	propn-drop		capitalised in 99% of running text	{"Platon": 1267, "platon": 14, "PLATON": 14}
+mont-blanc	1301	PROPN	merged	mont blanc	second spelling of the same place; one spelling per place in the names list (was pending-names: mountain name)	{"Mont-Blanc": 1222, "mont-blanc": 25, "Mont-blanc": 23}
 siemen	1301	NOUN	review-drop		company name Siemens; the unit siemens is specialist	{"Siemens": 1201, "siemens": 96, "Siemen": 4}
 ghost	1300	PROPN	review-drop		English, titles and names	{"Ghost": 1106, "ghost": 130, "GHOST": 52}
 partners	1300	PROPN	propn-drop		foreign: wordfreq zipf en 4.6 vs fr 3.2	{"Partners": 1213, "PARTNERS": 58, "partners": 29}
@@ -2109,6 +2110,7 @@ snow	1207	PROPN	review-drop		English word or name (Jon Snow), not established in
 corrèze	1206	PROPN	place-drop		place name	{"Corrèze": 1176, "corrèze": 27, "COrrèze": 2}
 francisco	1206	PROPN	propn-drop		capitalised in 96% of running text	{"Francisco": 1158, "francisco": 35, "FRANCISCO": 13}
 knight	1206	PROPN	propn-drop		capitalised in 94% of running text	{"Knight": 1114, "knight": 43, "KNIGHT": 34}
+nigéria	1206	PROPN	merged	nigeria	second spelling of the same place; one spelling per place in the names list	{"Nigéria": 1157, "nigéria": 42, "NIGÉRIA": 5}
 engie	1205	PROPN	review-drop		Company name (was keep: Major French energy group, state-part-owned, named in news; borderline company but public-utility role)	{"Engie": 799, "ENGIE": 392, "engie": 14}
 hat	1205	PROPN	review-drop		English word, not established in French	{"Hat": 951, "hat": 193, "HAT": 36}
 agency	1204	PROPN	review-drop		English, not established	{"Agency": 917, "agency": 241, "AGENCY": 44}
@@ -2795,6 +2797,7 @@ fly	946	PROPN	review-drop		English, brand uses	{"Fly": 644, "fly": 242, "FLY": 6
 journee	946	NOUN	merged	journée	missing accent	{"journee": 651, "JOURNEE": 278, "Journee": 14}
 laurent gbagbo	946	PROPN	propn-drop		capitalised in 100% of running text	{"Laurent Gbagbo": 916, "Laurent GBAGBO": 26, "LAURENT GBAGBO": 3}
 oeillet	946	NOUN	merged	œillet	missing ligature	{"oeillets": 599, "oeillet": 234, "Oeillet": 58}
+taiwan	946	PROPN	merged	taïwan	second spelling of the same place; one spelling per place in the names list	{"Taiwan": 896, "taiwan": 40, "TAIWAN": 10}
 tdi	946	NOUN	review-drop		car engine brand acronym	{"TDI": 614, "tdi": 268, "TDi": 36}
 ubs	946	PROPN	review-drop		company	{"UBS": 942, "ubs": 3, "Ubs": 1}
 comptes	945	PROPN	merged	compte	the ordinary noun "comptes" (accounts), as the examples show; should be merged into compte (merge per the adjudicator's question, French call)	{"COMPTES": 580, "Comptes": 357, "COMPTEs": 3}
@@ -4420,6 +4423,7 @@ policy	622	PROPN	review-drop		English, Privacy Policy	{"Policy": 469, "policy": 
 skyrim	622	PROPN	review-drop		video game title	{"Skyrim": 538, "skyrim": 74, "SKYRIM": 9}
 temp	622	NOUN	merged	temps	fragment of temps	{"temp": 490, "Temp": 97, "TEMP": 34}
 wan	622	PROPN	review-drop		surname/network acronym, not a learnable word	{"WAN": 306, "Wan": 270, "wan": 46}
+hong-kong	621	PROPN	merged	hong kong	second spelling of the same place; one spelling per place in the names list (was pending-names: city)	{"Hong-Kong": 597, "Hong-kong": 16, "hong-kong": 5}
 hu	621	X	review-drop		surname/fragment, no examples	{"HU": 266, "Hu": 191, "hu": 163}
 hulk	621	PROPN	propn-drop		capitalised in 94% of running text	{"Hulk": 579, "hulk": 26, "HULK": 16}
 niagara	621	PROPN	propn-drop		capitalised in 97% of running text	{"Niagara": 584, "NIAGARA": 21, "niagara": 13}
@@ -4622,6 +4626,7 @@ susmentionner	596	ADJ	merged	susmentionné	lexicalised participle	{"susmentionn�
 androïd	595	PROPN	review-drop		Misspelt brand Android; androïde forms are marginal	{"Androïd": 533, "androïd": 61, "ANDROÏD": 1}
 ati	595	PROPN	review-drop		brand/company acronym	{"ATI": 482, "Ati": 46, "ati": 41}
 binance	595	PROPN	propn-drop		diversity: in 153 documents, 0.26 of the 595 occurrences' random spread (threshold 0.3)	{"Binance": 587, "binance": 7, "BINANCE": 1}
+hanoï	595	PROPN	merged	hanoi	second spelling of the same place; one spelling per place in the names list	{"Hanoï": 589, "HANOÏ": 4, "Hanoï-": 1}
 homs	595	PROPN	propn-drop		capitalised in 100% of running text	{"Homs": 592, "homs": 2, "HOMS": 1}
 hospital	595	PROPN	review-drop		English/Spanish word not established	{"Hospital": 530, "hospital": 53, "HOSPITAL": 12}
 nikki	595	PROPN	propn-drop		capitalised in 94% of running text	{"Nikki": 568, "nikki": 20, "NIKKI": 7}
@@ -5241,7 +5246,7 @@ briand	524	PROPN	propn-drop		capitalised in 95% of running text	{"Briand": 475, 
 campo	524	PROPN	review-drop		surname/minor place names; not a French word	{"Campo": 457, "campo": 58, "CAMPO": 9}
 csi	524	PROPN	review-drop		TV series/acronym, not a learner word	{"CSI": 501, "Csi": 13, "csi": 5}
 ecologique	524	PROPN	merged	écologique	accented spelling 39,315 vs 524	{"Ecologique": 291, "ecologique": 121, "ECOLOGIQUE": 57}
-hk	524	PROPN	merged	hong-kong	abbreviation of a place name (was drop: brand/code abbreviation, ambiguous)	{"HK": 473, "hk": 44, "Hk": 7}
+hk	524	PROPN	merged	hong kong	abbreviation of a place name (was drop: brand/code abbreviation, ambiguous)	{"HK": 473, "hk": 44, "Hk": 7}
 huitre	524	NOUN	merged	huître	missing circumflex	{"huitres": 362, "huitre": 127, "Huitre": 21}
 miley	524	PROPN	review-drop		person's first name	{"Miley": 491, "miley": 30, "MILEY": 3}
 painting	524	NOUN	review-drop		English, not established in French	{"painting": 353, "Painting": 128, "paintings": 37}
@@ -5508,6 +5513,7 @@ endiabler	498	ADJ	merged	endiablé	All forms are the lexicalised adjective endia
 glénat	498	NOUN	review-drop		publisher name	{"Glénat": 492, "glénat": 3, "GLÉNAT": 3}
 intéret	498	NOUN	merged	intérêt	missing accent	{"intéret": 380, "intérets": 112, "INTÉRET": 4}
 issy-les-moulineaux	498	PROPN	place-drop		Place name	{"Issy-les-Moulineaux": 443, "Issy-Les-Moulineaux": 23, "issy-les-moulineaux": 15}
+nations-unies	498	PROPN	merged	nations unies	second spelling of the same place; one spelling per place in the names list (was keep: United Nations, major international body named in French)	{"Nations-Unies": 494, "Nations-unies": 3, "nations-unies": 1}
 presence	498	NOUN	merged	présence	accented spelling 119,810 vs 498	{"presence": 350, "PRESENCE": 73, "Presence": 71}
 quiberon	498	PROPN	propn-drop		capitalised in 95% of running text	{"Quiberon": 464, "quiberon": 21, "QUIBERON": 13}
 rebel	498	PROPN	review-drop		English word, not established in French	{"Rebel": 362, "rebel": 56, "REBEL": 51}
@@ -5946,6 +5952,7 @@ dietrich	464	PROPN	propn-drop		capitalised in 91% of running text	{"Dietrich": 3
 emdr	464	PROPN	review-drop		technical acronym, specialists only	{"EMDR": 457, "emdr": 6, "Emdr": 1}
 iraq	464	PROPN	propn-drop		foreign: wordfreq zipf en 4.4 vs fr 3.1	{"Iraq": 453, "IRAQ": 6, "iraq": 5}
 jéhovah	464	PROPN	propn-drop		capitalised in 94% of running text	{"Jéhovah": 449, "jéhovah": 12, "JÉHOVAH": 3}
+libéria	464	PROPN	merged	liberia	second spelling of the same place; one spelling per place in the names list	{"Libéria": 452, "libéria": 7, "LIBÉRIA": 4}
 mé	464	VERB	review-drop		fragment	{"mé": 401, "Mé": 47, "més": 8}
 reserver	464	VERB	merged	réserver	missing accent	{"reserver": 249, "Reserver": 147, "RESERVER": 63}
 serigne	464	PROPN	propn-drop		capitalised in 98% of running text	{"Serigne": 452, "serigne": 8, "SERIGNE": 4}
@@ -6483,6 +6490,7 @@ stern	429	PROPN	propn-drop		capitalised in 97% of running text	{"Stern": 400, "S
 triponline	429	PROPN	propn-drop		capitalised in 100% of running text	{"TripOnline": 429}
 truffaut	429	PROPN	propn-drop		capitalised in 93% of running text	{"Truffaut": 395, "truffaut": 19, "TRUFFAUT": 15}
 tshisekedi	429	PROPN	propn-drop		capitalised in 98% of running text	{"Tshisekedi": 396, "TSHISEKEDI": 26, "tshisekedi": 7}
+zürich	429	PROPN	merged	zurich	second spelling of the same place; one spelling per place in the names list	{"Zürich": 427, "ZÜRICH": 2}
 abby	428	PROPN	propn-drop		capitalised in 93% of running text	{"Abby": 407, "abby": 14, "ABBY": 7}
 clock	428	PROPN	review-drop		English, not established	{"Clock": 296, "clock": 115, "CLOCK": 16}
 disparat	428	ADJ	merged	disparate	only plural "disparates" seen; adjective is disparate (epicene), so lemma is disparate	{"disparates": 417, "disparate": 10, "disparat": 1}
@@ -9128,6 +9136,7 @@ vectoriell	306	ADJ	merged	vectoriel	cut-off lemma; forms are vectorielles	{"vect
 vrd	306	PROPN	review-drop		abbreviation	{"VRD": 267, "vrd": 34, "Vrd": 5}
 zhejiang	306	PROPN	propn-drop		capitalised in 99% of running text	{"Zhejiang": 300, "zhejiang": 3, "ZHEJIANG": 2}
 abbeville	305	PROPN	propn-drop		capitalised in 99% of running text	{"Abbeville": 279, "ABBEVILLE": 25, "abbeville": 1}
+addis-abeba	305	PROPN	merged	addis abeba	second spelling of the same place; one spelling per place in the names list (was pending-names: capital city)	{"Addis-Abeba": 298, "ADDIS-ABEBA": 4, "Addis-abeba": 3}
 aïcha	305	PROPN	propn-drop		capitalised in 97% of running text	{"Aïcha": 292, "AÏCHA": 6, "aïcha": 5}
 brasil	305	PROPN	place-drop		foreign spelling of the country name Brésil	{"Brasil": 247, "brasil": 30, "BRASIL": 24}
 bègles	305	PROPN	propn-drop		capitalised in 100% of running text	{"Bègles": 304, "BÈGLES": 1}
@@ -11211,6 +11220,7 @@ scottish	249	PROPN	review-drop		English word, not established	{"Scottish": 213, 
 sisley	249	PROPN	review-drop		brand name	{"Sisley": 229, "sisley": 19, "SISLEY": 1}
 thoren	249	PROPN	merged	thorens	broken lemma for Val Thorens; place name	{"Thorens": 242, "thorens": 7}
 verite	249	NOUN	merged	vérité	missing accent	{"verite": 115, "VERITE": 97, "verites": 20}
+viêt nam	249	PROPN	merged	vietnam	second spelling of the same place; one spelling per place in the names list	{"Viêt Nam": 244, "VIÊT NAM": 5}
 wakfu	249	PROPN	review-drop		video game/animated series title	{"Wakfu": 194, "wakfu": 30, "WAKFU": 25}
 wired	249	PROPN	propn-drop		foreign: wordfreq zipf en 3.8 vs fr 2.6	{"Wired": 236, "wired": 10, "WIRED": 3}
 zaza	249	PROPN	review-drop		nickname/personal name	{"Zaza": 190, "zaza": 25, "ZAZA": 17}
@@ -11325,6 +11335,7 @@ etagere	246	PROPN	merged	étagère	accent-less spelling of étagère	{"Etagere":
 flavien	246	NOUN	review-drop		Personal name	{"Flavien": 231, "Flaviens": 10, "flavien": 4}
 fuschia	246	ADJ	merged	fuchsia	misspelling	{"fuschia": 212, "Fuschia": 33, "FUSCHIA": 1}
 gordes	246	PROPN	propn-drop		capitalised in 100% of running text	{"Gordes": 230, "GORDES": 16}
+grand-est	246	PROPN	merged	grand est	second spelling of the same place; one spelling per place in the names list (was pending-names: region name)	{"Grand-Est": 236, "grand-est": 5, "Grand-est": 3}
 ifc	246	PROPN	review-drop		specialist/company acronym	{"IFC": 235, "ifc": 5, "ifcs": 4}
 iframe	246	NOUN	review-drop		HTML code term, not a general French dictionary word (was keep: established web term)	{"iframe": 129, "iframes": 46, "iFrame": 41}
 japonnais	246	ADJ	merged	japonais	misspelling	{"japonnais": 164, "Japonnais": 52, "japonnaise": 30}
@@ -11746,6 +11757,7 @@ iniesta	237	PROPN	propn-drop		capitalised in 96% of running text	{"Iniesta": 228
 interreg	237	PROPN	review-drop		EU programme name, specialist	{"Interreg": 161, "INTERREG": 72, "interreg": 4}
 junk	237	NOUN	review-drop		English, not established	{"junk": 142, "Junk": 52, "JUNK": 42}
 kaya	237	PROPN	review-drop		name, no examples	{"Kaya": 215, "kaya": 12, "KAYA": 8}
+pays-de-la-loire	237	NOUN	merged	pays de la loire	second spelling of the same place; one spelling per place in the names list (was pending-names: region name)	{"Pays-de-la-Loire": 226, "Pays-de-la-loire": 4, "pays-de-la-loire": 4}
 persée	237	PROPN	propn-drop		capitalised in 97% of running text	{"Persée": 225, "PERSÉE": 5, "persée": 4}
 petro	237	PROPN	propn-drop		capitalised in 95% of running text	{"Petro": 212, "PETRO": 16, "petro": 9}
 prudhomme	237	PROPN	review-drop		surname; prud'homme sense rare	{"Prudhomme": 175, "prudhommes": 35, "PRUDHOMME": 12}
@@ -12111,6 +12123,7 @@ jonzac	229	PROPN	propn-drop		capitalised in 94% of running text	{"Jonzac": 212, 
 larose	229	PROPN	propn-drop		capitalised in 97% of running text	{"Larose": 209, "LaRose": 8, "LAROSE": 7}
 ln	229	NOUN	review-drop		two-letter code/math symbol	{"LN": 127, "ln": 71, "Ln": 30}
 lor	229	PRON	review-drop		fragment (elided lors/or), not a word	{"lor": 163, "Lor": 47, "LOR": 17}
+lubéron	229	PROPN	merged	luberon	second spelling of the same place; one spelling per place in the names list	{"Lubéron": 218, "lubéron": 8, "LUBÉRON": 2}
 melinda	229	PROPN	propn-drop		capitalised in 98% of running text	{"Melinda": 223, "MELINDA": 3, "melinda": 3}
 mlc	229	PROPN	review-drop		Minor organisation / technical acronym (Congo rebel movement, SSD type)	{"MLC": 218, "Mlc": 6, "mlc": 5}
 morzine	229	PROPN	propn-drop		capitalised in 97% of running text	{"Morzine": 221, "morzine": 5, "MORZINE": 3}
@@ -12721,6 +12734,7 @@ gallardo	217	PROPN	propn-drop		capitalised in 97% of running text	{"Gallardo": 2
 gir	217	PROPN	review-drop		acronym/code, travel jargon	{"GIR": 152, "Gir": 55, "gir": 7}
 gna	217	PROPN	review-drop		interjection/artefact	{"GNA": 116, "gna": 85, "Gna": 16}
 hom	217	NOUN	review-drop		English or garbled fragment of home/homme, no clear content word	{"Hom": 92, "hom": 88, "HOM": 30}
+hongkong	217	PROPN	merged	hong kong	second spelling of the same place; one spelling per place in the names list (was pending-names: place name)	{"Hongkong": 191, "HongKong": 13, "hongkong": 9}
 jaipur	217	PROPN	propn-drop		capitalised in 92% of running text	{"Jaipur": 194, "jaipur": 13, "JAIPUR": 10}
 labelle	217	PROPN	place-drop		Quebec surname and small municipality (call 22)	{"Labelle": 194, "LABELLE": 10, "LaBelle": 8}
 lian	217	PROPN	merged	liane	Lemma is broken; the real French word in the forms is liane (was drop: name; liane sense is a separate lemma)	{"Lian": 111, "lianes": 49, "liane": 41}
@@ -13942,6 +13956,7 @@ tindouf	197	NOUN	place-drop		place name	{"Tindouf": 192, "tindouf": 3, "TINDOUF"
 trébuchant	197	ADJ	merged	trébucher	Participle, only frozen in a set phrase	{"trébuchantes": 73, "trébuchante": 50, "trébuchant": 40}
 unedic	197	PROPN	merged	unédic	famous national unemployment insurance body, but the lemma lacks its accent (was keep: national unemployment insurance body)	{"Unedic": 120, "UNEDIC": 74, "unedic": 3}
 vad	197	PROPN	review-drop		jargon acronym	{"VAD": 183, "vad": 6, "Vad": 3}
+viêt-nam	197	PROPN	merged	vietnam	second spelling of the same place; one spelling per place in the names list (was pending-names: country)	{"Viêt-Nam": 145, "Viêt-nam": 52}
 xslt	197	PROPN	review-drop		technical acronym only specialists use	{"XSLT": 195, "xslt": 1, "Xslt": 1}
 yougov	197	PROPN	propn-drop		capitalised in 99% of running text	{"YouGov": 183, "Yougov": 13, "yougov": 1}
 zion	197	PROPN	place-drop		name (Zion, place/national park); no common-word reading in examples	{"Zion": 182, "zion": 8, "ZION": 7}
@@ -16156,6 +16171,7 @@ chaville	167	NOUN	place-drop		town name	{"Chaville": 149, "chaville": 10, "CHAVI
 choo	167	PROPN	propn-drop		capitalised in 94% of running text	{"Choo": 152, "choo": 8, "CHOO": 6}
 christensen	167	PROPN	propn-drop		capitalised in 99% of running text	{"Christensen": 165, "CHRISTENSEN": 1, "christensen": 1}
 cipav	167	PROPN	review-drop		minor organisation	{"CIPAV": 136, "Cipav": 23, "cipav": 8}
+côte-d’ivoire	167	NOUN	merged	côte d'ivoire	second spelling of the same place; one spelling per place in the names list (was pending-names: country)	{"Côte-d’Ivoire": 164, "Côte-D’ivoire": 2, "Côte-D’Ivoire": 1}
 determination	167	NOUN	merged	détermination	accented spelling 15,129 vs 167	{"determination": 125, "DETERMINATION": 33, "Determination": 8}
 e-cig	167	NOUN	review-drop		hyphenated web abbreviation	{"e-cig": 133, "E-cig": 25, "E-Cig": 7}
 epice	167	NOUN	merged	épice	Missing accent	{"epices": 85, "Epice": 47, "epice": 26}
@@ -17437,6 +17453,7 @@ ferro	154	PROPN	review-drop		surname/prefix fragment	{"Ferro": 114, "ferro": 23,
 fos-sur-mer	154	NOUN	place-drop		town name	{"Fos-sur-Mer": 134, "Fos-Sur-Mer": 9, "FOS-SUR-MER": 5}
 frangipan	154	ADJ	merged	frangipane	only written frangipane	{"frangipane": 153, "frangipanne": 1}
 getting	154	PROPN	review-drop		English word, not French	{"Getting": 95, "getting": 57, "GETTING": 2}
+guinée bissau	154	PROPN	merged	guinée-bissau	second spelling of the same place; one spelling per place in the names list	{"Guinée Bissau": 151, "guinée bissau": 2, "GUINÉE BISSAU": 1}
 haftar	154	PROPN	propn-drop		capitalised in 100% of running text	{"Haftar": 152, "HAFTAR": 2}
 hostelbookers	154	PROPN	propn-drop		capitalised in 100% of running text	{"HostelBookers": 105, "Hostelbookers": 48, "HOSTELBOOKERS": 1}
 ier	154	ADJ	merged	premier	fragment of 1ier / Ier, an abbreviation of premier	{"ier": 96, "IER": 45, "iers": 6}
@@ -18487,6 +18504,7 @@ toubon	145	PROPN	propn-drop		capitalised in 99% of running text	{"Toubon": 134, 
 underworld	145	PROPN	propn-drop		foreign: wordfreq zipf en 3.5 vs fr 2.2	{"Underworld": 139, "underworld": 4, "UnderWorld": 2}
 villain	145	PROPN	review-drop		surname or English poker term (was keep: real French word (vilain/villain, medieval "villain"); common sense shows in examples)	{"Villain": 92, "villain": 21, "Villains": 15}
 végétalienn	145	ADJ	merged	végétalien	cut-off lemma of végétaliennes	{"végétaliennes": 145}
+vénézuela	145	PROPN	merged	venezuela	second spelling of the same place; one spelling per place in the names list	{"Vénézuela": 141, "vénézuela": 4}
 webkit	145	PROPN	review-drop		software product	{"WebKit": 65, "Webkit": 54, "webkit": 26}
 yom	145	PROPN	propn-drop		capitalised in 91% of running text	{"Yom": 135, "yom": 9, "YOM": 1}
 youscribe	145	PROPN	propn-drop		capitalised in 96% of running text	{"YouScribe": 116, "Youscribe": 25, "youscribe": 4}
@@ -22756,6 +22774,7 @@ boltanski	115	PROPN	propn-drop		capitalised in 100% of running text	{"Boltanski"
 broca	115	PROPN	review-drop		Broca's area, a person/anatomy term	{"Broca": 109, "BROCA": 5, "broca": 1}
 bronson	115	PROPN	propn-drop		capitalised in 98% of running text	{"Bronson": 109, "BRONSON": 4, "bronson": 2}
 buddypress	115	PROPN	review-drop		software product	{"BuddyPress": 95, "buddypress": 12, "Buddypress": 7}
+burkina-faso	115	PROPN	merged	burkina faso	second spelling of the same place; one spelling per place in the names list (was pending-names: country name)	{"Burkina-Faso": 111, "BURKINA-FASO": 3, "burkina-faso": 1}
 burnett	115	PROPN	propn-drop		capitalised in 100% of running text	{"Burnett": 114, "BURNETT": 1}
 cades	115	PROPN	review-drop		specialist public agency acronym, also a signature format (was keep: French public body (Caisse d'amortissement de la dette sociale) (was drop: minor organisation acronym, low diversity))	{"CADES": 90, "Cades": 22, "CAdES": 2}
 carnon	115	PROPN	place-drop		place name (Carnon, Hérault)	{"Carnon": 94, "carnon": 15, "CARNON": 6}
@@ -24110,6 +24129,7 @@ cournon	108	PROPN	propn-drop		capitalised in 96% of running text	{"Cournon": 102
 cpn	108	PROPN	review-drop		specialist acronym, no examples	{"CPN": 106, "CpN": 1, "cpn": 1}
 criirad	108	PROPN	review-drop		minor organisation	{"CRIIRAD": 81, "Criirad": 26, "criirad": 1}
 crès	108	NOUN	place-drop		small town Le Crès, also a fragment	{"Crès": 100, "crès": 7, "CRÈS": 1}
+côte-d'ivoire	108	NOUN	merged	côte d'ivoire	second spelling of the same place; one spelling per place in the names list (was pending-names: country name)	{"Côte-d'Ivoire": 100, "Côte-d'ivoire": 5, "Côte-D'ivoire": 2}
 damiano	108	PROPN	propn-drop		capitalised in 99% of running text	{"Damiano": 105, "DAMIANO": 2, "damiano": 1}
 dawanda	108	PROPN	review-drop		website/brand	{"DaWanda": 70, "Dawanda": 29, "dawanda": 7}
 dele	108	PROPN	review-drop		name or acronym, no common word	{"DELE": 50, "dele": 24, "Dele": 24}
@@ -26744,7 +26764,7 @@ avrillé	96	PROPN	propn-drop		capitalised in 100% of running text	{"Avrillé": 9
 badian	96	NOUN	merged	badiane	broken lemma; the forms are almost all badiane	{"badiane": 95, "Badian": 1}
 balm	96	PROPN	review-drop		English word, brand (Tiger Balm)	{"Balm": 73, "balm": 19, "BALM": 3}
 bazas	96	PROPN	propn-drop		capitalised in 97% of running text	{"Bazas": 88, "BAZAS": 5, "bazas": 3}
-belarus	96	PROPN	merged	bélarus	country name (was merge:biélorussie: French texts use this spelling for the country; file it under the French name for the names list (call 15))	{"Belarus": 92, "belarus": 2, "BELARUS": 2}
+belarus	96	PROPN	merged	bélarus	second spelling of the same place; one spelling per place in the names list (was pending-names: country name (was merge:biélorussie: French texts use this spelling for the country; file it under the French name for the names list (call 15)))	{"Belarus": 92, "belarus": 2, "BELARUS": 2}
 beneteau	96	PROPN	propn-drop		capitalised in 95% of running text	{"Beneteau": 59, "BENETEAU": 34, "beneteau": 3}
 blayais	96	PROPN	propn-drop		capitalised in 95% of running text	{"Blayais": 91, "blayais": 4, "blayaise": 1}
 boateng	96	PROPN	propn-drop		capitalised in 100% of running text	{"Boateng": 95, "BOATENG": 1}
@@ -30017,6 +30037,7 @@ valorisabl	85	ADJ	merged	valorisable	cut-off lemma, forms show valorisables	{"va
 vasquez	85	PROPN	propn-drop		capitalised in 100% of running text	{"Vasquez": 83, "VASQUEZ": 2}
 verified	85	PROPN	propn-drop		foreign: wordfreq zipf en 3.9 vs fr 1.4	{"Verified": 76, "verified": 6, "VERIFIED": 3}
 villers-cotterêts	85	PROPN	propn-drop		shape: hyphenated	{"Villers-Cotterêts": 84, "VILLERS-COTTERÊTS": 1}
+viêtnam	85	PROPN	merged	vietnam	second spelling of the same place; one spelling per place in the names list	{"Viêtnam": 82, "ViêtNam": 2, "viêtnam": 1}
 vorbis	85	PROPN	review-drop		audio codec name	{"Vorbis": 69, "vorbis": 14, "VORBIS": 2}
 vulkan	85	PROPN	propn-drop		capitalised in 99% of running text	{"Vulkan": 84, "vulkan": 1}
 wahhabit	85	ADJ	merged	wahhabite	cut-off lemma	{"wahhabite": 85}
@@ -31341,7 +31362,6 @@ znieff	81	PROPN	review-drop		technical environmental acronym only specialists us
 écrue	81	ADJ	merged	écru	feminine of the adjective écru	{"écrue": 55, "écrues": 25, "Écrue": 1}
 éloïse	81	PROPN	review-drop		first name	{"Éloïse": 70, "éloïse": 10, "ÉLOÏSE": 1}
 établissementsplus	81	PUNCT	merged	établissement	glued token with an obvious content word	{"établissementsPlus": 65, "ÉtablissementsPlus": 14, "ÉTABLISSEMENTSPlus": 2}
-établissementsplus	81	PUNCT	propn-drop		glued token with an obvious content word	{"établissementsPlus": 65, "ÉtablissementsPlus": 14, "ÉTABLISSEMENTSPlus": 2}
 actuariell	80	ADJ	merged	actuariel	cut-off lemma; forms are actuarielles	{"actuarielles": 80}
 adds	80	NOUN	review-drop		English verb form, not French	{"adds": 72, "ADDS": 5, "Adds": 3}
 agessa	80	PROPN	review-drop		minor body, defunct specialist agency	{"Agessa": 40, "AGESSA": 31, "agessa": 9}
@@ -35361,6 +35381,7 @@ mutual	70	PROPN	review-drop		English word, company name	{"Mutual": 62, "mutual":
 métailié	70	PROPN	propn-drop		capitalised in 100% of running text	{"Métailié": 70}
 nabucco	70	PROPN	propn-drop		capitalised in 100% of running text	{"Nabucco": 68, "NABUCCO": 2}
 natrue	70	PROPN	propn-drop		capitalised in 98% of running text	{"NATRUE": 28, "Natrue": 24, "NaTrue": 17}
+ndjamena	70	PROPN	merged	n'djamena	second spelling of the same place; one spelling per place in the names list	{"Ndjamena": 67, "NDjamena": 1, "ndjamena": 1}
 nessie	70	PROPN	propn-drop		capitalised in 99% of running text	{"Nessie": 69, "nessie": 1}
 neuhaus	70	PROPN	propn-drop		capitalised in 100% of running text	{"Neuhaus": 67, "NEUHAUS": 3}
 neutrogena	70	PROPN	review-drop		brand	{"Neutrogena": 50, "NEUTROGENA": 13, "neutrogena": 7}
@@ -39508,7 +39529,7 @@ verlag	62	PROPN	review-drop		German word for publisher, in names of publishers	{
 verney	62	PROPN	propn-drop		capitalised in 94% of running text	{"Verney": 51, "VERNEY": 8, "verney": 3}
 vianne	62	NOUN	place-drop		small town that is also a personal name	{"Vianne": 60, "VIANNE": 2}
 victorian	62	PROPN	review-drop		English	{"Victorian": 54, "victorian": 8}
-viet-nam	62	PROPN	merged	viêt-nam	accented spelling 394 vs 62	{"Viet-Nam": 52, "Viet-nam": 8, "viet-nam": 1}
+viet-nam	62	PROPN	merged	vietnam	second spelling of the same place; one spelling per place in the names list	{"Viet-Nam": 52, "Viet-nam": 8, "viet-nam": 1}
 vigeur	62	NOUN	merged	vigueur	misspelling of vigueur	{"vigeur": 57, "vigeurs": 3, "VIGEUR": 2}
 vih-sida	62	NOUN	review-drop		hyphenated compound of two acronyms	{"VIH-SIDA": 33, "VIH-sida": 18, "VIH-Sida": 11}
 viller	62	NOUN	place-drop		Villers, place name/surname spelling	{"Villers": 58, "villers": 3, "Viller": 1}
@@ -43143,3 +43164,729 @@ zon	56	NOUN	review-drop		not a French word, fragment/name	{"zon": 35, "Zon": 12,
 élisée	56	PROPN	propn-drop		capitalised in 100% of running text	{"Élisée": 56}
 élève#flight	56	NOUN	merged	élève	the model attached a homograph key the guide does not have	{"Élèves": 56}
 éxécuter	56	VERB	merged	exécuter	misspelling	{"éxécuter": 54, "éxécutera": 2}
+abass	55	PROPN	propn-drop		capitalised in 100% of running text	{"Abass": 53, "ABASS": 2}
+abbes	55	PROPN	propn-drop		capitalised in 100% of running text	{"Abbes": 50, "ABBES": 5}
+abl	55	PROPN	review-drop		unknown acronym, no examples	{"ABL": 44, "abl": 5, "Abl": 3}
+acai	55	PROPN	merged	açaï	established loan, missing its diacritics (was drop: foreign/brand word, not established (açaï))	{"Acai": 28, "acai": 14, "ACAI": 13}
+accroupisser	55	VERB	merged	accroupir	malformed lemma	{"accroupissez": 14, "accroupissant": 11, "accroupissent": 11}
+advair	55	PROPN	propn-drop		capitalised in 94% of running text	{"Advair": 50, "advair": 3, "ADVAIR": 2}
+aegean	55	PROPN	propn-drop		capitalised in 100% of running text	{"Aegean": 49, "AEGEAN": 6}
+ael	55	PROPN	review-drop		unknown acronym, no examples	{"AEL": 29, "Ael": 17, "ael": 8}
+afinplus	55	PUNCT	review-drop		glued web artefact with no clear content word	{"afinPlus": 45, "AfinPlus": 10}
+agat	55	PROPN	review-drop		most counts are names (Agat Films, AGAT); the 14 agates belong under agate and are logged for the lemmatiser	{"agates": 21, "Agat": 18, "AGAT": 16}
+agrieuro	55	PROPN	propn-drop		diversity: in 16 documents, 0.29 of the 55 occurrences' random spread (threshold 0.3)	{"AgriEuro": 53, "AGRIEURO": 2}
+aigre-douc	55	ADJ	merged	aigre-doux	broken lemma of the feminine "aigre-douce"	{"aigre-douce": 55}
+ain't	55	PROPN	review-drop		English, not established in French	{"Ain't": 39, "ain't": 15, "AIN'T": 1}
+aiolia	55	PROPN	propn-drop		diversity: in 16 documents, 0.29 of the 55 occurrences' random spread (threshold 0.3)	{"Aiolia": 52, "aiolia": 3}
+airbus helicopters	55	PROPN	propn-drop		capitalised in 100% of running text	{"Airbus Helicopters": 52, "AIRBUS HELICOPTERS": 2, "AIRBUS Helicopters": 1}
+al-chaabi	55	PROPN	propn-drop		shape: hyphenated	{"al-Chaabi": 54, "Al-Chaabi": 1}
+al-sadr	55	PROPN	propn-drop		shape: hyphenated	{"al-Sadr": 45, "Al-Sadr": 7, "AL-SADR": 3}
+albatro	55	NOUN	merged	albatros	truncated form	{"albatros": 55}
+albedo	55	PROPN	merged	albédo	scientific word, missing its accent	{"Albedo": 52, "albedo": 3}
+aleksandra	55	PROPN	propn-drop		capitalised in 100% of running text	{"Aleksandra": 55}
+aliens	55	PROPN	merged	alien	plural of alien, a loan French dictionaries list	{"ALIENS": 24, "aliens": 17, "Aliens": 14}
+alize	55	PROPN	merged	alizé	accented spelling 526 vs 55	{"Alize": 26, "ALIZE": 19, "Alizes": 6}
+allianz arena	55	PROPN	propn-drop		capitalised in 100% of running text	{"Allianz Arena": 55}
+allis	55	PROPN	review-drop		name (Allis Chalmers)	{"Allis": 27, "allis": 26, "ALLIS": 2}
+alnico	55	PROPN	review-drop		specialist alloy/brand term	{"Alnico": 37, "alnico": 12, "AlNico": 2}
+altavista	55	PROPN	review-drop		defunct search-engine brand	{"Altavista": 29, "AltaVista": 19, "altavista": 5}
+amana	55	PROPN	review-drop		brand/service name (delivery service)	{"Amana": 41, "AMANA": 9, "amana": 5}
+amaranta	55	NOUN	review-drop		personal name	{"Amaranta": 55}
+ambazac	55	NOUN	place-drop		place name	{"Ambazac": 50, "ambazac": 3, "AMBAZAC": 2}
+amerigo	55	PROPN	propn-drop		capitalised in 98% of running text	{"Amerigo": 54, "amerigo": 1}
+ampuis	55	PROPN	propn-drop		capitalised in 96% of running text	{"Ampuis": 50, "AMPUIS": 3, "ampuis": 2}
+amtrak	55	PROPN	propn-drop		foreign: wordfreq zipf en 3.1 vs fr 2.0	{"Amtrak": 53, "AMTRAK": 2}
+anatoly	55	PROPN	propn-drop		capitalised in 98% of running text	{"Anatoly": 54, "anatoly": 1}
+andalus	55	PROPN	propn-drop		capitalised in 96% of running text	{"Andalus": 47, "ANDALUS": 6, "andalus": 2}
+andrh	55	PROPN	review-drop		minor professional association	{"ANDRH": 54, "Andrh": 1}
+anesthesie	55	PROPN	merged	anesthésie	unaccented spelling of anesthésie	{"ANESTHESIE": 32, "anesthesie": 21, "Anesthesie": 2}
+anggun	55	PROPN	propn-drop		capitalised in 100% of running text	{"Anggun": 55}
+angostura	55	PROPN	propn-drop		capitalised in 96% of running text	{"Angostura": 53, "angostura": 2}
+angéline	55	PROPN	propn-drop		capitalised in 100% of running text	{"Angéline": 55}
+aniane	55	PROPN	propn-drop		capitalised in 94% of running text	{"Aniane": 49, "aniane": 3, "ANIANE": 3}
+anti-onde	55	ADJ	review-drop		shop-text compound	{"anti-ondes": 52, "anti-onde": 3}
+antipodes	55	PROPN	merged	antipode	plural of a common noun	{"Antipodes": 53, "antipodes-": 1, "ANTIPODES": 1}
+apajh	55	PROPN	review-drop		minor association acronym	{"APAJH": 52, "Apajh": 3}
+apprehender	55	VERB	merged	appréhender	accented spelling 12,456 vs 55	{"apprehender": 40, "Apprehender": 7, "APPREHENDER": 7}
+aquaclean	55	PROPN	propn-drop		capitalised in 98% of running text	{"AquaClean": 34, "Aquaclean": 18, "AQUACLEAN": 2}
+arabesqu	55	ADJ	merged	arabesque	truncated form	{"arabesques": 55}
+armees	55	PROPN	merged	armée	unaccented spelling of armée	{"ARMEES": 30, "armees": 25}
+arrière-grands-parent	55	NOUN	merged	arrière-grands-parents	plural-only noun, like grands-parents	{"arrière-grands-parents": 55}
+artibonite	55	NOUN	place-drop		place name	{"Artibonite": 55}
+artm	55	PROPN	review-drop		specialist or organisation acronym	{"ARTM": 55}
+astronomical	55	PROPN	propn-drop		foreign: wordfreq zipf en 3.5 vs fr 1.9	{"Astronomical": 50, "astronomical": 5}
+aubé	55	PROPN	propn-drop		capitalised in 98% of running text	{"Aubé": 52, "AUBÉ": 2, "aubé": 1}
+auditor	55	PROPN	review-drop		English word, not established	{"Auditor": 47, "auditor": 6, "auditors": 2}
+auré	55	PROPN	review-drop		first name (nickname)	{"Auré": 40, "auré": 14, "Aurée": 1}
+auto-nettoyant	55	ADJ	merged	autonettoyant	variant spelling of the standard adjective	{"auto-nettoyant": 29, "auto-nettoyante": 20, "auto-nettoyants": 5}
+auto-régulation	55	NOUN	merged	autorégulation	variant spelling of the standard noun	{"auto-régulation": 54, "Auto-régulation": 1}
+auvelais	55	NOUN	place-drop		Belgian place name	{"Auvelais": 54, "AUVELAIS": 1}
+avio	55	NOUN	review-drop		brand or unit name, or fragment	{"Avios": 37, "Avio": 11, "avio": 6}
+awad	55	PROPN	propn-drop		capitalised in 98% of running text	{"Awad": 53, "awad": 1, "AWAD": 1}
+awake	55	PROPN	propn-drop		foreign: wordfreq zipf en 4.1 vs fr 2.3	{"Awake": 45, "awake": 5, "AWAKE": 5}
+ax-les-therme	55	NOUN	place-drop		town (Ax-les-Thermes)	{"Ax-les-Thermes": 48, "Ax-Les-Thermes": 4, "Ax-les-thermes": 3}
+aylan	55	PROPN	propn-drop		capitalised in 98% of running text	{"Aylan": 54, "aylane": 1}
+bahama	55	PROPN	propn-drop		capitalised in 91% of running text	{"Bahama": 48, "bahamas": 4, "BAHAMA": 2}
+bandung	55	PROPN	propn-drop		capitalised in 96% of running text	{"Bandung": 53, "bandung": 2}
+barbossa	55	PROPN	propn-drop		diversity: in 16 documents, 0.29 of the 55 occurrences' random spread (threshold 0.3)	{"Barbossa": 55}
+bardin	55	PROPN	propn-drop		capitalised in 98% of running text	{"Bardin": 50, "BARDIN": 4, "bardin": 1}
+barek	55	PROPN	review-drop		part of Arabic phrase (Allah i barek) or surname; not French	{"Barek": 35, "barek": 20}
+bastin	55	PROPN	propn-drop		capitalised in 92% of running text	{"Bastin": 49, "bastin": 2, "bastine": 2}
+bdi	55	PROPN	review-drop		minor acronym	{"BDI": 52, "Bdi": 2, "bdi": 1}
+beckenbauer	55	PROPN	propn-drop		capitalised in 98% of running text	{"Beckenbauer": 54, "beckenbauer": 1}
+beckers	55	PROPN	propn-drop		capitalised in 100% of running text	{"Beckers": 37, "BECKERS": 18}
+benet	55	PROPN	review-drop		surname	{"Benet": 34, "benets": 8, "BENET": 7}
+benioff	55	PROPN	propn-drop		capitalised in 100% of running text	{"Benioff": 55}
+berr	55	PROPN	propn-drop		capitalised in 94% of running text	{"Berr": 50, "berr": 3, "BERR": 2}
+bertram	55	PROPN	propn-drop		capitalised in 100% of running text	{"Bertram": 55}
+beuzeville	55	PROPN	place-drop		small town/place name	{"Beuzeville": 47, "beuzeville": 5, "BEUZEVILLE": 3}
+beyne	55	NOUN	place-drop		place name	{"Beynes": 46, "Beyne": 7, "beynes": 2}
+biaggi	55	PROPN	propn-drop		capitalised in 100% of running text	{"Biaggi": 53, "BIAGGI": 2}
+biggs	55	PROPN	propn-drop		capitalised in 98% of running text	{"Biggs": 52, "BIGGS": 2, "biggs": 1}
+bini	55	PROPN	propn-drop		capitalised in 98% of running text	{"Bini": 53, "BINI": 1, "bini": 1}
+biodôme	55	PROPN	review-drop		mainly the named Montreal facility; common noun is rare	{"Biodôme": 51, "biodôme": 4}
+biohazard	55	PROPN	review-drop		English word or title	{"Biohazard": 43, "biohazard": 10, "BIOHAZARD": 2}
+bisessupprimer	55	PROPN	propn-drop		capitalised in 100% of running text	{"BisesSupprimer": 35, "bisesSupprimer": 20}
+bizi	55	PROPN	review-drop		surname/name, no common sense	{"Bizi": 44, "BIZI": 6, "bizi": 5}
+blenheim	55	PROPN	propn-drop		capitalised in 96% of running text	{"Blenheim": 53, "blenheim": 2}
+bnei	55	PROPN	propn-drop		capitalised in 92% of running text	{"Bnei": 37, "BNEI": 15, "bnei": 3}
+bohemian rhapsody	55	PROPN	propn-drop		capitalised in 100% of running text	{"Bohemian Rhapsody": 53, "Bohemian rhapsody": 1, "BOHEMIAN RHAPSODY": 1}
+boku	55	PROPN	propn-drop		capitalised in 91% of running text	{"Boku": 48, "boku": 5, "BOKU": 2}
+booknode	55	PROPN	review-drop		website brand	{"booknode": 34, "Booknode": 20, "BookNode": 1}
+bourez	55	PROPN	propn-drop		capitalised in 100% of running text	{"Bourez": 55}
+bourgneuf	55	PROPN	propn-drop		capitalised in 98% of running text	{"Bourgneuf": 46, "BOURGNEUF": 8, "bourgneuf": 1}
+bouvines	55	PROPN	propn-drop		capitalised in 100% of running text	{"Bouvines": 54, "BOUVINES": 1}
+brabantia	55	PROPN	propn-drop		capitalised in 96% of running text	{"Brabantia": 47, "BRABANTIA": 6, "brabantia": 2}
+brainstorm	55	PROPN	review-drop		English; French uses "brainstorming"	{"Brainstorm": 26, "brainstorm": 22, "BrainStorm": 5}
+bregenz	55	PROPN	propn-drop		capitalised in 100% of running text	{"Bregenz": 55}
+bremen	55	PROPN	propn-drop		capitalised in 98% of running text	{"Bremen": 47, "BREMEN": 7, "bremen": 1}
+brose	55	PROPN	propn-drop		diversity: in 15 documents, 0.27 of the 55 occurrences' random spread (threshold 0.3)	{"Brose": 41, "BROSE": 11, "brose": 3}
+browsing	55	PROPN	review-drop		English, only in Google Safe Browsing	{"Browsing": 34, "browsing": 21}
+brrip	55	PROPN	review-drop		piracy release tag	{"BRRIP": 43, "BRRiP": 6, "BRRip": 4}
+brulés	55	VERB	merged	brûler	Missing accent and non-lexicalised plural participle.	{"brulés": 55}
+bta	55	PROPN	review-drop		specialist acronym	{"BTA": 49, "bta": 5, "Bta": 1}
+bucky	55	PROPN	propn-drop		capitalised in 96% of running text	{"Bucky": 52, "bucky": 2, "BUCKY": 1}
+buildings	55	PROPN	merged	building	plural of an established loan (was drop: English, not established)	{"Buildings": 41, "buildings": 9, "BUILDINGS": 5}
+bukit	55	PROPN	propn-drop		capitalised in 95% of running text	{"Bukit": 52, "bukit": 3}
+businessobjects	55	PROPN	propn-drop		capitalised in 100% of running text	{"BusinessObjects": 52, "BUSINESSOBJECTS": 3}
+busybox	55	PROPN	review-drop		software name	{"BusyBox": 26, "Busybox": 16, "busybox": 13}
+buttons	55	PROPN	review-drop		English word or name	{"Buttons": 42, "buttons": 12, "BUTTONS": 1}
+béta-carotène	55	NOUN	merged	bêta-carotène	Variant spelling (béta → bêta); traditional form bêta-carotène is a real nutrition word	{"béta-carotène": 45, "Béta-carotène": 5, "béta-carotènes": 3}
+cabanons	55	NOUN	merged	cabanon	plural	{"Cabanons": 52, "CABANONS": 2, "cabanons": 1}
+cabl	55	ADJ	merged	câble	"cables" is câbles without its accent	{"cables": 54, "CABL": 1}
+cadel	55	PROPN	propn-drop		capitalised in 100% of running text	{"Cadel": 52, "CADEL": 3}
+caillouteus	55	ADJ	merged	caillouteux	truncated form of the adjective	{"caillouteuses": 55}
+caiman	55	PROPN	merged	caïman	accented spelling 549 vs 55	{"Caiman": 39, "CAIMAN": 10, "caimans": 2}
+callebaut	55	PROPN	review-drop		brand name	{"Callebaut": 53, "CALLEBAUT": 1, "callebaut": 1}
+cambacérès	55	PROPN	propn-drop		capitalised in 100% of running text	{"Cambacérès": 55}
+canfield	55	PROPN	propn-drop		capitalised in 96% of running text	{"Canfield": 49, "CANFIELD": 4, "canfield": 2}
+capdenac	55	PROPN	place-drop		town and surname	{"Capdenac": 51, "capdenac": 4}
+capm	55	PROPN	review-drop		technical acronym	{"CAPM": 53, "capm": 2}
+carp	55	PROPN	review-drop		foreign word or name	{"Carp": 34, "CARP": 14, "carp": 7}
+carrillo	55	PROPN	propn-drop		capitalised in 98% of running text	{"Carrillo": 53, "carrillo": 1, "CARRILLO": 1}
+casita	55	PROPN	review-drop		Spanish word, not established in French	{"Casita": 43, "casita": 10, "CASITA": 2}
+cat's	55	PROPN	review-drop		English token/brand	{"Cat's": 46, "cat's": 8, "CAT'S": 1}
+ccir	55	PROPN	review-drop		minor regional organisation acronym	{"CCIR": 55}
+ccja	55	PROPN	review-drop		specialist body acronym	{"CCJA": 55}
+cdac	55	PROPN	review-drop		specialist administrative acronym	{"CDAC": 55}
+cdj	55	PROPN	review-drop		technical/brand acronym (DJ equipment)	{"CDJ": 51, "CDJs": 1, "CdJ": 1}
+celèbre	55	NOUN	merged	célèbre	wrong accent misspelling	{"celèbre": 42, "celèbres": 11, "Celèbre": 2}
+centaur	55	PROPN	propn-drop		capitalised in 96% of running text	{"Centaur": 52, "centaur": 2, "CENTAUR": 1}
+cfvu	55	PROPN	review-drop		university-internal council acronym, specialists only	{"CFVU": 55}
+chalonnes-sur-loire	55	PRON	place-drop		place name	{"Chalonnes-sur-Loire": 54, "CHALONNES-SUR-LOIRE": 1}
+chamechaude	55	PROPN	place-drop		mountain name	{"Chamechaude": 47, "chamechaude": 8}
+champenoise	55	PROPN	merged	champenois	feminine form of champenois	{"Champenoise": 35, "champenoises": 11, "champenoise": 7}
+charden	55	PROPN	propn-drop		capitalised in 96% of running text	{"Charden": 53, "charden": 2}
+chaumont-sur-loire	55	PROPN	propn-drop		shape: hyphenated	{"Chaumont-sur-Loire": 55}
+cheer	55	PROPN	review-drop		English word	{"Cheer": 25, "cheers": 14, "cheer": 11}
+chesneau	55	PROPN	place-drop		surname and also a rare common word (young oak/chêne); names list decides	{"Chesneau": 51, "Chesneaux": 2, "chesneau": 1}
+chevigny	55	PROPN	propn-drop		capitalised in 94% of running text	{"Chevigny": 50, "chevigny": 3, "CHEVIGNY": 2}
+chichen	55	PROPN	propn-drop		capitalised in 98% of running text	{"Chichen": 53, "chichen": 1, "CHICHEN": 1}
+choquette	55	PROPN	propn-drop		capitalised in 96% of running text	{"Choquette": 53, "choquette": 1, "choquettes": 1}
+choy	55	NOUN	review-drop		fragment of the multi-word loan pak choy or bok choy, which is not a release unit	{"choy": 40, "Choy": 11, "choyons": 4}
+chédid	55	PROPN	propn-drop		capitalised in 100% of running text	{"Chédid": 55}
+ci-aprèsplus	55	VERB	review-drop		Glued web fragment	{"ci-aprèsPlus": 50, "Ci-aprèsPlus": 5}
+cinder	55	PROPN	review-drop		fictional character name	{"Cinder": 42, "cinder": 13}
+cisteme	55	PROPN	review-drop		garbled brand, few documents	{"CISTEME": 53, "Cisteme": 2}
+claddagh	55	PROPN	propn-drop		diversity: in 8 documents, 0.15 of the 55 occurrences' random spread (threshold 0.3)	{"Claddagh": 51, "claddagh": 4}
+claremont	55	PROPN	propn-drop		capitalised in 98% of running text	{"Claremont": 54, "claremont": 1}
+classifieds	55	PROPN	propn-drop		capitalised in 100% of running text	{"Classifieds": 54, "CLASSIFIEDS": 1}
+clausewitz	55	PROPN	propn-drop		capitalised in 94% of running text	{"Clausewitz": 50, "clausewitz": 3, "CLAUSEWITZ": 2}
+claver	55	PROPN	review-drop		surname/name, no common sense shown	{"Claver": 48, "claver": 6, "CLAVER": 1}
+clijsters	55	PROPN	propn-drop		capitalised in 100% of running text	{"Clijsters": 55}
+collonge	55	PROPN	place-drop		place name	{"Collonge": 29, "Collonges": 14, "collonges": 7}
+commmentaire	55	NOUN	merged	commentaire	misspelling	{"commmentaire": 50, "commmentaires": 5}
+compressor	55	PROPN	review-drop		English word in product names	{"Compressor": 43, "compressor": 10, "COMPRESSOR": 2}
+conaissance	55	NOUN	merged	connaissance	misspelling	{"conaissance": 40, "conaissances": 14, "CoNaissance": 1}
+confédérer	55	ADJ	merged	confédéré	wrong lemma, lexicalised participle confédéré	{"confédérée": 27, "confédérées": 14, "confédéré": 10}
+connus	55	PROPN	propn-drop		capitalised in 96% of running text	{"Connus": 44, "CONNUS": 9, "connus-": 1}
+coordinator	55	PROPN	review-drop		English word, not established in French	{"Coordinator": 34, "coordinator": 20, "COORDINATOR": 1}
+cordélia	55	PROPN	propn-drop		capitalised in 100% of running text	{"Cordélia": 54, "CORDÉLIA": 1}
+corin	55	ADJ	review-drop		name (Corinne)	{"corinne": 30, "Corin": 16, "corine": 8}
+cortot	55	PROPN	propn-drop		capitalised in 100% of running text	{"Cortot": 53, "CORTOT": 2}
+cotes-d'armor	55	PROPN	merged	côtes-d'armor	accented spelling 668 vs 55	{"Cotes-D'Armor": 46, "Cotes-D'armor": 6, "Cotes-d'Armor": 2}
+cotire	55	VERB	merged	cotiser	"cotise" is a form of cotiser	{"cotise": 55}
+cottereau	55	PROPN	propn-drop		capitalised in 100% of running text	{"Cottereau": 50, "COTTEREAU": 5}
+coupe d'asie	55	PROPN	propn-drop		capitalised in 100% of running text	{"Coupe d' Asie": 33, "Coupe d’ Asie": 16, "coupe d' Asie": 3}
+couturiere	55	NOUN	merged	couturière	accented spelling 1,908 vs 55	{"couturiere": 35, "couturieres": 11, "COUTURIERE": 5}
+critére	55	NOUN	merged	critère	missing accent	{"critéres": 41, "critére": 8, "Critéres": 5}
+cronstadt	55	PROPN	propn-drop		capitalised in 98% of running text	{"Cronstadt": 54, "cronstadt": 1}
+crouesty	55	PROPN	place-drop		place name	{"Crouesty": 48, "crouesty": 7}
+cryptiqu	55	ADJ	merged	cryptique	truncated form of cryptique	{"cryptiques": 55}
+cully	55	PROPN	propn-drop		capitalised in 98% of running text	{"Cully": 53, "cully": 1, "CULLY": 1}
+curtiss	55	PROPN	propn-drop		capitalised in 100% of running text	{"Curtiss": 54, "CURTISS": 1}
+cvb	55	PROPN	review-drop		unknown acronym, low diversity	{"CVB": 52, "Cvb": 2, "CVb": 1}
+cémoi	55	PROPN	propn-drop		capitalised in 96% of running text	{"Cémoi": 51, "cémoi": 2, "CÉMOI": 2}
+daft	55	PROPN	review-drop		name (Daft Punk) or English word	{"Daft": 48, "daft": 7}
+danon	55	PROPN	propn-drop		capitalised in 100% of running text	{"Danon": 53, "DanOn": 1, "dAnon": 1}
+dardenn	55	ADJ	review-drop		surname	{"Dardenne": 55}
+darroussin	55	PROPN	propn-drop		capitalised in 100% of running text	{"Darroussin": 54, "DARROUSSIN": 1}
+daspa	55	NOUN	review-drop		specialist school-programme acronym, 3 documents	{"DASPA": 55}
+dassier	55	PROPN	propn-drop		capitalised in 100% of running text	{"Dassier": 52, "DASSIER": 3}
+datawarehouse	55	NOUN	review-drop		ad-hoc English compound, not established	{"datawarehouse": 25, "Datawarehouse": 24, "datawarehouses": 3}
+davézieux	55	PROPN	place-drop		small town	{"Davézieux": 53, "DAVÉZIEUX": 2}
+delacour	55	PROPN	propn-drop		capitalised in 100% of running text	{"Delacour": 45, "DELACOUR": 10}
+delafon	55	PROPN	propn-drop		capitalised in 92% of running text	{"Delafon": 49, "delafon": 4, "DELAFON": 2}
+deslandes	55	PROPN	propn-drop		capitalised in 100% of running text	{"Deslandes": 51, "DESLANDES": 4}
+desmarest	55	PROPN	propn-drop		capitalised in 100% of running text	{"Desmarest": 55}
+detaillé	55	ADJ	merged	détaillé	missing accent	{"detaillé": 26, "detaillées": 14, "detaillée": 10}
+dfds	55	PROPN	review-drop		company	{"DFDS": 54, "dfds": 1}
+dgafp	55	PROPN	review-drop		specialist acronym of a government directorate	{"DGAFP": 55}
+difficle	55	VERB	merged	difficile	Misspelling.	{"difficle": 44, "difficles": 6, "Difficle": 4}
+diodore	55	PROPN	propn-drop		capitalised in 100% of running text	{"Diodore": 55}
+diseases	55	PROPN	review-drop		English word, not established	{"Diseases": 50, "diseases": 5}
+dives-sur-mer	55	ADV	place-drop		place name	{"Dives-sur-Mer": 46, "Dives-sur-mer": 8, "DIVES-SUR-MER": 1}
+dmo	55	PROPN	review-drop		technical acronym	{"DMO": 34, "dmo": 20, "Dmo": 1}
+dnl	55	PROPN	review-drop		specialist education acronym	{"DNL": 49, "DnL": 4, "dnl": 2}
+doan	55	PROPN	propn-drop		capitalised in 100% of running text	{"Doan": 53, "DOAN": 2}
+doct	55	PROPN	merged	docte	forms docte/doctes majority	{"Doct": 37, "doctes": 12, "doct": 3}
+dornan	55	PROPN	propn-drop		capitalised in 98% of running text	{"Dornan": 54, "dornan": 1}
+dotting	55	NOUN	review-drop		English word	{"dotting": 54, "Dotting": 1}
+douvres-la-délivrande	55	DET	place-drop		town	{"Douvres-La-Délivrande": 43, "Douvres-la-Délivrande": 12}
+dullin	55	PROPN	propn-drop		capitalised in 100% of running text	{"Dullin": 53, "DULLIN": 2}
+duquenne	55	PROPN	propn-drop		capitalised in 100% of running text	{"Duquenne": 52, "DUQUENNE": 3}
+dux	55	PROPN	review-drop		name/Latin fragment, no examples, not a learner word	{"Dux": 31, "dux": 14, "DUX": 10}
+dzeko	55	PROPN	propn-drop		capitalised in 100% of running text	{"Dzeko": 55}
+décochez	55	PROPN	merged	décocher	conjugated imperative of décocher	{"Décochez": 55}
+déols	55	PROPN	propn-drop		capitalised in 100% of running text	{"Déols": 54, "DÉOLS": 1}
+départementaler	55	ADJ	merged	départemental	not a verb; feminine of départemental	{"départementale": 54, "Départementale": 1}
+dépecé	55	ADJ	merged	dépecer	non-lexicalised participle	{"dépecé": 45, "dépecée": 6, "DÉPECÉ": 2}
+ease	55	PROPN	review-drop		English word/brand	{"Ease": 24, "EASE": 18, "ease": 13}
+echappe	55	VERB	merged	échapper	conjugated form, missing accent	{"echappe": 42, "Echappe": 10, "ECHAPPE": 2}
+ecouen	55	PROPN	propn-drop		capitalised in 100% of running text	{"Ecouen": 53, "ECOUEN": 2}
+ecoutant	55	VERB	merged	écouter	missing accent, participle	{"ecoutant": 36, "Ecoutant": 18, "ECOUTANT": 1}
+educ’action	55	NOUN	review-drop		union/brand name, minor	{"Educ’action": 43, "Educ’Action": 9, "EDUC’ACTION": 2}
+egaux	55	ADJ	merged	égal	accented spelling 1,894 vs 55	{"egaux": 33, "Egaux": 14, "EGAUX": 8}
+eiger	55	PROPN	propn-drop		capitalised in 98% of running text	{"Eiger": 52, "EIGER": 2, "eiger": 1}
+eiji	55	PROPN	propn-drop		capitalised in 100% of running text	{"Eiji": 55}
+elantra	55	PROPN	review-drop		car brand model	{"Elantra": 48, "elantra": 7}
+electricit	55	ADJ	merged	électricité	truncated, missing accents	{"electricite": 52, "Electricit": 2, "electricit": 1}
+electrification	55	NOUN	merged	électrification	accented spelling 1,590 vs 55	{"Electrification": 39, "ELECTRIFICATION": 11, "electrification": 5}
+elektor	55	PROPN	propn-drop		capitalised in 98% of running text	{"Elektor": 53, "ELEKTOR": 1, "elektor": 1}
+elohîms	55	PROPN	propn-drop		capitalised in 100% of running text	{"Elohîms": 55}
+emad	55	PROPN	propn-drop		capitalised in 100% of running text	{"Emad": 45, "EMAD": 10}
+emond	55	PROPN	review-drop		surname	{"Emond": 50, "emond": 5}
+employees	55	PROPN	review-drop		English word, not established in French	{"Employees": 31, "employees": 21, "EMPLOYEES": 3}
+enguerrand	55	PROPN	propn-drop		capitalised in 100% of running text	{"Enguerrand": 54, "ENGUERRAND": 1}
+ensorceller	55	VERB	merged	ensorceler	nonstandard spelling of ensorceler	{"ensorcelle": 26, "ensorcellent": 17, "ensorcellera": 7}
+ergenekon	55	PROPN	propn-drop		capitalised in 100% of running text	{"Ergenekon": 55}
+espargaro	55	PROPN	propn-drop		capitalised in 98% of running text	{"Espargaro": 54, "espargaro": 1}
+espirito	55	PROPN	propn-drop		capitalised in 96% of running text	{"Espirito": 53, "espirito": 2}
+esthetic	55	PROPN	propn-drop		capitalised in 98% of running text	{"Esthetic": 43, "ESTHETIC": 11, "esthetic": 1}
+etablis	55	PROPN	merged	établir	form of établir, missing accent	{"Etablis": 28, "etablis": 20, "ETABLIS": 7}
+etnies	55	PROPN	review-drop		brand	{"Etnies": 44, "etnies": 9, "ETNIES": 2}
+eudoxie	55	PROPN	propn-drop		capitalised in 100% of running text	{"Eudoxie": 55}
+euractiv	55	PROPN	propn-drop		capitalised in 98% of running text	{"EurActiv": 24, "Euractiv": 20, "EURACTIV": 10}
+eurazeo	55	PROPN	propn-drop		capitalised in 100% of running text	{"Eurazeo": 53, "EURAZEO": 2}
+evy	55	PROPN	review-drop		first name	{"Evy": 45, "evy": 5, "EVY": 5}
+facet	55	PROPN	review-drop		English word, not established in French	{"Facet": 21, "facet": 17, "FACET": 12}
+faitage	55	NOUN	merged	faîtage	accented spelling 373 vs 55	{"faitage": 47, "faitages": 5, "Faitage": 2}
+fasc	55	NOUN	review-drop		abbreviation of fascicule	{"fasc": 40, "Fasc": 8, "fasces": 5}
+fashionvictime	55	PROPN	review-drop		single-document site or brand name	{"FASHIONVICTIME": 53, "Fashionvictime": 2}
+fawn	55	PROPN	review-drop		English word, not established in French	{"Fawn": 33, "FAWN": 13, "fawn": 9}
+fbu	55	NOUN	review-drop		currency symbol/abbreviation, specialist	{"Fbu": 35, "FBU": 10, "FBu": 10}
+feige	55	PROPN	propn-drop		capitalised in 98% of running text	{"Feige": 54, "feige": 1}
+ferc	55	PROPN	review-drop		US agency acronym	{"FERC": 52, "Ferc": 3}
+fethullah	55	PROPN	propn-drop		capitalised in 100% of running text	{"Fethullah": 55}
+fignon	55	PROPN	propn-drop		capitalised in 100% of running text	{"Fignon": 53, "FIGNON": 2}
+flashbacks	55	NOUN	merged	flashback	plural	{"flashbacks": 48, "Flashbacks": 7}
+flemmarde	55	NOUN	merged	flemmard	regular feminine noun (was keep: feminine noun for a person ("Je suis une flemmarde"))	{"flemmarde": 46, "flemmardes": 9}
+flottilla	55	PROPN	propn-drop		diversity: in 5 documents, 0.09 of the 55 occurrences' random spread (threshold 0.3)	{"Flottilla": 54, "flottilla": 1}
+fonty	55	PROPN	propn-drop		capitalised in 94% of running text	{"Fonty": 50, "fonty": 3, "FONTY": 2}
+footnote	55	NOUN	review-drop		English word	{"Footnote": 54, "footnote": 1}
+fordpass	55	PROPN	propn-drop		capitalised in 100% of running text	{"FordPass": 53, "FORDPASS": 2}
+fourchus	55	ADJ	merged	fourchu	plural form	{"fourchus": 54, "FOURCHUS": 1}
+franc-maçonneri	55	NOUN	merged	franc-maçonnerie	cut-off lemma	{"franc-maçonnerie": 53, "Franc-maçonnerie": 1, "Franc-Maçonneri": 1}
+franconie	55	PROPN	propn-drop		capitalised in 100% of running text	{"Franconie": 53, "FRANCONIE": 2}
+freemake	55	PROPN	propn-drop		diversity: in 16 documents, 0.29 of the 55 occurrences' random spread (threshold 0.3)	{"Freemake": 54, "freemake": 1}
+fresno	55	PROPN	propn-drop		capitalised in 95% of running text	{"Fresno": 52, "fresno": 3}
+frostbite	55	PROPN	propn-drop		capitalised in 100% of running text	{"Frostbite": 55}
+fstab	55	ADJ	review-drop		Unix filename/code	{"fstab": 55}
+fulford	55	PROPN	propn-drop		capitalised in 98% of running text	{"Fulford": 53, "FULFORD": 1, "fulford": 1}
+fêle	55	NOUN	merged	fêler	conjugated form of fêler	{"fêle": 48, "fêles": 5, "Fêle": 2}
+g-sync	55	PROPN	propn-drop		shape: hyphenated	{"G-Sync": 41, "G-SYNC": 12, "g-sync": 1}
+gabapentin	55	NOUN	review-drop		specialist drug name	{"Gabapentin": 32, "gabapentine": 19, "gabapentin": 4}
+gank	55	NOUN	review-drop		English gaming slang	{"gank": 45, "ganks": 8, "Gank": 2}
+gbt	55	NOUN	review-drop		code or fragment	{"GBT": 55}
+geiq	55	PROPN	review-drop		specialist acronym	{"GEIQ": 42, "Geiq": 13}
+gemo	55	PROPN	review-drop		brand	{"Gemo": 30, "GEMO": 20, "gemo": 5}
+gilot	55	PROPN	propn-drop		capitalised in 95% of running text	{"Gilot": 42, "GILOT": 11, "gilot": 2}
+giralda	55	PROPN	propn-drop		capitalised in 95% of running text	{"Giralda": 52, "giralda": 3}
+gisi	55	PROPN	review-drop		low diversity, unknown acronym	{"GISI": 51, "Gisi": 4}
+gmi	55	PROPN	review-drop		minor professional organisation acronym	{"GMI": 51, "Gmi": 4}
+gnutella	55	PROPN	propn-drop		diversity: in 13 documents, 0.24 of the 55 occurrences' random spread (threshold 0.3)	{"Gnutella": 54, "gnutella": 1}
+godox	55	PROPN	propn-drop		diversity: in 12 documents, 0.22 of the 55 occurrences' random spread (threshold 0.3)	{"Godox": 49, "GODOX": 5, "godox": 1}
+golfe-juan	55	PROPN	propn-drop		shape: hyphenated	{"Golfe-Juan": 54, "GOLFE-JUAN": 1}
+goriot	55	PROPN	review-drop		fictional character	{"Goriot": 49, "goriot": 5, "GORIOT": 1}
+gourma	55	PROPN	place-drop		region/place name in Mali	{"Gourma": 47, "gourma": 7, "GOURMA": 1}
+graisseus	55	ADJ	merged	graisseux	truncated form of graisseux	{"graisseuses": 55}
+greenland	55	PROPN	propn-drop		foreign: wordfreq zipf en 3.4 vs fr 1.9	{"Greenland": 52, "GREENLAND": 2, "GreenLand": 1}
+grenay	55	PROPN	place-drop		small town and surname	{"Grenay": 37, "grenay": 15, "GRENAY": 3}
+grepolis	55	PROPN	review-drop		video game title	{"Grepolis": 46, "grepolis": 9}
+grez	55	PROPN	place-drop		place name and surname (call 22)	{"Grez": 36, "GREZ": 18, "grez": 1}
+grif	55	PROPN	review-drop		mostly the acronym or name GRIF	{"grives": 21, "GRIF": 19, "Grif": 9}
+grm	55	PROPN	review-drop		Unknown acronym, no evidence of ordinary use	{"GRM": 46, "Grm": 4, "grms": 3}
+gsrl	55	PROPN	review-drop		code/acronym	{"GSRL": 55}
+gtmetrix	55	PROPN	propn-drop		capitalised in 98% of running text	{"GTMetrix": 33, "GTmetrix": 19, "GtMetriX": 1}
+guerison	55	NOUN	merged	guérison	accented spelling 11,131 vs 55	{"guerison": 29, "GUERISON": 16, "Guerison": 8}
+gueulant	55	NOUN	merged	gueulante	dictionary form is gueulante	{"gueulante": 55}
+guindo	55	PROPN	propn-drop		capitalised in 94% of running text	{"Guindo": 49, "guindo": 3, "GUINDO": 3}
+guitard	55	PROPN	propn-drop		capitalised in 98% of running text	{"Guitard": 44, "GUITARD": 10, "guitard": 1}
+gyan	55	PROPN	propn-drop		capitalised in 96% of running text	{"Gyan": 51, "GYAN": 2, "gyan": 2}
+haji	55	PROPN	propn-drop		capitalised in 98% of running text	{"Haji": 53, "haji": 1, "HAJI": 1}
+harrods	55	PROPN	propn-drop		capitalised in 100% of running text	{"Harrods": 54, "HARRODS": 1}
+hasna	55	PROPN	propn-drop		capitalised in 98% of running text	{"Hasna": 54, "hasna": 1}
+haut-languedoc	55	PROPN	propn-drop		shape: hyphenated	{"Haut-Languedoc": 54, "HAUT-LANGUEDOC": 1}
+haut-saint-laurent	55	NOUN	place-drop		Quebec regional county name	{"Haut-Saint-Laurent": 54, "haut-Saint-Laurent": 1}
+haute-volta	55	PROPN	propn-drop		shape: hyphenated	{"Haute-Volta": 53, "HAUTE-VOLTA": 1, "haute-volta": 1}
+having	55	X	review-drop		English/SQL keyword	{"having": 43, "HAVING": 6, "Having": 5}
+heartland	55	PROPN	propn-drop		foreign: wordfreq zipf en 3.2 vs fr 2.0	{"Heartland": 53, "heartland": 2}
+heian	55	PROPN	propn-drop		capitalised in 91% of running text	{"Heian": 50, "heian": 5}
+herbignac	55	PROPN	propn-drop		capitalised in 94% of running text	{"Herbignac": 48, "HERBIGNAC": 4, "herbignac": 3}
+hiddleston	55	PROPN	propn-drop		capitalised in 98% of running text	{"Hiddleston": 54, "hiddleston": 1}
+hiller	55	PROPN	review-drop		surname	{"Hiller": 48, "hiller": 6, "HILLER": 1}
+hindenburg	55	PROPN	propn-drop		capitalised in 100% of running text	{"Hindenburg": 55}
+hipp	55	PROPN	propn-drop		capitalised in 98% of running text	{"Hipp": 37, "HiPP": 15, "HIPP": 2}
+hivon	55	PROPN	propn-drop		capitalised in 100% of running text	{"Hivon": 55}
+homcom	55	PROPN	review-drop		brand	{"HOMCOM": 45, "homcom": 6, "Homcom": 4}
+homm	55	NOUN	review-drop		fragment	{"homm": 38, "Homm": 15, "HOMM": 1}
+honshu	55	PROPN	propn-drop		capitalised in 100% of running text	{"Honshu": 53, "HONSHU": 2}
+hostname	55	NOUN	review-drop		English technical term, not established in French	{"hostname": 40, "Hostname": 5, "hostnames": 4}
+hoth	55	PROPN	propn-drop		capitalised in 98% of running text	{"Hoth": 54, "hoth": 1}
+houil	55	ADJ	merged	houille	truncated form of houille	{"houille": 53, "houil-": 2}
+huddersfield	55	PROPN	propn-drop		foreign: wordfreq zipf en 3.2 vs fr 2.0	{"Huddersfield": 55}
+humanoïdes	55	PROPN	merged	humanoïde	plural form	{"Humanoïdes": 54, "humanoïdes": 1}
+hélie	55	PROPN	propn-drop		capitalised in 100% of running text	{"Hélie": 53, "HÉLIE": 2}
+iaf	55	PROPN	review-drop		specialist acronym	{"IAF": 55}
+icbm	55	PROPN	review-drop		English acronym; French is ICBM only to specialists	{"ICBM": 55}
+ieb	55	PROPN	review-drop		specialist acronym, few documents	{"IEB": 55}
+ighrem	55	PROPN	propn-drop		capitalised in 100% of running text	{"Ighrem": 55}
+ilvl	55	NOUN	review-drop		game abbreviation	{"ilvl": 50, "iLvl": 4, "Ilvl": 1}
+iml	55	PROPN	review-drop		technical acronym (in-mould labelling), specialist only	{"IML": 51, "iml": 4}
+impertinente	55	NOUN	merged	impertinent	regular feminine noun	{"impertinente": 35, "Impertinentes": 11, "Impertinente": 8}
+inexploitabl	55	ADJ	merged	inexploitable	truncated form	{"inexploitables": 55}
+info-santé	55	PROPN	propn-drop		shape: hyphenated	{"Info-Santé": 51, "Info-santé": 3, "info-santé": 1}
+inglourious	55	PROPN	propn-drop		capitalised in 100% of running text	{"Inglourious": 54, "INGLOURIOUS": 1}
+inoxidable	55	ADJ	merged	inoxydable	misspelling	{"inoxidable": 52, "inoxidables": 2, "Inoxidable": 1}
+integrant	55	NOUN	merged	intégrant	Missing accent, as in "partie intégrante"	{"integrante": 30, "integrant": 22, "integrants": 2}
+intellectual	55	PROPN	review-drop		English, not established	{"Intellectual": 40, "intellectual": 14, "INTELLECTUAL": 1}
+interahamwe	55	PROPN	review-drop		foreign militia name (was keep: Rwandan militia, widely named in French news)	{"Interahamwe": 40, "interahamwe": 9, "INTERAHAMWE": 6}
+intérressant	55	ADJ	merged	intéressant	misspelling	{"intérressant": 36, "intérressants": 8, "intérressante": 7}
+isan	55	NOUN	place-drop		mostly the Thai region Isan; the ISAN code is the minority	{"Isan": 32, "ISAN": 20, "isan": 3}
+iucn	55	PROPN	review-drop		English acronym of international body, not French form	{"IUCN": 55}
+ivanovitch	55	PROPN	propn-drop		capitalised in 96% of running text	{"Ivanovitch": 51, "IVANOVITCH": 2, "ivanovitch": 2}
+jaurais	55	NOUN	merged	avoir	elided fragment j'aurais	{"jaurais": 38, "Jaurais": 17}
+jbs	55	PROPN	review-drop		Company or band name	{"JBS": 45, "jbs": 6, "Jbs": 3}
+jethro	55	PROPN	propn-drop		capitalised in 98% of running text	{"Jethro": 52, "JETHRO": 2, "jethro": 1}
+jll	55	PROPN	review-drop		company acronym	{"JLL": 54, "Jll": 1}
+jmm	55	PROPN	review-drop		unidentified acronym	{"JMM": 44, "jmm": 11}
+joumblatt	55	PROPN	propn-drop		capitalised in 100% of running text	{"Joumblatt": 55}
+juma	55	PROPN	propn-drop		capitalised in 100% of running text	{"Juma": 54, "JUMA": 1}
+kaby	55	PROPN	propn-drop		capitalised in 98% of running text	{"Kaby": 54, "kaby": 1}
+kaiju	55	PROPN	review-drop		Japanese loan, not clearly established in French dictionaries (was keep: Established loan for giant monster, used in French media)	{"Kaiju": 42, "kaiju": 13}
+kalimantan	55	PROPN	place-drop		place name (Indonesian region of Borneo)	{"Kalimantan": 41, "kalimantan": 14}
+kanal	55	PROPN	propn-drop		capitalised in 100% of running text	{"Kanal": 48, "KANAL": 7}
+kandia	55	PROPN	propn-drop		capitalised in 100% of running text	{"Kandia": 52, "KANDIA": 3}
+karoo	55	PROPN	propn-drop		capitalised in 98% of running text	{"Karoo": 53, "karoo": 1, "KAROO": 1}
+kasou	55	PROPN	review-drop		name, low diversity	{"Kasou": 47, "kasou": 8}
+kerangal	55	PROPN	propn-drop		capitalised in 100% of running text	{"Kerangal": 54, "KERANGAL": 1}
+khadim	55	PROPN	propn-drop		capitalised in 96% of running text	{"Khadim": 49, "KHADIM": 4, "khadim": 2}
+khul	55	PROPN	propn-drop		capitalised in 96% of running text	{"Khul": 53, "khul": 2}
+kis	55	PROPN	review-drop		name or acronym	{"Kis": 28, "KIS": 24, "kis": 2}
+knockout	55	PROPN	review-drop		mostly capitalised event or product names in English spelling	{"Knockout": 40, "knockout": 11, "KnockOut": 2}
+koleos	55	PROPN	review-drop		car brand model	{"Koleos": 46, "koleos": 8, "KOLEOS": 1}
+koller	55	PROPN	propn-drop		capitalised in 100% of running text	{"Koller": 53, "KOLLER": 2}
+kono	55	PROPN	propn-drop		capitalised in 96% of running text	{"Kono": 53, "kono": 2}
+kriegsmarine	55	PROPN	propn-drop		capitalised in 98% of running text	{"Kriegsmarine": 54, "kriegsmarine": 1}
+krzic	55	PROPN	propn-drop		diversity: in 1 documents, 0.02 of the 55 occurrences' random spread (threshold 0.3)	{"Krzic": 55}
+kumho	55	PROPN	review-drop		tyre brand	{"Kumho": 48, "kumho": 5, "KUMHO": 2}
+kwhep	55	NOUN	review-drop		unit code	{"kWhep": 30, "kWhEP": 17, "KWHep": 7}
+kyra	55	PROPN	review-drop		First name	{"Kyra": 48, "kyra": 6, "KYRA": 1}
+lacrim	55	PROPN	propn-drop		capitalised in 96% of running text	{"Lacrim": 53, "lacrim": 2}
+lameloise	55	PROPN	propn-drop		diversity: in 15 documents, 0.27 of the 55 occurrences' random spread (threshold 0.3)	{"Lameloise": 48, "LAMELOISE": 7}
+lancelin	55	PROPN	propn-drop		capitalised in 98% of running text	{"Lancelin": 53, "LANCELIN": 1, "lancelin": 1}
+lannonce	55	NOUN	merged	annonce	Elision error for l'annonce	{"lannonce": 50, "Lannonce": 5}
+larbre	55	PROPN	merged	arbre	glued l'arbre with the apostrophe lost (call 18)	{"larbre": 29, "Larbre": 20, "LARBRE": 5}
+larrêt	55	NOUN	merged	arrêt	elided fragment	{"larrêt": 40, "Larrêt": 15}
+latimer	55	PROPN	propn-drop		capitalised in 100% of running text	{"Latimer": 55}
+lecole	55	PROPN	merged	école	accent merge re-created lécole after its review merge	{"lecole": 24, "lEcole": 19, "LEcole": 6}
+lenzerheide	55	PROPN	propn-drop		capitalised in 100% of running text	{"Lenzerheide": 53, "LENZERHEIDE": 2}
+lesen	55	VERB	review-drop		German word	{"lesen": 49, "Lesen": 3, "LesEn": 1}
+lexis	55	PROPN	propn-drop		capitalised in 98% of running text	{"Lexis": 52, "LEXIS": 2, "lexis": 1}
+libero	55	PROPN	review-drop		the counts are a name (example "Persici, Libero"); the sports sense libéro is rare here	{"Libero": 40, "libero": 13, "LIBERO": 2}
+lifi	55	PROPN	propn-drop		capitalised in 98% of running text	{"LiFi": 26, "Lifi": 17, "LIFI": 11}
+limportance	55	NOUN	merged	importance	Elided fragment l'importance	{"limportance": 40, "Limportance": 15}
+linak	55	PROPN	review-drop		company name	{"LINAK": 52, "Linak": 3}
+linselles	55	PROPN	propn-drop		capitalised in 100% of running text	{"Linselles": 52, "LINSELLES": 3}
+linstruction	55	NOUN	merged	instruction	elided fragment l'instruction	{"linstruction": 45, "Linstruction": 9, "lInstruction": 1}
+litvinenko	55	PROPN	propn-drop		diversity: in 16 documents, 0.29 of the 55 occurrences' random spread (threshold 0.3)	{"Litvinenko": 55}
+lmpt	55	PROPN	review-drop		minor activist acronym (Manif pour tous campaign), not learnable	{"LMPT": 55}
+lmt	55	PROPN	review-drop		company acronym (law firm/group)	{"LMT": 50, "Lmt": 5}
+lobos	55	PROPN	propn-drop		capitalised in 95% of running text	{"Lobos": 52, "lobos": 3}
+locasun	55	PROPN	review-drop		company/brand name	{"Locasun": 34, "locasun": 20, "LOCASUN": 1}
+lordinateur	55	NOUN	merged	ordinateur	elided fragment	{"lordinateur": 49, "Lordinateur": 5, "lordinateurs": 1}
+lory	55	PROPN	propn-drop		capitalised in 94% of running text	{"Lory": 47, "LORY": 5, "lory": 3}
+lorànt	55	PROPN	propn-drop		capitalised in 96% of running text	{"Lorànt": 53, "lorànt": 2}
+lowa	55	PROPN	propn-drop		capitalised in 100% of running text	{"Lowa": 28, "LOWA": 27}
+ltdh	55	PROPN	review-drop		minor organisation (Tunisian human-rights league), not a household name	{"LTDH": 55}
+lucifériens	55	PROPN	merged	luciférien	plural form (was drop: religious group name, rare and no examples)	{"Lucifériens": 54, "LUCIFÉRIENS": 1}
+lullaby	55	PROPN	propn-drop		capitalised in 93% of running text	{"Lullaby": 51, "lullaby": 4}
+lundgren	55	PROPN	propn-drop		capitalised in 100% of running text	{"Lundgren": 55}
+lécithin	55	ADJ	merged	lécithine	cut-off lemma, forms are lécithine	{"lécithine": 39, "lécithines": 16}
+léonetti	55	PROPN	propn-drop		capitalised in 98% of running text	{"Léonetti": 54, "léonetti": 1}
+machi	55	NOUN	review-drop		name/unknown token	{"Machi": 31, "machi": 24}
+madine	55	PROPN	propn-drop		capitalised in 100% of running text	{"Madine": 55}
+magdebourg	55	PROPN	propn-drop		capitalised in 100% of running text	{"Magdebourg": 55}
+makeba	55	PROPN	propn-drop		capitalised in 98% of running text	{"Makeba": 47, "MAKEBA": 7, "makeba": 1}
+manent	55	PROPN	review-drop		surname/name, no everyday common sense	{"Manent": 42, "manent": 8, "MANENT": 2}
+mangala	55	PROPN	propn-drop		capitalised in 100% of running text	{"Mangala": 55}
+mapou	55	PROPN	propn-drop		capitalised in 100% of running text	{"Mapou": 55}
+maraîchers	55	PROPN	merged	maraîcher	plural of the common noun maraîcher	{"Maraîchers": 53, "MARAÎCHERS": 2}
+marité	55	NOUN	review-drop		Personal or boat name	{"Marité": 52, "MARITÉ": 2, "marité": 1}
+marque-plac	55	NOUN	merged	marque-place	cut-off lemma	{"marque-place": 55}
+masdar	55	PROPN	propn-drop		capitalised in 98% of running text	{"Masdar": 53, "masdar": 1, "MASDAR": 1}
+mauges	55	PROPN	place-drop		place name	{"Mauges": 44, "MAUGES": 11}
+maupertuis	55	PROPN	propn-drop		capitalised in 93% of running text	{"Maupertuis": 50, "maupertuis": 4, "MAUPERTUIS": 1}
+mcfarlane	55	PROPN	propn-drop		capitalised in 100% of running text	{"McFarlane": 52, "Mcfarlane": 2, "MCFARLANE": 1}
+medard	55	PROPN	merged	médard	accented spelling 390 vs 55	{"Medard": 27, "medard": 19, "MEDARD": 9}
+medela	55	PROPN	review-drop		brand	{"Medela": 35, "MEDELA": 11, "medela": 9}
+medicaments	55	PROPN	merged	médicament	accented spelling 22,685 vs 55	{"MEDICAMENTS": 40, "Medicaments": 15}
+melesse	55	PROPN	place-drop		Breton commune (Melesse, Ille-et-Vilaine); also a surname	{"Melesse": 35, "melesse": 18, "MELESSE": 2}
+mercière	55	NOUN	merged	mercier	Regular feminine noun; also a Lyon street name (was keep: feminine noun for a person)	{"mercière": 28, "Mercière": 24, "Mercières": 2}
+merkozy	55	PROPN	propn-drop		capitalised in 98% of running text	{"Merkozy": 53, "merkozy": 1, "merKozy": 1}
+mesri	55	PROPN	review-drop		Ministry acronym little known by name	{"MESRI": 50, "Mesri": 5}
+meunière	55	NOUN	merged	meunier	Regular feminine of meunier	{"meunière": 35, "Meunière": 15, "meunières": 5}
+mex	55	PROPN	review-drop		abbreviation/name, no clear common word	{"Mex": 31, "mex": 13, "MEX": 11}
+meyreuil	55	PROPN	place-drop		commune near Aix-en-Provence	{"Meyreuil": 44, "meyreuil": 8, "MEYREUIL": 3}
+mfdc	55	PROPN	review-drop		minor separatist movement acronym (Casamance)	{"MFDC": 31, "Mfdc": 24}
+micas	55	NOUN	merged	mica	Plural	{"micas": 28, "Micas": 26, "MICAS": 1}
+microbienn	55	ADJ	merged	microbien	feminine plural of microbien	{"microbiennes": 51, "Microbienne": 4}
+minaudière	55	NOUN	merged	minaudier	feminine form of the adjective/noun	{"minaudière": 43, "minaudières": 8, "Minaudière": 4}
+mière	55	NOUN	review-drop		fragment	{"mière": 44, "mières": 9, "Mière": 2}
+moal	55	PROPN	propn-drop		capitalised in 100% of running text	{"Moal": 48, "MOAL": 7}
+mok	55	PROPN	propn-drop		capitalised in 91% of running text	{"Mok": 49, "mok": 5, "MoK": 1}
+moki	55	PROPN	review-drop		name/brand	{"Moki": 23, "moki": 18, "MOKI": 14}
+molenbeek-saint-jean	55	PROPN	propn-drop		shape: hyphenated	{"Molenbeek-Saint-Jean": 54, "MOLENBEEK-SAINT-JEAN": 1}
+montalbano	55	PROPN	propn-drop		capitalised in 100% of running text	{"Montalbano": 54, "MONTALBANO": 1}
+montchalin	55	PROPN	propn-drop		capitalised in 100% of running text	{"Montchalin": 55}
+montiel	55	PROPN	propn-drop		capitalised in 98% of running text	{"Montiel": 53, "montiel": 1, "MONTIEL": 1}
+montmélian	55	PROPN	propn-drop		capitalised in 98% of running text	{"Montmélian": 54, "montmélian": 1}
+morny	55	PROPN	propn-drop		capitalised in 90% of running text	{"Morny": 47, "morny": 5, "MORNY": 3}
+mot-croisé	55	VERB	merged	mots croisés	non-standard hyphenated, singularised spelling of the unit mots croisés (call 21)	{"mot-croisé": 54, "mot-croisés": 1}
+moth	55	PROPN	review-drop		English word/name, not French	{"Moth": 43, "moth": 10, "MOTH": 2}
+motte-servolex	55	PROPN	propn-drop		shape: hyphenated	{"Motte-Servolex": 54, "motte-servolex": 1}
+mouans	55	PROPN	propn-drop		capitalised in 100% of running text	{"Mouans": 44, "MOUANS": 11}
+moussavi	55	PROPN	propn-drop		capitalised in 100% of running text	{"Moussavi": 55}
+mrsquo	55	NOUN	review-drop		HTML artefact	{"mrsquo": 55}
+mso	55	PROPN	review-drop		company acronym (McLaren Special Operations)	{"MSO": 53, "mso": 2}
+mulumba	55	PROPN	propn-drop		capitalised in 100% of running text	{"Mulumba": 43, "MULUMBA": 12}
+muong	55	PROPN	review-drop		Ethnic group in Vietnam, minor name	{"Muong": 46, "muong": 7, "muongs": 1}
+musquée	55	PROPN	merged	musqué	feminine of the adjective musqué	{"Musquée": 53, "MUSQUÉE": 1, "musquée": 1}
+mwa	55	VERB	merged	moi	phonetic spelling of moi	{"mwa": 46, "Mwa": 7, "MWA": 2}
+myles	55	PROPN	propn-drop		capitalised in 100% of running text	{"Myles": 53, "MYLES": 2}
+myron	55	PROPN	propn-drop		capitalised in 96% of running text	{"Myron": 53, "myron": 2}
+mâcot-la-plagne	55	PROPN	propn-drop		diversity: in 2 documents, 0.04 of the 55 occurrences' random spread (threshold 0.3); shape: hyphenated	{"Mâcot-la-Plagne": 55}
+métalisée	55	ADJ	merged	métallisé	misspelling of the lexicalised adjective métallisé	{"métalisée": 45, "Métalisée": 10}
+nabe	55	PROPN	review-drop		name, no common sense in evidence	{"Nabe": 37, "nabe": 11, "NABE": 7}
+nagato	55	PROPN	propn-drop		capitalised in 93% of running text	{"Nagato": 51, "nagato": 4}
+namm	55	PROPN	review-drop		Trade show acronym	{"NAMM": 49, "Namm": 6}
+naoko	55	PROPN	propn-drop		capitalised in 100% of running text	{"Naoko": 55}
+nayef	55	PROPN	propn-drop		capitalised in 100% of running text	{"Nayef": 55}
+nbn	55	PROPN	review-drop		Specialist or company acronym	{"NBN": 54, "Nbn": 1}
+nerim	55	PROPN	propn-drop		capitalised in 100% of running text	{"Nerim": 49, "NERIM": 6}
+netu	55	NOUN	review-drop		Web fragment	{"netu": 29, "Netu": 26}
+newyork	55	PROPN	propn-drop		capitalised in 98% of running text	{"NewYork": 50, "Newyork": 2, "NEWYORK": 2}
+ningxia	55	PROPN	propn-drop		capitalised in 95% of running text	{"Ningxia": 43, "NingXia": 9, "ningxia": 3}
+nixie	55	PROPN	review-drop		name, no common French sense	{"Nixie": 39, "nixie": 14, "nixies": 2}
+noindex	55	ADJ	review-drop		web/SEO artefact	{"noindex": 47, "Noindex": 4, "NOINDEX": 4}
+nordica	55	PROPN	propn-drop		capitalised in 92% of running text	{"Nordica": 46, "NORDICA": 5, "nordica": 4}
+normandin	55	PROPN	propn-drop		capitalised in 100% of running text	{"Normandin": 54, "NORMANDIN": 1}
+nouvelobs	55	PROPN	review-drop		Website/magazine brand; le Nouvel Obs is not in the major list	{"NouvelObs": 39, "Nouvelobs": 12, "nouvelobs": 3}
+numericable-sfr	55	PROPN	propn-drop		shape: hyphenated	{"Numericable-SFR": 55}
+numsey	55	PROPN	propn-drop		diversity: in 1 documents, 0.02 of the 55 occurrences' random spread (threshold 0.3)	{"Numsey": 51, "numsey": 4}
+obaibi	55	PROPN	review-drop		name, not a French word	{"OBAIBI": 41, "Obaibi": 9, "obaibi": 5}
+obscurantist	55	ADJ	merged	obscurantiste	only plural obscurantistes seen	{"obscurantistes": 55}
+odense	55	PROPN	propn-drop		capitalised in 100% of running text	{"Odense": 55}
+odg	55	PROPN	review-drop		specialist acronym	{"ODG": 53, "OdG": 2}
+odis	55	NOUN	review-drop		Acronym or name	{"Odis": 38, "ODIS": 15, "ODIs": 1}
+ofac	55	PROPN	review-drop		Specialist agency acronym	{"OFAC": 50, "Ofac": 5}
+offr	55	VERB	merged	offrir	truncated fragment	{"offr": 40, "offre": 6, "offront": 5}
+olten	55	PROPN	propn-drop		capitalised in 94% of running text	{"Olten": 51, "olten": 3, "OLTEN": 1}
+on-site	55	NOUN	review-drop		English term not established in French, SEO jargon	{"on-site": 47, "On-site": 6, "On-Site": 2}
+onlyfans	55	PROPN	propn-drop		diversity: in 12 documents, 0.22 of the 55 occurrences' random spread (threshold 0.3)	{"OnlyFans": 45, "Onlyfans": 9, "ONLYFANS": 1}
+optin	55	ADJ	review-drop		English web marketing term	{"optin": 33, "Optin": 15, "optins": 5}
+orbx	55	PROPN	review-drop		company name	{"ORBX": 33, "Orbx": 22}
+orlistat	55	PROPN	review-drop		specialist drug name (call 17)	{"Orlistat": 34, "orlistat": 21}
+ormeaux	55	PROPN	merged	ormeau	plural of the common noun ormeau	{"Ormeaux": 48, "ORMEAUX": 7}
+oulad	55	PROPN	propn-drop		capitalised in 96% of running text	{"Oulad": 52, "oulad": 2, "OULAD": 1}
+ourscamp	55	PROPN	propn-drop		diversity: in 14 documents, 0.25 of the 55 occurrences' random spread (threshold 0.3)	{"Ourscamp": 54, "Ourscamps": 1}
+ouzellaguen	55	PROPN	propn-drop		capitalised in 98% of running text	{"Ouzellaguen": 54, "ouzellaguen": 1}
+pah	55	PROPN	review-drop		Mix of interjection and administrative acronym, neither worth learning	{"PAH": 27, "pah": 16, "Pah": 12}
+palawan	55	PROPN	propn-drop		capitalised in 100% of running text	{"Palawan": 55}
+pandaren	55	NOUN	review-drop		fictional race from a game	{"pandarens": 16, "Pandaren": 15, "pandaren": 13}
+papetière	55	NOUN	merged	papetier	Regular feminine noun or adjective	{"papetières": 34, "papetière": 20, "PAPETIÈRE": 1}
+paramètrage	55	NOUN	merged	paramétrage	misspelling of paramétrage	{"paramètrage": 32, "paramètrages": 13, "Paramètrage": 8}
+parcequ'on	55	PRON	review-drop		misspelt elided two-word fragment; the multi-word target isn't a confirmed release unit	{"parcequ'on": 47, "Parcequ'on": 8}
+pariez	55	PROPN	merged	parier	conjugated form	{"Pariez": 39, "PARIEZ": 11, "pariez": 5}
+parisian	55	PROPN	review-drop		English word, not French	{"Parisian": 48, "parisian": 6, "PARISIAN": 1}
+pase	55	PROPN	review-drop		unknown token, no common sense shown	{"pase": 21, "Pase": 21, "PASE": 11}
+pastoureau	55	PROPN	review-drop		counts are mostly the surname; the common sense is rare	{"Pastoureau": 49, "pastoureau": 3, "PASTOUREAU": 2}
+pataugeer	55	VERB	merged	patauger	malformed lemma	{"pataugeant": 36, "pataugeait": 13, "pataugeaient": 4}
+patenaude	55	PROPN	propn-drop		capitalised in 98% of running text	{"Patenaude": 54, "patenaude": 1}
+patrimonio	55	PROPN	propn-drop		capitalised in 92% of running text	{"Patrimonio": 49, "patrimonio": 4, "PATRIMONIO": 2}
+perele	55	PROPN	review-drop		lingerie brand (Simone Pérèle)	{"PERELE": 54, "Perele": 1}
+perindopril	55	PROPN	review-drop		specialist drug name (call 17)	{"perindopril": 28, "PERINDOPRIL": 25, "Perindopril": 2}
+peyronie	55	PROPN	propn-drop		diversity: in 16 documents, 0.29 of the 55 occurrences' random spread (threshold 0.3)	{"Peyronie": 55}
+pharmaceutical	55	PROPN	review-drop		English word, not established in French	{"Pharmaceutical": 43, "pharmaceutical": 10, "PHARMACEUTICAL": 2}
+pinturault	55	PROPN	propn-drop		capitalised in 98% of running text	{"Pinturault": 53, "PINTURAULT": 1, "pinturault": 1}
+piwik	55	PROPN	review-drop		Software name	{"Piwik": 39, "PIWIK": 9, "piwik": 7}
+plano	55	PROPN	review-drop		brand/foreign name	{"Plano": 39, "plano": 13, "PLANO": 3}
+plombiers	55	PROPN	merged	plombier	plural	{"Plombiers": 50, "PLOMBIERS": 3, "plombiers": 2}
+pno	55	PROPN	review-drop		Insurance or company acronym	{"PNO": 52, "Pno": 3}
+poloniex	55	PROPN	review-drop		company name	{"Poloniex": 48, "poloniex": 7}
+pop-into	55	NOUN	review-drop		garbled English web fragment	{"pop-into": 55}
+pornstars	55	NOUN	merged	pornstar	plural of pornstar (orchestrator)	{"pornstars": 42, "Pornstars": 13}
+porthos	55	PROPN	propn-drop		capitalised in 98% of running text	{"Porthos": 53, "porthos": 1, "PORTHOS": 1}
+postopératoir	55	ADJ	merged	post-opératoire	Truncated lemma	{"postopératoire": 52, "Postopératoire": 3}
+poulsen	55	PROPN	propn-drop		capitalised in 100% of running text	{"Poulsen": 54, "POULSEN": 1}
+pouv	55	VERB	merged	pouvoir	truncated or garbled forms of pouvoir	{"pouv": 43, "pouvont": 6, "Pouv": 3}
+practical	55	PROPN	review-drop		English word	{"Practical": 39, "practical": 14, "PRACTICAL": 2}
+preferent	55	VERB	merged	préférer	accented spelling 5,284 vs 55	{"preferent": 54, "Preferent": 1}
+presqu’à	55	NOUN	merged	presque	Glued elided form; presque is the content word	{"presqu’à": 54, "Presqu’à": 1}
+previews	55	PROPN	review-drop		English, not established	{"previews": 42, "Previews": 12, "PREVIEWS": 1}
+printed	55	PROPN	review-drop		English word	{"Printed": 36, "printed": 14, "PRINTED": 5}
+priode	55	NOUN	merged	période	misspelling	{"priode": 48, "priodes": 7}
+prizee	55	PROPN	review-drop		website/brand	{"Prizee": 39, "prizee": 15, "PRIZEE": 1}
+projector	55	PROPN	review-drop		English word or product name, not used as French	{"Projector": 47, "projector": 8}
+promovacances	55	NOUN	review-drop		Company name	{"Promovacances": 41, "promovacances": 11, "PromoVacances": 2}
+préfére	55	ADJ	merged	préférer	accent error, conjugated form	{"préféres": 35, "préfére": 17, "Préfére": 2}
+psf	55	PROPN	review-drop		minor acronym	{"PSF": 53, "psf": 1, "PsF": 1}
+pudc	55	PROPN	review-drop		Togolese programme, minor body	{"PUDC": 53, "Pudc": 2}
+pyrenex	55	PROPN	propn-drop		capitalised in 98% of running text	{"Pyrenex": 51, "PYRENEX": 3, "pyrenex": 1}
+périn	55	PROPN	propn-drop		capitalised in 100% of running text	{"Périn": 53, "PÉRIN": 2}
+pérouge	55	NOUN	place-drop		small town (Pérouges), names list decides	{"Pérouges": 52, "pérouges": 2, "Pérouge": 1}
+pétunias	55	NOUN	merged	pétunia	Plural	{"pétunias": 43, "Pétunias": 12}
+quatennen	55	ADJ	review-drop		Surname	{"Quatennens": 51, "quatennens": 4}
+quran	55	PROPN	merged	coran	foreign transliteration of Coran	{"Quran": 39, "quran": 15, "QURAN": 1}
+ragon	55	PROPN	propn-drop		capitalised in 98% of running text	{"Ragon": 51, "RAGON": 3, "ragon": 1}
+raidlight	55	PROPN	propn-drop		capitalised in 96% of running text	{"Raidlight": 49, "raidlight": 2, "RaidLight": 2}
+raising	55	PROPN	review-drop		English word, not established	{"Raising": 44, "raising": 10, "RAISING": 1}
+rallongé	55	ADJ	merged	rallonger	Participle without its own entry (was keep: lexicalised participle/adjective)	{"rallongée": 28, "rallongées": 11, "rallongé": 9}
+ramadi	55	PROPN	propn-drop		capitalised in 100% of running text	{"Ramadi": 55}
+raouraoua	55	PROPN	propn-drop		capitalised in 98% of running text	{"Raouraoua": 54, "raouraoua": 1}
+razès	55	PROPN	propn-drop		capitalised in 100% of running text	{"Razès": 55}
+reais	55	NOUN	merged	real	Plural of the currency real	{"reais": 52, "Reais": 3}
+regaler	55	VERB	merged	régaler	accented spelling 3,961 vs 55	{"regaler": 48, "regalera": 3, "REGALER": 2}
+reinach	55	PROPN	propn-drop		capitalised in 94% of running text	{"Reinach": 49, "reinach": 3, "REINACH": 3}
+reitman	55	PROPN	propn-drop		capitalised in 100% of running text	{"Reitman": 54, "Reitmans": 1}
+renseignementsplus	55	PUNCT	merged	renseignement	glued menu token; the content word is obvious (call 18)	{"renseignementsPlus": 29, "RenseignementsPlus": 15, "RENSEIGNEMENTSPlus": 11}
+requisnon	55	ADJ	merged	requis	glued token requis + Non; content word requis (call 18)	{"requisNon": 55}
+ressourcesplu	55	NOUN	review-drop		Web artefact	{"ressourcesPlus": 55}
+restructuring	55	PROPN	review-drop		English word	{"restructuring": 29, "Restructuring": 24, "RESTRUCTURING": 2}
+reuni	55	VERB	merged	réunir	accented spelling 4,926 vs 55	{"reuni": 25, "reunis": 18, "REUNI": 5}
+rhoo	55	VERB	review-drop		interjection variant, not a lemma	{"Rhoo": 28, "rhoo": 27}
+riché	55	PROPN	propn-drop		capitalised in 100% of running text	{"Riché": 54, "RICHÉ": 1}
+rinaldo	55	PROPN	propn-drop		capitalised in 96% of running text	{"Rinaldo": 53, "rinaldo": 2}
+ripe	55	PROPN	review-drop		RIPE organisation or English word	{"RIPE": 35, "Ripe": 16, "ripe": 4}
+risi	55	PROPN	propn-drop		capitalised in 100% of running text	{"Risi": 53, "RISI": 2}
+risqueplus	55	NOUN	review-drop		Web artefact	{"risquePlus": 48, "RisquePlus": 5, "RISQUEPlus": 2}
+riviére	55	NOUN	merged	rivière	Wrong accent	{"riviére": 49, "riviéres": 4, "Riviére": 2}
+roaccutane	55	PROPN	review-drop		specialist drug brand	{"Roaccutane": 34, "roaccutane": 19, "ROACCUTANE": 2}
+roche-sur-foron	55	PROPN	propn-drop		shape: hyphenated	{"Roche-sur-Foron": 47, "Roche-Sur-Foron": 4, "ROCHE-SUR-FORON": 3}
+roddick	55	PROPN	propn-drop		capitalised in 100% of running text	{"Roddick": 55}
+rollover	55	VERB	review-drop		English word	{"rollover": 32, "Rollover": 14, "rollovers": 7}
+romeyer	55	PROPN	propn-drop		capitalised in 98% of running text	{"Romeyer": 50, "ROMEYER": 4, "romeyer": 1}
+rook	55	PROPN	review-drop		English word or name	{"rook": 37, "Rook": 18}
+rosbeef	55	NOUN	merged	rosbif	variant spelling	{"rosbeef": 28, "Rosbeef": 18, "rosbeefs": 7}
+rosenbaum	55	PROPN	propn-drop		capitalised in 100% of running text	{"Rosenbaum": 49, "ROSENBAUM": 6}
+rotenberg	55	PROPN	propn-drop		capitalised in 100% of running text	{"Rotenberg": 55}
+rotrou	55	PROPN	place-drop		surname and small town (call 22)	{"Rotrou": 38, "rotrou": 9, "ROTROU": 8}
+rousselet	55	PROPN	propn-drop		capitalised in 100% of running text	{"Rousselet": 50, "ROUSSELET": 5}
+rousso	55	PROPN	propn-drop		capitalised in 100% of running text	{"Rousso": 53, "ROUSSO": 2}
+règlementer	55	VERB	merged	réglementer	reform/variant spelling	{"règlementer": 53, "Règlementer": 2}
+réelement	55	VERB	merged	réellement	misspelling	{"réelement": 54, "réelements": 1}
+référencé	55	ADJ	merged	référencer	Participle without its own entry	{"référencées": 55}
+réservabl	55	ADJ	merged	réservable	cut-off lemma, forms are réservables	{"réservables": 55}
+saal	55	PROPN	propn-drop		capitalised in 96% of running text	{"Saal": 49, "SAAL": 4, "saal": 2}
+saint-anne	55	PROPN	propn-drop		shape: hyphenated	{"Saint-Anne": 54, "SAINT-ANNE": 1}
+saint-fargeau	55	PROPN	place-drop		town name	{"Saint-Fargeau": 45, "saint-fargeau": 5, "SAINT-FARGEAU": 5}
+saint-nicolas-des-biefs	55	PROPN	propn-drop		diversity: in 2 documents, 0.04 of the 55 occurrences' random spread (threshold 0.3); shape: hyphenated	{"Saint-Nicolas-Des-Biefs": 54, "Saint-Nicolas-des-Biefs": 1}
+saint-quentin-fallavier	55	PROPN	propn-drop		shape: hyphenated	{"Saint-Quentin-Fallavier": 55}
+sainte-eulalie	55	PROPN	propn-drop		shape: hyphenated	{"Sainte-Eulalie": 55}
+salafi	55	NOUN	merged	salafiste	variant form of salafiste	{"salafi": 31, "salafis": 16, "Salafi": 8}
+saleya	55	PROPN	propn-drop		capitalised in 98% of running text	{"Saleya": 51, "SALEYA": 3, "saleya": 1}
+salm	55	PROPN	propn-drop		capitalised in 98% of running text	{"Salm": 40, "SALM": 14, "salm": 1}
+samac	55	ADJ	review-drop		Acronym or name	{"samac": 37, "Samac": 17, "SAMAC": 1}
+samarkand	55	PROPN	propn-drop		capitalised in 98% of running text	{"Samarkand": 52, "SAMARKAND": 2, "samarkand": 1}
+sargent	55	NOUN	review-drop		surname	{"Sargent": 53, "SARGENT": 2}
+sark	55	PROPN	propn-drop		capitalised in 98% of running text	{"Sark": 53, "sark": 1, "SARK": 1}
+saved	55	PROPN	review-drop		English word	{"saved": 31, "Saved": 23, "SAVED": 1}
+schnabel	55	PROPN	propn-drop		capitalised in 93% of running text	{"Schnabel": 51, "schnabel": 4}
+schofield	55	PROPN	propn-drop		capitalised in 100% of running text	{"Schofield": 54, "SCHOFIELD": 1}
+schuberth	55	PROPN	propn-drop		capitalised in 96% of running text	{"Schuberth": 50, "SCHUBERTH": 3, "schuberth": 2}
+scooby-doo	55	PROPN	propn-drop		shape: hyphenated	{"Scooby-Doo": 46, "Scooby-doo": 7, "SCOOBY-DOO": 1}
+scribd	55	PROPN	review-drop		Website name	{"Scribd": 38, "scribd": 15, "SCRIBD": 2}
+seaside	55	PROPN	review-drop		English word in product names	{"Seaside": 46, "seaside": 7, "SEASIDE": 2}
+segonzac	55	PROPN	propn-drop		capitalised in 98% of running text	{"Segonzac": 50, "SEGONZAC": 4, "segonzac": 1}
+seinfeld	55	PROPN	propn-drop		capitalised in 100% of running text	{"Seinfeld": 55}
+selek	55	PROPN	propn-drop		capitalised in 100% of running text	{"Selek": 55}
+sembène	55	PROPN	propn-drop		capitalised in 100% of running text	{"Sembène": 55}
+semi-épaisse	55	NOUN	review-drop		ad-hoc compound, shop/recipe text	{"semi-épaisse": 55}
+serverless	55	NOUN	review-drop		English technical word	{"serverless": 39, "Serverless": 16}
+servic	55	NOUN	merged	service	cut-off form; "servics" confirms service	{"servic": 43, "Servic": 9, "servics": 3}
+sets	55	PROPN	merged	set	plural of set, an established loan	{"Sets": 41, "SETS": 10, "sets": 3}
+seudre	55	PROPN	propn-drop		capitalised in 93% of running text	{"Seudre": 50, "seudre": 4, "SEUDRE": 1}
+sexton	55	PROPN	propn-drop		capitalised in 100% of running text	{"Sexton": 53, "SEXTON": 2}
+shaq	55	PROPN	propn-drop		capitalised in 100% of running text	{"Shaq": 51, "ShaQ": 3, "SHAQ": 1}
+shellac	55	PROPN	review-drop		English word, brand or band name	{"Shellac": 37, "shellac": 15, "SHELLAC": 3}
+shema	55	NOUN	review-drop		Hebrew prayer name, not an established loan	{"shema": 40, "Shema": 6, "SHEMA": 5}
+shinichi	55	PROPN	propn-drop		capitalised in 95% of running text	{"Shinichi": 52, "shinichi": 3}
+shueisha	55	PROPN	propn-drop		capitalised in 98% of running text	{"Shueisha": 51, "SHUEISHA": 3, "shueisha": 1}
+sidobre	55	PROPN	propn-drop		capitalised in 96% of running text	{"Sidobre": 44, "SIDOBRE": 9, "sidobre": 2}
+simdut	55	PROPN	review-drop		Canadian workplace hazard system acronym, specialist	{"SIMDUT": 55}
+sinik	55	PROPN	review-drop		rapper's name	{"Sinik": 45, "sinik": 7, "SINIK": 3}
+sitbon	55	PROPN	review-drop		Surname	{"Sitbon": 28, "SITBON": 26, "sitbon": 1}
+sixty	55	PROPN	review-drop		English word, brand names	{"Sixty": 41, "sixty": 8, "SIXTY": 6}
+skagen	55	PROPN	propn-drop		diversity: in 13 documents, 0.24 of the 55 occurrences' random spread (threshold 0.3)	{"Skagen": 47, "SKAGEN": 8}
+slaughter	55	PROPN	propn-drop		foreign: wordfreq zipf en 3.8 vs fr 2.4	{"Slaughter": 54, "slaughter": 1}
+smg	55	PROPN	review-drop		unknown acronym	{"SMG": 54, "smg": 1}
+snbsm	55	PROPN	review-drop		obscure acronym concentrated in two documents	{"SNBSM": 53, "Snbsm": 2}
+snifff	55	VERB	review-drop		onomatopoeia spelling variant, not a word	{"snifff": 43, "Snifff": 11, "SNIFFF": 1}
+soult	55	PROPN	propn-drop		capitalised in 90% of running text	{"Soult": 47, "soult": 5, "SOULT": 3}
+sous-mot	55	NOUN	review-drop		specialist maths or word-game term	{"sous-mots": 41, "sous-mot": 14}
+sous-programmes	55	NOUN	merged	sous-programme	Plural	{"sous-programmes": 51, "Sous-programmes": 3, "SOUS-PROGRAMMES": 1}
+spektrum	55	PROPN	propn-drop		capitalised in 91% of running text	{"Spektrum": 48, "spektrum": 5, "SPEKTRUM": 2}
+spicer	55	PROPN	propn-drop		capitalised in 100% of running text	{"Spicer": 55}
+spine	55	PROPN	review-drop		English; examples are archery jargon	{"Spine": 29, "spine": 23, "SPINE": 3}
+sponsorisant	55	VERB	merged	sponsoriser	present participle with no dictionary entry of its own as adjective or noun	{"sponsorisant": 54, "Sponsorisant": 1}
+squarcini	55	PROPN	propn-drop		capitalised in 100% of running text	{"Squarcini": 53, "SQUARCINI": 2}
+st-roch	55	PROPN	propn-drop		shape: hyphenated	{"St-Roch": 54, "st-Roch": 1}
+stannis	55	PROPN	propn-drop		capitalised in 100% of running text	{"Stannis": 54, "STANNIS": 1}
+starpass	55	PROPN	review-drop		payment service brand	{"starpass": 20, "StarPass": 19, "Starpass": 14}
+steinfeld	55	PROPN	propn-drop		capitalised in 100% of running text	{"Steinfeld": 55}
+stieg	55	PROPN	propn-drop		capitalised in 100% of running text	{"Stieg": 55}
+stiga	55	PROPN	review-drop		brand (table tennis)	{"Stiga": 33, "stiga": 13, "STIGA": 9}
+stilnox	55	PROPN	review-drop		specialist drug brand	{"Stilnox": 33, "stilnox": 22}
+stoltenberg	55	PROPN	review-drop		Person (NATO secretary-general), not an institution	{"Stoltenberg": 55}
+stomp	55	PROPN	review-drop		English word/show title	{"Stomp": 39, "stomp": 8, "STOMP": 8}
+strassen	55	PROPN	propn-drop		capitalised in 100% of running text	{"Strassen": 54, "STRASSEN": 1}
+stratgie	55	NOUN	merged	stratégie	missing accent	{"stratgie": 36, "stratgies": 18, "Stratgie": 1}
+streetstyle	55	NOUN	review-drop		ad-hoc English compound in shop text	{"streetstyle": 46, "streetstyles": 8, "StreetStyle": 1}
+stéph	55	PROPN	propn-drop		capitalised in 98% of running text	{"Stéph": 54, "stéph": 1}
+sultanahmet	55	PROPN	propn-drop		capitalised in 100% of running text	{"Sultanahmet": 54, "SultanAhmet": 1}
+survival-horror	55	NOUN	review-drop		English genre term (was keep: established game-genre loan in French gaming text)	{"survival-horror": 49, "Survival-Horror": 5, "Survival-horror": 1}
+swallow	55	PROPN	review-drop		English word/name	{"Swallow": 44, "swallow": 11}
+szabo	55	PROPN	propn-drop		capitalised in 100% of running text	{"Szabo": 50, "SZABO": 5}
+tabli	55	VERB	merged	établi	fragment of établi	{"tabli": 55}
+taddeï	55	PROPN	propn-drop		capitalised in 100% of running text	{"Taddeï": 55}
+taher	55	PROPN	review-drop		surname/first name	{"Taher": 51, "taher": 4}
+talmont	55	PROPN	propn-drop		capitalised in 100% of running text	{"Talmont": 52, "TALMONT": 3}
+tanah	55	PROPN	propn-drop		capitalised in 98% of running text	{"Tanah": 54, "tanah": 1}
+taranis	55	PROPN	propn-drop		capitalised in 96% of running text	{"Taranis": 47, "TARANIS": 6, "taranis": 2}
+taras	55	PROPN	propn-drop		capitalised in 100% of running text	{"Taras": 55}
+tartu	55	PROPN	propn-drop		capitalised in 100% of running text	{"Tartu": 53, "TARTU": 2}
+tatarstan	55	PROPN	propn-drop		capitalised in 98% of running text	{"Tatarstan": 52, "TATARSTAN": 2, "tatarstan": 1}
+teamlab	55	PROPN	propn-drop		capitalised in 96% of running text	{"TeamLab": 41, "teamLab": 10, "teamlab": 2}
+telecoms	55	PROPN	merged	télécoms	unaccented spelling of the everyday clipping	{"Telecoms": 29, "TELECOMS": 17, "telecoms": 9}
+temko	55	PROPN	propn-drop		diversity: in 2 documents, 0.04 of the 55 occurrences' random spread (threshold 0.3)	{"Temko": 55}
+temporary	55	PROPN	review-drop		English word	{"Temporary": 42, "temporary": 12, "TEMPORARY": 1}
+tention	55	NOUN	merged	tension	misspelling, closest to tension (was merge:attention: truncated or misspelt form; attention is the likelier target)	{"tention": 50, "Tention": 5}
+text-to-speech	55	PROPN	review-drop		English technical term, not established	{"text-to-speech": 24, "Text-to-Speech": 19, "Text-to-speech": 7}
+thou	55	PROPN	review-drop		English word in title	{"Thou": 44, "thou": 8, "thous": 2}
+tibhirine	55	PROPN	propn-drop		capitalised in 100% of running text	{"Tibhirine": 54, "TIBHIRINE": 1}
+tnb	55	PROPN	review-drop		specialist acronym	{"TNB": 50, "tnb": 3, "TnB": 1}
+toms	55	PROPN	review-drop		brand or first name	{"TOMS": 29, "Toms": 24, "toms": 1}
+trai	55	NOUN	review-drop		fragment (traine), unclear	{"trai": 23, "traines": 12, "Trai": 10}
+trappist	55	ADJ	merged	trappiste	truncated form, mostly written trappistes	{"trappistes": 41, "TRAPPIST": 7, "Trappist": 5}
+trivago	55	PROPN	review-drop		brand	{"trivago": 29, "Trivago": 25, "TRIVAGO": 1}
+troisiéme	55	ADJ	merged	troisième	accent misspelling	{"troisiéme": 50, "Troisiéme": 4, "TROISIÉME": 1}
+trong	55	PROPN	propn-drop		capitalised in 96% of running text	{"Trong": 53, "trong": 2}
+trucker	55	PROPN	review-drop		English word not established in French	{"Trucker": 37, "trucker": 15, "truckers": 2}
+truvada	55	PROPN	propn-drop		capitalised in 95% of running text	{"Truvada": 35, "TRUVADA": 18, "truvada": 2}
+tuil	55	PROPN	propn-drop		capitalised in 98% of running text	{"Tuil": 52, "TUIL": 2, "tuil": 1}
+tup	55	PROPN	review-drop		app name	{"Tup": 23, "TUP": 20, "tup": 12}
+twenga	55	PROPN	review-drop		brand/website	{"Twenga": 49, "twenga": 6}
+téluq	55	PROPN	review-drop		specialised Quebec distance university, not a household name	{"TÉLUQ": 46, "Téluq": 9}
+ténèbre	55	NOUN	merged	ténèbres	plural-only noun, convention is the plural lemma	{"ténèbre": 44, "Ténèbre": 11}
+ubereats	55	PROPN	propn-drop		capitalised in 100% of running text	{"UberEats": 37, "UberEATS": 14, "Ubereats": 4}
+ucanss	55	PROPN	review-drop		minor organisation acronym	{"Ucanss": 40, "UCANSS": 15}
+ultra-tendance	55	NOUN	review-drop		shop-text ad-hoc compound	{"ultra-tendance": 48, "ultra-tendances": 4, "Ultra-tendance": 3}
+undefined	55	PROPN	review-drop		English code artefact	{"undefined": 39, "Undefined": 13, "UNDEFINED": 3}
+unic	55	PROPN	propn-drop		capitalised in 90% of running text	{"Unic": 27, "UNIC": 25, "unic": 3}
+univer	55	VERB	review-drop		fragment, no obvious single target	{"univer": 39, "UNIVER": 8, "Univer": 4}
+usman	55	PROPN	propn-drop		capitalised in 100% of running text	{"Usman": 45, "USMAn": 10}
+utd	55	PROPN	propn-drop		capitalised in 98% of running text	{"Utd": 44, "UTD": 10, "utd": 1}
+valberg	55	PROPN	place-drop		ski resort/village name	{"Valberg": 43, "valberg": 6, "VALBERG": 6}
+valette-du-var	55	PROPN	propn-drop		shape: hyphenated	{"Valette-du-Var": 53, "VALETTE-DU-VAR": 2}
+valou	55	PROPN	propn-drop		capitalised in 96% of running text	{"Valou": 51, "valou": 2, "ValOu": 1}
+valter	55	PROPN	propn-drop		capitalised in 98% of running text	{"Valter": 51, "VALTER": 3, "valter": 1}
+various	55	PROPN	review-drop		English word, not French	{"Various": 38, "various": 13, "VARIOUS": 4}
+vaucelles	55	PROPN	propn-drop		capitalised in 100% of running text	{"Vaucelles": 54, "VAUCELLES": 1}
+veauche	55	PROPN	place-drop		small town in Loire, spelt like a place name	{"Veauche": 36, "veauche": 15, "VEAUCHE": 4}
+vell	55	PROPN	review-drop		fragment or name	{"Vell": 32, "velles": 19, "vell": 4}
+venimeur	55	NOUN	merged	venimeux	feminine venimeuse filed under a wrong lemma	{"venimeuse": 54, "Venimeuse": 1}
+viabilisé	55	NOUN	merged	viabiliser	participle with only its verbal meaning (terrain viabilisé), not lexicalised	{"viabilisés": 26, "Viabilisé": 9, "viabilisée": 7}
+victis	55	PROPN	review-drop		Latin fragment of "vae victis", not a word on its own	{"Victis": 47, "VICTIS": 4, "victis": 4}
+videmment	55	ADV	merged	évidemment	missing letter	{"videmment": 54, "Videmment": 1}
+vigerie	55	PROPN	propn-drop		capitalised in 98% of running text	{"Vigerie": 47, "VIGERIE": 7, "vigerie": 1}
+vigneronne	55	NOUN	merged	vigneron	regular feminine noun for a person (was keep: feminine noun for people)	{"vigneronnes": 34, "Vigneronne": 16, "Vigneronnes": 2}
+villepint	55	ADJ	place-drop		truncated form of the place name Villepinte	{"villepinte": 51, "Villepinte": 4}
+vindre	55	VERB	merged	vin	not a verb, all forms are vins	{"vins": 55}
+vis-à	55	PRON	review-drop		Fragment cut from vis-à-vis	{"vis-à": 54, "Vis-à": 1}
+visibilite	55	PROPN	merged	visibilité	accented spelling 25,079 vs 55	{"VISIBILITE": 35, "visibilite": 16, "Visibilite": 3}
+vitol	55	PROPN	propn-drop		capitalised in 96% of running text	{"Vitol": 51, "VITOL": 2, "vitoles": 2}
+voordelen	55	PROPN	propn-drop		diversity: in 3 documents, 0.05 of the 55 occurrences' random spread (threshold 0.3)	{"Voordelen": 55}
+véritas	55	PROPN	review-drop		brand/company name	{"Véritas": 48, "véritas": 6, "VÉRITAS": 1}
+wallerand	55	NOUN	review-drop		surname	{"Wallerand": 55}
+webradios	55	PROPN	merged	webradio	plural of established loan webradio	{"Webradios": 50, "webradios": 2, "WEBRADIOS": 2}
+wedi	55	NOUN	review-drop		brand name, with a minor game-race use	{"wedi": 36, "Wedi": 18, "wedis": 1}
+wengen	55	PROPN	propn-drop		capitalised in 98% of running text	{"Wengen": 53, "WENGEN": 1, "wengen": 1}
+widmer	55	PROPN	propn-drop		capitalised in 100% of running text	{"Widmer": 52, "WIDMER": 3}
+win-win	55	NOUN	review-drop		English expression; French uses gagnant-gagnant	{"win-win": 47, "WIN-WIN": 4, "Win-Win": 3}
+windscribe	55	PROPN	propn-drop		diversity: in 8 documents, 0.15 of the 55 occurrences' random spread (threshold 0.3)	{"Windscribe": 54, "windscribe": 1}
+womens	55	PROPN	propn-drop		foreign: wordfreq zipf en 3.4 vs fr 1.6	{"Womens": 53, "WOMENS": 1, "WoMens": 1}
+wouter	55	PROPN	propn-drop		capitalised in 98% of running text	{"Wouter": 54, "wouter": 1}
+wppsi	55	PROPN	review-drop		specialist test acronym	{"WPPSI": 50, "Wppsi": 4, "wppsi": 1}
+wtr	55	PROPN	review-drop		brand acronym	{"WTR": 55}
+xdr	55	PROPN	review-drop		specialist acronym	{"XDR": 55}
+xenapp	55	PROPN	propn-drop		capitalised in 98% of running text	{"XenApp": 41, "XENAPP": 12, "Xenapp": 1}
+xxeme	55	PROPN	merged	vingtième	written abbreviation of XXe with an obvious full word	{"XXeme": 46, "xxeme": 7, "XXEME": 1}
+xxiè	55	PROPN	propn-drop		capitalised in 100% of running text	{"XXIè": 55}
+yakaar	55	PROPN	review-drop		Wolof word or name, not established in French	{"Yakaar": 48, "yakaar": 6, "YAKAAR": 1}
+yangshuo	55	PROPN	propn-drop		capitalised in 98% of running text	{"Yangshuo": 54, "yangshuo": 1}
+yelle	55	PROPN	propn-drop		capitalised in 100% of running text	{"Yelle": 55}
+yoopala	55	PROPN	propn-drop		capitalised in 95% of running text	{"Yoopala": 52, "yoopala": 3}
+yorkaise	55	PROPN	merged	new-yorkais	fragment of new-yorkaise(s); demonym of a well-known city	{"Yorkaise": 36, "yorkaises": 17, "yorkaise": 2}
+yusuke	55	PROPN	propn-drop		capitalised in 100% of running text	{"Yusuke": 54, "YUSUKE": 1}
+yvert	55	PROPN	review-drop		brand/catalogue name (Yvert et Tellier)	{"Yvert": 42, "yvert": 8, "YVERT": 5}
+zamac	55	NOUN	merged	zamak	spelling variant of the alloy name	{"zamac": 38, "Zamac": 17}
+zaporijjia	55	PROPN	propn-drop		capitalised in 100% of running text	{"Zaporijjia": 55}
+zar	55	PROPN	review-drop		currency code or name	{"ZAR": 34, "Zar": 17, "zar": 4}
+zod	55	PROPN	propn-drop		capitalised in 93% of running text	{"Zod": 51, "zod": 4}
+zodio	55	PROPN	propn-drop		capitalised in 91% of running text	{"Zodio": 48, "zodio": 5, "ZODIO": 2}
+zorglub	55	PROPN	propn-drop		capitalised in 98% of running text	{"Zorglub": 53, "ZORGLUB": 1, "zorglub": 1}
+zyed	55	PROPN	propn-drop		capitalised in 96% of running text	{"Zyed": 53, "zyed": 2}
+éds	55	NOUN	review-drop		abbreviation with no single obvious full word (éditions or éditeurs)	{"éds": 51, "Éds": 4}
+épernon	55	PROPN	propn-drop		capitalised in 100% of running text	{"Épernon": 54, "ÉPERNON": 1}
+ére	55	NOUN	merged	ère	missing accent	{"ére": 53, "ÉRE": 1, "Éres": 1}
+évèque	55	NOUN	merged	évêque	wrong accent	{"évèque": 48, "évèques": 4, "Évèques": 2}

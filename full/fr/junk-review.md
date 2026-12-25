@@ -190,7 +190,7 @@ the masculine (*étudiante*), participles that only say "has been V-ed" under th
 (*mettre en place quelque chose* is now *mettre en place*). What came in is mainly pronominal verbs, new phrases and
 everyday acronyms.
 
-**The list**: `snapshots/fr.json`, 40,116 entries (sha256 f9abb5381cc9, after the two checks below); Honeyeater's `load_lemmas fr --dry-run` takes them all,
+**The list**: `snapshots/fr.json`, 40,112 entries (sha256 1ce7185b4028, after the checks below); Honeyeater's `load_lemmas fr --dry-run` takes them all,
 0 skipped. The orchestrator read 60 random entries from each band of 10,000 of the final list: no broken words or names, and
 only a few doubtful loans (*changeable*, *leash*, *featuring*).
 Eleven merges pointed at a word that is itself merged (*fet* to *fêt* to *fête*) and were sent to the end of the chain.
@@ -216,11 +216,13 @@ s'efforcer, s'emparer*); adjectives the guide lists (*terminé, disposé, marqu�
 merged into a more frequent neighbour (*teinter, voiler, jubiler, saute, renverse, donne*). *voiler*, *teinter*, *jubiler* and
 *saute* held two words, so `split:` decisions send *voila, teinte, jubilé* and the verb forms of *sauter* where they belong.
 
-**Entries that differ only in capitals, hyphen, space, apostrophe or accent.** 309 entries were a second spelling of
+**Entries that differ only in capitals, hyphen, space, apostrophe or accent.** 333 entries were a second spelling of
 another entry (*c’est-à-dire* with a curly apostrophe, *email*, *anti-oxydant*, *téléréalité*) and are merged into one: the
 spelling the labels prefer, otherwise the more frequent, with a few set by hand (*petit déjeuner, long métrage, macérat*).
-Real pairs stay (*tache/tâche, foret/forêt, face à face/face-à-face*, participles beside nouns). 24 second spellings of names stay
-too (*taiwan, nigéria, hong-kong*): Honeyeater's names list holds both, and every name on it gets an entry. They go when that
-list is cleaned.
+Real pairs stay (*tache/tâche, foret/forêt, face à face/face-à-face*, participles beside nouns). The second spellings
+of places (*taiwan, nigéria, hong-kong*) went when Honeyeater's names list was cleaned to one spelling per place.
 
 The words that moved up into the freed places were read like the rest until nothing was new.
+
+Lemma release 1.30.0 (honeyeater-lemmatiser) gives the merged forms their right lemma, so the reader agrees with this list:
+1.70M of the 485.7M tokens counted (0.35%) change lemma, nearly all from a form that is not on the list to one that is.

@@ -9,7 +9,8 @@ set. For every listed name not already on the list (after the ``top_n`` cut), in
    through the runtime) is listed with that lemma: the lemma's row is appended (bare if uncounted) unless it is
    already on the list. A key the release never produces would never match a token in the reader. When the
    review dropped or merged that lemma (fi *Po* is filed under *p*, *Abidjan* under *abidja*), the name is
-   appended bare in its own spelling instead: a rejected word never returns through a name.
+   appended bare in its own spelling instead: a rejected word never returns through a name, and neither does a
+   rejected capital variant (id *SANGO*, an acronym, for the language *Sango*).
 3. **Uncounted single token**: appended bare (frequency 0, no forms), under the list's spelling (folded when the
    language folds case).
 4. **Multiword, not emitted as a unit** (a space in it, or, in a language written without spaces, cut into
@@ -50,6 +51,10 @@ def plan(spellings: Mapping[str, str], on_list: Iterable[str], counted_in_rank_o
     cuts a name with no space into several tokens that no unit covers (a language written without spaces: ja
     近畿|地方), which makes it multiword too; ``rejected``: lemmas the review dropped or merged into another."""
     out = NamePlan()
+
+    def own(name: str) -> str:
+        return name.lower() if fold_case else name
+
     listed = {k.split("#")[0].casefold() for k in on_list}
     counted = list(counted_in_rank_order)
     by_fold: dict[str, str] = {}
@@ -57,7 +62,7 @@ def plan(spellings: Mapping[str, str], on_list: Iterable[str], counted_in_rank_o
         by_fold.setdefault(k.split("#")[0].casefold(), k)
     for k in counted:  # 1. counted names, in rank order
         n = k.split("#")[0].casefold()
-        if n in spellings and n not in listed:
+        if n in spellings and n not in listed and (k not in rejected or k == own(spellings[n])):
             out.counted.append(k)
             listed.add(n)
     for n in sorted(spellings):
@@ -78,6 +83,6 @@ def plan(spellings: Mapping[str, str], on_list: Iterable[str], counted_in_rank_o
                 (out.counted if target in by_fold else out.bare).append(by_fold.get(target, lemma))
                 listed.add(target)
             continue
-        out.bare.append(name.lower() if fold_case else name)  # 3. uncounted single token
+        out.bare.append(own(name))  # 3. uncounted single token
         listed.add(n)
     return out

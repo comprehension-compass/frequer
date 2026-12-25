@@ -14,7 +14,7 @@ language:
   top_n: 40000  # 2026-12-05 (developer): 40k, as every language
   cutoff: '2026-12-05 developer: 40k for all languages'
   forms_kept: 5
-  append_learnable_names: false  # Honeyeater has no reference/learnable-names/id.json yet
+  append_learnable_names: true  # Honeyeater reference/learnable-names/id.json (reviewed 2026-12-24)
   # Junk rules: as ru (case kept, names by the release's PROPN verdict). The citation rule exempts verbs with a
   # prefix, which the text may write mostly in the di- passive (diterbitkan -> menerbitkan). No accent merges.
   junk:
@@ -24,9 +24,10 @@ language:
     fragment_finals: ''
     max_length: 30
     propn_evidence: tag
-    review_top: 40500
+    review_top: 41000
     review_multi_flag: true
     number_rule: true
+    names_final: true
 # py3langid calls 4% of the Indonesian lines Malay (22 read: ordinary Indonesian); HPLT has already labelled
 # each segment ind_Latn.
 hygiene:
