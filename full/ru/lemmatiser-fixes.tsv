@@ -2,6 +2,7 @@ lemma	correct	category	frequency	pos	forms	reason
 Том	тот	inflected-or-misfiled	173969	PROPN	"{""том"": 122131, ""тома"": 26993, ""тому"": 16708}"	"most forms are the pronoun in в том / к тому (тот, neuter то); the noun том ""volume"" and the name Tom are the minority, logged (was drop: first name; examples absent, forms том/тома are mostly the common noun ""volume"" but the lemma as written is the name)"
 р	ров	cut-off	16632	NOUN	"{""ра"": 3885, ""р"": 2993, ""рн"": 2255}"	ров is the largest reading (567, vs рама 491 and ром 333); р is a fragment
 ванный	ванная	inflected-or-misfiled	14322	ADJ	"{""ванны"": 7912, ""ванных"": 2371, ""ванная"": 1436}"	forms are mostly the noun ванная/ванны; lemma ванная is the standard noun
+исковый	исковой	adjective-ending	14203	ADJ	"{""исковые"": 3917, ""исковых"": 3485, ""исковое"": 2437}"	wrong ending; the dictionary form is in -ой (was keep)
 надежность	надёжность	yo-missing	13479	NOUN	"{""надежность"": 11060, ""надежностью"": 2419}"	missing ё
 принятый	принять	verb-form	13385	ADJ	"{""принято"": 13377, ""принятных"": 2, ""принятыи"": 1}"	"only ""принято"", a participle form of the verb"
 плена	плёнка	inflected-or-misfiled	12583	NOUN	"{""пленки"": 7301, ""пленкой"": 5226, ""пленочка"": 54}"	"broken lemma; the forms belong to ""плёнка"""
@@ -18,6 +19,7 @@ lemma	correct	category	frequency	pos	forms	reason
 Пол	пол	common-word-capitalised	8660	PROPN	"{""пол"": 7836, ""пола"": 813, ""полу"": 11}"	common word (floor, sex) tagged as a name
 Зенит	зенит	common-word-capitalised	8509	PROPN	"{""зенита"": 4384, ""зенит"": 4119, ""зениту"": 4}"	capitalised common word used as a club/company name (was drop: sports club and company in examples)
 Марк	марка	inflected-or-misfiled	8344	PROPN	"{""марк"": 4365, ""марка"": 3183, ""марком"": 396}"	majority of forms are марка (stamp, brand), not the name (was drop: first name)
+купли-продажа	купля-продажа	inflected-or-misfiled	7952	NOUN	"{""купли-продажи"": 7945, ""купли-продаже"": 4, ""купли-продаж"": 2}"	genitive first half (was keep)
 подвесный	подвесной	adjective-ending	7796	ADJ	"{""подвесные"": 2051, ""подвесной"": 2050, ""подвесных"": 1215}"	wrong ending; dictionary form is подвесной (was keep: standard dictionary adjective lemma)
 объемный	объёмный	yo-missing	7398	ADJ	"{""объемный"": 1737, ""объемная"": 1242, ""объемного"": 932}"	е spelling of объёмный
 желть	жёлтый	inflected-or-misfiled	7379	ADJ	"{""желтого"": 4264, ""желтая"": 1541, ""желтую"": 764}"	broken lemma made from forms of жёлтый
@@ -35,6 +37,7 @@ lemma	correct	category	frequency	pos	forms	reason
 СПб	Санкт-Петербург	inflected-or-misfiled	6600	PROPN	"{""спб"": 6569, ""спбу"": 26, ""спбс"": 2}"	abbreviated place name
 швы	шов	inflected-or-misfiled	6494	NOUN	"{""швы"": 6494}"	plural form
 Надежда	надежда	common-word-capitalised	6486	PROPN	"{""надежда"": 4566, ""надежды"": 1399, ""надежду"": 310}"	wrongly capitalised common word (was keep: common sense надежда shows in the examples (was drop: examples show a person's name; common word is filed as lower-case надежда))
+заводский	заводской	adjective-ending	6371	ADJ	"{""заводских"": 1544, ""заводского"": 1290, ""заводские"": 1022}"	wrong ending; the dictionary form is in -ой (was keep)
 антенный	антенна	inflected-or-misfiled	6024	NOUN	"{""антенны"": 3184, ""антенна"": 1260, ""антенной"": 597}"	the forms are the noun антенна
 надежный	надёжный	yo-missing	5861	ADJ	"{""надежная"": 3933, ""надежнее"": 1150, ""надежны"": 385}"	missing ё
 изложенный	изложить	verb-form	5860	ADJ	"{""изложенного"": 3231, ""изложенное"": 1062, ""изложенной"": 381}"	"participle that only says what was done (""с учётом изложенного"")"
@@ -108,6 +111,7 @@ lemma	correct	category	frequency	pos	forms	reason
 Характеристики	характеристика	inflected-or-misfiled	3070	PROPN	"{""характеристики"": 3068, ""характеристиках"": 2}"	capitalised plural
 гост	ГОСТ	case	3069	NOUN	"{""госту"": 1049, ""гостам"": 374, ""гост"": 331}"	one word in two spellings; kept as the lemmatiser writes it most often (was keep)
 ВСЕ	все	common-word-capitalised	3065	PROPN	"{""все"": 3065}"	all-caps, no examples; plain reading все (not всё, but the written form is все) (was merge:весь: capitalised pronoun все; все is not всё)
+отварный	отварной	adjective-ending	3021	ADJ	"{""отварной"": 588, ""отварные"": 414, ""отварная"": 402}"	wrong ending; the dictionary form is in -ой (was keep)
 Роза	роза	common-word-capitalised	3015	PROPN	"{""роза"": 1809, ""розы"": 1137, ""розой"": 63}"	common word with everyday sense, flower; capitalised by tagger (was drop: written forms are only роза/розой (no розы/розу), which points to the first name; the flower is filed under роза)
 плат	платье	cut-off	2999	NOUN	"{""платьев"": 1611, ""плат"": 897, ""платах"": 269}"	платьев is the largest share; log плата and плат (was merge:плата: majority form is плата)
 включённый	включить	verb-form	2997	VERB	"{""включенной"": 742, ""включенным"": 717, ""включенный"": 524}"	participle under its verb (держать включённым)
@@ -130,6 +134,7 @@ lemma	correct	category	frequency	pos	forms	reason
 жилищно-коммунальний	жилищно-коммунальный	adjective-ending	2808	ADJ	"{""жилищно-коммунального"": 2781, ""жилищно-коммунальной"": 26, ""жилищно-коммунальному"": 1}"	misspelt ending
 льный	лён	inflected-or-misfiled	2783	ADJ	"{""льна"": 2666, ""льном"": 28, ""льны"": 24}"	cut-off fragment; forms are mostly льна/лен
 нормативно-правовый	нормативно-правовой	adjective-ending	2769	ADJ	"{""нормативно-правовых"": 883, ""нормативно-правовой"": 442, ""нормативно-правовыми"": 340}"	Misformed lemma ending (was keep: real hyphenated adjective, standard lemma)
+складный	складной	adjective-ending	2763	ADJ	"{""складные"": 811, ""складная"": 575, ""складных"": 321}"	wrong ending; the dictionary form is in -ой (was keep)
 четкость	чёткость	yo-missing	2744	NOUN	"{""четкость"": 1295, ""четкости"": 1156, ""четкостью"": 293}"	е spelling of the listed ё lemma
 Любовь	любовь	common-word-capitalised	2723	PROPN	"{""любовь"": 2722, ""любовь-то"": 1}"	forms are all lower-case common noun (was keep: common word любовь (capitalised variant) with everyday sense; all forms lower-case)
 печеночный	печёночный	yo-missing	2702	ADJ	"{""печеночная"": 909, ""печеночной"": 604, ""печеночных"": 522}"	missing ё
@@ -279,6 +284,7 @@ lemma	correct	category	frequency	pos	forms	reason
 пирожный	пирожное	inflected-or-misfiled	1651	ADJ	"{""пирожных"": 709, ""пирожное"": 508, ""пирожными"": 186}"	forms are the lexicalised noun пирожное, not an adjective
 шелк	шёлк	yo-missing	1648	NOUN	"{""шелк"": 1527, ""шелком"": 119, ""шелке"": 2}"	missing ё
 Пасхи	Пасха	inflected-or-misfiled	1645	PROPN	"{""пасхи"": 1645}"	holiday in the genitive, capital kept
+гражданско-правовый	гражданско-правовой	adjective-ending	1644	ADJ	"{""гражданско-правовых"": 620, ""гражданско-правовые"": 302, ""гражданско-правовым"": 196}"	wrong ending; the dictionary form is in -ой (was keep)
 Устав	устав	common-word-capitalised	1643	PROPN	"{""устава"": 1330, ""уставом"": 307, ""уставу"": 6}"	common noun (charter) mistagged as a name
 сваренный	сварить	verb-form	1642	ADJ	"{""сваренные"": 422, ""сваренный"": 337, ""сваренных"": 183}"	participle under its verb
 Чтобы	чтобы	common-word-capitalised	1637	SCONJ	"{""чтобы"": 1636, ""чтобы-то"": 1}"	Wrongly capitalised conjunction
@@ -323,12 +329,14 @@ lemma	correct	category	frequency	pos	forms	reason
 рождество	Рождество	case	1496	NOUN	"{""рождество"": 1054, ""рождества"": 214, ""рождеством"": 135}"	The holiday is capitalised
 таково	таков	inflected-or-misfiled	1487	ADV	"{""таково"": 1373, ""таковом"": 113, ""таково-то"": 1}"	Neuter short form of таков
 Тверская	тверской	inflected-or-misfiled	1481	ADJ	"{""тверская"": 1007, ""тверской"": 263, ""тверскую"": 211}"	capitalised adjective from Тверь
+организационно-правовый	организационно-правовой	adjective-ending	1480	ADJ	"{""организационно-правовой"": 568, ""организационно-правовых"": 449, ""организационно-правовые"": 201}"	wrong ending; the dictionary form is in -ой (was keep)
 надежен	надёжный	inflected-or-misfiled	1480	ADJ	"{""надежен"": 668, ""надежны"": 666, ""надежна"": 146}"	Short form with missing ё
 Ко	к	inflected-or-misfiled	1479	PROPN	"{""ко"": 1278, ""коу"": 110, ""коа"": 31}"	mostly ко, the variant of the preposition к
 костра	костёр	inflected-or-misfiled	1468	NOUN	"{""костре"": 760, ""костры"": 661, ""кострова"": 31}"	Forms and examples are костёр
 спб	Санкт-Петербург	inflected-or-misfiled	1464	NOUN	"{""спб"": 1464}"	abbreviated place name, rule 10
 помета	помёт	inflected-or-misfiled	1455	NOUN	"{""помет"": 609, ""помета"": 574, ""помете"": 159}"	Forms and examples are помёт written without ё
 опасно	опасный	inflected-or-misfiled	1453	ADV	"{""опасно"": 647, ""опаснее"": 494, ""опасна"": 307}"	Comparative опаснее goes under the positive adjective
+окружный	окружной	adjective-ending	1449	ADJ	"{""окружных"": 481, ""окружная"": 308, ""окружные"": 216}"	wrong ending; the dictionary form is in -ой (was keep)
 Гидра	гидра	common-word-capitalised	1448	PROPN	"{""гидра"": 870, ""гидры"": 304, ""гидру"": 193}"	wrongly capitalised common word (was drop: name (darknet market/mythical figure); low diversity)
 этому	это	inflected-or-misfiled	1448	PRON	"{""этому"": 1434, ""этому-то"": 14}"	dative of the pronoun это
 Гранд	гранд	common-word-capitalised	1447	PROPN	"{""гранд"": 1428, ""гранда"": 18, ""грандом"": 1}"	capitalised common word used as a casino/brand name (was drop: casino brand in the examples)
@@ -341,11 +349,13 @@ lemma	correct	category	frequency	pos	forms	reason
 Напомню	напомнить	participle-or-verb-form	1409	PROPN	"{""напомню"": 1409}"	conjugated verb form
 оптик	оптика	cut-off	1406	NOUN	"{""оптики"": 819, ""оптика"": 219, ""оптику"": 214}"	Majority forms are оптика.
 Этому	этот	inflected-or-misfiled	1390	DET	"{""этому"": 1389, ""этому-то"": 1}"	capitalised dative of этот
+дрожжевый	дрожжевой	adjective-ending	1387	ADJ	"{""дрожжевого"": 393, ""дрожжевое"": 327, ""дрожжевых"": 199}"	wrong ending; the dictionary form is in -ой (was keep)
 щековый	щёковый	yo-missing	1384	ADJ	"{""щековая"": 1005, ""щековые"": 243, ""щековую"": 98}"	ё written without dots
 елочка	ёлочка	yo-missing	1383	NOUN	"{""елочки"": 502, ""елочку"": 426, ""елочка"": 375}"	missing ё
 борд	бордо	cut-off	1381	PROPN	"{""бордо"": 859, ""борда"": 102, ""борд"": 97}"	Majority form is бордо (was keep: established loan (board), with its own plural forms)
 Обед	обед	common-word-capitalised	1380	PROPN	"{""обед"": 1380}"	common noun mistaken for a name
 безвозвратный	безвозвратно	inflected-or-misfiled	1380	ADV	"{""безвозвратно"": 959, ""безвозвратной"": 116, ""безвозвратные"": 67}"	majority form is the adverb, which has its own lemma
+мирский	мирской	adjective-ending	1378	ADJ	"{""мирской"": 342, ""мирских"": 222, ""мирские"": 153}"	wrong ending; the dictionary form is in -ой
 доказанный	доказать	verb-form	1377	ADJ	"{""доказанной"": 282, ""доказанным"": 263, ""доказанный"": 186}"	participle under its verb
 приема-передача	приём-передача	inflected-or-misfiled	1372	NOUN	"{""приема-передачи"": 1371, ""приема-передач"": 1}"	broken lemma; ё is always written
 оплачиваемый	оплачивать	verb-form	1371	ADJ	"{""оплачиваемый"": 613, ""оплачиваемого"": 482, ""оплачиваемая"": 126}"	participle
@@ -388,6 +398,7 @@ lemma	correct	category	frequency	pos	forms	reason
 меньшой	меньший	adjective-ending	1269	ADJ	"{""меньшая"": 682, ""меньшую"": 241, ""меньшие"": 229}"	forms belong to the learner form меньший
 елочный	ёлочный	yo-missing	1267	ADJ	"{""елочные"": 540, ""елочных"": 265, ""елочная"": 128}"	missing ё
 пестрый	пёстрый	yo-missing	1265	ADJ	"{""пестрые"": 355, ""пестрый"": 279, ""пестрых"": 186}"	same word, ё missing
+военно-морский	военно-морской	adjective-ending	1259	ADJ	"{""военно-морских"": 498, ""военно-морские"": 197, ""военно-морском"": 130}"	wrong ending; the dictionary form is in -ой (was keep)
 какая-нибудь	какой-нибудь	inflected-or-misfiled	1258	DET	"{""какая-нибудь"": 1258}"	feminine form (was keep: Real hyphenated word. (was merge:какой-нибудь: feminine form of the lemma какой-нибудь))
 намерить	намеренно	inflected-or-misfiled	1256	VERB	"{""намерено"": 1200, ""намер"": 20, ""намерили"": 7}"	Forms are mostly намерено, chiefly a misspelling of намеренно
 цвёт	цвет	yo-missing	1254	NOUN	"{""цветах"": 1253, ""цвёт"": 1}"	broken ё lemma; the example means colours
@@ -427,6 +438,7 @@ lemma	correct	category	frequency	pos	forms	reason
 сформированный	сформировать	verb-form	1182	ADJ	"{""сформированных"": 334, ""сформированная"": 215, ""сформированным"": 154}"	non-lexicalised participle
 чека	чек	inflected-or-misfiled	1181	NOUN	"{""чеке"": 580, ""чеку"": 196, ""чеки"": 114}"	genitive form
 чё	что	inflected-or-misfiled	1181	PRON	"{""чё"": 1181}"	Colloquial reduced spelling of что (was keep: colloquial pronoun a learner meets; its own function word, not a misspelling)
+риелтор	риэлтор	inflected-or-misfiled	1177	NOUN	"{""риелторов"": 273, ""риелтор"": 242, ""риелторы"": 234}"	one word in two spellings; kept as the lemmatiser writes it most often
 изучаемый	изучать	verb-form	1175	ADJ	"{""изучаемых"": 425, ""изучаемый"": 156, ""изучаемому"": 107}"	participle under its verb
 заемщика	заёмщик	inflected-or-misfiled	1175	NOUN	"{""заемщикам"": 564, ""заемщику"": 301, ""заемщики"": 234}"	oblique case and missing ё
 маркий	марка	inflected-or-misfiled	1175	ADJ	"{""маркой"": 910, ""маркий"": 72, ""маркие"": 45}"	majority form маркой is from марка
@@ -542,6 +554,8 @@ lemma	correct	category	frequency	pos	forms	reason
 Патриот	патриот	common-word-capitalised	960	PROPN	"{""патриот"": 956, ""патриоте"": 3, ""патриотами"": 1}"	capitalised common word used as a model or title name
 трехэтажный	трёхэтажный	yo-missing	959	ADJ	"{""трехэтажный"": 258, ""трехэтажном"": 139, ""трехэтажное"": 136}"	е spelling of a word whose ё lemma is on the list
 припять	Припять	case	959	PROPN	"{""припяти"": 752, ""припять"": 205, ""припятого"": 1}"	place name written in lower case
+междугородный	междугородний	adjective-ending	957	ADJ	"{""междугородных"": 229, ""междугородные"": 204, ""междугородной"": 176}"	one adjective in two forms
+стилевый	стилевой	adjective-ending	956	ADJ	"{""стилевых"": 287, ""стилевое"": 213, ""стилевого"": 132}"	wrong ending; the dictionary form is in -ой (was keep)
 ВУЗ	вуз	common-word-capitalised	954	PROPN	"{""вузе"": 535, ""вуза"": 417, ""вузами"": 2}"	вуз is the dictionary spelling (was keep: acronym used as an ordinary word, listed in the rules)
 какая-либо	какой-либо	inflected-or-misfiled	951	DET	"{""какая-либо"": 951}"	feminine form filed as lemma, so use the masculine
 Щелкните	щёлкнуть	participle-or-verb-form	944	VERB	"{""щелкните"": 944}"	capitalised imperative; dictionary spelling has ё
@@ -550,6 +564,7 @@ lemma	correct	category	frequency	pos	forms	reason
 Всевышнего	Всевышний	inflected-or-misfiled	940	PROPN	"{""всевышнего"": 940}"	oblique form of the name of God, deity keeps as religious vocabulary
 обслуживающий	обслуживать	verb-form	938	ADJ	"{""обслуживающего"": 349, ""обслуживающим"": 204, ""обслуживающую"": 98}"	active participle goes under its verb
 вовлечённый	вовлечь	verb-form	936	VERB	"{""вовлеченных"": 336, ""вовлеченные"": 126, ""вовлеченными"": 112}"	participle that says what was done
+прифронтовый	прифронтовой	adjective-ending	932	ADJ	"{""прифронтовым"": 313, ""прифронтовой"": 220, ""прифронтовых"": 168}"	wrong ending; the dictionary form is in -ой (was keep)
 неземный	неземной	adjective-ending	932	ADJ	"{""неземной"": 271, ""неземное"": 199, ""неземного"": 100}"	Wrong dictionary ending (was keep: standard dictionary lemma, forms written other cases)
 маневренный	манёвренный	yo-missing	929	ADJ	"{""маневренный"": 237, ""маневренная"": 197, ""маневренные"": 118}"	same word, ё missing
 меркурий	Меркурий	case	929	PROPN	"{""меркурия"": 532, ""меркурии"": 90, ""меркурием"": 90}"	Planet or god name wrongly lower-cased (was keep: planet (rule 8))
@@ -560,6 +575,7 @@ lemma	correct	category	frequency	pos	forms	reason
 трибун	трибуна	cut-off	921	NOUN	"{""трибунах"": 646, ""трибунами"": 152, ""трибуна"": 69}"	"forms are mostly трибунах/трибунами (stand); the ""tribune"" reading is the minority"
 паховой	паховый	adjective-ending	921	ADJ	"{""паховой"": 708, ""паховая"": 187, ""паховую"": 16}"	forms are oblique cases of паховый
 изученный	изучить	verb-form	921	ADJ	"{""изученные"": 236, ""изученный"": 145, ""изученными"": 143}"	participle that only says what was done
+поясный	поясной	adjective-ending	919	ADJ	"{""поясной"": 301, ""поясная"": 156, ""поясные"": 82}"	wrong ending; the dictionary form is in -ой (was keep)
 желудочно-кишечной	желудочно-кишечный	adjective-ending	915	ADJ	"{""желудочно-кишечного"": 904, ""желудочно-кишечных"": 11}"	oblique form, lemma is masculine nominative
 смягчающий	смягчать	verb-form	914	ADJ	"{""смягчающими"": 342, ""смягчающим"": 309, ""смягчающий"": 153}"	participle under its verb
 излишк	излишек	inflected-or-misfiled	912	NOUN	"{""излишков"": 873, ""излишкам"": 39}"	oblique plural forms of излишек
@@ -621,6 +637,7 @@ lemma	correct	category	frequency	pos	forms	reason
 колыбельный	колыбельная	inflected-or-misfiled	854	ADJ	"{""колыбельные"": 247, ""колыбельная"": 218, ""колыбельную"": 152}"	forms are the noun колыбельная
 объем	объём	yo-missing	853	NOUN	"{""объемами"": 852, ""объем-то"": 1}"	missing ё
 Альянс	альянс	common-word-capitalised	853	PROPN	"{""альянс"": 853}"	common noun mistaken for a name
+многовековый	многовековой	adjective-ending	853	ADJ	"{""многовековую"": 240, ""многовековая"": 145, ""многовекового"": 98}"	wrong ending; the dictionary form is in -ой (was keep)
 тяжелейший	тяжёлый	adjective-ending	852	ADJ	"{""тяжелейших"": 198, ""тяжелейшие"": 183, ""тяжелейшей"": 124}"	synthetic superlative under the positive adjective
 призывный	призывной	adjective-ending	850	ADJ	"{""призывной"": 409, ""призывная"": 126, ""призывных"": 105}"	examples are conscription use, whose dictionary form is призывной
 приравнить	приравнять	participle-or-verb-form	849	ADJ	"{""приравненные"": 230, ""приравнены"": 126, ""приравненным"": 109}"	non-standard infinitive
@@ -662,6 +679,7 @@ lemma	correct	category	frequency	pos	forms	reason
 какому-либо	какой-либо	inflected-or-misfiled	805	DET	"{""какому-либо"": 805}"	dative form of какой-либо
 мертвый	мёртвый	yo-missing	805	ADJ	"{""мертвое"": 388, ""мертвая"": 183, ""мертвую"": 160}"	missing ё
 истерик	истерика	cut-off	801	NOUN	"{""истерики"": 652, ""истериками"": 77, ""истерикам"": 40}"	genitive plural
+оффшорный	офшорный	inflected-or-misfiled	801	ADJ	"{""оффшорной"": 209, ""оффшорные"": 195, ""оффшорный"": 86}"	one word in two spellings; kept as the lemmatiser writes it most often
 заклепка	заклёпка	yo-missing	800	NOUN	"{""заклепки"": 453, ""заклепок"": 252, ""заклепках"": 43}"	same word, missing ё
 КБР	Кабардино-Балкария	inflected-or-misfiled	799	PROPN	"{""кбр"": 799}"	abbreviation of a region
 каких-нибудь	какой-нибудь	inflected-or-misfiled	798	DET	"{""каких-нибудь"": 798}"	inflected form of a real hyphenated word
@@ -684,6 +702,7 @@ lemma	correct	category	frequency	pos	forms	reason
 чистейший	чистый	adjective-ending	777	ADJ	"{""чистейшей"": 219, ""чистейшего"": 136, ""чистейшее"": 102}"	superlative goes under the positive adjective
 щелкнать	щёлкнуть	participle-or-verb-form	776	VERB	"{""щелкните"": 776}"	misspelled lemma with missing ё; only the imperative щелкните occurs
 карпатский	Карпаты	inflected-or-misfiled	773	ADJ	"{""карпат"": 404, ""карпатских"": 81, ""карпатский"": 54}"	majority form карпат belongs to the place name (was keep: adjective from a major region (Carpathians))
+грязевый	грязевой	adjective-ending	772	ADJ	"{""грязевые"": 349, ""грязевых"": 172, ""грязевого"": 50}"	wrong ending; the dictionary form is in -ой (was keep)
 тормознуть	тормозной	inflected-or-misfiled	772	ADJ	"{""тормозную"": 494, ""тормознул"": 74, ""тормознуть"": 69}"	majority of forms are тормозную
 Джин	джин	common-word-capitalised	770	PROPN	"{""джин"": 672, ""джина"": 63, ""джином"": 28}"	common noun (gin, genie) filed as a name
 подсеть	подсесть	participle-or-verb-form	770	VERB	"{""подсела"": 190, ""подсети"": 171, ""подсели"": 110}"	подсела, подсели and подсел outnumber the noun forms (was keep: majority noun (подсети/подсеть/подсетей); minority подсесть (подсела, подсели) logged for lemmatiser)
@@ -811,9 +830,11 @@ lemma	correct	category	frequency	pos	forms	reason
 вобще	вообще	inflected-or-misfiled	674	ADV	"{""вобще"": 651, ""вобщем"": 14, ""вобще-то"": 8}"	misspelling of вообще
 изменяемый	изменять	verb-form	674	ADJ	"{""изменяемой"": 210, ""изменяемым"": 132, ""изменяемые"": 78}"	passive participle under its verb
 козловый	козёл	inflected-or-misfiled	674	NOUN	"{""козлов"": 282, ""козловой"": 158, ""козловых"": 58}"	majority forms are козлов/козлова, not the crane adjective
+общедомовый	общедомовой	adjective-ending	672	ADJ	"{""общедомового"": 227, ""общедомовых"": 209, ""общедомовым"": 79}"	wrong ending; the dictionary form is in -ой (was keep)
 трехлетний	трёхлетний	yo-missing	672	ADJ	"{""трехлетней"": 275, ""трехлетнюю"": 116, ""трехлетняя"": 104}"	missing ё
 Рис	рис	common-word-capitalised	672	PROPN	"{""рис"": 672}"	common word capitalised
 лавр	лавра	cut-off	672	PROPN	"{""лавра"": 391, ""лавру"": 172, ""лаврик"": 52}"	Most forms (лавра, лавру) and examples are Лавра (monastery); лавр is the minority
+оффшор	офшор	inflected-or-misfiled	672	NOUN	"{""оффшор"": 185, ""оффшоры"": 141, ""оффшора"": 100}"	one word in two spellings; kept as the lemmatiser writes it most often
 декоративно-прикладний	декоративно-прикладной	adjective-ending	669	ADJ	"{""декоративно-прикладного"": 669}"	misspelt ending, written декоративно-прикладного
 удостоверенный	удостоверить	verb-form	669	VERB	"{""удостоверенные"": 97, ""удостоверенной"": 95, ""удостоверен"": 92}"	Participle that only says what was done (was keep: legal terminological adjective (нотариально удостоверенный))
 занимаемый	занимать	verb-form	669	ADJ	"{""занимаемая"": 215, ""занимаемую"": 114, ""занимаемым"": 79}"	Participle that only says what was done
@@ -865,6 +886,7 @@ lemma	correct	category	frequency	pos	forms	reason
 кегль	кегля	inflected-or-misfiled	636	NOUN	"{""кегли"": 171, ""кегль"": 132, ""кеглей"": 98}"	most forms (кегли, кеглей, кегля) belong to кегля; type-size uses are the minority
 носки	носок	inflected-or-misfiled	636	ADV	"{""носки"": 636}"	plain plural filed as an adverb
 теза	тёзка	inflected-or-misfiled	635	NOUN	"{""тез"": 330, ""тезка"": 152, ""тезку"": 38}"	Forms тезка, тезку, тезкой, тезке are тёзка misfiled
+уикенд	уик-энд	inflected-or-misfiled	635	NOUN	"{""уикенд"": 430, ""уикенда"": 153, ""уикендов"": 17}"	one word in two spellings; kept as the lemmatiser writes it most often
 Рок	рок	common-word-capitalised	634	PROPN	"{""рок"": 618, ""роком"": 15, ""роке"": 1}"	common word (rock music, fate)
 смотрящий	смотреть	verb-form	634	VERB	"{""смотрящего"": 167, ""смотрящий"": 135, ""смотрящие"": 106}"	"plain participle in the examples; noun use is criminal slang (was keep: lexicalised noun смотрящий (""overseer""); 2 of 3 examples are the noun)"
 Ханты-Мансийского	ханты-мансийский	inflected-or-misfiled	634	ADJ	"{""ханты-мансийского"": 634}"	genitive form; adjective from a major region
@@ -897,6 +919,7 @@ lemma	correct	category	frequency	pos	forms	reason
 общем	общий	inflected-or-misfiled	615	NOUN	"{""общем-то"": 615}"	Oblique form of общий, cut from «в общем-то»
 стеснить	стеснённый	inflected-or-misfiled	615	ADJ	"{""стесненных"": 287, ""стеснены"": 75, ""стесненные"": 53}"	forms are the quality adjective («стеснённые условия»)
 жестче	жёсткий	inflected-or-misfiled	613	ADV	"{""жестче"": 612, ""пожестче"": 1}"	Сравнительная степень
+приточно-вытяжный	приточно-вытяжной	adjective-ending	612	ADJ	"{""приточно-вытяжной"": 278, ""приточно-вытяжная"": 114, ""приточно-вытяжные"": 94}"	wrong ending; the dictionary form is in -ой (was keep)
 Жасмин	жасмин	common-word-capitalised	612	PROPN	"{""жасмин"": 605, ""жасмином"": 7}"	written lower case, common plant word in everyday use (was drop: name in all examples)
 ооочень	очень	inflected-or-misfiled	612	NOUN	"{""ооочень"": 612}"	elongated spelling
 веревочный	верёвочный	yo-missing	612	ADJ	"{""веревочный"": 183, ""веревочной"": 100, ""веревочные"": 99}"	missing ё
@@ -910,6 +933,7 @@ lemma	correct	category	frequency	pos	forms	reason
 березы	берёза	inflected-or-misfiled	606	NOUN	"{""березы"": 606}"	plural written without ё
 застегиваться	застёгиваться	yo-missing	605	VERB	"{""застегиваются"": 438, ""застегиваться"": 38, ""застегивающимся"": 26}"	missing ё
 оби	Обь	inflected-or-misfiled	605	PROPN	"{""оби"": 576, ""обов"": 8, ""обех"": 6}"	Oblique form of the river name
+карате	каратэ	inflected-or-misfiled	605	NOUN	"{""карате"": 593, ""каратеева"": 6, ""каратеев"": 5}"	one word in two spellings; kept as the lemmatiser writes it most often
 начала	начало	inflected-or-misfiled	604	VERB	"{""начала"": 591, ""началу"": 13}"	inflected form; началу can only be the noun
 однимить	один	inflected-or-misfiled	604	ADJ	"{""одними"": 604}"	Garbled lemma from одними
 Авангард	авангард	common-word-capitalised	603	PROPN	"{""авангарда"": 518, ""авангардом"": 85}"	common word; the example is a hybrid name
@@ -963,6 +987,7 @@ lemma	correct	category	frequency	pos	forms	reason
 Вести	весть	participle-or-verb-form	571	PROPN	"{""вести"": 545, ""вестях"": 19, ""вестям"": 5}"	programme title that is also a common word: plural of весть (call 11), not the verb вести (was merge:вести: common word (verb вести or news), not a name; lower case)
 кремлевский	кремлёвский	yo-missing	571	ADJ	"{""кремлевском"": 238, ""кремлевских"": 212, ""кремлевским"": 74}"	е spelling of the ё lemma
 жучка	жучок	inflected-or-misfiled	571	NOUN	"{""жучки"": 325, ""жучка"": 133, ""жучками"": 43}"	oblique form
+флэшка	флешка	inflected-or-misfiled	570	NOUN	"{""флэшки"": 180, ""флэшку"": 175, ""флэшка"": 81}"	one word in two spellings; kept as the lemmatiser writes it most often (was keep)
 осенне-зимние	осенне-зимний	inflected-or-misfiled	569	NOUN	"{""осенне-зимний"": 526, ""осенне-зимние"": 43}"	plural filed as lemma
 Бутов	Бутово	cut-off	569	PROPN	"{""бутово"": 438, ""бутова"": 35, ""бутове"": 33}"	Moscow district filed under a cut-off lemma
 Санкт-Петербургский	санкт-петербургский	common-word-capitalised	568	ADJ	"{""санкт-петербургский"": 320, ""санкт-петербургское"": 176, ""санкт-петербургскому"": 27}"	wrongly capitalised adjective of a well-known city (was keep: Real hyphenated adjective)
@@ -1011,6 +1036,7 @@ lemma	correct	category	frequency	pos	forms	reason
 Фен	фен	common-word-capitalised	548	PROPN	"{""фен"": 520, ""феном"": 26, ""фена"": 2}"	common noun mistaken for a name
 госдеп	Госдеп	case	547	NOUN	"{""госдепе"": 176, ""госдеп"": 166, ""госдепа"": 155}"	Institution name is normally capitalised.
 псовый	пёс	inflected-or-misfiled	545	NOUN	"{""псов"": 410, ""псовых"": 64, ""псовая"": 21}"	псов (102 of 134) is the genitive plural of пёс; the adjective is a small specialist minority
+челюстный	челюстной	adjective-ending	544	ADJ	"{""челюстной"": 156, ""челюстных"": 108, ""челюстного"": 98}"	wrong ending; the dictionary form is in -ой (was keep)
 таврить	Таврия	inflected-or-misfiled	544	PROPN	"{""таврия"": 294, ""таврии"": 198, ""таврию"": 34}"	forms are Таврия, filed under a wrong verb
 давящий	давить	verb-form	543	VERB	"{""давящая"": 129, ""давящей"": 91, ""давящие"": 88}"	participle
 как-будто	как будто	inflected-or-misfiled	542	NOUN	"{""как-будто"": 542}"	"misspelling of the unit ""как будто"""
@@ -1044,6 +1070,7 @@ lemma	correct	category	frequency	pos	forms	reason
 серьезность	серьёзность	yo-missing	529	NOUN	"{""серьезностью"": 528, ""серьезностей"": 1}"	missing ё
 ищущий	искать	verb-form	529	VERB	"{""ищущим"": 182, ""ищущего"": 116, ""ищущая"": 51}"	participle under its verb
 волок	Волочёк	inflected-or-misfiled	529	PROPN	"{""волок"": 103, ""волоком"": 92, ""волочек"": 71}"	town forms (79) outnumber волок/волоком (48), and the examples show Вышний Волочёк
+он-то	он	inflected-or-misfiled	528	PART	"{""он-то"": 528}"	pronoun with the particle -то, like они-то (was keep)
 прихожий	прихожая	inflected-or-misfiled	528	ADJ	"{""прихожих"": 395, ""прихожие"": 129, ""прихожий"": 4}"	forms are almost all the noun прихожая (hallway)
 Олимп	олимп	common-word-capitalised	528	PROPN	"{""олимпа"": 348, ""олимп"": 95, ""олимпе"": 50}"	Same word, the figurative sense coming from the mountain; the twin is more frequent (1,992 vs 528) (was pending-names: mountain name; the figurative use is still the name)
 начес	начёс	yo-missing	526	NOUN	"{""начесом"": 317, ""начес"": 184, ""начесы"": 18}"	same word, missing ё
@@ -1138,6 +1165,7 @@ lemma	correct	category	frequency	pos	forms	reason
 Ком	ком	common-word-capitalised	482	PROPN	"{""ком"": 471, ""кома"": 8, ""комом"": 3}"	common noun (lump) tagged as a name
 обтянутый	обтянуть	verb-form	482	ADJ	"{""обтянутый"": 223, ""обтянутые"": 130, ""обтянутыми"": 32}"	participle that only says what was done
 ХАРАКТЕРИСТИКИ	характеристика	inflected-or-misfiled	481	PROPN	"{""характеристики"": 481}"	common plural word in caps, heading
+фэн-шуй	фен-шуй	inflected-or-misfiled	481	NOUN	"{""фэн-шуй"": 481}"	one word in two spellings; kept as the lemmatiser writes it most often (was keep)
 разъем	разъём	yo-missing	481	NOUN	"{""разъемами"": 481}"	missing ё
 чтото	что-то	inflected-or-misfiled	481	NOUN	"{""чтото"": 481}"	misspelling
 НУЖНО	нужно	common-word-capitalised	481	PROPN	"{""нужно"": 481}"	all-caps spelling of a learner form
@@ -1160,6 +1188,7 @@ lemma	correct	category	frequency	pos	forms	reason
 Па	па	common-word-capitalised	475	PROPN	"{""па"": 475}"	capitalised form of the dictionary word па (dance step) (was drop: fragment/abbreviation, no evidence)
 шестеренка	шестерёнка	yo-missing	474	NOUN	"{""шестеренки"": 303, ""шестеренок"": 146, ""шестеренкой"": 25}"	missing ё
 Классик	классик	common-word-capitalised	473	PROPN	"{""классик"": 473}"	common noun mistagged PROPN
+ярко-зеленый	ярко-зелёный	yo-missing	473	ADJ	"{""ярко-зеленый"": 100, ""ярко-зеленые"": 92, ""ярко-зеленого"": 78}"	missing ё (was keep)
 заклепк	заклепка	cut-off	472	NOUN	"{""заклепками"": 434, ""заклепки"": 31, ""заклепкам"": 7}"	cut-off noun lemma
 самоклеться	самоклеющийся	verb-form	472	VERB	"{""самоклеющейся"": 197, ""самоклеющиеся"": 117, ""самоклеющуюся"": 61}"	non-existent verb; the forms belong to the adjectival participle
 запишитесь	записаться	verb-form	471	VERB	"{""запишитесь"": 471}"	imperative of a -ся verb
@@ -1203,6 +1232,7 @@ lemma	correct	category	frequency	pos	forms	reason
 девченка	девчонка	inflected-or-misfiled	458	NOUN	"{""девченки"": 188, ""девченок"": 98, ""девченка"": 89}"	misspelling
 того	то	inflected-or-misfiled	458	NOUN	"{""тогo"": 375, ""того"": 66, ""того,-"": 4}"	genitive of то, typed with Latin letters
 докладный	докладная	inflected-or-misfiled	457	ADJ	"{""докладной"": 133, ""докладная"": 118, ""докладные"": 93}"	the real word is the substantivised noun (was keep: standard dictionary adjective lemma (докладная записка))
+международно-правовый	международно-правовой	adjective-ending	457	ADJ	"{""международно-правовых"": 149, ""международно-правовые"": 132, ""международно-правовое"": 38}"	wrong ending; the dictionary form is in -ой (was keep)
 стегать	стёганый	inflected-or-misfiled	456	ADJ	"{""стеганые"": 118, ""стеганого"": 60, ""стеганный"": 48}"	forms are mostly the adjective стёганый
 щёлок	щёлка	inflected-or-misfiled	456	NOUN	"{""щелку"": 153, ""щелки"": 139, ""щелок"": 69}"	majority forms belong to щёлка
 разъемный	разъёмный	yo-missing	455	ADJ	"{""разъемная"": 87, ""разъемный"": 79, ""разъемным"": 69}"	missing ё
@@ -1224,11 +1254,13 @@ lemma	correct	category	frequency	pos	forms	reason
 веб-камер	веб-камера	cut-off	449	NOUN	"{""веб-камеры"": 121, ""веб-камер"": 112, ""веб-камера"": 80}"	oblique form lemma, nominative singular
 Данным	данный	inflected-or-misfiled	449	ADJ	"{""данным"": 449}"	wrongly capitalised oblique form
 иваново	Иваново	case	449	ADV	"{""иваново"": 262, ""иванов"": 53, ""иванова"": 51}"	Lower-cased city name. (was pending-names: place name)
+декоративно-прикладный	декоративно-прикладной	adjective-ending	449	ADJ	"{""декоративно-прикладного"": 174, ""декоративно-прикладное"": 106, ""декоративно-прикладному"": 68}"	wrong ending; the dictionary form is in -ой (was keep)
 Горлов	Горловка	cut-off	449	PROPN	"{""горловка"": 230, ""горловку"": 116, ""горлов"": 57}"	majority of forms are the city Горловка
 нарубленный	нарубить	verb-form	448	ADJ	"{""нарубленной"": 90, ""нарубленный"": 80, ""нарубленную"": 78}"	non-lexicalised passive participle; it goes under its verb
 вволь	вволю	inflected-or-misfiled	448	NOUN	"{""вволю"": 285, ""вво"": 163}"	broken lemma of the adverb; вво is a cut-off fragment (was keep: real adverb (вволю written); standard form вволю, but вволь is dictionary-listed)
 простынуть	простыня	inflected-or-misfiled	448	NOUN	"{""простынь"": 333, ""простыла"": 59, ""простыли"": 28}"	majority form простынь belongs to простыня
 наработок	наработка	inflected-or-misfiled	448	NOUN	"{""наработками"": 298, ""наработок"": 128, ""наработка"": 16}"	genitive plural taken as the lemma
+уголовно-правовый	уголовно-правовой	adjective-ending	447	ADJ	"{""уголовно-правового"": 154, ""уголовно-правовых"": 125, ""уголовно-правовые"": 62}"	wrong ending; the dictionary form is in -ой (was keep)
 противоотечный	противоотёчный	yo-missing	447	ADJ	"{""противоотечное"": 146, ""противоотечным"": 125, ""противоотечные"": 66}"	missing ё, same word
 канна	Канны	inflected-or-misfiled	447	PROPN	"{""канн"": 182, ""канны"": 81, ""канне"": 58}"	Mostly forms of the city Cannes
 реп	репа	cut-off	447	NOUN	"{""репа"": 233, ""репо"": 115, ""репс"": 40}"	mixed lemma; репа is the majority word
@@ -1242,6 +1274,7 @@ lemma	correct	category	frequency	pos	forms	reason
 завода-изготовитель	завод-изготовитель	inflected-or-misfiled	445	NOUN	"{""завода-изготовителя"": 445}"	oblique case of a real hyphenated compound
 исследованный	исследовать	verb-form	445	ADJ	"{""исследованные"": 119, ""исследованными"": 110, ""исследованным"": 89}"	non-lexicalised participle
 заявлить	заявить	participle-or-verb-form	445	VERB	"{""заявлена"": 362, ""заявл"": 71, ""заявленым"": 6}"	non-existent verb form
+мы-то	мы	inflected-or-misfiled	444	PART	"{""мы-то"": 444}"	pronoun with the particle -то, like они-то (was keep)
 георгина	георгин	inflected-or-misfiled	444	NOUN	"{""георгины"": 285, ""георгина"": 67, ""георгинами"": 40}"	Feminine variant of the same flower name
 Орды	орда	inflected-or-misfiled	444	PROPN	"{""орды"": 444}"	plural of the common noun
 напать	напасть	participle-or-verb-form	444	VERB	"{""напавшего"": 157, ""напавший"": 78, ""напав"": 50}"	broken lemma; напавший belongs to напасть
@@ -1354,11 +1387,13 @@ lemma	correct	category	frequency	pos	forms	reason
 колличество	количество	inflected-or-misfiled	412	NOUN	"{""колличество"": 254, ""колличества"": 64, ""колличестве"": 40}"	misspelling
 подводящий	подводить	verb-form	412	VERB	"{""подводящий"": 116, ""подводящего"": 71, ""подводящие"": 65}"	participle of подводить (was keep: terminological adjective (подводящие упражнения, подводящий провод))
 ОРС	Орск	inflected-or-misfiled	412	PROPN	"{""орска"": 215, ""орс"": 60, ""орси"": 55}"	Majority of forms are the city Орск
+куннилингус	кунилингус	inflected-or-misfiled	412	NOUN	"{""куннилингус"": 341, ""куннилингуса"": 38, ""куннилингусом"": 19}"	one word in two spellings; kept as the lemmatiser writes it most often
 КЧР	Карачаево-Черкесия	inflected-or-misfiled	411	PROPN	"{""кчр"": 411}"	place-names review 2026-12-03: oblique or cut form of Карачаево-Черкесия
 Линь	линь	common-word-capitalised	411	PROPN	"{""линь"": 411}"	common word (fish) tagged as a name (was drop: probably a surname, no examples to settle it, low diversity)
 Открыт	открыть	participle-or-verb-form	411	ADJ	"{""открыт"": 411}"	"capitalised short passive participle (""Открыт набор""), so it goes under the verb"
 семга	сёмга	yo-missing	411	NOUN	"{""семга"": 259, ""семгой"": 150, ""семги"": 2}"	ё-twin, same word
 скуп	скупой	cut-off	411	NOUN	"{""скупо"": 149, ""скуп"": 130, ""скупы"": 72}"	short form of the adjective
+хештег	хэштег	inflected-or-misfiled	411	NOUN	"{""хештегом"": 108, ""хештеги"": 77, ""хештег"": 72}"	one word in two spellings; kept as the lemmatiser writes it most often
 прикорневый	прикорневой	adjective-ending	410	ADJ	"{""прикорневого"": 109, ""прикорневые"": 78, ""прикорневую"": 57}"	wrong ending (was keep: standard dictionary adjective form, texts write inflected forms)
 Руна	руна	common-word-capitalised	410	PROPN	"{""руна"": 293, ""руны"": 89, ""руне"": 19}"	common noun mistaken for a name
 жеребьевка	жеребьёвка	yo-missing	410	NOUN	"{""жеребьевки"": 370, ""жеребьевкой"": 35, ""жеребьевок"": 4}"	missing ё
@@ -1483,6 +1518,7 @@ lemma	correct	category	frequency	pos	forms	reason
 програмка	программка	inflected-or-misfiled	379	NOUN	"{""програмку"": 154, ""програмке"": 89, ""програмка"": 42}"	misspelling
 четкый	чёткий	inflected-or-misfiled	379	ADJ	"{""четкое"": 205, ""четкому"": 174}"	misspelt lemma of чёткий
 Стрелка	стрелка	common-word-capitalised	377	PROPN	"{""стрелка"": 373, ""стрелкой"": 4}"	common noun capitalised, here as a dog's name
+клиновый	клиновой	adjective-ending	377	ADJ	"{""клиновый"": 117, ""клиновых"": 78, ""клинового"": 43}"	wrong ending; the dictionary form is in -ой
 ВУЗа	вуз	inflected-or-misfiled	376	PROPN	"{""вуза"": 376}"	ordinary acronym word, genitive
 подергивание	подёргивание	yo-missing	376	NOUN	"{""подергивания"": 184, ""подергивание"": 113, ""подергиваний"": 32}"	ё is always written
 сплит-систем	сплит-система	cut-off	376	NOUN	"{""сплит-система"": 166, ""сплит-системы"": 109, ""сплит-систем"": 51}"	cut-off lemma of a feminine noun
@@ -1503,9 +1539,11 @@ lemma	correct	category	frequency	pos	forms	reason
 разотрить	растереть	participle-or-verb-form	373	VERB	"{""разотрите"": 373}"	broken lemma; разотрите is the standard imperative of растереть
 увядший	увянуть	verb-form	373	ADJ	"{""увядшие"": 168, ""увядших"": 60, ""увядшей"": 34}"	participle under its verb
 Иона	ион	inflected-or-misfiled	373	PROPN	"{""иона"": 250, ""ионы"": 113, ""иону"": 6}"	forms ионы/иона are the common word ион, majority reading
+сюжетно-ролевый	сюжетно-ролевой	adjective-ending	372	ADJ	"{""сюжетно-ролевые"": 168, ""сюжетно-ролевых"": 137, ""сюжетно-ролевая"": 52}"	wrong ending; the dictionary form is in -ой (was keep)
 гравер	гравёр	yo-missing	372	NOUN	"{""гравер"": 158, ""гравера"": 98, ""граверов"": 38}"	missing ё
 ПРОСТО	просто	common-word-capitalised	371	PROPN	"{""просто"": 371}"	common adverb in caps
 Пирсинг	пирсинг	common-word-capitalised	371	PROPN	"{""пирсингом"": 200, ""пирсинг"": 171}"	wrongly capitalised common noun (was keep: established loan, ordinary word)
+тканевой	тканевый	adjective-ending	371	ADJ	"{""тканевую"": 133, ""тканевой"": 127, ""тканевых"": 37}"	one adjective in two forms (was keep)
 щечка	щёчка	yo-missing	371	NOUN	"{""щечки"": 298, ""щечках"": 34, ""щечками"": 28}"	missing ё
 ип	ИП	case	371	ADP	"{""ип"": 361, ""ипы"": 4, ""ипов"": 2}"	abbreviation in lower case (was keep: ИП is an everyday acronym (rule 6))
 терн	тёрн	yo-missing	371	NOUN	"{""терне"": 118, ""терн"": 88, ""терна"": 67}"	missing ё
@@ -1529,6 +1567,8 @@ lemma	correct	category	frequency	pos	forms	reason
 отожмить	отжать	participle-or-verb-form	366	VERB	"{""отожмите"": 366}"	misspelt lemma; forms are imperative of отжать
 Ежи	ёж	inflected-or-misfiled	366	PROPN	"{""ежи"": 233, ""еж"": 69, ""ежика"": 51}"	plural of ёж, written without ё; also Polish name but plural forms dominate
 избирательная комиссия	Избирательная комиссия	case	366	NOUN	"{""избирательной комиссии"": 366}"	Same term, with only the form «избирательной комиссии» split off here; the twin is more frequent (976 vs 366)
+кислотно-щелочный	кислотно-щелочной	adjective-ending	365	ADJ	"{""кислотно-щелочной"": 219, ""кислотно-щелочное"": 45, ""кислотно-щелочного"": 44}"	wrong ending; the dictionary form is in -ой (was keep)
+верхнечелюстный	верхнечелюстной	adjective-ending	365	ADJ	"{""верхнечелюстной"": 181, ""верхнечелюстных"": 90, ""верхнечелюстного"": 29}"	wrong ending; the dictionary form is in -ой (was keep)
 Западно-Сибирской	западно-сибирский	inflected-or-misfiled	365	ADJ	"{""западно-сибирского"": 318, ""западно-сибирском"": 29, ""западно-сибирской"": 17}"	oblique form of an adjective from a major region
 темно-коричневой	тёмно-коричневый	inflected-or-misfiled	365	ADJ	"{""темно-коричневого"": 267, ""темно-коричневым"": 43, ""темно-коричневую"": 32}"	oblique form written without ё
 административно-правовый	административно-правовой	adjective-ending	364	ADJ	"{""административно-правовых"": 164, ""административно-правовые"": 74, ""административно-правовой"": 40}"	standard masculine form ends in -ой (правовой)
@@ -1571,6 +1611,7 @@ lemma	correct	category	frequency	pos	forms	reason
 Мина	мина	common-word-capitalised	354	PROPN	"{""мина"": 283, ""мину"": 34, ""мине"": 21}"	forms мина/мину/миной are the common noun (mine) or a first name; majority common word
 липецк	Липецк	case	354	NOUN	"{""липецке"": 160, ""липецк"": 116, ""липецку"": 42}"	city name in lower case (was pending-names: place name)
 овин	овен	inflected-or-misfiled	354	PROPN	"{""овну"": 173, ""овном"": 108, ""овно"": 20}"	овну and овном are forms of the zodiac sign Овен; barn forms are a tiny minority
+уставной	уставный	adjective-ending	354	ADJ	"{""уставной"": 352, ""уставному"": 2}"	one adjective in two forms
 Носик	носик	common-word-capitalised	353	PROPN	"{""носик"": 196, ""носика"": 142, ""носиком"": 8}"	surname that is also an ordinary word (spout, little nose) (was drop: the capitalised lemma is a surname in the examples; lower-case носик is judged separately)
 стеблевый	стеблевой	adjective-ending	352	ADJ	"{""стеблевыми"": 85, ""стеблевые"": 84, ""стеблевой"": 71}"	dictionary form is стеблевой (was keep: standard dictionary adjective)
 Лета	лето	inflected-or-misfiled	352	PROPN	"{""лету"": 205, ""лета"": 133, ""леты"": 12}"	"mostly forms of лето, wrongly capitalised (was keep: capitalised Лету/Леты is the river Lethe (""кануть в Лету"", ""воды Леты""); rule 8 keeps mythical places; lower-case ""на лету""/""к лету"" would have been tagged as nouns)"
@@ -1657,6 +1698,7 @@ lemma	correct	category	frequency	pos	forms	reason
 пенза	Пенза	case	332	NOUN	"{""пенза"": 310, ""пензы"": 18, ""пензу"": 2}"	city name in lower case
 Горка	горка	common-word-capitalised	331	PROPN	"{""горки"": 276, ""горке"": 36, ""горку"": 19}"	common noun (small hill) mistagged
 отверток	отвертка	inflected-or-misfiled	331	NOUN	"{""отвертки"": 198, ""отверток"": 120, ""отвертка"": 13}"	genitive plural
+цукини	цуккини	inflected-or-misfiled	331	NOUN	"{""цукини"": 329, ""цукинь"": 1, ""цукине"": 1}"	one word in two spellings; kept as the lemmatiser writes it most often
 Астрологи	астролог	inflected-or-misfiled	330	PROPN	"{""астрологи"": 330}"	capitalised common plural at heading start
 метаморфоз	метаморфоза	cut-off	330	NOUN	"{""метаморфозы"": 233, ""метаморфоза"": 24, ""метаморфозах"": 22}"	forms are the feminine метаморфоза, not the genitive plural
 БЫЛО	быть	participle-or-verb-form	330	PROPN	"{""было"": 330}"	all-caps form of быть
@@ -1665,6 +1707,7 @@ lemma	correct	category	frequency	pos	forms	reason
 булочный	булочная	inflected-or-misfiled	329	ADJ	"{""булочную"": 96, ""булочная"": 82, ""булочных"": 73}"	forms and examples are the substantivised noun булочная (bakery)
 котрый	который	inflected-or-misfiled	329	ADJ	"{""котрые"": 103, ""котрый"": 74, ""котрого"": 40}"	misspelling
 короткошерстный	короткошёрстный	yo-missing	329	ADJ	"{""короткошерстных"": 104, ""короткошерстная"": 92, ""короткошерстной"": 50}"	ё-twin, same word
+кешбэк	кэшбэк	inflected-or-misfiled	329	NOUN	"{""кешбэк"": 177, ""кешбэка"": 81, ""кешбэком"": 59}"	one word in two spellings; kept as the lemmatiser writes it most often (was keep)
 северо-Кавказский	северо-кавказский	case	328	ADJ	"{""северо-кавказской"": 103, ""северо-кавказский"": 102, ""северо-кавказском"": 97}"	wrongly capitalised hyphenated adjective
 съемник	съёмник	yo-missing	328	NOUN	"{""съемник"": 257, ""съемником"": 61, ""съемниками"": 6}"	missing ё, same word
 трэффик	трафик	inflected-or-misfiled	328	NOUN	"{""трэффика"": 232, ""трэффик"": 42, ""трэффиком"": 40}"	misspelling of трафик
@@ -1736,6 +1779,7 @@ lemma	correct	category	frequency	pos	forms	reason
 зеленка	зелёнка	yo-missing	316	NOUN	"{""зеленкой"": 208, ""зеленки"": 107, ""зеленок"": 1}"	missing ё, same word
 четырехэтажный	четырёхэтажный	yo-missing	316	ADJ	"{""четырехэтажного"": 83, ""четырехэтажный"": 79, ""четырехэтажное"": 70}"	ё-twin, same word
 взаимозачет	взаимозачёт	yo-missing	316	NOUN	"{""взаимозачета"": 89, ""взаимозачет"": 88, ""взаимозачетов"": 60}"	missing ё (was keep: real noun; lemma is the nominative)
+полувековый	полувековой	adjective-ending	316	ADJ	"{""полувековой"": 166, ""полувековую"": 48, ""полувекового"": 32}"	wrong ending; the dictionary form is in -ой (was keep)
 Дев	дева	inflected-or-misfiled	316	PROPN	"{""дев"": 218, ""деву"": 89, ""девами"": 9}"	case forms of дева
 Бока	бок	inflected-or-misfiled	316	PROPN	"{""бока"": 195, ""бокова"": 91, ""боки"": 8}"	majority form бока belongs to бок
 обертывание	обёртывание	yo-missing	315	NOUN	"{""обертываний"": 197, ""обертыванием"": 46, ""обертывании"": 29}"	same word, ё missing
@@ -1755,9 +1799,11 @@ lemma	correct	category	frequency	pos	forms	reason
 сложнее	сложный	inflected-or-misfiled	313	ADJ	"{""сложнее"": 313}"	comparative, not one of the learner forms
 неплатежеспособный	неплатёжеспособный	yo-missing	313	ADJ	"{""неплатежеспособным"": 106, ""неплатежеспособных"": 67, ""неплатежеспособными"": 28}"	missing ё
 перезарядить	перезаряд	inflected-or-misfiled	313	NOUN	"{""перезаряда"": 102, ""перезарядить"": 100, ""перезаряд"": 51}"	two words; noun forms (118) outnumber verb forms (84)
+она-то	она	inflected-or-misfiled	312	PRON	"{""она-то"": 312}"	pronoun with the particle -то, like они-то (was keep)
 повлекший	повлечь	verb-form	312	VERB	"{""повлекшие"": 186, ""повлекший"": 53, ""повлекшая"": 26}"	participle under its verb
 гиревый	гиревой	adjective-ending	312	ADJ	"{""гиревому"": 128, ""гиревой"": 76, ""гиревого"": 38}"	dictionary form is гиревой (was keep: standard dictionary adjective lemma (гиревой sport); lemma spelling in -ый per guide)
 Слов	слово	inflected-or-misfiled	312	PROPN	"{""слов"": 312}"	genitive plural of слово mistaken for a name
+зэк	зек	inflected-or-misfiled	312	NOUN	"{""зэк"": 72, ""зэков"": 65, ""зэка"": 64}"	one word in two spellings; kept as the lemmatiser writes it most often
 пылающий	пылать	verb-form	311	VERB	"{""пылающий"": 89, ""пылающие"": 47, ""пылающими"": 45}"	participle under its verb
 обьект	объект	inflected-or-misfiled	311	NOUN	"{""обьектов"": 91, ""обьект"": 72, ""обьекта"": 46}"	misspelling
 щелкать	щёлкать	yo-missing	311	VERB	"{""щелкаем"": 139, ""щелкают"": 77, ""щелкаете"": 25}"	same word, missing ё
@@ -1879,6 +1925,7 @@ lemma	correct	category	frequency	pos	forms	reason
 Козерога	козерог	inflected-or-misfiled	291	PROPN	"{""козероге"": 164, ""козероги"": 105, ""козерога"": 21}"	zodiac sign filed under an oblique form
 Прямой эфир	прямой эфир	common-word-capitalised	291	NOUN	"{""прямой эфир"": 291}"	wrongly capitalised unit
 женщин-предприниматель	женщина-предприниматель	inflected-or-misfiled	290	NOUN	"{""женщин-предпринимателей"": 290}"	broken lemma from plural genitive
+ты-то	ты	inflected-or-misfiled	290	PRON	"{""ты-то"": 290}"	pronoun with the particle -то, like они-то (was keep)
 никчемный	никчёмный	yo-missing	290	ADJ	"{""никчемный"": 83, ""никчемным"": 50, ""никчемная"": 36}"	ё spelling никчёмный is on the list; same word
 зовться	зваться	verb-form	290	VERB	"{""зовется"": 290}"	forms of зваться; broken lemma
 отключающий	отключать	verb-form	290	ADJ	"{""отключающая"": 83, ""отключающей"": 55, ""отключающего"": 32}"	participle that only says what the thing does (was keep: terminological adjective (отключающая способность, rule 13))
@@ -1989,6 +2036,7 @@ lemma	correct	category	frequency	pos	forms	reason
 Нью-Йоркский	нью-йоркский	common-word-capitalised	271	ADJ	"{""нью-йоркской"": 176, ""нью-йоркский"": 69, ""нью-йоркским"": 11}"	adjective from a well-known city, written lower case as a lemma
 лежкость	лёжкость	yo-missing	271	NOUN	"{""лежкость"": 159, ""лежкостью"": 73, ""лежкости"": 39}"	missing ё
 санузл	санузел	inflected-or-misfiled	270	NOUN	"{""санузлами"": 156, ""санузлах"": 106, ""санузлам"": 8}"	oblique forms of санузел
+Хеллоуин	Хэллоуин	inflected-or-misfiled	270	PROPN	"{""хеллоуин"": 155, ""хеллоуина"": 73, ""хеллоу"": 24}"	one word in two spellings; kept as the lemmatiser writes it most often (was keep)
 естественно-научный	естественнонаучный	inflected-or-misfiled	270	ADJ	"{""естественно-научных"": 62, ""естественно-научного"": 41, ""естественно-научные"": 39}"	Same adjective; the solid twin is more frequent (584 vs 270) (was keep: real hyphenated adjective)
 черствый	чёрствый	yo-missing	270	ADJ	"{""черствый"": 137, ""черствым"": 38, ""черствые"": 28}"	same word, ё spelling
 риэлтерский	риелторский	inflected-or-misfiled	270	ADJ	"{""риэлтерских"": 69, ""риэлтерские"": 53, ""риэлтерской"": 43}"	non-standard spelling (was keep: regular adjective)
@@ -2023,6 +2071,7 @@ lemma	correct	category	frequency	pos	forms	reason
 Феи	фея	inflected-or-misfiled	266	PROPN	"{""феи"": 266}"	plural of common noun фея
 разомнить	размять	participle-or-verb-form	266	VERB	"{""разомните"": 252, ""разомни"": 14}"	non-existent infinitive
 р-не	район	inflected-or-misfiled	265	NOUN	"{""р-не"": 265}"	abbreviation of район
+флэш-память	флеш-память	participle-or-verb-form	265	NOUN	"{""флэш-памяти"": 176, ""флэш-память"": 72, ""флэш-памятью"": 17}"	one word in two spellings; kept as the lemmatiser writes it most often (was keep)
 зубочелюстный	зубочелюстной	adjective-ending	265	ADJ	"{""зубочелюстной"": 164, ""зубочелюстного"": 33, ""зубочелюстных"": 33}"	wrong dictionary ending (was keep: real adjective (dental/maxillofacial), standard lemma; forms written as зубочелюстной (-ой ending), so the citation flag is expected)
 диллер	дилер	inflected-or-misfiled	265	NOUN	"{""диллера"": 81, ""диллером"": 59, ""диллеров"": 44}"	Misspelling
 бундестаг	Бундестаг	case	265	NOUN	"{""бундестаге"": 95, ""бундестага"": 84, ""бундестаг"": 78}"	Same institution; the twin is marginally more frequent (268 vs 265) (was keep: foreign state's top institution)
@@ -2228,6 +2277,7 @@ lemma	correct	category	frequency	pos	forms	reason
 Формула	формула	common-word-capitalised	236	PROPN	"{""формуле"": 217, ""формулой"": 19}"	capitalised common noun (Формула 2)
 Потребитель	потребитель	common-word-capitalised	235	PROPN	"{""потребителя"": 164, ""потребителем"": 57, ""потребителю"": 13}"	common word mistaken for a name
 Ал	алый	inflected-or-misfiled	235	PROPN	"{""ал"": 226, ""алом"": 8, ""алых"": 1}"	forms алом/алым are mostly the adjective; ал is minor
+командно-штабный	командно-штабной	adjective-ending	235	ADJ	"{""командно-штабные"": 70, ""командно-штабных"": 67, ""командно-штабное"": 27}"	wrong ending; the dictionary form is in -ой (was keep)
 заводом-изготовитель	завод-изготовитель	inflected-or-misfiled	235	NOUN	"{""заводом-изготовителем"": 235}"	instrumental form filed as lemma
 приемо-сдаточный	приёмо-сдаточный	yo-missing	235	ADJ	"{""приемо-сдаточных"": 106, ""приемо-сдаточные"": 80, ""приемо-сдаточным"": 16}"	real hyphenated adjective; ё is always written (приём)
 нечеткость	нечёткость	yo-missing	235	NOUN	"{""нечеткость"": 185, ""нечеткости"": 37, ""нечеткостью"": 12}"	Missing ё (was keep: regular noun)
@@ -2249,6 +2299,7 @@ lemma	correct	category	frequency	pos	forms	reason
 четырехдверный	четырёхдверный	yo-missing	233	ADJ	"{""четырехдверный"": 99, ""четырехдверного"": 40, ""четырехдверное"": 30}"	missing ё (was keep: real compound adjective)
 Кол-во	количество	inflected-or-misfiled	233	PROPN	"{""кол-во"": 233}"	abbreviation of an obvious full word
 покруче	крутой	inflected-or-misfiled	233	NOUN	"{""покруче"": 233}"	по- comparative goes under the positive adjective
+маховый	маховой	adjective-ending	233	ADJ	"{""маховые"": 88, ""маховых"": 47, ""маховой"": 28}"	wrong ending; the dictionary form is in -ой
 Металла	металл	inflected-or-misfiled	232	PROPN	"{""металлы"": 229, ""металлу"": 2, ""металле"": 1}"	plural or oblique form of металл
 потраченный	потратить	verb-form	232	ADJ	"{""потраченное"": 231, ""потраченному"": 1}"	passive participle goes under its verb
 бьть	бить	participle-or-verb-form	232	VERB	"{""бьющий"": 62, ""бьющих"": 49, ""бьете"": 44}"	cut-off/misspelled lemma
@@ -2284,6 +2335,7 @@ lemma	correct	category	frequency	pos	forms	reason
 срубленный	срубить	verb-form	229	ADJ	"{""срубленных"": 55, ""срубленные"": 33, ""срубленного"": 31}"	participle under its verb
 оберточный	обёрточный	yo-missing	229	ADJ	"{""оберточной"": 93, ""оберточную"": 62, ""оберточная"": 51}"	missing ё
 пояснично-крестцовий	пояснично-крестцовый	adjective-ending	229	ADJ	"{""пояснично-крестцового"": 222, ""пояснично-крестцовую"": 7}"	misspelt ending
+публично-правовый	публично-правовой	adjective-ending	229	ADJ	"{""публично-правовых"": 117, ""публично-правовые"": 54, ""публично-правовым"": 27}"	wrong ending; the dictionary form is in -ой (was keep)
 Берге	Берген	cut-off	229	PROPN	"{""берген"": 105, ""бергена"": 66, ""бергене"": 41}"	cut-off form of the city name
 гуарань	гуарана	inflected-or-misfiled	229	NOUN	"{""гуараны"": 114, ""гуарана"": 99, ""гуараной"": 7}"	broken lemma for the guarana plant
 приваренный	приварить	verb-form	229	VERB	"{""приварена"": 36, ""приваренными"": 27, ""приваренные"": 26}"	participle that only says what was done
@@ -2344,3 +2396,17 @@ lemma	correct	category	frequency	pos	forms	reason
 всетака	всё-таки	inflected-or-misfiled	223	NOUN	"{""всетаки"": 223}"	misspelling of всё-таки written without the hyphen
 прибывание	пребывание	inflected-or-misfiled	223	NOUN	"{""прибывания"": 125, ""прибывание"": 83, ""прибывании"": 5}"	"the examples all mean ""stay"", so this is a misspelling; прибывание ""arrival"" is rare and not shown (the usual noun is прибытие)"
 дробилка#link	дробилка	inflected-or-misfiled	223	NOUN	"{""дробилка"": 223}"	invented key: дробилка is no registered homograph
+Мор	мор	common-word-capitalised	222	PROPN	"{""мор"": 195, ""мором"": 16, ""море"": 6}"	common word (pestilence), forms мор/мора/мором
+привлекаемый	привлекать	verb-form	222	ADJ	"{""привлекаемые"": 133, ""привлекаемыми"": 64, ""привлекаемая"": 12}"	Participle under its verb
+неподъемный	неподъёмный	yo-missing	222	ADJ	"{""неподъемными"": 54, ""неподъемным"": 52, ""неподъемная"": 42}"	ё is always written; неподъёмный is on the list
+керчь	Керчь	case	222	NOUN	"{""керчь"": 194, ""керчи"": 27, ""керчью"": 1}"	place-names review 2026-12-03: oblique or cut form of Керчь
+Спиид	СПИД	inflected-or-misfiled	222	PROPN	"{""спиид"": 212, ""спиида"": 7, ""спиидом"": 3}"	misspelling of СПИД; the forms спиида/спииду/спиидом follow its declension, an everyday acronym
+Любим	любимый	inflected-or-misfiled	222	PROPN	"{""любим"": 169, ""любима"": 29, ""любимом"": 9}"	short forms of любимый; the name sense is the minority
+слабосоленый	слабосолёный	yo-missing	222	ADJ	"{""слабосоленой"": 71, ""слабосоленая"": 54, ""слабосоленую"": 37}"	missing ё (was keep: real adjective, correct lemma)
+застежкой-молния	застёжка-молния	inflected-or-misfiled	222	NOUN	"{""застежкой-молнией"": 222}"	ё and nominative of застёжка-молния
+изолить	изолировать	participle-or-verb-form	222	VERB	"{""изолят"": 212, ""изольет"": 10}"	broken lemma (forms изолят, изольёт are other words)
+сине-бело-голубый	сине-бело-голубой	adjective-ending	222	ADJ	"{""сине-бело-голубых"": 179, ""сине-бело-голубые"": 18, ""сине-бело-голубым"": 12}"	misspelt adjective ending
+гербер	гербера	cut-off	222	NOUN	"{""герберы"": 143, ""гербера"": 52, ""герберу"": 15}"	dictionary form is гербера
+камуфлировать	камуфлированный	inflected-or-misfiled	222	ADJ	"{""камуфлированный"": 27, ""камуфлированной"": 26, ""камуфлирующий"": 20}"	most forms are the lexicalised adjective (камуфлированный, -ой, -ые); the verb itself is a small minority
+трехзначный	трёхзначный	yo-missing	222	ADJ	"{""трехзначный"": 55, ""трехзначные"": 36, ""трехзначное"": 31}"	missing ё
+саха	Саха	case	222	NOUN	"{""саха"": 167, ""сахо"": 28, ""сахи"": 9}"	Same word split by case; mostly the Yakut self-name or Sakha; stray сах (measure) forms are a minority

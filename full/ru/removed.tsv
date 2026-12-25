@@ -41,6 +41,7 @@
 Павел	14384	PROPN	review-drop		first name	{"павел": 9283, "павла": 4073, "павлом": 626}
 ванный	14322	ADJ	merged	ванная	forms are mostly the noun ванная/ванны; lemma ванная is the standard noun	{"ванны": 7912, "ванных": 2371, "ванная": 1436}
 Трамп	14260	PROPN	review-drop		person surname	{"трамп": 6689, "трампа": 5771, "трампом": 940}
+исковый	14203	ADJ	merged	исковой	wrong ending; the dictionary form is in -ой (was keep)	{"исковые": 3917, "исковых": 3485, "исковое": 2437}
 Республика Беларусь	13991	PROPN	place-drop		Country name	{"республики беларусь": 11568, "республике беларусь": 1441, "республика беларусь": 564}
 Наталья	13964	PROPN	review-drop		first name	{"наталья": 10350, "натальи": 1846, "натальей": 640}
 Ирина	13925	PROPN	review-drop		First name	{"ирина": 9913, "ирины": 2066, "ирине": 618}
@@ -87,6 +88,7 @@
 Марина	8014	PROPN	review-drop		first name	{"марина": 6009, "марины": 1188, "марине": 477}
 Сталин	7990	PROPN	review-drop		person name	{"сталина": 3364, "сталин": 3170, "сталину": 702}
 АПК	7967	PROPN	review-drop		phrase full form with two readings (агропромышленный комплекс, Арбитражный процессуальный кодекс) (was keep: ordinary acronym (агропромышленный комплекс) used as common word)	{"апк": 7967}
+купли-продажа	7952	NOUN	merged	купля-продажа	genitive first half (was keep)	{"купли-продажи": 7945, "купли-продаже": 4, "купли-продаж": 2}
 ок	7859	VERB	review-drop		abbreviation or garble with no examples and more than one reading (was keep: majority reading is the plain particle ок; minority око/оковы forms logged for the lemmatiser)	{"ок": 7238, "оков": 290, "окс": 248}
 Кирилл	7844	PROPN	review-drop		first name	{"кирилл": 4953, "кирилла": 2113, "кириллу": 373}
 Пушкин	7826	PROPN	review-drop		surname of a historical person	{"пушкина": 3790, "пушкин": 2600, "пушкино": 606}
@@ -127,6 +129,7 @@
 Вадим	6483	PROPN	review-drop		first name	{"вадим": 4656, "вадима": 1293, "вадимом": 290}
 РК	6481	PROPN	review-drop		ambiguous acronym, no examples	{"рк": 5975, "рко": 201, "рки": 131}
 пф	6403	PROPN	review-drop		mostly the abbreviation "пп", fragment junk	{"пп": 4318, "пф": 1136, "пфо": 613}
+заводский	6371	ADJ	merged	заводской	wrong ending; the dictionary form is in -ой (was keep)	{"заводских": 1544, "заводского": 1290, "заводские": 1022}
 Саша	6360	PROPN	review-drop		First name	{"саша": 3853, "саши": 779, "саше": 437}
 Людмила	6319	PROPN	review-drop		first name	{"людмила": 4586, "людмилы": 911, "людмиле": 296}
 Вячеслав	6292	PROPN	review-drop		first name	{"вячеслав": 4369, "вячеслава": 1345, "вячеславом": 278}
@@ -224,6 +227,7 @@
 Джек	4371	PROPN	review-drop		first name	{"джек": 2704, "джека": 1046, "джеком": 233}
 допеть	4366	NOUN	review-drop		almost all forms are the abbreviation доп	{"доп": 4304, "допеть": 17, "допе": 11}
 индивидуалка	4350	NOUN	review-drop		sex-ad slang coming from spam text	{"индивидуалки": 3198, "индивидуалок": 620, "индивидуалка": 246}
+два-три	4343	NUM	review-drop		a range made only of number words, like один-два (was keep)	{"два-три": 3082, "две-три": 1051, "двумя-тремя": 210}
 ВК	4316	PROPN	review-drop		website/brand acronym (ВКонтакте)	{"вк": 2997, "вкс": 751, "вко": 342}
 КП	4259	PROPN	review-drop		abbreviation with several readings	{"кп": 3211, "кпу": 546, "кпи": 139}
 Валентина	4227	PROPN	review-drop		first name	{"валентина": 2975, "валентины": 706, "валентиной": 176}
@@ -366,6 +370,7 @@
 Станислав	3067	PROPN	review-drop		first name	{"станислав": 2128, "станислава": 688, "станиславом": 121}
 ВСЕ	3065	PROPN	merged	весь	all-caps, no examples; plain reading все (not всё, but the written form is все) (was merge:весь: capitalised pronoun все; все is not всё)	{"все": 3065}
 скайп	3041	NOUN	review-drop		ordinary brand name; dropped whatever the case (rule 1)	{"скайп": 1265, "скайпу": 988, "скайпе": 453}
+отварный	3021	ADJ	merged	отварной	wrong ending; the dictionary form is in -ой (was keep)	{"отварной": 588, "отварные": 414, "отварная": 402}
 Твиттер	3019	PROPN	review-drop		brand/website	{"твиттере": 2109, "твиттер": 640, "твиттера": 212}
 Роза	3015	PROPN	merged	роза	common word with everyday sense, flower; capitalised by tagger (was drop: written forms are only роза/розой (no розы/розу), which points to the first name; the flower is filed under роза)	{"роза": 1809, "розы": 1137, "розой": 63}
 плат	2999	NOUN	merged	платье	платьев is the largest share; log плата and плат (was merge:плата: majority form is плата)	{"платьев": 1611, "плат": 897, "платах": 269}
@@ -418,6 +423,7 @@
 нормативно-правовый	2769	ADJ	merged	нормативно-правовой	Misformed lemma ending (was keep: real hyphenated adjective, standard lemma)	{"нормативно-правовых": 883, "нормативно-правовой": 442, "нормативно-правовыми": 340}
 соц	2768	NOUN	review-drop		abbreviation fragment, no examples	{"соц": 2768}
 грна	2764	NOUN	review-drop		abbreviation (грн), currency unit	{"грн": 2764}
+складный	2763	ADJ	merged	складной	wrong ending; the dictionary form is in -ой (was keep)	{"складные": 811, "складная": 575, "складных": 321}
 Александр Лукашенко	2746	PROPN	review-drop		person	{"александр лукашенко": 2056, "александра лукашенко": 475, "александром лукашенко": 144}
 четкость	2744	NOUN	merged	чёткость	е spelling of the listed ё lemma	{"четкость": 1295, "четкости": 1156, "четкостью": 293}
 Шевченко	2741	PROPN	review-drop		surname	{"шевченко": 2701, "шевченка": 25, "шевченков": 10}
@@ -667,6 +673,7 @@ World of Tanks	2004	PROPN	review-drop		Latin-script game title	{"world of tanks"
 ИСО	1997	PROPN	review-drop		technical acronym	{"исо": 1997}
 Горький	1993	PROPN	review-drop		mostly the writer's surname	{"горького": 1898, "горькому": 46, "горьким": 45}
 ван	1990	PROPN	review-drop		name or noise, no examples	{"ван": 1743, "вана": 76, "ванов": 34}
+три-четыре	1988	NUM	review-drop		a range made only of number words, like один-два (was keep)	{"три-четыре": 1561, "трех-четырех": 427}
 Джессика	1986	PROPN	review-drop		personal name	{"джессика": 1494, "джессики": 244, "джессику": 137}
 Сергей Собянин	1986	PROPN	review-drop		person	{"сергей собянин": 1715, "сергея собянина": 219, "сергеем собяниным": 45}
 Домодедово	1985	PROPN	place-drop		town/airport name	{"домодедово": 1892, "домодедове": 60, "домодедова": 30}
@@ -846,6 +853,7 @@ World of Tanks	2004	PROPN	review-drop		Latin-script game title	{"world of tanks"
 Ю	1648	PROPN	review-drop		single letter or initial	{"ю": 951, "ю.": 337, "юи": 73}
 шелк	1648	NOUN	merged	шёлк	missing ё	{"шелк": 1527, "шелком": 119, "шелке": 2}
 Пасхи	1645	PROPN	merged	Пасха	holiday in the genitive, capital kept	{"пасхи": 1645}
+гражданско-правовый	1644	ADJ	merged	гражданско-правовой	wrong ending; the dictionary form is in -ой (was keep)	{"гражданско-правовых": 620, "гражданско-правовые": 302, "гражданско-правовым": 196}
 Устав	1643	PROPN	merged	устав	common noun (charter) mistagged as a name	{"устава": 1330, "уставом": 307, "уставу": 6}
 приор	1643	PROPN	review-drop		examples show the Lada Priora brand, not the word приор	{"приора": 728, "приоры": 402, "приоре": 198}
 СВ	1642	PROPN	review-drop		abbreviation	{"св": 888, "свами": 341, "свх": 152}
@@ -980,6 +988,7 @@ Google Chrome	1590	PROPN	review-drop		Latin script, brand	{"google chrome": 1590
 Тверская	1481	ADJ	merged	тверской	capitalised adjective from Тверь	{"тверская": 1007, "тверской": 263, "тверскую": 211}
 Воробьёв	1480	PROPN	review-drop		surname	{"воробьев": 847, "воробьева": 456, "воробьёв": 151}
 надежен	1480	ADJ	merged	надёжный	Short form with missing ё	{"надежен": 668, "надежны": 666, "надежна": 146}
+организационно-правовый	1480	ADJ	merged	организационно-правовой	wrong ending; the dictionary form is in -ой (was keep)	{"организационно-правовой": 568, "организационно-правовых": 449, "организационно-правовые": 201}
 Ко	1479	PROPN	merged	к	mostly ко, the variant of the preposition к	{"ко": 1278, "коу": 110, "коа": 31}
 Алексеев	1478	PROPN	review-drop		surname	{"алексеев": 897, "алексеева": 518, "алексеевым": 48}
 Рик	1478	PROPN	review-drop		first name	{"рик": 822, "рика": 299, "рико": 174}
@@ -1010,6 +1019,7 @@ Google Chrome	1590	PROPN	review-drop		Latin script, brand	{"google chrome": 1590
 Ак	1453	PROPN	review-drop		name/fragment, no evidence	{"ак": 1452, "аком": 1}
 опасно	1453	ADV	merged	опасный	Comparative опаснее goes under the positive adjective	{"опасно": 647, "опаснее": 494, "опасна": 307}
 Зайцева	1449	PROPN	review-drop		surname	{"зайцева": 751, "зайцево": 494, "зайцевой": 121}
+окружный	1449	ADJ	merged	окружной	wrong ending; the dictionary form is in -ой (was keep)	{"окружных": 481, "окружная": 308, "окружные": 216}
 Гидра	1448	PROPN	merged	гидра	wrongly capitalised common word (was drop: name (darknet market/mythical figure); low diversity)	{"гидра": 870, "гидры": 304, "гидру": 193}
 этому	1448	PRON	merged	это	dative of the pronoun это	{"этому": 1434, "этому-то": 14}
 Гранд	1447	PROPN	merged	гранд	capitalised common word used as a casino/brand name (was drop: casino brand in the examples)	{"гранд": 1428, "гранда": 18, "грандом": 1}
@@ -1059,6 +1069,7 @@ Google Chrome	1590	PROPN	review-drop		Latin script, brand	{"google chrome": 1590
 въ	1388	ADP	review-drop		old orthography, not a modern word	{"въ": 1388}
 майдан	1388	NOUN	place-drop		mostly refers to the Kyiv square	{"майдане": 424, "майдана": 356, "майдан": 333}
 Эбо	1387	PROPN	review-drop		ЭБУ, a technical abbreviation of a phrase	{"эбу": 1297, "эб": 52, "эби": 16}
+дрожжевый	1387	ADJ	merged	дрожжевой	wrong ending; the dictionary form is in -ой (was keep)	{"дрожжевого": 393, "дрожжевое": 327, "дрожжевых": 199}
 щековый	1384	ADJ	merged	щёковый	ё written without dots	{"щековая": 1005, "щековые": 243, "щековую": 98}
 Дженнифер	1383	PROPN	review-drop		personal name	{"дженнифер": 1383}
 Мухаммед	1383	PROPN	review-drop		first name	{"мухаммед": 681, "мухаммеда": 517, "мухаммедом": 90}
@@ -1066,6 +1077,7 @@ Google Chrome	1590	PROPN	review-drop		Latin script, brand	{"google chrome": 1590
 борд	1381	PROPN	merged	бордо	Majority form is бордо (was keep: established loan (board), with its own plural forms)	{"бордо": 859, "борда": 102, "борд": 97}
 Обед	1380	PROPN	merged	обед	common noun mistaken for a name	{"обед": 1380}
 безвозвратный	1380	ADV	merged	безвозвратно	majority form is the adverb, which has its own lemma	{"безвозвратно": 959, "безвозвратной": 116, "безвозвратные": 67}
+мирский	1378	ADJ	merged	мирской	wrong ending; the dictionary form is in -ой	{"мирской": 342, "мирских": 222, "мирские": 153}
 тян	1378	NOUN	review-drop		internet slang, no examples	{"тян": 1271, "тяны": 26, "тянами": 20}
 доказанный	1377	ADJ	merged	доказать	participle under its verb	{"доказанной": 282, "доказанным": 263, "доказанный": 186}
 Лилия	1375	PROPN	review-drop		first name as written; the examples are all people (the flower is the lower-case lemma)	{"лилия": 986, "лилии": 296, "лилию": 51}
@@ -1183,6 +1195,7 @@ Google Chrome	1590	PROPN	review-drop		Latin script, brand	{"google chrome": 1590
 Райан	1261	PROPN	review-drop		first name/surname	{"райан": 844, "райана": 281, "райаном": 76}
 Алан	1259	PROPN	review-drop		personal name	{"алан": 1091, "аланом": 99, "алану": 69}
 СПГ	1259	NOUN	review-drop		abbreviation whose full form is a phrase	{"спг": 1243, "спгс": 7, "спгу": 4}
+военно-морский	1259	ADJ	merged	военно-морской	wrong ending; the dictionary form is in -ой (was keep)	{"военно-морских": 498, "военно-морские": 197, "военно-морском": 130}
 Мейсон	1258	PROPN	review-drop		surname	{"мейсон": 1057, "мейсона": 161, "мейсоном": 21}
 какая-нибудь	1258	DET	merged	какой-нибудь	feminine form (was keep: Real hyphenated word. (was merge:какой-нибудь: feminine form of the lemma какой-нибудь))	{"какая-нибудь": 1258}
 ММВБ	1256	PROPN	review-drop		company acronym (the exchange)	{"ммвб": 1256}
@@ -1299,6 +1312,7 @@ Google Chrome	1590	PROPN	review-drop		Latin script, brand	{"google chrome": 1590
 Фомин	1178	PROPN	review-drop		surname	{"фомин": 657, "фомина": 344, "фоминой": 54}
 Фридрих	1178	PROPN	review-drop		first name	{"фридрих": 597, "фридриха": 446, "фридрихом": 64}
 ы	1178	ADP	review-drop		single letter, not a learnable word	{"ы": 1178}
+риелтор	1177	NOUN	merged	риэлтор	one word in two spellings; kept as the lemmatiser writes it most often	{"риелторов": 273, "риелтор": 242, "риелторы": 234}
 ИКТ	1175	NOUN	review-drop		technical acronym	{"икт": 1172, "иката": 2, "икту": 1}
 заемщика	1175	NOUN	merged	заёмщик	oblique case and missing ё	{"заемщикам": 564, "заемщику": 301, "заемщики": 234}
 изучаемый	1175	ADJ	merged	изучать	participle under its verb	{"изучаемых": 425, "изучаемый": 156, "изучаемому": 107}
@@ -1681,8 +1695,10 @@ Google Chrome	1590	PROPN	review-drop		Latin script, brand	{"google chrome": 1590
 Константинович	957	PROPN	review-drop		patronymic	{"константинович": 650, "константиновича": 234, "константиновичу": 42}
 Уайт	957	PROPN	review-drop		surname	{"уайт": 636, "уайта": 204, "уайтом": 72}
 гуд	957	PROPN	review-drop		mostly a name or transliteration; the sense "hum" is rare and not shown	{"гуд": 666, "гуда": 130, "гудом": 33}
+междугородный	957	ADJ	merged	междугородний	one adjective in two forms	{"междугородных": 229, "междугородные": 204, "междугородной": 176}
 Симонов	956	PROPN	review-drop		surname	{"симонова": 425, "симонов": 406, "симоновой": 34}
 ТЭС	956	PROPN	review-drop		technical acronym, brand use in examples (was keep: ordinary energy acronym like АЭС/ГЭС)	{"тэс": 956}
+стилевый	956	ADJ	merged	стилевой	wrong ending; the dictionary form is in -ой (was keep)	{"стилевых": 287, "стилевое": 213, "стилевого": 132}
 Натали	955	PROPN	review-drop		first name	{"натали": 890, "наталь": 23, "натал": 18}
 Эйнштейн	955	PROPN	review-drop		person	{"эйнштейна": 484, "эйнштейн": 370, "эйнштейном": 47}
 Бруно	954	PROPN	review-drop		first name	{"бруно": 851, "бруну": 63, "брун": 22}
@@ -1732,6 +1748,7 @@ Google Chrome	1590	PROPN	review-drop		Latin script, brand	{"google chrome": 1590
 СПК	932	PROPN	review-drop		specific cooperative acronym	{"спк": 932}
 Хиллари	932	PROPN	review-drop		personal name	{"хиллари": 927, "хиллария": 2, "хилларией": 1}
 неземный	932	ADJ	merged	неземной	Wrong dictionary ending (was keep: standard dictionary lemma, forms written other cases)	{"неземной": 271, "неземное": 199, "неземного": 100}
+прифронтовый	932	ADJ	merged	прифронтовой	wrong ending; the dictionary form is in -ой (was keep)	{"прифронтовым": 313, "прифронтовой": 220, "прифронтовых": 168}
 Вирджиния	931	PROPN	place-drop		US state	{"вирджиния": 525, "вирджинии": 357, "вирджинию": 30}
 Ванг	929	PROPN	review-drop		person name	{"ванги": 437, "ванга": 268, "ванг": 138}
 Острая	929	ADJ	merged	острый	capitalised feminine form	{"острая": 929}
@@ -1756,6 +1773,7 @@ Google Chrome	1590	PROPN	review-drop		Latin script, brand	{"google chrome": 1590
 ВМ	920	PROPN	review-drop		short abbreviation	{"вм": 738, "вма": 43, "вмх": 42}
 лайт	920	PROPN	review-drop		Transliterated "light", not an established loan (was keep: established loan (light), though tagged VERB oddly)	{"лайт": 863, "лайта": 20, "лайты": 9}
 печерский	919	ADJ	review-drop		small-district adjective (Kyiv Pechersk district court), not a major place	{"печерский": 329, "печерского": 271, "печерском": 63}
+поясный	919	ADJ	merged	поясной	wrong ending; the dictionary form is in -ой (was keep)	{"поясной": 301, "поясная": 156, "поясные": 82}
 Герасимов	917	PROPN	review-drop		surname	{"герасимов": 447, "герасимова": 363, "герасимову": 35}
 Козловский	917	PROPN	review-drop		surname	{"козловский": 521, "козловского": 186, "козловская": 74}
 МСП	917	PROPN	review-drop		specialist acronym (small/medium business), also a corporation name	{"мсп": 917}
@@ -1935,6 +1953,7 @@ Google Chrome	1590	PROPN	review-drop		Latin script, brand	{"google chrome": 1590
 Рай	854	PROPN	merged	рай	common word "paradise", capitalised by the tagger	{"рай": 854}
 колыбельный	854	ADJ	merged	колыбельная	forms are the noun колыбельная	{"колыбельные": 247, "колыбельная": 218, "колыбельную": 152}
 Альянс	853	PROPN	merged	альянс	common noun mistaken for a name	{"альянс": 853}
+многовековый	853	ADJ	merged	многовековой	wrong ending; the dictionary form is in -ой (was keep)	{"многовековую": 240, "многовековая": 145, "многовекового": 98}
 объем	853	NOUN	merged	объём	missing ё	{"объемами": 852, "объем-то": 1}
 Гордеев	852	PROPN	review-drop		surname	{"гордеев": 426, "гордеева": 263, "гордеевой": 52}
 Орлова	852	PROPN	review-drop		surname	{"орлова": 549, "орловой": 223, "орловка": 54}
@@ -2063,6 +2082,7 @@ Associated Press	809	PROPN	review-drop		Latin script	{"associated press": 809}
 УФМС	802	PROPN	review-drop		regional agency subdivision (was keep: national institution)	{"уфмс": 802}
 Хасан	801	PROPN	review-drop		personal name	{"хасан": 475, "хасана": 247, "хасаном": 45}
 истерик	801	NOUN	merged	истерика	genitive plural	{"истерики": 652, "истериками": 77, "истерикам": 40}
+оффшорный	801	ADJ	merged	офшорный	one word in two spellings; kept as the lemmatiser writes it most often	{"оффшорной": 209, "оффшорные": 195, "оффшорный": 86}
 заклепка	800	NOUN	merged	заклёпка	same word, missing ё	{"заклепки": 453, "заклепок": 252, "заклепках": 43}
 Бенджамин	799	PROPN	review-drop		personal name	{"бенджамин": 439, "бенджамина": 285, "бенджамину": 35}
 КБР	799	PROPN	merged	Кабардино-Балкария	abbreviation of a region	{"кбр": 799}
@@ -2143,6 +2163,7 @@ Associated Press	809	PROPN	review-drop		Latin script	{"associated press": 809}
 авиа	773	VERB	review-drop		prefix or abbreviation fragment, no examples	{"авиа": 773}
 карпатский	773	ADJ	merged	Карпаты	majority form карпат belongs to the place name (was keep: adjective from a major region (Carpathians))	{"карпат": 404, "карпатских": 81, "карпатский": 54}
 никольский	773	ADJ	review-drop		surname or small-place adjective	{"никольский": 282, "никольская": 186, "никольской": 155}
+грязевый	772	ADJ	merged	грязевой	wrong ending; the dictionary form is in -ой (was keep)	{"грязевые": 349, "грязевых": 172, "грязевого": 50}
 тормознуть	772	ADJ	merged	тормозной	majority of forms are тормозную	{"тормозную": 494, "тормознул": 74, "тормознуть": 69}
 Газпромбанк	770	PROPN	review-drop		company/brand	{"газпромбанк": 431, "газпромбанка": 241, "газпромбанке": 52}
 Джин	770	PROPN	merged	джин	common noun (gin, genie) filed as a name	{"джин": 672, "джина": 63, "джином": 28}
@@ -2521,6 +2542,8 @@ The Guardian	685	PROPN	review-drop		Latin-script title, brand	{"the guardian": 6
 Китайская Народная Республика	672	NOUN	place-drop		place name (country)	{"китайской народной республики": 400, "китайская народная республика": 94, "китайской народной республике": 71}
 Рис	672	PROPN	merged	рис	common word capitalised	{"рис": 672}
 лавр	672	PROPN	merged	лавра	Most forms (лавра, лавру) and examples are Лавра (monastery); лавр is the minority	{"лавра": 391, "лавру": 172, "лаврик": 52}
+общедомовый	672	ADJ	merged	общедомовой	wrong ending; the dictionary form is in -ой (was keep)	{"общедомового": 227, "общедомовых": 209, "общедомовым": 79}
+оффшор	672	NOUN	merged	офшор	one word in two spellings; kept as the lemmatiser writes it most often	{"оффшор": 185, "оффшоры": 141, "оффшора": 100}
 трехлетний	672	ADJ	merged	трёхлетний	missing ё	{"трехлетней": 275, "трехлетнюю": 116, "трехлетняя": 104}
 ОПГ	671	NOUN	review-drop		abbreviation of a phrase	{"опг": 657, "опгс": 14}
 брейтовский	671	ADJ	review-drop		small-town adjective (was pending-names: adjective found only in the district name Брейтовский район; low diversity)	{"брейтовского": 644, "брейтовском": 17, "брейтовские": 5}
@@ -2703,6 +2726,7 @@ Google Analytics	640	PROPN	review-drop		Latin-script product name	{"google analy
 Анри	635	PROPN	review-drop		first name	{"анри": 625, "анре": 3, "анрей": 3}
 Грэм	635	PROPN	review-drop		personal name	{"грэм": 454, "грэма": 138, "грэмом": 20}
 теза	635	NOUN	merged	тёзка	Forms тезка, тезку, тезкой, тезке are тёзка misfiled	{"тез": 330, "тезка": 152, "тезку": 38}
+уикенд	635	NOUN	merged	уик-энд	one word in two spellings; kept as the lemmatiser writes it most often	{"уикенд": 430, "уикенда": 153, "уикендов": 17}
 Гамлет	634	PROPN	review-drop		fictional figure	{"гамлет": 301, "гамлета": 249, "гамлете": 36}
 Пушилин	634	PROPN	review-drop		Person surname	{"пушилин": 494, "пушилина": 123, "пушилину": 12}
 Рок	634	PROPN	merged	рок	common word (rock music, fate)	{"рок": 618, "роком": 15, "роке": 1}
@@ -2811,6 +2835,7 @@ Google Analytics	640	PROPN	review-drop		Latin-script product name	{"google analy
 НЛП	612	PROPN	review-drop		abbreviation of a phrase (was keep: widely known acronym, used as a word (like ВИЧ) (was drop: technical acronym))	{"нлп": 611, "нлпн": 1}
 веревочный	612	ADJ	merged	верёвочный	missing ё	{"веревочный": 183, "веревочной": 100, "веревочные": 99}
 ооочень	612	NOUN	merged	очень	elongated spelling	{"ооочень": 612}
+приточно-вытяжный	612	ADJ	merged	приточно-вытяжной	wrong ending; the dictionary form is in -ой (was keep)	{"приточно-вытяжной": 278, "приточно-вытяжная": 114, "приточно-вытяжные": 94}
 ПУЭ	611	PROPN	review-drop		technical acronym only specialists use	{"пуэ": 611}
 ФГУ	611	PROPN	review-drop		legal-form jargon for institutions (was keep: legal-form acronym for a state institution, like ООО)	{"фгу": 611}
 истый	611	NOUN	review-drop		forms mostly ист, which is not this adjective	{"ист": 377, "исто": 105, "истый": 21}
@@ -2848,6 +2873,7 @@ Google Analytics	640	PROPN	review-drop		Latin-script product name	{"google analy
 Марченко	605	PROPN	review-drop		surname	{"марченко": 578, "марченков": 26, "марченка": 1}
 Рахманинов	605	PROPN	review-drop		surname	{"рахманинова": 388, "рахманинов": 199, "рахманиновым": 8}
 застегиваться	605	VERB	merged	застёгиваться	missing ё	{"застегиваются": 438, "застегиваться": 38, "застегивающимся": 26}
+карате	605	NOUN	merged	каратэ	one word in two spellings; kept as the lemmatiser writes it most often	{"карате": 593, "каратеева": 6, "каратеев": 5}
 оби	605	PROPN	merged	Обь	Oblique form of the river name	{"оби": 576, "обов": 8, "обех": 6}
 Русал	604	PROPN	review-drop		company name	{"русал": 332, "русала": 200, "русалу": 26}
 начала	604	VERB	merged	начало	inflected form; началу can only be the noun	{"начала": 591, "началу": 13}
@@ -3034,6 +3060,7 @@ Pussy Riot	570	PROPN	review-drop		band name, Latin script	{"pussy riot": 570}
 Коровин	570	PROPN	review-drop		surname	{"коровина": 249, "коровин": 228, "коровиной": 29}
 Роше	570	PROPN	review-drop		surname/brand, no examples	{"рош": 271, "рошен": 89, "роша": 80}
 Уэст	570	PROPN	review-drop		Surname (Канье Уэст)	{"уэст": 308, "уэста": 137, "уэса": 60}
+флэшка	570	NOUN	merged	флешка	one word in two spellings; kept as the lemmatiser writes it most often (was keep)	{"флэшки": 180, "флэшку": 175, "флэшка": 81}
 Бутов	569	PROPN	merged	Бутово	Moscow district filed under a cut-off lemma	{"бутово": 438, "бутова": 35, "бутове": 33}
 Кержаков	569	PROPN	review-drop		surname of a footballer	{"кержаков": 399, "кержакова": 125, "кержакову": 21}
 Северсталь	569	PROPN	review-drop		ordinary company name	{"северсталь": 568, "северсталью": 1}
@@ -3076,6 +3103,7 @@ Pussy Riot	570	PROPN	review-drop		band name, Latin script	{"pussy riot": 570}
 Трансаэро	563	PROPN	review-drop		defunct company	{"трансаэро": 563}
 гражданско-правовий	563	ADJ	merged	гражданско-правовой	misspelt adjective ending	{"гражданско-правового": 562, "гражданско-правовому": 1}
 застежку-молние	563	NOUN	merged	застёжка-молния	broken oblique form of the lemma, ё restored	{"застежку-молнию": 563}
+пять-шесть	563	NOUN	review-drop		a range made only of number words, like один-два (was keep)	{"пять-шесть": 563}
 теплоемкость	563	NOUN	merged	теплоёмкость	е spelling of the ё word	{"теплоемкость": 301, "теплоемкости": 149, "теплоемкостью": 101}
 ушить	563	NOUN	merged	ушу	majority form is ушу	{"ушу": 377, "ушат": 53, "ушить": 50}
 Ожегов	562	PROPN	review-drop		surname of a person	{"ожегова": 486, "ожегов": 62, "ожегову": 13}
@@ -3185,6 +3213,7 @@ The Wall Street Journal	553	PROPN	review-drop		title/company, Latin script	{"the
 Кло	544	PROPN	review-drop		mostly the abbreviation кл, otherwise fragments	{"кл": 337, "кло": 65, "кла": 32}
 смолить	544	PROPN	review-drop		forms are surnames and place names like Смолин and Смолино	{"смолин": 179, "смоль": 100, "смолина": 99}
 таврить	544	PROPN	merged	Таврия	forms are Таврия, filed under a wrong verb	{"таврия": 294, "таврии": 198, "таврию": 34}
+челюстный	544	ADJ	merged	челюстной	wrong ending; the dictionary form is in -ой (was keep)	{"челюстной": 156, "челюстных": 108, "челюстного": 98}
 Гаджиев	543	PROPN	review-drop		surname	{"гаджиев": 338, "гаджиева": 162, "гаджиево": 21}
 Гегель	543	PROPN	review-drop		historical figure	{"гегеля": 291, "гегель": 194, "гегелю": 27}
 Ип	543	PROPN	review-drop		Splitter junk with mixed forms	{"ипу": 194, "ип": 117, "ипо": 49}
@@ -3293,6 +3322,7 @@ The Wall Street Journal	553	PROPN	review-drop		title/company, Latin script	{"the
 Дмитров	528	PROPN	place-drop		city	{"дмитров": 257, "дмитрове": 173, "дмитрова": 73}
 ИТС	528	PROPN	review-drop		specialist acronym	{"итс": 528}
 Олимп	528	PROPN	merged	олимп	Same word, the figurative sense coming from the mountain; the twin is more frequent (1,992 vs 528) (was pending-names: mountain name; the figurative use is still the name)	{"олимпа": 348, "олимп": 95, "олимпе": 50}
+он-то	528	PART	merged	он	pronoun with the particle -то, like они-то (was keep)	{"он-то": 528}
 прихожий	528	ADJ	merged	прихожая	forms are almost all the noun прихожая (hallway)	{"прихожих": 395, "прихожие": 129, "прихожий": 4}
 Иларион	527	PROPN	review-drop		first name	{"иларион": 355, "илариона": 127, "иларионом": 36}
 РусГидро	527	PROPN	review-drop		company	{"русгидро": 527}
@@ -3616,11 +3646,13 @@ New York Times	494	PROPN	review-drop		Latin-script title/brand	{"new york times"
 Холдем	481	PROPN	review-drop		poker-game jargon that casino and web-spam text makes frequent	{"холдем": 335, "холдема": 90, "холдеме": 53}
 живить	481	VERB	merged	жить	majority form «живите» is the imperative of жить	{"живите": 415, "живим": 18, "живьём": 17}
 разъем	481	NOUN	merged	разъём	missing ё	{"разъемами": 481}
+фэн-шуй	481	NOUN	merged	фен-шуй	one word in two spellings; kept as the lemmatiser writes it most often (was keep)	{"фэн-шуй": 481}
 чтото	481	NOUN	merged	что-то	misspelling	{"чтото": 481}
 Касаткина	480	PROPN	review-drop		surname	{"касаткина": 404, "касаткиной": 61, "касаткину": 13}
 Рашид	480	PROPN	review-drop		First name	{"рашид": 399, "рашидом": 33, "рашиду": 26}
 Фокин	480	PROPN	review-drop		surname	{"фокин": 272, "фокина": 184, "фокиным": 14}
 вейджер	480	NOUN	review-drop		casino jargon, not an established loan (was keep: established loan (betting wager))	{"вейджер": 239, "вейджером": 92, "вейджера": 78}
+да-да	480	PART	review-drop		doubled word, like очень-очень (was keep)	{"да-да": 480}
 Владимир Высоцкий	479	PROPN	review-drop		person	{"владимира высоцкого": 232, "владимир высоцкий": 192, "владимиру высоцкому": 30}
 Зураб	479	PROPN	review-drop		personal name	{"зураб": 236, "зурабов": 114, "зураба": 90}
 Рубинштейн	479	PROPN	review-drop		surname	{"рубинштейн": 277, "рубинштейна": 173, "рубинштейном": 18}
@@ -3683,6 +3715,7 @@ New York Times	494	PROPN	review-drop		Latin-script title/brand	{"new york times"
 Вязьма	473	PROPN	place-drop		town	{"вязьме": 168, "вязьма": 144, "вязьмы": 92}
 ЕГАИС	473	PROPN	review-drop		technical acronym for a specific system	{"егаис": 473}
 Классик	473	PROPN	merged	классик	common noun mistagged PROPN	{"классик": 473}
+ярко-зеленый	473	ADJ	merged	ярко-зелёный	missing ё (was keep)	{"ярко-зеленый": 100, "ярко-зеленые": 92, "ярко-зеленого": 78}
 Дженсен	472	PROPN	review-drop		surname	{"дженсен": 366, "дженсена": 84, "дженсену": 17}
 Укрпочта	472	PROPN	review-drop		foreign state's body below top institutions (was keep: Ukraine's national post, household-name state company)	{"укрпочта": 162, "укрпочты": 138, "укрпочтой": 132}
 заклепк	472	NOUN	merged	заклёпка	cut-off noun lemma	{"заклепками": 434, "заклепки": 31, "заклепкам": 7}
@@ -3816,6 +3849,7 @@ New York Times	494	PROPN	review-drop		Latin-script title/brand	{"new york times"
 Ногинск	457	PROPN	place-drop		city	{"ногинск": 209, "ногинске": 162, "ногинска": 64}
 ПАМЕ	457	PROPN	review-drop		broken form of the finance jargon acronym ПАММ	{"памм": 445, "пама": 4, "паме": 4}
 докладный	457	ADJ	merged	докладная	the real word is the substantivised noun (was keep: standard dictionary adjective lemma (докладная записка))	{"докладной": 133, "докладная": 118, "докладные": 93}
+международно-правовый	457	ADJ	merged	международно-правовой	wrong ending; the dictionary form is in -ой (was keep)	{"международно-правовых": 149, "международно-правовые": 132, "международно-правовое": 38}
 ческий	457	ADJ	review-drop		cut-off suffix fragment, no recoverable lemma	{"ческой": 115, "ческих": 104, "ческие": 70}
 Берг	456	PROPN	review-drop		surname	{"берг": 273, "берга": 94, "берже": 46}
 Кейт Миддлтон	456	PROPN	review-drop		person	{"кейт миддлтон": 456}
@@ -3888,6 +3922,7 @@ Apple TV	450	PROPN	review-drop		product name in Latin script	{"apple tv": 450}
 Филя	449	PROPN	review-drop		personal name or mixed name forms	{"фили": 222, "филя": 165, "филь": 28}
 Эльвира	449	PROPN	review-drop		first name	{"эльвира": 391, "эльвирой": 51, "эльвире": 5}
 веб-камер	449	NOUN	merged	веб-камера	oblique form lemma, nominative singular	{"веб-камеры": 121, "веб-камер": 112, "веб-камера": 80}
+декоративно-прикладный	449	ADJ	merged	декоративно-прикладной	wrong ending; the dictionary form is in -ой (was keep)	{"декоративно-прикладного": 174, "декоративно-прикладное": 106, "декоративно-прикладному": 68}
 иваново	449	ADV	merged	Иваново	Lower-cased city name. (was pending-names: place name)	{"иваново": 262, "иванов": 53, "иванова": 51}
 старс	449	ADV	review-drop		foreign word or name, no examples, not an established loan	{"старс": 439, "старсе": 7, "старса": 3}
 Ищенко	448	PROPN	review-drop		surname	{"ищенко": 443, "ищенка": 2, "ищенки": 2}
@@ -3913,6 +3948,7 @@ Apple TV	450	PROPN	review-drop		product name in Latin script	{"apple tv": 450}
 противоотечный	447	ADJ	merged	противоотёчный	missing ё, same word	{"противоотечное": 146, "противоотечным": 125, "противоотечные": 66}
 реп	447	NOUN	merged	репа	mixed lemma; репа is the majority word	{"репа": 233, "репо": 115, "репс": 40}
 сочить	447	NOUN	merged	Сочи	forms are the city Сочи	{"сочи": 401, "сочин": 12, "сочен": 7}
+уголовно-правовый	447	ADJ	merged	уголовно-правовой	wrong ending; the dictionary form is in -ой (was keep)	{"уголовно-правового": 154, "уголовно-правовых": 125, "уголовно-правовые": 62}
 эс	447	PROPN	review-drop		fragment with no clear word	{"эс": 160, "эсо": 57, "эсте": 54}
 Бритня	446	PROPN	review-drop		person name (Бритни Спирс), garbled	{"бритни": 446}
 Кац	446	PROPN	review-drop		surname	{"кац": 271, "каца": 109, "кацем": 22}
@@ -3943,6 +3979,7 @@ Apple TV	450	PROPN	review-drop		product name in Latin script	{"apple tv": 450}
 Энистон	444	PROPN	review-drop		surname	{"энистон": 443, "энистона": 1}
 георгина	444	NOUN	merged	георгин	Feminine variant of the same flower name	{"георгины": 285, "георгина": 67, "георгинами": 40}
 киров	444	NOUN	merged	Киров	Lower-cased proper name.	{"киров": 209, "кирове": 103, "кирова": 82}
+мы-то	444	PART	merged	мы	pronoun with the particle -то, like они-то (was keep)	{"мы-то": 444}
 навь	444	PROPN	review-drop		niche mythology term with mixed, unclear forms	{"нави": 161, "нав": 144, "нава": 35}
 напать	444	VERB	merged	напасть	broken lemma; напавший belongs to напасть	{"напавшего": 157, "напавший": 78, "напав": 50}
 Био	443	PROPN	review-drop		prefix or abbreviation with no examples	{"био": 339, "бии": 28, "бион": 25}
@@ -4246,6 +4283,7 @@ Google Maps	437	PROPN	review-drop		product name, Latin script	{"google maps": 43
 Тимофеевич	412	PROPN	review-drop		patronymic	{"тимофеевич": 279, "тимофеевича": 114, "тимофеевичу": 16}
 все-равно	412	ADV	merged	всё равно	misspelling of всё равно	{"все-равно": 412}
 колличество	412	NOUN	merged	количество	misspelling	{"колличество": 254, "колличества": 64, "колличестве": 40}
+куннилингус	412	NOUN	merged	кунилингус	one word in two spellings; kept as the lemmatiser writes it most often	{"куннилингус": 341, "куннилингуса": 38, "куннилингусом": 19}
 они-то	412	PRON	merged	они	pronoun with a particle attached (was keep: real hyphenated word with particle)	{"они-то": 412}
 подводящий	412	VERB	merged	подводить	participle of подводить (was keep: terminological adjective (подводящие упражнения, подводящий провод))	{"подводящий": 116, "подводящего": 71, "подводящие": 65}
 Голгофа	411	PROPN	place-drop		Biblical hill, a place name	{"голгофе": 120, "голгофу": 99, "голгофа": 96}
@@ -4259,6 +4297,7 @@ Google Maps	437	PROPN	review-drop		product name, Latin script	{"google maps": 43
 авито	411	NOUN	review-drop		brand name	{"авито": 411}
 семга	411	NOUN	merged	сёмга	ё-twin, same word	{"семга": 259, "семгой": 150, "семги": 2}
 скуп	411	NOUN	merged	скупой	short form of the adjective	{"скупо": 149, "скуп": 130, "скупы": 72}
+хештег	411	NOUN	merged	хэштег	one word in two spellings; kept as the lemmatiser writes it most often	{"хештегом": 108, "хештеги": 77, "хештег": 72}
 АР Крым	410	PROPN	merged	Крым	abbreviated form of the place name; the names list decides Крым	{"ар крым": 407, "ар крыма": 3}
 Кальвин	410	PROPN	review-drop		person (historical figure)	{"кальвин": 280, "кальвина": 81, "кальвином": 23}
 Маккейн	410	PROPN	review-drop		surname	{"маккейн": 333, "маккейна": 46, "маккейну": 16}
@@ -4644,6 +4683,7 @@ The World	384	PROPN	review-drop		Latin-script foreign words	{"the world": 384}
 Мирошниченко	377	PROPN	review-drop		surname	{"мирошниченко": 377}
 Потап	377	PROPN	review-drop		first name	{"потап": 354, "потапом": 15, "потапа": 4}
 Стрелка	377	PROPN	merged	стрелка	common noun capitalised, here as a dog's name	{"стрелка": 373, "стрелкой": 4}
+клиновый	377	ADJ	merged	клиновой	wrong ending; the dictionary form is in -ой	{"клиновый": 117, "клиновых": 78, "клинового": 43}
 ВУЗа	376	PROPN	merged	вуз	ordinary acronym word, genitive	{"вуза": 376}
 Карлов	376	PROPN	review-drop		surname or possessive name	{"карлова": 124, "карлов": 106, "карловна": 73}
 Клаудиньо	376	PROPN	review-drop		person (footballer), concentrated in few documents	{"клаудиньо": 376}
@@ -4710,6 +4750,7 @@ Warner Bros	375	PROPN	review-drop		Latin-script company name	{"warner bros": 375
 Лесков	372	PROPN	review-drop		surname	{"лескова": 170, "лесков": 163, "лесковой": 13}
 Роландо	372	PROPN	review-drop		personal names	{"роланд": 197, "роланда": 105, "роланду": 25}
 гравер	372	NOUN	merged	гравёр	missing ё	{"гравер": 158, "гравера": 98, "граверов": 38}
+сюжетно-ролевый	372	ADJ	merged	сюжетно-ролевой	wrong ending; the dictionary form is in -ой (was keep)	{"сюжетно-ролевые": 168, "сюжетно-ролевых": 137, "сюжетно-ролевая": 52}
 Кондратьев	371	PROPN	review-drop		surname	{"кондратьева": 324, "кондратьеву": 25, "кондратьевым": 21}
 Люся	371	PROPN	review-drop		first name	{"люся": 262, "люсю": 31, "люсе": 28}
 Лёва	371	PROPN	review-drop		Personal name	{"лева": 209, "лёва": 68, "лёв": 41}
@@ -4724,6 +4765,7 @@ Warner Bros	375	PROPN	review-drop		Latin-script company name	{"warner bros": 375
 Хава	371	PROPN	review-drop		personal name (mostly Хави)	{"хави": 254, "хава": 59, "хаву": 15}
 ип	371	ADP	merged	ИП	abbreviation in lower case (was keep: ИП is an everyday acronym (rule 6))	{"ип": 361, "ипы": 4, "ипов": 2}
 терн	371	NOUN	merged	тёрн	missing ё	{"терне": 118, "терн": 88, "терна": 67}
+тканевой	371	ADJ	merged	тканевый	one adjective in two forms (was keep)	{"тканевую": 133, "тканевой": 127, "тканевых": 37}
 щечка	371	NOUN	merged	щёчка	missing ё	{"щечки": 298, "щечках": 34, "щечками": 28}
 Варламов	370	PROPN	review-drop		surname	{"варламов": 205, "варламова": 126, "варламову": 13}
 Дитрих	370	PROPN	review-drop		surname	{"дитрих": 348, "дитриха": 18, "дитрихом": 4}
@@ -4805,7 +4847,9 @@ Lada Priora	367	PROPN	review-drop		Latin-script brand	{"lada priora": 367}
 Преображенский	365	PROPN	review-drop		examples show a surname and a name of a telephone node	{"преображенский": 308, "преображенского": 14, "преображенское": 11}
 Укринформ	365	PROPN	review-drop		foreign news agency, not a top institution	{"укринформ": 282, "укринформа": 65, "укринформу": 11}
 ФЦП	365	PROPN	review-drop		technical/bureaucratic acronym for specialists	{"фцп": 365}
+верхнечелюстный	365	ADJ	merged	верхнечелюстной	wrong ending; the dictionary form is in -ой (was keep)	{"верхнечелюстной": 181, "верхнечелюстных": 90, "верхнечелюстного": 29}
 волоколамск	365	PROPN	place-drop		town in Moscow oblast	{"волоколамск": 189, "волоколамске": 98, "волоколамска": 73}
+кислотно-щелочный	365	ADJ	merged	кислотно-щелочной	wrong ending; the dictionary form is in -ой (was keep)	{"кислотно-щелочной": 219, "кислотно-щелочное": 45, "кислотно-щелочного": 44}
 темно-коричневой	365	ADJ	merged	тёмно-коричневый	oblique form written without ё	{"темно-коричневого": 267, "темно-коричневым": 43, "темно-коричневую": 32}
 Карасёв	364	PROPN	review-drop		surname	{"карасев": 185, "карасева": 115, "карасёв": 47}
 Магнус	364	PROPN	review-drop		first name	{"магнус": 227, "магнуса": 87, "магнусом": 33}
@@ -4953,6 +4997,7 @@ The Washington Post	358	PROPN	review-drop		Latin-script foreign newspaper title	
 нес	354	NOUN	review-drop		Forms are несов and несом, mostly likely the abbreviation несов. (was merge:нести: conjugated past form (несов/несом are other forms))	{"несов": 346, "несом": 7, "несам": 1}
 овин	354	PROPN	merged	овен	овну and овном are forms of the zodiac sign Овен; barn forms are a tiny minority	{"овну": 173, "овном": 108, "овно": 20}
 съемк	354	NOUN	merged	съёмка	cut-off lemma, ё restored	{"съемкам": 354}
+уставной	354	ADJ	merged	уставный	one adjective in two forms	{"уставной": 352, "уставному": 2}
 щетк	354	NOUN	merged	щётка	cut-off lemma; ё is always written	{"щетками": 320, "щетка": 12, "щеткам": 12}
 Ачинск	353	PROPN	place-drop		city	{"ачинск": 148, "ачинске": 99, "ачинска": 92}
 Баженов	353	PROPN	review-drop		surname	{"баженов": 246, "баженова": 78, "баженовым": 14}
@@ -5293,6 +5338,7 @@ The Times	344	PROPN	review-drop		Latin-script title, not counted	{"the times": 3
 онион	331	NOUN	review-drop		.onion jargon, not a real learnable word	{"онион": 325, "онионе": 6}
 отверток	331	NOUN	merged	отвёртка	genitive plural	{"отвертки": 198, "отверток": 120, "отвертка": 13}
 просмотрыПодсчёт	331	PROPN	review-drop		splitter junk	{"просмотрыподсчет": 331}
+цукини	331	NOUN	merged	цуккини	one word in two spellings; kept as the lemmatiser writes it most often	{"цукини": 329, "цукинь": 1, "цукине": 1}
 S&P 500	330	NUM	review-drop		foreign index name	{"s&p 500": 330}
 Астрологи	330	PROPN	merged	астролог	capitalised common plural at heading start	{"астрологи": 330}
 БЫЛО	330	PROPN	merged	быть	all-caps form of быть	{"было": 330}
@@ -5317,6 +5363,7 @@ S&P 500	330	NUM	review-drop		foreign index name	{"s&p 500": 330}
 Чико	329	PROPN	review-drop		name mixed with stray forms, no examples	{"чик": 91, "чико": 84, "чика": 78}
 ЭТОМ	329	PROPN	merged	этот	capitalised form of the pronoun этом	{"этом": 329}
 булочный	329	ADJ	merged	булочная	forms and examples are the substantivised noun булочная (bakery)	{"булочную": 96, "булочная": 82, "булочных": 73}
+кешбэк	329	NOUN	merged	кэшбэк	one word in two spellings; kept as the lemmatiser writes it most often (was keep)	{"кешбэк": 177, "кешбэка": 81, "кешбэком": 59}
 короткошерстный	329	ADJ	merged	короткошёрстный	ё-twin, same word	{"короткошерстных": 104, "короткошерстная": 92, "короткошерстной": 50}
 котрый	329	ADJ	merged	который	misspelling	{"котрые": 103, "котрый": 74, "котрого": 40}
 лвл	329	NOUN	review-drop		gamer slang abbreviation for "level"	{"лвл": 319, "лвлах": 5, "лвлов": 2}
@@ -5554,6 +5601,7 @@ Fox News	324	PROPN	review-drop		Latin script, brand	{"fox news": 324}
 взаимозачет	316	NOUN	merged	взаимозачёт	missing ё (was keep: real noun; lemma is the nominative)	{"взаимозачета": 89, "взаимозачет": 88, "взаимозачетов": 60}
 видио	316	NOUN	merged	видео	misspelling	{"видио": 316}
 зеленка	316	NOUN	merged	зелёнка	missing ё, same word	{"зеленкой": 208, "зеленки": 107, "зеленок": 1}
+полувековый	316	ADJ	merged	полувековой	wrong ending; the dictionary form is in -ой (was keep)	{"полувековой": 166, "полувековую": 48, "полувекового": 32}
 сиена	316	PROPN	place-drop		Italian city Siena	{"сиена": 128, "сиены": 91, "сиене": 41}
 умрть	316	VERB	merged	умереть	broken lemma, conjugated form	{"умрешь": 280, "умрем": 36}
 хауса	316	PROPN	review-drop		the example is the surname Хаус (Dr. House) in the genitive	{"хауса": 315, "хаусы": 1}
@@ -5631,7 +5679,9 @@ Fox News	324	PROPN	review-drop		Latin script, brand	{"fox news": 324}
 Хули	312	PROPN	review-drop		mostly the name Хулио; the other form is obscene	{"хулио": 192, "хули": 105, "хулии": 6}
 гиревый	312	ADJ	merged	гиревой	dictionary form is гиревой (was keep: standard dictionary adjective lemma (гиревой sport); lemma spelling in -ый per guide)	{"гиревому": 128, "гиревой": 76, "гиревого": 38}
 городецкий	312	ADJ	review-drop		small-town adjective, also a surname	{"городецкого": 74, "городецкая": 73, "городецкий": 56}
+зэк	312	NOUN	merged	зек	one word in two spellings; kept as the lemmatiser writes it most often	{"зэк": 72, "зэков": 65, "зэка": 64}
 иси	312	PROPN	review-drop		name fragments, no examples	{"ису": 114, "иси": 62, "исе": 31}
+она-то	312	PRON	merged	она	pronoun with the particle -то, like они-то (was keep)	{"она-то": 312}
 повлекший	312	VERB	merged	повлечь	participle under its verb	{"повлекшие": 186, "повлекший": 53, "повлекшая": 26}
 Анна Каренина	311	PROPN	review-drop		title of work/fictional figure	{"анна каренина": 165, "анны карениной": 69, "анну каренину": 47}
 БПП	311	PROPN	review-drop		minor foreign party	{"бпп": 311}
@@ -6020,6 +6070,7 @@ Fox News	324	PROPN	review-drop		Latin script, brand	{"fox news": 324}
 никчемный	290	ADJ	merged	никчёмный	ё spelling никчёмный is on the list; same word	{"никчемный": 83, "никчемным": 50, "никчемная": 36}
 отключающий	290	ADJ	merged	отключать	participle that only says what the thing does (was keep: terminological adjective (отключающая способность, rule 13))	{"отключающая": 83, "отключающей": 55, "отключающего": 32}
 пК	290	NOUN	review-drop		abbreviation with several readings (ПК, пк); no examples	{"пк": 290}
+ты-то	290	PRON	merged	ты	pronoun with the particle -то, like они-то (was keep)	{"ты-то": 290}
 Ганн	289	PROPN	review-drop		personal name or surname	{"ганн": 124, "ганна": 110, "ганны": 13}
 Доронин	289	PROPN	review-drop		surname	{"доронина": 110, "доронин": 94, "дорониной": 26}
 Дун	289	PROPN	review-drop		name or fragment	{"дун": 208, "дунья": 23, "дуна": 16}
@@ -6364,6 +6415,7 @@ Fox News	324	PROPN	review-drop		Latin script, brand	{"fox news": 324}
 Курчатов	270	PROPN	review-drop		person surname (also town, mostly the physicist)	{"курчатова": 224, "курчатове": 23, "курчатову": 20}
 Майоров	270	PROPN	review-drop		surname	{"майоров": 256, "майоровым": 14}
 Махачев	270	PROPN	review-drop		surname	{"махачев": 115, "махачева": 86, "махачевым": 55}
+Хеллоуин	270	PROPN	merged	Хэллоуин	one word in two spellings; kept as the lemmatiser writes it most often (was keep)	{"хеллоуин": 155, "хеллоуина": 73, "хеллоу": 24}
 Шеридан	270	PROPN	review-drop		surname	{"шеридан": 199, "шеридана": 51, "шеридану": 14}
 белее	270	ADV	merged	белый	comparative that is not one of the learner forms	{"белее": 259, "белея": 9, "белеу": 1}
 естественно-научный	270	ADJ	merged	естественнонаучный	Same adjective; the solid twin is more frequent (584 vs 270) (was keep: real hyphenated adjective)	{"естественно-научных": 62, "естественно-научного": 41, "естественно-научные": 39}
@@ -6371,7 +6423,7 @@ Fox News	324	PROPN	review-drop		Latin script, brand	{"fox news": 324}
 купа	270	PROPN	review-drop		mostly bare "куп", no evidence of the word купа	{"куп": 177, "купы": 18, "купа": 16}
 лечебно	270	ADJ	review-drop		cut-off first part of a compound (was keep: adverb/adjective-derived word in compounds (лечебно-), real word)	{"лечебно": 256, "лечебно-": 8, "лечебн": 4}
 непрошенный	270	ADJ	merged	непрошеный	misspelling	{"непрошенных": 129, "непрошенные": 48, "непрошенный": 19}
-риэлтерский	270	ADJ	merged	риелторский	non-standard spelling (was keep: regular adjective)	{"риэлтерских": 69, "риэлтерские": 53, "риэлтерской": 43}
+риэлтерский	270	ADJ	merged	риэлторский	non-standard spelling (was keep: regular adjective)	{"риэлтерских": 69, "риэлтерские": 53, "риэлтерской": 43}
 санузл	270	NOUN	merged	санузел	oblique forms of санузел	{"санузлами": 156, "санузлах": 106, "санузлам": 8}
 студить	270	NOUN	review-drop		majority forms are fragments (студ, студен), with no examples	{"студ": 181, "студен": 28, "студи": 15}
 черствый	270	ADJ	merged	чёрствый	same word, ё spelling	{"черствый": 137, "черствым": 38, "черствые": 28}
@@ -6484,6 +6536,7 @@ Fox News	324	PROPN	review-drop		Latin script, brand	{"fox news": 324}
 зубочелюстный	265	ADJ	merged	зубочелюстной	wrong dictionary ending (was keep: real adjective (dental/maxillofacial), standard lemma; forms written as зубочелюстной (-ой ending), so the citation flag is expected)	{"зубочелюстной": 164, "зубочелюстного": 33, "зубочелюстных": 33}
 кадиллак	265	PROPN	review-drop		car brand	{"кадиллак": 182, "кадиллака": 35, "кадиллаки": 14}
 р-не	265	NOUN	merged	район	abbreviation of район	{"р-не": 265}
+флэш-память	265	NOUN	merged	флеш-память	one word in two spellings; kept as the lemmatiser writes it most often (was keep)	{"флэш-памяти": 176, "флэш-память": 72, "флэш-памятью": 17}
 Акунин	264	PROPN	review-drop		person	{"акунин": 154, "акунина": 96, "акуниным": 9}
 Витольд	264	PROPN	review-drop		first name	{"витольд": 180, "витольда": 78, "витольдом": 6}
 Колесниченко	264	PROPN	review-drop		surname	{"колесниченко": 264}
@@ -6678,6 +6731,7 @@ The Daily Mail	259	PROPN	review-drop		foreign newspaper in Latin script	{"the da
 быстросъемный	257	ADJ	merged	быстросъёмный	Missing ё	{"быстросъемный": 76, "быстросъемная": 54, "быстросъемное": 44}
 вешить	257	VERB	merged	весить	вешу is a form of весить, as in the example	{"вешу": 197, "веши": 46, "вешей": 4}
 вордпресс	257	NOUN	review-drop		ordinary brand/software name	{"вордпресс": 206, "вордпресса": 33, "вордпрессе": 16}
+далеко-далеко	257	NOUN	review-drop		doubled word, like очень-очень (was keep)	{"далеко-далеко": 257}
 красноярск	257	NOUN	merged	Красноярск	wrongly lowercased city name	{"красноярске": 257}
 кэшбек	257	NOUN	merged	кэшбэк	misspelling of кэшбэк	{"кэшбек": 182, "кэшбеком": 57, "кэшбеку": 11}
 смотра-конкурс	257	NOUN	merged	смотр-конкурс	genitive filed as lemma	{"смотра-конкурса": 257}
@@ -7258,6 +7312,7 @@ Visual Basic	236	PROPN	review-drop		Latin-script programming language	{"visual b
 Цуканов	235	PROPN	review-drop		surname of a regional governor (person)	{"цуканов": 137, "цуканова": 78, "цукановым": 12}
 баф	235	NOUN	review-drop		slang and trade jargon, not an established loan	{"баф": 83, "бафы": 47, "бафом": 40}
 заводом-изготовитель	235	NOUN	merged	завод-изготовитель	instrumental form filed as lemma	{"заводом-изготовителем": 235}
+командно-штабный	235	ADJ	merged	командно-штабной	wrong ending; the dictionary form is in -ой (was keep)	{"командно-штабные": 70, "командно-штабных": 67, "командно-штабное": 27}
 нечеткость	235	NOUN	merged	нечёткость	Missing ё (was keep: regular noun)	{"нечеткость": 185, "нечеткости": 37, "нечеткостью": 12}
 приемо-сдаточный	235	ADJ	merged	приёмо-сдаточный	real hyphenated adjective; ё is always written (приём)	{"приемо-сдаточных": 106, "приемо-сдаточные": 80, "приемо-сдаточным": 16}
 форекса	235	NOUN	merged	форекс	oblique case	{"форексе": 235}
@@ -7309,6 +7364,7 @@ Visual Basic	236	PROPN	review-drop		Latin-script programming language	{"visual b
 гущина	233	PROPN	review-drop		majority and examples are the surname Гущин	{"гущин": 131, "гущина": 72, "гущиной": 12}
 емейл	233	ADJ	merged	имейл	variant spelling of the dictionary form имейл	{"емейл": 192, "емейлу": 15, "емейлов": 10}
 кубинка	233	PROPN	place-drop		examples are the town Кубинка	{"кубинка": 94, "кубинке": 90, "кубинки": 26}
+маховый	233	ADJ	merged	маховой	wrong ending; the dictionary form is in -ой	{"маховые": 88, "маховых": 47, "маховой": 28}
 покруче	233	NOUN	merged	крутой	по- comparative goes under the positive adjective	{"покруче": 233}
 рокоссовский	233	ADJ	review-drop		surname	{"рокоссовского": 171, "рокоссовский": 61, "рокоссовском": 1}
 сжить	233	PROPN	review-drop		mostly the fragment or abbreviation «сж»	{"сж": 134, "сжат": 24, "сжить": 23}
@@ -7444,6 +7500,7 @@ Mail.ru Group	230	PROPN	review-drop		company, Latin script	{"mail.ru group": 230
 оберточный	229	ADJ	merged	обёрточный	missing ё	{"оберточной": 93, "оберточную": 62, "оберточная": 51}
 пояснично-крестцовий	229	ADJ	merged	пояснично-крестцовый	misspelt ending	{"пояснично-крестцового": 222, "пояснично-крестцовую": 7}
 приваренный	229	VERB	merged	приварить	participle that only says what was done	{"приварена": 36, "приваренными": 27, "приваренные": 26}
+публично-правовый	229	ADJ	merged	публично-правовой	wrong ending; the dictionary form is in -ой (was keep)	{"публично-правовых": 117, "публично-правовые": 54, "публично-правовым": 27}
 срубленный	229	ADJ	merged	срубить	participle under its verb	{"срубленных": 55, "срубленные": 33, "срубленного": 31}
 АНК	228	PROPN	review-drop		acronym, no examples	{"анк": 228}
 Айнтрахт	228	PROPN	review-drop		sports club	{"айнтрахт": 108, "айнтрахта": 77, "айнтрахтом": 22}
@@ -7625,3 +7682,36 @@ Mail.ru Group	230	PROPN	review-drop		company, Latin script	{"mail.ru group": 230
 овер	223	NOUN	review-drop		betting jargon and garbled forms	{"овер": 70, "оверим": 55, "оверо": 46}
 погрузо-разгрузочный	223	ADJ	merged	погрузочно-разгрузочный	variant of the standard dictionary spelling	{"погрузо-разгрузочных": 108, "погрузо-разгрузочные": 91, "погрузо-разгрузочной": 10}
 прибывание	223	NOUN	merged	пребывание	the examples all mean "stay", so this is a misspelling; прибывание "arrival" is rare and not shown (the usual noun is прибытие)	{"прибывания": 125, "прибывание": 83, "прибывании": 5}
+Адис	222	PROPN	review-drop		unclear name, 9 documents	{"адис": 170, "адиса": 41, "адисом": 7}
+Березуцкий	222	PROPN	review-drop		surname of footballers	{"березуцкий": 149, "березуцкого": 41, "березуцких": 17}
+Крайслер	222	PROPN	review-drop		car brand	{"крайслер": 192, "крайслера": 20, "крайслере": 6}
+Лобня	222	PROPN	place-drop		town in Moscow Oblast	{"лобня": 201, "лобни": 21}
+Любим	222	PROPN	merged	любимый	short forms of любимый; the name sense is the minority	{"любим": 169, "любима": 29, "любимом": 9}
+Майк Помпео	222	PROPN	review-drop		person	{"майк помпео": 171, "майка помпео": 39, "майку помпео": 6}
+Мор	222	PROPN	merged	мор	common word (pestilence), forms мор/мора/мором	{"мор": 195, "мором": 16, "море": 6}
+Невзоров	222	PROPN	review-drop		surname	{"невзоров": 132, "невзорова": 69, "невзоровым": 11}
+Нигматуллин	222	PROPN	review-drop		surname	{"нигматуллин": 204, "нигматуллина": 11, "нигматуллиным": 7}
+Николас Мадуро	222	PROPN	review-drop		person	{"николас мадуро": 117, "николаса мадуро": 85, "николасом мадуро": 13}
+Политковская	222	PROPN	review-drop		surname	{"политковской": 163, "политковская": 47, "политковскую": 10}
+Самария	222	PROPN	place-drop		region, ancient/biblical place	{"самарии": 166, "самарию": 31, "самария": 23}
+Сиба	222	PROPN	review-drop		mixed fragments and names (сиб, сибас, сибао), no examples	{"сиб": 174, "сиба": 15, "сибас": 6}
+Спиид	222	PROPN	merged	СПИД	misspelling of СПИД; the forms спиида/спииду/спиидом follow its declension, an everyday acronym	{"спиид": 212, "спиида": 7, "спиидом": 3}
+Терон	222	PROPN	review-drop		surname (Шарлиз Терон)	{"терон": 220, "терону": 1, "терона": 1}
+Трент	222	PROPN	review-drop		personal name in the example	{"трент": 163, "трента": 32, "тренту": 14}
+Чжун	222	PROPN	review-drop		Chinese name	{"чжун": 198, "чжуна": 16, "чжуном": 7}
+бердский	222	ADJ	review-drop		small-town adjective (Berdsk)	{"бердский": 73, "бердского": 37, "бердском": 28}
+гербер	222	NOUN	merged	гербера	dictionary form is гербера	{"герберы": 143, "гербера": 52, "герберу": 15}
+застежкой-молния	222	NOUN	merged	застёжка-молния	ё and nominative of застёжка-молния	{"застежкой-молнией": 222}
+изолить	222	VERB	merged	изолировать	broken lemma (forms изолят, изольёт are other words)	{"изолят": 212, "изольет": 10}
+камуфлировать	222	ADJ	merged	камуфлированный	most forms are the lexicalised adjective (камуфлированный, -ой, -ые); the verb itself is a small minority	{"камуфлированный": 27, "камуфлированной": 26, "камуфлирующий": 20}
+керчь	222	NOUN	merged	Керчь	place-names review 2026-12-03: oblique or cut form of Керчь	{"керчь": 194, "керчи": 27, "керчью": 1}
+маунт	222	NOUN	review-drop		gaming jargon, not an established loan, no examples	{"маунта": 77, "маунт": 51, "маунтов": 43}
+мч	222	PART	review-drop		abbreviation with no examples	{"мч": 222}
+неподъемный	222	ADJ	merged	неподъёмный	ё is always written; неподъёмный is on the list	{"неподъемными": 54, "неподъемным": 52, "неподъемная": 42}
+осташковский	222	ADJ	review-drop		adjective from a small town	{"осташков": 85, "осташковского": 40, "осташковский": 28}
+привлекаемый	222	ADJ	merged	привлекать	Participle under its verb	{"привлекаемые": 133, "привлекаемыми": 64, "привлекаемая": 12}
+саха	222	NOUN	merged	Саха	Same word split by case; mostly the Yakut self-name or Sakha; stray сах (measure) forms are a minority	{"саха": 167, "сахо": 28, "сахи": 9}
+сд	222	NOUN	review-drop		abbreviation, no examples	{"сд": 221, "сдом": 1}
+сине-бело-голубый	222	ADJ	merged	сине-бело-голубой	misspelt adjective ending	{"сине-бело-голубых": 179, "сине-бело-голубые": 18, "сине-бело-голубым": 12}
+слабосоленый	222	ADJ	merged	слабосолёный	missing ё (was keep: real adjective, correct lemma)	{"слабосоленой": 71, "слабосоленая": 54, "слабосоленую": 37}
+трехзначный	222	ADJ	merged	трёхзначный	missing ё	{"трехзначный": 55, "трехзначные": 36, "трехзначное": 31}

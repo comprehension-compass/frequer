@@ -65,7 +65,7 @@ Commands run as in `scripts/review/README.md`; `$C` is the language's config.
 6. **Check what readers miss.** Four quick checks, each found faults on the Russian list after every entry had been
    read: (a) count how often the lemmatiser's committed labels (`train`, `gold` and `heldout` `final` files) give each
    removed lemma its own lemma, and review every removed non-name with two or more, because an old merge may predate the
-   guide (ru *тебя*, *нужен*); (b) compare entries without capitals, hyphens and accents, and review the pairs, keeping
+   guide (ru *тебя*, *нужен*); (b) compare entries without capitals, hyphens and accents (and, for ru, without the э/е difference and the -ый/-ой ending), and review the pairs, keeping
    the spelling the lemmatiser writes most often (ru *Пермь* / *пермь*); (c) read the most frequent removals yourself; (d) check
    every entry with a `#` against the lemmatiser's `registry/<lang>.tsv`: a key that is not listed there for that
    word is invented, so merge it into the bare word (ru *полка#link*).
