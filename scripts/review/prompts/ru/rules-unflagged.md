@@ -40,9 +40,17 @@ own lemma (известный, бывший, учёный); pronouns and functio
 lemma is clearly broken (an oblique case, a plural, a conjugated or participle form, a misspelling, a missing ё,
 a cut-off fragment, a wrongly capitalised common word).
 
-**Proper nouns**, **foreign words**, **abbreviations**, **shape**, **spelled numbers** and **inflected forms**:
-as in the flagged rules (place names `pending-names`; famous institutions `keep`; other names drop; established
-loans keep; abbreviations and unit symbols drop; inflected forms `merge:` their lemma).
+**Proper nouns**, **foreign words**, **abbreviations** and **inflected forms**: as in the flagged rules (place
+names `pending-names`; famous institutions `keep`; other names drop; established loans keep; abbreviations and unit
+symbols drop; inflected forms `merge:` their lemma).
+
+**Shape**: a hyphenated word is judged like any other word: keep real hyphenated words (какой-то, кто-нибудь, из-за,
+по-русски, во-первых, интернет-магазин, северо-западный); drop doubled words, codes and splitter junk. Single letters
+drop, except the real one-letter words (в, и, к, о, с, у, а, я).
+
+**Spelled numbers**: a lemma made only of number words is `drop` unless it is one of 0-30, the tens, сто, the
+hundreds (двести ... девятьсот), тысяча, миллион, миллиард; ordinals 1-30 and number-derived ordinary words
+(первый, половина, десяток, двойной) decide normally; higher compound ordinals (тридцать первый) drop.
 
 **Russian calls of 2026-12-03** (round-1 questions settled on the established es/de/zh rulings' pattern; binding):
 1. Household-name companies and state corporations people refer to by name `keep` (Сбербанк, Газпром, РЖД,
