@@ -4492,7 +4492,7 @@ PDF-Download	keep	r4 agreed: real compound
 PDF-Format	keep	r4 agreed: real word
 PDS	keep	agreed: political party
 PE	drop	agreed: technical acronym
-PEGIDA	keep	nationally famous movement that people refer to by this name (was drop: name of a political movement (was keep: adjudicated: nationally famous movement referred to by name))
+PEGIDA	merge:Pegida	all-capitals variant of the same name; the decision on Pegida governs both (was keep: nationally famous movement that people refer to by this name (was drop: name of a political movement (was keep: adjudicated: nationally famous movement referred to by name)))
 PES	drop	agreed: acronym
 PET	keep	agreed: ordinary acronym
 PG	drop	agreed: abbreviation
@@ -6152,7 +6152,7 @@ Up	drop	agreed: English word
 Upper	drop	agreed: English
 Ups	merge:ups	interjection filed under a capitalised lemma (was keep: agreed: interjection)
 Urban	merge:urban	agreed: adjective urban
-Uri	keep	on Honeyeater's learnable-names list, which decides places (docs/JUNK-CHECK.md); the 2026-12-24 reviewers' drop is reverted: place name not on the list (was keep: learnable-names list (Honeyeater reference/learnable-names/de.json @ 1bf77f0))
+Uri	keep	on Honeyeater's learnable-names list, which decides places (docs/JUNK-CHECK.md); the 2026-12-24 reviewers' pending-names is reverted: Swiss canton; the place list decides (was keep: on Honeyeater's learnable-names list, which decides places (docs/JUNK-CHECK.md); the 2026-12-24 reviewers' drop is reverted: place name not on the list (was keep: learnable-names list (Honeyeater reference/learnable-names/de.json @ 1bf77f0)))
 Urlaubs-Bahn	drop	r4 agreed: splitter junk
 Urs	drop	agreed: first name
 Ursula	drop	agreed: first name
@@ -9488,7 +9488,7 @@ Filip	drop	first name
 Funktions-Bahn	drop	splitter junk from "Funktions-"
 Hecking	drop	surname
 IDW	drop	organisation acronym
-Initial	keep	German word (initial, Initiale)
+Initial	merge:initial	mostly the adjective filed under a capitalised lemma (was keep: German word (initial, Initiale))
 Murnau	drop	town
 Netzwerktechnik	keep	ordinary German compound noun
 Peach	drop	game character name
@@ -16860,7 +16860,7 @@ Anlasser	keep	its own noun (starter motor)
 Lanze	keep	its own noun (lance)
 Decker	drop	surname in the examples
 ai	merge:AI	lower-case form of a listed abbreviation
-Fußballspielen	keep	nominalised infinitive, a noun in its own right
+Fußballspielen	merge:Fußballspiel	Mostly the dative plural of Fußballspiel; the infinitive use has no one-word verb (was keep: nominalised infinitive, a noun in its own right)
 Pulse	merge:Puls	plural
 Lang	merge:lang	capitalised adverb
 Träumer	keep	its own noun (dreamer)
@@ -16895,7 +16895,7 @@ Verbinden	merge:verbinden	capitalised verb
 Schläfe	keep	correct singular (temple), unrelated to Schlaf
 Japanische	merge:Japanisch	"aus dem Japanischen" is the nominalised language name, the same word as the listed Japanisch
 Wohnen	merge:wohnen	Productive nominalised infinitive (was keep: nominalised verb used as a noun (das Wohnen))
-pH	keep	common school-level term, separate from PH
+pH	drop	chemical symbol, treated like a unit symbol; the learnable word is pH-Wert, and PH is a different word (was keep: common school-level term, separate from PH)
 Kaserne	keep	correct singular lemma
 davis	merge:Davis	lower-case form of the name already on the list
 Hotspots	merge:Hotspot	plural filed as lemma
@@ -19917,7 +19917,7 @@ Answer	drop	English word, not established in German
 Arab	drop	English-looking form; the German word is Araber
 BDO	drop	company acronym
 Beckum	drop	minor town
-Bielefelder	keep	demonym of Bielefeld, which is on the learnable list (as Berliner, Kölner)
+Bielefelder	drop	place adjective for a city not known to be on the learnable list (was keep: demonym of Bielefeld, which is on the learnable list (as Berliner, Kölner))
 BluRay	merge:Blu-ray	nonstandard spelling (was keep: established loan)
 Cal	drop	name
 Diekmann	drop	surname
@@ -22441,13 +22441,13 @@ Southern	drop	English word in names
 Duisburg-Essen	drop	university name made of city names
 Industries	drop	English word in company names
 Hochgebirge	keep	common noun
-Posen	keep	on Honeyeater's learnable-names list, which decides places (docs/JUNK-CHECK.md); the 2026-12-24 reviewers' pending-names is reverted: City name; the places list decides (was keep: on Honeyeater's learnable-names list, which decides places (docs/JUNK-CHECK.md); the 2026-12-24 reviewers' drop is reverted: city not on the learnable list)
+Posen	keep	on Honeyeater's learnable-names list, which decides places (docs/JUNK-CHECK.md); the 2026-12-24 reviewers' pending-names is reverted: the city of Poznań in the lemma's use (was keep: on Honeyeater's learnable-names list, which decides places (docs/JUNK-CHECK.md); the 2026-12-24 reviewers' pending-names is reverted: City name; the places list decides (was keep: on Honeyeater's learnable-names list, which decides places (docs/JUNK-CHECK.md); the 2026-12-24 reviewers' drop is reverted: city not on the learnable list))
 oberösterreichisch	keep	real adjective of an Austrian state; normally appears inflected
 Devils	drop	English name part (team or place names)
 Jens Spahn	drop	person's name
 Kautschuk	keep	common noun (rubber)
 Efeu	keep	common noun (ivy)
-Dolomiten	keep	on Honeyeater's learnable-names list, which decides places (docs/JUNK-CHECK.md); the 2026-12-24 reviewers' drop is reverted: place name not on the learnable list
+Dolomiten	keep	on Honeyeater's learnable-names list, which decides places (docs/JUNK-CHECK.md); the 2026-12-24 reviewers' pending-names is reverted: mountain range, not a form of Dolomit (was keep: on Honeyeater's learnable-names list, which decides places (docs/JUNK-CHECK.md); the 2026-12-24 reviewers' drop is reverted: place name not on the learnable list)
 Exodus	keep	common noun for a mass departure
 Gutscheincodes	merge:Gutscheincode	plural filed as lemma
 Räikkönen	drop	surname
@@ -23403,7 +23403,7 @@ aufgedruckt	merge:aufdrucken	transparent participle
 Ersatzteilen	merge:Ersatzteil	dative plural filed as lemma
 aufgelistet	merge:auflisten	transparent participle
 outdoor	keep	established English loan
-gleichgesinnt	keep	dictionary adjective, correctly lower-case
+gleichgesinnt	merge:Gleichgesinnte	Tagged as a noun and counted mostly in noun forms filed under a lower-case lemma (was keep: dictionary adjective, correctly lower-case)
 produzierend	merge:produzieren	transparent participle
 Pigmente	merge:Pigment	plural filed as lemma
 Users	merge:User	English inflected form
@@ -23843,7 +23843,7 @@ unterkellern	keep	Dictionary verb; the forms are its participle, which only says
 behandelt	merge:behandeln	Transparent participle
 bouldern	keep	Correctly written verb, whatever the noun tag says
 hervorgehoben	merge:hervorheben	Transparent participle
-dasein	keep	prefixed verb lemma from the release, mostly dagewesen; such units stand as they are (was merge:da sein: Old or joined spelling of the verb "da sein")
+dasein	merge:da sein	outdated solid spelling of the verb "da sein"; the noun Dasein is a separate lemma (was keep: prefixed verb lemma from the release, mostly dagewesen; such units stand as they are (was merge:da sein: Old or joined spelling of the verb "da sein"))
 Travers	merge:Traverse	Wrong lemma for the forms of Traverse
 heut	merge:heute	Colloquial short form
 mach's gut	keep	Multi-word unit from the release
@@ -23969,7 +23969,7 @@ Charg	merge:Charge	cut-off form
 Barbados	keep	on Honeyeater's learnable-names list, which decides places (docs/JUNK-CHECK.md); the 2026-12-24 reviewers' drop is reverted: place name not on the learnable list
 siz	drop	fragment of English "size"
 Beschleunigen	merge:beschleunigen	capitalised verb
-Halbfinal	keep	established Swiss headword, not a broken form
+Halbfinal	merge:Halbfinale	Swiss variant of the standard form (was keep: established Swiss headword, not a broken form)
 panzern	keep	correct verb lemma for the transparent participle gepanzert
 blas	merge:blasen	forms belong to the verb blasen
 Badische Zeitung	drop	Newspaper name
@@ -24234,7 +24234,7 @@ karlsruhe	drop	Place name not on the list
 langarm	keep	real adjective, used on its own in clothing descriptions
 zubettgehen	merge:Zubettgehen	lower-case form of the established noun das Zubettgehen
 Hinterfrag	merge:hinterfragen	verb form filed as a noun
-allround	keep	established loan with its own dictionary entry as an adjective
+allround	drop	English compound element, not established as a standalone German word (was keep: established loan with its own dictionary entry as an adjective)
 rippen	keep	established loan verb (CDs rippen)
 Konfirmanden	merge:Konfirmand	plural filed as lemma
 Maren	drop	personal name
@@ -25768,7 +25768,7 @@ Stechen	keep	lexicalised noun (jump-off, stabbing pain)
 abflachen	keep	real verb despite the adjective tag
 Anschlussfrage	keep	real compound
 Paillette	keep	real noun, mostly used in the plural
-Turnen	keep	lexicalised noun (sport and school subject)
+Turnen	merge:turnen	Nominalised infinitive naming the activity (was keep: lexicalised noun (sport and school subject))
 verzinkt	merge:verzinken	transparent participle
 Serviceteam	keep	closed spelling is the standard form
 teilnehmend	merge:teilnehmen	transparent participle in its usual sense
@@ -26558,3 +26558,825 @@ Kaimaninsel	merge:Kaimaninseln	the release cuts the listed name Kaimaninseln to 
 Kantabrie	merge:Kantabrien	the release cuts the listed name Kantabrien to Kantabrie; the list holds the name as listed (for the next release: lemmatiser-fixes.tsv)
 Sudet	merge:Sudeten	the release cuts the listed name Sudeten to Sudet; the list holds the name as listed (for the next release: lemmatiser-fixes.tsv)
 EWE	merge:Ewe	the release cuts the listed name Ewe to EWE; the list holds the name as listed (for the next release: lemmatiser-fixes.tsv)
+# 2026-12-25 recount with 1.21.0: entries the same once endings are stripped (x2)
+Leder	keep	"Leather", unrelated to LED
+selber	keep	Common colloquial word for "selbst", with its own headword
+Anleger	keep	"Investor", its own headword
+Widerruf	keep	"Revocation", its own headword
+Glanz	keep	"Shine, splendour", its own headword
+anfragen	keep	Verb "to enquire", its own headword
+Stopp	keep	"Stop, halt", its own headword
+Einsteiger	keep	"Beginner, newcomer", its own headword
+duften	keep	Verb "to smell pleasantly", its own headword
+Wolle	keep	"Wool", unrelated to wollen
+Halter	keep	"Holder, keeper", its own headword
+über Nacht	keep	Multi-word unit from the release
+tanken	keep	Verb "to refuel", its own headword
+Rad fahren	keep	Multi-word unit, verb "to cycle"
+pressen	keep	Verb "to press", its own headword
+zeugen	keep	Verb "to testify to" or "to father", its own headword
+zuschauen	keep	Verb "to watch", its own headword
+Dicke	keep	"Thickness" and "fat person" are noun headwords
+Matte	keep	"Mat", its own headword
+Zauber	keep	"Magic, charm", its own headword
+Spender	keep	Donor or dispenser, its own noun, not a form of Spende
+Orden	keep	Order or medal, not a form of ordern
+Tiroler	keep	Demonym of Tirol, taken to be a listed learnable region
+Mitspieler	keep	Teammate or fellow player, a separate noun
+Roller	keep	Scooter, unrelated to Rolle in meaning
+Unterhalt	keep	Maintenance or alimony, its own noun
+schleifen	keep	Verb "to grind, drag", its own headword
+Abruf	keep	Retrieval or call-off, a dictionary noun
+Fass	keep	Barrel, unrelated to Faser
+Selbstständige	keep	Lexicalised nominalisation, covered by ruling 9
+erziehen	keep	Base verb "to bring up, educate"
+falten	keep	Verb "to fold", its own headword
+schrauben	keep	Verb "to screw", its own headword
+tagen	keep	Verb "to meet, be in session"
+krönen	keep	Verb "to crown", its own headword
+kratzen	keep	Verb "to scratch", its own headword
+Wehr	keep	Noun for weir or defence, its own headword
+Tausch	keep	Noun "exchange, swap"
+arg	keep	Adjective or adverb "bad, very", not a form of Ärger
+währen	keep	Verb "to last", judged by its own reading
+Gläubige	keep	Believer, a lexicalised noun distinct from Gläubiger (creditor)
+streamen	keep	Established loan verb
+Strahl	keep	Ray or jet, its own noun
+Abfrage	keep	Query, its own noun
+Züchter	keep	Breeder, its own noun
+Antike	keep	Antiquity, a lexicalised noun
+New Yorker	keep	Place adjective and demonym of New York, taken to be a listed place
+Kleber	keep	Glue, its own noun
+Garn	keep	Yarn, unrelated to gar
+Vorbehalt	keep	own noun (reservation, proviso), distinct from the verb or participle vorbehalten
+montags	keep	dictionary adverb (on Mondays)
+Flieger	keep	own noun (plane, flyer)
+flirten	keep	own verb
+zucken	keep	own verb (to twitch), unrelated to Zucker
+Erreger	keep	own noun (pathogen)
+reizen	keep	own verb (to provoke, to appeal)
+Schöpfer	keep	own noun (creator)
+Glied	keep	own noun (limb, link)
+Rost	keep	own noun (rust, grate)
+Trockner	keep	own noun (dryer)
+Sieb	keep	own noun (sieve)
+managen	keep	established loan verb
+Nichts	keep	noun in its own right (das Nichts)
+Zucht	keep	own noun (breeding, discipline)
+mixen	keep	own verb
+gebühren	keep	own verb (to be due), unrelated in meaning to the noun Gebühr
+Ausbilder	keep	own noun (instructor)
+Diener	keep	own noun (servant)
+Mixer	keep	own noun (blender)
+Sau	keep	own noun (sow), unrelated to sauer
+Einzel	keep	own noun (singles in sport)
+Verstärker	keep	own noun (amplifier)
+Spritze	keep	own noun (syringe, injection)
+segeln	keep	own verb (to sail)
+Lachs	keep	own noun (salmon), unrelated to lachen
+Klassik	keep	own noun (classical period or music), distinct from Klassiker
+Schluck	keep	own noun (sip, gulp)
+stiften	keep	own verb (to donate, to found)
+Lenker	keep	own noun (handlebar, driver)
+Aufschlag	keep	own noun (surcharge, serve)
+Kranke	keep	lexicalised nominalised adjective (sick person)
+Schau	keep	die Schau (show, exhibition) is its own headword
+Leuchte	keep	die Leuchte (lamp) is its own noun
+reihen	keep	dictionary verb (sich reihen), not a form of Reihe
+glätten	keep	dictionary verb, to smooth
+vorhersagen	keep	dictionary verb, to predict
+Wachs	keep	das Wachs (wax) is unrelated to wach
+lüften	keep	dictionary verb, to air
+Herde	keep	die Herde (herd) is distinct from Herd
+Polster	keep	das Polster (cushion, padding) is its own noun
+tönen	keep	dictionary verb, to sound or to tint
+Scanner	keep	established noun for the device
+Geflüchtete	keep	nominalised participle in its -e headword form, as with Angestellte; the listed Geflüchteter is only its -er form and should merge here
+starr	keep	adjective meaning rigid, its own headword
+Einbrecher	keep	agent noun for a burglar, learned separately
+Düne	keep	die Düne (dune) is unrelated to dünn
+Sticker	keep	established loan, unrelated to Stick
+Nachkomme	keep	der Nachkomme (descendant) is its own noun
+blenden	keep	dictionary verb, to dazzle
+bürsten	keep	dictionary verb, to brush
+bügeln	keep	dictionary verb, to iron
+Magier	keep	magician, distinct from Magie
+erben	keep	dictionary verb, to inherit
+Prüfer	keep	examiner or inspector, its own headword
+abfallen	keep	dictionary verb, to fall off or drop
+rocken	keep	established colloquial verb
+Stätte	keep	die Stätte (site) is unrelated to statt
+Wegfall	keep	established noun, not a verb form
+Locke	keep	die Locke (curl) is unrelated to locker
+Pauschale	keep	die Pauschale (flat rate) is a lexicalised noun
+Taucher	keep	agent noun for a diver
+Rutsche	keep	die Rutsche (slide) is its own noun
+räuchern	keep	Own verb "to smoke (food)", unrelated to rauchen
+Dreh	keep	Own noun (der Dreh: twist, knack, film shoot)
+Kenner	keep	Own noun "connoisseur, expert"
+anschlagen	keep	Own verb with several meanings
+zusammenhalten	keep	Own verb "to hold or stick together"
+stapeln	keep	Own verb "to stack"
+Ausschau	keep	Own noun, as in Ausschau halten
+inklusiv	keep	Adjective "inclusive", distinct from the preposition inklusive
+Rutsch	keep	Own noun, as in guten Rutsch
+Sehne	keep	Own noun "tendon, string"
+Treff	keep	Own noun "meeting, meeting place"
+Abnehmer	keep	Own noun "buyer, customer"
+lau	keep	Own adjective "mild, lukewarm"
+Wilde	keep	Lexicalised noun (der/die Wilde, savage)
+Defensive	keep	Own noun "defence, defensive"
+prallen	keep	Own verb "to crash or bounce into"
+Kicker	keep	Own noun (footballer, table football)
+Biker	keep	Established loan for motorcyclist or cyclist
+hocken	keep	Own verb "to squat, to sit around"
+Zeiger	keep	Own noun "hand of a clock, pointer"
+Retter	keep	Own noun "rescuer"
+vereinbar	keep	Own adjective "compatible"
+Anfall	keep	Own noun "attack, seizure"
+einlagern	keep	Own verb "to store, to deposit"
+fliesen	keep	Verb "to tile", its own headword
+aufwarten	keep	Real verb (mit etwas aufwarten), unrelated to aufwärts
+Drang	keep	Noun "urge", its own headword
+Reiniger	keep	Noun "cleaner", its own headword
+Pol	keep	Noun "pole", distinct from Polen
+Außenseite	keep	Noun "outside", distinct from Außenseiter
+aufdrücken	keep	Real verb "to press on, impose"
+Mast	keep	Noun "mast, pole", distinct from Master
+knien	keep	Verb "to kneel", its own headword
+aufkleben	keep	Verb "to stick on", its own headword
+umtauschen	keep	Verb "to exchange", its own headword
+pflegebedürftig	keep	Adjective "in need of care", the base of the noun
+Zeichner	keep	Noun "draughtsman, illustrator", its own headword
+Entscheider	keep	Noun "decision-maker", its own headword
+Renner	keep	Noun "big seller, hit", distinct from Rennen
+Rausch	keep	Noun "intoxication", distinct from Rauschen
+fünft	merge:fünfte	The -te form is the ordinal lemma
+Busen	keep	Noun "bosom", unrelated to Bus
+Verfall	keep	Noun "decay, expiry", its own headword
+Verwalter	keep	Noun "administrator", its own headword
+Genießer	keep	Noun "connoisseur", its own headword
+Schimmer	keep	der Schimmer (glimmer) is its own noun
+hüten	keep	real verb (to guard, look after), distinct from Hut
+Kühler	keep	der Kühler (radiator, cooler) is its own noun
+Skifahrer	keep	person noun (skier)
+Putz	keep	der Putz (plaster, render) is its own noun
+stempeln	keep	real verb (to stamp)
+vorsorgen	keep	real verb (to make provision)
+gebieten	keep	real verb (to command; Einhalt gebieten)
+Elfe	keep	die Elfe (fairy, elf), unrelated to the number elf
+düngen	keep	real verb (to fertilise)
+mittwochs	keep	established adverb (on Wednesdays)
+Förster	keep	common noun (forester)
+schnüren	keep	real verb (to tie, lace up)
+alleinerziehend	keep	adjective (single-parent) with its own dictionary entry
+Sparer	keep	person noun (saver)
+Auslauf	keep	noun (outlet; room to run) with its own headword
+Surfer	keep	person noun (surfer)
+blitzen	keep	real verb (to flash; to catch on a speed camera)
+Tablett	keep	das Tablett (tray) is a different word from Tablette
+mailen	keep	established verb (to email)
+Strahler	keep	noun (spotlight, radiator)
+Befall	keep	noun (infestation) with its own headword
+Praktiker	keep	person noun (practitioner)
+Erzeuger	keep	noun (producer)
+Golfer	keep	person noun (golfer)
+winden	keep	real verb (to wind, twist)
+Angestellter	merge:Angestellte	inflected masculine form of the listed lexicalised noun
+längs	keep	preposition and adverb (along, lengthwise) with its own headword
+Auslage	keep	Own noun (window display; expenses), not a form of auslagern
+Abbild	keep	Own noun (image, likeness), distinct from abbilden
+Ersteller	keep	Dictionary agent noun (creator, author of a document or thread)
+Geländer	keep	Own noun (railing), unrelated to Gelände
+kontern	keep	Own verb (to counter)
+dienstags	keep	Own adverb (on Tuesdays)
+Modem	keep	Own noun (modem), unrelated to modern
+Geiger	keep	Own noun (violinist)
+Verfolger	keep	Own noun (pursuer)
+quatschen	keep	Own verb (to chat, talk nonsense)
+quellen	keep	Own strong verb (to swell, gush)
+gewichten	keep	Own verb (to weight, prioritise)
+säumen	keep	Own verb (to line, hem; to hesitate)
+Erzähler	keep	Own noun (narrator)
+dämmen	keep	Own verb (to insulate, dam)
+Begründer	keep	Own noun (founder)
+Marker	keep	Own noun (marker pen; biological marker)
+freispielen	keep	Own verb (to get a player unmarked, unlock by playing)
+eingangs	keep	Own adverb (at the beginning)
+Verteiler	keep	Own noun (distributor, mailing list)
+Sekte	keep	Own noun (sect), unrelated to Sekt
+abwärts	keep	Own adverb (downwards), unrelated to abwarten
+Schmiede	keep	Own noun (forge, smithy)
+gläubig	keep	Own adjective (religious, devout)
+abgleichen	keep	Own verb (to compare, synchronise)
+vollends	keep	Own adverb (completely)
+Finder	keep	Own noun (finder)
+Klemme	keep	Own noun (clamp, terminal; a fix)
+Denker	keep	Own noun (thinker)
+Tuner	keep	Established noun (radio or TV tuner)
+vormittags	keep	Adverb with its own dictionary headword
+Spinner	keep	Established noun (crank, oddball), distinct from spinnen
+Weiler	keep	Noun "hamlet", unrelated to weil
+Bohrer	keep	Noun "drill", its own headword
+Umkehr	keep	Noun "turning back, reversal", its own headword
+schwellen	keep	Verb "to swell", distinct from Schwelle
+kicken	keep	Established verb
+Knall	keep	Noun "bang", its own headword
+bangen	keep	Verb "to fear for", its own headword
+weilen	keep	Verb "to stay, linger", unrelated to weil
+staffeln	keep	Verb "to stagger, grade", its own headword
+röten	keep	Verb "to redden", its own headword
+wälzen	keep	Verb "to roll", distinct from Walze
+schlachten	keep	Verb "to slaughter", distinct from Schlacht
+Einhalt	keep	Noun used in "Einhalt gebieten"
+Tick	keep	Noun (quirk, a tad), its own headword
+Intellektuelle	keep	Lexicalised nominalised adjective for a person
+steuerpflichtig	keep	Adjective with its own headword
+Darts	keep	Name of the sport, its own headword
+Kassierer	keep	Noun "cashier", its own headword
+killen	keep	Established colloquial verb
+Verräter	keep	Noun "traitor", its own headword
+allererst	merge:allererste	Stem form of the same word as allererste
+glücken	keep	Verb "to succeed", distinct from Glück
+Vermerk	keep	Noun "note, annotation", its own headword
+hohl	keep	Adjective "hollow", distinct from Höhle
+Krankenpflege	keep	Noun "nursing", distinct from Krankenpfleger
+Heilige	keep	Lexicalised noun "saint"
+Datenschutzbeauftragter	merge:Datenschutzbeauftragte	Strong masculine form of the same nominalised noun
+Zufuhr	keep	Noun "supply, intake", its own headword
+Inbegriff	keep	Own headword (epitome), distinct from inbegriffen
+Bündel	keep	Own noun (bundle), distinct from the verb bündeln
+Spalt	keep	Own noun (gap, crack), distinct from Spalte
+leger	keep	Adjective (casual), unrelated to legen
+Mechaniker	keep	Own noun for the occupation
+fiebern	keep	Own verb (to have a fever, to await eagerly)
+ausschlagen	keep	Own verb with several meanings
+Fessel	keep	Own noun (shackle, fetter)
+wirbeln	keep	Own verb (to whirl)
+Schlagzeuger	keep	Own noun (drummer)
+fad	keep	Own adjective (bland, dull)
+tasten	keep	Own verb (to feel, to grope)
+Zerfall	keep	Own noun (decay)
+Fahrradfahren	keep	established activity noun; the verb is only the two-word phrase "Fahrrad fahren", so there is no one-word verb lemma to merge into
+krumm	keep	Own adjective (crooked)
+orten	keep	Own verb (to locate)
+Vorlauf	keep	Own noun (lead time, heat, flow line)
+Prediger	keep	Own noun (preacher)
+Anzeiger	keep	Own noun (indicator, gazette)
+Pendel	keep	Own noun (pendulum)
+Rasierer	keep	Own noun (razor, shaver)
+Schminke	keep	Own noun (make-up)
+überblicken	keep	Own verb (to overlook, to grasp)
+Fresse	keep	Vulgar but common word for mouth or face, not a slur
+halber	keep	Own postposition (for the sake of)
+Fräse	keep	die Fräse (milling machine) is its own headword, distinct from the verb fräsen
+Knaller	keep	own headword (banger, firecracker, sensation)
+Konstante	keep	die Konstante is a lexicalised noun with its own entry
+Ticker	keep	own headword (news or live ticker)
+mustern	keep	verb "to eye, to inspect"; gemustert "patterned" belongs to it
+Ausläufer	keep	own headword (foothill, offshoot, weather trough)
+Taster	keep	push-button, a separate word from Taste
+vierteln	keep	ordinary verb "to quarter"
+Gluten	keep	das Gluten, unrelated to Glut
+Liege	keep	die Liege (couch, lounger) is its own headword
+Versorger	keep	own headword (provider, supplier)
+Kippe	keep	own headword (cigarette butt, tip, "auf der Kippe")
+werktags	keep	adverb with its own dictionary entry
+Klingel	keep	die Klingel (bell) is its own headword
+Einkehr	keep	own headword (stop at an inn, introspection)
+Grundschüler	keep	primary school pupil, a separate word from Grundschule
+wüst	keep	adjective "desolate, wild", distinct from Wüste
+Einbuße	keep	own headword (loss)
+Gefälle	keep	own headword (slope, disparity)
+Puff	keep	own headword (brothel, thump); not a slur
+zulaufen	keep	verb "to stray to, to run towards, to taper"
+schmälern	keep	verb "to diminish", its own headword
+Antrag stellen	keep	multi-word unit from the release
+Blinker	keep	own headword (indicator light)
+Schlepper	keep	own headword (tractor, tug, people smuggler)
+pfeffern	keep	dictionary verb
+brüten	keep	dictionary verb
+verwunden	keep	dictionary verb (to wound), distinct from verwundern
+federn	keep	dictionary verb (to be springy, cushion)
+Elektrik	keep	own headword (electrics), not Elektriker
+Altenpfleger	keep	own headword (geriatric nurse)
+Masern	keep	established plural-only noun (measles)
+umschlagen	keep	dictionary verb
+Bieter	keep	own headword (bidder)
+boxen	keep	dictionary verb
+booten	keep	established computing verb
+Tierschützer	keep	own headword (animal welfare activist)
+Zusammenbau	keep	own headword (assembly)
+Bläser	keep	own headword (wind player)
+Ausrichter	keep	own headword (organiser, host)
+Ritt	keep	own headword (ride)
+funken	keep	dictionary verb (to radio, to spark)
+Schiefer	keep	own headword (slate)
+Binde	keep	own headword (bandage, sanitary pad)
+vögeln	keep	dictionary verb (vulgar, but not a slur)
+entern	keep	dictionary verb (to board)
+mauern	keep	dictionary verb (to build a wall, stonewall)
+Sucher	keep	Own headword (viewfinder, seeker)
+schaukeln	keep	Ordinary verb, separate from Schaukel
+Zusteller	keep	Agent noun with its own entry (delivery person)
+Nenner	keep	Own headword (denominator)
+Wickel	keep	Own headword (compress, wrap)
+schichten	keep	Dictionary verb (to stack in layers)
+Schotter	keep	Own headword (gravel), unrelated to Schotte
+Handballer	keep	Player noun, separate from Handball
+mühen	keep	Dictionary verb (sich mühen)
+Sauger	keep	Own headword (teat, suction device)
+Spritzer	keep	Own headword (splash, dash)
+belagern	keep	Own verb (to besiege), unrelated to Belag
+Krach	keep	Own headword (noise, quarrel)
+köpfen	keep	Dictionary verb (to behead, to head a ball)
+verdampfen	keep	Ordinary verb (to evaporate)
+titeln	keep	Dictionary verb (to headline)
+hämmern	keep	Ordinary verb (to hammer)
+Trupp	keep	Own headword (squad), distinct from Truppe
+Mountainbiker	keep	Person noun, separate from Mountainbike
+Weiher	keep	Own headword (pond)
+scherzen	keep	Ordinary verb (to joke)
+bummeln	keep	Ordinary verb (to stroll, to dawdle)
+zollen	keep	Dictionary verb (Respekt or Tribut zollen)
+Schmied	keep	Own headword (smith)
+Dunst	keep	Own headword (haze, vapour)
+doppelklicken	keep	Ordinary verb (to double-click)
+schallen	keep	Dictionary verb (to resound)
+wiederwählen	keep	Ordinary verb (to re-elect)
+knicken	keep	Ordinary verb (to bend, to snap)
+Mechatroniker	keep	Occupation noun, separate from Mechatronik
+Bote	keep	own headword (messenger), unrelated to Bot
+lasten	keep	real verb (to weigh on), separate from Last
+updaten	keep	established verb, separate from Update
+Blender	keep	own noun (show-off, fraud), not a form of Blende
+Nachbau	keep	own noun (replica)
+keimen	keep	real verb (to germinate)
+fingern	keep	real verb (to finger, fiddle)
+Knete	keep	own noun (modelling clay; slang for money)
+heften	keep	real verb (to pin, staple)
+wirtschaften	keep	real verb (to manage economically)
+Auflauf	keep	own noun (casserole; crowd)
+rudern	keep	real verb (to row)
+Zwinger	keep	own noun (kennel)
+Seelsorger	keep	own noun (pastor, counsellor)
+betten	keep	real verb (to bed, lay)
+Versender	keep	own noun (sender, shipper)
+pflastern	keep	real verb (to pave)
+Schwenk	keep	own noun (swing, pan, change of course)
+demütig	keep	own adjective (humble)
+strafen	keep	real verb (to punish)
+Schwede	keep	nationality noun
+Schwerbehinderte	keep	lexicalised nominalised adjective, like Angestellte
+großteils	keep	listed adverb (for the most part)
+Sozialarbeit	keep	own headword, distinct from Sozialarbeiter
+Durchlauf	keep	own noun (run, pass)
+infektiös	keep	own adjective
+normen	keep	real verb (to standardise), genormt is its participle
+Mitfahrer	keep	own headword (passenger)
+nageln	keep	real verb
+Walzer	keep	own headword (waltz)
+Gönner	keep	own headword (patron)
+Anmelder	keep	own headword (applicant, registrant)
+Stadtwerk	merge:Stadtwerke	singular of an established plural-form noun already listed
+trommeln	keep	real verb
+Lacher	keep	own headword (laugh, one who laughs)
+Laus	keep	own headword (louse), unrelated to lauern
+pilgern	keep	real verb
+rinnen	keep	real verb (to trickle)
+Hohn	keep	own headword (scorn)
+dröhnen	keep	real verb (to boom)
+ablagern	keep	real verb (to deposit)
+Treuhänder	keep	own headword (trustee)
+Schieber	keep	own headword (slide, valve)
+Einschlag	keep	Own headword (impact; also a slant or touch), not a form of einschlagen
+fluten	keep	Real verb (to flood), not a form of Flut
+fristen	keep	Real verb (ein Dasein fristen)
+Nager	keep	Own headword (rodent)
+Speiche	keep	Own headword (spoke), unrelated to speichern
+Falter	keep	Own headword (moth, butterfly), unrelated to Falte
+bestatten	keep	Real verb (to bury)
+erden	keep	Real verb (to earth, to ground)
+schämen	keep	Pronominal verb (sich schämen)
+Absteiger	keep	Own headword (relegated team, social decliner)
+Weihe	keep	Own headword (consecration; harrier)
+belangen	keep	Real verb (to prosecute, to hold liable)
+wässern	keep	Real verb (to water, to soak)
+Kosmetiker	keep	Own headword (beautician); the feminine forms belong under this masculine
+Aufsteller	keep	Own headword (display stand; operator who installs machines)
+Span	keep	Own headword (shaving, chip), unrelated to Spa
+kappen	keep	Real verb (to cut, to sever)
+trachten	keep	Real verb (to strive)
+morden	keep	Real verb (to murder)
+Wiederkehr	keep	Own headword (return, recurrence)
+aushängen	keep	Real verb (to post up, to unhinge)
+gipfeln	keep	Real verb (to culminate)
+Sonnenbad	keep	Own headword (sunbathing session)
+verbreitern	keep	Real verb (to widen), distinct from verbreiten
+Snowboarder	keep	Own headword (a person who snowboards), not an inflection of Snowboard
+lästern	keep	Real verb, unrelated to Last
+Mähne	keep	Noun "mane", unrelated to mahnen
+Seher	keep	Own headword (seer)
+schnallen	keep	Real verb (to buckle; colloquially to get it)
+wahlberechtigt	keep	Adjective "eligible to vote", with its own entry
+klammern	keep	Real verb (to clip, to cling)
+schäumen	keep	Real verb (to foam)
+Bomber	keep	Own headword, not a form of Bombe
+längstens	keep	Own adverb (at the most), distinct from längst
+kundig	keep	Adjective (knowledgeable), unrelated to kündigen
+Feile	keep	Noun "file" (tool); decided by its own reading
+kramen	keep	Real verb (to rummage)
+Pranger	keep	Noun (pillory), unrelated to prangen
+anderseits	keep	Dictionary-listed variant of andererseits
+muten	keep	Has its own dictionary entry; decided by its own reading
+abzocken	keep	Real verb (to rip off)
+Unterordner	keep	Noun (subfolder), distinct from unterordnen
+steppen	keep	Real verb (to tap-dance, to quilt)
+durchwegs	keep	Dictionary-listed Austrian and Swiss variant of durchweg
+erretten	keep	Real verb (to save, to rescue)
+schlingen	keep	Real verb (to wind, to gulp)
+pokern	keep	Real verb (to play poker, to gamble)
+lichten	keep	Real verb (to thin out, to weigh anchor)
+Bräter	keep	Roasting pan, its own noun
+Unterteil	keep	Noun "lower part", distinct from unterteilen
+splitten	keep	Established verb, distinct from Splitter
+stanzen	keep	Verb "to punch or stamp", its own headword
+Unschärfe	keep	Established noun "blur, fuzziness"
+Schopf	keep	Noun "tuft of hair", as in "die Gelegenheit beim Schopf packen"
+donnern	keep	Verb with its own headword
+Beschützer	keep	Agent noun "protector", its own headword
+Koppel	keep	Noun "paddock", distinct from koppeln
+Bediener	keep	Noun "operator", its own headword
+Aufhänger	keep	Noun "hanger, hook for a story"
+Prügel	keep	Noun "cudgel; beating"
+Jogger	keep	Established noun for a person who jogs
+Neunziger	keep	Number-derived ordinary noun "the nineties"
+scharen	keep	Verb "(sich) scharen", its own headword
+rechtens	keep	Adverb "lawful", its own headword
+mau	keep	Colloquial adjective "poor, meagre"
+Sünder	keep	Noun "sinner", its own headword
+Einlauf	keep	Noun "enema; arrival at the finish"
+Komik	keep	Noun "comic quality", distinct from Komiker
+Sampler	keep	Established noun for a compilation album or sampling device
+rühmen	keep	Verb "to praise", its own headword
+takten	keep	Verb "to clock, to schedule in intervals"
+pachten	keep	Verb "to lease"
+Bauunternehmer	keep	Noun for a building contractor, distinct from Bauunternehmen
+Anlieger	keep	own headword (adjacent resident), not a form of Anliegen
+Weiterverkauf	keep	standard noun (resale)
+ballern	keep	own verb (to bang, shoot), not a form of Ball
+Snowboarden	merge:snowboarden	productive nominalised infinitive
+geistern	keep	own verb (to haunt, circulate)
+texten	keep	own verb (to write copy, to text)
+Oppositionelle	keep	lexicalised nominalised adjective (dissident)
+brünett	keep	adjective, distinct from the noun Brünette
+Skater	keep	own noun, unrelated to Skat
+Bewerb	keep	Austrian headword (competition)
+Kracher	keep	own noun (banger, big hit)
+heiligen	keep	own verb (to hallow, sanctify)
+Kehre	keep	own noun (hairpin bend)
+zähmen	keep	own verb (to tame)
+Verwender	keep	dictionary noun (user), common in legal German
+steinigen	keep	own verb (to stone)
+Verdeck	keep	own noun (folding top, hood)
+Anmut	keep	own noun (grace)
+Unterdruck	keep	own noun (negative pressure)
+annähen	keep	own verb (to sew on), not annähern
+vorspielen	keep	own verb (to play to someone)
+folgern	keep	own verb (to conclude)
+Gewalttäter	keep	own noun (violent offender)
+Fühler	keep	own noun (antenna, feeler)
+spotten	keep	own verb (to mock)
+Bearbeiter	keep	own noun (person handling a case, editor)
+Neige	keep	own noun (as in "zur Neige gehen")
+queren	keep	own verb (to cross)
+sonnen	keep	verb (sich sonnen), its own headword
+wochentags	keep	established adverb "on weekdays"
+Lauer	keep	noun as in "auf der Lauer liegen"
+sprinten	keep	verb with its own headword
+beschlagen	keep	verb and adjective (to fog up, to shoe, well versed)
+Kleinunternehmen	keep	"small business", distinct from the person Kleinunternehmer
+bleich	keep	adjective "pale", distinct from bleichen
+Vorsteher	keep	noun "head, principal", learned as its own word
+schneidern	keep	verb "to tailor", distinct from schneiden
+Siebziger	keep	number-derived noun (the seventies, a person in their seventies)
+Abhang	keep	noun "slope"
+Gelege	keep	noun "clutch of eggs", distinct from gelegen
+ausreisen	keep	verb "to leave the country"
+Lerner	keep	noun "learner", its own headword
+Zwangsarbeiter	keep	Person noun, its own headword, distinct from Zwangsarbeit
+nachtragen	keep	Verb (to add later, to bear a grudge), distinct from Nachtrag
+Bezieher	keep	Recipient or subscriber, a dictionary headword
+ankaufen	keep	Verb with its own entry, distinct from Ankauf
+einwandern	keep	Verb (to immigrate), unrelated to Einwand
+Lackierer	keep	Occupation noun
+Schmelz	keep	Noun (enamel, mellowness), its own word
+Soll	keep	Noun das Soll (debit, target), judged by its own reading
+schultern	keep	Verb (to shoulder), its own headword
+dolmetschen	keep	Verb (to interpret), distinct from Dolmetscher
+Kommunalpolitiker	keep	Person noun, distinct from Kommunalpolitik
+Könner	keep	Noun (expert), its own headword
+Außerirdische	keep	Lexicalised nominalised adjective (alien)
+Langlauf	keep	Noun (cross-country skiing)
+Klatsch	keep	Noun (gossip), its own headword
+Einsteller	keep	Real noun (adjuster, horse boarder), not a form of einstellen
+Spaten	keep	Noun (spade), unrelated to später
+aufschreien	keep	Verb (to cry out)
+ausrutschen	keep	Verb (to slip)
+zügeln	keep	Verb (to rein in)
+Mischer	keep	Noun (mixer)
+dimmen	keep	Verb (to dim)
+Abzweig	keep	Noun (turn-off, junction)
+Promoter	keep	Established loan noun for a person
+Raser	keep	Noun (speeding driver)
+Ausreißer	keep	Noun (runaway, outlier)
+beinah	merge:beinahe	Shortened variant of beinahe, not learned as a separate word
+vorfahren	keep	verb "to drive up", its own headword, distinct from the noun Vorfahr
+Zerstörer	keep	established noun (destroyer), not a form of zerstören
+Aussetzer	keep	established noun (dropout, lapse)
+Queer	merge:queer	adjective filed under a capitalised lemma
+Werfer	keep	established noun (thrower, scorer)
+Alleinstehende	keep	lexicalised noun for a single person
+Werber	keep	established noun (advertiser, recruiter, suitor)
+Gefährte	keep	"companion", a different word from Gefährt
+Vertraute	keep	lexicalised noun for a confidant
+wurzeln	keep	verb "to be rooted", its own headword
+Pacht	keep	"lease", a different word from Pächter
+eindrücken	keep	verb "to push in", not a form of Eindruck
+Kotze	keep	noun "vomit", its own headword though vulgar
+Leiharbeiter	keep	"temporary agency worker", its own headword
+Verarbeiter	keep	agent noun (processor), its own headword
+durchblicken	keep	verb, as in "durchblicken lassen"
+Flitzer	keep	established noun (nippy car, streaker)
+Mär	keep	"tale, myth", unrelated to Mars
+lichtstark	keep	established adjective (bright, fast lens)
+Ester	keep	chemistry noun "ester", unrelated to Este
+Kelle	keep	"trowel" or "ladle", a different word from Keller
+haaren	keep	verb "to shed hair", its own headword
+switchen	keep	established loan verb in German
+Erbauer	keep	"builder", its own headword
+staubsaugen	keep	verb "to vacuum", its own headword despite the noun tag
+initiativ	keep	established adjective, as in "initiativ bewerben"
+Vermarkter	keep	agent noun (marketer), its own headword
+Besatzer	keep	"occupier", a different word from Besatz
+horten	keep	own dictionary verb (to hoard), separate from Hort
+Schleuder	keep	own noun (sling, catapult, spin dryer)
+Nachahmer	keep	agent noun (imitator) with its own headword
+Volleyballer	keep	volleyball player, a separate word from the sport
+Dramatiker	keep	playwright, a separate word from Dramatik
+Verbinder	keep	noun meaning connector
+schaufeln	keep	own verb (to shovel)
+Zuspiel	keep	own noun (pass in sport)
+sekundenschnell	keep	own adjective (within seconds)
+Facharbeit	keep	term paper or skilled work, distinct from Facharbeiter
+Mitläufer	keep	lexicalised noun (follower, hanger-on)
+Nachspiel	keep	noun (aftermath, repercussions)
+häuten	keep	own verb (to skin, to shed skin)
+Bräune	keep	own noun (tan)
+Ulme	keep	elm tree, unrelated to the city Ulm
+Einzelunternehmer	keep	sole trader, a separate word from Einzelunternehmen
+Sehbehinderte	keep	lexicalised nominalised adjective (visually impaired person)
+zelten	keep	own verb (to camp)
+Anhalter	keep	hitchhiker, a separate word from anhalten
+Fahrschüler	keep	learner driver, a separate word from Fahrschule
+Versager	keep	lexicalised noun (failure, loser)
+Langläufer	keep	cross-country skier, own headword
+flanken	keep	own verb (to cross the ball in football)
+rasten	keep	own verb (to rest, to click into place)
+ritzen	keep	own verb (to scratch, to carve)
+Fahnder	keep	own headword (investigator), distinct from fahnden
+Brecher	keep	own headword (breaking wave, crusher)
+büßen	keep	verb with its own entry, not a form of Buße
+Modellbauer	keep	own headword (model maker)
+Realschüler	keep	real compound, distinct from Realschule
+Hetzer	keep	own headword (agitator)
+Schrauber	keep	own headword (power screwdriver, hobby mechanic)
+driften	keep	verb with its own entry
+Zuruf	keep	own headword (shout, call)
+türmen	keep	verb with its own entry (pile up, bolt)
+willens	keep	own headword, as in "willens sein"
+Elfer	keep	own headword (penalty kick)
+spuken	keep	verb with its own entry (haunt)
+Einsender	keep	own headword (sender of an entry)
+Nacharbeit	keep	own headword (rework)
+Aufseher	keep	own headword (supervisor, guard), unrelated to Aufsehen
+Perser	keep	nationality word
+Wirren	keep	established plural-only noun (turmoil)
+coachen	keep	established verb
+Glätte	keep	own headword (smoothness, slipperiness)
+Leistungsstärke	keep	real noun compound with its own meaning
+Pelle	keep	own headword (skin, peel)
+Präsens	keep	grammar term (present tense), unrelated to Präses
+Schachspieler	keep	Own headword (chess player), not a form of Schachspiel
+Mäher	keep	Own headword (mower)
+Viper	keep	Own noun (viper), unrelated to VIP
+keltern	keep	Real verb (to press grapes), unrelated to Kelte
+kapern	keep	Real verb (to seize, hijack), unrelated to Kap
+raufen	keep	Real verb (to scuffle), unrelated to rauf
+Korps	keep	Own noun (corps), not a form of Körper
+schleusen	keep	Verb with its own entry (to channel, smuggle through)
+Penner	drop	Offensive term, mainly an insult for a homeless person
+Schulanfänger	keep	Own headword (school beginner)
+Wohnungseigentum	keep	Own noun (ownership of a flat), distinct from the owner
+ketten	keep	Real verb (to chain)
+ungeimpft	keep	Adjective (unvaccinated), the base of the noun Ungeimpfte
+Ausleger	keep	Own noun (boom, outrigger)
+Batteriebetrieb	keep	Own noun (battery operation)
+Verleiher	keep	Own headword (distributor, lender)
+tauen	keep	Real verb (to thaw)
+Fräser	keep	Own noun (milling cutter, milling machine operator)
+pflügen	keep	Real verb (to plough)
+Zuseher	keep	Austrian headword for viewer
+vorarbeiten	keep	Real verb (to work ahead)
+Miteigentümer	keep	Own headword (co-owner)
+Vorleser	keep	Own headword (reader aloud)
+Jammer	keep	established noun (ein Jammer), distinct headword from jammern
+ankern	keep	dictionary verb "to anchor"
+filzen	keep	dictionary verb (to felt; to frisk)
+adeln	keep	dictionary verb "to ennoble"
+lasch	keep	adjective "lax, limp", unrelated to Lasche
+Greifer	keep	own noun (gripper, grabber)
+untreu	keep	adjective "unfaithful", distinct from Untreue
+Einstreu	keep	own noun (animal bedding, litter)
+Hobel	keep	own noun (plane, slicer)
+Tadel	keep	own noun "reprimand"
+Gefährder	keep	lexicalised noun (person considered a security threat)
+zimmern	keep	dictionary verb (to do carpentry, to knock together)
+Gesamtsieger	keep	own noun "overall winner"
+lochen	keep	dictionary verb "to punch holes"
+Waller	keep	own noun (wels catfish)
+Seufzer	keep	own noun "sigh"
+abschlagen	keep	dictionary verb (to chop off, to refuse)
+dösen	keep	verb "to doze", unrelated to Dose
+Abwahl	keep	own noun "voting out"
+Trompeter	keep	own noun "trumpeter"
+Tätowierer	keep	own noun "tattooist"
+Heber	keep	own noun (lifter, jack; lob in sport)
+schnorcheln	keep	dictionary verb "to snorkel"
+Ausruf	keep	own noun "exclamation"
+Leuchter	keep	own noun "candlestick, chandelier"
+Schwebe	keep	own noun (in der Schwebe)
+Schweißer	keep	own noun "welder"
+Drossel	keep	own noun (thrush; throttle, choke)
+geizen	keep	dictionary verb "to be stingy"
+Überflieger	keep	lexicalised noun "high-flyer"
+Aussteiger	keep	own headword (dropout), distinct from aussteigen
+schwärzen	keep	real verb (to blacken), own headword
+Äther	keep	real noun (ether), unrelated to Athen
+krähen	keep	real verb (to crow)
+mitteln	keep	real verb (to average)
+Küster	keep	sexton, unrelated to Küste
+Motorradfahren	keep	established activity noun, same case as Fahrradfahren; no one-word verb lemma to merge into
+Störer	keep	agent noun with its own headword
+deckeln	keep	real verb (to cap)
+schlittern	keep	real verb (to slide, skid)
+patzen	keep	real verb (to blunder)
+pfänden	keep	real verb (to seize, distrain)
+Beize	keep	noun (stain, pickle, mordant), own headword
+Spießer	keep	own headword (petty bourgeois)
+Lader	keep	real noun (loader, charger)
+Überschlag	keep	noun (somersault, rough estimate), own headword
+Förde	keep	firth or inlet, unrelated to fördern
+Kutscher	keep	coachman, own headword
+Verbrenner	keep	established noun (combustion-engine car)
+Wichse	keep	dictionary noun (polish), judged by its own reading
+Bewerter	keep	agent noun (rater, appraiser)
+Krümmer	keep	technical noun (manifold, pipe bend)
+laben	keep	real verb (to refresh), distinct from labern
+Abzocker	keep	person noun (rip-off artist), distinct from Abzocke
+aufnähen	keep	real verb (to sew on)
+brühen	keep	real verb (to brew, scald)
+cremen	keep	real verb (to apply cream)
+Randalierer	keep	rioter, own headword
+traben	keep	real verb (to trot)
+Engagierte	keep	nominalised adjective used as a person noun, like Angestellte
+Vertreiber	keep	agent noun (distributor)
+Kunsthandwerker	keep	own headword, a person noun distinct from Kunsthandwerk
+rapid	merge:rapide	variant of the same adjective; the forms are mostly those of rapide
+heuern	keep	real verb (to hire, as in anheuern), unrelated to heuer
+ködern	keep	real verb, to bait or lure
+Ehemalige	keep	nominalised adjective with its own dictionary entry (former member or pupil)
+Penne	keep	pasta, unrelated to pennen
+Vorarbeiter	keep	foreman, distinct from Vorarbeit
+Produkttester	keep	person noun distinct from Produkttest
+Gleiter	keep	glider, its own headword
+Zwischenspeicher	keep	noun for a cache or buffer, distinct from the verb
+schimmeln	keep	verb, to go mouldy
+Besetzer	keep	occupier or squatter, its own headword
+Haushälter	keep	masculine headword that takes the regular feminine Haushälterin; a separate dictionary word from Haushalt
+Tausender	keep	noun for a thousand-euro note or thousands digit
+schirmen	keep	real verb, to shield
+Botaniker	keep	person noun distinct from Botanik
+Schlupf	keep	noun for hatching or slip
+Gruppensieg	keep	winning the group, distinct from Gruppensieger
+Städter	keep	city dweller, its own headword
+Deut	keep	established noun, as in "keinen Deut"
+Verführer	keep	seducer, its own headword
+Vierer	keep	noun for a four (rowing, group or grade)
+Witwer	keep	widower, its own headword
+kurbeln	keep	verb, to crank
+Fünfer	keep	noun for a five or the five-metre area
+scheuern	keep	verb, to scrub or chafe, unrelated to scheuen
+Elektrotechniker	keep	person noun distinct from Elektrotechnik
+Hexer	keep	sorcerer, its own headword
+Unbewusste	keep	lexicalised noun (the unconscious)
+flugs	keep	adverb with its own headword, unrelated to Flug
+Kokon	keep	real noun (cocoon), unrelated to Kokos
+rattern	keep	real verb, unrelated to Ratte
+Auflieger	keep	noun for a semi-trailer
+bunkern	keep	established verb, to hoard
+Vorbesteller	keep	agent noun (pre-orderer), separate from the verb
+Aufheller	keep	noun (brightener, fill reflector)
+Mystiker	keep	person noun, distinct from Mystik
+Ration	keep	common noun, unrelated to Ratio
+Rekorder	keep	common noun for a recording device
+gerben	keep	verb (to tan hides)
+liquide	keep	correct dictionary variant of the adjective, not a broken form
+Reformer	keep	person noun, distinct from Reform
+Reinfall	keep	common noun (flop)
+Ungar	keep	nationality noun
+Aufklärer	keep	person noun with its own headword
+Teiler	keep	noun (divisor, divider), distinct from Teil
+Topfen	keep	Austrian word for quark, distinct from Topf
+Züricher	keep	place adjective for Zürich, a learnable city
+gruseln	keep	common verb
+stauben	keep	verb (to be dusty, raise dust)
+Bisexuelle	keep	lexicalised person noun from the adjective
+Tropf	keep	noun (IV drip, poor wretch), distinct from Tropfen
+Wischer	keep	noun (wiper)
+kauern	keep	verb (to crouch), unrelated to kauen
+Sechziger	keep	Own headword (die Sechziger, a person in their sixties), not a form of sechzig
+Zacken	keep	Real noun (point, prong), unrelated to zack
+hupen	keep	Ordinary verb, separate from Hupe
+seiden	keep	Adjective "silken" with its own headword
+Fug	keep	Headword, used in "mit Fug und Recht"
+adlig	keep	Adjective with its own headword
+wuchten	keep	Ordinary verb (to heave, to balance wheels)
+Spanner	keep	Own noun (peeping Tom, clamp)
+upgraden	keep	Established loan verb
+totschlagen	keep	Ordinary verb, including "Zeit totschlagen"
+Skispringen	keep	Lexicalised name of the sport
+Nachschlag	keep	Own noun (second helping, supplement)
+Aufreger	keep	Own noun (cause of outrage)
+anreden	keep	Ordinary verb (to address someone)
+eichen	keep	Verb "to calibrate" and adjective "oaken"
+irgendwem	merge:irgendwer	Dative form of irgendwer
+Ankläger	keep	Person noun (accuser, prosecutor)
+Strippe	keep	Own noun (string, phone line), unrelated to Stripper
+splittern	keep	Ordinary verb (to splinter)
+Papi	keep	Common word for dad
+umhängen	keep	Ordinary verb (to hang around oneself, rehang)
+ekeln	keep	Ordinary verb (sich ekeln)
+viertens	keep	Adverb "fourthly"
+Fechter	keep	Person noun (fencer)
+Klinker	keep	Own noun (clinker brick)
+Pollen	keep	Own noun (pollen), unrelated to Poller
+Praxisnähe	keep	Abstract noun with its own headword
+Transsexuelle	keep	Lexicalised nominalised adjective for a person
+Ausstecher	keep	Noun "cookie cutter"
+Finisher	keep	Established sports loan, a separate word from Finish
+Greif	keep	Griffin, a dictionary noun distinct from greifen
+Trinker	keep	Own agent noun
+satteln	keep	Own verb (to saddle)
+Mus	keep	Purée, unrelated to Muss
+Schleuser	keep	Own noun (people smuggler)
+Cracker	keep	Established loan, distinct from Crack
+Krankenversicherte	keep	Lexicalised nominalised participle meaning an insured person
+löchern	keep	Own verb (to pester, to perforate)
+covern	keep	Established verb for covering a song
+Pädophile	keep	Nominalised adjective with its own noun entry
+Junk	keep	Established loan (junk mail folder, rubbish)
+Teamer	keep	Dictionary noun for a group leader or facilitator
+Wettkämpfer	keep	Own agent noun
+Pokerspieler	keep	Real compound for a person
+Umschau	keep	Own noun, as in "Umschau halten"
+Überlänge	keep	Own noun (excess length)
+Neuseeländer	keep	Nationality noun
+fade	keep	Dictionary adjective (bland), unrelated to Faden
+Einleger	keep	Own noun (depositor, insert)
+Nahkämpfer	keep	Real compound for a person
+sportbegeistert	keep	Own adjective and the base of Sportbegeisterte
+Bowle	keep	Punch drink, unrelated to Bowl
+Zahler	keep	Payer, a separate word from Zahl
+bomben	keep	Own verb (to bomb)
+Zahntechnik	keep	Own field noun
+Wohltäter	keep	own headword (benefactor), distinct from Wohltat
+Kirchenmusiker	keep	own headword (church musician), a person rather than Kirchenmusik
+Schläfer	keep	own headword (sleeper, also sleeper agent)
+ganztags	keep	dictionary adverb (all day, full-time)
+irr	keep	adjective (mad, crazy) with its own entry
+Tabellenzweite	keep	the -te form is the lemma for ordinals; Tabellenzweiter is the inflected variant
+Nichte	keep	niece, unrelated to nicht
+Schleicher	keep	dictionary noun (sneak, creeper), judged by its common-noun reading
+Stepper	keep	own headword (exercise machine, tap dancer), unrelated to Steppe
+Überhang	keep	noun (overhang, surplus) with its own entry
+Metallbauer	keep	occupation noun, distinct from Metallbau
+Ausrüster	keep	established agent noun (supplier, outfitter)
+Hochschullehre	keep	university teaching, a real compound and not a cut-off Hochschullehrer
+Einteiler	keep	own headword (one-piece garment)
+flecken	keep	dictionary verb (to stain, to mark), judged by its own reading
+# 2026-12-25 x2 follow-up: the -er forms of nominalised adjectives merge into the -e headword (guide v3.99), and nähern (counted mostly as nähere, the comparative of nah) goes under nah
+Geflüchteter	merge:Geflüchtete	nominalised participle: the guide's headword is the -e form
+Tabellenzweiter	merge:Tabellenzweite	nominalised adjective: the guide's headword is the -e form
+nähern	merge:nah	counted mostly as nähere, the comparative of nah used as an adjective; the verb is sich nähern
+dasein	keep	old solid spelling of da sein, which is two words with no list entry to merge into (x2 follow-up, 2026-12-25)

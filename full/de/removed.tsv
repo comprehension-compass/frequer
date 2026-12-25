@@ -309,6 +309,7 @@ Hierzu	7411	PROPN	merged	hierzu	capitalised adverb	{"hierzu": 7411}
 van	7408	PROPN	review-drop		agreed: name particle	{"van": 7382, "vans": 21, "vande": 2}
 Global	7400	PROPN	merged	global	agreed: adjective	{"global": 7371, "globals": 18, "gobal": 11}
 Ludwig	7369	PROPN	review-drop		agreed: first name	{"ludwig": 7062, "ludwigs": 306, "ludwig's": 1}
+nähern	7359	ADJ	merged	nah	counted mostly as nähere, the comparative of nah used as an adjective; the verb is sich nähern	{"nähere": 6054, "nähern": 603, "nähert": 258}
 at	7356	X	excluded		exclude-english: agreed: English	{"at": 7323, "atem": 28, "äter": 2}
 SGB	7319	PROPN	review-drop		agreed: technical legal acronym	{"sgb": 7319}
 Bundesrepublik Deutschland	7279	PROPN	place-drop		Country name, so the learnable places list decides (was drop: country name not on the reviewed list (was keep: agreed: official state name))	{"bundesrepublik deutschland": 7265, "bundesrepublik deutschlands": 14}
@@ -1404,6 +1405,7 @@ Fiat	2315	NOUN	review-drop		agreed: brand	{"fiat": 2275, "fiats": 40}
 Philip	2313	PROPN	review-drop		agreed: first name	{"philip": 2313}
 VII	2313	PROPN	review-drop		agreed: roman numeral	{"vii": 2313}
 hundertvier	2313	NUM	review-drop		number rule: lexicon.number_words.number_is_learnable(de) is False (Honeyeater 25ec0b1)	{"104": 2235, "104.": 77, "0.104": 1}
+Geflüchteter	2312	NOUN	merged	Geflüchtete	nominalised participle: the guide's headword is the -e form	{"geflüchtete": 2312}
 TMG	2312	PROPN	review-drop		agreed: legal acronym	{"tmg": 2309, "tmgs": 3}
 Fun	2310	PROPN	excluded		exclude-english: agreed: English/Kung Fu	{"fun": 2308, "funes": 1, "funen": 1}
 Adidas	2308	PROPN	review-drop		brand name	{"adidas": 2308}
@@ -2346,6 +2348,7 @@ love	1561	X	excluded		exclude-english: agreed: English	{"love": 1561}
 neunzehnhunderteinunddreißig	1561	NUM	review-drop		number rule: lexicon.number_words.number_is_learnable(de) is False (Honeyeater 25ec0b1)	{"1931": 1473, "1931.": 88}
 neunzehnhundertzweiundzwanzig	1561	NUM	review-drop		number rule: lexicon.number_words.number_is_learnable(de) is False (Honeyeater 25ec0b1)	{"1922": 1451, "1922.": 110}
 AdWord	1560	PROPN	review-drop		Google product name	{"adwords": 1549, "adword": 11}
+fünft	1560	ADJ	merged	fünfte	The -te form is the ordinal lemma	{"fünfter": 875, "fünftes": 406, "fünft": 257}
 Iron	1559	PROPN	excluded		exclude-english: agreed: English	{"iron": 1547, "irons": 12}
 Rechts-Bahn	1559	NOUN	review-drop		r4 agreed: splitter junk	{"rechts-": 1559}
 Records	1559	PROPN	excluded		exclude-english: agreed: English word	{"records": 1559}
@@ -2692,7 +2695,7 @@ nit	1395	CCONJ	review-drop		agreed: dialect/unit fragment	{"nit": 1392, "nite": 
 party	1395	ADJ	merged	Party	Noun filed under a lower-case lemma	{"party": 1395}
 Bayern München	1394	PROPN	review-drop		agreed: sports club	{"bayern münchen": 1372, "bayern münchens": 22}
 Esther	1394	PROPN	review-drop		first name	{"esther": 1354, "esthers": 40}
-angestellt	1394	ADJ	merged	Angestellter	forms are the nominalised noun Angestellter/Angestellte under a lower-case lemma	{"angestellten": 598, "angestellte": 560, "angestellter": 211}
+angestellt	1394	ADJ	merged	Angestellte	forms are the nominalised noun Angestellter/Angestellte under a lower-case lemma	{"angestellten": 598, "angestellte": 560, "angestellter": 211}
 Konstantin	1393	PROPN	review-drop		personal name	{"konstantin": 1343, "konstantins": 50}
 bestanden	1392	ADJ	merged	bestehen	participle	{"bestandenen": 532, "bestandener": 409, "bestandene": 362}
 getragen	1390	ADJ	merged	tragen	Examples show the transparent participle (worn, carried)	{"getragenen": 697, "getragene": 329, "getragener": 226}
@@ -3380,6 +3383,7 @@ Radeon	1140	PROPN	review-drop		agreed: brand	{"radeon": 1138, "radeons": 2}
 Shadow	1140	PROPN	review-drop		agreed: English	{"shadow": 1098, "shadows": 42}
 Viktoria	1140	PROPN	review-drop		agreed: first name	{"viktoria": 1119, "viktorias": 21}
 riesen	1140	ADJ	merged	Riese	lower-case noun or prefix form filed as adjective (was keep: indeclinable colloquial adjective with its own entry)	{"riesen": 1132, "riese": 8}
+allererst	1139	ADJ	merged	allererste	Stem form of the same word as allererste	{"allererste": 671, "allererst": 468}
 blin	1139	ADJ	merged	blind	agreed: clipped	{"blinde": 1138, "bline": 1}
 hundertzweiundneunzig	1139	NUM	review-drop		number rule: lexicon.number_words.number_is_learnable(de) is False (Honeyeater 25ec0b1)	{"192": 1104, "192.": 35}
 Ökonomen	1139	NOUN	merged	Ökonom	plural filed as lemma	{"ökonomen": 1139}
@@ -3448,6 +3452,7 @@ IAA	1124	PROPN	review-drop		agreed: trade fair acronym	{"iaa": 1124}
 Mischen	1124	NOUN	merged	mischen	capitalised verb	{"mischen": 1105, "mischens": 19}
 SR	1124	NOUN	review-drop		abbreviation	{"sr": 1119, "srs": 5}
 swingerclub	1124	NOUN	merged	Swingerclub	same noun filed in lower case (was drop: agreed: spam text)	{"swingerclub": 1117, "swingerclubs": 7}
+Datenschutzbeauftragter	1123	NOUN	merged	Datenschutzbeauftragte	Strong masculine form of the same nominalised noun	{"datenschutzbeauftragter": 1123}
 gedacht	1123	ADJ	merged	denken	transparent participle (was keep: adjective with its own entry (gedacht = intended/imagined, "als Nutzfahrzeug gedachte"); the other examples are gedenken preterite)	{"gedachte": 528, "gedachten": 464, "gedachtes": 60}
 Driver	1122	NOUN	excluded		exclude-english: agreed: English	{"driver": 1000, "drivers": 114, "drivern": 7}
 Guy	1122	PROPN	excluded		exclude-english: agreed: name	{"guy": 1122}
@@ -5765,6 +5770,7 @@ LR	720	PROPN	review-drop		agreed: short junk	{"lr": 719, "lrs": 1}
 PK	720	NOUN	review-drop		agreed: abbreviation junk	{"pk": 720}
 SDK	720	PROPN	review-drop		agreed: technical acronym	{"sdk": 653, "sdks": 67}
 Salzkammergut	720	NOUN	place-drop		Austrian region (was drop: place name not on the list)	{"salzkammergut": 684, "salzkammerguts": 36}
+Stadtwerk	720	NOUN	merged	Stadtwerke	singular of an established plural-form noun already listed	{"stadtwerken": 577, "stadtwerk": 124, "stadtwerks": 14}
 SÜD	720	PROPN	merged	Süd	adjudicated: wrong case of Süd	{"süd": 719, "süds": 1}
 abbieg	720	VERB	merged	abbiegen	cut-off verb form	{"abbiegen": 720}
 mchten	720	VERB	merged	möchten	broken encoding	{"mchten": 720}
@@ -7093,6 +7099,7 @@ Sugar	598	PROPN	excluded		exclude-english: agreed: English	{"sugar": 594, "sugar
 Tanke	598	NOUN	merged	tanken	the only form is tanken, and the example "kein Tanken" is the verb, not die Tanke	{"tanken": 598}
 Thunder	598	NOUN	review-drop		English name	{"thunder": 595, "thunders": 3}
 Torres	598	NOUN	review-drop		agreed: surname	{"torres": 598}
+Turnen	598	NOUN	merged	turnen	Nominalised infinitive naming the activity (was keep: lexicalised noun (sport and school subject))	{"turnen": 567, "turnens": 31}
 achtzehnhundertzweiundvierzig	598	NUM	review-drop		number rule: lexicon.number_words.number_is_learnable(de) is False (Honeyeater 25ec0b1)	{"1842": 581, "1842.": 17}
 event	598	ADJ	merged	Event	lower-case noun	{"event": 544, "events": 54}
 serv	598	ADJ	merged	Server	agreed: clipped	{"server": 584, "serves": 13, "serv": 1}
@@ -7495,6 +7502,7 @@ African	565	PROPN	excluded		exclude-english: agreed: English	{"african": 564, "a
 Anziehe	565	NOUN	merged	anziehen	verb filed as capitalised noun	{"anziehen": 565}
 Bahr	565	PROPN	review-drop		surname	{"bahr": 563, "bahrs": 2}
 Ernährungs-Bahn	565	NOUN	review-drop		agreed: junk	{"ernährungs-": 565}
+Fußballspielen	565	NOUN	merged	Fußballspiel	Mostly the dative plural of Fußballspiel; the infinitive use has no one-word verb (was keep: nominalised infinitive, a noun in its own right)	{"fußballspielen": 559, "fußballspielens": 6}
 Gucci	565	NOUN	review-drop		brand name	{"gucci": 565}
 Help	565	PROPN	excluded		exclude-english: agreed: English	{"help": 565}
 Mütz	565	NOUN	merged	Mütze	Cut-off form	{"mütze": 556, "mütz": 8, "mützes": 1}
@@ -7740,6 +7748,7 @@ Julien	548	PROPN	review-drop		first name	{"julien": 533, "juliens": 15}
 MVZ	548	PROPN	review-drop		agreed: specialist acronym	{"mvz": 538, "mvzs": 10}
 Nice	548	PROPN	excluded		exclude-english: agreed: English	{"nice": 548}
 PSG	548	PROPN	review-drop		agreed: club/acronym	{"psg": 547, "psgs": 1}
+Snowboarden	548	NOUN	merged	snowboarden	productive nominalised infinitive	{"snowboarden": 543, "snowboardens": 5}
 handel	548	NOUN	merged	Handel	lower-case noun	{"handel": 517, "handels": 31}
 inclusiv	548	ADJ	merged	inklusive	misspelling of inklusive	{"inclusive": 521, "inclusiv": 22, "inclusiven": 2}
 rauh	548	ADJ	merged	rau	old spelling	{"rauhen": 288, "rauher": 147, "rauhes": 49}
@@ -8237,6 +8246,7 @@ Gogh	517	PROPN	review-drop		agreed: surname	{"gogh": 461, "goghs": 56}
 Kunze	517	PROPN	review-drop		agreed: surname	{"kunze": 517}
 Lille	517	PROPN	review-drop		agreed: foreign city	{"lille": 514, "lilles": 3}
 Marienplatz	517	PROPN	review-drop		agreed: street/square	{"marienplatz": 508, "marienplatzes": 9}
+PEGIDA	517	PROPN	merged	Pegida	all-capitals variant of the same name; the decision on Pegida governs both (was keep: nationally famous movement that people refer to by this name (was drop: name of a political movement (was keep: adjudicated: nationally famous movement referred to by name)))	{"pegida": 517}
 Ruffy	517	NOUN	review-drop		character name	{"ruffy": 517}
 Senftenberg	517	PROPN	review-drop		agreed: minor town	{"senftenberg": 515, "senftenbergs": 2}
 Vereins-Bahn	517	NOUN	review-drop		r4 agreed: splitter junk	{"vereins-": 517}
@@ -8270,7 +8280,7 @@ Coupe	515	PROPN	merged	Coupé	missing accent (was keep: agreed: established loan
 Damian	515	PROPN	review-drop		agreed: first name	{"damian": 505, "damians": 9, "damian's": 1}
 Evernote	515	NOUN	review-drop		product name	{"evernote": 514, "evernotes": 1}
 Freeman	515	PROPN	review-drop		agreed: surname	{"freeman": 506, "freemans": 9}
-Gleichgesinnt	515	NOUN	merged	gleichgesinnt	capitalised adjective form of gleichgesinnt	{"gleichgesinnte": 437, "gleichgesinnter": 76, "gleichgesinnt": 2}
+Gleichgesinnt	515	NOUN	merged	Gleichgesinnte	capitalised adjective form of gleichgesinnt	{"gleichgesinnte": 437, "gleichgesinnter": 76, "gleichgesinnt": 2}
 HOME	515	PROPN	excluded		exclude-english: agreed: English	{"home": 515}
 Harmony	515	PROPN	excluded		exclude-english: agreed: English/brand	{"harmony": 505, "harmonys": 7, "harmony's": 3}
 ICQ	515	PROPN	review-drop		agreed: obsolete brand	{"icq": 515}
@@ -8312,6 +8322,7 @@ again	513	ADJ	excluded		exclude-english: agreed: English	{"again": 513}
 boomend	513	ADJ	merged	boomen	agreed: participle	{"boomenden": 326, "boomende": 141, "boomender": 30}
 leipzig	513	NUM	merged	Leipzig	lower-case form of the place name	{"leipzig": 489, "leipziger": 24}
 nullen	513	PROPN	merged	null	agreed: number word mis-lemmatised	{"null": 415, "nullten": 38, "genullt": 24}
+pH	513	NOUN	review-drop		chemical symbol, treated like a unit symbol; the learnable word is pH-Wert, and PH is a different word (was keep: common school-level term, separate from PH)	{"ph": 513}
 point	513	VERB	review-drop		English word, not established	{"point": 393, "points": 98, "pointer": 20}
 zurücksende	513	VERB	merged	zurücksenden	conjugated form	{"zurücksenden": 513}
 zweihundertsiebenundfünfzig	513	NUM	review-drop		number rule: lexicon.number_words.number_is_learnable(de) is False (Honeyeater 25ec0b1)	{"257": 488, "257.": 25}
@@ -8425,6 +8436,7 @@ Siebert	507	PROPN	review-drop		agreed: surname	{"siebert": 493, "sieberts": 14}
 Unternehmensdat	507	NOUN	merged	Unternehmensdaten	agreed: clipped noun	{"unternehmensdaten": 507}
 VL	507	NOUN	review-drop		agreed: abbreviation	{"vl": 507}
 darber	507	ADP	merged	darüber	broken encoding	{"darber": 507}
+gleichgesinnt	507	ADJ	merged	Gleichgesinnte	Tagged as a noun and counted mostly in noun forms filed under a lower-case lemma (was keep: dictionary adjective, correctly lower-case)	{"gleichgesinnten": 247, "gleichgesinnte": 201, "gleichgesinnter": 37}
 lied	507	ADJ	merged	Lied	noun filed in lower case	{"lied": 306, "lieder": 196, "liedes": 4}
 sympatisch	507	ADJ	merged	sympathisch	misspelling	{"sympatisch": 228, "sympatische": 106, "sympatischer": 76}
 ä	507	NOUN	review-drop		single letter	{"ä": 507}
@@ -9147,6 +9159,7 @@ Offroad	468	PROPN	merged	offroad	established loan used as an adverb or modifier,
 Präsente	468	NOUN	merged	Präsent	plural filed as lemma	{"präsente": 378, "präsenten": 90}
 Shepard	468	PROPN	review-drop		surname	{"shepard": 442, "shepards": 26}
 achtzehnhundertsechsundfünfzig	468	NUM	review-drop		number rule: lexicon.number_words.number_is_learnable(de) is False (Honeyeater 25ec0b1)	{"1856": 446, "1856.": 22}
+beinah	468	ADJ	merged	beinahe	Shortened variant of beinahe, not learned as a separate word	{"beinah": 458, "beinahen": 8, "beinaher": 2}
 eingetreten	468	ADJ	merged	eintreten	transparent participle	{"eingetretenen": 364, "eingetretener": 71, "eingetretenem": 17}
 hall	468	ADJ	merged	Halle	cut-off fragment; most forms are halle	{"halle": 296, "hall": 95, "haller": 71}
 selbstkleben	468	ADJ	merged	selbstklebend	inflected participle forms of selbstklebend	{"selbstklebend": 424, "selbstklebende": 42, "selbstkleben": 2}
@@ -9248,6 +9261,7 @@ Herzrase	463	NOUN	merged	Herzrasen	agreed: clipped	{"herzrasen": 463}
 Landschafts-Bahn	463	NOUN	review-drop		r4 agreed: splitter junk	{"landschafts-": 463}
 Lustig	463	PROPN	merged	lustig	adjudicated: adjective filed with wrong case	{"lustig": 463}
 Maintenance	463	PROPN	review-drop		English, not established in German	{"maintenance": 463}
+Queer	463	X	merged	queer	adjective filed under a capitalised lemma	{"queer": 345, "queers": 51, "queere": 49}
 Se	463	NOUN	review-drop		fragment	{"se": 463}
 Travemünde	463	NOUN	review-drop		Place name not on the reviewed list	{"travemünde": 459, "travemündes": 4}
 Verschulde	463	NOUN	merged	Verschulden	broken form of the lexicalised noun Verschulden	{"verschulden": 463}
@@ -10241,7 +10255,7 @@ Naschen	419	NOUN	merged	naschen	productive nominalised infinitive	{"naschen": 41
 Norditalien	419	PROPN	place-drop		Region name; the places list decides (was drop: place name not on the reviewed list)	{"norditalien": 398, "norditaliens": 21}
 Planschbecke	419	NOUN	merged	Planschbecken	cut-off lemma	{"planschbecken": 419}
 Staff	419	PROPN	review-drop		English word not firmly established in general German; Team, Stab or Personal is usual (was keep: Established loan (der Staff), used in German sentences in the examples (was drop: English word not established in German))	{"staff": 393, "staffs": 20, "staffin": 4}
-Tabellenzweit	419	NOUN	merged	Tabellenzweiter	cut-off lemma, written Tabellenzweiten	{"tabellenzweiten": 419}
+Tabellenzweit	419	NOUN	merged	Tabellenzweite	cut-off lemma, written Tabellenzweiten	{"tabellenzweiten": 419}
 durchatme	419	VERB	merged	durchatmen	conjugated form filed as lemma	{"durchatmen": 419}
 html	419	ADJ	review-drop		specialist acronym	{"html": 419}
 meng	419	ADJ	merged	Menge	cut-off form, mostly "Menge"	{"menge": 313, "mengen": 98, "meng": 6}
@@ -10883,6 +10897,7 @@ Eschweg	395	NOUN	review-drop		place name (Eschwege)	{"eschwege": 387, "eschweges
 Fear	395	PROPN	review-drop		English word, not established	{"fear": 394, "fears": 1}
 Gefickt	395	NOUN	merged	ficken	participle filed as a lemma	{"gefickt": 391, "gefickte": 4}
 Hopper	395	PROPN	review-drop		surname	{"hopper": 377, "hoppers": 11, "hoppern": 7}
+Initial	395	PROPN	merged	initial	mostly the adjective filed under a capitalised lemma (was keep: German word (initial, Initiale))	{"initial": 294, "initiale": 99, "initiales": 1}
 Internet-Zugang	395	NOUN	merged	Internetzugang	Hyphenation variant of the same word (was keep: real German compound)	{"internet-zugang": 374, "internet-zugangs": 20, "internet-zuganges": 1}
 Kenny	395	PROPN	review-drop		personal name	{"kenny": 385, "kennys": 9, "kenny's": 1}
 Lach	395	NOUN	merged	Lachs	cut-off fragment; most forms are lachs (821)	{"lachs": 247, "lach": 137, "lachen": 8}
@@ -11147,6 +11162,7 @@ Einbring	385	NOUN	merged	einbringen	cut-off form of a nominalised infinitive	{"e
 Ergebniss	385	NOUN	merged	Ergebnis	misspelling	{"ergebniss": 380, "ergebnissse": 5}
 GI	385	NOUN	review-drop		two-letter abbreviation	{"gi": 345, "gis": 39, "gi's": 1}
 Golfe	385	NOUN	merged	golfen	inflected or nominalised verb filed as noun	{"golfen": 385}
+Halbfinal	385	NOUN	merged	Halbfinale	Swiss variant of the standard form (was keep: established Swiss headword, not a broken form)	{"halbfinals": 252, "halbfinal": 133}
 Kiewer	385	NOUN	review-drop		demonym of Kiew, which is not on the learnable list (was keep: city-derived adjective and inhabitant noun, a word distinct from Kiew)	{"kiewer": 382, "kiewern": 2, "kiewerin": 1}
 Kündigungsschreibe	385	NOUN	merged	Kündigungsschreiben	cut-off lemma	{"kündigungsschreiben": 385}
 Oleg	385	PROPN	review-drop		first name	{"oleg": 385}
@@ -11677,6 +11693,7 @@ Leoben	368	NOUN	review-drop		place name not on list	{"leoben": 366, "leobens": 2
 Lupo	368	PROPN	review-drop		car model and name	{"lupo": 368}
 Lässig	368	NOUN	merged	lässig	adjective filed under a capitalised lemma	{"lässig": 368}
 Overwatch	368	PROPN	review-drop		game title	{"overwatch": 368}
+Penner	368	NOUN	review-drop		Offensive term, mainly an insult for a homeless person	{"penner": 318, "penners": 22, "pennern": 21}
 PreisEUR	368	PROPN	review-drop		shop template junk (Preis+EUR run together)	{"preiseur": 368}
 Pröll	368	PROPN	review-drop		agreed: surname	{"pröll": 363, "prölls": 5}
 Pula	368	PROPN	review-drop		Place name or currency, not on the list	{"pula": 366, "pulas": 2}
@@ -13482,6 +13499,7 @@ dreihundertneunundzwanzig	320	NUM	review-drop		number rule: lexicon.number_words
 fünfhundertvierundzwanzig	320	NUM	review-drop		number rule: lexicon.number_words.number_is_learnable(de) is False (Honeyeater 25ec0b1)	{"524": 312, "524.": 8}
 innehat	320	VERB	merged	innehaben	conjugated form	{"innehat": 320}
 instant	320	ADJ	review-drop		English word occurring as a compound element or in English phrases	{"instant": 317, "instanten": 2, "instants": 1}
+rapid	320	ADJ	merged	rapide	variant of the same adjective; the forms are mostly those of rapide	{"rapiden": 133, "rapid": 79, "rapide": 46}
 region	320	ADJ	merged	Region	lower-case noun	{"region": 295, "regionen": 23, "regiones": 1}
 room	320	X	review-drop		English word	{"room": 310, "rooms": 10}
 siebenhundertzehn	320	NUM	review-drop		number rule: lexicon.number_words.number_is_learnable(de) is False (Honeyeater 25ec0b1)	{"710": 315, "710.": 5}
@@ -14365,6 +14383,7 @@ unbehandelte	301	ADJ	merged	unbehandelt	inflected adjective	{"unbehandelte": 208
 without	301	PROPN	review-drop		English preposition, not German	{"without": 301}
 Allerlei	300	PROPN	merged	allerlei	wrong case, ordinary word	{"allerlei": 300}
 Betaversion	300	NOUN	merged	Beta-Version	one word with Beta-Version, the more often written spelling (reviewers: keep)	{"betaversion": 263, "betaversionen": 37}
+Bielefelder	300	ADJ	review-drop		place adjective for a city not known to be on the learnable list (was keep: demonym of Bielefeld, which is on the learnable list (as Berliner, Kölner))	{"bielefelder": 280, "bielefelderin": 16, "bielefelder*innen": 2}
 Brianna	300	PROPN	review-drop		first name	{"brianna": 282, "briannas": 18}
 Donkey	300	PROPN	review-drop		English word not established in German	{"donkey": 300}
 Finanzierungs-Bahn	300	NOUN	review-drop		splitter junk	{"finanzierungs-": 300}
@@ -15250,6 +15269,7 @@ dreihundertzweiunddreißig	283	NUM	review-drop		number rule: lexicon.number_word
 ensteht	283	VERB	merged	entstehen	misspelling	{"ensteht": 283}
 gef	283	VERB	review-drop		abbreviation or fragment	{"gef": 282, "gefer": 1}
 gramm	283	ADJ	merged	Gramm	lower-case noun	{"gramm": 276, "gramms": 3, "grammes": 2}
+irgendwem	283	ADJ	merged	irgendwer	Dative form of irgendwer	{"irgendwem": 283}
 ital	283	ADJ	review-drop		Cut-off fragment with no clear target	{"ital": 281, "italen": 1, "italer": 1}
 rad	283	ADV	merged	Rad	lower-case noun (wheel/bike)	{"rad": 273, "rades": 6, "rader": 2}
 sechsundsiebzigste	283	ADJ	review-drop		number rule: lexicon.number_words.number_is_learnable(de) is False (Honeyeater 25ec0b1)	{"76.": 283}

@@ -1,6 +1,6 @@
 # Review report: de (full)
 
-- Ranking score: `frequency`; 137,830 candidate lemmas ranked.
+- Ranking score: `frequency`; 137,808 candidate lemmas ranked.
 - Tokens counted: 452,606,888 in 1,427,093 documents, 274 shards, 100 dispersion parts.
 - Lemma release: `honeyeater_lemma_de` 1.21.0 (sha256 `c8ff353945f059b8`); fallback `spacy-list`, units on; honeyeater `7a13c663ac3b`.
 
@@ -42,7 +42,7 @@ Counted occurrences by kind: compound 3,428,060 (0.76%), compound1 43,516,649 (9
 | `zusätzlich` | 134,371 | 100,820 | 288 |
 | `davon` | 133,231 | 103,423 | 300 |
 | `darüber` | 131,149 | 103,116 | 306 |
-| `sich freuen` | 123,738 | 96,579 | 700 |
+| `sich freuen` | 123,738 | 96,579 | 701 |
 | `Erfahrung` | 122,024 | 89,470 | 316 |
 | `sich befinden` | 116,907 | 83,389 | 346 |
 | `Verfügung` | 116,746 | 90,676 | 339 |
@@ -68,10 +68,10 @@ Counted occurrences by kind: compound 3,428,060 (0.76%), compound1 43,516,649 (9
 | `ohne … zu + Infinitiv` | 25,009 | 22,348 | 1732 |
 | `Modalverb + Infinitiv Perfekt` | 23,055 | 19,808 | 1814 |
 | `gehen + Infinitiv` | 17,578 | 15,245 | 2570 |
-| `haben … zu + Infinitiv` | 9,869 | 9,336 | 3768 |
-| `werden + Infinitiv Perfekt` | 5,602 | 5,185 | 5356 |
-| `(an)statt … zu + Infinitiv` | 5,590 | 5,164 | 5364 |
-| `statt … zu + Infinitiv` | 1,781 | 1,726 | 11625 |
+| `haben … zu + Infinitiv` | 9,869 | 9,336 | 3769 |
+| `werden + Infinitiv Perfekt` | 5,602 | 5,185 | 5355 |
+| `(an)statt … zu + Infinitiv` | 5,590 | 5,164 | 5363 |
+| `statt … zu + Infinitiv` | 1,781 | 1,726 | 11627 |
 | `vorhaben + zu + Infinitiv` | 29 | 28 | - |
 
 ### Top phrase units
@@ -92,10 +92,10 @@ Counted occurrences by kind: compound 3,428,060 (0.76%), compound1 43,516,649 (9
 | `sowohl … als auch` | 70,631 | 61,242 | 598 |
 | `immer noch` | 70,476 | 55,050 | 599 |
 | `es geht um etwas` | 67,620 | 54,429 | 629 |
-| `über etwas verfügen` | 63,886 | 49,386 | 675 |
-| `unter anderem` | 63,524 | 53,955 | 677 |
-| `aus etwas bestehen` | 62,306 | 50,094 | 695 |
-| `rund um` | 60,073 | 49,555 | 718 |
+| `über etwas verfügen` | 63,886 | 49,386 | 676 |
+| `unter anderem` | 63,524 | 53,955 | 678 |
+| `aus etwas bestehen` | 62,306 | 50,094 | 696 |
+| `rund um` | 60,073 | 49,555 | 719 |
 | `es kommt zu etwas` | 53,931 | 43,361 | 792 |
 | `je nach` | 53,816 | 44,685 | 794 |
 | `in der Regel` | 50,311 | 38,975 | 854 |
@@ -197,8 +197,8 @@ Counted occurrences by kind: compound 3,428,060 (0.76%), compound1 43,516,649 (9
 
 ## Rank shifts against the live snapshot (`reference/lemmas/de.json`)
 
-Live list 40,274 lemmas, this build 137,830; 38,565 shared. Spearman rank correlation on the shared lemmas 0.978; median rank ratio 1.01x.
-Overlap of this build's top-k with the live top-k: top 1,000 98.0%, top 5,000 96.4%, top 20,000 94.5%.
+Live list 40,274 lemmas, this build 137,808; 38,546 shared. Spearman rank correlation on the shared lemmas 0.978; median rank ratio 1.01x.
+Overlap of this build's top-k with the live top-k: top 1,000 98.0%, top 5,000 96.3%, top 20,000 94.5%.
 
 ### Biggest risers (rank improves)
 
@@ -206,17 +206,17 @@ Overlap of this build's top-k with the live top-k: top 1,000 98.0%, top 5,000 96
 |---|---|---|---|
 | `WM` | 36167 | 3853 | -32,314 |
 | `Futter` | 29911 | 4149 | -25,762 |
-| `Megabyte` | 27221 | 3735 | -23,486 |
-| `Vorgehen` | 25225 | 3725 | -21,500 |
-| `verbreitet` | 21471 | 3538 | -17,933 |
+| `Megabyte` | 27221 | 3736 | -23,485 |
+| `Vorgehen` | 25225 | 3726 | -21,499 |
+| `verbreitet` | 21471 | 3539 | -17,932 |
 | `Pflege` | 18201 | 1374 | -16,827 |
 | `eine Rolle spielen` | 18908 | 2617 | -16,291 |
-| `royal` | 20832 | 4974 | -15,858 |
+| `royal` | 20832 | 4973 | -15,859 |
 | `verbunden` | 16939 | 1355 | -15,584 |
 | `überzeugt` | 17751 | 3842 | -13,909 |
-| `outdoor` | 17955 | 4948 | -13,007 |
+| `outdoor` | 17955 | 4947 | -13,008 |
 | `gelegen` | 14541 | 1667 | -12,874 |
-| `wissenswert` | 16884 | 4979 | -11,905 |
+| `wissenswert` | 16884 | 4978 | -11,906 |
 | `kommend` | 12745 | 923 | -11,822 |
 | `begeistert` | 12918 | 1466 | -11,452 |
 
@@ -224,28 +224,28 @@ Overlap of this build's top-k with the live top-k: top 1,000 98.0%, top 5,000 96
 
 | lemma | live rank | new rank | change |
 |---|---|---|---|
-| `aufgeführt` | 4541 | 81013 | +76,472 |
-| `Mitarbeiterin` | 3055 | 61728 | +58,673 |
-| `besetzt` | 3866 | 31594 | +27,728 |
-| `für etwas stehen` | 3850 | 31408 | +27,558 |
-| `Germane` | 4474 | 21816 | +17,342 |
-| `Ton` | 4572 | 20480 | +15,908 |
-| `berechtigen` | 1804 | 17585 | +15,781 |
-| `in etwas bestehen` | 3440 | 16861 | +13,421 |
-| `Futter#feed` | 3854 | 16423 | +12,569 |
-| `in Hinblick auf` | 3534 | 15193 | +11,659 |
-| `sich an jemanden richten` | 4966 | 16183 | +11,217 |
+| `aufgeführt` | 4541 | 80991 | +76,450 |
+| `Mitarbeiterin` | 3055 | 61706 | +58,651 |
+| `besetzt` | 3866 | 31577 | +27,711 |
+| `für etwas stehen` | 3850 | 31392 | +27,542 |
+| `Germane` | 4474 | 21810 | +17,336 |
+| `Ton` | 4572 | 20474 | +15,902 |
+| `berechtigen` | 1804 | 17580 | +15,776 |
+| `in etwas bestehen` | 3440 | 16855 | +13,415 |
+| `Futter#feed` | 3854 | 16419 | +12,565 |
+| `in Hinblick auf` | 3534 | 15191 | +11,657 |
+| `sich an jemanden richten` | 4966 | 16179 | +11,213 |
 | `Leiter` | 1983 | 13114 | +11,131 |
-| `keiner` | 1661 | 11769 | +10,108 |
-| `kehren` | 4508 | 13509 | +9,001 |
-| `bedingen` | 3436 | 10864 | +7,428 |
+| `keiner` | 1661 | 11771 | +10,110 |
+| `kehren` | 4508 | 13508 | +9,000 |
+| `bedingen` | 3436 | 10865 | +7,429 |
 
 ### Newly in the top 5,000
 
 | lemma | live rank | new rank | change |
 |---|---|---|---|
-| `rund um` | - | 718 | - |
-| `AG` | - | 885 | - |
+| `rund um` | - | 719 | - |
+| `AG` | - | 886 | - |
 | `kommend` | 12745 | 923 | -11,822 |
 | `zur Verfügung stehen` | - | 962 | - |
 | `Sankt` | - | 1196 | - |
@@ -265,16 +265,16 @@ Overlap of this build's top-k with the live top-k: top 1,000 98.0%, top 5,000 96
 | lemma | live rank | new rank | change |
 |---|---|---|---|
 | `auch wenn` | 709 | - | - |
-| `Aktiengesellschaft` | 789 | 7044 | +6,255 |
+| `Aktiengesellschaft` | 789 | 7046 | +6,257 |
 | `zusammen mit` | 999 | - | - |
 | `zwar … aber` | 1093 | - | - |
-| `als etwas gelten` | 1149 | 5029 | +3,880 |
+| `als etwas gelten` | 1149 | 5028 | +3,879 |
 | `Freundin` | 1517 | - | - |
-| `es geht jemandem` | 1524 | 6318 | +4,794 |
-| `Klick` | 1558 | 5375 | +3,817 |
+| `es geht jemandem` | 1524 | 6319 | +4,795 |
+| `Klick` | 1558 | 5374 | +3,816 |
 | `ne` | 1592 | - | - |
-| `keiner` | 1661 | 11769 | +10,108 |
-| `berechtigen` | 1804 | 17585 | +15,781 |
+| `keiner` | 1661 | 11771 | +10,110 |
+| `berechtigen` | 1804 | 17580 | +15,776 |
 | `Schülerin` | 1924 | - | - |
 | `Leiter` | 1983 | 13114 | +11,131 |
 | `recht haben` | 2104 | - | - |
@@ -316,7 +316,7 @@ A surface form far more frequent than the lemma's median form.
 
 _420 more not shown._
 
-### Singular/plural mismatch (1,019)
+### Singular/plural mismatch (1,014)
 
 Lemma looks like a plural whose stripped form maps to another listed lemma.
 
@@ -324,31 +324,31 @@ Lemma looks like a plural whose stripped form maps to another listed lemma.
 |---|---|---|---|
 | 7 | `das` | 4,981,554 | `da` lemmatises to `da` (rank 81) |
 | 19 | `eine` | 2,966,372 | `ein` lemmatises to `ein` (rank 16) |
-| 21 | `können` | 2,805,120 | `könn` lemmatises to `könn` (rank 47,278) |
+| 21 | `können` | 2,805,120 | `könn` lemmatises to `könn` (rank 47,256) |
 | 37 | `dass` | 1,515,156 | `das` lemmatises to `das` (rank 7) |
-| 38 | `aus` | 1,472,932 | `au` lemmatises to `au` (rank 9,859) |
+| 38 | `aus` | 1,472,932 | `au` lemmatises to `au` (rank 9,860) |
 | 40 | `einen` | 1,373,401 | `ein` lemmatises to `ein` (rank 16) |
 | 40 | `einen` | 1,373,401 | `eine` lemmatises to `eine` (rank 19) |
 | 43 | `unser` | 1,243,296 | `uns` lemmatises to `uns` (rank 80) |
-| 44 | `über` | 1,240,107 | `üb` lemmatises to `üb` (rank 49,513) |
+| 44 | `über` | 1,240,107 | `üb` lemmatises to `üb` (rank 49,491) |
 | 45 | `einer` | 1,233,295 | `ein` lemmatises to `ein` (rank 16) |
 | 47 | `aber` | 1,138,937 | `ab` lemmatises to `ab` (rank 129) |
 | 51 | `wenn` | 1,112,540 | `wen` lemmatises to `wer` (rank 151) |
-| 60 | `kein` | 893,319 | `kei` lemmatises to `kei` (rank 60,543) |
-| 69 | `hier` | 766,659 | `hi` lemmatises to `hi` (rank 9,341) |
+| 60 | `kein` | 893,319 | `kei` lemmatises to `kei` (rank 60,521) |
+| 69 | `hier` | 766,659 | `hi` lemmatises to `hi` (rank 9,343) |
 | 70 | `ander` | 758,353 | `and` lemmatises to `an` (rank 18) |
 | 77 | `weiter` | 634,477 | `weit` lemmatises to `weit` (rank 420) |
 | 83 | `unter` | 603,926 | `unt` lemmatises to `und` (rank 1) |
 | 85 | `erste` | 589,011 | `erst` lemmatises to `erst` (rank 224) |
-| 86 | `immer` | 586,040 | `imm` lemmatises to `imm` (rank 56,085) |
+| 86 | `immer` | 586,040 | `imm` lemmatises to `imm` (rank 56,063) |
 | 98 | `eins` | 431,418 | `ein` lemmatises to `ein` (rank 16) |
 | 102 | `eines` | 420,680 | `eine` lemmatises to `eine` (rank 19) |
-| 105 | `ohne` | 401,226 | `ohn` lemmatises to `ohn` (rank 53,545) |
-| 114 | `gegen` | 369,006 | `geg` lemmatises to `geg` (rank 64,526) |
+| 105 | `ohne` | 401,226 | `ohn` lemmatises to `ohn` (rank 53,523) |
+| 114 | `gegen` | 369,006 | `geg` lemmatises to `geg` (rank 64,504) |
 | 118 | `etwas` | 352,226 | `etwa` lemmatises to `etwa` (rank 278) |
 | 121 | `Ihnen` | 336,583 | `Ihn` lemmatises to `ihn` (rank 219) |
 
-_994 more not shown._
+_989 more not shown._
 
 ### Lemma consistency (254)
 
@@ -370,12 +370,12 @@ Lemma that, met alone, lemmatises to another listed lemma (single words, so a hi
 | 435 | `Stelle` | 92,852 | alone, `Stelle` lemmatises to `stellen` (rank 186) |
 | 602 | `Folge` | 70,017 | alone, `Folge` lemmatises to `folgen` (rank 402) |
 | 622 | `meinen` | 68,029 | alone, `meinen` lemmatises to `mein` (rank 67) |
-| 666 | `Suche` | 64,728 | alone, `Suche` lemmatises to `suchen` (rank 189) |
-| 668 | `vergangen` | 64,665 | alone, `vergangen` lemmatises to `vergehen` (rank 3,552) |
-| 799 | `Dank` | 53,669 | alone, `Dank` lemmatises to `dank` (rank 663) |
+| 667 | `Suche` | 64,728 | alone, `Suche` lemmatises to `suchen` (rank 189) |
+| 669 | `vergangen` | 64,665 | alone, `vergangen` lemmatises to `vergehen` (rank 3,553) |
+| 799 | `Dank` | 53,669 | alone, `Dank` lemmatises to `dank` (rank 664) |
 | 815 | `weiß` | 52,524 | alone, `weiß` lemmatises to `wissen` (rank 141) |
 | 980 | `Kauf` | 44,732 | alone, `Kauf` lemmatises to `kaufen` (rank 273) |
-| 1099 | `Pflanze` | 39,375 | alone, `Pflanze` lemmatises to `pflanzen` (rank 4,906) |
+| 1099 | `Pflanze` | 39,375 | alone, `Pflanze` lemmatises to `pflanzen` (rank 4,905) |
 | 1206 | `Alternative` | 35,669 | alone, `Alternative` lemmatises to `alternativ` (rank 1,473) |
 | 1288 | `Deutsch` | 33,298 | alone, `Deutsch` lemmatises to `deutsch` (rank 145) |
 | 1366 | `Morgen` | 31,722 | alone, `Morgen` lemmatises to `morgen` (rank 1,281) |
@@ -404,7 +404,7 @@ Check these are real words.
 | 132 | `ob` | 295,862 | `ob` -> `ob`, `ober` -> `ob`, `obes` -> `ob`, `obem` -> `ob`, `obst` -> `obst` |
 | 182 | `wo` | 217,811 | `wo` -> `wo` |
 | 298 | `je` | 133,637 | `je` -> `je` |
-| 885 | `AG` | 48,524 | `ag` -> `ag`, `ag's` -> `?`, `ags` -> `ags`, `agem` -> `ag`, `ager` -> `ag` |
+| 886 | `AG` | 48,524 | `ag` -> `ag`, `ag's` -> `?`, `ags` -> `ags`, `agem` -> `ag`, `ager` -> `ag` |
 | 1045 | `EU` | 41,523 | `eu` -> `eu`, `eus` -> `eus`, `euere` -> `eu`, `euen` -> `euen`, `eue` -> `eu` |
 | 1178 | `PC` | 36,566 | `pc` -> `pc`, `pcs` -> `pcs`, `pc's` -> `?` |
 | 1275 | `Öl` | 33,720 | `öl` -> `öl`, `öls` -> `öls`, `öle` -> `öle`, `ölen` -> `ölen`, `öles` -> `öl` |
@@ -430,25 +430,25 @@ Non-lowercase lemmas, with the lowercase twin where one is listed.
 | 170 | `Unternehmen` | 227,656 | lowercase `unternehmen` is rank 2,534 (15,621): merge candidate |
 | 180 | `Leben` | 219,275 | lowercase `leben` is rank 334 (120,360): merge candidate |
 | 247 | `Weg` | 165,260 | lowercase `weg` is rank 1,128 (38,086): merge candidate |
-| 257 | `Datum` | 156,052 | lowercase `datum` is rank 43,941 (225): merge candidate |
+| 257 | `Datum` | 156,052 | lowercase `datum` is rank 43,919 (225): merge candidate |
 | 317 | `Recht` | 124,445 | lowercase `recht` is rank 395 (102,044): merge candidate |
 | 353 | `Mal` | 113,623 | lowercase `mal` is rank 113 (371,507): merge candidate |
-| 367 | `Rahmen` | 109,501 | lowercase `rahmen` is rank 13,734 (1,369): merge candidate |
+| 367 | `Rahmen` | 109,501 | lowercase `rahmen` is rank 13,732 (1,369): merge candidate |
 | 408 | `Daten` | 99,217 | lowercase `daten` is rank 12,790 (1,530): merge candidate |
-| 412 | `Kilometer` | 98,106 | lowercase `kilometer` is rank 81,657 (114): merge candidate |
-| 430 | `Doktor` | 93,533 | lowercase `doktor` is rank 133,116 (63): merge candidate |
-| 445 | `Aufgabe` | 91,697 | lowercase `aufgabe` is rank 44,320 (223): merge candidate |
+| 412 | `Kilometer` | 98,106 | lowercase `kilometer` is rank 81,635 (114): merge candidate |
+| 430 | `Doktor` | 93,533 | lowercase `doktor` is rank 133,094 (63): merge candidate |
+| 445 | `Aufgabe` | 91,697 | lowercase `aufgabe` is rank 44,298 (223): merge candidate |
 | 454 | `Wert` | 89,079 | lowercase `wert` is rank 2,181 (18,526): merge candidate |
-| 475 | `Gast` | 85,601 | lowercase `gast` is rank 58,887 (165): merge candidate |
+| 475 | `Gast` | 85,601 | lowercase `gast` is rank 58,865 (165): merge candidate |
 | 479 | `Link` | 85,264 | lowercase `link` is rank 1,407 (31,066): merge candidate |
 | 480 | `Kosten` | 85,139 | lowercase `kosten` is rank 859 (50,062): merge candidate |
-| 517 | `Veranstaltung` | 79,936 | lowercase `veranstaltung` is rank 49,290 (200): merge candidate |
-| 533 | `Angabe` | 77,978 | lowercase `angabe` is rank 102,401 (87): merge candidate |
-| 542 | `Absatz` | 77,234 | lowercase `absatz` is rank 105,334 (84): merge candidate |
-| 569 | `September` | 74,360 | lowercase `september` is rank 42,238 (235): merge candidate |
-| 621 | `Juni` | 68,220 | lowercase `juni` is rank 49,488 (199): merge candidate |
-| 654 | `Cookie` | 65,554 | lowercase `cookie` is rank 98,608 (91): merge candidate |
-| 693 | `November` | 62,370 | lowercase `november` is rank 46,200 (214): merge candidate |
+| 517 | `Veranstaltung` | 79,936 | lowercase `veranstaltung` is rank 49,268 (200): merge candidate |
+| 533 | `Angabe` | 77,978 | lowercase `angabe` is rank 102,379 (87): merge candidate |
+| 542 | `Absatz` | 77,234 | lowercase `absatz` is rank 105,312 (84): merge candidate |
+| 569 | `September` | 74,360 | lowercase `september` is rank 42,216 (235): merge candidate |
+| 621 | `Juni` | 68,220 | lowercase `juni` is rank 49,466 (199): merge candidate |
+| 654 | `Cookie` | 65,554 | lowercase `cookie` is rank 98,586 (91): merge candidate |
+| 694 | `November` | 62,370 | lowercase `november` is rank 46,178 (214): merge candidate |
 
 _1,588 more not shown._
 
@@ -469,8 +469,8 @@ _none_
 | 497 | `Europa` | 82,141 | PROPN 100%, capitalised forms 0% |
 | 506 | `USA` | 81,131 | PROPN 99%, capitalised forms 0% |
 | 646 | `Schweiz` | 66,040 | PROPN 98%, capitalised forms 0% |
-| 685 | `München` | 62,905 | PROPN 99%, capitalised forms 0% |
-| 710 | `Österreich` | 61,102 | PROPN 97%, capitalised forms 0% |
+| 686 | `München` | 62,905 | PROPN 99%, capitalised forms 0% |
+| 711 | `Österreich` | 61,102 | PROPN 97%, capitalised forms 0% |
 | 772 | `Hamburg` | 55,930 | PROPN 99%, capitalised forms 0% |
 | 1017 | `Frankfurt` | 42,625 | PROPN 98%, capitalised forms 0% |
 | 1039 | `Wien` | 41,782 | PROPN 96%, capitalised forms 0% |
@@ -500,82 +500,82 @@ How each score reorders the default's top 5,000. Dispersion is over hash buckets
 | juilland_u | 99.8% | 1.000 |
 | juilland_u_corrected | 99.8% | 1.000 |
 | dp_adjusted | 99.4% | 0.999 |
-| cd_blend | 97.1% | 0.988 |
+| cd_blend | 97.1% | 0.989 |
 
 ### `document_frequency`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `eigens` | 5966 | 4938 | -1,028 | 5,307 | 5,073 | 0.984 | 0.061 |
-| `einerseits … andererseits` | 5854 | 4836 | -1,018 | 5,446 | 5,227 | 0.986 | 0.058 |
-| `fündig` | 5716 | 4725 | -991 | 5,622 | 5,375 | 0.986 | 0.054 |
-| `verhelfen` | 5901 | 4917 | -984 | 5,383 | 5,104 | 0.984 | 0.062 |
-| `sich entschließen` | 5972 | 4996 | -976 | 5,300 | 4,992 | 0.986 | 0.057 |
-| `Krampfader` | 3295 | 18780 | +15,485 | 11,700 | 783 | 0.930 | 0.278 |
-| `Beklagte` | 3346 | 10979 | +7,633 | 11,461 | 1,697 | 0.948 | 0.194 |
-| `Ähnlichkeitsmerkmal` | 4638 | 9300 | +4,662 | 7,461 | 2,130 | 0.976 | 0.094 |
+| `eigens` | 5965 | 4937 | -1,028 | 5,307 | 5,073 | 0.984 | 0.061 |
+| `einerseits … andererseits` | 5853 | 4835 | -1,018 | 5,446 | 5,227 | 0.986 | 0.058 |
+| `fündig` | 5715 | 4724 | -991 | 5,622 | 5,375 | 0.986 | 0.054 |
+| `verhelfen` | 5900 | 4916 | -984 | 5,383 | 5,104 | 0.984 | 0.062 |
+| `sich entschließen` | 5971 | 4995 | -976 | 5,300 | 4,992 | 0.986 | 0.057 |
+| `Krampfader` | 3295 | 18774 | +15,479 | 11,700 | 783 | 0.930 | 0.278 |
+| `Beklagte` | 3346 | 10981 | +7,635 | 11,461 | 1,697 | 0.948 | 0.194 |
+| `Ähnlichkeitsmerkmal` | 4638 | 9303 | +4,665 | 7,461 | 2,130 | 0.976 | 0.094 |
 | `Kläger` | 2519 | 7174 | +4,655 | 16,405 | 3,047 | 0.961 | 0.149 |
-| `lit` | 3519 | 8088 | +4,569 | 10,777 | 2,588 | 0.967 | 0.131 |
+| `lit` | 3520 | 8090 | +4,570 | 10,777 | 2,588 | 0.967 | 0.131 |
 
 ### `juilland_u`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `sozusagen` | 4853 | 4800 | -53 | 7,076 | 6,485 | 0.988 | 0.049 |
-| `etwas für etwas halten` | 4840 | 4794 | -46 | 7,091 | 6,745 | 0.987 | 0.052 |
-| `was etwas angeht` | 4831 | 4788 | -43 | 7,101 | 6,537 | 0.988 | 0.048 |
-| `herauskommen` | 4857 | 4814 | -43 | 7,066 | 6,536 | 0.987 | 0.049 |
-| `bitter` | 4839 | 4798 | -41 | 7,091 | 6,045 | 0.986 | 0.053 |
-| `Mallorca` | 4504 | 4856 | +352 | 7,786 | 3,063 | 0.886 | 0.174 |
+| `sozusagen` | 4852 | 4799 | -53 | 7,076 | 6,485 | 0.988 | 0.049 |
+| `etwas für etwas halten` | 4839 | 4793 | -46 | 7,091 | 6,745 | 0.987 | 0.052 |
+| `was etwas angeht` | 4830 | 4787 | -43 | 7,101 | 6,537 | 0.988 | 0.048 |
+| `herauskommen` | 4856 | 4813 | -43 | 7,066 | 6,536 | 0.987 | 0.049 |
+| `Charme` | 4593 | 4552 | -41 | 7,583 | 6,834 | 0.990 | 0.042 |
+| `Mallorca` | 4504 | 4855 | +351 | 7,786 | 3,063 | 0.886 | 0.174 |
 | `Harry` | 3017 | 3330 | +313 | 13,152 | 3,402 | 0.866 | 0.243 |
 | `Buchstabe` | 2791 | 3084 | +293 | 14,528 | 7,008 | 0.869 | 0.168 |
-| `Outfit` | 3767 | 4037 | +270 | 9,875 | 6,282 | 0.896 | 0.134 |
-| `Mitgliedstaat` | 4692 | 4900 | +208 | 7,343 | 2,882 | 0.928 | 0.222 |
+| `Outfit` | 3768 | 4037 | +269 | 9,875 | 6,282 | 0.896 | 0.134 |
+| `Mitgliedstaat` | 4691 | 4899 | +208 | 7,343 | 2,882 | 0.928 | 0.222 |
 
 ### `juilland_u_corrected`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `sozusagen` | 4853 | 4800 | -53 | 7,076 | 6,485 | 0.988 | 0.049 |
-| `etwas für etwas halten` | 4840 | 4793 | -47 | 7,091 | 6,745 | 0.987 | 0.052 |
-| `was etwas angeht` | 4831 | 4788 | -43 | 7,101 | 6,537 | 0.988 | 0.048 |
-| `herauskommen` | 4857 | 4814 | -43 | 7,066 | 6,536 | 0.987 | 0.049 |
-| `bitter` | 4839 | 4798 | -41 | 7,091 | 6,045 | 0.986 | 0.053 |
-| `Mallorca` | 4504 | 4860 | +356 | 7,786 | 3,063 | 0.886 | 0.174 |
+| `sozusagen` | 4852 | 4799 | -53 | 7,076 | 6,485 | 0.988 | 0.049 |
+| `etwas für etwas halten` | 4839 | 4792 | -47 | 7,091 | 6,745 | 0.987 | 0.052 |
+| `was etwas angeht` | 4830 | 4787 | -43 | 7,101 | 6,537 | 0.988 | 0.048 |
+| `herauskommen` | 4856 | 4813 | -43 | 7,066 | 6,536 | 0.987 | 0.049 |
+| `bitter` | 4838 | 4797 | -41 | 7,091 | 6,045 | 0.986 | 0.053 |
+| `Mallorca` | 4504 | 4859 | +355 | 7,786 | 3,063 | 0.886 | 0.174 |
 | `Harry` | 3017 | 3331 | +314 | 13,152 | 3,402 | 0.866 | 0.243 |
 | `Buchstabe` | 2791 | 3084 | +293 | 14,528 | 7,008 | 0.869 | 0.168 |
-| `Outfit` | 3767 | 4038 | +271 | 9,875 | 6,282 | 0.896 | 0.134 |
-| `Mitgliedstaat` | 4692 | 4901 | +209 | 7,343 | 2,882 | 0.928 | 0.222 |
+| `Outfit` | 3768 | 4038 | +270 | 9,875 | 6,282 | 0.896 | 0.134 |
+| `Mitgliedstaat` | 4691 | 4900 | +209 | 7,343 | 2,882 | 0.928 | 0.222 |
 
 ### `dp_adjusted`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `eines Tages` | 4875 | 4747 | -128 | 7,018 | 6,281 | 0.988 | 0.047 |
-| `hinterher` | 4924 | 4800 | -124 | 6,921 | 6,302 | 0.988 | 0.048 |
-| `sozusagen` | 4853 | 4732 | -121 | 7,076 | 6,485 | 0.988 | 0.049 |
-| `herauskommen` | 4857 | 4740 | -117 | 7,066 | 6,536 | 0.987 | 0.049 |
-| `Charme` | 4593 | 4476 | -117 | 7,583 | 6,834 | 0.990 | 0.042 |
+| `eines Tages` | 4874 | 4746 | -128 | 7,018 | 6,281 | 0.988 | 0.047 |
+| `hinterher` | 4923 | 4799 | -124 | 6,921 | 6,302 | 0.988 | 0.048 |
+| `sozusagen` | 4852 | 4731 | -121 | 7,076 | 6,485 | 0.988 | 0.049 |
+| `ersparen` | 4936 | 4819 | -117 | 6,879 | 6,431 | 0.988 | 0.047 |
+| `herauskommen` | 4856 | 4739 | -117 | 7,066 | 6,536 | 0.987 | 0.049 |
 | `Krampfader` | 3295 | 4023 | +728 | 11,700 | 783 | 0.930 | 0.278 |
-| `Mitgliedstaat` | 4692 | 5299 | +607 | 7,343 | 2,882 | 0.928 | 0.222 |
-| `Frisur` | 4817 | 5378 | +561 | 7,115 | 2,603 | 0.945 | 0.213 |
-| `Harry` | 3017 | 3555 | +538 | 13,152 | 3,402 | 0.866 | 0.243 |
-| `Beklagte` | 3346 | 3760 | +414 | 11,461 | 1,697 | 0.948 | 0.194 |
+| `Mitgliedstaat` | 4691 | 5298 | +607 | 7,343 | 2,882 | 0.928 | 0.222 |
+| `Frisur` | 4816 | 5377 | +561 | 7,115 | 2,603 | 0.945 | 0.213 |
+| `Harry` | 3017 | 3556 | +539 | 13,152 | 3,402 | 0.866 | 0.243 |
+| `Beklagte` | 3346 | 3761 | +415 | 11,461 | 1,697 | 0.948 | 0.194 |
 
 ### `cd_blend`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `kein Wunder` | 5285 | 4773 | -512 | 6,254 | 5,991 | 0.986 | 0.054 |
-| `sich erfreuen` | 5297 | 4790 | -507 | 6,230 | 5,959 | 0.986 | 0.056 |
-| `voran` | 5471 | 4982 | -489 | 5,939 | 5,632 | 0.987 | 0.056 |
-| `als etwas gelten` | 5373 | 4891 | -482 | 6,097 | 5,759 | 0.987 | 0.052 |
-| `auseinandersetzen` | 5176 | 4695 | -481 | 6,415 | 6,153 | 0.986 | 0.053 |
-| `Krampfader` | 3295 | 8012 | +4,717 | 11,700 | 783 | 0.930 | 0.278 |
-| `Beklagte` | 3346 | 6101 | +2,755 | 11,461 | 1,697 | 0.948 | 0.194 |
-| `Ähnlichkeitsmerkmal` | 4638 | 6554 | +1,916 | 7,461 | 2,130 | 0.976 | 0.094 |
-| `Ra` | 4575 | 6444 | +1,869 | 7,616 | 2,186 | 0.970 | 0.124 |
-| `lit` | 3519 | 5336 | +1,817 | 10,777 | 2,588 | 0.967 | 0.131 |
+| `kein Wunder` | 5284 | 4772 | -512 | 6,254 | 5,991 | 0.986 | 0.054 |
+| `sich erfreuen` | 5296 | 4789 | -507 | 6,230 | 5,959 | 0.986 | 0.056 |
+| `voran` | 5470 | 4981 | -489 | 5,939 | 5,632 | 0.987 | 0.056 |
+| `als etwas gelten` | 5372 | 4890 | -482 | 6,097 | 5,759 | 0.987 | 0.052 |
+| `auseinandersetzen` | 5175 | 4694 | -481 | 6,415 | 6,153 | 0.986 | 0.053 |
+| `Krampfader` | 3295 | 8015 | +4,720 | 11,700 | 783 | 0.930 | 0.278 |
+| `Beklagte` | 3346 | 6100 | +2,754 | 11,461 | 1,697 | 0.948 | 0.194 |
+| `Ähnlichkeitsmerkmal` | 4638 | 6553 | +1,915 | 7,461 | 2,130 | 0.976 | 0.094 |
+| `Ra` | 4575 | 6443 | +1,868 | 7,616 | 2,186 | 0.970 | 0.124 |
+| `lit` | 3520 | 5335 | +1,815 | 10,777 | 2,588 | 0.967 | 0.131 |
 
 ## Excluded lemmas
 
@@ -600,10 +600,10 @@ How each score reorders the default's top 5,000. Dispersion is over hash buckets
 | 3220 | `Group` | exclude-english | agreed: English |
 | 3243 | `One` | exclude-english | agreed: English |
 | 3279 | `Book` | exclude-english | agreed: English |
-| 3599 | `high` | exclude-english | agreed: English word |
-| 3606 | `Home` | exclude-english | agreed: English |
-| 3938 | `i` | exclude-english | agreed: single letter |
-| 3995 | `Play` | exclude-english | agreed: English |
+| 3600 | `high` | exclude-english | agreed: English word |
+| 3607 | `Home` | exclude-english | agreed: English |
+| 3939 | `i` | exclude-english | agreed: single letter |
+| 3996 | `Play` | exclude-english | agreed: English |
 | 4136 | `Player` | exclude-english | agreed: English |
 | 4257 | `Girl` | exclude-english | agreed: English |
 | 4274 | `Data` | exclude-english | agreed: English |
@@ -612,44 +612,44 @@ How each score reorders the default's top 5,000. Dispersion is over hash buckets
 | 4440 | `Best` | exclude-english | agreed: English |
 | 4532 | `No` | exclude-english | agreed: English |
 | 4623 | `Read` | exclude-english | agreed: English |
-| 4685 | `at` | exclude-english | agreed: English |
-| 4745 | `University` | exclude-english | agreed: English |
-| 4777 | `more` | exclude-english | agreed: English word |
-| 4921 | `More` | exclude-english | agreed: English word/name |
-| 4996 | `Day` | exclude-english | agreed: English word |
-| 5015 | `it` | exclude-english | agreed: English |
-| 5024 | `Like` | exclude-english | agreed: English |
-| 5050 | `you` | exclude-english | agreed: English word |
-| 5106 | `Life` | exclude-english | agreed: English word |
-| 5258 | `American` | exclude-english | agreed: English word |
-| 5271 | `Security` | exclude-english | agreed: English word |
-| 5380 | `Network` | exclude-english | agreed: English word |
-| 5477 | `House` | exclude-english | agreed: English word |
-| 5545 | `Of` | exclude-english | agreed: English word |
-| 5609 | `School` | exclude-english | agreed: English word |
-| 5675 | `Creative` | exclude-english | agreed: English word |
-| 5684 | `Skill` | exclude-english | agreed: English |
-| 5704 | `Music` | exclude-english | agreed: English word |
-| 5960 | `White` | exclude-english | agreed: English surname |
-| 6089 | `with` | exclude-english | agreed: English word |
-| 6211 | `European` | exclude-english | agreed: English word |
-| 6259 | `Up` | exclude-english | agreed: English word |
-| 6297 | `IS` | exclude-english | agreed: English/junk |
-| 6302 | `Hot` | exclude-english | agreed: English word |
-| 6435 | `My` | exclude-english | agreed: English word |
+| 4684 | `at` | exclude-english | agreed: English |
+| 4744 | `University` | exclude-english | agreed: English |
+| 4776 | `more` | exclude-english | agreed: English word |
+| 4920 | `More` | exclude-english | agreed: English word/name |
+| 4995 | `Day` | exclude-english | agreed: English word |
+| 5014 | `it` | exclude-english | agreed: English |
+| 5023 | `Like` | exclude-english | agreed: English |
+| 5049 | `you` | exclude-english | agreed: English word |
+| 5105 | `Life` | exclude-english | agreed: English word |
+| 5257 | `American` | exclude-english | agreed: English word |
+| 5270 | `Security` | exclude-english | agreed: English word |
+| 5379 | `Network` | exclude-english | agreed: English word |
+| 5476 | `House` | exclude-english | agreed: English word |
+| 5544 | `Of` | exclude-english | agreed: English word |
+| 5608 | `School` | exclude-english | agreed: English word |
+| 5674 | `Creative` | exclude-english | agreed: English word |
+| 5683 | `Skill` | exclude-english | agreed: English |
+| 5703 | `Music` | exclude-english | agreed: English word |
+| 5959 | `White` | exclude-english | agreed: English surname |
+| 6088 | `with` | exclude-english | agreed: English word |
+| 6210 | `European` | exclude-english | agreed: English word |
+| 6258 | `Up` | exclude-english | agreed: English word |
+| 6296 | `IS` | exclude-english | agreed: English/junk |
+| 6301 | `Hot` | exclude-english | agreed: English word |
+| 6434 | `My` | exclude-english | agreed: English word |
 | 6603 | `Public` | exclude-english | agreed: English word |
 | 6608 | `up` | exclude-english | agreed: English word |
 | 6644 | `Professional` | exclude-english | agreed: English |
 | 6650 | `Food` | exclude-english | agreed: English word |
 | 6657 | `free` | exclude-english | agreed: English word |
-| 6679 | `Line` | exclude-english | agreed: English word |
+| 6680 | `Line` | exclude-english | agreed: English word |
 
 _1,058 more in the exclusion file._
 
 
 ## Junk-filter heuristics
 
-Rules on: diversity, citation, foreign, shape, propn_usage; accent merges at ratio 5.0. Window: the 50,337 ranked lemmas (after the exclusion list) that fill the top 40,000. Actions: keep 29,216, place-drop 422, review-drop 9,915, review-keep 10,784.
+Rules on: diversity, citation, foreign, shape, propn_usage; accent merges at ratio 5.0. Window: the 50,346 ranked lemmas (after the exclusion list) that fill the top 40,000. Actions: keep 28,504, place-drop 422, review-drop 9,924, review-keep 11,496.
 
 ### Hits and overlap (window)
 
@@ -657,23 +657,23 @@ Diagonal: lemmas the rule flags; off-diagonal: lemmas both rules flag.
 
 | | diversity | citation | foreign | shape | propn_band | propn_usage | respelled |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| diversity | 446 | 9 | 0 | 24 | 0 | 189 | 0 |
-| citation | 9 | 512 | 0 | 104 | 0 | 0 | 0 |
+| diversity | 447 | 9 | 0 | 24 | 0 | 189 | 0 |
+| citation | 9 | 513 | 0 | 104 | 0 | 0 | 0 |
 | foreign | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | shape | 24 | 104 | 0 | 1,638 | 0 | 482 | 0 |
 | propn_band | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| propn_usage | 189 | 0 | 0 | 482 | 0 | 8,741 | 0 |
+| propn_usage | 189 | 0 | 0 | 482 | 0 | 8,740 | 0 |
 | respelled | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 Proper nouns dropped alone (capitalised in >= 90% of running text): 0.
 
 ### Low diversity
 
-Documents reached / documents expected at random, below 0.3 (frequency >= 20): 446 in the window. For comparison, each log2-frequency band's 2nd percentile: 32-63: 0.19, 64-127: 0.25, 128-255: 0.32, 256-511: 0.36, 512-1023: 0.38, 1024-2047: 0.41, 2048-4095: 0.42, 4096-8191: 0.45, 8192-16383: 0.4, 16384-32767: 0.42, 32768-65535: 0.45, 65536-131071: 0.35.
+Documents reached / documents expected at random, below 0.3 (frequency >= 20): 447 in the window. For comparison, each log2-frequency band's 2nd percentile: 32-63: 0.19, 64-127: 0.25, 128-255: 0.32, 256-511: 0.36, 512-1023: 0.38, 1024-2047: 0.41, 2048-4095: 0.42, 4096-8191: 0.45, 8192-16383: 0.4, 16384-32767: 0.42, 32768-65535: 0.45, 65536-131071: 0.35.
 
-Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` (637), `Cookie` (664), `personenbezogen` (817), `DSGVO` (1744), `Quelltext` (1803), `Adobe` (1959), `Arzneimittel` (2502), `Kläger` (2509), `mg` (2661), `AntwortenLöschen` (2782), `Harry` (3004), `Krampfader` (3278), `Beklagte` (3329), `lit` (3502), `Bitcoin` (3718), `SAP` (3918), `Ra` (4547), `Ähnlichkeitsmerkmal` (4609), `Besteller` (5037), `Merkliste` (5264), `CEST` (5272), `TG` (5642), `Hermine` (5706), `CBD` (5979), `Verschlagwortet` (6076), `Ron` (6292), `gerebloggt` (7010), `CET` (7249), `Draco` (7304), `speichernJob` (7946), `Auftragnehmer` (8020), `Schuppenflechte` (8041), `Nephi` (8304), `Lightroom` (8330), `FRITZ` (8538), `Allah` (8748)
+Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` (637), `Cookie` (664), `personenbezogen` (817), `DSGVO` (1744), `Quelltext` (1803), `Adobe` (1959), `Arzneimittel` (2502), `Kläger` (2509), `mg` (2661), `AntwortenLöschen` (2782), `Harry` (3004), `Krampfader` (3278), `Beklagte` (3329), `lit` (3503), `Bitcoin` (3719), `SAP` (3919), `Ra` (4547), `Ähnlichkeitsmerkmal` (4609), `Besteller` (5036), `Merkliste` (5263), `CEST` (5271), `TG` (5641), `Hermine` (5705), `CBD` (5978), `Verschlagwortet` (6075), `Ron` (6291), `gerebloggt` (7013), `CET` (7251), `Draco` (7306), `speichernJob` (7946), `Auftragnehmer` (8020), `Schuppenflechte` (8041), `Nephi` (8304), `Lightroom` (8330), `FRITZ` (8538), `Allah` (8749)
 
-### Accent merges (6,819)
+### Accent merges (6,836)
 
 | from | into | frequency moved | evidence |
 |---|---|---:|---|
@@ -1057,6 +1057,7 @@ Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` 
 | `Onlinemarketing` | `Online-Marketing` | 478 | review: merge |
 | `Oral` | `oral` | 681 | review: merge |
 | `Out` | `out` | 2,493 | review: merge |
+| `PEGIDA` | `Pegida` | 517 | review: merge |
 | `PI` | `Pi` | 1,387 | review: merge |
 | `PIRATEN` | `Pirat` | 665 | review: merge |
 | `PLUS` | `plus` | 2,071 | review: merge |
@@ -1506,7 +1507,7 @@ Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` 
 | `Eckdat` | `Eckdaten` | 1,145 | review: merge |
 | `Expertinn` | `Experte` | 227 | review: merge |
 | `LKW-Fahrer` | `Lkw-Fahrer` | 429 | review: merge |
-| `Tabellenzweit` | `Tabellenzweiter` | 419 | review: merge |
+| `Tabellenzweit` | `Tabellenzweite` | 419 | review: merge |
 | `ENDLICH` | `endlich` | 418 | review: merge |
 | `mind` | `mindestens` | 419 | review: merge |
 | `MWST` | `Mehrwertsteuer` | 417 | review: merge |
@@ -1556,6 +1557,7 @@ Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` 
 | `IT-Services` | `IT-Service` | 396 | review: merge |
 | `Internet-Zugang` | `Internetzugang` | 395 | review: merge |
 | `Frühschoppe` | `Frühschoppen` | 502 | review: merge |
+| `Initial` | `initial` | 395 | review: merge |
 | `Monitore` | `Monitor` | 1,091 | review: merge |
 | `fü` | `für` | 413 | review: merge |
 | `BAD` | `Bad` | 375 | review: merge |
@@ -3297,7 +3299,7 @@ Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` 
 | `mitgeliefert` | `mitliefern` | 4,938 | review: merge |
 | `heiss` | `heiß` | 3,637 | review: merge |
 | `Höchste` | `hoch` | 2,337 | review: merge |
-| `angestellt` | `Angestellter` | 1,394 | review: merge |
+| `angestellt` | `Angestellte` | 1,394 | review: merge |
 | `bonus` | `Bonus` | 2,280 | review: merge |
 | `nächstes` | `nächst` | 1,441 | review: merge |
 | `Gruss` | `Gruß` | 1,266 | review: merge |
@@ -4037,6 +4039,7 @@ Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` 
 | `Objektive` | `Objektiv` | 583 | review: merge |
 | `Schreie` | `Schrei` | 408 | review: merge |
 | `ai` | `AI` | 227 | review: merge |
+| `Fußballspielen` | `Fußballspiel` | 565 | review: merge |
 | `Pulse` | `Puls` | 561 | review: merge |
 | `Lang` | `lang` | 3,313 | review: merge |
 | `Graphen` | `Graph` | 71 | review: merge |
@@ -4423,7 +4426,7 @@ Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` 
 | `weitern` | `weiter` | 295 | review: merge |
 | `Definiere` | `definieren` | 294 | review: merge |
 | `Dien` | `dienen` | 86 | review: merge |
-| `Gleichgesinnt` | `gleichgesinnt` | 515 | review: merge |
+| `Gleichgesinnt` | `Gleichgesinnte` | 515 | review: merge |
 | `Modellier` | `modellieren` | 243 | review: merge |
 | `Niedrig` | `niedrig` | 280 | review: merge |
 | `Ran` | `heran` | 236 | review: merge |
@@ -5691,6 +5694,7 @@ Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` 
 | `teil` | `Teil` | 16,007 | review: merge |
 | `Rückgängig` | `rückgängig` | 15,246 | review: merge |
 | `geboten` | `bieten` | 11,901 | review: merge |
+| `nähern` | `nah` | 7,359 | review: merge |
 | `zeit` | `Zeit` | 7,255 | review: merge |
 | `Besten` | `Beste` | 7,115 | review: merge |
 | `Ebook` | `E-Book` | 981 | review: merge |
@@ -5853,6 +5857,7 @@ Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` 
 | `aufgedruckt` | `aufdrucken` | 1,034 | review: merge |
 | `Ersatzteilen` | `Ersatzteil` | 1,032 | review: merge |
 | `aufgelistet` | `auflisten` | 1,028 | review: merge |
+| `gleichgesinnt` | `Gleichgesinnte` | 507 | review: merge |
 | `produzierend` | `produzieren` | 1,020 | review: merge |
 | `Pigmente` | `Pigment` | 1,016 | review: merge |
 | `Users` | `User` | 1,016 | review: merge |
@@ -6257,6 +6262,7 @@ Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` 
 | `Monarchen` | `Monarch` | 388 | review: merge |
 | `Charg` | `Charge` | 387 | review: merge |
 | `Beschleunigen` | `beschleunigen` | 385 | review: merge |
+| `Halbfinal` | `Halbfinale` | 385 | review: merge |
 | `blas` | `blasen` | 384 | review: merge |
 | `Druckknöpfe` | `Druckknopf` | 383 | review: merge |
 | `contra` | `kontra` | 383 | review: merge |
@@ -6811,6 +6817,7 @@ Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` 
 | `geliebt` | `lieben` | 2,619 | review: merge |
 | `Trocknen` | `trocknen` | 2,441 | review: merge |
 | `duftend` | `duften` | 2,322 | review: merge |
+| `Geflüchteter` | `Geflüchtete` | 2,312 | review: merge |
 | `unterstützend` | `unterstützen` | 2,295 | review: merge |
 | `strukturiert` | `strukturieren` | 2,207 | review: merge |
 | `gebacken` | `backen` | 2,137 | review: merge |
@@ -6946,6 +6953,7 @@ Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` 
 | `abnehmend` | `abnehmen` | 615 | review: merge |
 | `zweit` | `zweite` | 613 | review: merge |
 | `schützend` | `schützen` | 612 | review: merge |
+| `Turnen` | `turnen` | 598 | review: merge |
 | `verzinkt` | `verzinken` | 596 | review: merge |
 | `teilnehmend` | `teilnehmen` | 594 | review: merge |
 | `betreuend` | `betreuen` | 587 | review: merge |
@@ -7171,6 +7179,15 @@ Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` 
 | `Füne` | `Fünen` | 144 | review: merge |
 | `Hebride` | `Hebriden` | 64 | review: merge |
 | `Karpate` | `Karpaten` | 233 | review: merge |
+| `fünft` | `fünfte` | 1,560 | review: merge |
+| `allererst` | `allererste` | 1,139 | review: merge |
+| `Datenschutzbeauftragter` | `Datenschutzbeauftragte` | 1,123 | review: merge |
+| `Stadtwerk` | `Stadtwerke` | 720 | review: merge |
+| `Snowboarden` | `snowboarden` | 548 | review: merge |
+| `beinah` | `beinahe` | 468 | review: merge |
+| `Queer` | `queer` | 463 | review: merge |
+| `rapid` | `rapide` | 320 | review: merge |
+| `irgendwem` | `irgendwer` | 283 | review: merge |
 | `weisst` | `wissen` | 1,512 | accented spelling 12,344 vs 1,512 |
 | `Gunter` | `Günter` | 748 | accented spelling 9,391 vs 748 |
 | `Gartner` | `Gärtner` | 636 | accented spelling 6,220 vs 636 |
@@ -7497,7 +7514,7 @@ Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` 
 | `zukunftig` | `zukünftig` | 60 | accented spelling 37,879 vs 60 |
 | `Loew` | `Löw` | 60 | accented spelling 3,466 vs 60 |
 
-### Possible second spellings, not yet reviewed: 21
+### Possible second spellings, not yet reviewed: 19
 
 Kept lemmas that differ only in accents, hyphens or spaces. Merge the rarer spelling, or mark it `keep` when it is a word of its own.
 
@@ -7518,8 +7535,6 @@ Kept lemmas that differ only in accents, hyphens or spaces. Merge the rarer spel
 - `vertraglich` / `verträglich`
 - `Währung` / `Wahrung`
 - `auszahlen` / `auszählen`
-- `wahren` / `währen`
-- `Zähler` / `Zahler`
 - `schwul` / `schwül`
 - `Bewährung` / `Bewahrung`
 
@@ -7531,7 +7546,7 @@ Kept lemmas that differ only in accents, hyphens or spaces. Merge the rarer spel
 ### Single flag, not yet reviewed: 0 (kept until reviewed)
 
 
-Reviewed decisions applied in the window: 20,699 (keep 10,784, drop 9,915); review merges: 6,494.
+Reviewed decisions applied in the window: 21,420 (keep 11,496, drop 9,924); review merges: 6,511.
 
 ## Convergence
 
@@ -7571,26 +7586,26 @@ Each checkpoint's full-data top N against the final list's top N (**vs final**: 
 
 | tokens | 5k split | 5k vs final | 5k ratio | 10k split | 10k vs final | 10k ratio | 20k split | 20k vs final | 20k ratio | 50k split | 50k vs final | 50k ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1,863,966 | - | 10.3% | - | - | 15.8% | - | - | 25.4% | - | - | 41.3% | - |
+| 1,863,966 | - | 10.4% | - | - | 15.8% | - | - | 25.4% | - | - | 41.3% | - |
 | 4,707,931 | - | 19.3% | - | - | 19.8% | - | - | 24.0% | - | - | 37.5% | - |
-| 6,648,553 | 17.6% | 13.8% | 1.27 | 24.8% | 15.4% | 1.61 | 36.6% | 19.7% | 1.86 | 53.3% | 32.6% | 1.64 |
+| 6,648,553 | 17.6% | 13.8% | 1.27 | 24.8% | 15.4% | 1.61 | 36.6% | 19.8% | 1.85 | 53.3% | 32.6% | 1.64 |
 | 9,952,170 | 12.4% | 19.4% | 0.64 | 16.1% | 19.2% | 0.84 | 24.0% | 22.0% | 1.09 | 42.4% | 31.9% | 1.33 |
-| 11,783,415 | 12.4% | 16.2% | 0.77 | 16.1% | 16.1% | 1.00 | 24.0% | 19.1% | 1.26 | 42.4% | 28.9% | 1.46 |
-| 13,567,985 | 9.0% | 13.9% | 0.65 | 12.7% | 14.2% | 0.89 | 19.8% | 17.1% | 1.16 | 37.1% | 26.8% | 1.39 |
+| 11,783,415 | 12.4% | 16.2% | 0.77 | 16.1% | 16.1% | 1.00 | 24.0% | 19.1% | 1.26 | 42.4% | 29.0% | 1.46 |
+| 13,567,985 | 9.0% | 13.9% | 0.65 | 12.7% | 14.2% | 0.89 | 19.8% | 17.1% | 1.16 | 37.1% | 26.8% | 1.38 |
 | 15,466,584 | 9.0% | 12.1% | 0.75 | 12.7% | 12.7% | 1.00 | 19.8% | 15.5% | 1.28 | 37.1% | 25.2% | 1.47 |
 | 17,374,230 | 8.7% | 11.2% | 0.77 | 12.1% | 11.8% | 1.03 | 18.5% | 14.6% | 1.26 | 34.7% | 24.2% | 1.43 |
-| 28,498,879 | 7.0% | 7.4% | 0.95 | 9.7% | 8.1% | 1.20 | 14.6% | 10.9% | 1.34 | 29.2% | 19.8% | 1.47 |
-| 34,992,943 | 6.0% | 6.2% | 0.97 | 8.5% | 7.0% | 1.21 | 13.0% | 9.7% | 1.34 | 26.6% | 18.4% | 1.45 |
-| 60,483,323 | 4.7% | 4.2% | 1.13 | 6.8% | 5.1% | 1.33 | 10.1% | 7.4% | 1.36 | 21.5% | 14.7% | 1.46 |
-| 86,126,086 | 4.9% | 3.8% | 1.27 | 6.3% | 4.7% | 1.36 | 9.2% | 6.8% | 1.35 | 19.9% | 13.8% | 1.44 |
-| 112,778,329 | 4.0% | 3.2% | 1.28 | 5.0% | 4.1% | 1.22 | 7.4% | 6.0% | 1.23 | 17.1% | 12.3% | 1.39 |
-| 158,035,038 | 3.4% | 2.5% | 1.34 | 4.2% | 3.5% | 1.21 | 6.2% | 5.1% | 1.21 | 15.0% | 10.6% | 1.41 |
-| 159,834,666 | 3.3% | 2.4% | 1.34 | 4.2% | 3.4% | 1.23 | 6.1% | 5.1% | 1.19 | 14.9% | 10.5% | 1.41 |
-| 194,096,983 | 3.0% | 2.1% | 1.42 | 4.0% | 3.1% | 1.27 | 5.7% | 4.7% | 1.21 | 13.5% | 9.5% | 1.42 |
-| 247,899,747 | 2.7% | 1.9% | 1.40 | 3.5% | 2.9% | 1.21 | 5.0% | 4.3% | 1.16 | 12.4% | 8.5% | 1.47 |
-| 303,434,138 | 2.2% | 1.5% | 1.48 | 3.2% | 2.5% | 1.28 | 4.4% | 3.9% | 1.15 | 11.4% | 7.6% | 1.51 |
-| 369,363,407 | 2.1% | 1.3% | 1.63 | 2.6% | 2.2% | 1.21 | 4.0% | 3.5% | 1.14 | 10.3% | 6.6% | 1.55 |
-| 417,494,367 | 1.8% | 1.2% | 1.54 | 2.5% | 1.9% | 1.30 | 3.7% | 3.2% | 1.14 | 9.7% | 6.0% | 1.61 |
-| 448,529,831 | 1.8% | 1.1% | 1.56 | 2.4% | 1.8% | 1.37 | 3.6% | 3.1% | 1.14 | 9.4% | 6.0% | 1.58 |
-| 452,606,888 | 1.8% | 1.1% | 1.61 | 2.4% | 1.7% | 1.37 | 3.5% | 3.1% | 1.14 | 9.4% | 6.0% | 1.58 |
+| 28,498,879 | 7.0% | 7.4% | 0.95 | 9.7% | 8.1% | 1.20 | 14.6% | 10.9% | 1.33 | 29.2% | 19.9% | 1.47 |
+| 34,992,943 | 6.0% | 6.2% | 0.97 | 8.5% | 7.0% | 1.21 | 13.0% | 9.8% | 1.34 | 26.6% | 18.4% | 1.44 |
+| 60,483,323 | 4.7% | 4.2% | 1.12 | 6.8% | 5.1% | 1.32 | 10.1% | 7.4% | 1.35 | 21.5% | 14.7% | 1.46 |
+| 86,126,086 | 4.9% | 3.9% | 1.26 | 6.3% | 4.7% | 1.35 | 9.2% | 6.8% | 1.34 | 19.9% | 13.8% | 1.44 |
+| 112,778,329 | 4.0% | 3.2% | 1.27 | 5.0% | 4.1% | 1.22 | 7.4% | 6.0% | 1.23 | 17.1% | 12.3% | 1.39 |
+| 158,035,038 | 3.4% | 2.5% | 1.33 | 4.2% | 3.5% | 1.21 | 6.2% | 5.2% | 1.20 | 15.0% | 10.6% | 1.41 |
+| 159,834,666 | 3.3% | 2.5% | 1.33 | 4.2% | 3.5% | 1.22 | 6.1% | 5.1% | 1.19 | 14.9% | 10.5% | 1.41 |
+| 194,096,983 | 3.0% | 2.1% | 1.41 | 4.0% | 3.2% | 1.26 | 5.7% | 4.7% | 1.20 | 13.5% | 9.6% | 1.41 |
+| 247,899,747 | 2.7% | 1.9% | 1.39 | 3.5% | 2.9% | 1.20 | 5.0% | 4.3% | 1.16 | 12.4% | 8.5% | 1.46 |
+| 303,434,138 | 2.2% | 1.5% | 1.46 | 3.2% | 2.5% | 1.27 | 4.4% | 3.9% | 1.14 | 11.4% | 7.6% | 1.50 |
+| 369,363,407 | 2.1% | 1.3% | 1.61 | 2.6% | 2.2% | 1.19 | 4.0% | 3.5% | 1.13 | 10.3% | 6.7% | 1.54 |
+| 417,494,367 | 1.8% | 1.2% | 1.52 | 2.5% | 2.0% | 1.28 | 3.7% | 3.2% | 1.13 | 9.7% | 6.1% | 1.60 |
+| 448,529,831 | 1.8% | 1.2% | 1.53 | 2.4% | 1.8% | 1.34 | 3.6% | 3.2% | 1.13 | 9.4% | 6.0% | 1.57 |
+| 452,606,888 | 1.8% | 1.2% | 1.59 | 2.4% | 1.8% | 1.34 | 3.5% | 3.2% | 1.13 | 9.4% | 6.0% | 1.56 |
 
