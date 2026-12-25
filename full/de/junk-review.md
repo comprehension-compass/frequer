@@ -77,3 +77,72 @@ different real word (then it is not merged).
 14. Swiss ss spellings `merge:` the ß form (Gruss -> Gruß, Süsse -> süß).
 
 When the rules don't settle a case, still decide, and add a line `# question <lemma>: <what is unclear>`.
+
+## Recount with lemma release 1.21.0 and a reading of every entry (2026-12-24/25)
+
+`band-report.md`, `band-samples.md` and `steps.md` are still those of the 1.5.1 list.
+
+The developer asked for new lists after the new lemma models, and to "QA check all of the frequency list, removing junk
+words". German was counted again from the start with `honeyeater_lemma_de` 1.21.0 (guide v3.99 labels; lemmatiser
+PR #58) and Honeyeater 7a13c663: **452,606,888 tokens**, all 274 shards of the manifest's sources, in five parts (part 0
+split between two machines with `SKIP_FILE`). Split-half disagreement at the end: 1.8 % (5k), 2.4 % (10k), 3.5 % (20k),
+9.4 % (50k); the stopping rule was met (3/3) on the full count. The check follows `docs/JUNK-CHECK.md`; the
+review rules were first brought up to guide v3.99 (feminine nouns for people take the masculine, participles,
+nominalised infinitives).
+
+| step | words | keep | drop | merge | to the names list |
+|---|---:|---:|---:|---:|---:|
+| flagged by the rules (r1, r2) | 1,295 | 514 | 433 | 331 | 17 |
+| every entry to 40,500 read by two readers; suspects (s1) | 40,500 read, 3,084 suspects | 790 | 951 | 1,343 | |
+| new arrivals, read until nothing was new (s2 to s15) | 3,013 read, 799 suspects | 226 | 257 | 223 | 93 |
+| removed words read back (removed1, removed2) | 17,653 read, 1,473 suspects | 529 | 281 | 252 | 411 |
+| extra checks (x1, below) | 2,220 | 1,566 | 83 | 565 | 6 |
+
+43,513 different entries were read by both readers. Every entry of the built list was read except the 251 that
+Honeyeater's learnable-names list appends. `removed.tsv` holds every removed lemma at least as frequent as the last
+word on the list, with its count and the reason. `load_lemmas de --dry-run` (Honeyeater 7a13c663): 40,252 ranked
+entries, 0 skipped (the first build skipped *Covid-19*, *K.o.* and *k.o.*, which the app's lemma pattern refuses;
+they now merge into *Covid* and drop as abbreviations).
+
+**What went wrong on the way, and was fixed.**
+- **Places.** The de rules said "any place name you still see is not on the list: drop", which held when listed
+  places were taken out of a batch but not when every entry is read: s1 dropped 400 listed places (*Köln*,
+  *Russland*, *Italien*). Both rules files now send every place to `pending-names`, and `tools/names_win.py` puts a
+  listed place back after each round (443 in all).
+- **The unflagged rules lacked the binding sections** on names, foreign words and spelled numbers ("as in the
+  flagged rules", which those reviewers never see). They now carry them verbatim.
+- **Removed words read back.** Both reviewers would restore many English words and specialist acronyms, so every
+  agreed restore or new merge (679, then 146) went to the Opus adjudicator with the binding rules spelt out. The
+  orchestrator overruled two: *Nicht* (sentence-initial *nicht*, not *Nichte*) and *ros* (*rosé*, developer
+  2026-11-06).
+- **Spellings.** Where a review merged one spelling into another that is written less often (*Online-Marketing* into
+  *Onlinemarketing*), the merge was turned round, so the list keeps the spelling the app's lemmatiser writes
+  (`tools/spelling_wins.py`, 39 pairs).
+
+**Extra checks** (from the other languages' threads; `tools/extra_checks.py`, round x1):
+1. removed lemmas that the committed labelled sentences give two or more times (192);
+2. entries that differ only in capitals, hyphen or accent, leaving out pairs that are both guide lemmas (410 groups);
+3. entries whose own spelling is rarely written (1,241 that the labels do not use).
+Of 2,220, 565 merged (mostly transparent participles into their verb, as the guide says, and one-word spellings), 83
+dropped. **Homograph keys:** every keyed entry on the list is in `registry/de.tsv` except *Buchse#Fem*, merged into
+*Buchse*. Compounds with an inherited key, as the old list had (*Vortag#day*), are not on the new list; below the cut 1.21.0 still writes 29 unregistered keys on rare junk (*Bohn#day*, *Achillessehn#day*), for the next release.
+**Place names cut by the release** (*Füne*, *Hebride*, *Karpate*, *Sudet* and five more) merge into the listed
+spelling, which `names.py` then appends.
+
+**Against the 1.5.1 list**: 2,296 words in and 2,318 out. Out are mostly guide changes (regular feminines under the
+masculine: *Haushälterin*, *Pressesprecherin*; transparent participles under their verb: *getrennt*, *geschätzt*)
+and merges of spellings; in are mainly the release's phrases and reflexive verbs (*sich gedulden*, *eine Rede
+halten*).
+
+**My own look**: 50 random entries from each band of 10,000 (200 in all): one doubtful entry, *Au* (put back by the
+read-back of removed words), nothing else wrong.
+
+**For the next lemma release** (`lemmatiser-fixes.tsv`, every merge the review applied, by count): the release still
+files suspended compounds (*Kunst-* in "Kunst- und Kulturgeschäft") under a glued lemma (*Kunstgeschäft*,
+*Zeitzündung*), cuts plural place names (*Karpaten* → *Karpate*), gives inflected or cut-off stems for rare words
+(*Schwachstell*, *Umgebunge*), and files many transparent participles as adjectives.
+
+**Left for the developer, none blocking** (the adjudicator settled each on the rules): countries and natural features
+that are not on the learnable-names list (*Amazonas*, *Anden* were raised); *Gunstgewerblerin* and *Sopranistin*
+were kept under their feminine as words whose masculine is rare (the guide's *Näherin* exception); *k.o.* drops only
+because the app's lemma pattern has no full stop.
