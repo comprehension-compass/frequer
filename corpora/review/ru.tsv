@@ -29827,3 +29827,62 @@ Audi A6	drop	car brand and model in Latin script
 пвп#link	drop	invented key; the bare word is dropped too
 усл#peace	drop	invented key; the bare word is dropped too
 мммм	drop	drawn-out sound, not a word
+# 2026-12-25: the shape and spelled-number rules the unflagged reviewers never saw, and endings and spellings they passed
+два-три	drop	a range made only of number words, like один-два (was keep)
+три-четыре	drop	a range made only of number words, like один-два (was keep)
+пять-шесть	drop	a range made only of number words, like один-два (was keep)
+да-да	drop	doubled word, like очень-очень (was keep)
+далеко-далеко	drop	doubled word, like очень-очень (was keep)
+он-то	merge:он	pronoun with the particle -то, like они-то (was keep)
+она-то	merge:она	pronoun with the particle -то, like они-то (was keep)
+мы-то	merge:мы	pronoun with the particle -то, like они-то (was keep)
+ты-то	merge:ты	pronoun with the particle -то, like они-то (was keep)
+исковый	merge:исковой	wrong ending; the dictionary form is in -ой (was keep)
+заводский	merge:заводской	wrong ending; the dictionary form is in -ой (was keep)
+отварный	merge:отварной	wrong ending; the dictionary form is in -ой (was keep)
+складный	merge:складной	wrong ending; the dictionary form is in -ой (was keep)
+дрожжевый	merge:дрожжевой	wrong ending; the dictionary form is in -ой (was keep)
+стилевый	merge:стилевой	wrong ending; the dictionary form is in -ой (was keep)
+прифронтовый	merge:прифронтовой	wrong ending; the dictionary form is in -ой (was keep)
+многовековый	merge:многовековой	wrong ending; the dictionary form is in -ой (was keep)
+грязевый	merge:грязевой	wrong ending; the dictionary form is in -ой (was keep)
+общедомовый	merge:общедомовой	wrong ending; the dictionary form is in -ой (was keep)
+клиновый	merge:клиновой	wrong ending; the dictionary form is in -ой
+окружный	merge:окружной	wrong ending; the dictionary form is in -ой (was keep)
+мирский	merge:мирской	wrong ending; the dictionary form is in -ой
+поясный	merge:поясной	wrong ending; the dictionary form is in -ой (was keep)
+челюстный	merge:челюстной	wrong ending; the dictionary form is in -ой (was keep)
+верхнечелюстный	merge:верхнечелюстной	wrong ending; the dictionary form is in -ой (was keep)
+полувековый	merge:полувековой	wrong ending; the dictionary form is in -ой (was keep)
+маховый	merge:маховой	wrong ending; the dictionary form is in -ой
+гражданско-правовый	merge:гражданско-правовой	wrong ending; the dictionary form is in -ой (was keep)
+организационно-правовый	merge:организационно-правовой	wrong ending; the dictionary form is in -ой (was keep)
+международно-правовый	merge:международно-правовой	wrong ending; the dictionary form is in -ой (was keep)
+уголовно-правовый	merge:уголовно-правовой	wrong ending; the dictionary form is in -ой (was keep)
+публично-правовый	merge:публично-правовой	wrong ending; the dictionary form is in -ой (was keep)
+военно-морский	merge:военно-морской	wrong ending; the dictionary form is in -ой (was keep)
+приточно-вытяжный	merge:приточно-вытяжной	wrong ending; the dictionary form is in -ой (was keep)
+декоративно-прикладный	merge:декоративно-прикладной	wrong ending; the dictionary form is in -ой (was keep)
+сюжетно-ролевый	merge:сюжетно-ролевой	wrong ending; the dictionary form is in -ой (was keep)
+кислотно-щелочный	merge:кислотно-щелочной	wrong ending; the dictionary form is in -ой (was keep)
+командно-штабный	merge:командно-штабной	wrong ending; the dictionary form is in -ой (was keep)
+уставной	merge:уставный	one adjective in two forms
+тканевой	merge:тканевый	one adjective in two forms (was keep)
+междугородный	merge:междугородний	one adjective in two forms
+ярко-зеленый	merge:ярко-зелёный	missing ё (was keep)
+купли-продажа	merge:купля-продажа	genitive first half (was keep)
+флэшка	merge:флешка	one word in two spellings; kept as the lemmatiser writes it most often (was keep)
+риелтор	merge:риэлтор	one word in two spellings; kept as the lemmatiser writes it most often
+риелторский	merge:риэлторский	one word in two spellings; kept as the lemmatiser writes it most often
+Хеллоуин	merge:Хэллоуин	one word in two spellings; kept as the lemmatiser writes it most often (was keep)
+кешбэк	merge:кэшбэк	one word in two spellings; kept as the lemmatiser writes it most often (was keep)
+карате	merge:каратэ	one word in two spellings; kept as the lemmatiser writes it most often
+уикенд	merge:уик-энд	one word in two spellings; kept as the lemmatiser writes it most often
+хештег	merge:хэштег	one word in two spellings; kept as the lemmatiser writes it most often
+фэн-шуй	merge:фен-шуй	one word in two spellings; kept as the lemmatiser writes it most often (was keep)
+флэш-память	merge:флеш-память	one word in two spellings; kept as the lemmatiser writes it most often (was keep)
+зэк	merge:зек	one word in two spellings; kept as the lemmatiser writes it most often
+куннилингус	merge:кунилингус	one word in two spellings; kept as the lemmatiser writes it most often
+оффшорный	merge:офшорный	one word in two spellings; kept as the lemmatiser writes it most often
+оффшор	merge:офшор	one word in two spellings; kept as the lemmatiser writes it most often
+цукини	merge:цуккини	one word in two spellings; kept as the lemmatiser writes it most often
