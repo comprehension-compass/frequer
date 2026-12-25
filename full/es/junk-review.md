@@ -48,8 +48,8 @@ found after the list was loaded; the review file now merges it into *de* for the
 `corpora/review/es.tsv`.
 
 - **Labelled sentences.** Of the removed words, 141 that are not names are the lemma of two or more tokens in the
-  38,386 labelled sentences. Three were wrongly removed and come back: *queer*, *primarias* (the elections) and
-  *milésimo*. Eight verbs were listed only with *-se* and move to the plain verb: *encomendar*, *materializar*,
+  38,386 labelled sentences. Two were wrongly removed and come back: *queer* and *primarias* (the
+  elections). *milésimo* also has labels, but the spelled-number rule below removes it. Eight verbs were listed only with *-se* and move to the plain verb: *encomendar*, *materializar*,
   *interiorizar*, *decolorar*, *abotonar*, *escindir*, *eternizar*, *lacerar*. Removals under ruling 7 stand.
 - **Second spellings.** 112 words were listed under two or three spellings (*video* / *vídeo*, *email* / *e-mail*,
   *ex presidente* / *expresidente*). They merge into the commoner spelling, except *ex presidente* and its like,
@@ -61,6 +61,12 @@ found after the list was loaded; the review file now merges it into *de* for the
   The lemmatiser copied a key onto 10 words that have none: *flúor#Masc*, *pop-up#Masc*, *peritoneal#actual*,
   *remix#Masc*, *tabaquismo#Masc*, *pepperoni#Masc*, *casaca#candle* and *cacatúa#Fem* merge into the plain word;
   *framework#Masc* and *mate#railway* (the name Mate) are dropped.
+- **Spelled numbers.** Neither Spanish rules file had the rule the other languages have; both now do. Checked with the
+  app's own number check, the list holds six ordinals above 30 that the app ignores: *nonagésimo*, *centésimo*,
+  *septuagésimo*, *sexagésimo*, *octogésimo* and *millonésimo*. They drop. No compound number above 30 is on the list.
+- **Names spelled as the app spells them.** *Fráncfort* had taken the counts of *Francfort*, the spelling in the
+  learnable names; it now merges the other way. *wólof* and *malayálam*, also in the names, replace *wolof* and
+  *malayalam*. No other entry differs from a learnable name only by an accent.
 - **Accent merges follow the review.** An accent merge ran after the review merges without following them, so
   *en-linea* → *en-línea* brought back an entry the review had merged into *en línea* (also *sofá-cama* and
   *através*). It now goes to the final target.

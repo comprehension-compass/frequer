@@ -35,6 +35,12 @@ if a learner would study them.
 **Low diversity** (flag `diversity`, concentrated in few documents): drop template or brand text; keep
 real words.
 
+**Spelled numbers** (developer 2026-11-01): a lemma made only of number words is `drop` unless it is one of 0-30, the
+tens (*cuarenta* ... *noventa*), *cien*, *ciento*, the hundreds (*doscientos* ... *novecientos*), *mil*, *millón*,
+*millardo* or *billón*. Ordinals 1-30 and ordinary words made from numbers (*mitad*, *doble*, *docena*, *quincena*,
+*millar*, *enésimo*) decide normally. Higher compound numbers and ordinals (*treinta y dos*, *cuadragésimo*,
+*centésimo*, *milésimo*) drop.
+
 **Rulings of 2026-11 and 2026-12-24** (the developer's; the lemmatiser guide v3.92 wins over an older decision):
 1. **Feminine nouns for people and animals**: a regular one goes to the masculine (*alumna* → *alumno*, *profesora* →
    *profesor*, *presidenta* → *presidente*, *hermana* → *hermano*, *gata* → *gato*): `merge:` it. One a learner has to
