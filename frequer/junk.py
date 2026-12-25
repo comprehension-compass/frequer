@@ -216,6 +216,23 @@ def accent_merges(lemmas: Mapping[str, LemmaStats], ratio: float,
     return sorted(out, key=lambda m: -m.source_freq)
 
 
+def spelling_twins(ranked: Sequence[str], review: Review | None,
+                   fold_maps: Sequence[Mapping[str, str]] = ()) -> list[list[str]]:
+    """Kept lemmas (in rank order) that differ only in accents, hyphens or spaces, and that no review settled.
+
+    ``accent_merges`` moves only a plain spelling into a far commoner accented one. The other cases (*ícono* beside
+    *icono*, *vídeo* beside *video*, *e-mail* beside *email*) can be one word or two (*ala* / *alá*), so they are
+    listed for review instead: ``merge:`` the rarer spelling, or ``keep`` it when it is a word of its own.
+    """
+    plain = folds(fold_maps)[0]
+    groups: dict[str, list[str]] = defaultdict(list)
+    for lemma in ranked:
+        if "#" not in lemma:  # a homograph key: the review split it on purpose
+            groups[re.sub(r"[\s\-]", "", plain(lemma))].append(lemma)
+    decisions = review.decisions if review else {}
+    return [g for g in groups.values() if any(decisions.get(lem, ("", ""))[0] != "keep" for lem in g[1:])]
+
+
 def _merge_stats(into: LemmaStats, other: LemmaStats) -> None:
     into.freq += other.freq
     into.df += other.df  # an upper bound: a document holding both is counted twice
@@ -279,6 +296,12 @@ def follow_merges(merges: Mapping[str, str]) -> dict[str, str]:
             target = merges[target]
         out[source] = target
     return out
+
+
+def retarget(merges: Sequence[Merge], reviewed: Mapping[str, str]) -> list[Merge]:
+    """Accent merges whose target the review itself merges away go to that lemma's final target; otherwise they
+    bring the merged-away spelling back (en-linea -> en-línea, which the review merged into en línea)."""
+    return [Merge(m.source, reviewed.get(m.target, m.target), m.source_freq, m.evidence) for m in merges]
 
 
 def apply_merges(merged: Merged, merges: Sequence[Merge]) -> list[Merge]:

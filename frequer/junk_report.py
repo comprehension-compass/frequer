@@ -74,6 +74,13 @@ def render(manifest: Manifest, flt: Filtered, top_n: int, sample: int = 50, seed
     out += [f"### Accent merges ({len(flt.merges):,})", "",
             "| from | into | frequency moved | evidence |", "|---|---|---:|---|"]
     out += [f"| `{m.source}` | `{m.target}` | {m.source_freq:,} | {m.evidence} |" for m in flt.merges]
+    if jc.accent_ratio:
+        kept = [r.lemma for r in win if r.action in ("keep", "review-keep", "pending", "pending-names")]
+        twins = junk.spelling_twins(kept, flt.review, jc.fold_maps)
+        out += ["", f"### Possible second spellings, not yet reviewed: {len(twins):,}", "",
+                "Kept lemmas that differ only in accents, hyphens or spaces. Merge the rarer spelling, or mark it "
+                "`keep` when it is a word of its own.", ""]
+        out += ["- " + " / ".join(f"`{lem}`" for lem in g) for g in twins]
     drops = [r for r in win if r.action == "drop"]
     pick = random.Random(seed).sample(drops, min(sample, len(drops)))
     out += ["", f"### Dropped by 2+ flags: random sample of {len(pick)} of {len(drops):,} in the window", "",

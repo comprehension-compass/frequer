@@ -55,6 +55,9 @@ Commands run as in `scripts/review/README.md`; `$C` is the language's config.
    this check is meant to correct older decisions.
    In a language with loose spelling, then look for one word listed in two spellings: two readers judge the entries
    that differ only in letters people confuse (ne: 3,586 found after the ordinary review, `full/ne/tools/`).
+   Compare loosely as well: doubled and aspirated letters, spaces and hyphens, a last vowel, one letter of difference (ne: about
+   1,700 more, `full/ne/tools/near_pairs.py`). Then count the removed words that the labelled sentences use as their own headword
+   twice or more, and read those again with their sentences (`full/ne/tools/labelled_check.py`; ne: 16 of 288 came back).
 4. **Read the new arrivals.** Every removal pulls a word up from below the cut. Run `route.py` again and screen
    again under a new name with `--skip-read every`, which reads only the entries nobody has read. Repeat until a pass finds nothing pending and every entry has been read.
 5. **Read the removals.** `screen.py $C removed --pool removed` lists removals that look wrong, such as an old merge

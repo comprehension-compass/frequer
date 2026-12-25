@@ -18,7 +18,7 @@ apto	keep	real adjective [both reviewers; flag: propn_band]
 premium	keep	established loan [both reviewers; flag: propn_band]
 mini	keep	common prefix/adjective [both reviewers; flag: propn_band]
 flash	keep	common noun [both reviewers; flag: propn_band]
-e-mail	keep	established hyphenated loan [both reviewers; flag: shape]
+e-mail	merge:email	second spelling of email (was keep: established hyphenated loan [both reviewers; flag: shape])
 dvd	keep	ordinary-word acronym [both reviewers; flag: shape]
 plus	drop	Mostly product names; lower-case plus is under a tenth of uses (was keep: Spanish noun (un plus) [both reviewers; flag: propn_band])
 hd	keep	ordinary-word acronym [both reviewers; flag: propn_band]
@@ -159,7 +159,7 @@ omega	keep	common noun [both reviewers; flag: propn_band]
 unicef	keep	major international body [both reviewers; flag: propn_band]
 ma	drop	abbreviation [both reviewers; flag: propn_band]
 alibaba	drop	brand [both reviewers; flag: propn_band]
-elite	keep	elite is a valid DPD/DLE form (preferred llana pronunciation) [adjudicated; flag: propn_band]
+elite	merge:élite	second spelling of élite (was keep: elite is a valid DPD/DLE form (preferred llana pronunciation) [adjudicated; flag: propn_band])
 junior	merge:júnior	RAE spelling [both reviewers; flag: propn_band]
 wiki	keep	established loan [both reviewers; flag: propn_band]
 dns	drop	technical acronym [both reviewers; flag: propn_band]
@@ -1715,7 +1715,7 @@ aol	drop	company [both reviewers; flag: propn_band]
 cocoa	drop	English [both reviewers; flag: propn_band]
 exclusive	drop	English [both reviewers; flag: foreign]
 foam	drop	English [both reviewers; flag: foreign]
-hip-hop	keep	established loan [both reviewers; flag: shape]
+hip-hop	merge:hip hop	second spelling of hip hop (was keep: established loan [both reviewers; flag: shape])
 iac	drop	organisation [both reviewers; flag: propn_band]
 nascar	drop	organisation [both reviewers; flag: propn_band]
 nes	drop	brand [both reviewers; flag: propn_band]
@@ -3022,7 +3022,7 @@ comillas	keep	place names 2026-12-24: COMMON WORD: quotation marks (entre comill
 czk	drop	currency code [both reviewers; flag: propn_band]
 decreto-ley	keep	established legal term [both reviewers; flag: shape]
 dub	drop	English/airport code [both reviewers; flag: propn_band]
-elearning	keep	established loan [both reviewers; flag: propn_band]
+elearning	merge:e-learning	second spelling of e-learning (was keep: established loan [both reviewers; flag: propn_band])
 gandia	drop	small city [both reviewers; flag: propn_band]
 gtc	drop	acronym [both reviewers; flag: propn_band]
 ibc	drop	acronym [both reviewers; flag: propn_band]
@@ -6118,7 +6118,7 @@ fcs	drop	acronym junk [both reviewers; flag: propn_band]
 fifo	drop	specialist acronym [both reviewers; flag: propn_band]
 filatelia	keep	real word [both reviewers; flag: propn_band]
 fis	drop	acronym junk [both reviewers; flag: propn_band]
-físico-químico	keep	established compound adjective [both reviewers; flag: shape]
+físico-químico	merge:fisicoquímico	second spelling of fisicoquímico (was keep: established compound adjective [both reviewers; flag: shape])
 ger	drop	junk [both reviewers; flag: propn_band]
 giz	drop	organisation acronym [both reviewers; flag: propn_band]
 gramíneo	merge:gramínea	text uses gramíneas (plant family) [both reviewers; flag: citation]
@@ -6466,7 +6466,7 @@ jbs	drop	Bible version acronym [both reviewers; flag: propn_band]
 jv	drop	junk [both reviewers; flag: shape]
 kdc	drop	specialist acronym [both reviewers; flag: propn_band]
 kingsford	drop	surname/place fragment [both reviewers; flag: propn_band]
-kung-fu	keep	established loan (DLE spelling kung-fu) [both reviewers; flag: shape]
+kung-fu	merge:kung fu	second spelling of kung fu (was keep: established loan (DLE spelling kung-fu) [both reviewers; flag: shape])
 lcp	drop	specialist acronym [both reviewers; flag: propn_band]
 lia	drop	personal name [both reviewers; flag: propn_band]
 loader	drop	English software term/brand [both reviewers; flag: propn_band]
@@ -8605,7 +8605,7 @@ drilling	drop	English [both reviewers; flag: foreign]
 dtmf	drop	specialist acronym [both reviewers; flag: propn_band]
 dvd-rw	drop	technical term [both reviewers; flag: shape]
 dwc	drop	acronym [both reviewers; flag: propn_band]
-e-sports	keep	established loan [both reviewers; flag: foreign]
+e-sports	merge:esports	second spelling of esports (was keep: established loan [both reviewers; flag: foreign])
 eada	drop	organisation [both reviewers; flag: propn_band]
 eaw	drop	brand [both reviewers; flag: propn_band]
 ebc	drop	organisation [both reviewers; flag: propn_band]
@@ -9887,7 +9887,7 @@ yale	drop	Foreign university name, also a brand (was keep: famous institution (d
 stanford	drop	Foreign university name (was keep: famous institution (developer ruling 2026-11-01): world-famous university; most examples are the university)
 greenpeace	keep	famous institution (developer ruling 2026-11-01): major international NGO, a household name in Spanish
 telemundo	keep	famous institution (developer ruling 2026-11-01): major Spanish-language broadcaster
-univision	keep	famous institution (developer ruling 2026-11-01): major Spanish-language broadcaster
+univision	merge:univisión	second spelling of univisión (was keep: famous institution (developer ruling 2026-11-01): major Spanish-language broadcaster)
 universidad de stanford	drop	Foreign university, not a household institution of a Spanish-speaking country. (was keep: famous institution (developer ruling 2026-11-01): full name of a world-famous university)
 xinhua	drop	Foreign news agency name. (was keep: famous institution (developer ruling 2026-11-01): Chinese state news agency, regularly cited by name in Spanish news)
 associated press	drop	Foreign news company (was keep: famous institution (developer ruling 2026-11-01): major international news agency, named in Spanish news)
@@ -9972,7 +9972,7 @@ vero	drop	fragment of veros
 dominico	keep	real word dominico
 singlar	merge:single	Broken lemma; the forms are almost all the loan "single" (was drop: English)
 escort	keep	established loan
-plug-in	keep	established loan
+plug-in	merge:plugin	second spelling of plugin (was keep: established loan)
 poster	merge:póster	missing accent
 cielos	merge:cielo	plural filed as lemma
 comic	merge:cómic	missing accent
@@ -10140,7 +10140,7 @@ suramérica	merge:sudamérica	place names 2026-12-24: Variant form of the subcon
 afiliada	keep	feminine entry
 bug	keep	established loan
 empiece	merge:empezar	conjugated form
-queer	drop	most forms are English "queen" (size); "queer" is a minority (was keep: "Queer" forms are about 39% of uses, over a third, and it is an established loan; the "queen" forms are misfiled English (was drop: English; examples mostly queen))
+queer	keep	established loan; the count mixes in English "queen", and the labelled sentences use it as a word (was drop: most forms are English "queen" (size); "queer" is a minority (was keep: "Queer" forms are about 39% of uses, over a third, and it is an established loan; the "queen" forms are misfiled English (was drop: English; examples mostly queen)))
 embudar	merge:embudo	wrong lemma
 percy	drop	personal name
 resor	merge:resorte	fragment
@@ -10511,7 +10511,7 @@ brumar	merge:bruma	wrong lemma
 chalar	merge:chalé	wrong lemma
 coleus	drop	Latin plant name
 concorde	drop	aircraft, hotel and square names (was keep: real word concorde)
-primarias	merge:primario	plural adjective (escuelas primarias, fuentes primarias)
+primarias	keep	the elections, a noun used in the plural; the labelled sentences give it 8 times (was merge:primario: plural adjective (escuelas primarias, fuentes primarias))
 sapien	drop	Latin fragment
 adolecente	merge:adolescente	misspelling
 basta	merge:bastar	examples are the verb (basta con)
@@ -10607,7 +10607,7 @@ checkout	drop	English
 erar	merge:ser	misspelt form
 garzo	merge:garza	wrong lemma
 lacrar	merge:lacre	forms led by lacre
-pick-up	keep	established vehicle loan
+pick-up	merge:pickup	second spelling of pickup (was keep: established vehicle loan)
 platinar	merge:platina	wrong lemma
 posteriori	merge:a posteriori	cut-off part of the Latin locution used in Spanish (was drop: Latin fragment)
 striptease	keep	established loan
@@ -11629,7 +11629,7 @@ intersex	merge:intersexual	English form
 introducí	merge:introducir	voseo
 miar	drop	forms unrelated
 pitágoras	drop	name
-play-off	keep	sports loan
+play-off	merge:playoff	second spelling of playoff (was keep: sports loan)
 proto	drop	fragment
 ripstop	drop	English
 rustica	drop	Latin
@@ -12303,7 +12303,7 @@ stadt	drop	German
 stralsund	drop	place not in the learnable-names list, Honeyeater #766 1bf77f0; was pending-names: place name
 sumergiéndose	merge:sumergirse	gerund with clitic
 terran	drop	English/fictional
-time-lapse	keep	established loan
+time-lapse	merge:timelapse	second spelling of timelapse (was keep: established loan)
 torun	drop	place not in the learnable-names list, Honeyeater #766 1bf77f0; was pending-names: place name
 viceministra	keep	own feminine entry
 ajaz	drop	biblical name
@@ -12368,7 +12368,7 @@ servlet	drop	specialist term
 shiseido	drop	brand
 showrooms	merge:showroom	English plural
 spol	drop	fragment
-stand-by	keep	established loan
+stand-by	merge:standby	second spelling of standby (was keep: established loan)
 svetlana	drop	given name
 sálvano	merge:salvar	imperative with clitic
 sándwiches	merge:sándwich	plural
@@ -12432,7 +12432,7 @@ mielógena	merge:mielógeno	feminine form
 mudra	keep	Established loan for a yoga or ritual hand gesture (was drop: Sanskrit)
 nasogástrica	merge:nasogástrico	feminine form
 naútico	merge:náutico	misspelling
-noviolencia	keep	accepted spelling
+noviolencia	merge:no violencia	second spelling of no violencia (was keep: accepted spelling)
 nuesta	merge:nuestro	misspelling of nuestra/nuestras
 ocsonline	drop	brand
 oriana	drop	given name
@@ -12673,7 +12673,7 @@ cojiendo	merge:coger	misspelt gerund
 collie	keep	dog breed
 comúnes	merge:común	misspelt plural
 conseller	drop	Catalan title used mainly in regional news; Spanish has consejero. (was keep: Catalan office title used routinely in Spanish news)
-conselleria	keep	Established regional term for a government department in Spanish text from Valencia and the Balearics (was drop: Valencian/Catalan name for a regional ministry (was keep: official name of regional departments used in Spanish news))
+conselleria	merge:consellería	second spelling of consellería (was keep: Established regional term for a government department in Spanish text from Valencia and the Balearics (was drop: Valencian/Catalan name for a regional ministry (was keep: official name of regional departments used in Spanish news)))
 contáctese	merge:contactar	conjugated verb with clitic
 cria	merge:cría	missing accent
 dapp	drop	English technical
@@ -15184,7 +15184,7 @@ logon	drop	English computing term/product name [s1-flagged]
 pge	drop	company/technical acronym [s1-flagged]
 rii	drop	obscure acronym [s1-flagged]
 sourceforge	drop	website [s1-flagged]
-tic-tac	keep	Spanish onomatopoeic noun [s1-flagged]
+tic-tac	merge:tictac	second spelling of tictac (was keep: Spanish onomatopoeic noun [s1-flagged])
 vrn	drop	airport code [s1-flagged]
 bica	drop	place/name in Lisbon and Madeira [s1-flagged]
 cah	drop	medical specialist acronym [s1-flagged]
@@ -15471,7 +15471,7 @@ pull-ups	drop	brand name [s1-flagged]
 roissy-en-france	drop	place name [s1-flagged]
 t-sql	drop	technical acronym [s1-flagged]
 uio	drop	code or institution acronym, not a famous Spanish-world body [s1-flagged]
-wayúu	keep	established name of an indigenous people and language, used lowercase as a common word [s1-flagged]
+wayúu	merge:wayuu	second spelling of wayuu (was keep: established name of an indigenous people and language, used lowercase as a common word [s1-flagged])
 ahar	drop	brand acronym or name [s1-flagged]
 asegurémono	merge:asegurarse	imperative plus clitic, 'asegurémonos de que' is the pronominal verb [s1-flagged]
 bule	drop	mostly a proper name in the examples [s1-flagged]
@@ -17286,7 +17286,7 @@ machar	drop	forms are the second half of "papel maché" (papel is listed); Macha
 heurística	keep	Real noun (la heurística) as well as adjective; own feminine entry [s2-unflagged]
 engancharse	keep	Pronominal verb [s2-unflagged]
 sardinero	keep	real common word; it stays even though most hits are El Sardinero [s2-unflagged]
-hifi	keep	Established loan (hi-fi) used as ordinary word [s2-unflagged]
+hifi	merge:hi-fi	second spelling of hi-fi (was keep: Established loan (hi-fi) used as ordinary word [s2-unflagged])
 cisplatino	drop	specialist drug/ingredient or raw Latin taxon (ruling 2026-11-02 #5) (developer ruling 2026-11-02, second set, 5); was keep: Real Spanish chemical/drug noun [s2-unflagged]
 giga	keep	Colloquial "gigas" for gigabytes [s2-unflagged]
 chavismo	keep	Common political noun [s2-unflagged]
@@ -17389,7 +17389,7 @@ indolente	keep	real adjective, wrongly tagged ADV [s2-unflagged]
 fiscalmente	keep	real adverb [s2-unflagged]
 nectarino	merge:nectarina	nectarina is the standard form [s2-unflagged]
 trivialidad	keep	real noun [s2-unflagged]
-rapel	keep	established sports loan [s2-unflagged]
+rapel	merge:rápel	second spelling of rápel (was keep: established sports loan [s2-unflagged])
 besazo	keep	real augmentative noun [s2-unflagged]
 entronizar	keep	real verb [s2-unflagged]
 monada	keep	real noun [s2-unflagged]
@@ -19109,7 +19109,7 @@ tricúspide	keep	real anatomical adjective [s3-unflagged]
 desbarbar	keep	real verb [s3-unflagged]
 proforma	keep	Established Latin loan in "factura proforma"; the VERB tag is wrong but the word is fine. [s3-unflagged]
 torcerse	keep	Real pronominal verb. [s3-unflagged]
-olimpíada	keep	accepted variant, written this way in all examples; the lemma is not broken [s3-unflagged]
+olimpíada	merge:olimpiada	second spelling of olimpiada (was keep: accepted variant, written this way in all examples; the lemma is not broken [s3-unflagged])
 mancomunar	keep	Real verb with a common participle adjective. [s3-unflagged]
 retoñar	keep	Real verb alongside retoño. [s3-unflagged]
 anejar	merge:anejo	Forms are almost all anejo, so the verb lemma is broken. [s3-unflagged]
@@ -19208,7 +19208,7 @@ lenga	keep	real Chilean and Argentine word for a tree [s3-unflagged]
 váter	keep	real Spanish word for toilet [s3-unflagged]
 cohechar	merge:cohecho	forms are almost all the noun cohecho, so the verb lemma is broken [s3-unflagged]
 cazo	keep	real word for ladle or scoop [s3-unflagged]
-fríjol	keep	accepted variant of frijol and the form people write [s3-unflagged]
+fríjol	merge:frijol	second spelling of frijol (was keep: accepted variant of frijol and the form people write [s3-unflagged])
 tifus	keep	real word for typhus [s3-unflagged]
 reggaetón	merge:reguetón	Variant spelling of the standard form (was keep: established loan [s3-unflagged])
 sospechosamente	keep	real adverb [s3-unflagged]
@@ -22545,7 +22545,7 @@ cantonés	keep	real word for the language and demonym [s5-unflagged]
 pulcro	keep	real adjective [s5-unflagged]
 resbalarse	keep	pronominal verb [s5-unflagged]
 ciar	merge:cian	forms are mostly the colour cian; the rest are names [s5-unflagged]
-escindirse	keep	pronominal verb [s5-unflagged]
+escindirse	merge:escindir	the plain verb is a word of its own and holds most of these forms (was keep: pronominal verb [s5-unflagged])
 válidamente	keep	real adverb; the unaccented spelling is a minor variant [s5-unflagged]
 reexaminar	keep	real verb [s5-unflagged]
 depilador	merge:depiladora	Forms are mainly the machine, depiladora, a non-person feminine (was keep: real noun; depiladora is common [s5-unflagged])
@@ -23259,7 +23259,7 @@ argosy	drop	English company/place name [s5-unflagged]
 casiopeo	drop	channeled-group name, not a Spanish word [s5-unflagged]
 desmadrar	keep	real verb with desmadre and desmadrado, lemma acceptable [s5-unflagged]
 estaciónes	merge:estación	misspelt plural filed as lemma [s5-unflagged]
-góspel	keep	established loan, adapted spelling [s5-unflagged]
+góspel	merge:gospel	second spelling of gospel (was keep: established loan, adapted spelling [s5-unflagged])
 impacientemente	keep	regular adverb [s5-unflagged]
 iodo	merge:yodo	minority variant of yodo; also the Portuguese/Italian form; the list uses the common form [s5-unflagged]
 orejón	keep	real word (orejón, orejones) [s5-unflagged]
@@ -24472,7 +24472,7 @@ infoentretenimiento	keep	real Spanish noun in the media and car trade [s6-unflag
 patogénesis	keep	accepted Spanish medical term, not a misspelling [s6-unflagged]
 caramba	keep	interjection; the carámbanos forms are a lemmatiser slip [s6-unflagged]
 temperar	keep	real verb; temperado is attested [s6-unflagged]
-pícnic	keep	established loan with the Spanish accent [s6-unflagged]
+pícnic	merge:picnic	second spelling of picnic (was keep: established loan with the Spanish accent [s6-unflagged])
 cárdeno	keep	real colour word; Cárdenas is a minority of the forms [s6-unflagged]
 vigesimoctavo	drop	written only as digits in the data, many are degrees [s6-unflagged]
 fotolibro	keep	real compound noun [s6-unflagged]
@@ -25128,7 +25128,7 @@ epidermoide	keep	real adjective, as in carcinoma epidermoide [s6-unflagged]
 gerir	drop	Portuguese-like, not standard Spanish [s6-unflagged]
 mirante	drop	Portuguese word in place and hotel names [s6-unflagged]
 prendedle	merge:prender	imperative with clitic [s6-unflagged]
-sóviet	keep	established Spanish word [s6-unflagged]
+sóviet	merge:soviet	second spelling of soviet (was keep: established Spanish word [s6-unflagged])
 valproato	drop	specialist drug/ingredient or raw Latin taxon (ruling 2026-11-02 #5) (developer ruling 2026-11-02, second set, 5); was keep: Spanish generic drug name [s6-unflagged]
 zilina	drop	place name [s6-unflagged]
 brókers	merge:bróker	plural of an adapted loan [s6-unflagged]
@@ -25159,7 +25159,7 @@ escrutador	keep	real word [s6-unflagged]
 gayscout	drop	website/brand [s6-unflagged]
 jcomp	drop	code [s6-unflagged]
 mazut	drop	Specialist fuel term, seen mainly in directory listings; wrongly tagged as a verb (was keep: established loan, in the RAE dictionary [s6-unflagged])
-nemátodo	keep	accepted spelling alongside nematodo [s6-unflagged]
+nemátodo	merge:nematodo	second spelling of nematodo (was keep: accepted spelling alongside nematodo [s6-unflagged])
 pablista	keep	real derived word for followers of Pablo [s6-unflagged]
 patsy	drop	English word or name [s6-unflagged]
 porticcio	drop	place name [s6-unflagged]
@@ -26097,7 +26097,7 @@ saeb	drop	personal name [s10-unflagged]
 tambié	merge:también	truncated form missing its final letter [s10-unflagged]
 valois	drop	dynasty/person name [s10-unflagged]
 antipopular	keep	real Spanish adjective [s10-unflagged]
-beréber	keep	real Spanish word [s10-unflagged]
+beréber	merge:bereber	second spelling of bereber (was keep: real Spanish word [s10-unflagged])
 cerrajeria	merge:cerrajería	missing accent [s10-unflagged]
 citadelle	drop	French word, place/hotel name [s10-unflagged]
 diagon	drop	fictional place name [s10-unflagged]
@@ -27593,7 +27593,7 @@ diskette	merge:disquete	English spelling of the adapted word [s7-unflagged]
 embankment	drop	English word, mostly a place or hotel name [s7-unflagged]
 lasopiniones	drop	joined-words web artefact [s7-unflagged]
 ofreciéndole	merge:ofrecer	gerund with clitic [s7-unflagged]
-reúso	keep	accepted Latin American variant of reuso [s7-unflagged]
+reúso	merge:reuso	second spelling of reuso (was keep: accepted Latin American variant of reuso [s7-unflagged])
 sulfur	drop	English/Latin form, not a Spanish spelling variant [s7-unflagged]
 tentándole	merge:tentar	gerund with clitic [s7-unflagged]
 abbá	drop	Aramaic word, mixed with the name Abbás [s7-unflagged]
@@ -27707,7 +27707,7 @@ corgi	keep	dog breed, established loan [s7-unflagged]
 deepthroat	drop	English porn term, not established in Spanish [s7-unflagged]
 divisiva	merge:divisivo	feminine form filed as lemma [s7-unflagged]
 empachar	keep	Real verb that learners meet, mostly as "empachado". (was split:empachar|empacho=empacho,empachos,Empacho: two words by form (developer ruling 2026-11-02 (second set, 2); was keep: lemma's own verb reading, though most examples are the noun empacho [s7-unflagged])
-epifito	keep	real botanical term; the unaccented spelling is accepted and is what people write [s7-unflagged]
+epifito	merge:epífito	second spelling of epífito (was keep: real botanical term; the unaccented spelling is accepted and is what people write [s7-unflagged])
 heterocigoto	keep	real genetics term [s7-unflagged]
 portorriqueño	merge:puertorriqueño	variant spelling [s7-unflagged]
 acritud	keep	real noun; hyphen forms are artefacts [s7-unflagged]
@@ -43368,7 +43368,7 @@ oquendo	drop	Surname and site name
 picazo	pending-names	Mostly place names (El Picazo, Olmos de la Picaza)
 plutonite	drop	Brand name of a lens material
 porrer	pending-names	Broken lemma from the town Porreres
-postmortem	keep	Established Latin expression in the spelling people write, though wrongly tagged VERB
+postmortem	merge:post mortem	second spelling of post mortem (was keep: Established Latin expression in the spelling people write, though wrongly tagged VERB)
 prohibida	merge:prohibido	Regular feminine of the adjective prohibido
 red-desc	drop	Minor organisation
 ries	drop	Surname
@@ -44478,7 +44478,7 @@ corvina	keep	Common fish name
 amate	drop	Mostly a surname, business or park name; the tree/paper noun is at most about a tenth of uses
 cascanueces	keep	Common noun (nutcracker), capitalised largely because of the ballet title
 pleistoceno	keep	Geological epoch, a standard word that is usually capitalised
-pop-up#Masc	keep	Established hyphenated loan, though these examples are web interface text
+pop-up#Masc	merge:pop-up	the homograph key is invented; the word has one entry (was keep: Established hyphenated loan, though these examples are web interface text)
 k-pop	keep	Established loan for the music genre
 somontano	pending-names	Mostly the Somontano region and wine area
 trees	drop	English word inside names
@@ -46068,7 +46068,7 @@ balanzas	merge:balanza	Plural filed as a lemma
 cubiertas	merge:cubierta	Plural filed as a lemma
 cabrales	pending-names	Counted uses are mainly the place (Arenas de Cabrales); the cheese is marginal
 dalasi	keep	Currency of the Gambia, a real Spanish word in the spelling people write
-padrenuestro	keep	Ordinary word for the Lord's Prayer despite capitalisation
+padrenuestro	merge:padre nuestro	second spelling of padre nuestro (was keep: Ordinary word for the Lord's Prayer despite capitalisation)
 astrofísica	keep	Ordinary science noun, capitalised in institute names
 galena	pending-names	Counted uses are the US places called Galena; the mineral is marginal
 grúas	merge:grúa	Plural filed as a lemma
@@ -46257,7 +46257,7 @@ muñecos	merge:muñeco	Plural filed as a lemma
 mágicos	merge:mágico	Plural filed as a lemma
 navajas	merge:navaja	Plural filed as a lemma
 promotora	keep	Non-person feminine noun for a development company, like constructora
-arco iris	keep	Ordinary word for rainbow
+arco iris	merge:arcoíris	second spelling of arcoíris (was keep: Ordinary word for rainbow)
 beata	merge:beato	Regular feminine of beato
 bulbos	merge:bulbo	Plural filed as a lemma
 franciscanos	merge:franciscano	Plural filed as a lemma
@@ -46541,7 +46541,7 @@ hizbulá	drop	name of a political and armed organisation, not a public instituti
 huskies	merge:husky	plural of an established loan
 jacobea	merge:jacobeo	regular feminine of the adjective
 mazmorras	merge:mazmorra	plural of a common noun
-papanicoláu	keep	ordinary medical word for the Pap test
+papanicoláu	merge:papanicolau	second spelling of papanicolau (was keep: ordinary medical word for the Pap test)
 tanaj	keep	established Spanish name for the Hebrew Bible, comparable to Biblia or Corán
 temporizadores	merge:temporizador	plural of a common noun
 ajustables	merge:ajustable	plural of a common adjective
@@ -46656,7 +46656,7 @@ guama	pending-names	Examples use it as a place name; fruit reading is marginal
 gándara	drop	Mostly surnames and place names; common noun is rare
 hemisférica	merge:hemisférico	Feminine of the adjective hemisférico
 joysticks	merge:joystick	Plural of an established loan
-jánuca	keep	Spanish name of the Hanukkah festival
+jánuca	merge:janucá	second spelling of janucá (was keep: Spanish name of the Hanukkah festival)
 nuda	drop	Examples are Italian; Spanish "nuda propiedad" is specialist legal use
 numismática	keep	Ordinary noun for coin study and collecting
 serrana	merge:serrano	Feminine of serrano
@@ -47487,3 +47487,121 @@ ampurias	pending-names	town and ancient site (Empúries)
 hurdes	pending-names	region of Las Hurdes
 maître	merge:maitre	the language pattern has no î, so the app could not load it; Spanish menus write maitre
 del	merge:de	the contraction of de and el, filed on its own when capitalised (Del); found after the 1.16.0 list shipped, so it applies from the next build
+# Checks of 2026-12-24 against the labelled sentences and for second spellings; they apply from the next build
+milésimo	keep	irregular ordinal and fraction, like centésimo and millonésimo
+encomendarse	merge:encomendar	the plain verb is a word of its own and holds most of these forms
+materializarse	merge:materializar	the plain verb is a word of its own and holds most of these forms
+interiorizarse	merge:interiorizar	the plain verb is a word of its own and holds most of these forms
+decolorarse	merge:decolorar	the plain verb is a word of its own and holds most of these forms
+abotonarse	merge:abotonar	the plain verb is a word of its own and holds most of these forms
+eternizarse	merge:eternizar	the plain verb is a word of its own and holds most of these forms
+lacerarse	merge:lacerar	the plain verb is a word of its own and holds most of these forms
+qué	keep	a word apart from que
+cómo	keep	a word apart from como
+cuándo	keep	a word apart from cuando
+dónde	keep	a word apart from donde
+por qué	keep	a word apart from porque
+porqué	keep	a word apart from porque
+cuál	keep	a word apart from cual
+quién	keep	a word apart from quien
+vídeo	merge:video	second spelling of video
+cuánto	keep	a word apart from cuanto
+periodo	merge:período	second spelling of período
+carné	keep	a word apart from carne
+plató	keep	a word apart from plato
+púlsar	keep	a word apart from pulsar
+así mismo	keep	a word apart from asimismo
+ícono	merge:icono	second spelling of icono
+cártel	keep	a word apart from cartel
+buqué	keep	a word apart from buque
+en seguida	merge:enseguida	second spelling of enseguida
+sofacama	merge:sofá cama	second spelling of sofá cama
+revólver	keep	a word apart from revolver
+en frente de	merge:enfrente de	second spelling of enfrente de
+vóleibol	merge:voleibol	second spelling of voleibol
+galés	keep	a word apart from gales
+alzhéimer	merge:alzheimer	second spelling of alzheimer
+cátering	merge:catering	second spelling of catering
+adónde	keep	a word apart from adonde
+austríaco	merge:austriaco	second spelling of austriaco
+áloe	merge:aloe	second spelling of aloe
+párkinson	merge:parkinson	second spelling of parkinson
+e-book	merge:ebook	second spelling of ebook
+termóstato	merge:termostato	second spelling of termostato
+megapixel	merge:megapíxel	second spelling of megapíxel
+chófer	merge:chofer	second spelling of chofer
+ex presidente	merge:expresidente	second spelling of expresidente
+capó	keep	a word apart from capo
+biósfera	merge:biosfera	second spelling of biosfera
+electrólito	merge:electrolito	second spelling of electrolito
+paradisiaco	merge:paradisíaco	second spelling of paradisíaco
+crepé	keep	a word apart from crepe
+sinsentido	keep	a word apart from sin sentido
+entre tanto	keep	a word apart from entretanto
+zodíaco	merge:zodiaco	second spelling of zodiaco
+sóftbol	merge:softbol	second spelling of softbol
+de prisa	merge:deprisa	second spelling of deprisa
+omnibús	merge:ómnibus	second spelling of ómnibus
+kárate	merge:karate	second spelling of karate
+estátor	merge:estator	second spelling of estator
+endoscopía	merge:endoscopia	second spelling of endoscopia
+quínoa	merge:quinoa	second spelling of quinoa
+kósher	merge:kosher	second spelling of kosher
+chiíta	merge:chiita	second spelling of chiita
+hípster	merge:hipster	second spelling of hipster
+dónut	merge:donut	second spelling of donut
+decreto ley	merge:decreto-ley	second spelling of decreto-ley
+rubeola	merge:rubéola	second spelling of rubéola
+pudin	merge:pudín	second spelling of pudín
+ex ministro	merge:exministro	second spelling of exministro
+bárman	merge:barman	second spelling of barman
+espectroscopía	merge:espectroscopia	second spelling of espectroscopia
+ex director	merge:exdirector	second spelling of exdirector
+dalái lama	merge:dalai lama	second spelling of dalai lama
+laparoscopía	merge:laparoscopia	second spelling of laparoscopia
+ex jefe	merge:exjefe	second spelling of exjefe
+dínamo	merge:dinamo	second spelling of dinamo
+alveolo	merge:alvéolo	second spelling of alvéolo
+hábeas corpus	merge:habeas corpus	second spelling of habeas corpus
+vitíligo	merge:vitiligo	second spelling of vitiligo
+kétchup	merge:ketchup	second spelling of ketchup
+savoir faire	merge:savoir-faire	second spelling of savoir-faire
+ex funcionario	merge:exfuncionario	second spelling of exfuncionario
+casa museo	merge:casa-museo	second spelling of casa-museo
+ex gobernador	merge:exgobernador	second spelling of exgobernador
+pícea	merge:picea	second spelling of picea
+pachuli	merge:pachulí	second spelling of pachulí
+órtesis	merge:ortesis	second spelling of ortesis
+ex vicepresidente	merge:exvicepresidente	second spelling of exvicepresidente
+ex líder	merge:exlíder	second spelling of exlíder
+ex alcalde	merge:exalcalde	second spelling of exalcalde
+peciolo	merge:pecíolo	second spelling of pecíolo
+tai chi	merge:taichí	second spelling of taichí
+fotoperíodo	merge:fotoperiodo	second spelling of fotoperiodo
+malayálam	merge:malayalam	second spelling of malayalam
+siriaco	merge:siríaco	second spelling of siríaco
+priista	merge:priísta	second spelling of priísta
+ex embajador	merge:exembajador	second spelling of exembajador
+media luna	keep	a word apart from medialuna
+prión	merge:prion	second spelling of prion
+ex piloto	merge:expiloto	second spelling of expiloto
+sicomoro	merge:sicómoro	second spelling of sicómoro
+ex secretario	merge:exsecretario	second spelling of exsecretario
+ex mandatario	merge:exmandatario	second spelling of exmandatario
+benzoílo	merge:benzoilo	second spelling of benzoilo
+ex candidato	merge:excandidato	second spelling of excandidato
+ex trabajador	merge:extrabajador	second spelling of extrabajador
+ex futbolista	merge:exfutbolista	second spelling of exfutbolista
+laissez faire	merge:laissez-faire	second spelling of laissez-faire
+policromo	merge:polícromo	second spelling of polícromo
+exégeta	merge:exegeta	second spelling of exegeta
+wólof	merge:wolof	second spelling of wolof
+framework#Masc	drop	the key is invented; the word itself was dropped as an English technical term
+mate#railway	drop	the key is invented (metro has it); every counted form is the capitalised name Mate
+flúor#Masc	merge:flúor	the homograph key is invented; the word has one entry
+peritoneal#actual	merge:peritoneal	the homograph key is invented; the word has one entry
+remix#Masc	merge:remix	the homograph key is invented; the word has one entry
+tabaquismo#Masc	merge:tabaquismo	the homograph key is invented; the word has one entry
+pepperoni#Masc	merge:pepperoni	the homograph key is invented; the word has one entry
+casaca#candle	merge:casaca	the homograph key is invented; the word has one entry
+cacatúa#Fem	merge:cacatúa	the homograph key is invented; the word has one entry
