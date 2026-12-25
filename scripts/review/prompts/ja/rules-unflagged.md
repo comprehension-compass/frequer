@@ -1,5 +1,7 @@
 # Review rules for screened suspects (the developer's; binding)
 
+Updated to guide v3.103 (2026-12-25): the main spelling is the most common written form, kanji from 30% of
+uses (`guides/ja-spellings.tsv`, §1.3), no longer press style; two words never share a lemma (v3.103).
 Written for guide v3.94 (2026-12-24): the unflagged-suspect rules docs/JUNK-CHECK.md step 3 asks for, which ja
 did not have; the same rules as rules-flagged.md, with the flag sections replaced by the screener's note.
 
@@ -7,9 +9,18 @@ Honeyeater's Japanese frequency list (the lemmas a learner studies) is being cle
 learnable set: anything on it is learnable by default, anything not on it is ignored.** Each lemma below passed
 every automatic filter, but a screener marked it as possibly junk; you decide what happens to it. The
 screener's note is a hint, not a verdict; most of these will turn out to be fine. Lemmas are written as the
-lemmatiser writes them: verbs and adjectives in their dictionary form (送る, 怖い), every word in its **main
-spelling**, the one Japanese press style uses (NHK and the national newspapers: jōyō kanji with standard
-okurigana, kana where newspapers use kana), whatever the text wrote; a key after `#` is a reading that tells two words apart (金#きん).
+lemmatiser writes them: verbs and adjectives in their dictionary form (送る, 怖い), every word in its **main spelling**, whatever
+the text wrote: the word's most common written form, with **kanji when at least 30% of the word's uses are
+written in kanji** (all its kanji forms summed; guide v3.102-v3.103 §1.3). The lemmatiser's table
+`guides/ja-spellings.tsv` settles every word it lists and wins over any example here: so 寿司, 海苔 (seaweed),
+子供, 分かる, 既に, 嘘, 綺麗, 美味しい, 色々, 様々, 喧嘩, 醤油, 餃子, 酷い, 是非, 煙草, 眼鏡, 蛇, 猫, 狸 take
+kanji, and すごい, おすすめ, ダメ, ゴミ, ネジ, うさぎ, りんご, ぶどう, カエル, クマ stay kana. A word the table
+does not list keeps its earlier spelling; grammar words and helpers stay kana (ない, いる, ください, こと, もの,
+ところ, ほう). **Two words never share a lemma** (v3.103): where one kanji serves two words, a key after `#`
+tells them apart (時#とき "time, when" and 時#じ "o'clock"; 金#きん, 杯#はい); where the kanji depends on the
+meaning, each meaning is its own lemma (上手い "skilful" / 美味い "tasty"; 溜まる / 貯まる (money) / たまる
+(たまらない); 叶う / 敵う (かなわない) / かなう (理にかなう); 引く / 轢く / 挽く; 壺 / ツボ; 経つ / 発つ;
+伺う / 窺う). Both lemmas of such a pair are right: `keep` each, never `merge:` one into the other.
 Affixes carry a hyphen on the side that attaches (お-, -的). Entries with 〜 or over several words (〜について,
 〜とみる, 〜なければならない, 連絡する) are the release's units: `keep` unless clearly broken.
 
@@ -22,7 +33,7 @@ Affixes carry a hyphen on the side that attaches (お-, -的). Entries with 〜 
 - `pending-names`: a place name (country, region, prefecture, city, town, district, river, mountain...). Do not
   judge whether it is learnable: a separate reviewed list decides that.
 
-**What the lemmatiser guide gives its own lemma** (guide v3.94, 2026-12-24; it wins over any older example or
+**What the lemmatiser guide gives its own lemma** (guide v3.103, 2026-12-25; it wins over any older example or
 decision). A word that dictionaries list as its own headword and learners learn as a separate word is a lemma;
 nothing is reduced to a root for its own sake. So these are right as they stand, `keep`:
 - 大きな, 小さな, おかしな (not 大きい...); こんな, そんな, あんな, どんな (tagged DET), この, その.
@@ -35,7 +46,7 @@ nothing is reduced to a root for its own sake. So these are right as they stand,
   なさい; the helpers after て, in kana (いる, しまう, くる, いく, みる, おく, あげる, くれる, もらう, いただく,
   くださる, ほしい); ください, でしょう, だろう, ません.
 - 様, also where the text writes さま (王様, お客様, お日様); set greetings keep their own lemma (おかげさま,
-  ごちそうさま, お疲れさま), and so do words where さま is not the honorific (さまざま, すぐさま).
+  ごちそうさま, お疲れさま), and so do words where さま is not the honorific (様々, すぐさま).
 - The affix list (お-, ご-, 不-, 非-, 無-, 未-, 再-, 最-, 超-, 元-, 新-, -的, -化, -性, -者, -家, -たち, -さ,
   -目, -中, -号 after a number, -過ぎ, -行き...), and 全, 現, 旧, 前, 当, 側, 係, 数 as words; 号車, 号線.
 - Whole words that look like compounds: 有権者, 後者, 前者, 当事者.
@@ -43,12 +54,16 @@ nothing is reduced to a root for its own sake. So these are right as they stand,
 - A noun of a する-verb tagged VERB (連絡, 勉強): the tag is the guide's; the lemma is right.
 
 **What the guide folds** (a lemma like these is a wrong lemma: `merge:` the lemma shown):
-- A spelling press style does not use: 解る → 分かる, 云う → 言う, 下さい → ください, 無い → ない, 有る → ある,
-  居る → いる, 嘘 → うそ, 綺麗 → きれい, 淋しい → 寂しい, 失せる → うせる, 眼 → 目; a non-jōyō kanji word
-  newspapers write in kana; animal and plant names in katakana (狸 → タヌキ), except the everyday kanji names
-  (犬, 猫, 馬, 牛, 豚, 羊, 鳥, 魚, 虫, 鶏, 金魚, 竹, 松, 桜, 梅, 菊, 草, 花, 木, 米, 麦; also 蚊, 柿);
-  a native word in katakana for effect (ダメ → だめ);
-  -達 → -たち; さま → 様; ヶ月, ヵ所 → カ月, カ所; ぐらい → くらい.
+- A spelling that is not the word's main one (the table's old spellings, and rare or non-standard kanji):
+  わかる, 解る → 分かる; 云う → 言う; すし, 鮨 → 寿司; のり → 海苔 (seaweed); 子ども → 子供; やつ → 奴;
+  うそ, ウソ → 嘘; きれい, キレイ → 綺麗; おいしい → 美味しい; いろいろ → 色々; さまざま → 様々; けんか → 喧嘩;
+  しょうゆ → 醤油; ギョーザ → 餃子; すでに → 既に; ひどい → 酷い; ぜひ → 是非; たばこ → 煙草; メガネ → 眼鏡;
+  だめ, 駄目 → ダメ; とき → 時#とき; 淋しい → 寂しい; 失せる → うせる; 眼 → 目; the helpers in kana (下さい →
+  ください, 無い → ない, 有る → ある, 居る → いる). Animal and plant names follow the counts like any word
+  (ヘビ → 蛇, タヌキ → 狸, サル → 猿, ネコ → 猫, ワシ → 鷲, ブドウ → ぶどう, ウサギ → うさぎ; カエル, クマ stay
+  katakana). A native word in katakana only for effect, where the counts do not make katakana the main
+  spelling, takes its main spelling (ヤバい → やばい); -達 → -たち; さま → 様; カ月, か月, ヵ月 → ヶ月; カ所,
+  ヵ所 → 箇所; ぐらい → くらい.
 - A form, not a word: よい, 良い → いい (the adverb よく stays); けど, けれど → けれども; あんまり → あまり;
   いろんな → いろいろ; a godan potential (言える, 行ける) → the verb; contracted forms (てる → いる, ちゃう →
   しまう); a cut or conjugated stem (食べ → 食べる, 行っ → 行く, 高く → 高い); classical forms (べし → べき).
@@ -82,7 +97,7 @@ alone) are on the list. Words that hold a number are words, `keep`: 一人, 二�
 from its parts drops (二号, 三丁目, 二人目, 二位; developer, 2026-11-02).
 
 **Single characters and fragments**: a single character that is a real standalone word stays (鍋, 枕, 瞳);
-one in a kanji press style does not use goes to its main spelling (瞼 → `merge:まぶた`, 錆 → `merge:さび`). The guide's affixes and detached words above stay. A
+one in a spelling that is not the word's main one goes to its main spelling (瞼 → `merge:まぶた`). The guide's affixes and detached words above stay. A
 bound kanji that stands for a word takes that word (奪 → `merge:奪う`, 薄 → `merge:薄い`). One that is a piece of
 a longer word the lemmatiser cut off (送 from 送る or 送信, 警 from 警察) is `merge:` into that word when the
 examples make it clear; otherwise `drop` (a lone bound kanji drops). So is a longer piece that is not a word
