@@ -1,112 +1,112 @@
 # Review report: de (full)
 
-- Ranking score: `frequency`; 136,985 candidate lemmas ranked.
-- Tokens counted: 451,548,754 in 1,427,010 documents, 274 shards, 100 dispersion parts.
-- Lemma release: `honeyeater_lemma_de` 1.5.1 (sha256 `c90dad72ceb2ef3c`); fallback `spacy-list`, units on; honeyeater `c07c70158590`.
+- Ranking score: `frequency`; 137,830 candidate lemmas ranked.
+- Tokens counted: 452,606,888 in 1,427,093 documents, 274 shards, 100 dispersion parts.
+- Lemma release: `honeyeater_lemma_de` 1.21.0 (sha256 `c8ff353945f059b8`); fallback `spacy-list`, units on; honeyeater `7a13c663ac3b`.
 
 ## Corpus and hygiene
 
 | source | shards | documents | lines kept | tokens | dropped by hygiene |
 |---|---|---|---|---|---|
-| hplt-v2-de-deep | 102 | 524,285 | 7,329,833 | 165,429,911 | alpha 132,824, exact_dup 488,154, gap 237,300, langid 377,319, length 1,429,662, near_dup 92,908 |
-| hplt-v2-de | 170 | 887,011 | 11,955,050 | 280,008,929 | alpha 228,346, exact_dup 845,733, gap 399,834, langid 618,332, length 2,396,507, near_dup 145,589 |
-| tatoeba-deu | 2 | 15,714 | 780,742 | 6,109,914 | alpha 35, exact_dup 10, gap 404, length 1,172, near_dup 3,310 |
+| hplt-v2-de-deep | 102 | 524,285 | 7,329,833 | 165,806,441 | alpha 132,824, exact_dup 488,154, gap 237,300, langid 377,319, length 1,429,662, near_dup 92,908 |
+| hplt-v2-de | 170 | 887,011 | 11,955,050 | 280,652,865 | alpha 228,346, exact_dup 845,733, gap 399,834, langid 618,332, length 2,396,507, near_dup 145,589 |
+| tatoeba-deu | 2 | 15,797 | 784,873 | 6,147,582 | alpha 35, exact_dup 10, gap 407, length 1,176, near_dup 3,330 |
 
-Japanese-style host tokens (an ending that took its host's lemma): 0. Occurrences not counted (punctuation, a lemma failing the language pattern): 7,319,938. Sentences: 38,264,311.
+Japanese-style host tokens (an ending that took its host's lemma): 0. Occurrences not counted (punctuation, a lemma failing the language pattern): 7,175,100. Sentences: 38,269,209.
 
 ## Units
 
-Counted occurrences by kind: compound 3,017,173 (0.67%), compound1 45,314,413 (10.04%), construction 5,350,583 (1.18%), phrase 4,730,973 (1.05%), word 393,135,612 (87.06%). A compound replaces its member words (a compound is a word); a phrase or construction counts next to its member words.
+Counted occurrences by kind: compound 3,428,060 (0.76%), compound1 43,516,649 (9.61%), construction 5,709,845 (1.26%), phrase 5,691,940 (1.26%), word 394,260,394 (87.11%). A compound replaces its member words (a compound is a word); a phrase or construction counts next to its member words.
 
 | unit type | distinct headwords found | occurrences found |
 |---|---|---|
-| compound | 1,508,373 | 49,243,216 |
-| construction | 15 | 5,359,924 |
-| phrase | 1,076 | 4,738,158 |
+| compound | 861,790 | 48,331,545 |
+| construction | 15 | 5,724,133 |
+| phrase | 2,055 | 5,697,398 |
 
 ### Top compound units
 
 | headword | found | documents | snapshot rank |
 |---|---|---|---|
-| `damit` | 399,146 | 262,112 | 108 |
-| `dabei` | 354,755 | 244,624 | 118 |
-| `dazu` | 281,561 | 198,416 | 147 |
-| `natürlich` | 255,109 | 167,778 | 158 |
-| `dafür` | 194,181 | 146,054 | 211 |
-| `Möglichkeit` | 181,904 | 133,424 | 226 |
-| `anbieten` | 166,153 | 121,015 | 245 |
-| `kostenlos` | 165,138 | 89,494 | 248 |
-| `darauf` | 159,735 | 121,335 | 253 |
-| `persönlich` | 151,172 | 106,551 | 262 |
-| `zusätzlich` | 134,338 | 100,808 | 291 |
-| `davon` | 133,218 | 103,410 | 303 |
-| `darüber` | 131,140 | 103,108 | 302 |
-| `Erfahrung` | 122,006 | 89,460 | 315 |
-| `Verfügung` | 116,741 | 90,676 | 334 |
-| `stattfinden` | 113,640 | 82,691 | 350 |
-| `sich befinden` | 112,712 | 80,547 | 354 |
-| `unterschiedlich` | 111,265 | 85,957 | 358 |
-| `sich freuen` | 108,472 | 86,238 | 598 |
-| `Entwicklung` | 105,489 | 71,904 | 379 |
-| `aussehen` | 100,672 | 73,756 | 375 |
-| `bearbeiten` | 99,444 | 32,282 | 403 |
-| `Leistung` | 98,734 | 61,752 | 401 |
-| `Mitarbeiter` | 98,287 | 58,914 | 402 |
-| `Lösung` | 93,571 | 63,541 | 421 |
+| `damit` | 399,169 | 262,134 | 107 |
+| `dabei` | 354,758 | 244,626 | 117 |
+| `dazu` | 281,565 | 198,423 | 144 |
+| `natürlich` | 255,050 | 167,750 | 156 |
+| `dafür` | 194,191 | 146,069 | 209 |
+| `Möglichkeit` | 181,911 | 133,429 | 223 |
+| `kostenlos` | 165,171 | 89,505 | 246 |
+| `anbieten` | 160,569 | 117,359 | 250 |
+| `darauf` | 159,747 | 121,342 | 252 |
+| `persönlich` | 151,234 | 106,582 | 263 |
+| `unterstützen` | 136,436 | 98,916 | 279 |
+| `zusätzlich` | 134,371 | 100,820 | 288 |
+| `davon` | 133,231 | 103,423 | 300 |
+| `darüber` | 131,149 | 103,116 | 306 |
+| `sich freuen` | 123,738 | 96,579 | 700 |
+| `Erfahrung` | 122,024 | 89,470 | 316 |
+| `sich befinden` | 116,907 | 83,389 | 346 |
+| `Verfügung` | 116,746 | 90,676 | 339 |
+| `stattfinden` | 113,579 | 82,702 | 352 |
+| `unterschiedlich` | 111,261 | 85,953 | 362 |
+| `Mitarbeiter` | 110,121 | 62,422 | 354 |
+| `international` | 106,457 | 69,117 | 332 |
+| `Entwicklung` | 105,484 | 71,903 | 379 |
+| `bearbeiten` | 99,356 | 32,226 | 405 |
+| `Leistung` | 98,752 | 61,763 | 404 |
 
 ### Top construction units
 
 | headword | found | documents | snapshot rank |
 |---|---|---|---|
-| `werden + Partizip II` | 3,110,140 | 857,694 | 15 |
-| `werden + Infinitiv` | 524,971 | 300,650 | 91 |
-| `um … zu + Infinitiv` | 505,505 | 290,688 | 94 |
-| `sein + Partizip II` | 494,384 | 309,040 | 95 |
-| `lassen + Infinitiv` | 338,656 | 225,473 | 121 |
-| `würde + Infinitiv` | 201,618 | 120,250 | 205 |
-| `sein + zu + Infinitiv` | 122,884 | 96,972 | 331 |
-| `gehen + Infinitiv` | 21,874 | 19,147 | 2009 |
-| `ohne … zu + Infinitiv` | 20,330 | 18,437 | 2087 |
-| `Modalverb + Infinitiv Perfekt` | 8,217 | 7,403 | 4045 |
-| `haben … zu + Infinitiv` | 6,589 | 6,233 | 5321 |
-| `werden + Infinitiv Perfekt` | 3,325 | 3,159 | 7520 |
-| `statt … zu + Infinitiv` | 1,040 | 1,009 | 16095 |
-| `(an)statt … zu + Infinitiv` | 354 | 347 | 31998 |
-| `vorhaben + zu + Infinitiv` | 37 | 37 | - |
+| `werden + Partizip II` | 3,498,138 | 897,280 | 14 |
+| `sein + Partizip II` | 608,886 | 361,465 | 82 |
+| `um … zu + Infinitiv` | 582,427 | 326,373 | 87 |
+| `lassen + Infinitiv` | 362,339 | 237,815 | 116 |
+| `würde + Infinitiv` | 205,626 | 121,792 | 197 |
+| `werden + Infinitiv` | 193,059 | 123,125 | 212 |
+| `sein + zu + Infinitiv` | 185,145 | 138,732 | 225 |
+| `ohne … zu + Infinitiv` | 25,009 | 22,348 | 1732 |
+| `Modalverb + Infinitiv Perfekt` | 23,055 | 19,808 | 1814 |
+| `gehen + Infinitiv` | 17,578 | 15,245 | 2570 |
+| `haben … zu + Infinitiv` | 9,869 | 9,336 | 3768 |
+| `werden + Infinitiv Perfekt` | 5,602 | 5,185 | 5356 |
+| `(an)statt … zu + Infinitiv` | 5,590 | 5,164 | 5364 |
+| `statt … zu + Infinitiv` | 1,781 | 1,726 | 11625 |
+| `vorhaben + zu + Infinitiv` | 29 | 28 | - |
 
 ### Top phrase units
 
 | headword | found | documents | snapshot rank |
 |---|---|---|---|
-| `es gibt` | 640,096 | 342,019 | 77 |
-| `nicht mehr` | 186,729 | 130,852 | 223 |
-| `vor allem` | 154,312 | 116,929 | 256 |
-| `ein paar` | 111,546 | 82,059 | 357 |
-| `für etwas sorgen` | 97,199 | 77,472 | 411 |
-| `zum Beispiel` | 86,352 | 65,419 | 469 |
-| `im Rahmen` | 85,084 | 61,976 | 478 |
-| `immer wieder` | 78,468 | 63,331 | 523 |
-| `zu etwas gehören` | 73,163 | 61,679 | 573 |
-| `immer noch` | 70,484 | 55,050 | 593 |
-| `nicht nur … sondern auch` | 70,418 | 61,639 | 594 |
-| `unter anderem` | 63,514 | 53,948 | 672 |
-| `sowohl … als auch` | 63,274 | 55,489 | 674 |
-| `über etwas verfügen` | 62,548 | 48,393 | 683 |
-| `es handelt sich um etwas` | 60,839 | 49,453 | 703 |
-| `auch wenn` | 60,290 | 51,090 | 709 |
-| `je nach` | 53,814 | 44,684 | 792 |
-| `in der Regel` | 50,320 | 38,979 | 850 |
-| `darüber hinaus` | 50,092 | 42,794 | 843 |
-| `aus etwas bestehen` | 49,161 | 40,162 | 875 |
-| `vor Ort` | 47,160 | 37,263 | 907 |
-| `ein wenig` | 47,124 | 37,010 | 910 |
-| `zusammen mit` | 43,189 | 37,639 | 999 |
-| `es kommt zu etwas` | 42,089 | 34,681 | 1027 |
-| `zwar … aber` | 39,344 | 34,629 | 1093 |
+| `es gibt` | 647,804 | 345,181 | 76 |
+| `nicht mehr` | 190,941 | 133,275 | 213 |
+| `vor allem` | 155,009 | 117,444 | 258 |
+| `ein paar` | 111,562 | 82,072 | 360 |
+| `für etwas sorgen` | 98,392 | 78,330 | 411 |
+| `zu etwas gehören` | 95,248 | 78,247 | 424 |
+| `zum Beispiel` | 86,278 | 65,385 | 472 |
+| `im Rahmen` | 85,067 | 61,964 | 481 |
+| `immer wieder` | 78,439 | 63,319 | 529 |
+| `nicht nur … sondern auch` | 72,663 | 63,390 | 581 |
+| `es handelt sich um etwas` | 70,765 | 56,419 | 596 |
+| `sowohl … als auch` | 70,631 | 61,242 | 598 |
+| `immer noch` | 70,476 | 55,050 | 599 |
+| `es geht um etwas` | 67,620 | 54,429 | 629 |
+| `über etwas verfügen` | 63,886 | 49,386 | 675 |
+| `unter anderem` | 63,524 | 53,955 | 677 |
+| `aus etwas bestehen` | 62,306 | 50,094 | 695 |
+| `rund um` | 60,073 | 49,555 | 718 |
+| `es kommt zu etwas` | 53,931 | 43,361 | 792 |
+| `je nach` | 53,816 | 44,685 | 794 |
+| `in der Regel` | 50,311 | 38,975 | 854 |
+| `darüber hinaus` | 50,095 | 42,795 | 858 |
+| `vor Ort` | 47,151 | 37,253 | 919 |
+| `ein wenig` | 47,132 | 37,017 | 915 |
+| `zur Verfügung stehen` | 45,454 | 39,326 | 962 |
 
 ## Co-occurrence (association) table
 
-127,125,104 tokens, 11,123,018 sentences. After merging and dropping items seen fewer than 5 times: 5,354,148 items (unigrams, UPOS votes, n-grams, pairs); 4,361,826 n-grams and pairs scored (n2 1,673,005, n3 1,840,610, n4 783,281, p2 59,177, p3 5,753). Shipped: 400,000 rows, 8.7 MB gzipped (`de.cooc.tsv.gz`). Measures and the selection are in README §Co-occurrence.
+45,701,071 tokens, 4,229,367 sentences. After merging and dropping items seen fewer than 5 times: 2,031,186 items (unigrams, UPOS votes, n-grams, pairs); 1,587,926 n-grams and pairs scored (n2 690,916, n3 644,610, n4 223,075, p2 26,699, p3 2,626). Shipped: 400,000 rows, 7.9 MB gzipped (`de.cooc.tsv.gz`). Measures and the selection are in README §Co-occurrence.
 
 ### Labelling queue: top associated combinations not on the unit list
 
@@ -114,411 +114,381 @@ Counted occurrences by kind: compound 3,017,173 (0.67%), compound1 45,314,413 (1
 
 | # | kind | keys | head | f | docs | PMI min | NPMI min | G2 min | extends listed |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | n | `z. b` |  | 15,486 | 9,238 | 11.79 | 0.91 | 253,779 |  |
-| 2 | n | `personenbezogen datum` |  | 12,396 | 2,371 | 11.06 | 0.83 | 185,670 |  |
-| 3 | n | `finden sie` |  | 41,703 | 29,371 | 4.35 | 0.38 | 182,008 |  |
-| 4 | p | `machen sich` | `sich machen` | 18,986 | 15,798 | 7.43 | 0.58 | 159,973 |  |
-| 5 | n | `rund um` |  | 19,229 | 15,572 | 6.99 | 0.55 | 157,525 |  |
-| 6 | n | `sehr gut` |  | 25,268 | 17,484 | 5.64 | 0.46 | 153,087 |  |
-| 7 | n | `per e-mail` |  | 10,014 | 7,765 | 10.25 | 0.75 | 129,460 |  |
-| 8 | n | `hundert prozent` |  | 11,381 | 8,180 | 8.55 | 0.64 | 117,179 |  |
-| 9 | n | `weiter information` |  | 13,619 | 10,840 | 7.02 | 0.53 | 109,019 |  |
-| 10 | n | `absatz eins` |  | 9,735 | 2,840 | 8.92 | 0.65 | 107,090 |  |
-| 11 | n | `noch nicht` |  | 27,913 | 22,231 | 3.70 | 0.30 | 94,664 |  |
-| 12 | n | `an ende` |  | 15,658 | 12,973 | 5.41 | 0.42 | 92,545 |  |
-| 13 | n | `tom und maria` |  | 6,359 | 2,282 | 10.04 | 0.70 | 86,676 |  |
-| 14 | n | `quelltext bearbeiten` |  | 4,993 | 702 | 12.45 | 0.85 | 85,909 |  |
-| 15 | n | `million euro` |  | 7,155 | 4,057 | 9.11 | 0.65 | 78,974 |  |
-| 16 | n | `bitte beachten` |  | 6,981 | 5,828 | 9.20 | 0.65 | 78,411 |  |
-| 17 | p | `finden hier` | `hierfinden` | 8,138 | 6,490 | 8.33 | 0.60 | 78,402 |  |
-| 18 | n | `wir freuen sich` |  | 10,168 | 8,840 | 6.61 | 0.49 | 78,259 | sich freuen |
-| 19 | n | `information zu` |  | 19,203 | 14,705 | 4.02 | 0.32 | 75,862 |  |
-| 20 | n | `schülerin und schüler` |  | 4,068 | 2,071 | 12.87 | 0.86 | 72,646 |  |
-| 21 | n | `jahr alt` |  | 10,390 | 7,919 | 6.26 | 0.46 | 71,669 |  |
-| 22 | n | `professor doktor` |  | 5,096 | 2,431 | 11.04 | 0.76 | 71,467 |  |
-| 23 | n | `umgang mit` |  | 8,823 | 7,180 | 6.27 | 0.45 | 70,357 |  |
-| 24 | n | `letzte jahr` |  | 9,978 | 8,601 | 6.27 | 0.46 | 69,030 |  |
-| 25 | n | `egal ob` |  | 6,214 | 5,641 | 9.02 | 0.63 | 68,164 |  |
-| 26 | n | `book of ra` |  | 3,225 | 768 | 14.65 | 0.96 | 67,474 |  |
-| 27 | n | `in bereich` |  | 17,169 | 13,092 | 3.86 | 0.30 | 65,732 |  |
-| 28 | n | `social media` |  | 3,449 | 1,843 | 13.46 | 0.89 | 62,255 |  |
-| 29 | n | `ich glauben` |  | 10,245 | 7,461 | 5.54 | 0.41 | 62,246 |  |
-| 30 | n | `in den letzte` |  | 9,870 | 8,616 | 5.07 | 0.37 | 61,028 |  |
-| 31 | n | `an samstag` |  | 8,310 | 5,927 | 6.20 | 0.45 | 60,622 |  |
-| 32 | n | `ich denken` |  | 11,474 | 8,395 | 5.04 | 0.37 | 60,593 |  |
-| 33 | n | `kind und jugendliche` |  | 4,284 | 2,892 | 10.20 | 0.69 | 59,014 |  |
-| 34 | n | `erhalten sie` |  | 13,859 | 11,040 | 4.22 | 0.32 | 57,389 |  |
-| 35 | n | `vergangen jahr` |  | 6,321 | 5,430 | 7.48 | 0.52 | 55,643 |  |
-| 36 | n | `in internet` |  | 11,950 | 9,159 | 4.34 | 0.32 | 55,345 |  |
-| 37 | n | `bieten ihnen` |  | 7,824 | 6,523 | 6.29 | 0.45 | 53,820 |  |
-| 38 | n | `noch nie` |  | 7,431 | 6,318 | 6.45 | 0.46 | 53,639 |  |
-| 39 | p | `nehmen sich` | `sich nehmen` | 6,485 | 5,580 | 7.25 | 0.51 | 52,864 |  |
-| 40 | n | `zu thema` |  | 14,516 | 11,576 | 3.78 | 0.29 | 52,063 |  |
-| 41 | n | `milliarde euro` |  | 4,237 | 2,363 | 9.88 | 0.66 | 52,026 |  |
-| 42 | n | `art und weise` |  | 3,365 | 3,115 | 11.23 | 0.74 | 51,687 |  |
-| 43 | n | `in dieser fall` |  | 7,426 | 6,023 | 5.31 | 0.38 | 51,286 |  |
-| 44 | p | `informieren sich` | `sich informieren` | 4,833 | 4,117 | 8.71 | 0.59 | 49,817 |  |
-| 45 | n | `ich hoffen` |  | 7,392 | 5,891 | 5.90 | 0.42 | 49,434 |  |
-| 46 | n | `vierundzwanzig stunde` |  | 4,025 | 3,257 | 9.94 | 0.67 | 49,179 |  |
-| 47 | n | `zehn jahr` |  | 7,635 | 6,392 | 5.93 | 0.42 | 48,873 |  |
-| 48 | n | `klicken sie` |  | 7,646 | 4,395 | 5.59 | 0.40 | 48,662 |  |
-| 49 | n | `finden sie hier` |  | 6,676 | 5,289 | 6.53 | 0.46 | 48,581 |  |
-| 50 | n | `zugang zu` |  | 7,505 | 6,077 | 5.43 | 0.39 | 48,273 |  |
+| 1 | n | `tom und maria` |  | 6,370 | 2,299 | 8.61 | 0.67 | 74,750 |  |
+| 2 | n | `personenbezogen datum` |  | 4,352 | 807 | 10.94 | 0.82 | 62,862 |  |
+| 3 | n | `finden sie` |  | 14,263 | 9,960 | 4.16 | 0.36 | 58,380 |  |
+| 4 | n | `sehr gut` |  | 9,208 | 6,419 | 5.52 | 0.45 | 54,252 |  |
+| 5 | n | `per e-mail` |  | 3,414 | 2,629 | 10.32 | 0.75 | 44,472 |  |
+| 6 | n | `hundert prozent` |  | 3,725 | 2,686 | 8.64 | 0.64 | 38,768 |  |
+| 7 | n | `weiter information` |  | 4,532 | 3,647 | 7.08 | 0.53 | 36,642 |  |
+| 8 | n | `noch nicht` |  | 11,234 | 8,738 | 3.59 | 0.30 | 36,543 |  |
+| 9 | n | `zu b.` |  | 4,846 | 2,838 | 5.78 | 0.44 | 35,621 |  |
+| 10 | n | `ich glauben` |  | 6,105 | 4,241 | 5.25 | 0.41 | 34,939 |  |
+| 11 | n | `tom haben` |  | 11,776 | 5,830 | 3.30 | 0.28 | 33,997 |  |
+| 12 | n | `ich denken` |  | 6,205 | 4,337 | 4.88 | 0.38 | 31,756 |  |
+| 13 | n | `jahr alt` |  | 4,370 | 3,252 | 6.40 | 0.48 | 31,089 |  |
+| 14 | n | `million euro` |  | 2,549 | 1,429 | 9.08 | 0.64 | 28,013 |  |
+| 15 | n | `noch einmal` |  | 4,061 | 3,318 | 6.10 | 0.45 | 27,246 |  |
+| 16 | n | `bitte beachten` |  | 2,460 | 2,011 | 9.06 | 0.64 | 27,147 |  |
+| 17 | p | `finden hier` | `hierfinden` | 2,840 | 2,198 | 8.27 | 0.59 | 27,122 |  |
+| 18 | n | `information zu` |  | 6,551 | 4,973 | 4.02 | 0.31 | 25,868 |  |
+| 19 | n | `wir freuen sich` |  | 3,415 | 2,900 | 6.44 | 0.47 | 25,386 | sich freuen |
+| 20 | n | `quelltext bearbeiten` |  | 1,424 | 190 | 12.78 | 0.85 | 25,154 |  |
+| 21 | n | `letzte jahr` |  | 3,591 | 3,098 | 6.22 | 0.46 | 24,569 |  |
+| 22 | n | `umgang mit` |  | 3,000 | 2,447 | 6.34 | 0.46 | 24,241 |  |
+| 23 | n | `schüler und schüler` |  | 1,496 | 754 | 12.03 | 0.81 | 24,018 |  |
+| 24 | n | `ich hoffen` |  | 3,677 | 2,733 | 5.69 | 0.42 | 23,806 |  |
+| 25 | n | `noch nie` |  | 3,396 | 2,847 | 6.30 | 0.46 | 23,784 |  |
+| 26 | n | `professor doktor` |  | 1,640 | 801 | 11.04 | 0.75 | 22,945 |  |
+| 27 | p | `nehmen sich` | `sich nehmen` | 2,774 | 2,368 | 7.29 | 0.52 | 22,778 |  |
+| 28 | n | `egal ob` |  | 2,112 | 1,919 | 8.90 | 0.62 | 22,765 |  |
+| 29 | n | `nur noch` |  | 5,389 | 4,502 | 4.22 | 0.32 | 21,816 |  |
+| 30 | n | `an samstag` |  | 2,947 | 2,090 | 6.22 | 0.45 | 21,630 |  |
+| 31 | n | `book of` |  | 1,303 | 297 | 12.16 | 0.81 | 21,235 |  |
+| 32 | n | `in bereich` |  | 5,499 | 4,155 | 3.89 | 0.30 | 21,221 |  |
+| 33 | n | `online casino` |  | 1,700 | 562 | 9.86 | 0.67 | 20,586 |  |
+| 34 | n | `book of =Ra` |  | 978 | 227 | 14.76 | 0.95 | 20,525 |  |
+| 35 | n | `vergangen jahr` |  | 2,226 | 1,894 | 7.52 | 0.53 | 19,727 |  |
+| 36 | n | `in den letzte` |  | 3,207 | 2,819 | 5.07 | 0.37 | 19,700 |  |
+| 37 | n | `beitrag werden bereits` |  | 1,417 | 1,048 | 10.42 | 0.70 | 19,531 |  |
+| 38 | n | `personenbezogen daten` |  | 1,547 | 607 | 10.11 | 0.68 | 19,251 |  |
+| 39 | n | `kind und jugendliche` |  | 1,405 | 989 | 10.15 | 0.68 | 19,236 |  |
+| 40 | n | `erhalten sie` |  | 4,764 | 3,721 | 4.12 | 0.31 | 19,096 |  |
+| 41 | n | `zehn jahr` |  | 2,805 | 2,330 | 6.05 | 0.43 | 18,436 |  |
+| 42 | n | `ich wissen nicht` |  | 3,186 | 2,325 | 5.32 | 0.38 | 18,362 |  |
+| 43 | n | `mal editieren` |  | 1,421 | 1,050 | 9.62 | 0.64 | 18,224 |  |
+| 44 | n | `in internet` |  | 3,801 | 2,949 | 4.39 | 0.32 | 17,888 |  |
+| 45 | n | `in dieser fall` |  | 2,554 | 2,078 | 5.33 | 0.38 | 17,638 |  |
+| 46 | n | `wissen nicht` |  | 5,119 | 3,592 | 3.73 | 0.28 | 17,537 |  |
+| 47 | n | `bieten ihnen` |  | 2,517 | 2,073 | 6.19 | 0.44 | 16,959 |  |
+| 48 | n | `finden sie hier` |  | 2,322 | 1,778 | 6.54 | 0.46 | 16,920 |  |
+| 49 | n | `an freitag` |  | 2,436 | 1,775 | 6.01 | 0.42 | 16,892 |  |
+| 50 | n | `milliarde euro` |  | 1,356 | 793 | 9.81 | 0.65 | 16,502 |  |
 
 ### Verb pairs in the queue
 
 | keys | head | f | docs | PMI | NPMI | G2 |
 |---|---|---|---|---|---|---|
-| `machen sich` | `sich machen` | 18,986 | 15,798 | 7.43 | 0.58 | 159,973 |
-| `finden hier` | `hierfinden` | 8,138 | 6,490 | 8.33 | 0.60 | 78,402 |
-| `nehmen sich` | `sich nehmen` | 6,485 | 5,580 | 7.25 | 0.51 | 52,864 |
-| `informieren sich` | `sich informieren` | 4,833 | 4,117 | 8.71 | 0.59 | 49,817 |
-| `ziehen sich` | `sich ziehen` | 4,717 | 4,099 | 8.11 | 0.55 | 44,315 |
-| `holen sich` | `sich holen` | 3,013 | 2,654 | 8.67 | 0.56 | 30,903 |
-| `geben sich` | `sich geben` | 5,040 | 4,514 | 5.12 | 0.35 | 26,111 |
-| `präsentieren sich` | `sich präsentieren` | 2,673 | 2,417 | 8.35 | 0.54 | 26,099 |
-| `öffnen sich` | `sich öffnen` | 2,873 | 2,369 | 7.84 | 0.51 | 25,866 |
-| `gefallen gut` | `gutgefallen` | 2,017 | 1,598 | 9.00 | 0.56 | 21,341 |
-| `schauen vorbei` | `vorbeischauen` | 1,329 | 1,236 | 12.87 | 0.78 | 21,271 |
-| `erklären einverstanden` | `einverstandenerklären` | 1,153 | 1,049 | 14.27 | 0.85 | 20,984 |
-| `tun sich` | `sich tun` | 2,941 | 2,709 | 6.39 | 0.41 | 20,372 |
-| `beraten gern` | `gernberaten` | 1,352 | 1,280 | 11.27 | 0.68 | 18,596 |
-| `kaufen sich` | `sich kaufen` | 2,357 | 2,007 | 6.75 | 0.43 | 17,526 |
-| `denken sich` | `sich denken` | 2,436 | 2,187 | 6.53 | 0.42 | 17,357 |
-| `kehrt zurück` | `zurückkehrt` | 877 | 799 | 14.77 | 0.86 | 16,878 |
-| `gehen gut` | `gutgehen` | 2,540 | 2,214 | 6.14 | 0.39 | 16,672 |
-| `wissen genau` | `genauwissen` | 1,501 | 1,375 | 8.84 | 0.54 | 15,467 |
-| `erklären sich einverstanden` | `sich einverstandenerklären` | 1,047 | 956 | 10.80 | 0.64 | 15,174 |
-| `dauern lange` | `langedauern` | 1,047 | 989 | 11.76 | 0.70 | 15,093 |
-| `überzeugen sich` | `sich überzeugen` | 1,703 | 1,580 | 7.62 | 0.47 | 14,790 |
-| `finden gut` | `gutfinden` | 2,216 | 1,856 | 5.85 | 0.37 | 13,652 |
-| `finden unter` | `unterfinden` | 1,865 | 1,645 | 6.61 | 0.41 | 13,426 |
-| `suchen sich` | `sich suchen` | 1,996 | 1,854 | 6.18 | 0.39 | 13,238 |
+| `finden hier` | `hierfinden` | 2,840 | 2,198 | 8.27 | 0.59 | 27,122 |
+| `nehmen sich` | `sich nehmen` | 2,774 | 2,368 | 7.29 | 0.52 | 22,778 |
+| `kaufen sich` | `sich kaufen` | 1,204 | 972 | 6.88 | 0.45 | 9,180 |
+| `präsentieren sich` | `sich präsentieren` | 930 | 837 | 8.26 | 0.53 | 8,970 |
+| `gehen gut` | `gutgehen` | 1,193 | 1,054 | 6.26 | 0.41 | 8,034 |
+| `gefallen gut` | `gutgefallen` | 746 | 599 | 8.61 | 0.54 | 7,483 |
+| `tun sich` | `sich tun` | 1,145 | 1,035 | 5.88 | 0.38 | 7,127 |
+| `wissen genau` | `genauwissen` | 682 | 595 | 8.83 | 0.55 | 7,022 |
+| `denken sich` | `sich denken` | 957 | 854 | 6.21 | 0.40 | 6,387 |
+| `dauern lange` | `langedauern` | 426 | 407 | 11.64 | 0.70 | 6,068 |
+| `beraten gern` | `gernberaten` | 436 | 416 | 11.05 | 0.66 | 5,859 |
+| `schmecken gut` | `gutschmecken` | 494 | 438 | 9.60 | 0.58 | 5,665 |
+| `suchen sich` | `sich suchen` | 789 | 719 | 6.21 | 0.39 | 5,266 |
+| `finden gut` | `gutfinden` | 799 | 662 | 5.79 | 0.37 | 4,859 |
+| `sprechen sich` | `sich sprechen` | 745 | 684 | 5.88 | 0.37 | 4,631 |
+| `scheinen sich` | `sich scheinen` | 607 | 544 | 6.83 | 0.42 | 4,582 |
+| `finden unter` | `unterfinden` | 611 | 549 | 6.56 | 0.41 | 4,358 |
+| `schlagen sich` | `sich schlagen` | 515 | 483 | 7.32 | 0.45 | 4,249 |
+| `kommen spät` | `spätkommen` | 374 | 329 | 9.55 | 0.57 | 4,240 |
+| `gehen schnell` | `schnellgehen` | 509 | 456 | 7.15 | 0.43 | 4,049 |
+| `versuchen sich` | `sich versuchen` | 581 | 512 | 6.36 | 0.39 | 3,999 |
+| `klicken hier` | `hierklicken` | 387 | 333 | 8.71 | 0.52 | 3,923 |
+| `rund ab` | `abrund` | 381 | 375 | 8.46 | 0.50 | 3,721 |
+| `sagen sich` | `sich sagen` | 831 | 745 | 4.60 | 0.29 | 3,714 |
+| `sehen unten` | `untensehen` | 327 | 293 | 9.33 | 0.55 | 3,599 |
 
 ## Rank shifts against the live snapshot (`reference/lemmas/de.json`)
 
-Live list 20,000 lemmas, this build 136,985; 14,972 shared. Spearman rank correlation on the shared lemmas 0.888; median rank ratio 1.16x.
-Overlap of this build's top-k with the live top-k: top 1,000 84.9%, top 5,000 82.3%, top 20,000 70.4%.
+Live list 40,274 lemmas, this build 137,830; 38,565 shared. Spearman rank correlation on the shared lemmas 0.978; median rank ratio 1.01x.
+Overlap of this build's top-k with the live top-k: top 1,000 98.0%, top 5,000 96.4%, top 20,000 94.5%.
 
 ### Biggest risers (rank improves)
 
 | lemma | live rank | new rank | change |
 |---|---|---|---|
-| `achtzig` | 19620 | 1163 | -18,457 |
-| `Daten` | 18710 | 531 | -18,179 |
-| `sechzehn` | 18717 | 752 | -17,965 |
-| `Milliliter` | 18887 | 2750 | -16,137 |
-| `achtzehn` | 16468 | 705 | -15,763 |
-| `aufregen` | 19193 | 3920 | -15,273 |
-| `Handschuh` | 19914 | 4835 | -15,079 |
-| `Daumen` | 19501 | 4496 | -15,005 |
-| `Schaltfläche` | 18653 | 4560 | -14,093 |
-| `sechzig` | 14903 | 821 | -14,082 |
-| `sogenannt` | 14915 | 859 | -14,056 |
-| `Ihr` | 14082 | 53 | -14,029 |
-| `Nuss` | 18810 | 4946 | -13,864 |
-| `Münchner` | 16894 | 3046 | -13,848 |
-| `besser` | 18013 | 4487 | -13,526 |
+| `WM` | 36167 | 3853 | -32,314 |
+| `Futter` | 29911 | 4149 | -25,762 |
+| `Megabyte` | 27221 | 3735 | -23,486 |
+| `Vorgehen` | 25225 | 3725 | -21,500 |
+| `verbreitet` | 21471 | 3538 | -17,933 |
+| `Pflege` | 18201 | 1374 | -16,827 |
+| `eine Rolle spielen` | 18908 | 2617 | -16,291 |
+| `royal` | 20832 | 4974 | -15,858 |
+| `verbunden` | 16939 | 1355 | -15,584 |
+| `überzeugt` | 17751 | 3842 | -13,909 |
+| `outdoor` | 17955 | 4948 | -13,007 |
+| `gelegen` | 14541 | 1667 | -12,874 |
+| `wissenswert` | 16884 | 4979 | -11,905 |
+| `kommend` | 12745 | 923 | -11,822 |
+| `begeistert` | 12918 | 1466 | -11,452 |
 
 ### Biggest fallers (rank worsens)
 
 | lemma | live rank | new rank | change |
 |---|---|---|---|
-| `Dein` | 2480 | 133375 | +130,895 |
-| `bekommsen` | 3177 | 132857 | +129,680 |
-| `stell` | 4950 | 131430 | +126,480 |
-| `drauf` | 2127 | 119313 | +117,186 |
-| `Mm` | 496 | 117509 | +117,013 |
-| `kölner` | 4257 | 120753 | +116,496 |
-| `Et` | 4249 | 113376 | +109,127 |
-| `Willkommen` | 4272 | 112870 | +108,598 |
-| `Pro` | 3505 | 104852 | +101,347 |
-| `Thi` | 4700 | 102091 | +97,391 |
-| `km` | 1107 | 97649 | +96,542 |
-| `Wandern` | 3810 | 96705 | +92,895 |
-| `Lachen` | 4154 | 95498 | +91,344 |
-| `min` | 2028 | 89665 | +87,637 |
-| `Bien` | 4928 | 77573 | +72,645 |
+| `aufgeführt` | 4541 | 81013 | +76,472 |
+| `Mitarbeiterin` | 3055 | 61728 | +58,673 |
+| `besetzt` | 3866 | 31594 | +27,728 |
+| `für etwas stehen` | 3850 | 31408 | +27,558 |
+| `Germane` | 4474 | 21816 | +17,342 |
+| `Ton` | 4572 | 20480 | +15,908 |
+| `berechtigen` | 1804 | 17585 | +15,781 |
+| `in etwas bestehen` | 3440 | 16861 | +13,421 |
+| `Futter#feed` | 3854 | 16423 | +12,569 |
+| `in Hinblick auf` | 3534 | 15193 | +11,659 |
+| `sich an jemanden richten` | 4966 | 16183 | +11,217 |
+| `Leiter` | 1983 | 13114 | +11,131 |
+| `keiner` | 1661 | 11769 | +10,108 |
+| `kehren` | 4508 | 13509 | +9,001 |
+| `bedingen` | 3436 | 10864 | +7,428 |
 
 ### Newly in the top 5,000
 
 | lemma | live rank | new rank | change |
 |---|---|---|---|
-| `das` | 7309 | 7 | -7,302 |
-| `den` | 10437 | 12 | -10,425 |
-| `werden + Partizip II` | - | 15 | - |
-| `eine` | 8654 | 19 | -8,635 |
-| `Sie` | - | 26 | - |
-| `des` | 12527 | 27 | -12,500 |
-| `dem` | - | 28 | - |
-| `einen` | 10967 | 40 | -10,927 |
-| `einem` | - | 46 | - |
-| `Ihr` | 14082 | 53 | -14,029 |
-| `ander` | - | 70 | - |
-| `es gibt` | - | 77 | - |
-| `erste` | - | 86 | - |
-| `werden + Infinitiv` | - | 91 | - |
-| `um … zu + Infinitiv` | - | 94 | - |
+| `rund um` | - | 718 | - |
+| `AG` | - | 885 | - |
+| `kommend` | 12745 | 923 | -11,822 |
+| `zur Verfügung stehen` | - | 962 | - |
+| `Sankt` | - | 1196 | - |
+| `bis hin zu` | - | 1273 | - |
+| `verbunden` | 16939 | 1355 | -15,584 |
+| `Pflege` | 18201 | 1374 | -16,827 |
+| `begeistert` | 12918 | 1466 | -11,452 |
+| `berechtigt` | 6439 | 1619 | -4,820 |
+| `gelegen` | 14541 | 1667 | -12,874 |
+| `DSGVO` | - | 1695 | - |
+| `sich über etwas freuen` | 6409 | 1755 | -4,654 |
+| `Leiter#Masc` | - | 1767 | - |
+| `spätestens` | 6367 | 1980 | -4,387 |
 
 ### Dropped out of the live top 5,000
 
 | lemma | live rank | new rank | change |
 |---|---|---|---|
-| `Tom` | 50 | - | - |
-| `aller` | 53 | - | - |
-| `anderer` | 56 | - | - |
-| `alle` | 63 | - | - |
-| `vieler` | 76 | - | - |
-| `Tag` | 84 | 16659 | +16,575 |
-| `erster` | 86 | - | - |
-| `einiger` | 151 | - | - |
-| `Maria` | 165 | - | - |
-| `gerne` | 175 | 22047 | +21,872 |
-| `Kunde` | 180 | 9169 | +8,989 |
-| `weniger` | 192 | - | - |
-| `The` | 224 | - | - |
-| `nächster` | 229 | - | - |
-| `zweiter` | 277 | 71564 | +71,287 |
+| `auch wenn` | 709 | - | - |
+| `Aktiengesellschaft` | 789 | 7044 | +6,255 |
+| `zusammen mit` | 999 | - | - |
+| `zwar … aber` | 1093 | - | - |
+| `als etwas gelten` | 1149 | 5029 | +3,880 |
+| `Freundin` | 1517 | - | - |
+| `es geht jemandem` | 1524 | 6318 | +4,794 |
+| `Klick` | 1558 | 5375 | +3,817 |
+| `ne` | 1592 | - | - |
+| `keiner` | 1661 | 11769 | +10,108 |
+| `berechtigen` | 1804 | 17585 | +15,781 |
+| `Schülerin` | 1924 | - | - |
+| `Leiter` | 1983 | 13114 | +11,131 |
+| `recht haben` | 2104 | - | - |
+| `mit Hilfe` | 2146 | - | - |
 
 ## Ported frequer checks
 
-### Form-ratio outliers (399)
+### Form-ratio outliers (445)
 
 A surface form far more frequent than the lemma's median form.
 
 | rank | lemma | freq | detail |
 |---|---|---|---|
-| 1 | `und` | 13,262,756 | median form 5; `und` 13,252,489 (2650498x), `u` 5,549 (1110x) |
-| 2 | `die` | 13,014,758 | median form 2; `die` 13,014,736 (6507368x) |
-| 3 | `der` | 11,778,945 | median form 704; `der` 11,730,015 (16662x) |
-| 4 | `in` | 10,471,263 | median form 22; `in` 7,024,415 (319292x), `im` 3,261,003 (148227x), `ins` 178,428 (8110x) |
-| 5 | `sein` | 9,627,221 | median form 411; `ist` 4,380,075 (10657x), `sind` 1,845,048 (4489x), `war` 775,207 (1886x), `sein` 683,615 (1663x) |
-| 6 | `zu` | 6,768,175 | median form 9; `zu` 4,425,801 (491756x), `zum` 1,299,707 (144412x), `zur` 1,042,642 (115849x) |
-| 7 | `das` | 4,979,369 | median form 6; `das` 4,979,356 (829893x) |
-| 8 | `von` | 4,851,959 | median form 9; `von` 4,303,142 (478127x), `vom` 548,769 (60974x) |
-| 9 | `werden` | 4,841,435 | median form 301; `werden` 1,916,630 (6368x), `wird` 1,478,722 (4913x), `wurde` 613,620 (2039x) |
-| 10 | `mit` | 4,771,436 | median form 25; `mit` 4,771,381 (190855x) |
-| 11 | `für` | 4,418,203 | median form 5.5; `für` 4,360,512 (792820x), `fürs` 22,972 (4177x), `fr` 19,446 (3536x), `fuer` 8,544 (1553x) |
-| 12 | `den` | 4,349,492 | median form 6; `den` 4,349,224 (724871x) |
-| 13 | `haben` | 3,755,566 | median form 443; `hat` 1,307,320 (2951x), `haben` 1,105,309 (2495x), `habe` 515,482 (1164x) |
-| 14 | `auf` | 3,476,345 | median form 13.5; `auf` 3,453,072 (255783x), `aufs` 22,043 (1633x) |
-| 16 | `ein` | 3,089,155 | median form 27.5; `ein` 3,086,546 (112238x) |
-| 17 | `es` | 3,054,222 | median form 9; `es` 3,001,025 (333447x), `’s` 53,176 (5908x) |
-| 18 | `an` | 2,989,840 | median form 12.5; `an` 1,717,440 (137395x), `am` 1,225,644 (98052x), `a` 28,620 (2290x), `ans` 18,106 (1448x) |
-| 19 | `eine` | 2,936,363 | median form 1; `eine` 2,932,221 (2932221x), `ner` 2,919 (2919x), `ne` 1,207 (1207x) |
-| 20 | `nicht` | 2,883,741 | median form 152.5; `nicht` 2,871,899 (18832x) |
-| 21 | `können` | 2,803,012 | median form 397; `kann` 1,150,733 (2899x), `können` 1,030,361 (2595x) |
-| 22 | `ich` | 2,694,338 | median form 558; `ich` 2,673,366 (4791x) |
-| 23 | `auch` | 2,668,734 | median form 1.5; `auch` 2,668,718 (1779145x) |
-| 24 | `dieser` | 2,629,977 | median form 22; `diese` 852,080 (38731x), `dieser` 566,835 (25765x), `diesem` 354,893 (16132x), `dieses` 334,920 (15224x) |
-| 25 | `bei` | 2,463,781 | median form 5; `bei` 2,025,343 (405069x), `beim` 437,873 (87575x) |
-| 27 | `des` | 2,353,377 | median form 18; `des` 2,353,323 (130740x) |
+| 1 | `und` | 13,258,844 | median form 3; `und` 13,252,734 (4417578x), `u` 5,296 (1765x) |
+| 3 | `der` | 11,760,798 | median form 43; `der` 11,729,429 (272777x) |
+| 4 | `in` | 10,472,320 | median form 33.5; `in` 7,025,241 (209709x), `im` 3,261,122 (97347x), `ins` 178,445 (5327x) |
+| 5 | `sein` | 9,608,044 | median form 303; `ist` 4,381,028 (14459x), `sind` 1,845,383 (6090x), `war` 775,427 (2559x), `sein` 681,603 (2250x) |
+| 6 | `zu` | 6,821,254 | median form 13; `zu` 4,420,501 (340039x), `zum` 1,299,618 (99971x), `zur` 1,042,446 (80188x), `z.` 58,662 (4512x) |
+| 7 | `das` | 4,981,554 | median form 10; `das` 4,979,900 (497990x) |
+| 8 | `von` | 4,851,442 | median form 3; `von` 4,302,625 (1434208x), `vom` 548,783 (182928x) |
+| 9 | `werden` | 4,839,982 | median form 234; `werden` 1,916,765 (8191x), `wird` 1,478,983 (6320x), `wurde` 613,770 (2623x), `wurden` 259,963 (1111x) |
+| 10 | `mit` | 4,778,744 | median form 1; `mit` 4,778,698 (4778698x) |
+| 11 | `für` | 4,414,519 | median form 6; `für` 4,359,809 (726635x), `fürs` 22,967 (3828x), `fr` 15,210 (2535x), `fuer` 8,544 (1424x) |
+| 12 | `den` | 4,349,914 | median form 7; `den` 4,349,651 (621379x) |
+| 13 | `haben` | 3,760,241 | median form 118; `hat` 1,308,142 (11086x), `haben` 1,106,471 (9377x), `habe` 515,902 (4372x), `hatte` 291,410 (2470x) |
+| 15 | `auf` | 3,468,217 | median form 10; `auf` 3,444,849 (344485x), `aufs` 21,905 (2190x) |
+| 16 | `ein` | 3,083,840 | median form 12; `ein` 3,081,329 (256777x) |
+| 17 | `es` | 3,035,532 | median form 7; `es` 3,001,954 (428851x), `’s` 33,569 (4796x) |
+| 18 | `an` | 2,975,314 | median form 23; `an` 1,728,223 (75140x), `am` 1,224,980 (53260x) |
+| 19 | `eine` | 2,966,372 | median form 2; `eine` 2,932,462 (1466231x), `ne` 27,860 (13930x), `ner` 3,349 (1674x), `1` 2,691 (1346x) |
+| 20 | `nicht` | 2,886,998 | median form 63; `nicht` 2,872,526 (45596x) |
+| 21 | `können` | 2,805,120 | median form 344; `kann` 1,150,863 (3346x), `können` 1,031,890 (3000x) |
+| 22 | `ich` | 2,690,126 | median form 24; `ich` 2,674,299 (111429x) |
+| 23 | `auch` | 2,668,802 | median form 7.5; `auch` 2,668,785 (355838x) |
+| 24 | `dieser` | 2,634,687 | median form 56; `diese` 852,820 (15229x), `dieser` 567,469 (10133x), `diesem` 357,621 (6386x), `dieses` 335,271 (5987x) |
+| 25 | `bei` | 2,466,507 | median form 5; `bei` 2,028,088 (405618x), `beim` 437,889 (87578x) |
+| 27 | `des` | 2,353,213 | median form 9; `des` 2,353,183 (261465x) |
+| 28 | `dem` | 2,331,731 | median form 4; `dem` 2,331,700 (582925x) |
 
-_374 more not shown._
+_420 more not shown._
 
-### Singular/plural mismatch (1,101)
+### Singular/plural mismatch (1,019)
 
 Lemma looks like a plural whose stripped form maps to another listed lemma.
 
 | rank | lemma | freq | detail |
 |---|---|---|---|
-| 7 | `das` | 4,979,369 | `da` lemmatises to `da` (rank 81) |
-| 19 | `eine` | 2,936,363 | `ein` lemmatises to `ein` (rank 16) |
-| 36 | `dass` | 1,516,782 | `das` lemmatises to `das` (rank 7) |
-| 38 | `aus` | 1,463,102 | `au` lemmatises to `au` (rank 8,455) |
-| 40 | `einen` | 1,374,479 | `ein` lemmatises to `ein` (rank 16) |
-| 40 | `einen` | 1,374,479 | `eine` lemmatises to `eine` (rank 19) |
-| 43 | `über` | 1,239,750 | `üb` lemmatises to `üb` (rank 63,995) |
-| 44 | `einer` | 1,233,225 | `ein` lemmatises to `ein` (rank 16) |
-| 45 | `unser` | 1,216,257 | `uns` lemmatises to `sich` (rank 30) |
-| 47 | `aber` | 1,138,660 | `ab` lemmatises to `ab` (rank 128) |
-| 51 | `wenn` | 1,112,384 | `wen` lemmatises to `wer` (rank 150) |
-| 61 | `kein` | 869,627 | `kei` lemmatises to `kei` (rank 71,512) |
-| 76 | `uns` | 651,286 | `un` lemmatises to `und` (rank 1) |
-| 78 | `weiter` | 625,188 | `weit` lemmatises to `weit` (rank 424) |
-| 82 | `unter` | 606,904 | `unt` lemmatises to `unt` (rank 56,887) |
-| 85 | `immer` | 585,963 | `imm` lemmatises to `imm` (rank 59,057) |
-| 86 | `erste` | 585,530 | `erst` lemmatises to `erst` (rank 220) |
-| 100 | `eins` | 432,896 | `ein` lemmatises to `ein` (rank 16) |
-| 101 | `welcher` | 425,280 | `welch` lemmatises to `welch` (rank 7,894) |
-| 102 | `eines` | 419,967 | `eine` lemmatises to `eine` (rank 19) |
-| 106 | `ohne` | 401,387 | `ohn` lemmatises to `ohn` (rank 49,209) |
-| 115 | `gegen` | 369,076 | `geg` lemmatises to `geg` (rank 65,502) |
-| 117 | `etwas` | 358,840 | `etwa` lemmatises to `etwa` (rank 277) |
-| 122 | `Ihnen` | 337,024 | `Ihn` lemmatises to `ihn` (rank 221) |
-| 129 | `denn` | 316,886 | `den` lemmatises to `den` (rank 12) |
+| 7 | `das` | 4,981,554 | `da` lemmatises to `da` (rank 81) |
+| 19 | `eine` | 2,966,372 | `ein` lemmatises to `ein` (rank 16) |
+| 21 | `können` | 2,805,120 | `könn` lemmatises to `könn` (rank 47,278) |
+| 37 | `dass` | 1,515,156 | `das` lemmatises to `das` (rank 7) |
+| 38 | `aus` | 1,472,932 | `au` lemmatises to `au` (rank 9,859) |
+| 40 | `einen` | 1,373,401 | `ein` lemmatises to `ein` (rank 16) |
+| 40 | `einen` | 1,373,401 | `eine` lemmatises to `eine` (rank 19) |
+| 43 | `unser` | 1,243,296 | `uns` lemmatises to `uns` (rank 80) |
+| 44 | `über` | 1,240,107 | `üb` lemmatises to `üb` (rank 49,513) |
+| 45 | `einer` | 1,233,295 | `ein` lemmatises to `ein` (rank 16) |
+| 47 | `aber` | 1,138,937 | `ab` lemmatises to `ab` (rank 129) |
+| 51 | `wenn` | 1,112,540 | `wen` lemmatises to `wer` (rank 151) |
+| 60 | `kein` | 893,319 | `kei` lemmatises to `kei` (rank 60,543) |
+| 69 | `hier` | 766,659 | `hi` lemmatises to `hi` (rank 9,341) |
+| 70 | `ander` | 758,353 | `and` lemmatises to `an` (rank 18) |
+| 77 | `weiter` | 634,477 | `weit` lemmatises to `weit` (rank 420) |
+| 83 | `unter` | 603,926 | `unt` lemmatises to `und` (rank 1) |
+| 85 | `erste` | 589,011 | `erst` lemmatises to `erst` (rank 224) |
+| 86 | `immer` | 586,040 | `imm` lemmatises to `imm` (rank 56,085) |
+| 98 | `eins` | 431,418 | `ein` lemmatises to `ein` (rank 16) |
+| 102 | `eines` | 420,680 | `eine` lemmatises to `eine` (rank 19) |
+| 105 | `ohne` | 401,226 | `ohn` lemmatises to `ohn` (rank 53,545) |
+| 114 | `gegen` | 369,006 | `geg` lemmatises to `geg` (rank 64,526) |
+| 118 | `etwas` | 352,226 | `etwa` lemmatises to `etwa` (rank 278) |
+| 121 | `Ihnen` | 336,583 | `Ihn` lemmatises to `ihn` (rank 219) |
 
-_1,076 more not shown._
+_994 more not shown._
 
-### Lemma consistency (331)
+### Lemma consistency (254)
 
 Lemma that, met alone, lemmatises to another listed lemma (single words, so a hint, not a verdict).
 
 | rank | lemma | freq | detail |
 |---|---|---|---|
-| 26 | `Sie` | 2,398,831 | alone, `Sie` lemmatises to `sie` (rank 32) |
-| 53 | `Ihr` | 1,056,104 | alone, `Ihr` lemmatises to `ihr` (rank 37) |
-| 63 | `was` | 857,924 | alone, `was` lemmatises to `etwas` (rank 117) |
-| 76 | `uns` | 651,286 | alone, `uns` lemmatises to `sich` (rank 30) |
-| 127 | `mich` | 318,923 | alone, `mich` lemmatises to `sich` (rank 30) |
-| 152 | `Frage` | 270,859 | alone, `Frage` lemmatises to `fragen` (rank 460) |
-| 167 | `dir` | 233,547 | alone, `dir` lemmatises to `sich` (rank 30) |
-| 227 | `euch` | 182,627 | alone, `euch` lemmatises to `sich` (rank 30) |
-| 287 | `lange` | 136,250 | alone, `lange` lemmatises to `lang` (rank 178) |
-| 367 | `bestimmt` | 107,938 | alone, `bestimmt` lemmatises to `bestimmen` (rank 974) |
-| 430 | `Stelle` | 92,643 | alone, `Stelle` lemmatises to `stellen` (rank 174) |
-| 443 | `solcher` | 90,779 | alone, `solcher` lemmatises to `solch` (rank 839) |
-| 531 | `Daten` | 77,774 | alone, `Daten` lemmatises to `Datum` (rank 232) |
-| 662 | `Suche` | 63,984 | alone, `Suche` lemmatises to `suchen` (rank 190) |
-| 668 | `vergangen` | 63,719 | alone, `vergangen` lemmatises to `vergehen` (rank 3,321) |
-| 691 | `weiß` | 62,031 | alone, `weiß` lemmatises to `wissen` (rank 139) |
-| 702 | `meinen` | 60,902 | alone, `meinen` lemmatises to `mein` (rank 66) |
-| 737 | `Info` | 57,540 | alone, `Info` lemmatises to `info` (rank 10,865) |
-| 770 | `Dank` | 54,981 | alone, `Dank` lemmatises to `dank` (rank 665) |
-| 849 | `Bank#bank` | 50,348 | alone, `Bank#bank` lemmatises to `bank#bank` (rank 97,589) |
-| 861 | `Mutter#mother` | 49,848 | alone, `Mutter#mother` lemmatises to `mutter#mother` (rank 19,602) |
-| 933 | `Essen` | 46,419 | alone, `Essen` lemmatises to `essen` (rank 755) |
-| 986 | `Kauf` | 43,984 | alone, `Kauf` lemmatises to `kaufen` (rank 268) |
-| 1091 | `Neue` | 39,402 | alone, `Neue` lemmatises to `neu` (rank 62) |
-| 1100 | `Pflanze` | 38,987 | alone, `Pflanze` lemmatises to `pflanzen` (rank 4,598) |
+| 26 | `Sie` | 2,412,951 | alone, `Sie` lemmatises to `sie` (rank 31) |
+| 55 | `Ihr` | 1,014,455 | alone, `Ihr` lemmatises to `ihr` (rank 35) |
+| 63 | `was` | 866,169 | alone, `was` lemmatises to `etwas` (rank 118) |
+| 70 | `ander` | 758,353 | alone, `ander` lemmatises to `an` (rank 18) |
+| 168 | `dir` | 228,696 | alone, `dir` lemmatises to `sich` (rank 32) |
+| 214 | `folgend` | 191,412 | alone, `folgend` lemmatises to `folgen` (rank 402) |
+| 242 | `euch` | 168,666 | alone, `euch` lemmatises to `sich` (rank 32) |
+| 255 | `dich` | 157,560 | alone, `dich` lemmatises to `sich` (rank 32) |
+| 304 | `lange` | 132,418 | alone, `lange` lemmatises to `lang` (rank 175) |
+| 384 | `bestimmt` | 104,848 | alone, `bestimmt` lemmatises to `bestimmen` (rank 914) |
+| 408 | `Daten` | 99,217 | alone, `Daten` lemmatises to `Datum` (rank 257) |
+| 435 | `Stelle` | 92,852 | alone, `Stelle` lemmatises to `stellen` (rank 186) |
+| 602 | `Folge` | 70,017 | alone, `Folge` lemmatises to `folgen` (rank 402) |
+| 622 | `meinen` | 68,029 | alone, `meinen` lemmatises to `mein` (rank 67) |
+| 666 | `Suche` | 64,728 | alone, `Suche` lemmatises to `suchen` (rank 189) |
+| 668 | `vergangen` | 64,665 | alone, `vergangen` lemmatises to `vergehen` (rank 3,552) |
+| 799 | `Dank` | 53,669 | alone, `Dank` lemmatises to `dank` (rank 663) |
+| 815 | `weiß` | 52,524 | alone, `weiß` lemmatises to `wissen` (rank 141) |
+| 980 | `Kauf` | 44,732 | alone, `Kauf` lemmatises to `kaufen` (rank 273) |
+| 1099 | `Pflanze` | 39,375 | alone, `Pflanze` lemmatises to `pflanzen` (rank 4,906) |
+| 1206 | `Alternative` | 35,669 | alone, `Alternative` lemmatises to `alternativ` (rank 1,473) |
+| 1288 | `Deutsch` | 33,298 | alone, `Deutsch` lemmatises to `deutsch` (rank 145) |
+| 1366 | `Morgen` | 31,722 | alone, `Morgen` lemmatises to `morgen` (rank 1,281) |
+| 1376 | `Ruhe` | 31,609 | alone, `Ruhe` lemmatises to `ruhen` (rank 4,195) |
+| 1417 | `Beste` | 30,923 | alone, `Beste` lemmatises to `gut` (rank 48) |
 
-_306 more not shown._
+_229 more not shown._
 
-### Short lemmas (53)
+### Short lemmas (55)
 
 Check these are real words.
 
 | rank | lemma | freq | detail |
 |---|---|---|---|
-| 4 | `in` | 10,471,263 | `in` -> `in`, `im` -> `in`, `ins` -> `in`, `i.` -> `in`, `inem` -> `in` |
-| 6 | `zu` | 6,768,175 | `zum` -> `zu`, `zu` -> `zu`, `zur` -> `zu`, `zuer` -> `zu`, `zuden` -> `zu` |
-| 17 | `es` | 3,054,222 | `es` -> `es`, `’s` -> `es`, `eser` -> `es`, `sen` -> `sen`, `esden` -> `esden` |
-| 18 | `an` | 2,989,840 | `an` -> `an`, `am` -> `an`, `a` -> `an`, `ans` -> `an`, `ande` -> `an` |
-| 41 | `um` | 1,352,692 | `um` -> `um`, `ums` -> `um` |
-| 42 | `so` | 1,294,580 | `so` -> `so`, `soder` -> `so`, `soden` -> `so`, `sos` -> `sos`, `sooooo` -> `sooooo` |
-| 55 | `er` | 1,031,039 | `er` -> `er`, `eres` -> `er`, `erden` -> `er`, `ere` -> `ere`, `eren` -> `eren` |
-| 59 | `du` | 899,537 | `du` -> `du`, `dudes` -> `du`, `dues` -> `dues` |
-| 81 | `da` | 610,470 | `da` -> `da` |
-| 123 | `ja` | 330,315 | `ja` -> `ja`, `jaden` -> `ja`, `jap` -> `jap`, `jas` -> `jas` |
-| 128 | `ab` | 317,598 | `ab` -> `ab`, `abs` -> `ab`, `abden` -> `abden`, `aben` -> `aben` |
-| 134 | `ob` | 295,514 | `ob` -> `ob`, `obes` -> `ob`, `ober` -> `ober`, `obder` -> `ob`, `obs` -> `obs` |
-| 181 | `wo` | 217,777 | `wo` -> `wo` |
-| 297 | `je` | 133,631 | `je` -> `je`, `jeen` -> `jee` |
-| 1046 | `EU` | 41,376 | `eu` -> `eu`, `eus` -> `eus`, `euen` -> `euen`, `eue` -> `eue`, `euem` -> `euem` |
-| 1168 | `PC` | 36,567 | `pc` -> `pc`, `pcs` -> `pcs` |
-| 1285 | `Öl` | 33,303 | `öl` -> `öl`, `öls` -> `öls`, `öle` -> `öle`, `ölen` -> `ölen`, `öles` -> `öl` |
-| 1547 | `TV` | 27,523 | `tv` -> `tv`, `tvs` -> `tvs` |
-| 1592 | `ne` | 26,658 | `ne` -> `ne`, `neen` -> `ne`, `neem` -> `neem` |
-| 1765 | `Ei` | 23,632 | `eier` -> `ei`, `ei` -> `ei`, `eiern` -> `eiern`, `eies` -> `eies`, `eie` -> `eie` |
-| 2101 | `na` | 19,343 | `na` -> `na`, `nas` -> `nas` |
-| 2270 | `CD` | 17,603 | `cds` -> `cds`, `cd` -> `cd`, `cder` -> `cd`, `cden` -> `c` |
-| 2302 | `PS` | 17,340 | `ps` -> `ps` |
-| 2365 | `o` | 16,734 | `o` -> `o` |
-| 2651 | `oh` | 14,535 | `oh` -> `oh`, `ohen` -> `ohen`, `oher` -> `oh`, `ohem` -> `oh` |
+| 4 | `in` | 10,472,320 | `in` -> `in`, `im` -> `in`, `ins` -> `in`, `i.` -> `in`, `inder` -> `in` |
+| 6 | `zu` | 6,821,254 | `zum` -> `zu`, `zu` -> `zu`, `zur` -> `zu`, `z.` -> `zu`, `zuer` -> `zu` |
+| 17 | `es` | 3,035,532 | `es` -> `es`, `’s` -> `es`, `eser` -> `es`, `esen` -> `esen`, `eses` -> `es` |
+| 18 | `an` | 2,975,314 | `an` -> `an`, `am` -> `an`, `ans` -> `an`, `a` -> `a`, `and` -> `an` |
+| 41 | `um` | 1,355,959 | `um` -> `um`, `ums` -> `um`, `umden` -> `um`, `ume` -> `ume`, `umes` -> `um` |
+| 42 | `so` | 1,294,785 | `so` -> `so`, `soder` -> `so`, `soden` -> `so`, `sos` -> `sos`, `sooooo` -> `sooooo` |
+| 54 | `er` | 1,033,751 | `er` -> `er`, `eres` -> `er`, `erm` -> `erm`, `eren` -> `eren`, `erden` -> `er` |
+| 58 | `du` | 901,662 | `du` -> `du`, `dues` -> `du`, `dudes` -> `dud`, `dus` -> `dus`, `dir` -> `sich` |
+| 81 | `da` | 610,885 | `da` -> `da`, `ba` -> `ba`, `daer` -> `daer` |
+| 123 | `ja` | 326,955 | `ja` -> `ja`, `jas` -> `jas` |
+| 129 | `ab` | 314,510 | `ab` -> `ab`, `abs` -> `ab`, `abden` -> `abden`, `abder` -> `abd`, `abere` -> `ab` |
+| 132 | `ob` | 295,862 | `ob` -> `ob`, `ober` -> `ob`, `obes` -> `ob`, `obem` -> `ob`, `obst` -> `obst` |
+| 182 | `wo` | 217,811 | `wo` -> `wo` |
+| 298 | `je` | 133,637 | `je` -> `je` |
+| 885 | `AG` | 48,524 | `ag` -> `ag`, `ag's` -> `?`, `ags` -> `ags`, `agem` -> `ag`, `ager` -> `ag` |
+| 1045 | `EU` | 41,523 | `eu` -> `eu`, `eus` -> `eus`, `euere` -> `eu`, `euen` -> `euen`, `eue` -> `eu` |
+| 1178 | `PC` | 36,566 | `pc` -> `pc`, `pcs` -> `pcs`, `pc's` -> `?` |
+| 1275 | `Öl` | 33,720 | `öl` -> `öl`, `öls` -> `öls`, `öle` -> `öle`, `ölen` -> `ölen`, `öles` -> `öl` |
+| 1522 | `TV` | 28,349 | `tv` -> `tv`, `tvs` -> `tvs` |
+| 1768 | `Ei` | 23,761 | `eier` -> `ei`, `ei` -> `ei`, `eiern` -> `eiern`, `eies` -> `eies`, `eie` -> `ei` |
+| 2114 | `na` | 19,372 | `na` -> `na`, `nas` -> `nas` |
+| 2281 | `CD` | 17,602 | `cds` -> `cds`, `cd` -> `cd`, `cder` -> `cd`, `cden` -> `c` |
+| 2314 | `PS` | 17,340 | `ps` -> `ps` |
+| 2628 | `oh` | 14,846 | `oh` -> `oh`, `ohen` -> `oh`, `oher` -> `oh`, `ohem` -> `ohem`, `ohs` -> `ohs` |
+| 2699 | `eh` | 14,451 | `eh` -> `eh`, `ehem` -> `eh`, `ehm` -> `ehm`, `ehsten` -> `ehsten`, `ehen` -> `ehen` |
 
-_28 more not shown._
+_30 more not shown._
 
-### Case merges (1,816)
+### Case merges (1,613)
 
 Non-lowercase lemmas, with the lowercase twin where one is listed.
 
 | rank | lemma | freq | detail |
 |---|---|---|---|
-| 26 | `Sie` | 2,398,831 | lowercase `sie` is rank 32 (1,913,128): merge candidate |
-| 53 | `Ihr` | 1,056,104 | lowercase `ihr` is rank 37 (1,503,723): merge candidate |
-| 103 | `Tag#day` | 416,182 | lowercase `tag#day` is rank 13,385 (1,391): merge candidate |
-| 104 | `Zeit` | 404,237 | lowercase `zeit` is rank 4,282 (7,592): merge candidate |
-| 113 | `Mensch` | 380,280 | lowercase `mensch` is rank 8,553 (2,727): merge candidate |
-| 122 | `Ihnen` | 337,024 | lowercase `ihnen` is rank 412 (97,105): merge candidate |
-| 144 | `Deutschland` | 283,175 | lowercase `deutschland` is rank 7,181 (3,583): merge candidate |
-| 151 | `Information` | 270,969 | lowercase `information` is rank 15,520 (1,101): merge candidate |
-| 170 | `Unternehmen` | 227,644 | lowercase `unternehmen` is rank 2,515 (15,607): merge candidate |
-| 180 | `Leben` | 218,918 | lowercase `leben` is rank 342 (116,891): merge candidate |
-| 185 | `Bild` | 212,802 | lowercase `bild` is rank 6,026 (4,629): merge candidate |
-| 191 | `Teil` | 208,601 | lowercase `teil` is rank 2,964 (12,629): merge candidate |
-| 200 | `Euro` | 204,568 | lowercase `euro` is rank 9,653 (2,277): merge candidate |
-| 204 | `Haus` | 203,284 | lowercase `haus` is rank 12,159 (1,607): merge candidate |
-| 214 | `Stadt` | 192,230 | lowercase `stadt` is rank 13,660 (1,346): merge candidate |
-| 219 | `Welt` | 189,468 | lowercase `welt` is rank 9,900 (2,194): merge candidate |
-| 232 | `Datum` | 177,471 | lowercase `datum` is rank 44,063 (225): merge candidate |
-| 234 | `Art` | 176,758 | lowercase `art` is rank 9,234 (2,428): merge candidate |
-| 235 | `Problem` | 175,085 | lowercase `problem` is rank 7,432 (3,392): merge candidate |
-| 247 | `Mann` | 166,612 | lowercase `mann` is rank 44,848 (221): merge candidate |
-| 250 | `Weg` | 162,684 | lowercase `weg` is rank 1,079 (39,853): merge candidate |
-| 276 | `Berlin` | 141,025 | lowercase `berlin` is rank 8,011 (3,010): merge candidate |
-| 300 | `Inhalt` | 133,296 | lowercase `inhalt` is rank 25,108 (524): merge candidate |
-| 325 | `Familie` | 121,749 | lowercase `familie` is rank 39,705 (252): merge candidate |
-| 326 | `Team` | 121,451 | lowercase `team` is rank 12,325 (1,572): merge candidate |
+| 26 | `Sie` | 2,412,951 | lowercase `sie` is rank 31 (1,899,771): merge candidate |
+| 55 | `Ihr` | 1,014,455 | lowercase `ihr` is rank 35 (1,545,315): merge candidate |
+| 121 | `Ihnen` | 336,583 | lowercase `ihnen` is rank 414 (97,570): merge candidate |
+| 170 | `Unternehmen` | 227,656 | lowercase `unternehmen` is rank 2,534 (15,621): merge candidate |
+| 180 | `Leben` | 219,275 | lowercase `leben` is rank 334 (120,360): merge candidate |
+| 247 | `Weg` | 165,260 | lowercase `weg` is rank 1,128 (38,086): merge candidate |
+| 257 | `Datum` | 156,052 | lowercase `datum` is rank 43,941 (225): merge candidate |
+| 317 | `Recht` | 124,445 | lowercase `recht` is rank 395 (102,044): merge candidate |
+| 353 | `Mal` | 113,623 | lowercase `mal` is rank 113 (371,507): merge candidate |
+| 367 | `Rahmen` | 109,501 | lowercase `rahmen` is rank 13,734 (1,369): merge candidate |
+| 408 | `Daten` | 99,217 | lowercase `daten` is rank 12,790 (1,530): merge candidate |
+| 412 | `Kilometer` | 98,106 | lowercase `kilometer` is rank 81,657 (114): merge candidate |
+| 430 | `Doktor` | 93,533 | lowercase `doktor` is rank 133,116 (63): merge candidate |
+| 445 | `Aufgabe` | 91,697 | lowercase `aufgabe` is rank 44,320 (223): merge candidate |
+| 454 | `Wert` | 89,079 | lowercase `wert` is rank 2,181 (18,526): merge candidate |
+| 475 | `Gast` | 85,601 | lowercase `gast` is rank 58,887 (165): merge candidate |
+| 479 | `Link` | 85,264 | lowercase `link` is rank 1,407 (31,066): merge candidate |
+| 480 | `Kosten` | 85,139 | lowercase `kosten` is rank 859 (50,062): merge candidate |
+| 517 | `Veranstaltung` | 79,936 | lowercase `veranstaltung` is rank 49,290 (200): merge candidate |
+| 533 | `Angabe` | 77,978 | lowercase `angabe` is rank 102,401 (87): merge candidate |
+| 542 | `Absatz` | 77,234 | lowercase `absatz` is rank 105,334 (84): merge candidate |
+| 569 | `September` | 74,360 | lowercase `september` is rank 42,238 (235): merge candidate |
+| 621 | `Juni` | 68,220 | lowercase `juni` is rank 49,488 (199): merge candidate |
+| 654 | `Cookie` | 65,554 | lowercase `cookie` is rank 98,608 (91): merge candidate |
+| 693 | `November` | 62,370 | lowercase `november` is rank 46,200 (214): merge candidate |
 
-_1,791 more not shown._
+_1,588 more not shown._
 
 ### wordfreq comparison
 
-Top 1000 lemmas shared with wordfreq's (its forms lemmatised through the runtime): 666 (66.6%).
-
-Ours only: `werden + Partizip II`, `was`, `uns`, `es gibt`, `werden + Infinitiv`, `um … zu + Infinitiv`, `sein + Partizip II`, `damit`, `dabei`, `lassen + Infinitiv`, `mich`, `dazu`, `Information`, `Frage`, `natürlich`, `dir`, `Kunde#Masc`, `Produkt`, `würde + Infinitiv`, `beziehungsweise`, `dafür`, `Bereich`, `nicht mehr`, `euch`, `Datum`
-
-wordfreq only: `menschen`, `s`, `enden`, `d`, `läuten`, `the`, `m`, `de`, `i`, `stimmen`, `e`, `reden`, `u`, `famili`, `b`, `ne`, `of`, `morgen`, `bzw`, `heraus`, `c`, `n`, `minuten`, `schul`, `ausserdem`
+wordfreq is not installed in this environment (install it into FREQUER_DEPS).
 
 ## Foreign-word candidates
 
-| rank | lemma | freq | signal |
-|---|---|---|---|
-| 35 | `all` | 1,530,648 | wordfreq zipf en 6.5 vs de 5.2 |
-| 1042 | `her` | 41,446 | wordfreq zipf en 6.3 vs de 5.2 |
-| 1356 | `national` | 31,857 | wordfreq zipf en 5.5 vs de 4.3 |
-| 1678 | `Business` | 25,070 | wordfreq zipf en 5.6 vs de 4.5 |
-| 1891 | `Set` | 21,839 | wordfreq zipf en 5.6 vs de 4.3 |
-| 2430 | `LED` | 16,247 | wordfreq zipf en 5.1 vs de 4.1 |
-| 2636 | `Level` | 14,659 | wordfreq zipf en 5.4 vs de 4.3 |
-| 2696 | `Look` | 14,140 | wordfreq zipf en 5.8 vs de 4.1 |
-| 2741 | `Support` | 13,830 | wordfreq zipf en 5.5 vs de 4.2 |
-| 2742 | `IT` | 13,829 | wordfreq zipf en 7.0 vs de 4.9 |
-| 2817 | `Last` | 13,419 | wordfreq zipf en 5.9 vs de 4.5 |
-| 2925 | `Performance` | 12,890 | wordfreq zipf en 5.2 vs de 4.2 |
-| 2939 | `Held` | 12,803 | wordfreq zipf en 5.2 vs de 4.2 |
-| 3142 | `Not` | 11,620 | wordfreq zipf en 6.7 vs de 4.7 |
-| 3239 | `Power` | 11,145 | wordfreq zipf en 5.5 vs de 4.3 |
-| 3252 | `Office` | 11,098 | wordfreq zipf en 5.4 vs de 4.2 |
-| 3326 | `still` | 10,815 | wordfreq zipf en 5.9 vs de 4.4 |
-| 3505 | `Taste` | 9,998 | wordfreq zipf en 4.7 vs de 3.7 |
-| 3929 | `Kid` | 8,521 | wordfreq zipf en 5.0 vs de 3.6 |
-| 3976 | `legal` | 8,406 | wordfreq zipf en 5.1 vs de 4.0 |
-| 4150 | `Board` | 7,917 | wordfreq zipf en 5.2 vs de 3.9 |
-| 4204 | `Star#celebrity` | 7,776 | wordfreq zipf en 4.2 vs de 2.8 |
-| 4234 | `final` | 7,712 | wordfreq zipf en 5.3 vs de 3.9 |
-| 4236 | `Lack` | 7,708 | wordfreq zipf en 4.9 vs de 3.7 |
-| 4272 | `Style` | 7,603 | wordfreq zipf en 5.1 vs de 4.0 |
+_none_
 
 ## Proper-noun candidates
 
 | rank | lemma | freq | signal |
 |---|---|---|---|
-| 144 | `Deutschland` | 283,175 | PROPN 100%, capitalised forms 0% |
-| 276 | `Berlin` | 141,025 | PROPN 100%, capitalised forms 0% |
-| 493 | `Europa` | 81,671 | PROPN 100%, capitalised forms 0% |
-| 566 | `USA` | 73,867 | PROPN 100%, capitalised forms 0% |
-| 656 | `Schweiz` | 64,476 | PROPN 100%, capitalised forms 0% |
-| 676 | `München` | 62,820 | PROPN 99%, capitalised forms 0% |
-| 711 | `Österreich` | 59,966 | PROPN 99%, capitalised forms 0% |
-| 782 | `Hamburg` | 54,635 | PROPN 100%, capitalised forms 0% |
-| 1017 | `Frankfurt` | 42,571 | PROPN 99%, capitalised forms 0% |
-| 1046 | `EU` | 41,376 | PROPN 100%, capitalised forms 0% |
-| 1059 | `Wien` | 40,877 | PROPN 98%, capitalised forms 0% |
-| 1069 | `Köln` | 40,257 | PROPN 99%, capitalised forms 0% |
-| 1263 | `Frankreich` | 33,917 | PROPN 99%, capitalised forms 0% |
-| 1267 | `Top` | 33,894 | PROPN 60%, capitalised forms 0% |
-| 1274 | `China` | 33,702 | PROPN 99%, capitalised forms 0% |
-| 1404 | `Bayern` | 30,912 | PROPN 99%, capitalised forms 0% |
-| 1493 | `Russland` | 28,815 | PROPN 99%, capitalised forms 0% |
-| 1538 | `Stuttgart` | 27,664 | PROPN 100%, capitalised forms 0% |
-| 1585 | `Italien` | 26,733 | PROPN 96%, capitalised forms 0% |
-| 1645 | `SPD` | 25,636 | PROPN 100%, capitalised forms 0% |
-| 1678 | `Business` | 25,070 | PROPN 53%, capitalised forms 0% |
-| 1698 | `Düsseldorf` | 24,748 | PROPN 100%, capitalised forms 0% |
-| 1813 | `Zürich` | 22,791 | PROPN 94%, capitalised forms 0% |
-| 1897 | `Hannover` | 21,746 | PROPN 97%, capitalised forms 0% |
-| 1911 | `News` | 21,558 | PROPN 68%, capitalised forms 0% |
+| 139 | `Deutschland` | 287,340 | PROPN 100%, capitalised forms 0% |
+| 275 | `Berlin` | 142,438 | PROPN 98%, capitalised forms 0% |
+| 497 | `Europa` | 82,141 | PROPN 100%, capitalised forms 0% |
+| 506 | `USA` | 81,131 | PROPN 99%, capitalised forms 0% |
+| 646 | `Schweiz` | 66,040 | PROPN 98%, capitalised forms 0% |
+| 685 | `München` | 62,905 | PROPN 99%, capitalised forms 0% |
+| 710 | `Österreich` | 61,102 | PROPN 97%, capitalised forms 0% |
+| 772 | `Hamburg` | 55,930 | PROPN 99%, capitalised forms 0% |
+| 1017 | `Frankfurt` | 42,625 | PROPN 98%, capitalised forms 0% |
+| 1039 | `Wien` | 41,782 | PROPN 96%, capitalised forms 0% |
+| 1045 | `EU` | 41,523 | PROPN 98%, capitalised forms 0% |
+| 1072 | `Köln` | 40,256 | PROPN 99%, capitalised forms 0% |
+| 1256 | `Frankreich` | 34,199 | PROPN 99%, capitalised forms 0% |
+| 1262 | `China` | 33,941 | PROPN 100%, capitalised forms 0% |
+| 1391 | `Bayern` | 31,366 | PROPN 99%, capitalised forms 0% |
+| 1450 | `Russland` | 30,054 | PROPN 100%, capitalised forms 0% |
+| 1527 | `Stuttgart` | 28,257 | PROPN 98%, capitalised forms 0% |
+| 1570 | `Italien` | 27,039 | PROPN 99%, capitalised forms 0% |
+| 1647 | `SPD` | 25,639 | PROPN 100%, capitalised forms 0% |
+| 1695 | `DSGVO` | 24,928 | PROPN 96%, capitalised forms 0% |
+| 1699 | `Düsseldorf` | 24,836 | PROPN 98%, capitalised forms 0% |
+| 1806 | `News` | 23,120 | PROPN 67%, capitalised forms 0% |
+| 1905 | `Hannover` | 21,805 | PROPN 98%, capitalised forms 0% |
+| 1967 | `Spanien` | 21,039 | PROPN 100%, capitalised forms 0% |
+| 1979 | `Leipzig` | 20,890 | PROPN 97%, capitalised forms 0% |
 
 ## Alternative ranking scores
 
@@ -526,6125 +496,7032 @@ How each score reorders the default's top 5,000. Dispersion is over hash buckets
 
 | score | top-5k overlap | Spearman |
 |---|---|---|
-| document_frequency | 94.0% | 0.960 |
+| document_frequency | 94.2% | 0.960 |
 | juilland_u | 99.8% | 1.000 |
 | juilland_u_corrected | 99.8% | 1.000 |
-| dp_adjusted | 99.2% | 0.999 |
-| cd_blend | 96.9% | 0.988 |
+| dp_adjusted | 99.4% | 0.999 |
+| cd_blend | 97.1% | 0.988 |
 
 ### `document_frequency`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `alles andere als` | 5990 | 4943 | -1,047 | 5,219 | 4,975 | 0.987 | 0.047 |
-| `eigens` | 5930 | 4885 | -1,045 | 5,289 | 5,056 | 0.984 | 0.061 |
-| `dabei sein, etwas zu tun` | 5461 | 4468 | -993 | 5,884 | 5,710 | 0.987 | 0.052 |
-| `verhelfen` | 5844 | 4852 | -992 | 5,385 | 5,106 | 0.984 | 0.062 |
-| `fündig` | 5656 | 4672 | -984 | 5,630 | 5,382 | 0.986 | 0.053 |
-| `Krampfader` | 3299 | 18767 | +15,468 | 11,570 | 773 | 0.929 | 0.279 |
-| `Beklagte` | 3352 | 11054 | +7,702 | 11,353 | 1,650 | 0.948 | 0.196 |
-| `Kläger` | 3729 | 9208 | +5,479 | 9,858 | 2,116 | 0.951 | 0.191 |
-| `Ra` | 3797 | 8426 | +4,629 | 9,630 | 2,416 | 0.970 | 0.120 |
-| `Ähnlichkeitsmerkmal` | 4594 | 9162 | +4,568 | 7,462 | 2,131 | 0.976 | 0.094 |
+| `eigens` | 5966 | 4938 | -1,028 | 5,307 | 5,073 | 0.984 | 0.061 |
+| `einerseits … andererseits` | 5854 | 4836 | -1,018 | 5,446 | 5,227 | 0.986 | 0.058 |
+| `fündig` | 5716 | 4725 | -991 | 5,622 | 5,375 | 0.986 | 0.054 |
+| `verhelfen` | 5901 | 4917 | -984 | 5,383 | 5,104 | 0.984 | 0.062 |
+| `sich entschließen` | 5972 | 4996 | -976 | 5,300 | 4,992 | 0.986 | 0.057 |
+| `Krampfader` | 3295 | 18780 | +15,485 | 11,700 | 783 | 0.930 | 0.278 |
+| `Beklagte` | 3346 | 10979 | +7,633 | 11,461 | 1,697 | 0.948 | 0.194 |
+| `Ähnlichkeitsmerkmal` | 4638 | 9300 | +4,662 | 7,461 | 2,130 | 0.976 | 0.094 |
+| `Kläger` | 2519 | 7174 | +4,655 | 16,405 | 3,047 | 0.961 | 0.149 |
+| `lit` | 3519 | 8088 | +4,569 | 10,777 | 2,588 | 0.967 | 0.131 |
 
 ### `juilland_u`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `Charme` | 4546 | 4506 | -40 | 7,582 | 6,833 | 0.990 | 0.042 |
-| `mit Hilfe von` | 4745 | 4708 | -37 | 7,147 | 6,534 | 0.988 | 0.047 |
-| `anstrengend` | 4403 | 4366 | -37 | 7,898 | 7,078 | 0.988 | 0.049 |
-| `konfrontieren` | 5021 | 4985 | -36 | 6,639 | 6,215 | 0.987 | 0.053 |
-| `seither` | 4989 | 4953 | -36 | 6,685 | 6,291 | 0.986 | 0.056 |
-| `Date` | 4480 | 4887 | +407 | 7,727 | 3,971 | 0.871 | 0.171 |
-| `Mallorca` | 4450 | 4798 | +348 | 7,786 | 3,063 | 0.886 | 0.174 |
-| `Harry` | 2963 | 3266 | +303 | 13,300 | 3,481 | 0.867 | 0.241 |
-| `Buchstabe` | 2764 | 3065 | +301 | 14,525 | 7,006 | 0.869 | 0.169 |
-| `Outfit` | 3723 | 3992 | +269 | 9,875 | 6,282 | 0.896 | 0.134 |
+| `sozusagen` | 4853 | 4800 | -53 | 7,076 | 6,485 | 0.988 | 0.049 |
+| `etwas für etwas halten` | 4840 | 4794 | -46 | 7,091 | 6,745 | 0.987 | 0.052 |
+| `was etwas angeht` | 4831 | 4788 | -43 | 7,101 | 6,537 | 0.988 | 0.048 |
+| `herauskommen` | 4857 | 4814 | -43 | 7,066 | 6,536 | 0.987 | 0.049 |
+| `bitter` | 4839 | 4798 | -41 | 7,091 | 6,045 | 0.986 | 0.053 |
+| `Mallorca` | 4504 | 4856 | +352 | 7,786 | 3,063 | 0.886 | 0.174 |
+| `Harry` | 3017 | 3330 | +313 | 13,152 | 3,402 | 0.866 | 0.243 |
+| `Buchstabe` | 2791 | 3084 | +293 | 14,528 | 7,008 | 0.869 | 0.168 |
+| `Outfit` | 3767 | 4037 | +270 | 9,875 | 6,282 | 0.896 | 0.134 |
+| `Mitgliedstaat` | 4692 | 4900 | +208 | 7,343 | 2,882 | 0.928 | 0.222 |
 
 ### `juilland_u_corrected`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `Charme` | 4546 | 4508 | -38 | 7,582 | 6,833 | 0.990 | 0.042 |
-| `besser` | 4775 | 4737 | -38 | 7,107 | 6,697 | 0.987 | 0.052 |
-| `mit Hilfe von` | 4745 | 4708 | -37 | 7,147 | 6,534 | 0.988 | 0.047 |
-| `seither` | 4989 | 4952 | -37 | 6,685 | 6,291 | 0.986 | 0.056 |
-| `anstrengend` | 4403 | 4366 | -37 | 7,898 | 7,078 | 0.988 | 0.049 |
-| `Date` | 4480 | 4889 | +409 | 7,727 | 3,971 | 0.871 | 0.171 |
-| `Mallorca` | 4450 | 4800 | +350 | 7,786 | 3,063 | 0.886 | 0.174 |
-| `Harry` | 2963 | 3268 | +305 | 13,300 | 3,481 | 0.867 | 0.241 |
-| `Buchstabe` | 2764 | 3066 | +302 | 14,525 | 7,006 | 0.869 | 0.169 |
-| `Outfit` | 3723 | 3992 | +269 | 9,875 | 6,282 | 0.896 | 0.134 |
+| `sozusagen` | 4853 | 4800 | -53 | 7,076 | 6,485 | 0.988 | 0.049 |
+| `etwas für etwas halten` | 4840 | 4793 | -47 | 7,091 | 6,745 | 0.987 | 0.052 |
+| `was etwas angeht` | 4831 | 4788 | -43 | 7,101 | 6,537 | 0.988 | 0.048 |
+| `herauskommen` | 4857 | 4814 | -43 | 7,066 | 6,536 | 0.987 | 0.049 |
+| `bitter` | 4839 | 4798 | -41 | 7,091 | 6,045 | 0.986 | 0.053 |
+| `Mallorca` | 4504 | 4860 | +356 | 7,786 | 3,063 | 0.886 | 0.174 |
+| `Harry` | 3017 | 3331 | +314 | 13,152 | 3,402 | 0.866 | 0.243 |
+| `Buchstabe` | 2791 | 3084 | +293 | 14,528 | 7,008 | 0.869 | 0.168 |
+| `Outfit` | 3767 | 4038 | +271 | 9,875 | 6,282 | 0.896 | 0.134 |
+| `Mitgliedstaat` | 4692 | 4901 | +209 | 7,343 | 2,882 | 0.928 | 0.222 |
 
 ### `dp_adjusted`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `auseinander` | 5056 | 4931 | -125 | 6,567 | 6,057 | 0.987 | 0.050 |
-| `gönnen` | 5067 | 4943 | -124 | 6,553 | 6,055 | 0.987 | 0.050 |
-| `besorgt` | 5066 | 4945 | -121 | 6,554 | 5,927 | 0.987 | 0.051 |
-| `Charme` | 4546 | 4429 | -117 | 7,582 | 6,833 | 0.990 | 0.042 |
-| `auswirken` | 5103 | 4986 | -117 | 6,483 | 5,987 | 0.988 | 0.049 |
-| `Krampfader` | 3299 | 4012 | +713 | 11,570 | 773 | 0.929 | 0.279 |
-| `Mitgliedstaat` | 4650 | 5247 | +597 | 7,340 | 2,881 | 0.928 | 0.223 |
-| `Frisur` | 4708 | 5276 | +568 | 7,221 | 2,607 | 0.944 | 0.216 |
-| `Harry` | 2963 | 3495 | +532 | 13,300 | 3,481 | 0.867 | 0.241 |
-| `Kläger` | 3729 | 4137 | +408 | 9,858 | 2,116 | 0.951 | 0.191 |
+| `eines Tages` | 4875 | 4747 | -128 | 7,018 | 6,281 | 0.988 | 0.047 |
+| `hinterher` | 4924 | 4800 | -124 | 6,921 | 6,302 | 0.988 | 0.048 |
+| `sozusagen` | 4853 | 4732 | -121 | 7,076 | 6,485 | 0.988 | 0.049 |
+| `herauskommen` | 4857 | 4740 | -117 | 7,066 | 6,536 | 0.987 | 0.049 |
+| `Charme` | 4593 | 4476 | -117 | 7,583 | 6,834 | 0.990 | 0.042 |
+| `Krampfader` | 3295 | 4023 | +728 | 11,700 | 783 | 0.930 | 0.278 |
+| `Mitgliedstaat` | 4692 | 5299 | +607 | 7,343 | 2,882 | 0.928 | 0.222 |
+| `Frisur` | 4817 | 5378 | +561 | 7,115 | 2,603 | 0.945 | 0.213 |
+| `Harry` | 3017 | 3555 | +538 | 13,152 | 3,402 | 0.866 | 0.243 |
+| `Beklagte` | 3346 | 3760 | +414 | 11,461 | 1,697 | 0.948 | 0.194 |
 
 ### `cd_blend`
 
 | lemma | default rank | this rank | move | freq | docs | Juilland D | DP norm |
 |---|---|---|---|---|---|---|---|
-| `dabei sein, etwas zu tun` | 5461 | 4937 | -524 | 5,884 | 5,710 | 0.987 | 0.052 |
-| `auseinandersetzen` | 5444 | 4941 | -503 | 5,905 | 5,682 | 0.985 | 0.059 |
-| `sich erfreuen` | 5358 | 4860 | -498 | 6,046 | 5,782 | 0.986 | 0.056 |
-| `widerspiegeln` | 5211 | 4717 | -494 | 6,298 | 6,013 | 0.986 | 0.056 |
-| `sich beschäftigen` | 5204 | 4721 | -483 | 6,310 | 5,967 | 0.985 | 0.058 |
-| `Krampfader` | 3299 | 7997 | +4,698 | 11,570 | 773 | 0.929 | 0.279 |
-| `Beklagte` | 3352 | 6104 | +2,752 | 11,353 | 1,650 | 0.948 | 0.196 |
-| `Kläger` | 3729 | 5893 | +2,164 | 9,858 | 2,116 | 0.951 | 0.191 |
-| `Ähnlichkeitsmerkmal` | 4594 | 6493 | +1,899 | 7,462 | 2,131 | 0.976 | 0.094 |
-| `Ra` | 3797 | 5665 | +1,868 | 9,630 | 2,416 | 0.970 | 0.120 |
+| `kein Wunder` | 5285 | 4773 | -512 | 6,254 | 5,991 | 0.986 | 0.054 |
+| `sich erfreuen` | 5297 | 4790 | -507 | 6,230 | 5,959 | 0.986 | 0.056 |
+| `voran` | 5471 | 4982 | -489 | 5,939 | 5,632 | 0.987 | 0.056 |
+| `als etwas gelten` | 5373 | 4891 | -482 | 6,097 | 5,759 | 0.987 | 0.052 |
+| `auseinandersetzen` | 5176 | 4695 | -481 | 6,415 | 6,153 | 0.986 | 0.053 |
+| `Krampfader` | 3295 | 8012 | +4,717 | 11,700 | 783 | 0.930 | 0.278 |
+| `Beklagte` | 3346 | 6101 | +2,755 | 11,461 | 1,697 | 0.948 | 0.194 |
+| `Ähnlichkeitsmerkmal` | 4638 | 6554 | +1,916 | 7,461 | 2,130 | 0.976 | 0.094 |
+| `Ra` | 4575 | 6444 | +1,869 | 7,616 | 2,186 | 0.970 | 0.124 |
+| `lit` | 3519 | 5336 | +1,817 | 10,777 | 2,588 | 0.967 | 0.131 |
 
 ## Excluded lemmas
 
-`de.tsv` (sha256 `ba6d10dc1b2dc232`) lists 1,163 exclusions; 1,164 lemmas were dropped from the top 40,000 before cutting it (exclude-english 1,163, exclude-unit 1). Lower ranks moved up.
+`de.tsv` (sha256 `ba6d10dc1b2dc232`) lists 1,163 exclusions; 1,118 lemmas were dropped from the top 40,000 before cutting it (exclude-english 1,117, exclude-unit 1). Lower ranks moved up.
 
 | rank before | lemma | class | reason |
 |---|---|---|---|
-| 681 | `A` | exclude-english | agreed: single letter |
-| 825 | `The` | exclude-english | agreed: English |
-| 1066 | `the` | exclude-english | agreed: English |
-| 1138 | `I` | exclude-english | agreed: single letter |
-| 1382 | `a` | exclude-english | agreed: single letter |
-| 1383 | `and` | exclude-english | agreed: English |
-| 1947 | `to` | exclude-english | agreed: English |
-| 1976 | `for` | exclude-english | agreed: English |
-| 2514 | `New` | exclude-english | agreed: English |
-| 2609 | `on` | exclude-english | agreed: English |
-| 2657 | `World` | exclude-english | agreed: English |
-| 3087 | `Book` | exclude-english | agreed: English |
-| 3178 | `by` | exclude-english | agreed: English |
-| 3203 | `Group` | exclude-english | agreed: English |
-| 3221 | `One` | exclude-english | agreed: English |
-| 3361 | `Games` | exclude-english | agreed: not established |
-| 3455 | `Big` | exclude-english | agreed: English |
-| 3727 | `Game` | exclude-english | agreed: not established |
-| 3808 | `Home` | exclude-english | agreed: English |
-| 3911 | `i` | exclude-english | agreed: single letter |
-| 3968 | `Play` | exclude-english | agreed: English |
-| 4078 | `Player` | exclude-english | agreed: English |
-| 4232 | `Data` | exclude-english | agreed: English |
-| 4241 | `High` | exclude-english | agreed: English |
-| 4282 | `Free` | exclude-english | agreed: English |
-| 4452 | `Girl` | exclude-english | agreed: English |
-| 4482 | `No` | exclude-english | agreed: English |
-| 4524 | `University` | exclude-english | agreed: English |
-| 4531 | `at` | exclude-english | agreed: English |
-| 4532 | `it` | exclude-english | agreed: English |
-| 4561 | `Read` | exclude-english | agreed: English |
-| 4573 | `Best` | exclude-english | agreed: English |
-| 4780 | `more` | exclude-english | agreed: English word |
-| 4856 | `More` | exclude-english | agreed: English word/name |
-| 4912 | `Day` | exclude-english | agreed: English word |
-| 5014 | `you` | exclude-english | agreed: English word |
-| 5075 | `National` | exclude-english | agreed: English name part |
-| 5117 | `Life` | exclude-english | agreed: English word |
-| 5126 | `Creative` | exclude-english | agreed: English word |
-| 5138 | `Network` | exclude-english | agreed: English word |
-| 5298 | `American` | exclude-english | agreed: English word |
-| 5313 | `Security` | exclude-english | agreed: English word |
-| 5433 | `House` | exclude-english | agreed: English word |
-| 5514 | `Of` | exclude-english | agreed: English word |
-| 5562 | `Music` | exclude-english | agreed: English word |
-| 5740 | `School` | exclude-english | agreed: English word |
-| 5891 | `White` | exclude-english | agreed: English surname |
-| 6016 | `European` | exclude-english | agreed: English word |
-| 6030 | `with` | exclude-english | agreed: English word |
-| 6196 | `Up` | exclude-english | agreed: English word |
-| 6235 | `IS` | exclude-english | agreed: English/junk |
-| 6251 | `Hot` | exclude-english | agreed: English word |
-| 6350 | `Public` | exclude-english | agreed: English word |
-| 6361 | `My` | exclude-english | agreed: English word |
-| 6513 | `up` | exclude-english | agreed: English word |
-| 6577 | `free` | exclude-english | agreed: English word |
-| 6606 | `your` | exclude-english | agreed: English word |
-| 6610 | `Like` | exclude-english | agreed: English |
-| 6631 | `Line` | exclude-english | agreed: English word |
-| 6827 | `Food` | exclude-english | agreed: English word |
+| 840 | `The` | exclude-english | agreed: English |
+| 854 | `A` | exclude-english | agreed: single letter |
+| 1004 | `a` | exclude-english | agreed: single letter |
+| 1075 | `the` | exclude-english | agreed: English |
+| 1093 | `I` | exclude-english | agreed: single letter |
+| 1441 | `and` | exclude-english | agreed: English |
+| 1875 | `Game` | exclude-english | agreed: not established |
+| 1952 | `to` | exclude-english | agreed: English |
+| 2004 | `for` | exclude-english | agreed: English |
+| 2042 | `is` | exclude-english | agreed: English |
+| 2724 | `on` | exclude-english | agreed: English |
+| 2725 | `New` | exclude-english | agreed: English |
+| 2913 | `World` | exclude-english | agreed: English |
+| 3207 | `by` | exclude-english | agreed: English |
+| 3220 | `Group` | exclude-english | agreed: English |
+| 3243 | `One` | exclude-english | agreed: English |
+| 3279 | `Book` | exclude-english | agreed: English |
+| 3599 | `high` | exclude-english | agreed: English word |
+| 3606 | `Home` | exclude-english | agreed: English |
+| 3938 | `i` | exclude-english | agreed: single letter |
+| 3995 | `Play` | exclude-english | agreed: English |
+| 4136 | `Player` | exclude-english | agreed: English |
+| 4257 | `Girl` | exclude-english | agreed: English |
+| 4274 | `Data` | exclude-english | agreed: English |
+| 4286 | `Big` | exclude-english | agreed: English |
+| 4329 | `Free` | exclude-english | agreed: English |
+| 4440 | `Best` | exclude-english | agreed: English |
+| 4532 | `No` | exclude-english | agreed: English |
+| 4623 | `Read` | exclude-english | agreed: English |
+| 4685 | `at` | exclude-english | agreed: English |
+| 4745 | `University` | exclude-english | agreed: English |
+| 4777 | `more` | exclude-english | agreed: English word |
+| 4921 | `More` | exclude-english | agreed: English word/name |
+| 4996 | `Day` | exclude-english | agreed: English word |
+| 5015 | `it` | exclude-english | agreed: English |
+| 5024 | `Like` | exclude-english | agreed: English |
+| 5050 | `you` | exclude-english | agreed: English word |
+| 5106 | `Life` | exclude-english | agreed: English word |
+| 5258 | `American` | exclude-english | agreed: English word |
+| 5271 | `Security` | exclude-english | agreed: English word |
+| 5380 | `Network` | exclude-english | agreed: English word |
+| 5477 | `House` | exclude-english | agreed: English word |
+| 5545 | `Of` | exclude-english | agreed: English word |
+| 5609 | `School` | exclude-english | agreed: English word |
+| 5675 | `Creative` | exclude-english | agreed: English word |
+| 5684 | `Skill` | exclude-english | agreed: English |
+| 5704 | `Music` | exclude-english | agreed: English word |
+| 5960 | `White` | exclude-english | agreed: English surname |
+| 6089 | `with` | exclude-english | agreed: English word |
+| 6211 | `European` | exclude-english | agreed: English word |
+| 6259 | `Up` | exclude-english | agreed: English word |
+| 6297 | `IS` | exclude-english | agreed: English/junk |
+| 6302 | `Hot` | exclude-english | agreed: English word |
+| 6435 | `My` | exclude-english | agreed: English word |
+| 6603 | `Public` | exclude-english | agreed: English word |
+| 6608 | `up` | exclude-english | agreed: English word |
+| 6644 | `Professional` | exclude-english | agreed: English |
+| 6650 | `Food` | exclude-english | agreed: English word |
+| 6657 | `free` | exclude-english | agreed: English word |
+| 6679 | `Line` | exclude-english | agreed: English word |
 
-_1,104 more in the exclusion file._
+_1,058 more in the exclusion file._
 
 
 ## Junk-filter heuristics
 
-Rules on: diversity, citation, foreign, shape, propn_usage; accent merges at ratio 5.0. Window: the 50,633 ranked lemmas (after the exclusion list) that fill the top 40,000. Actions: keep 31,335, review-drop 10,633, review-keep 8,665.
+Rules on: diversity, citation, foreign, shape, propn_usage; accent merges at ratio 5.0. Window: the 50,337 ranked lemmas (after the exclusion list) that fill the top 40,000. Actions: keep 29,216, place-drop 422, review-drop 9,915, review-keep 10,784.
 
 ### Hits and overlap (window)
 
 Diagonal: lemmas the rule flags; off-diagonal: lemmas both rules flag.
 
-| | diversity | citation | foreign | shape | propn_band | propn_usage |
-|---|---:|---:|---:|---:|---:|---:|
-| diversity | 448 | 14 | 4 | 16 | 0 | 161 |
-| citation | 14 | 586 | 2 | 124 | 0 | 0 |
-| foreign | 4 | 2 | 969 | 22 | 0 | 500 |
-| shape | 16 | 124 | 22 | 1,188 | 0 | 225 |
-| propn_band | 0 | 0 | 0 | 0 | 0 | 0 |
-| propn_usage | 161 | 0 | 500 | 225 | 0 | 7,888 |
+| | diversity | citation | foreign | shape | propn_band | propn_usage | respelled |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| diversity | 446 | 9 | 0 | 24 | 0 | 189 | 0 |
+| citation | 9 | 512 | 0 | 104 | 0 | 0 | 0 |
+| foreign | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| shape | 24 | 104 | 0 | 1,638 | 0 | 482 | 0 |
+| propn_band | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| propn_usage | 189 | 0 | 0 | 482 | 0 | 8,741 | 0 |
+| respelled | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 Proper nouns dropped alone (capitalised in >= 90% of running text): 0.
 
 ### Low diversity
 
-Documents reached / documents expected at random, below 0.3 (frequency >= 20): 448 in the window. For comparison, each log2-frequency band's 2nd percentile: 32-63: 0.21, 64-127: 0.25, 128-255: 0.33, 256-511: 0.36, 512-1023: 0.38, 1024-2047: 0.41, 2048-4095: 0.42, 4096-8191: 0.45, 8192-16383: 0.39, 16384-32767: 0.42, 32768-65535: 0.44, 65536-131071: 0.34.
+Documents reached / documents expected at random, below 0.3 (frequency >= 20): 446 in the window. For comparison, each log2-frequency band's 2nd percentile: 32-63: 0.19, 64-127: 0.25, 128-255: 0.32, 256-511: 0.36, 512-1023: 0.38, 1024-2047: 0.41, 2048-4095: 0.42, 4096-8191: 0.45, 8192-16383: 0.4, 16384-32767: 0.42, 32768-65535: 0.45, 65536-131071: 0.35.
 
-Examples: `du` (59), `Tom` (329), `weiterlesen` (523), `Absatz` (566), `Casino` (630), `Cookie` (657), `personenbezogen` (812), `Quelltext` (1793), `Adobe` (1949), `DSGVO` (1952), `Arzneimittel` (2474), `mg` (2638), `AntwortenLöschen` (2756), `Harry` (2952), `Krampfader` (3284), `Beklagte` (3337), `lit` (3478), `Bitcoin` (3655), `Kläger` (3711), `Ra` (3779), `SAP` (3887), `Ähnlichkeitsmerkmal` (4562), `Besteller` (5009), `Klägerin` (5036), `Hermine` (5174), `Merkliste` (5215), `CEST` (5222), `TG` (5592), `CBD` (5932), `Verschlagwortet` (6025), `Ron` (6102), `gerebloggt` (6941), `CET` (7178), `speichernJob` (7858), `Schuppenflechte` (8032), `Auftragnehmer` (8111), `Lightroom` (8237), `Draco` (8402), `FRITZ` (8447), `DS-GVO` (8539)
+Examples: `du` (58), `Tom` (330), `weiterlesen` (527), `Absatz` (547), `Casino` (637), `Cookie` (664), `personenbezogen` (817), `DSGVO` (1744), `Quelltext` (1803), `Adobe` (1959), `Arzneimittel` (2502), `Kläger` (2509), `mg` (2661), `AntwortenLöschen` (2782), `Harry` (3004), `Krampfader` (3278), `Beklagte` (3329), `lit` (3502), `Bitcoin` (3718), `SAP` (3918), `Ra` (4547), `Ähnlichkeitsmerkmal` (4609), `Besteller` (5037), `Merkliste` (5264), `CEST` (5272), `TG` (5642), `Hermine` (5706), `CBD` (5979), `Verschlagwortet` (6076), `Ron` (6292), `gerebloggt` (7010), `CET` (7249), `Draco` (7304), `speichernJob` (7946), `Auftragnehmer` (8020), `Schuppenflechte` (8041), `Nephi` (8304), `Lightroom` (8330), `FRITZ` (8538), `Allah` (8748)
 
-### Accent merges (5,939)
+### Accent merges (6,819)
 
 | from | into | frequency moved | evidence |
 |---|---|---:|---|
-| `AB` | `ab` | 2,424 | review: merge |
-| `ABER` | `aber` | 1,821 | review: merge |
-| `ACHTUNG` | `Achtung` | 2,786 | review: merge |
-| `AH` | `ah` | 485 | review: merge |
+| `AB` | `ab` | 2,419 | review: merge |
+| `ABER` | `aber` | 1,736 | review: merge |
+| `AH` | `ah` | 502 | review: merge |
 | `ALL` | `all` | 554 | review: merge |
-| `ALS` | `als` | 1,468 | review: merge |
-| `AM` | `an` | 2,326 | review: merge |
-| `AN` | `an` | 2,837 | review: merge |
-| `APP` | `App` | 1,148 | review: merge |
-| `ARGE` | `arg` | 829 | review: merge |
+| `ALS` | `als` | 1,350 | review: merge |
+| `AM` | `an` | 2,330 | review: merge |
+| `AN` | `an` | 2,352 | review: merge |
 | `ART` | `Art` | 1,066 | review: merge |
-| `ASS` | `Ass` | 563 | review: merge |
-| `AU` | `aus` | 684 | review: merge |
-| `AUF` | `auf` | 4,080 | review: merge |
-| `AUS` | `aus` | 2,297 | review: merge |
+| `AU` | `aus` | 689 | review: merge |
+| `AUF` | `auf` | 4,093 | review: merge |
+| `AUS` | `aus` | 2,306 | review: merge |
 | `AUTO` | `Auto` | 599 | review: merge |
-| `Abkühl` | `abkühlen` | 851 | review: merge |
-| `Abos` | `Abo` | 677 | review: merge |
-| `Absag` | `absagen` | 844 | review: merge |
-| `Absetz` | `absetzen` | 717 | review: merge |
-| `Absolventinn` | `Absolventin` | 662 | review: merge |
-| `Adressdat` | `Adressdaten` | 883 | review: merge |
-| `Aktivier` | `aktivieren` | 1,073 | review: merge |
-| `AktivistInn` | `Aktivist` | 540 | review: merge |
-| `Aktualisier` | `aktualisieren` | 546 | review: merge |
-| `Akzeptier` | `akzeptieren` | 1,054 | review: merge |
-| `Albanie` | `Albanien` | 890 | review: merge |
-| `Algorithm` | `Algorithmus` | 1,416 | review: merge |
-| `Algorithme` | `Algorithmus` | 775 | review: merge |
-| `Allen` | `alle` | 2,713 | review: merge |
-| `Allerheilig` | `Allerheiligen` | 529 | review: merge |
+| `Abos` | `Abo` | 1,088 | review: merge |
+| `Absag` | `absagen` | 618 | review: merge |
+| `Absolventinn` | `Absolvent` | 661 | review: merge |
+| `Add-On` | `Add-on` | 506 | review: merge |
+| `Addon` | `Add-on` | 788 | review: merge |
+| `Africa` | `Afrika` | 717 | review: merge |
+| `Aktivier` | `aktivieren` | 521 | review: merge |
+| `Aktualisier` | `aktualisieren` | 201 | review: merge |
+| `Akzeptier` | `akzeptieren` | 827 | review: merge |
+| `Algorithm` | `Algorithmus` | 1,907 | review: merge |
+| `Algorithme` | `Algorithmus` | 135 | review: merge |
+| `Allen` | `all` | 3,215 | review: merge |
 | `Alpin` | `alpin` | 485 | review: merge |
-| `Anal` | `anal` | 1,885 | review: merge |
-| `Anana` | `Ananas` | 1,697 | review: merge |
-| `Anbiet` | `anbieten` | 616 | review: merge |
-| `Andenke` | `Andenken` | 1,050 | review: merge |
-| `Anderenfall` | `anderenfalls` | 650 | review: merge |
-| `Andernfall` | `andernfalls` | 861 | review: merge |
-| `Angststörunge` | `Angststörung` | 467 | review: merge |
-| `Ankomm` | `ankommen` | 737 | review: merge |
-| `Anmeldedat` | `Anmeldedaten` | 583 | review: merge |
-| `Anschlussfrag` | `Anschlussfrage` | 484 | review: merge |
-| `Ansinn` | `Ansinnen` | 477 | review: merge |
-| `Anspielunge` | `Anspielung` | 557 | review: merge |
-| `Aquarie` | `Aquarium` | 845 | review: merge |
-| `Arabie` | `Arabien` | 521 | review: merge |
-| `Arbeitnehmerinne` | `Arbeitnehmerin` | 529 | review: merge |
+| `Alumni` | `Alumnus` | 661 | review: merge |
+| `Anal` | `anal` | 1,837 | review: merge |
+| `Anbiet` | `anbieten` | 597 | review: merge |
+| `Anderenfall` | `anderenfalls` | 627 | review: merge |
+| `Andernfall` | `andernfalls` | 246 | review: merge |
+| `Ankomm` | `ankommen` | 67 | review: merge |
+| `Anmeldedat` | `Anmeldedaten` | 70 | review: merge |
+| `Anno` | `anno` | 585 | review: merge |
+| `Anschlussfrag` | `Anschlussfrage` | 602 | review: merge |
+| `Ansinn` | `Ansinnen` | 494 | review: merge |
+| `Antidepressiva` | `Antidepressivum` | 853 | review: merge |
+| `Aquarie` | `Aquarium` | 445 | review: merge |
 | `Arbeitsverhaeltnis` | `Arbeitsverhältnis` | 341 | review: merge |
-| `Arbeitsverhältniss` | `Arbeitsverhältnis` | 1,438 | review: merge |
-| `Armbänder` | `Armband` | 1,075 | review: merge |
-| `Arztpraxen` | `Arztpraxis` | 1,223 | review: merge |
-| `Atome` | `Atom` | 583 | review: merge |
-| `Attack` | `Attacke` | 1,289 | review: merge |
-| `Aufeinandertreff` | `aufeinandertreffen` | 708 | review: merge |
-| `Aufgabenstellunge` | `Aufgabenstellung` | 1,112 | review: merge |
-| `Aufhang` | `aufhängen` | 1,078 | review: merge |
-| `Aufraum` | `aufräumen` | 810 | review: merge |
-| `Aufsehe` | `Aufsehen` | 2,390 | review: merge |
-| `Aufsichtsrät` | `Aufsichtsrat` | 481 | review: merge |
-| `Auspack` | `auspacken` | 754 | review: merge |
-| `Ausricht` | `ausrichten` | 533 | review: merge |
+| `Armbänder` | `Armband` | 292 | review: merge |
+| `Assassin` | `Assassine` | 542 | review: merge |
+| `Assets` | `Asset` | 528 | review: merge |
+| `Atome` | `Atom` | 586 | review: merge |
+| `Attack` | `Attacke` | 911 | review: merge |
+| `Aufhang` | `aufhängen` | 225 | review: merge |
+| `Aufsichtsrät` | `Aufsichtsrat` | 532 | review: merge |
+| `Auspack` | `auspacken` | 110 | review: merge |
+| `Ausricht` | `ausrichten` | 372 | review: merge |
 | `Aussendienst` | `Außendienst` | 533 | review: merge |
-| `Aussenminister` | `Außenminister` | 308 | review: merge |
-| `Ausserdem` | `außerdem` | 5,382 | review: merge |
-| `Austrockn` | `austrocknen` | 632 | review: merge |
-| `Auswander` | `auswandern` | 532 | review: merge |
-| `Autofahre` | `Autofahren` | 673 | review: merge |
-| `Automatenspiele` | `Automatenspiel` | 511 | review: merge |
-| `Autonomer` | `autonom` | 708 | review: merge |
-| `BANK` | `Bank` | 475 | review: merge |
+| `Aussenminister` | `Außenminister` | 345 | review: merge |
+| `Ausserdem` | `außerdem` | 2,386 | review: merge |
+| `Austrockn` | `austrocknen` | 609 | review: merge |
+| `Auswander` | `auswandern` | 521 | review: merge |
+| `Automatenspiele` | `Automatenspiel` | 438 | review: merge |
+| `BANK` | `Bank` | 365 | review: merge |
 | `BASE` | `Base` | 484 | review: merge |
 | `BAU` | `Bau` | 703 | review: merge |
-| `BEI` | `bei` | 1,888 | review: merge |
+| `BBQ` | `Barbecue` | 1,045 | review: merge |
+| `BEI` | `bei` | 1,865 | review: merge |
 | `BERLIN` | `Berlin` | 1,681 | review: merge |
 | `BESCHLUSS` | `Beschluss` | 753 | review: merge |
-| `BILD` | `Bild` | 2,612 | review: merge |
-| `BIS` | `bis` | 924 | review: merge |
-| `BITTE` | `bitte` | 1,178 | review: merge |
+| `BIO` | `bio` | 888 | review: merge |
+| `BIS` | `bis` | 925 | review: merge |
+| `BITTE` | `bitte` | 446 | review: merge |
 | `BOSS` | `Boss` | 563 | review: merge |
-| `BUND` | `Bund` | 1,588 | review: merge |
+| `BUND` | `Bund` | 1,570 | review: merge |
 | `BUNDESGERICHTSHOF` | `Bundesgerichtshof` | 827 | review: merge |
+| `Bachelor-Studiengang` | `Bachelorstudiengang` | 653 | review: merge |
 | `Backstag` | `Backstage` | 475 | review: merge |
-| `Bang` | `bang` | 1,389 | review: merge |
-| `Bankdat` | `Bankdaten` | 788 | review: merge |
-| `Barrier` | `Barriere` | 2,080 | review: merge |
-| `Basteln` | `basteln` | 2,410 | review: merge |
-| `Beamtinn` | `Beamtin` | 664 | review: merge |
-| `Begrifflichkeite` | `Begrifflichkeit` | 660 | review: merge |
-| `Bemerkenswert` | `bemerkenswert` | 1,162 | review: merge |
-| `Benutzerdate` | `Benutzerdaten` | 530 | review: merge |
-| `Beobacht` | `beobachten` | 809 | review: merge |
-| `Beratungsstell` | `Beratungsstelle` | 1,425 | review: merge |
-| `Berufliche` | `beruflich` | 501 | review: merge |
+| `Bang` | `bang` | 1,350 | review: merge |
+| `Barrier` | `Barriere` | 1,788 | review: merge |
+| `Basteln` | `basteln` | 570 | review: merge |
+| `Bdsm` | `BDSM` | 467 | review: merge |
+| `Beamtinn` | `Beamte` | 597 | review: merge |
+| `Begrifflichkeite` | `Begrifflichkeit` | 448 | review: merge |
+| `Beijing` | `Peking` | 784 | review: merge |
+| `Bemerkenswert` | `bemerkenswert` | 1,156 | review: merge |
+| `Beobacht` | `beobachten` | 194 | review: merge |
+| `Berufliche` | `beruflich` | 311 | review: merge |
 | `Bescheinigunge` | `Bescheinigung` | 695 | review: merge |
-| `Beschleunig` | `beschleunigen` | 516 | review: merge |
-| `Bestandsdat` | `Bestandsdaten` | 589 | review: merge |
-| `Bestelldate` | `Bestelldaten` | 571 | review: merge |
-| `Bestens` | `bestens` | 677 | review: merge |
-| `Bestrebunge` | `Bestrebung` | 588 | review: merge |
-| `Bestätig` | `bestätigen` | 517 | review: merge |
-| `BesucherInn` | `Besucher` | 549 | review: merge |
-| `Besucherinn` | `Besucherin` | 1,690 | review: merge |
-| `Betriebsrät` | `Betriebsrat` | 679 | review: merge |
-| `Bewerbungsschreibe` | `Bewerbungsschreiben` | 606 | review: merge |
-| `Bewert` | `bewerten` | 1,045 | review: merge |
-| `BewohnerInne` | `Bewohnerin` | 504 | review: merge |
-| `Bewohnerinne` | `Bewohnerin` | 954 | review: merge |
-| `Bikes` | `Bike` | 638 | review: merge |
-| `Bin` | `sein` | 1,019 | review: merge |
-| `Bitter` | `bitter` | 666 | review: merge |
-| `Blank` | `blank` | 500 | review: merge |
-| `Blend` | `Blender` | 511 | review: merge |
-| `Bläsch` | `Bläschen` | 767 | review: merge |
-| `Blümche` | `Blümchen` | 941 | review: merge |
+| `Bestandsdat` | `Bestandsdaten` | 620 | review: merge |
+| `Bestelldate` | `Bestelldaten` | 864 | review: merge |
+| `Bestens` | `bestens` | 84 | review: merge |
+| `Bestätig` | `bestätigen` | 473 | review: merge |
+| `BesucherInn` | `Besucher` | 86 | review: merge |
+| `Besucherinn` | `Besucher` | 1,690 | review: merge |
+| `Betriebsrät` | `Betriebsrat` | 404 | review: merge |
+| `Bewerbungsschreibe` | `Bewerbungsschreiben` | 441 | review: merge |
+| `Bewert` | `bewerten` | 798 | review: merge |
+| `Bikes` | `Bike` | 503 | review: merge |
+| `Bin` | `sein` | 3,177 | review: merge |
+| `Bitter` | `bitter` | 626 | review: merge |
+| `Blank` | `blank` | 530 | review: merge |
+| `Blog-Beitrag` | `Blogbeitrag` | 711 | review: merge |
+| `Blu-Ray` | `Blu-ray` | 494 | review: merge |
 | `Bodenbeläg` | `Bodenbelag` | 480 | review: merge |
-| `Braun` | `braun` | 5,879 | review: merge |
-| `Briefkast` | `Briefkasten` | 511 | review: merge |
-| `Bring` | `bringen` | 1,391 | review: merge |
-| `Broschierte` | `broschiert` | 683 | review: merge |
-| `Browsergames` | `Browsergame` | 591 | review: merge |
+| `Braun` | `braun` | 3,025 | review: merge |
+| `Browser-Einstellung` | `Browsereinstellung` | 559 | review: merge |
+| `Browsergames` | `Browsergame` | 521 | review: merge |
 | `Brutto` | `brutto` | 564 | review: merge |
-| `Byt` | `Byte` | 813 | review: merge |
+| `Byt` | `Byte` | 484 | review: merge |
 | `BÜNDNIS` | `Bündnis` | 755 | review: merge |
-| `Bündche` | `Bündchen` | 1,127 | review: merge |
 | `CHIP` | `Chip` | 544 | review: merge |
-| `CPUs` | `CPU` | 521 | review: merge |
-| `Chakr` | `Chakra` | 507 | review: merge |
-| `Chic` | `chic` | 1,058 | review: merge |
-| `Clever` | `clever` | 692 | review: merge |
-| `Coaches` | `Coach` | 759 | review: merge |
-| `Communitie` | `Community` | 698 | review: merge |
+| `CPUs` | `CPU` | 97 | review: merge |
+| `Chakr` | `Chakra` | 548 | review: merge |
+| `Champions` | `Champion` | 2,436 | review: merge |
+| `Check-In` | `Check-in` | 786 | review: merge |
+| `Chic` | `chic` | 1,054 | review: merge |
+| `Clean` | `clean` | 1,588 | review: merge |
+| `Clever` | `clever` | 688 | review: merge |
+| `Communitie` | `Community` | 607 | review: merge |
+| `Contra` | `Kontra` | 831 | review: merge |
 | `Cool` | `cool` | 2,162 | review: merge |
-| `Covers` | `Cover` | 535 | review: merge |
-| `Creatin` | `Kreatin` | 642 | review: merge |
-| `DA` | `da` | 1,272 | review: merge |
+| `Corona-Virus` | `Coronavirus` | 1,131 | review: merge |
+| `Cottag` | `Cottage` | 487 | review: merge |
+| `Coupe` | `Coupé` | 515 | review: merge |
+| `Crazy` | `crazy` | 1,038 | review: merge |
+| `Creatin` | `Kreatin` | 104 | review: merge |
+| `DA` | `da` | 1,281 | review: merge |
 | `DACH` | `Dach` | 532 | review: merge |
-| `DANKE` | `danke` | 2,554 | review: merge |
-| `DANN` | `dann` | 558 | review: merge |
-| `DASS` | `dass` | 488 | review: merge |
+| `DANKE` | `danke` | 2,475 | review: merge |
+| `DANN` | `dann` | 530 | review: merge |
+| `DASS` | `dass` | 276 | review: merge |
 | `DATEN` | `Daten` | 896 | review: merge |
-| `DER` | `der` | 16,055 | review: merge |
 | `DESIGN` | `Design` | 819 | review: merge |
 | `DOWNLOAD` | `Download` | 736 | review: merge |
-| `DU` | `du` | 3,972 | review: merge |
-| `DURCH` | `durch` | 742 | review: merge |
-| `Datenschutzbeauftragt` | `Datenschutzbeauftragte` | 2,545 | review: merge |
-| `Debut` | `Debüt` | 370 | review: merge |
-| `Deckenleucht` | `Deckenleuchte` | 989 | review: merge |
-| `Demontag` | `Demontage` | 1,315 | review: merge |
-| `Desweitere` | `desweiteren` | 2,612 | review: merge |
-| `Detaillierter` | `detailliert` | 529 | review: merge |
-| `Deutscher Bundestag` | `Bundestag` | 3,496 | review: merge |
-| `Dick` | `dick` | 1,539 | review: merge |
-| `Digital` | `digital` | 10,953 | review: merge |
-| `Diskutier` | `diskutieren` | 1,853 | review: merge |
-| `Doll` | `doll` | 676 | review: merge |
-| `Donnerstagmorg` | `Donnerstagmorgen` | 584 | review: merge |
-| `Dr` | `Doktor` | 995 | review: merge |
+| `DS-GVO` | `DSGVO` | 3,108 | review: merge |
+| `DU` | `du` | 2,366 | review: merge |
+| `DURCH` | `durch` | 747 | review: merge |
+| `Debut` | `Debüt` | 373 | review: merge |
+| `Deckenleucht` | `Deckenleuchte` | 786 | review: merge |
+| `Demontag` | `Demontage` | 1,314 | review: merge |
+| `Desweitere` | `weiter` | 2,608 | review: merge |
+| `Detaillierter` | `detailliert` | 436 | review: merge |
+| `Deutscher Bundestag` | `Bundestag` | 3,775 | review: merge |
+| `Dick` | `dick` | 1,553 | review: merge |
+| `Digital` | `digital` | 10,947 | review: merge |
+| `Diskutier` | `diskutieren` | 1,724 | review: merge |
+| `Doll` | `doll` | 747 | review: merge |
 | `Druckdat` | `Druckdaten` | 477 | review: merge |
-| `Druckstell` | `Druckstelle` | 604 | review: merge |
-| `Durchblutungsstörunge` | `Durchblutungsstörung` | 586 | review: merge |
-| `Dämone` | `Dämon` | 1,168 | review: merge |
-| `E-Bikes` | `E-Bike` | 1,086 | review: merge |
-| `E-Mailadresse` | `E-Mail-Adresse` | 1,534 | review: merge |
-| `E-mail` | `E-Mail` | 1,403 | review: merge |
-| `EINER` | `ein` | 822 | review: merge |
+| `Druckstell` | `Druckstelle` | 585 | review: merge |
+| `Dual` | `dual` | 1,761 | review: merge |
+| `E-Bikes` | `E-Bike` | 1,402 | review: merge |
+| `E-Mailadresse` | `E-Mail-Adresse` | 1,537 | review: merge |
+| `EINER` | `ein` | 686 | review: merge |
 | `EINFACH` | `einfach` | 774 | review: merge |
 | `ERGO` | `ergo` | 613 | review: merge |
 | `ETFs` | `ETF` | 1,805 | review: merge |
 | `EU-Mitgliedsstaat` | `EU-Mitgliedstaat` | 526 | review: merge |
 | `EURO` | `Euro` | 2,458 | review: merge |
-| `EUROPA` | `Europa` | 480 | review: merge |
 | `EX` | `Ex` | 477 | review: merge |
-| `Ehrlich` | `ehrlich` | 544 | review: merge |
-| `Eindring` | `eindringen` | 1,516 | review: merge |
-| `Einfüg` | `einfügen` | 1,663 | review: merge |
-| `Email-Adresse` | `E-Mail-Adresse` | 1,600 | review: merge |
-| `Englischkenntnis` | `Englischkenntnisse` | 2,221 | review: merge |
-| `Enter` | `entern` | 591 | review: merge |
-| `Erarbeit` | `erarbeiten` | 515 | review: merge |
-| `Erlangen` | `erlangen` | 3,353 | review: merge |
-| `Erlern` | `erlernen` | 541 | review: merge |
-| `Ermesse` | `Ermessen` | 2,483 | review: merge |
-| `Erwart` | `erwarten` | 782 | review: merge |
-| `Essgewohnheite` | `Essgewohnheit` | 513 | review: merge |
-| `Euro-Zone` | `Eurozone` | 706 | review: merge |
-| `Evtl` | `evtl` | 1,648 | review: merge |
-| `Exklusiv` | `exklusiv` | 1,987 | review: merge |
-| `Extrem` | `extrem` | 5,109 | review: merge |
-| `FAQs` | `FAQ` | 1,212 | review: merge |
+| `Easy` | `easy` | 2,244 | review: merge |
+| `Echt` | `echt` | 588 | review: merge |
+| `Ehrlich` | `ehrlich` | 476 | review: merge |
+| `Eindring` | `eindringen` | 1,507 | review: merge |
+| `Email-Adresse` | `E-Mail-Adresse` | 1,606 | review: merge |
+| `Englischkenntnis` | `Englischkenntnisse` | 2,154 | review: merge |
+| `Enter` | `entern` | 594 | review: merge |
+| `Erarbeit` | `erarbeiten` | 550 | review: merge |
+| `Ermesse` | `Ermessen` | 2,476 | review: merge |
+| `Erwart` | `erwarten` | 716 | review: merge |
+| `Erziehungsberechtigt` | `Erziehungsberechtigte` | 1,424 | review: merge |
+| `Evtl` | `eventuell` | 1,605 | review: merge |
+| `Exklusiv` | `exklusiv` | 1,986 | review: merge |
+| `Expert` | `Experte` | 2,795 | review: merge |
+| `FAQs` | `FAQ` | 134 | review: merge |
+| `FED` | `Fed` | 527 | review: merge |
 | `FIT` | `fit` | 856 | review: merge |
 | `FORUM` | `Forum` | 584 | review: merge |
 | `FRANKFURT` | `Frankfurt` | 617 | review: merge |
-| `Fahrradfahr` | `Fahrradfahren` | 1,022 | review: merge |
-| `Fehlstellunge` | `Fehlstellung` | 481 | review: merge |
-| `Fers` | `Ferse` | 1,461 | review: merge |
-| `Festleg` | `festlegen` | 580 | review: merge |
-| `Fettsäur` | `Fettsäure` | 3,650 | review: merge |
-| `Final` | `final` | 3,052 | review: merge |
-| `Finaliste` | `Finalist` | 923 | review: merge |
-| `Fkk` | `FKK` | 544 | review: merge |
-| `Flatrat` | `Flatrate` | 726 | review: merge |
-| `Flied` | `Flieder` | 488 | review: merge |
-| `Fohle` | `Fohlen` | 1,054 | review: merge |
-| `Forder` | `fordern` | 1,909 | review: merge |
-| `Fortschreit` | `fortschreiten` | 537 | review: merge |
-| `Fossili` | `Fossil` | 488 | review: merge |
-| `Fotografier` | `fotografieren` | 1,574 | review: merge |
-| `Fototapet` | `Fototapete` | 557 | review: merge |
-| `Fotz` | `Fotze` | 1,502 | review: merge |
-| `Fröhlich` | `fröhlich` | 874 | review: merge |
-| `Funktionsweis` | `Funktionsweise` | 2,003 | review: merge |
-| `Fur` | `für` | 938 | review: merge |
-| `Fußpfleg` | `Fußpflege` | 573 | review: merge |
-| `FÜR` | `für` | 10,861 | review: merge |
-| `Fältche` | `Fältchen` | 817 | review: merge |
-| `Förmche` | `Förmchen` | 523 | review: merge |
-| `Für` | `für` | 973 | review: merge |
-| `Füs` | `Fuß` | 1,040 | review: merge |
-| `GANZ` | `ganz` | 494 | review: merge |
-| `GEGEN` | `gegen` | 729 | review: merge |
+| `Fers` | `Ferse` | 1,628 | review: merge |
+| `Festleg` | `festlegen` | 130 | review: merge |
+| `Fettsäur` | `Fettsäure` | 3,637 | review: merge |
+| `Final` | `final` | 2,880 | review: merge |
+| `Finanz` | `Finanzen` | 983 | review: merge |
+| `Fitness-Studio` | `Fitnessstudio` | 648 | review: merge |
+| `Fkk` | `FKK` | 543 | review: merge |
+| `Flat` | `Flatrate` | 1,938 | review: merge |
+| `Flatrat` | `Flatrate` | 375 | review: merge |
+| `Flied` | `Flieder` | 482 | review: merge |
+| `Fohle` | `Fohlen` | 1,067 | review: merge |
+| `Fortschreit` | `fortschreiten` | 101 | review: merge |
+| `Fotografier` | `fotografieren` | 2,391 | review: merge |
+| `Fototapet` | `Fototapete` | 372 | review: merge |
+| `Fotz` | `Fotze` | 1,442 | review: merge |
+| `Fröhlich` | `fröhlich` | 940 | review: merge |
+| `Fur` | `für` | 952 | review: merge |
+| `Futures` | `Future` | 316 | review: merge |
+| `Für` | `für` | 966 | review: merge |
+| `Füs` | `Fuß` | 865 | review: merge |
+| `GANZ` | `ganz` | 292 | review: merge |
+| `GEGEN` | `gegen` | 659 | review: merge |
 | `GMBH` | `GmbH` | 841 | review: merge |
-| `GNU` | `Gnu` | 781 | review: merge |
+| `GNU` | `Gnu` | 770 | review: merge |
 | `GOLD` | `Gold` | 613 | review: merge |
 | `GOTT` | `Gott` | 797 | review: merge |
-| `GRATIS` | `gratis` | 1,034 | review: merge |
+| `GRATIS` | `gratis` | 842 | review: merge |
 | `GUT` | `gut` | 1,036 | review: merge |
-| `Gallen` | `Galle` | 519 | review: merge |
-| `Gar` | `gar` | 1,121 | review: merge |
-| `Geland` | `Geländer` | 787 | review: merge |
-| `Gemeinderät` | `Gemeinderat` | 489 | review: merge |
-| `Gemeinsame` | `gemeinsam` | 502 | review: merge |
-| `Gemäss` | `gemäß` | 1,393 | review: merge |
-| `German` | `Germane` | 6,526 | review: merge |
-| `Geschenkideen` | `Geschenkidee` | 1,329 | review: merge |
-| `Gesundheitsdat` | `Gesundheitsdaten` | 553 | review: merge |
-| `Getreu` | `getreu` | 865 | review: merge |
-| `Geweb` | `Gewebe` | 6,067 | review: merge |
-| `Gewind` | `Gewinde` | 1,715 | review: merge |
-| `Gewinnspiele` | `Gewinnspiel` | 499 | review: merge |
-| `Gliedmaß` | `Gliedmaße` | 900 | review: merge |
-| `Global` | `global` | 7,407 | review: merge |
-| `Glücklicherweis` | `glücklicherweise` | 1,434 | review: merge |
+| `Games` | `Game` | 11,332 | review: merge |
+| `Gar` | `gar` | 1,527 | review: merge |
+| `Gay` | `gay` | 1,074 | review: merge |
+| `Geland` | `Geländer` | 1,270 | review: merge |
+| `Gemeinderät` | `Gemeinderat` | 547 | review: merge |
+| `Gemäss` | `gemäß` | 1,415 | review: merge |
+| `Generika` | `Generikum` | 918 | review: merge |
+| `Geschenkideen` | `Geschenkidee` | 695 | review: merge |
+| `Gesundheitsdat` | `Gesundheitsdaten` | 556 | review: merge |
+| `Getreu` | `getreu` | 827 | review: merge |
+| `Gewind` | `Gewinde` | 1,758 | review: merge |
+| `Global` | `global` | 7,400 | review: merge |
 | `Gmbh` | `GmbH` | 672 | review: merge |
-| `Golden` | `golden` | 3,953 | review: merge |
-| `Golf#Masc` | `Golf` | 723 | review: merge |
-| `Gro` | `Gros` | 499 | review: merge |
-| `Gross` | `groß` | 1,293 | review: merge |
+| `Golden` | `golden` | 3,783 | review: merge |
+| `Gro` | `Gros` | 481 | review: merge |
+| `Gross` | `groß` | 1,224 | review: merge |
+| `Gutschein-Code` | `Gutscheincode` | 618 | review: merge |
 | `HAMBURG` | `Hamburg` | 605 | review: merge |
 | `HAUS` | `Haus` | 531 | review: merge |
-| `HERRN` | `Herr` | 1,271 | review: merge |
-| `HEUTE` | `heute` | 818 | review: merge |
-| `HIER` | `hier` | 5,677 | review: merge |
-| `HILFE` | `Hilfe` | 477 | review: merge |
-| `HINWEIS` | `Hinweis` | 1,235 | review: merge |
+| `HERRN` | `Herr` | 1,273 | review: merge |
+| `HEUTE` | `heute` | 810 | review: merge |
+| `HIER` | `hier` | 5,409 | review: merge |
+| `HILFE` | `Hilfe` | 476 | review: merge |
+| `HINWEIS` | `Hinweis` | 1,236 | review: merge |
 | `HM` | `hm` | 781 | review: merge |
 | `HOTEL` | `Hotel` | 511 | review: merge |
-| `Halterunge` | `Halterung` | 884 | review: merge |
-| `Handlungsempfehlunge` | `Handlungsempfehlung` | 1,297 | review: merge |
-| `Handtaschen` | `Handtasche` | 666 | review: merge |
-| `Handumdreh` | `Handumdrehen` | 2,392 | review: merge |
-| `Hart` | `hart` | 1,787 | review: merge |
-| `Hauptroll` | `Hauptrolle` | 2,715 | review: merge |
-| `Hautpfleg` | `Hautpflege` | 1,292 | review: merge |
-| `Hbf` | `Hauptbahnhof` | 653 | review: merge |
-| `Heilig` | `heilig` | 686 | review: merge |
-| `Helferinn` | `Helferin` | 657 | review: merge |
-| `Her` | `her` | 1,360 | review: merge |
-| `Heraus` | `heraus` | 527 | review: merge |
-| `Herzrase` | `Herzrasen` | 523 | review: merge |
-| `Herzrhythmusstörunge` | `Herzrhythmusstörung` | 774 | review: merge |
-| `Hierdurch` | `hierdurch` | 2,461 | review: merge |
-| `Hilfestellunge` | `Hilfestellung` | 1,470 | review: merge |
-| `Hinzufüg` | `hinzufügen` | 2,726 | review: merge |
-| `Hode` | `Hoden` | 975 | review: merge |
-| `Hol` | `holen` | 1,553 | review: merge |
-| `Homepag` | `Homepage` | 931 | review: merge |
-| `Human` | `human` | 2,698 | review: merge |
-| `Hyperlinks` | `Hyperlink` | 1,616 | review: merge |
-| `Händche` | `Händchen` | 1,011 | review: merge |
-| `Händewasch` | `Händewaschen` | 494 | review: merge |
-| `Häppche` | `Häppchen` | 559 | review: merge |
-| `Häusche` | `Häuschen` | 1,592 | review: merge |
-| `ICH` | `ich` | 4,102 | review: merge |
-| `IMMER` | `immer` | 742 | review: merge |
-| `IN` | `in` | 7,390 | review: merge |
+| `Handtaschen` | `Handtasche` | 316 | review: merge |
+| `Handumdreh` | `Handumdrehen` | 2,728 | review: merge |
+| `Happy` | `happy` | 3,265 | review: merge |
+| `Hart` | `hart` | 902 | review: merge |
+| `Hauptroll` | `Hauptrolle` | 3,592 | review: merge |
+| `Heilig` | `heilig` | 982 | review: merge |
+| `Her` | `her` | 1,307 | review: merge |
+| `Heraus` | `heraus` | 429 | review: merge |
+| `Herzogin` | `Herzog` | 1,173 | review: merge |
+| `Herzrase` | `Herzrasen` | 463 | review: merge |
+| `High` | `high` | 8,557 | review: merge |
+| `Hode` | `Hoden` | 1,195 | review: merge |
+| `Hol` | `holen` | 1,555 | review: merge |
+| `Home-Office` | `Homeoffice` | 1,056 | review: merge |
+| `Homepag` | `Homepage` | 880 | review: merge |
+| `Homosexuell` | `homosexuell` | 939 | review: merge |
+| `Human` | `human` | 2,591 | review: merge |
+| `ICH` | `ich` | 4,019 | review: merge |
+| `IMMER` | `immer` | 601 | review: merge |
+| `IN` | `in` | 9,258 | review: merge |
 | `INFO` | `Info` | 553 | review: merge |
 | `INFORMATION` | `Information` | 629 | review: merge |
 | `INFORMATIONEN` | `Information` | 681 | review: merge |
-| `INHALT` | `Inhalt` | 813 | review: merge |
+| `INHALT` | `Inhalt` | 812 | review: merge |
 | `INHALTSVERZEICHNIS` | `Inhaltsverzeichnis` | 631 | review: merge |
 | `ISS` | `essen` | 1,064 | review: merge |
-| `Importier` | `importieren` | 899 | review: merge |
-| `Indian` | `Indianer` | 1,671 | review: merge |
+| `Importier` | `importieren` | 865 | review: merge |
 | `Indizier` | `indizieren` | 551 | review: merge |
-| `Inflationsrat` | `Inflationsrate` | 795 | review: merge |
-| `Inklusive` | `inklusive` | 1,740 | review: merge |
-| `Inkrafttret` | `Inkrafttreten` | 2,124 | review: merge |
-| `Inmitt` | `inmitten` | 1,258 | review: merge |
-| `Inner` | `Innere` | 2,988 | review: merge |
-| `Inputs` | `Input` | 520 | review: merge |
-| `Inserente` | `Inserent` | 769 | review: merge |
-| `Institute` | `Institut` | 2,438 | review: merge |
-| `Intensiv` | `intensiv` | 732 | review: merge |
-| `Interessanterweis` | `interessanterweise` | 524 | review: merge |
-| `International` | `international` | 14,854 | review: merge |
-| `Internet-Seite` | `Internetseite` | 1,328 | review: merge |
-| `Investieren` | `investieren` | 1,261 | review: merge |
-| `Inwiefer` | `inwiefern` | 1,063 | review: merge |
-| `JETZT` | `jetzt` | 3,229 | review: merge |
-| `Jahrelang` | `jahrelang` | 945 | review: merge |
-| `Jeweil` | `jeweils` | 1,364 | review: merge |
-| `Jeweils` | `jeweils` | 474 | review: merge |
-| `Jg` | `Jahrgang` | 913 | review: merge |
-| `Jogg` | `joggen` | 1,411 | review: merge |
-| `Jugendherberg` | `Jugendherberge` | 1,522 | review: merge |
-| `Jung` | `jung` | 6,877 | review: merge |
+| `Inflationsrat` | `Inflationsrate` | 672 | review: merge |
+| `Inhouse` | `inhouse` | 469 | review: merge |
+| `Inner` | `inner` | 296 | review: merge |
+| `Inserente` | `Inserent` | 788 | review: merge |
+| `Institute` | `Institut` | 3,634 | review: merge |
+| `Intensiv` | `intensiv` | 68 | review: merge |
+| `International` | `international` | 13,607 | review: merge |
+| `Internet-Angebot` | `Internetangebot` | 511 | review: merge |
+| `Internet-Browser` | `Internetbrowser` | 1,002 | review: merge |
+| `Internet-Seite` | `Internetseite` | 1,298 | review: merge |
+| `Investieren` | `investieren` | 158 | review: merge |
+| `JETZT` | `jetzt` | 1,435 | review: merge |
+| `Jahrelang` | `jahrelang` | 941 | review: merge |
+| `Jeweils` | `jeweils` | 267 | review: merge |
+| `Jg` | `Jahrgang` | 998 | review: merge |
+| `Jogg` | `joggen` | 1,686 | review: merge |
+| `Jugendherberg` | `Jugendherberge` | 455 | review: merge |
+| `Jung` | `jung` | 6,804 | review: merge |
+| `Just` | `just` | 1,952 | review: merge |
+| `KFZ` | `Kfz` | 2,084 | review: merge |
 | `KLICK` | `Klick` | 685 | review: merge |
-| `KOSTENLOS` | `kostenlos` | 1,070 | review: merge |
+| `KO` | `K.o.` | 621 | review: merge |
+| `KOSTENLOS` | `kostenlos` | 1,068 | review: merge |
+| `Kanar` | `Kanaren` | 660 | review: merge |
 | `Kapitaliste` | `Kapitalist` | 577 | review: merge |
-| `Karpfe` | `Karpfen` | 770 | review: merge |
-| `Kart` | `Karte` | 824 | review: merge |
-| `Kartenleg` | `Kartenlegen` | 808 | review: merge |
-| `Katalonie` | `Katalonien` | 729 | review: merge |
+| `Karpfe` | `Karpfen` | 818 | review: merge |
+| `Kartenleg` | `Kartenlegen` | 1,496 | review: merge |
 | `Kath` | `katholisch` | 534 | review: merge |
-| `Kleinanzeig` | `Kleinanzeige` | 768 | review: merge |
-| `Kleinanzeigen` | `Kleinanzeige` | 2,855 | review: merge |
-| `Kommentier` | `kommentieren` | 646 | review: merge |
+| `Kleinanzeig` | `Kleinanzeige` | 775 | review: merge |
+| `Kleinanzeigen` | `Kleinanzeige` | 187 | review: merge |
+| `Know-How` | `Know-how` | 2,562 | review: merge |
+| `Koch-Institut` | `Robert-Koch-Institut` | 667 | review: merge |
+| `Kommentier` | `kommentieren` | 984 | review: merge |
 | `Kompatibel` | `kompatibel` | 1,508 | review: merge |
-| `Konfitür` | `Konfitüre` | 566 | review: merge |
-| `Konkurrente` | `Konkurrent` | 4,536 | review: merge |
-| `Konsen` | `Konsens` | 2,073 | review: merge |
-| `Kontaktanzeig` | `Kontaktanzeige` | 1,731 | review: merge |
-| `Kontodate` | `Kontodaten` | 775 | review: merge |
-| `Koriand` | `Koriander` | 858 | review: merge |
-| `Kostengründen` | `Kostengrund` | 571 | review: merge |
-| `Krankenpfleg` | `Krankenpflege` | 574 | review: merge |
-| `Kreditkartendat` | `Kreditkartendaten` | 907 | review: merge |
-| `Kundendate` | `Kundendaten` | 2,190 | review: merge |
-| `Kunstrase` | `Kunstrasen` | 469 | review: merge |
-| `Kurzer` | `kurz` | 476 | review: merge |
+| `Konfitür` | `Konfitüre` | 525 | review: merge |
+| `Konsen` | `Konsens` | 2,025 | review: merge |
+| `Kontaktanzeig` | `Kontaktanzeige` | 101 | review: merge |
+| `Kontodate` | `Kontodaten` | 786 | review: merge |
+| `Konversations-Lexikon` | `Konversationslexikon` | 620 | review: merge |
+| `Kreditkartendat` | `Kreditkartendaten` | 393 | review: merge |
+| `Kundendate` | `Kundendaten` | 2,225 | review: merge |
+| `Kunstrase` | `Kunstrasen` | 349 | review: merge |
 | `Kurzum` | `kurzum` | 1,423 | review: merge |
-| `Kuvertür` | `Kuvertüre` | 609 | review: merge |
+| `Kuvertür` | `Kuvertüre` | 598 | review: merge |
 | `KÖNNEN` | `können` | 642 | review: merge |
-| `Kärtche` | `Kärtchen` | 742 | review: merge |
-| `Köpfch` | `Köpfchen` | 586 | review: merge |
-| `Körbche` | `Körbchen` | 1,009 | review: merge |
-| `KünstlerInn` | `Künstler` | 549 | review: merge |
-| `LEBEN` | `Leben` | 1,058 | review: merge |
-| `LESEN` | `lesen` | 466 | review: merge |
+| `LEBEN` | `Leben` | 1,059 | review: merge |
+| `LESEN` | `lesen` | 446 | review: merge |
 | `LINK` | `Link` | 648 | review: merge |
+| `LINZ` | `Linz` | 625 | review: merge |
 | `LIVE` | `live` | 1,419 | review: merge |
 | `LOTTO` | `Lotto` | 737 | review: merge |
-| `Lahm` | `lahm` | 931 | review: merge |
-| `Lange` | `lange` | 5,679 | review: merge |
-| `Leckerbisse` | `Leckerbissen` | 1,031 | review: merge |
-| `Leckereie` | `Leckerei` | 2,376 | review: merge |
-| `Legal` | `legal` | 1,278 | review: merge |
-| `LehrerInnen` | `Lehrer` | 774 | review: merge |
-| `Leistungsdate` | `Leistungsdaten` | 534 | review: merge |
-| `Liebevoll` | `liebevoll` | 650 | review: merge |
-| `Liegenschafte` | `Liegenschaft` | 939 | review: merge |
-| `Linkshänd` | `Linkshänder` | 474 | review: merge |
-| `Live` | `live` | 3,260 | review: merge |
-| `Lockerunge` | `Lockerung` | 641 | review: merge |
-| `Logisch` | `logisch` | 548 | review: merge |
-| `Looks` | `Look` | 818 | review: merge |
-| `Lustig` | `lustig` | 496 | review: merge |
-| `Lymphknote` | `Lymphknoten` | 745 | review: merge |
-| `MACHEN` | `machen` | 492 | review: merge |
+| `LSF` | `Lichtschutzfaktor` | 545 | review: merge |
+| `Lahm` | `lahm` | 951 | review: merge |
+| `Lange` | `lang` | 5,412 | review: merge |
+| `Leckereie` | `Leckerei` | 1,926 | review: merge |
+| `Led` | `LED` | 1,040 | review: merge |
+| `Legal` | `legal` | 1,289 | review: merge |
+| `LehrerInnen` | `Lehrer` | 786 | review: merge |
+| `Leistungsdate` | `Leistungsdaten` | 444 | review: merge |
+| `Liebevoll` | `liebevoll` | 123 | review: merge |
+| `Live` | `live` | 11,960 | review: merge |
+| `Live-Ticker` | `Liveticker` | 689 | review: merge |
+| `Logisch` | `logisch` | 518 | review: merge |
+| `Looks` | `Look` | 770 | review: merge |
+| `Lustig` | `lustig` | 463 | review: merge |
+| `MACHEN` | `machen` | 493 | review: merge |
 | `MAN` | `man` | 1,652 | review: merge |
 | `MEGA` | `mega` | 474 | review: merge |
 | `MENSCHEN` | `Mensch` | 484 | review: merge |
-| `MIT` | `mit` | 6,629 | review: merge |
-| `MUSS` | `müssen` | 1,111 | review: merge |
-| `Makeup` | `Make-up` | 683 | review: merge |
-| `Malediv` | `Malediven` | 604 | review: merge |
-| `Malwar` | `Malware` | 3,199 | review: merge |
-| `Maniere` | `Manieren` | 471 | review: merge |
-| `Manner` | `Mann` | 742 | review: merge |
-| `Massiv` | `massiv` | 570 | review: merge |
-| `Massnahme` | `Maßnahme` | 650 | review: merge |
-| `Masterstudiengäng` | `Masterstudiengang` | 603 | review: merge |
-| `Matt` | `matt` | 3,288 | review: merge |
-| `Maxim` | `Maxime` | 1,021 | review: merge |
-| `Mediadate` | `Mediadaten` | 488 | review: merge |
-| `Meerschweinche` | `Meerschweinchen` | 1,047 | review: merge |
+| `MIT` | `mit` | 6,637 | review: merge |
+| `MUSS` | `müssen` | 1,470 | review: merge |
+| `Mail-Adresse` | `Mailadresse` | 491 | review: merge |
+| `Make-Up` | `Make-up` | 1,115 | review: merge |
+| `Manner` | `Mann` | 732 | review: merge |
+| `Massnahme` | `Maßnahme` | 625 | review: merge |
+| `Master-Studiengang` | `Masterstudiengang` | 622 | review: merge |
+| `Masterstudiengäng` | `Masterstudiengang` | 644 | review: merge |
+| `Matt` | `matt` | 3,305 | review: merge |
+| `Maxim` | `Maxime` | 705 | review: merge |
 | `Mental` | `mental` | 482 | review: merge |
-| `Menu` | `Menü` | 965 | review: merge |
-| `Merke` | `merken` | 3,024 | review: merge |
-| `Messdat` | `Messdaten` | 561 | review: merge |
-| `Messia` | `Messias` | 736 | review: merge |
+| `Menu` | `Menü` | 947 | review: merge |
+| `Merke` | `merken` | 1,190 | review: merge |
+| `Messdat` | `Messdaten` | 439 | review: merge |
 | `Metadat` | `Metadaten` | 1,627 | review: merge |
-| `Mi` | `Mittwoch` | 1,835 | review: merge |
-| `Mietverhältniss` | `Mietverhältnis` | 542 | review: merge |
-| `MigrantInn` | `Migrant` | 468 | review: merge |
-| `Migrantinn` | `Migrantin` | 674 | review: merge |
-| `Mikroorganism` | `Mikroorganismus` | 1,695 | review: merge |
-| `Miser` | `Misere` | 643 | review: merge |
-| `Missständ` | `Missstand` | 1,131 | review: merge |
-| `Mo` | `Montag` | 1,932 | review: merge |
-| `Modern` | `modern` | 3,458 | review: merge |
-| `Mormon` | `Mormone` | 2,229 | review: merge |
-| `Mountainbik` | `Mountainbike` | 596 | review: merge |
-| `Musikante` | `Musikant` | 626 | review: merge |
-| `Musizier` | `musizieren` | 1,013 | review: merge |
+| `Metallic` | `metallic` | 626 | review: merge |
+| `Mi` | `Mittwoch` | 1,833 | review: merge |
+| `Migrantinn` | `Migrant` | 681 | review: merge |
+| `Mini` | `mini` | 7,994 | review: merge |
+| `Missständ` | `Missstand` | 1,230 | review: merge |
+| `Mo` | `Montag` | 1,966 | review: merge |
+| `Modern` | `modern` | 3,897 | review: merge |
+| `Moin` | `moin` | 1,915 | review: merge |
+| `Mormon` | `Mormone` | 1,971 | review: merge |
+| `Mountainbik` | `Mountainbike` | 649 | review: merge |
+| `Musikante` | `Musikant` | 610 | review: merge |
+| `Musizier` | `musizieren` | 982 | review: merge |
 | `MÜNCHEN` | `München` | 521 | review: merge |
-| `Männch` | `Männchen` | 2,322 | review: merge |
-| `NACH` | `nach` | 1,464 | review: merge |
-| `NEIN` | `nein` | 1,937 | review: merge |
+| `NACH` | `nach` | 1,463 | review: merge |
+| `NEIN` | `nein` | 1,935 | review: merge |
 | `NEU` | `neu` | 4,675 | review: merge |
 | `NICHTS` | `nichts` | 901 | review: merge |
 | `NIE` | `nie` | 1,069 | review: merge |
 | `NOCH` | `noch` | 1,178 | review: merge |
 | `NORD` | `Nord` | 466 | review: merge |
-| `NUR` | `nur` | 2,760 | review: merge |
-| `Nachfrag` | `Nachfrage` | 1,610 | review: merge |
+| `NS` | `Nationalsozialismus` | 799 | review: merge |
+| `NUR` | `nur` | 2,763 | review: merge |
+| `Nachfrag` | `Nachfrage` | 1,869 | review: merge |
 | `Nackt` | `nackt` | 1,323 | review: merge |
-| `Nah` | `nah` | 671 | review: merge |
-| `Navigier` | `navigieren` | 571 | review: merge |
-| `Neopr` | `Neopren` | 649 | review: merge |
+| `Nah` | `nah` | 690 | review: merge |
+| `National` | `national` | 6,530 | review: merge |
+| `Navigier` | `navigieren` | 315 | review: merge |
+| `Neopr` | `Neopren` | 484 | review: merge |
 | `Netto` | `netto` | 1,433 | review: merge |
-| `Neuer` | `neu` | 2,686 | review: merge |
-| `Neuerscheinunge` | `Neuerscheinung` | 780 | review: merge |
-| `Neutral` | `neutral` | 471 | review: merge |
-| `Nie` | `nie` | 4,178 | review: merge |
-| `Normal` | `normal` | 1,414 | review: merge |
-| `Notfäll` | `Notfall` | 987 | review: merge |
-| `Nov` | `November` | 1,527 | review: merge |
-| `Nutzerdat` | `Nutzerdaten` | 1,442 | review: merge |
-| `Nutzerinne` | `Nutzerin` | 815 | review: merge |
-| `Nutzungsdate` | `Nutzungsdaten` | 810 | review: merge |
-| `OB` | `ob` | 1,580 | review: merge |
+| `Neuer` | `neu` | 1,335 | review: merge |
+| `Neuerscheinunge` | `Neuerscheinung` | 477 | review: merge |
+| `Neutral` | `neutral` | 476 | review: merge |
+| `Nie` | `nie` | 277 | review: merge |
+| `Normal` | `normal` | 331 | review: merge |
+| `Nutzungsdate` | `Nutzungsdaten` | 465 | review: merge |
+| `OB` | `ob` | 1,570 | review: merge |
 | `ODER` | `oder` | 2,273 | review: merge |
-| `OHNE` | `ohne` | 2,201 | review: merge |
+| `OHNE` | `ohne` | 2,025 | review: merge |
 | `ORIGINAL` | `Original` | 504 | review: merge |
-| `Ochs` | `Ochse` | 469 | review: merge |
-| `Oder` | `oder` | 2,900 | review: merge |
-| `Onlin` | `online` | 11,775 | review: merge |
-| `Oral` | `oral` | 696 | review: merge |
-| `Out` | `out` | 2,437 | review: merge |
-| `PI` | `Pi` | 1,376 | review: merge |
+| `Och` | `och` | 564 | review: merge |
+| `Ochs` | `Ochse` | 329 | review: merge |
+| `Oder` | `oder` | 8,538 | review: merge |
+| `Onlinemarketing` | `Online-Marketing` | 478 | review: merge |
+| `Oral` | `oral` | 681 | review: merge |
+| `Out` | `out` | 2,493 | review: merge |
+| `PI` | `Pi` | 1,387 | review: merge |
 | `PIRATEN` | `Pirat` | 665 | review: merge |
 | `PLUS` | `plus` | 2,071 | review: merge |
 | `PREMIUM` | `Premium` | 796 | review: merge |
-| `PRO` | `pro` | 2,585 | review: merge |
+| `PRO` | `pro` | 2,591 | review: merge |
 | `PULS` | `Puls` | 1,128 | review: merge |
-| `Paillett` | `Paillette` | 594 | review: merge |
-| `Panikattack` | `Panikattacke` | 638 | review: merge |
-| `Paprikaschot` | `Paprikaschote` | 504 | review: merge |
-| `Parties` | `Party` | 801 | review: merge |
+| `Paillett` | `Paillette` | 600 | review: merge |
+| `Paprikaschot` | `Paprikaschote` | 225 | review: merge |
+| `Parties` | `Party` | 805 | review: merge |
 | `Performances` | `Performance` | 618 | review: merge |
-| `Personendat` | `Personendaten` | 953 | review: merge |
-| `Perück` | `Perücke` | 501 | review: merge |
-| `Pfingst` | `Pfingsten` | 1,803 | review: merge |
-| `Pflegeheime` | `Pflegeheim` | 725 | review: merge |
-| `Pfort` | `Pforte` | 2,251 | review: merge |
-| `Philippine` | `Philippinen` | 923 | review: merge |
-| `Photo` | `Foto` | 3,004 | review: merge |
-| `Plantag#day` | `Plantage` | 847 | review: merge |
-| `Plastiktüt` | `Plastiktüte` | 578 | review: merge |
-| `Platzier` | `platzieren` | 485 | review: merge |
-| `Plug-Ins` | `Plug-in` | 540 | review: merge |
-| `Point` | `Pointe` | 4,591 | review: merge |
-| `Polyethyl` | `Polyethylen` | 589 | review: merge |
-| `Polypropyl` | `Polypropylen` | 646 | review: merge |
-| `Populiste` | `Populist` | 468 | review: merge |
-| `Postbot` | `Postbote` | 624 | review: merge |
+| `Personendat` | `Personendaten` | 512 | review: merge |
+| `Photo` | `Foto` | 1,989 | review: merge |
+| `Photovoltaik-Anlage` | `Photovoltaikanlage` | 686 | review: merge |
+| `Platzier` | `platzieren` | 285 | review: merge |
+| `Plug-Ins` | `Plugin` | 543 | review: merge |
+| `Plug-in` | `Plugin` | 901 | review: merge |
+| `Populiste` | `Populist` | 478 | review: merge |
+| `Postbot` | `Postbote` | 148 | review: merge |
 | `Potential` | `Potenzial` | 1,822 | review: merge |
-| `Praktikante` | `Praktikant` | 1,388 | review: merge |
-| `Preis-Leistung` | `Preis-Leistungs-Verhältnis` | 523 | review: merge |
-| `Preiswert` | `preiswert` | 534 | review: merge |
-| `Prellunge` | `Prellung` | 507 | review: merge |
-| `Press` | `pressen` | 2,108 | review: merge |
-| `Presse-Agentur` | `Presseagentur` | 1,860 | review: merge |
-| `Prima` | `prima` | 1,433 | review: merge |
-| `Problemstellunge` | `Problemstellung` | 946 | review: merge |
+| `Praktikante` | `Praktikant` | 1,376 | review: merge |
+| `Preis-Leistungsverhältnis` | `Preis-Leistungs-Verhältnis` | 2,346 | review: merge |
+| `Preiswert` | `preiswert` | 532 | review: merge |
+| `Prellunge` | `Prellung` | 502 | review: merge |
+| `Presse-Agentur` | `Presseagentur` | 1,858 | review: merge |
+| `Prima` | `prima` | 1,424 | review: merge |
+| `Probiotika` | `Probiotikum` | 530 | review: merge |
 | `Produktionsstätt` | `Produktionsstätte` | 849 | review: merge |
-| `Promis` | `Promi` | 1,399 | review: merge |
-| `Präsentier` | `präsentieren` | 479 | review: merge |
+| `Professionals` | `Professional` | 356 | review: merge |
+| `Promis` | `Promi` | 1,296 | review: merge |
+| `Präsentier` | `präsentieren` | 392 | review: merge |
 | `Punkto` | `puncto` | 560 | review: merge |
 | `QM` | `qm` | 676 | review: merge |
+| `QR` | `QR-Code` | 652 | review: merge |
 | `QUALITÄT` | `Qualität` | 721 | review: merge |
-| `Quasi` | `quasi` | 791 | review: merge |
-| `ROM` | `Rom` | 477 | review: merge |
-| `Radiesche` | `Radieschen` | 537 | review: merge |
-| `Rally` | `Rallye` | 796 | review: merge |
-| `Rasch` | `rasch` | 573 | review: merge |
-| `Rau` | `rau` | 533 | review: merge |
-| `Raus` | `raus` | 1,635 | review: merge |
-| `Real` | `real` | 5,414 | review: merge |
-| `Rechenzentr` | `Rechenzentrum` | 1,689 | review: merge |
-| `Rechtsfolg` | `Rechtsfolge` | 524 | review: merge |
-| `Rechtspopuliste` | `Rechtspopulist` | 709 | review: merge |
-| `Regularie` | `Regularien` | 504 | review: merge |
-| `Reichweit` | `Reichweite` | 549 | review: merge |
-| `Reisedat` | `Reisedaten` | 570 | review: merge |
-| `Reizunge` | `Reizung` | 666 | review: merge |
-| `Reportag` | `Reportage` | 3,092 | review: merge |
-| `Revolt` | `Revolte` | 551 | review: merge |
-| `Rezepture` | `Rezeptur` | 916 | review: merge |
-| `Rhiniti` | `Rhinitis` | 548 | review: merge |
-| `Rieme` | `Riemen` | 1,561 | review: merge |
-| `Rosa` | `rosa` | 4,502 | review: merge |
-| `Röntg` | `Röntgen` | 768 | review: merge |
-| `Rückleucht` | `Rückleuchte` | 498 | review: merge |
-| `Rückstellunge` | `Rückstellung` | 593 | review: merge |
-| `SEHR` | `sehr` | 1,210 | review: merge |
-| `SELBST` | `selbst` | 552 | review: merge |
+| `Quasi` | `quasi` | 789 | review: merge |
+| `ROM` | `Rom` | 534 | review: merge |
+| `Rally` | `Rallye` | 792 | review: merge |
+| `Rasch` | `rasch` | 651 | review: merge |
+| `Raus` | `raus` | 213 | review: merge |
+| `Real` | `real` | 5,447 | review: merge |
+| `Regularie` | `Regularien` | 64 | review: merge |
+| `Reichweit` | `Reichweite` | 343 | review: merge |
+| `Reisedat` | `Reisedaten` | 549 | review: merge |
+| `Render` | `rendern` | 532 | review: merge |
+| `Reviews` | `Review` | 871 | review: merge |
+| `Rosa` | `rosa` | 4,514 | review: merge |
+| `Rot-Weiß` | `rot-weiß` | 632 | review: merge |
+| `Royal` | `royal` | 5,483 | review: merge |
+| `Röntg` | `Röntgen` | 734 | review: merge |
+| `Rückleucht` | `Rückleuchte` | 472 | review: merge |
+| `SAT-TV` | `Sat-TV` | 491 | review: merge |
+| `SCHUFA` | `Schufa` | 617 | review: merge |
+| `SEHR` | `sehr` | 1,209 | review: merge |
+| `SELBST` | `selbst` | 546 | review: merge |
 | `SERVICE` | `Service` | 645 | review: merge |
-| `SET` | `Set` | 503 | review: merge |
-| `SICH` | `sich` | 1,218 | review: merge |
+| `SET` | `Set` | 506 | review: merge |
+| `SICH` | `sich` | 1,094 | review: merge |
 | `SICHERHEIT` | `Sicherheit` | 474 | review: merge |
 | `SMART` | `smart` | 608 | review: merge |
-| `SO` | `so` | 1,114 | review: merge |
+| `SO` | `so` | 1,561 | review: merge |
 | `SOFORT` | `sofort` | 966 | review: merge |
-| `SPA` | `Spa` | 1,075 | review: merge |
-| `SPIEGEL` | `Spiegel` | 2,457 | review: merge |
+| `SPA` | `Spa` | 1,082 | review: merge |
+| `SPIEGEL` | `Spiegel` | 2,459 | review: merge |
 | `SPORT` | `Sport` | 661 | review: merge |
 | `STADT` | `Stadt` | 465 | review: merge |
 | `STANDARD` | `Standard` | 1,619 | review: merge |
-| `STAR` | `Star` | 561 | review: merge |
+| `STAR` | `Star` | 555 | review: merge |
 | `SUPER` | `super` | 779 | review: merge |
 | `SYSTEM` | `System` | 475 | review: merge |
 | `Sa` | `Samstag` | 2,086 | review: merge |
-| `Sabotag` | `Sabotage` | 539 | review: merge |
-| `Salafiste` | `Salafist` | 678 | review: merge |
-| `Salbum` | `Salbe` | 1,300 | review: merge |
-| `Saucen` | `Sauce` | 557 | review: merge |
-| `Saun` | `Sauna` | 913 | review: merge |
+| `Saucen` | `Sauce` | 359 | review: merge |
+| `Saun` | `Sauna` | 932 | review: merge |
 | `Schalott` | `Schalotte` | 882 | review: merge |
-| `Schlafengehe` | `Schlafengehen` | 943 | review: merge |
-| `Schlafstörunge` | `Schlafstörung` | 2,667 | review: merge |
-| `Schlank` | `schlank` | 577 | review: merge |
-| `Schlauf` | `Schlaufe` | 804 | review: merge |
-| `Schleimhäut` | `Schleimhaut` | 840 | review: merge |
-| `Schlesie` | `Schlesien` | 521 | review: merge |
-| `Schliessung` | `Schließung` | 332 | review: merge |
-| `Schnupfe` | `Schnupfen` | 1,443 | review: merge |
-| `Schreibware` | `Schreibwaren` | 486 | review: merge |
-| `Schubkast` | `Schubkasten` | 477 | review: merge |
-| `Schulranz` | `Schulranzen` | 721 | review: merge |
+| `Schlafengehe` | `Schlafengehen` | 937 | review: merge |
+| `Schlank` | `schlank` | 591 | review: merge |
+| `Schlauf` | `Schlaufe` | 796 | review: merge |
+| `Schleimhäut` | `Schleimhaut` | 812 | review: merge |
+| `Schliessung` | `Schließung` | 312 | review: merge |
+| `Schritt-für-Schritt` | `Schritt für Schritt` | 464 | review: merge |
+| `Schulranz` | `Schulranzen` | 726 | review: merge |
 | `Schwarz` | `schwarz` | 17,192 | review: merge |
-| `Schweißen` | `schweißen` | 956 | review: merge |
-| `Schwellunge` | `Schwellung` | 1,700 | review: merge |
-| `Schätzche` | `Schätzchen` | 601 | review: merge |
-| `Schön` | `schön` | 1,697 | review: merge |
-| `Scree` | `Screen` | 871 | review: merge |
-| `Services` | `Service` | 16,654 | review: merge |
-| `Serviett` | `Serviette` | 752 | review: merge |
-| `Seychelle` | `Seychellen` | 592 | review: merge |
-| `Short` | `Shorts` | 2,500 | review: merge |
-| `Singen` | `singen` | 935 | review: merge |
+| `Schweißen` | `schweißen` | 219 | review: merge |
+| `Schwellunge` | `Schwellung` | 1,695 | review: merge |
+| `Schwäbisch` | `schwäbisch` | 1,918 | review: merge |
+| `Schön` | `schön` | 1,027 | review: merge |
+| `Services` | `Service` | 12,340 | review: merge |
+| `Serviett` | `Serviette` | 821 | review: merge |
+| `Sexy` | `sexy` | 3,194 | review: merge |
+| `Short` | `Shorts` | 3,721 | review: merge |
+| `Singen` | `singen` | 1,303 | review: merge |
+| `Sinti` | `Sinto` | 786 | review: merge |
+| `Skills` | `Skill` | 2,620 | review: merge |
 | `Skipist` | `Skipiste` | 487 | review: merge |
-| `Smart` | `smart` | 10,852 | review: merge |
+| `Sklavin` | `Sklave` | 836 | review: merge |
+| `Slots` | `Slot` | 3,680 | review: merge |
+| `Smart` | `smart` | 10,804 | review: merge |
+| `Soft` | `soft` | 2,329 | review: merge |
 | `Software-Entwicklung` | `Softwareentwicklung` | 586 | review: merge |
-| `Solar` | `solar` | 3,593 | review: merge |
-| `Soliste` | `Solist` | 940 | review: merge |
-| `Sonnencrem` | `Sonnencreme` | 846 | review: merge |
-| `Sonnenstrahle` | `Sonnenstrahl` | 2,013 | review: merge |
-| `Sozialleistungen` | `Sozialleistung` | 1,081 | review: merge |
-| `Spermie` | `Spermium` | 625 | review: merge |
-| `Spielwar` | `Spielwaren` | 918 | review: merge |
-| `Spontan` | `spontan` | 706 | review: merge |
-| `Sports` | `Sport` | 4,942 | review: merge |
-| `Sportstätt` | `Sportstätte` | 643 | review: merge |
-| `Spots` | `Spot` | 741 | review: merge |
-| `Spring` | `springen` | 2,145 | review: merge |
-| `Springen` | `springen` | 928 | review: merge |
-| `Stammdat` | `Stammdaten` | 950 | review: merge |
-| `Standardmäßig` | `standardmäßig` | 1,468 | review: merge |
-| `Start-ups` | `Start-up` | 1,480 | review: merge |
+| `Software-Lösung` | `Softwarelösung` | 563 | review: merge |
+| `Solar` | `solar` | 2,687 | review: merge |
+| `Solid` | `solide` | 1,053 | review: merge |
+| `Sonnencrem` | `Sonnencreme` | 658 | review: merge |
+| `Spermie` | `Spermium` | 190 | review: merge |
+| `Spielwar` | `Spielwaren` | 907 | review: merge |
+| `Sports` | `Sport` | 2,893 | review: merge |
+| `Spots` | `Spot` | 518 | review: merge |
+| `Spring` | `springen` | 1,356 | review: merge |
+| `Springen` | `springen` | 1,096 | review: merge |
+| `Stammdat` | `Stammdaten` | 635 | review: merge |
+| `Standardmäßig` | `standardmäßig` | 320 | review: merge |
+| `Start-Up` | `Startup` | 510 | review: merge |
+| `Start-up` | `Startup` | 2,846 | review: merge |
+| `Start-ups` | `Startup` | 470 | review: merge |
 | `Std` | `Stunde` | 969 | review: merge |
-| `Steh` | `stehen` | 510 | review: merge |
-| `Steinche` | `Steinchen` | 551 | review: merge |
-| `Stellenanzeig` | `Stellenanzeige` | 1,956 | review: merge |
-| `Sternch` | `Sternchen` | 1,003 | review: merge |
-| `Sternche` | `Sternchen` | 541 | review: merge |
-| `Steroide` | `Steroid` | 477 | review: merge |
-| `Stimmungsschwankunge` | `Stimmungsschwankung` | 631 | review: merge |
-| `Stop` | `Stopp` | 2,089 | review: merge |
-| `Stornierunge` | `Stornierung` | 915 | review: merge |
-| `Strassenverkehr` | `Straßenverkehr` | 364 | review: merge |
-| `Stromanbiet` | `Stromanbieter` | 588 | review: merge |
-| `Sträng` | `Strang` | 514 | review: merge |
-| `Studiengäng` | `Studiengang` | 2,750 | review: merge |
-| `Stäbche` | `Stäbchen` | 1,116 | review: merge |
-| `Suchergebnisse` | `Suchergebnis` | 631 | review: merge |
-| `Suchworte` | `Suchwort` | 4,188 | review: merge |
-| `Suit` | `Suite` | 2,827 | review: merge |
-| `Synergien` | `Synergie` | 788 | review: merge |
-| `SÜD` | `Süd` | 719 | review: merge |
-| `TAG` | `Tag` | 987 | review: merge |
+| `Steh` | `stehen` | 359 | review: merge |
+| `Steroide` | `Steroid` | 498 | review: merge |
+| `Stimmungsschwankunge` | `Stimmungsschwankung` | 633 | review: merge |
+| `Stop` | `Stopp` | 2,216 | review: merge |
+| `Strassenverkehr` | `Straßenverkehr` | 365 | review: merge |
+| `Strg` | `Steuerung` | 547 | review: merge |
+| `Sträng` | `Strang` | 131 | review: merge |
+| `Studiengäng` | `Studiengang` | 4,107 | review: merge |
+| `Suchergebnisse` | `Suchergebnis` | 283 | review: merge |
+| `Suit` | `Suite` | 302 | review: merge |
+| `Synergien` | `Synergie` | 765 | review: merge |
+| `SÜD` | `Süd` | 720 | review: merge |
+| `TAG` | `Tag#day` | 1,024 | review: merge |
 | `TEAM` | `Team` | 612 | review: merge |
-| `TEIL` | `Teil` | 470 | review: merge |
+| `TEIL` | `Teil` | 471 | review: merge |
 | `TIPP` | `Tipp` | 988 | review: merge |
-| `TOP` | `Top` | 6,091 | review: merge |
-| `TU` | `tun` | 4,190 | review: merge |
-| `Tauchgäng` | `Tauchgang` | 524 | review: merge |
-| `TeilnehmerInn` | `Teilnehmer` | 548 | review: merge |
-| `TeilnehmerInne` | `Teilnehmerin` | 1,371 | review: merge |
-| `Templat` | `Template` | 711 | review: merge |
-| `Textdateien` | `Textdatei` | 567 | review: merge |
-| `Tierche` | `Tierchen` | 657 | review: merge |
-| `Tigers` | `Tiger` | 762 | review: merge |
-| `Tirols` | `Tirol` | 517 | review: merge |
-| `Tischleucht` | `Tischleuchte` | 590 | review: merge |
-| `Tomat` | `Tomate` | 517 | review: merge |
-| `Torchancen` | `Torchance` | 588 | review: merge |
-| `Total` | `total` | 2,930 | review: merge |
-| `Touchscree` | `Touchscreen` | 2,003 | review: merge |
-| `Tracks` | `Track` | 719 | review: merge |
-| `Tunesie` | `Tunesien` | 711 | review: merge |
-| `Turn` | `turnen` | 1,340 | review: merge |
-| `Tv` | `TV` | 820 | review: merge |
-| `Törtche` | `Törtchen` | 521 | review: merge |
-| `Türche` | `Türchen` | 1,238 | review: merge |
-| `Türki` | `Türkis` | 502 | review: merge |
-| `UND` | `und` | 18,465 | review: merge |
-| `UNTER` | `unter` | 522 | review: merge |
-| `UPDATE` | `Update` | 1,040 | review: merge |
+| `TOP` | `Top` | 6,139 | review: merge |
+| `Tabs` | `Tab` | 310 | review: merge |
+| `Tauchgäng` | `Tauchgang` | 504 | review: merge |
+| `Tausende` | `Tausend` | 1,872 | review: merge |
+| `TeilnehmerInn` | `Teilnehmer` | 137 | review: merge |
+| `Templat` | `Template` | 1,256 | review: merge |
+| `Tigers` | `Tiger` | 701 | review: merge |
+| `Tirols` | `Tirol` | 515 | review: merge |
+| `Tischleucht` | `Tischleuchte` | 159 | review: merge |
+| `Tokyo` | `Tokio` | 1,660 | review: merge |
+| `Tomat` | `Tomate` | 558 | review: merge |
+| `Total` | `total` | 2,932 | review: merge |
+| `Touchscree` | `Touchscreen` | 1,025 | review: merge |
+| `Turn` | `turnen` | 893 | review: merge |
+| `Tv` | `TV` | 860 | review: merge |
+| `Türki` | `Türkis` | 389 | review: merge |
+| `UND` | `und` | 18,545 | review: merge |
+| `UNTER` | `unter` | 263 | review: merge |
 | `UPS` | `ups` | 1,412 | review: merge |
-| `Umsetz` | `umsetzen` | 821 | review: merge |
-| `Unkompliziert` | `unkompliziert` | 585 | review: merge |
-| `Unternehmensdat` | `Unternehmensdaten` | 501 | review: merge |
-| `Unternehmerinn` | `Unternehmerin` | 604 | review: merge |
-| `Urban` | `urban` | 3,397 | review: merge |
+| `US` | `USA` | 6,719 | review: merge |
+| `Umsetz` | `umsetzen` | 873 | review: merge |
+| `Unkompliziert` | `unkompliziert` | 422 | review: merge |
+| `Unternehmensdat` | `Unternehmensdaten` | 507 | review: merge |
+| `Unternehmerinn` | `Unternehmer` | 602 | review: merge |
+| `Ups` | `ups` | 804 | review: merge |
+| `Urban` | `urban` | 3,342 | review: merge |
 | `VIDEO` | `Video` | 658 | review: merge |
-| `VIEL` | `viel` | 588 | review: merge |
+| `VIEL` | `viel` | 377 | review: merge |
 | `VOM` | `vom` | 718 | review: merge |
-| `VON` | `von` | 5,272 | review: merge |
-| `VOR` | `vor` | 1,443 | review: merge |
-| `Vanilleschot` | `Vanilleschote` | 582 | review: merge |
-| `Variz` | `Varize` | 1,831 | review: merge |
-| `Vegan` | `vegan` | 1,776 | review: merge |
-| `Veilche` | `Veilchen` | 660 | review: merge |
-| `Ven` | `Vene` | 2,613 | review: merge |
-| `Verbe` | `Verb` | 1,149 | review: merge |
-| `Verbesser` | `verbessern` | 723 | review: merge |
-| `Verbraucherinn` | `Verbraucherin` | 519 | review: merge |
-| `Verfehlunge` | `Verfehlung` | 502 | review: merge |
+| `VON` | `von` | 5,276 | review: merge |
+| `VOR` | `vor` | 1,375 | review: merge |
+| `Vanilleschot` | `Vanilleschote` | 125 | review: merge |
+| `Variz` | `Varize` | 1,937 | review: merge |
+| `Vegan` | `vegan` | 1,493 | review: merge |
+| `Ven` | `Vene` | 1,792 | review: merge |
+| `Verbesser` | `verbessern` | 342 | review: merge |
+| `Verbraucherinn` | `Verbraucher` | 520 | review: merge |
+| `Verfehlunge` | `Verfehlung` | 501 | review: merge |
 | `Verguetung` | `Vergütung` | 346 | review: merge |
-| `Versag` | `Versagen` | 580 | review: merge |
-| `Verschmutzunge` | `Verschmutzung` | 1,833 | review: merge |
-| `Verschuld` | `verschulden` | 1,860 | review: merge |
-| `Verstrickunge` | `Verstrickung` | 490 | review: merge |
-| `Vertreterinn` | `Vertreterin` | 929 | review: merge |
-| `Vital` | `vital` | 909 | review: merge |
-| `Vli` | `Vlies` | 754 | review: merge |
-| `Voll` | `voll` | 1,930 | review: merge |
-| `Vorab` | `vorab` | 1,615 | review: merge |
-| `Vorlieg` | `vorliegen` | 2,344 | review: merge |
-| `Vorraussetzunge` | `Voraussetzung` | 549 | review: merge |
-| `Vorstoss` | `Vorstoß` | 397 | review: merge |
-| `Vorwärt` | `vorwärts` | 515 | review: merge |
-| `W-LAN` | `WLAN` | 937 | review: merge |
-| `W-Lan` | `WLAN` | 842 | review: merge |
-| `WARUM` | `warum` | 876 | review: merge |
-| `WEG` | `weg` | 1,281 | review: merge |
-| `WELT` | `Welt` | 1,772 | review: merge |
-| `WENN` | `wenn` | 1,029 | review: merge |
-| `WER` | `wer` | 678 | review: merge |
-| `WERDEN` | `werden` | 1,081 | review: merge |
+| `Verschuld` | `verschulden` | 1,369 | review: merge |
+| `Verstrickunge` | `Verstrickung` | 139 | review: merge |
+| `Vital` | `vital` | 963 | review: merge |
+| `Vorab` | `vorab` | 1,484 | review: merge |
+| `Vorlieg` | `vorliegen` | 2,731 | review: merge |
+| `Vorraussetzunge` | `Voraussetzung` | 553 | review: merge |
+| `Vorstoss` | `Vorstoß` | 361 | review: merge |
+| `W-LAN` | `WLAN` | 935 | review: merge |
+| `W-Lan` | `WLAN` | 861 | review: merge |
+| `WARUM` | `warum` | 489 | review: merge |
+| `WEG` | `weg` | 1,300 | review: merge |
+| `WENN` | `wenn` | 719 | review: merge |
+| `WER` | `wer` | 666 | review: merge |
+| `WERDEN` | `werden` | 1,077 | review: merge |
 | `WICHTIG` | `wichtig` | 1,298 | review: merge |
-| `WIE` | `wie` | 1,635 | review: merge |
-| `WIEDER` | `wieder` | 484 | review: merge |
+| `WIE` | `wie` | 2,414 | review: merge |
+| `WIEDER` | `wieder` | 478 | review: merge |
 | `WIEN` | `Wien` | 562 | review: merge |
 | `WILLKOMMEN` | `willkommen` | 638 | review: merge |
-| `WOW` | `wow` | 1,206 | review: merge |
-| `Wachstumsrat` | `Wachstumsrate` | 724 | review: merge |
-| `Wandleucht` | `Wandleuchte` | 647 | review: merge |
-| `Wandmontag` | `Wandmontage` | 662 | review: merge |
-| `Ward` | `werden` | 659 | review: merge |
-| `Web-Seite` | `Webseite` | 964 | review: merge |
+| `WOW` | `wow` | 1,212 | review: merge |
+| `Wachstumsrat` | `Wachstumsrate` | 469 | review: merge |
+| `Wandleucht` | `Wandleuchte` | 283 | review: merge |
+| `Wandmontag` | `Wandmontage` | 663 | review: merge |
+| `Ward` | `werden` | 717 | review: merge |
+| `Web-Browser` | `Webbrowser` | 642 | review: merge |
+| `Web-Seite` | `Webseite` | 941 | review: merge |
 | `Webcrwaler` | `Webcrawler` | 829 | review: merge |
-| `Wechseljahr` | `Wechseljahre` | 1,220 | review: merge |
-| `Wedel` | `wedeln` | 799 | review: merge |
-| `Wegweise` | `Wegweiser` | 2,181 | review: merge |
-| `Weibche` | `Weibchen` | 906 | review: merge |
-| `Weisse` | `weiß` | 889 | review: merge |
-| `Weisswein` | `Weißwein` | 328 | review: merge |
-| `Wel` | `Wels` | 845 | review: merge |
-| `Werbeanzeig` | `Werbeanzeige` | 1,197 | review: merge |
-| `Wieviele` | `wie viele` | 880 | review: merge |
-| `Wild` | `wild` | 6,428 | review: merge |
-| `Wissenschaftlerinne` | `Wissenschaftlerin` | 768 | review: merge |
+| `Wechseljahr` | `Wechseljahre` | 1,536 | review: merge |
+| `Wegweise` | `Wegweiser` | 2,232 | review: merge |
+| `Weisse` | `weiß` | 970 | review: merge |
+| `Weisswein` | `Weißwein` | 315 | review: merge |
+| `Wel` | `Wels` | 1,246 | review: merge |
+| `Wi-Fi` | `WiFi` | 1,271 | review: merge |
+| `Wild` | `wild` | 6,213 | review: merge |
+| `Wissenschaftlerinne` | `Wissenschaftler` | 388 | review: merge |
 | `WoW` | `wow` | 1,142 | review: merge |
-| `Wohlergehe` | `Wohlergehen` | 1,428 | review: merge |
-| `Wohlwolle` | `Wohlwollen` | 526 | review: merge |
-| `Wurstwar` | `Wurstware` | 493 | review: merge |
-| `Youtube-Kanal` | `YouTube-Kanal` | 482 | review: merge |
+| `Wohlwolle` | `Wohlwollen` | 326 | review: merge |
+| `Wurstwar` | `Wurstware` | 374 | review: merge |
+| `Yeah` | `yeah` | 743 | review: merge |
+| `Youtube-Kanal` | `YouTube-Kanal` | 477 | review: merge |
+| `Youtube-Video` | `YouTube-Video` | 567 | review: merge |
 | `ZEIT` | `Zeit` | 2,619 | review: merge |
-| `ZUM` | `zu` | 2,357 | review: merge |
-| `ZUR` | `zu` | 1,798 | review: merge |
-| `Zahlungsdate` | `Zahlungsdaten` | 788 | review: merge |
+| `ZUM` | `zu` | 2,347 | review: merge |
+| `ZUR` | `zu` | 1,748 | review: merge |
+| `Zahlungsdate` | `Zahlungsdaten` | 790 | review: merge |
 | `Zahnbürst` | `Zahnbürste` | 564 | review: merge |
-| `Zahnspang` | `Zahnspange` | 616 | review: merge |
-| `Zertifizierunge` | `Zertifizierung` | 1,105 | review: merge |
-| `Zivilcourag` | `Zivilcourage` | 508 | review: merge |
-| `Zubereit` | `zubereiten` | 518 | review: merge |
-| `Zufrieden` | `zufrieden` | 610 | review: merge |
-| `Zugriffsdat` | `Zugriffsdaten` | 782 | review: merge |
-| `Zuhör` | `zuhören` | 1,297 | review: merge |
-| `Zusag` | `Zusage` | 1,037 | review: merge |
-| `Zusammentreffe` | `Zusammentreffen` | 515 | review: merge |
-| `Zusammenwirke` | `Zusammenwirken` | 905 | review: merge |
-| `Zustandekomm` | `Zustandekommen` | 696 | review: merge |
-| `Zuverlässig` | `zuverlässig` | 711 | review: merge |
-| `Zähneputz` | `Zähneputzen` | 885 | review: merge |
-| `abhan` | `abhanden` | 643 | review: merge |
-| `action` | `Action` | 585 | review: merge |
-| `alkoholisieren` | `alkoholisiert` | 553 | review: merge |
-| `alle` | `all` | 6,026 | review: merge |
-| `alleinerziehen` | `alleinerziehend` | 688 | review: merge |
-| `allerbe` | `allerbest` | 500 | review: merge |
-| `allerhoch` | `allerhöchst` | 479 | review: merge |
-| `altbewähren` | `altbewährt` | 733 | review: merge |
-| `andr` | `ander` | 653 | review: merge |
-| `anfragend` | `anfragen` | 717 | review: merge |
-| `atemberauben` | `atemberaubend` | 2,959 | review: merge |
-| `aufstreben` | `aufstrebend` | 949 | review: merge |
-| `aufwärt` | `aufwärts` | 1,381 | review: merge |
-| `ausbleibend` | `ausbleiben` | 515 | review: merge |
-| `ausserdem` | `außerdem` | 2,982 | review: merge |
-| `ausserordentlich` | `außerordentlich` | 1,086 | review: merge |
-| `bahnbrechen` | `bahnbrechend` | 685 | review: merge |
-| `beherzig` | `beherzigen` | 508 | review: merge |
-| `beieinan` | `beieinander` | 804 | review: merge |
-| `bequemen` | `bequem` | 2,029 | review: merge |
-| `beschliessen` | `beschließen` | 312 | review: merge |
-| `beschliesst` | `beschließen` | 370 | review: merge |
-| `bewertet` | `bewerten` | 925 | review: merge |
-| `bewus` | `bewusst` | 1,031 | review: merge |
-| `bewölken` | `bewölkt` | 1,098 | review: merge |
-| `bildgeben` | `bildgebend` | 538 | review: merge |
-| `bit` | `Bit` | 727 | review: merge |
-| `blin` | `blind` | 843 | review: merge |
-| `boomend` | `boomen` | 503 | review: merge |
-| `brilliant` | `brillant` | 548 | review: merge |
-| `brüst` | `Brust` | 730 | review: merge |
-| `business` | `Business` | 1,001 | review: merge |
-| `ca` | `circa` | 8,738 | review: merge |
-| `check` | `checken` | 765 | review: merge |
+| `Zahnspang` | `Zahnspange` | 252 | review: merge |
+| `Zertifizierunge` | `Zertifizierung` | 766 | review: merge |
+| `Zufrieden` | `zufrieden` | 286 | review: merge |
+| `Zugriffsdat` | `Zugriffsdaten` | 505 | review: merge |
+| `Zuhör` | `zuhören` | 972 | review: merge |
+| `Zuverlässig` | `zuverlässig` | 189 | review: merge |
+| `Zwischendurch` | `zwischendurch` | 379 | review: merge |
+| `Zähneputz` | `Zähneputzen` | 529 | review: merge |
+| `abhan` | `abhanden` | 189 | review: merge |
+| `action` | `Action` | 597 | review: merge |
+| `alle` | `all` | 3,865 | review: merge |
+| `alleinerziehen` | `alleinerziehend` | 705 | review: merge |
+| `allerbe` | `allerbest` | 178 | review: merge |
+| `andr` | `ander` | 416 | review: merge |
+| `anfallend` | `anfallen` | 4,376 | review: merge |
+| `anfragend` | `anfragen` | 441 | review: merge |
+| `atemberauben` | `atemberaubend` | 3,580 | review: merge |
+| `ausbleibend` | `ausbleiben` | 420 | review: merge |
+| `ausserdem` | `außerdem` | 5,891 | review: merge |
+| `ausserordentlich` | `außerordentlich` | 1,097 | review: merge |
+| `bahnbrechen` | `bahnbrechend` | 603 | review: merge |
+| `beieinan` | `beieinander` | 77 | review: merge |
+| `bequemen` | `bequem` | 1,558 | review: merge |
+| `beschliessen` | `beschließen` | 309 | review: merge |
+| `beschliesst` | `beschließen` | 366 | review: merge |
+| `bewertet` | `bewerten` | 926 | review: merge |
+| `bewölken` | `bewölkt` | 150 | review: merge |
+| `bildgeben` | `bildgebend` | 364 | review: merge |
+| `bit` | `Bit` | 731 | review: merge |
+| `blin` | `blind` | 1,139 | review: merge |
+| `boomend` | `boomen` | 513 | review: merge |
+| `brilliant` | `brillant` | 430 | review: merge |
+| `brüst` | `Brust` | 705 | review: merge |
+| `business` | `Business` | 991 | review: merge |
+| `ca` | `circa` | 8,743 | review: merge |
+| `check` | `checken` | 702 | review: merge |
 | `clonen` | `klonen` | 503 | review: merge |
-| `dSGVO` | `DSGVO` | 905 | review: merge |
-| `deutschen` | `Deutsche` | 524 | review: merge |
+| `deutschen` | `deutsch` | 496 | review: merge |
 | `dezidieren` | `dezidiert` | 500 | review: merge |
-| `dosierung` | `Dosierung` | 1,123 | review: merge |
-| `draussen` | `draußen` | 3,057 | review: merge |
-| `durcheinan` | `durcheinander` | 1,475 | review: merge |
-| `dünnen` | `dünn` | 699 | review: merge |
-| `e-Mail` | `E-Mail` | 833 | review: merge |
-| `e-mail` | `E-Mail` | 1,704 | review: merge |
-| `eMail-Adresse` | `E-Mail-Adresse` | 529 | review: merge |
-| `einfliessen` | `einfließen` | 311 | review: merge |
-| `einigermassen` | `einigermaßen` | 554 | review: merge |
-| `einladung` | `Einladung` | 1,395 | review: merge |
-| `einschliesslich` | `einschließlich` | 920 | review: merge |
-| `empfehlensweren` | `empfehlenswert` | 860 | review: merge |
-| `entgegenstehend` | `entgegenstehen` | 528 | review: merge |
-| `entlarv` | `entlarven` | 531 | review: merge |
-| `entzündungshemmen` | `entzündungshemmend` | 937 | review: merge |
-| `erfrag` | `erfragen` | 587 | review: merge |
-| `fachgerechen` | `fachgerecht` | 587 | review: merge |
-| `faulen` | `faul` | 559 | review: merge |
-| `feuchen` | `feucht` | 623 | review: merge |
+| `dosierung` | `Dosierung` | 1,135 | review: merge |
+| `draussen` | `draußen` | 3,059 | review: merge |
+| `dünnen` | `dünn` | 595 | review: merge |
+| `e-Commerce` | `E-Commerce` | 352 | review: merge |
+| `e-Mail` | `E-Mail` | 832 | review: merge |
+| `e-mail` | `E-Mail` | 1,687 | review: merge |
+| `eMail-Adresse` | `E-Mail-Adresse` | 739 | review: merge |
+| `einfliessen` | `einfließen` | 309 | review: merge |
+| `einigermassen` | `einigermaßen` | 499 | review: merge |
+| `einladung` | `Einladung` | 1,232 | review: merge |
+| `entgegenstehend` | `entgegenstehen` | 546 | review: merge |
+| `entstehend` | `entstehen` | 1,388 | review: merge |
+| `entzündungshemmen` | `entzündungshemmend` | 478 | review: merge |
+| `erfrag` | `erfragen` | 195 | review: merge |
+| `faulen` | `faul` | 566 | review: merge |
 | `first` | `First` | 1,370 | review: merge |
-| `fixen` | `fix` | 1,710 | review: merge |
-| `flachen` | `flach` | 782 | review: merge |
-| `fliesst` | `fließen` | 683 | review: merge |
-| `folgendermaß` | `folgendermaßen` | 479 | review: merge |
-| `fortwähren` | `fortwährend` | 564 | review: merge |
-| `fr` | `für` | 18,036 | review: merge |
-| `frisur` | `Frisur` | 656 | review: merge |
-| `füreinand` | `füreinander` | 493 | review: merge |
-| `generika` | `Generikum` | 1,380 | review: merge |
-| `geniesst` | `genießen` | 750 | review: merge |
-| `geschweig` | `geschweige` | 2,014 | review: merge |
-| `gezahlt` | `zahlen` | 609 | review: merge |
-| `giessen` | `gießen` | 391 | review: merge |
-| `gleichberechtigen` | `gleichberechtigt` | 1,356 | review: merge |
-| `gleichermassen` | `gleichermaßen` | 458 | review: merge |
-| `grossem` | `groß` | 1,030 | review: merge |
-| `großhandel` | `Großhandel` | 750 | review: merge |
-| `handgefertigen` | `handgefertigt` | 1,637 | review: merge |
-| `hiess` | `heißen` | 1,161 | review: merge |
-| `hochauflösen` | `hochauflösend` | 926 | review: merge |
-| `iMMER` | `immer` | 874 | review: merge |
-| `initial` | `Initiale` | 495 | review: merge |
-| `insid` | `Insider` | 646 | review: merge |
-| `jed` | `jeder` | 2,051 | review: merge |
+| `flachen` | `flach` | 660 | review: merge |
+| `fliesst` | `fließen` | 682 | review: merge |
+| `folgendermaß` | `folgendermaßen` | 741 | review: merge |
+| `fr` | `für` | 15,213 | review: merge |
+| `frisur` | `Frisur` | 575 | review: merge |
+| `fun` | `Fun` | 834 | review: merge |
+| `füreinand` | `füreinander` | 382 | review: merge |
+| `generika` | `Generikum` | 1,384 | review: merge |
+| `geniesst` | `genießen` | 757 | review: merge |
+| `gezahlt` | `zahlen` | 1,561 | review: merge |
+| `giessen` | `gießen` | 392 | review: merge |
+| `girl` | `Girl` | 581 | review: merge |
+| `gleichermassen` | `gleichermaßen` | 465 | review: merge |
+| `großhandel` | `Großhandel` | 727 | review: merge |
+| `hd` | `HD` | 980 | review: merge |
+| `hiess` | `heißen` | 1,155 | review: merge |
+| `iMMER` | `immer` | 1,015 | review: merge |
+| `jed` | `jeder` | 2,057 | review: merge |
 | `jedwed` | `jedweder` | 1,964 | review: merge |
 | `karieren` | `kariert` | 781 | review: merge |
-| `keinst` | `kein` | 886 | review: merge |
-| `koennte` | `können` | 439 | review: merge |
-| `kontrover` | `kontrovers` | 655 | review: merge |
-| `krampfadern` | `Krampfader` | 498 | review: merge |
-| `krausen` | `kraus` | 1,571 | review: merge |
-| `köln` | `Köln` | 699 | review: merge |
-| `küch` | `Küche` | 859 | review: merge |
-| `langanhalten` | `langanhaltend` | 1,021 | review: merge |
-| `level` | `Level` | 670 | review: merge |
-| `lisen` | `List` | 622 | review: merge |
-| `look` | `Look` | 619 | review: merge |
-| `länderübergreifen` | `länderübergreifend` | 488 | review: merge |
-| `menschenverachten` | `menschenverachtend` | 714 | review: merge |
-| `most` | `Most` | 498 | review: merge |
-| `multipl` | `multipel` | 575 | review: merge |
-| `mutmasslich` | `mutmaßlich` | 400 | review: merge |
-| `männ` | `Mann` | 2,032 | review: merge |
-| `nchst` | `nächst` | 503 | review: merge |
-| `nesen` | `genesen` | 728 | review: merge |
-| `neuest` | `neu` | 2,162 | review: merge |
-| `neust` | `neu` | 1,016 | review: merge |
-| `nullen` | `null` | 509 | review: merge |
-| `part` | `Part` | 956 | review: merge |
-| `partn` | `Partner` | 688 | review: merge |
-| `partnersuch` | `Partnersuche` | 2,557 | review: merge |
-| `pdf-Datei` | `PDF-Datei` | 743 | review: merge |
-| `pflegeleichen` | `pflegeleicht` | 1,783 | review: merge |
-| `preisvergleich` | `Preisvergleich` | 1,002 | review: merge |
-| `probi` | `probieren` | 551 | review: merge |
-| `probl` | `Problem` | 1,032 | review: merge |
-| `raffinieren` | `raffiniert` | 3,412 | review: merge |
-| `rate` | `raten` | 623 | review: merge |
-| `raum` | `Raum` | 13,047 | review: merge |
-| `rechtssich` | `rechtssicher` | 533 | review: merge |
-| `reichern` | `reich` | 672 | review: merge |
-| `rückwärt` | `rückwärts` | 483 | review: merge |
-| `sass` | `sitzen` | 503 | review: merge |
-| `sauern` | `sauer` | 959 | review: merge |
-| `schaltfläch` | `Schaltfläche` | 624 | review: merge |
-| `schiesst` | `schießen` | 316 | review: merge |
-| `schlafzimm` | `Schlafzimmer` | 1,536 | review: merge |
-| `schliesslich` | `schließlich` | 1,235 | review: merge |
-| `schnöd` | `schnöde` | 543 | review: merge |
-| `schwanz` | `Schwanz` | 3,159 | review: merge |
-| `see` | `See` | 1,133 | review: merge |
-| `sehensweren` | `sehenswert` | 2,130 | review: merge |
-| `selbstbestimmen` | `selbstbestimmt` | 1,077 | review: merge |
-| `selbstbewus` | `selbstbewusst` | 526 | review: merge |
-| `senkrechen` | `senkrecht` | 472 | review: merge |
-| `serv` | `Server` | 710 | review: merge |
-| `sex` | `Sex` | 13,382 | review: merge |
-| `singl` | `Single` | 1,651 | review: merge |
-| `softwar` | `Software` | 1,133 | review: merge |
-| `somm` | `Sommer` | 810 | review: merge |
-| `spielautomaen` | `Spielautomat` | 1,465 | review: merge |
-| `stern` | `Stern` | 832 | review: merge |
-| `stop` | `Stopp` | 546 | review: merge |
-| `strengen` | `streng` | 587 | review: merge |
-| `support` | `Support` | 726 | review: merge |
-| `taste` | `Taste` | 480 | review: merge |
-| `teilweis` | `teilweise` | 4,817 | review: merge |
-| `tour` | `Tour` | 624 | review: merge |
-| `tub` | `Tube` | 637 | review: merge |
-| `umh` | `umher` | 1,567 | review: merge |
-| `umliegen` | `umliegend` | 1,160 | review: merge |
-| `umweltschonen` | `umweltschonend` | 1,569 | review: merge |
-| `unberechtigen` | `unberechtigt` | 2,083 | review: merge |
-| `unbewohnen` | `unbewohnt` | 535 | review: merge |
-| `unbewus` | `unbewusst` | 468 | review: merge |
-| `ungeheur` | `ungeheuer` | 982 | review: merge |
-| `unterschätzend` | `unterschätzen` | 528 | review: merge |
-| `vergünstig` | `vergünstigen` | 780 | review: merge |
-| `verifiziern` | `verifizieren` | 539 | review: merge |
-| `verschneien` | `verschneit` | 1,191 | review: merge |
-| `vertuen` | `vertun` | 556 | review: merge |
+| `koennte` | `können` | 488 | review: merge |
+| `krampfadern` | `Krampfader` | 605 | review: merge |
+| `köln` | `Köln` | 766 | review: merge |
+| `küch` | `Küche` | 837 | review: merge |
+| `langanhalten` | `langanhaltend` | 382 | review: merge |
+| `led` | `LED` | 1,091 | review: merge |
+| `level` | `Level` | 663 | review: merge |
+| `like` | `Like` | 2,001 | review: merge |
+| `look` | `Look` | 625 | review: merge |
+| `länderübergreifen` | `länderübergreifend` | 224 | review: merge |
+| `mangelnd` | `mangeln` | 2,243 | review: merge |
+| `menschenverachten` | `menschenverachtend` | 92 | review: merge |
+| `most` | `Most` | 417 | review: merge |
+| `multipl` | `multipel` | 516 | review: merge |
+| `mutmasslich` | `mutmaßlich` | 409 | review: merge |
+| `männ` | `Mann` | 2,021 | review: merge |
+| `nchst` | `nächst` | 93 | review: merge |
+| `neuest` | `neu` | 2,233 | review: merge |
+| `news` | `News` | 1,894 | review: merge |
+| `nullen` | `null` | 513 | review: merge |
+| `part` | `Part` | 1,175 | review: merge |
+| `partn` | `Partner` | 908 | review: merge |
+| `partnersuch` | `Partnersuche` | 2,652 | review: merge |
+| `pdf-Datei` | `PDF-Datei` | 774 | review: merge |
+| `preisvergleich` | `Preisvergleich` | 1,007 | review: merge |
+| `probi` | `probieren` | 517 | review: merge |
+| `probl` | `Problem` | 150 | review: merge |
+| `raffinieren` | `raffiniert` | 3,416 | review: merge |
+| `raum` | `Raum` | 13,039 | review: merge |
+| `rechtssich` | `rechtssicher` | 580 | review: merge |
+| `reichern` | `reich` | 577 | review: merge |
+| `retweets` | `Retweet` | 741 | review: merge |
+| `run` | `Run` | 498 | review: merge |
+| `sass` | `sitzen` | 508 | review: merge |
+| `sauern` | `sauer` | 240 | review: merge |
+| `schaltfläch` | `Schaltfläche` | 930 | review: merge |
+| `schiesst` | `schießen` | 314 | review: merge |
+| `schlafzimm` | `Schlafzimmer` | 1,566 | review: merge |
+| `schliesslich` | `schließlich` | 1,229 | review: merge |
+| `schnöd` | `schnöde` | 544 | review: merge |
+| `schwanz` | `Schwanz` | 3,126 | review: merge |
+| `see` | `See#Masc` | 1,136 | review: merge |
+| `serv` | `Server` | 598 | review: merge |
+| `set` | `Set` | 1,259 | review: merge |
+| `sex` | `Sex` | 13,388 | review: merge |
+| `singl` | `Single#Masc` | 347 | review: merge |
+| `skill` | `Skill` | 469 | review: merge |
+| `skills` | `Skill` | 638 | review: merge |
+| `softwar` | `Software` | 627 | review: merge |
+| `somm` | `Sommer` | 867 | review: merge |
+| `stern` | `Stern` | 767 | review: merge |
+| `stop` | `Stopp` | 419 | review: merge |
+| `strengen` | `streng` | 102 | review: merge |
+| `support` | `Support` | 751 | review: merge |
+| `swingerclub` | `Swingerclub` | 1,124 | review: merge |
+| `talk` | `Talk` | 473 | review: merge |
+| `taste` | `Taste` | 218 | review: merge |
+| `teilweis` | `teilweise` | 1,085 | review: merge |
+| `touch` | `Touch` | 676 | review: merge |
+| `tour` | `Tour` | 619 | review: merge |
+| `tub` | `Tube` | 141 | review: merge |
+| `umweltschonen` | `umweltschonend` | 1,000 | review: merge |
+| `unbewus` | `unbewusst` | 166 | review: merge |
+| `ungeheur` | `ungeheuer` | 1,048 | review: merge |
+| `unterschätzend` | `unterschätzen` | 324 | review: merge |
+| `vertuen` | `vertun` | 576 | review: merge |
 | `verwinkeln` | `verwinkelt` | 711 | review: merge |
-| `vielversprechen` | `vielversprechend` | 764 | review: merge |
-| `wIE` | `wie` | 836 | review: merge |
-| `waere` | `sein` | 302 | review: merge |
-| `wandtattoo` | `Wandtattoo` | 1,040 | review: merge |
-| `wasserabweisen` | `wasserabweisend` | 1,147 | review: merge |
-| `weisse` | `weiß` | 763 | review: merge |
-| `weiterentwickel` | `weiterentwickeln` | 585 | review: merge |
-| `weiterles` | `weiterlesen` | 695 | review: merge |
-| `weitermach` | `weitermachen` | 1,535 | review: merge |
-| `who` | `WHO` | 1,141 | review: merge |
-| `wohnung` | `Wohnung` | 3,296 | review: merge |
-| `wohnungen` | `Wohnung` | 760 | review: merge |
-| `wohnzimm` | `Wohnzimmer` | 744 | review: merge |
-| `wüssen` | `wissen` | 745 | review: merge |
-| `zielgerichten` | `zielgerichtet` | 2,512 | review: merge |
-| `zukunftsweisen` | `zukunftsweisend` | 1,157 | review: merge |
-| `zustehend` | `zustehen` | 1,278 | review: merge |
-| `zweien` | `zwei` | 1,428 | review: merge |
-| `Ändern` | `ändern` | 546 | review: merge |
-| `Öle` | `Öl` | 567 | review: merge |
-| `übereinan` | `übereinander` | 820 | review: merge |
-| `übereinand` | `übereinander` | 703 | review: merge |
-| `begrün` | `begrünen` | 461 | review: merge |
-| `Hautreizunge` | `Hautreizung` | 460 | review: merge |
-| `Reisebüros` | `Reisebüro` | 460 | review: merge |
-| `Screenshots` | `Screenshot` | 460 | review: merge |
+| `vorhergehen` | `vorhergehend` | 1,331 | review: merge |
+| `waere` | `sein` | 466 | review: merge |
+| `wandtattoo` | `Wandtattoo` | 211 | review: merge |
+| `wasserabweisen` | `wasserabweisend` | 1,000 | review: merge |
+| `weisse` | `weiß` | 1,376 | review: merge |
+| `weiterentwickel` | `weiterentwickeln` | 308 | review: merge |
+| `weltgroß` | `weltgrößt` | 1,437 | review: merge |
+| `who` | `WHO` | 1,194 | review: merge |
+| `wohnung` | `Wohnung` | 3,228 | review: merge |
+| `wohnungen` | `Wohnung` | 834 | review: merge |
+| `wohnzimm` | `Wohnzimmer` | 959 | review: merge |
+| `zukunftsweisen` | `zukunftsweisend` | 959 | review: merge |
+| `zustehend` | `zustehen` | 944 | review: merge |
+| `zweien` | `zwei` | 1,778 | review: merge |
+| `zweithoch` | `zweithöchste` | 376 | review: merge |
+| `Ändern` | `ändern` | 1,439 | review: merge |
+| `Öle` | `Öl` | 719 | review: merge |
+| `übereinan` | `übereinander` | 680 | review: merge |
+| `übereinand` | `übereinander` | 129 | review: merge |
+| `Ardenn` | `Ardennen` | 540 | review: merge |
+| `begrün` | `begrünen` | 442 | review: merge |
+| `Hautreizunge` | `Hautreizung` | 472 | review: merge |
+| `Reisebüros` | `Reisebüro` | 505 | review: merge |
 | `MANAGEMENT` | `Management` | 459 | review: merge |
 | `SEITE` | `Seite` | 459 | review: merge |
-| `Sozialangabe` | `Sozialabgabe` | 459 | review: merge |
-| `Pigmentflecke` | `Pigmentfleck` | 458 | review: merge |
-| `Päckch` | `Päckchen` | 458 | review: merge |
+| `Sozialangabe` | `Sozialabgabe` | 458 | review: merge |
+| `Pigmentflecke` | `Pigmentfleck` | 459 | review: merge |
 | `versteuernd` | `versteuern` | 458 | review: merge |
-| `Jucke` | `jucken` | 457 | review: merge |
-| `kontaktanzeig` | `Kontaktanzeige` | 457 | review: merge |
-| `wochenen` | `Wochenende` | 457 | review: merge |
-| `Arbeitsstätt` | `Arbeitsstätte` | 456 | review: merge |
-| `Vorverkaufsstell` | `Vorverkaufsstelle` | 456 | review: merge |
+| `Jucke` | `jucken` | 326 | review: merge |
+| `Service-Team` | `Serviceteam` | 459 | review: merge |
+| `kontaktanzeig` | `Kontaktanzeige` | 415 | review: merge |
+| `wochenen` | `Wochenende` | 476 | review: merge |
+| `Vorverkaufsstell` | `Vorverkaufsstelle` | 69 | review: merge |
 | `ÖSTERREICH` | `Österreich` | 455 | review: merge |
-| `Start-Ups` | `Start-Up` | 454 | review: merge |
-| `eu` | `EU` | 454 | review: merge |
-| `AntifaschistInn` | `Antifaschist` | 453 | review: merge |
+| `Casino-Spiel` | `Casinospiel` | 488 | review: merge |
+| `Start-Ups` | `Startup` | 458 | review: merge |
+| `eu` | `EU` | 638 | review: merge |
 | `COMPUTER` | `Computer` | 453 | review: merge |
-| `Pünktch` | `Pünktchen` | 453 | review: merge |
-| `Sekundarstuf` | `Sekundarstufe` | 452 | review: merge |
+| `Sekundarstuf` | `Sekundarstufe` | 201 | review: merge |
+| `trading` | `Trading` | 452 | review: merge |
 | `Clouds` | `Cloud` | 451 | review: merge |
-| `e-Bikes` | `E-Bike` | 451 | review: merge |
-| `Klug` | `klug` | 450 | review: merge |
-| `Befestig` | `befestigen` | 449 | review: merge |
-| `Freitagmorge` | `Freitagmorgen` | 449 | review: merge |
-| `Helferinne` | `Helferin` | 449 | review: merge |
-| `Nude` | `nude` | 449 | review: merge |
+| `Internet-Auftritt` | `Internetauftritt` | 451 | review: merge |
+| `e-Bikes` | `E-Bike` | 67 | review: merge |
+| `Klug` | `klug` | 412 | review: merge |
+| `Befestig` | `befestigen` | 640 | review: merge |
+| `Freitagmorge` | `Freitagmorgen` | 553 | review: merge |
+| `Nude` | `nude` | 558 | review: merge |
 | `diplomieren` | `diplomiert` | 449 | review: merge |
-| `siebent` | `siebte` | 449 | review: merge |
-| `Kie` | `Kies` | 448 | review: merge |
-| `Kinderbecke` | `Kinderbecken` | 448 | review: merge |
-| `Basiswisse` | `Basiswissen` | 447 | review: merge |
-| `Lehrkräfte` | `Lehrkraft` | 447 | review: merge |
-| `MitarbeiterInnen` | `Mitarbeiter` | 446 | review: merge |
-| `Einvernehm` | `Einvernehmen` | 445 | review: merge |
-| `AktivistInnen` | `Aktivist` | 444 | review: merge |
-| `Nickerche` | `Nickerchen` | 444 | review: merge |
-| `Einleg` | `einlegen` | 441 | review: merge |
+| `siebent` | `siebte` | 98 | review: merge |
+| `Kinderbecke` | `Kinderbecken` | 449 | review: merge |
+| `Basiswisse` | `Basiswissen` | 1,073 | review: merge |
+| `MitarbeiterInnen` | `Mitarbeiter` | 2,233 | review: merge |
+| `nicht-kommerziell` | `nichtkommerziell` | 442 | review: merge |
+| `AktivistInnen` | `Aktivist` | 991 | review: merge |
+| `Plug-In` | `Plugin` | 443 | review: merge |
+| `Einleg` | `einlegen` | 293 | review: merge |
 | `Heimtextilie` | `Heimtextilien` | 441 | review: merge |
 | `RECHT` | `Recht` | 441 | review: merge |
-| `Haarpfleg` | `Haarpflege` | 440 | review: merge |
-| `Parodontiti` | `Parodontitis` | 440 | review: merge |
-| `Schulferie` | `Schulferien` | 440 | review: merge |
-| `Add-Ons` | `Add-On` | 439 | review: merge |
-| `Erdnuß` | `Erdnuss` | 439 | review: merge |
-| `nebenh` | `nebenher` | 439 | review: merge |
-| `Exclusive` | `exklusiv` | 438 | review: merge |
-| `Telefonate` | `Telefonat` | 437 | review: merge |
-| `Überdie#Masc` | `überdies` | 435 | review: merge |
-| `Anfahr` | `anfahren` | 434 | review: merge |
-| `KundInnen` | `Kunde#Masc` | 434 | review: merge |
-| `Vorbeug` | `vorbeugen` | 432 | review: merge |
-| `Nierenversag` | `Nierenversagen` | 431 | review: merge |
-| `Transportier` | `transportieren` | 431 | review: merge |
-| `hannov` | `Hannover` | 430 | review: merge |
-| `lebensretten` | `lebensrettend` | 430 | review: merge |
-| `Fehlerbehebunge` | `Fehlerbehebung` | 429 | review: merge |
-| `FRAGEN` | `Frage` | 428 | review: merge |
-| `Hellsehe` | `Hellsehen` | 427 | review: merge |
+| `Schulferie` | `Schulferien` | 353 | review: merge |
+| `Add-Ons` | `Add-on` | 439 | review: merge |
+| `nebenh` | `nebenher` | 978 | review: merge |
+| `Exclusive` | `exklusiv` | 468 | review: merge |
+| `Extensions` | `Extension` | 714 | review: merge |
+| `Telefonate` | `Telefonat` | 392 | review: merge |
+| `Anfahr` | `anfahren` | 216 | review: merge |
+| `KundInnen` | `Kunde#Masc` | 519 | review: merge |
+| `Lan` | `LAN` | 419 | review: merge |
+| `AFD` | `AfD` | 434 | review: merge |
+| `Transportier` | `transportieren` | 252 | review: merge |
+| `hannov` | `Hannover` | 118 | review: merge |
+| `lebensretten` | `lebensrettend` | 288 | review: merge |
+| `Fehlerbehebunge` | `Fehlerbehebung` | 288 | review: merge |
+| `FRAGEN` | `Frage` | 436 | review: merge |
+| `Hellsehe` | `Hellsehen` | 410 | review: merge |
 | `START` | `Start` | 427 | review: merge |
-| `Synchronisier` | `synchronisieren` | 427 | review: merge |
-| `Tavern` | `Taverne` | 427 | review: merge |
-| `selbstreden` | `selbstredend` | 426 | review: merge |
-| `namenhaft` | `namhaft` | 425 | review: merge |
-| `Überschreit` | `überschreiten` | 425 | review: merge |
-| `Immobiliensuch` | `Immobiliensuche` | 424 | review: merge |
+| `Synchronisier` | `synchronisieren` | 255 | review: merge |
+| `Tavern` | `Taverne` | 349 | review: merge |
+| `selbstreden` | `selbstredend` | 347 | review: merge |
+| `Social-Media` | `Social Media` | 424 | review: merge |
+| `namenhaft` | `namhaft` | 329 | review: merge |
+| `Überschreit` | `überschreiten` | 608 | review: merge |
 | `KINDER` | `Kind` | 424 | review: merge |
-| `AutorInn` | `Autor` | 423 | review: merge |
 | `herauskristallisi` | `herauskristallisieren` | 423 | review: merge |
-| `Kaffeetrinke` | `Kaffeetrinken` | 422 | review: merge |
-| `Memoir` | `Memoiren` | 422 | review: merge |
-| `Töt` | `töten` | 422 | review: merge |
-| `BUSINESS` | `Business` | 421 | review: merge |
-| `Nutzungsdat` | `Nutzungsdaten` | 421 | review: merge |
-| `Schuppenflecht` | `Schuppenflechte` | 421 | review: merge |
-| `Eckdat` | `Eckdaten` | 420 | review: merge |
-| `Älterwerde` | `Älterwerden` | 420 | review: merge |
-| `Expertinn` | `Expertin` | 419 | review: merge |
-| `Prüfungsfrag` | `Prüfungsfrage` | 419 | review: merge |
+| `Kaffeetrinke` | `Kaffeetrinken` | 435 | review: merge |
+| `Töt` | `töten` | 452 | review: merge |
+| `body` | `Body` | 421 | review: merge |
+| `BUSINESS` | `Business` | 422 | review: merge |
+| `Nutzungsdat` | `Nutzungsdaten` | 403 | review: merge |
+| `Schuppenflecht` | `Schuppenflechte` | 1,180 | review: merge |
+| `Eckdat` | `Eckdaten` | 1,145 | review: merge |
+| `Expertinn` | `Experte` | 227 | review: merge |
+| `LKW-Fahrer` | `Lkw-Fahrer` | 429 | review: merge |
 | `Tabellenzweit` | `Tabellenzweiter` | 419 | review: merge |
-| `Würstche` | `Würstchen` | 419 | review: merge |
-| `ZWEI` | `zwei` | 419 | review: merge |
 | `ENDLICH` | `endlich` | 418 | review: merge |
-| `Leitzin` | `Leitzins` | 418 | review: merge |
-| `mind` | `mindestens` | 418 | review: merge |
+| `mind` | `mindestens` | 419 | review: merge |
 | `MWST` | `Mehrwertsteuer` | 417 | review: merge |
-| `Planschbecke` | `Planschbecken` | 417 | review: merge |
-| `VertreterInn` | `Vertreter` | 416 | review: merge |
-| `Weiters` | `weiters` | 416 | review: merge |
-| `anzuwendend` | `anwenden` | 416 | review: merge |
-| `büch` | `Buch` | 416 | review: merge |
-| `Gefickt` | `ficken` | 415 | review: merge |
-| `Scharf` | `scharf` | 415 | review: merge |
-| `T-shirt` | `T-Shirt` | 415 | review: merge |
+| `Planschbecke` | `Planschbecken` | 419 | review: merge |
+| `Weiters` | `weiters` | 1,448 | review: merge |
+| `anzuwendend` | `anwenden` | 353 | review: merge |
+| `büch` | `Buch` | 408 | review: merge |
+| `Din` | `DIN` | 411 | review: merge |
+| `Gefickt` | `ficken` | 395 | review: merge |
+| `Scharf` | `scharf` | 529 | review: merge |
+| `T-shirt` | `T-Shirt` | 228 | review: merge |
+| `EWE` | `Ewe` | 414 | review: merge |
 | `UNTERNEHMEN` | `Unternehmen` | 414 | review: merge |
-| `Geschäftsstell` | `Geschäftsstelle` | 413 | review: merge |
-| `benei` | `beneiden` | 413 | review: merge |
-| `essbereich` | `Essbereich` | 413 | review: merge |
-| `Aufsetz` | `aufsetzen` | 412 | review: merge |
-| `Kundennutz` | `Kundennutzen` | 412 | review: merge |
-| `Auschecke` | `auschecken` | 411 | review: merge |
-| `Chill` | `chillen` | 411 | review: merge |
+| `Geschäftsstell` | `Geschäftsstelle` | 498 | review: merge |
+| `essbereich` | `Essbereich` | 135 | review: merge |
+| `Aufsetz` | `aufsetzen` | 556 | review: merge |
+| `Kundennutz` | `Kundennutzen` | 446 | review: merge |
+| `Auschecke` | `auschecken` | 409 | review: merge |
+| `Chill` | `chillen` | 668 | review: merge |
 | `FREI` | `frei` | 411 | review: merge |
-| `Kürbiskerne` | `Kürbiskern` | 411 | review: merge |
-| `Unterstellunge` | `Unterstellung` | 411 | review: merge |
+| `Kürbiskerne` | `Kürbiskern` | 441 | review: merge |
 | `WIRKLICH` | `wirklich` | 411 | review: merge |
-| `alia` | `alias` | 411 | review: merge |
-| `Monatsrat` | `Monatsrate` | 410 | review: merge |
+| `Monatsrat` | `Monatsrate` | 135 | review: merge |
 | `TUN` | `tun` | 410 | review: merge |
-| `ExpertInn` | `Experte` | 409 | review: merge |
-| `VIA` | `via` | 409 | review: merge |
-| `Bilddat` | `Bilddaten` | 408 | review: merge |
-| `CLUB` | `Club` | 408 | review: merge |
-| `Gewerbeimmobilien` | `Gewerbeimmobilie` | 408 | review: merge |
+| `VIA` | `via` | 412 | review: merge |
+| `Bilddat` | `Bilddaten` | 409 | review: merge |
+| `CLUB` | `Club` | 407 | review: merge |
+| `Gewerbeimmobilien` | `Gewerbeimmobilie` | 81 | review: merge |
 | `Fortan` | `fortan` | 407 | review: merge |
-| `Gesichtscrem` | `Gesichtscreme` | 407 | review: merge |
-| `Satellite` | `Satellit` | 407 | review: merge |
+| `Gesichtscrem` | `Gesichtscreme` | 349 | review: merge |
+| `Satellite` | `Satellit` | 408 | review: merge |
+| `speed` | `Speed` | 403 | review: merge |
 | `KAUFEN` | `kaufen` | 403 | review: merge |
-| `Must-have` | `Must-Have` | 403 | review: merge |
-| `Web-Sit` | `Website` | 403 | review: merge |
-| `Abmeld` | `abmelden` | 402 | review: merge |
-| `Mazedonie` | `Mazedonien` | 402 | review: merge |
+| `Must-have` | `Must-Have` | 405 | review: merge |
+| `Web-Sit` | `Website` | 162 | review: merge |
 | `WOHNEN` | `wohnen` | 402 | review: merge |
-| `Push-Benachrichtigungen` | `Push-Benachrichtigung` | 401 | review: merge |
-| `Eislaufen` | `eislaufen` | 399 | review: merge |
-| `AntifaschistInnen` | `Antifaschist` | 398 | review: merge |
-| `Geodat` | `Geodaten` | 398 | review: merge |
+| `Eislaufen` | `eislaufen` | 212 | review: merge |
+| `AntifaschistInnen` | `Antifaschist` | 855 | review: merge |
 | `Klickrat` | `Klickrate` | 398 | review: merge |
-| `Spiegelunge` | `Spiegelung` | 398 | review: merge |
-| `Standortdat` | `Standortdaten` | 398 | review: merge |
-| `Pancakes` | `Pancake` | 397 | review: merge |
-| `Pendelleucht` | `Pendelleuchte` | 397 | review: merge |
-| `Brustwarz` | `Brustwarze` | 396 | review: merge |
-| `portabl` | `portabel` | 396 | review: merge |
-| `EFH` | `Einfamilienhaus` | 394 | review: merge |
-| `IT-Services` | `IT-Service` | 394 | review: merge |
-| `Frühschoppe` | `Frühschoppen` | 393 | review: merge |
-| `Monitore` | `Monitor` | 389 | review: merge |
-| `Rotkäppche` | `Rotkäppchen` | 389 | review: merge |
-| `fü` | `für` | 389 | review: merge |
-| `BAD` | `Bad` | 388 | review: merge |
-| `DIGITAL` | `digital` | 388 | review: merge |
-| `Kfz-Steuer#Neut` | `Kfz-Steuer` | 388 | review: merge |
-| `Vorhofflimmer` | `Vorhofflimmern` | 388 | review: merge |
-| `massag` | `Massage` | 388 | review: merge |
-| `Diebstahls` | `Diebstahl` | 387 | review: merge |
-| `Barbado` | `Barbados` | 386 | review: merge |
-| `Malereie` | `Malerei` | 386 | review: merge |
-| `Woraus` | `woraus` | 386 | review: merge |
-| `Ziernäht` | `Ziernaht` | 386 | review: merge |
-| `Drittländer` | `Drittland` | 385 | review: merge |
-| `Prof` | `Professor` | 385 | review: merge |
-| `Schweizerinn` | `Schweizerin` | 384 | review: merge |
-| `Spielstätt` | `Spielstätte` | 383 | review: merge |
-| `branchenübergreifen` | `branchenübergreifend` | 383 | review: merge |
-| `vorgehalt` | `vorhalten` | 383 | review: merge |
-| `Absterbe` | `Absterben` | 382 | review: merge |
-| `Schneewittch` | `Schneewittchen` | 382 | review: merge |
-| `ebendies` | `ebendieser` | 381 | review: merge |
-| `zukunftssich` | `zukunftssicher` | 381 | review: merge |
-| `Backlinks` | `Backlink` | 380 | review: merge |
-| `Kügelche` | `Kügelchen` | 380 | review: merge |
-| `Produzier` | `produzieren` | 380 | review: merge |
-| `SPIEL` | `Spiel` | 380 | review: merge |
-| `sternzeich` | `Sternzeichen` | 380 | review: merge |
-| `Gliederschmerz` | `Gliederschmerzen` | 379 | review: merge |
-| `Herausnehm` | `herausnehmen` | 379 | review: merge |
-| `Smartwatche` | `Smartwatch` | 379 | review: merge |
-| `Stickereie` | `Stickerei` | 379 | review: merge |
-| `Exportier` | `exportieren` | 378 | review: merge |
-| `Stichwörter` | `Stichwort` | 378 | review: merge |
-| `Wdr` | `WDR` | 378 | review: merge |
-| `Wunschdenke` | `Wunschdenken` | 378 | review: merge |
-| `päckch` | `Päckchen` | 378 | review: merge |
-| `Gesundheitsfrag` | `Gesundheitsfrage` | 377 | review: merge |
-| `Installateure` | `Installateur` | 377 | review: merge |
-| `nahend` | `nahen` | 377 | review: merge |
-| `Produktdat` | `Produktdaten` | 376 | review: merge |
-| `feuchtigkeitsspenden` | `feuchtigkeitsspendend` | 376 | review: merge |
+| `Spiegelunge` | `Spiegelung` | 401 | review: merge |
+| `Pancakes` | `Pancake` | 391 | review: merge |
+| `Pendelleucht` | `Pendelleuchte` | 204 | review: merge |
+| `Brustwarz` | `Brustwarze` | 1,016 | review: merge |
+| `EU-Datenschutzgrundverordnung` | `EU-Datenschutz-Grundverordnung` | 396 | review: merge |
+| `portabl` | `portabel` | 491 | review: merge |
+| `EFH` | `Einfamilienhaus` | 395 | review: merge |
+| `IT-Services` | `IT-Service` | 396 | review: merge |
+| `Internet-Zugang` | `Internetzugang` | 395 | review: merge |
+| `Frühschoppe` | `Frühschoppen` | 502 | review: merge |
+| `Monitore` | `Monitor` | 1,091 | review: merge |
+| `fü` | `für` | 413 | review: merge |
+| `BAD` | `Bad` | 375 | review: merge |
+| `DIGITAL` | `digital` | 387 | review: merge |
+| `Vorhofflimmer` | `Vorhofflimmern` | 454 | review: merge |
+| `massag` | `Massage` | 189 | review: merge |
+| `Malereie` | `Malerei` | 403 | review: merge |
+| `Ziernäht` | `Ziernaht` | 333 | review: merge |
+| `Prof` | `Professor` | 425 | review: merge |
+| `Spielstätt` | `Spielstätte` | 382 | review: merge |
+| `branchenübergreifen` | `branchenübergreifend` | 317 | review: merge |
+| `Absterbe` | `absterben` | 382 | review: merge |
+| `Mamma` | `Mama` | 379 | review: merge |
+| `Service-Center` | `Servicecenter` | 387 | review: merge |
+| `ebendies` | `ebendieser` | 206 | review: merge |
+| `zukunftssich` | `zukunftssicher` | 429 | review: merge |
+| `Backlinks` | `Backlink` | 131 | review: merge |
+| `Produzier` | `produzieren` | 359 | review: merge |
+| `SPIEL` | `Spiel` | 376 | review: merge |
+| `Stickereie` | `Stickerei` | 600 | review: merge |
+| `Exportier` | `exportieren` | 699 | review: merge |
+| `Wdr` | `WDR` | 394 | review: merge |
+| `Gesundheitsfrag` | `Gesundheitsfrage` | 387 | review: merge |
+| `Installateure` | `Installateur` | 268 | review: merge |
+| `feuchtigkeitsspenden` | `feuchtigkeitsspendend` | 396 | review: merge |
 | `KONTAKT` | `Kontakt` | 375 | review: merge |
-| `Stallunge` | `Stallung` | 374 | review: merge |
-| `Vergewisser` | `vergewissern` | 374 | review: merge |
-| `Crews` | `Crew` | 373 | review: merge |
-| `Mop` | `Mops` | 373 | review: merge |
+| `Stallunge` | `Stallung` | 375 | review: merge |
+| `Crews` | `Crew` | 403 | review: merge |
+| `Mop` | `Mops` | 161 | review: merge |
 | `Wasserbecke` | `Wasserbecken` | 373 | review: merge |
-| `Eintret` | `eintreten` | 372 | review: merge |
-| `Incentives` | `Incentive` | 372 | review: merge |
+| `Eintret` | `eintreten` | 436 | review: merge |
+| `Incentives` | `Incentive` | 336 | review: merge |
 | `Langlebig` | `langlebig` | 372 | review: merge |
-| `Mae` | `Maß` | 372 | review: merge |
-| `Patientendat` | `Patientendaten` | 372 | review: merge |
-| `Umwälzunge` | `Umwälzung` | 372 | review: merge |
-| `Clans` | `Clan` | 371 | review: merge |
-| `Mitsegel` | `mitsegeln` | 371 | review: merge |
-| `unbewaffnen` | `unbewaffnet` | 371 | review: merge |
-| `Übertragungsrat` | `Übertragungsrate` | 371 | review: merge |
-| `nachleg` | `nachlegen` | 370 | review: merge |
-| `nachreden` | `Nachrede` | 370 | review: merge |
-| `Aerosole` | `Aerosol` | 369 | review: merge |
-| `Rundgäng` | `Rundgang` | 369 | review: merge |
-| `timelin` | `Timeline` | 369 | review: merge |
-| `Bällche` | `Bällchen` | 368 | review: merge |
-| `Online-Casinos` | `Online-Casino` | 368 | review: merge |
-| `Streitereie` | `Streiterei` | 367 | review: merge |
-| `Zusatzstoffen` | `Zusatzstoff` | 367 | review: merge |
-| `selbstsich` | `selbstsicher` | 367 | review: merge |
-| `Dörfche` | `Dörfchen` | 366 | review: merge |
-| `Lässig` | `lässig` | 366 | review: merge |
-| `Staunäs` | `Staunässe` | 366 | review: merge |
+| `Massachusett` | `Massachusetts` | 668 | review: merge |
+| `Patientendat` | `Patientendaten` | 268 | review: merge |
+| `cash` | `Cash` | 374 | review: merge |
+| `Mitsegel` | `mitsegeln` | 70 | review: merge |
+| `minimal-invasiv` | `minimalinvasiv` | 338 | review: merge |
+| `Übertragungsrat` | `Übertragungsrate` | 250 | review: merge |
+| `nachleg` | `nachlegen` | 157 | review: merge |
+| `Aerosole` | `Aerosol` | 342 | review: merge |
+| `Rundgäng` | `Rundgang` | 417 | review: merge |
+| `timelin` | `Timeline` | 382 | review: merge |
+| `Domain-Name` | `Domainname` | 365 | review: merge |
+| `Online-Casinos` | `Online-Casino` | 66 | review: merge |
+| `Streitereie` | `Streiterei` | 453 | review: merge |
+| `selbstsich` | `selbstsicher` | 474 | review: merge |
+| `Lässig` | `lässig` | 368 | review: merge |
+| `Staunäs` | `Staunässe` | 151 | review: merge |
 | `EXTRA` | `extra` | 365 | review: merge |
-| `Gründerinne` | `Gründerin` | 365 | review: merge |
-| `Membrane` | `Membran` | 365 | review: merge |
-| `Zistern` | `Zisterne` | 365 | review: merge |
-| `senior` | `Senior` | 365 | review: merge |
-| `Renovierungsarbeite` | `Renovierungsarbeit` | 363 | review: merge |
+| `Fußball-Verband` | `Fußballverband` | 365 | review: merge |
+| `Gründerinne` | `Gründer` | 421 | review: merge |
+| `Membrane` | `Membran` | 458 | review: merge |
+| `Zistern` | `Zisterne` | 368 | review: merge |
+| `inch` | `Inch` | 384 | review: merge |
+| `senior` | `Senior` | 211 | review: merge |
+| `Bye` | `bye` | 364 | review: merge |
 | `URTEIL` | `Urteil` | 363 | review: merge |
-| `Bindegeweb` | `Bindegewebe` | 362 | review: merge |
-| `Mitsing` | `mitsingen` | 362 | review: merge |
+| `Mitsing` | `mitsingen` | 562 | review: merge |
 | `POLO` | `Polo` | 362 | review: merge |
-| `Rückenlehn` | `Rückenlehne` | 362 | review: merge |
+| `Rückenlehn` | `Rückenlehne` | 93 | review: merge |
 | `IMMOBILIEN` | `Immobilie` | 361 | review: merge |
-| `Interfaces` | `Interface` | 361 | review: merge |
-| `Shops` | `Shop` | 361 | review: merge |
+| `Interfaces` | `Interface` | 397 | review: merge |
 | `BEACHTEN` | `beachten` | 360 | review: merge |
 | `LAND` | `Land` | 360 | review: merge |
 | `NIEMALS` | `niemals` | 360 | review: merge |
-| `Selbstmontag` | `Selbstmontage` | 360 | review: merge |
-| `Vorbring` | `vorbringen` | 360 | review: merge |
-| `oberfläch` | `Oberfläche` | 360 | review: merge |
-| `Kartenspiele` | `Kartenspiel` | 359 | review: merge |
-| `Fundstell` | `Fundstelle` | 358 | review: merge |
-| `See#Fem` | `See` | 358 | review: merge |
-| `untergehend` | `untergehen` | 358 | review: merge |
-| `Bettwanz` | `Bettwanze` | 357 | review: merge |
-| `Logfiles` | `Logfile` | 357 | review: merge |
-| `Professorinn` | `Professorin` | 357 | review: merge |
-| `Fundamentaliste` | `Fundamentalist` | 356 | review: merge |
-| `Weibch` | `Weibchen` | 356 | review: merge |
-| `Würstch` | `Würstchen` | 356 | review: merge |
-| `AUCH` | `auch` | 355 | review: merge |
-| `Auskühl` | `auskühlen` | 355 | review: merge |
-| `Bolschewiki` | `Bolschewik` | 355 | review: merge |
-| `Küssche` | `Küsschen` | 355 | review: merge |
+| `Selbstmontag` | `Selbstmontage` | 361 | review: merge |
+| `oberfläch` | `Oberfläche` | 281 | review: merge |
+| `Wellness-Bereich` | `Wellnessbereich` | 358 | review: merge |
+| `untergehend` | `untergehen` | 349 | review: merge |
+| `Bettwanz` | `Bettwanze` | 90 | review: merge |
+| `Logfiles` | `Logfile` | 864 | review: merge |
+| `Professorinn` | `Professorin` | 203 | review: merge |
+| `Lau` | `lau` | 356 | review: merge |
+| `AUCH` | `auch` | 228 | review: merge |
+| `Bolschewiki` | `Bolschewik` | 362 | review: merge |
 | `MAL` | `mal` | 355 | review: merge |
 | `SHOP` | `Shop` | 355 | review: merge |
 | `VOLKES` | `Volk` | 355 | review: merge |
-| `schwierigst` | `schwierig` | 355 | review: merge |
-| `Ballerinas` | `Ballerina` | 354 | review: merge |
-| `Landschaftspfleg` | `Landschaftspflege` | 354 | review: merge |
-| `NA` | `na` | 354 | review: merge |
-| `Leitfäde` | `Leitfaden` | 353 | review: merge |
-| `Rösche` | `Röschen` | 353 | review: merge |
+| `Ballerinas` | `Ballerina` | 806 | review: merge |
+| `NA` | `na` | 372 | review: merge |
 | `AUFGABEN` | `Aufgabe` | 352 | review: merge |
-| `Flavonoide` | `Flavonoid` | 352 | review: merge |
+| `Blog-Artikel` | `Blogartikel` | 347 | review: merge |
+| `Flavonoide` | `Flavonoid` | 347 | review: merge |
 | `RICHTIG` | `richtig` | 352 | review: merge |
 | `SPAM` | `Spam` | 352 | review: merge |
+| `COVID` | `Covid` | 351 | review: merge |
 | `Erwachsenwerde` | `Erwachsenwerden` | 351 | review: merge |
-| `Zusammensetzunge` | `Zusammensetzung` | 351 | review: merge |
-| `DREI` | `drei` | 350 | review: merge |
-| `Musikhör` | `Musikhören` | 350 | review: merge |
-| `Abschlussarbeite` | `Abschlussarbeit` | 349 | review: merge |
-| `Stadtverordnet` | `Stadtverordnete` | 349 | review: merge |
-| `review` | `Review` | 349 | review: merge |
+| `Flander` | `Flandern` | 342 | review: merge |
+| `DREI` | `drei` | 179 | review: merge |
+| `Musikhör` | `Musikhören` | 353 | review: merge |
+| `Stadtverordnet` | `Stadtverordnete` | 134 | review: merge |
+| `review` | `Review` | 300 | review: merge |
 | `Alleinreisendim` | `alleinreisend` | 348 | review: merge |
-| `brows` | `Browser` | 348 | review: merge |
-| `Almose` | `Almosen` | 347 | review: merge |
-| `nächsthoch` | `nächsthöher` | 347 | review: merge |
-| `Geiles` | `geil` | 346 | review: merge |
-| `gelenkschonen` | `gelenkschonend` | 346 | review: merge |
-| `Ionen` | `Ion` | 345 | review: merge |
-| `Inverkehrbring` | `Inverkehrbringen` | 343 | review: merge |
-| `Limett` | `Limette` | 343 | review: merge |
+| `brows` | `Browser` | 168 | review: merge |
+| `Bundesliga-Spiel` | `Bundesligaspiel` | 349 | review: merge |
+| `Download-Bereich` | `Downloadbereich` | 352 | review: merge |
+| `Print-Ausgabe` | `Printausgabe` | 347 | review: merge |
+| `Geiles` | `geil` | 348 | review: merge |
+| `Web-Anwendung` | `Webanwendung` | 347 | review: merge |
+| `match` | `Match` | 347 | review: merge |
+| `Ionen` | `Ion` | 569 | review: merge |
+| `Alias` | `alias` | 310 | review: merge |
+| `BLZ` | `Bankleitzahl` | 343 | review: merge |
+| `Limett` | `Limette` | 439 | review: merge |
 | `ANWENDUNG` | `Anwendung` | 342 | review: merge |
-| `Pantolett` | `Pantolette` | 342 | review: merge |
-| `Spülbecke` | `Spülbecken` | 342 | review: merge |
-| `Weichenstellunge` | `Weichenstellung` | 342 | review: merge |
+| `Pantolett` | `Pantolette` | 360 | review: merge |
+| `Spülbecke` | `Spülbecken` | 323 | review: merge |
+| `Wunderlich` | `wunderlich` | 361 | review: merge |
 | `ARBEIT` | `Arbeit` | 340 | review: merge |
-| `Einatm` | `einatmen` | 340 | review: merge |
-| `Gedankengäng` | `Gedankengang` | 340 | review: merge |
-| `Heade` | `Header` | 340 | review: merge |
-| `Informationssysteme` | `Informationssystem` | 340 | review: merge |
-| `Master-Studiengänge` | `Master-Studiengang` | 340 | review: merge |
-| `Beats` | `Beat` | 339 | review: merge |
+| `Gedankengäng` | `Gedankengang` | 258 | review: merge |
+| `Informationssysteme` | `Informationssystem` | 72 | review: merge |
+| `Master-Studiengänge` | `Masterstudiengang` | 117 | review: merge |
+| `Atembeschwerde` | `Atembeschwerden` | 315 | review: merge |
+| `Beats` | `Beat` | 132 | review: merge |
 | `DIREKT` | `direkt` | 339 | review: merge |
 | `TOUR` | `Tour` | 339 | review: merge |
-| `Trainerinne` | `Trainerin` | 339 | review: merge |
-| `rigid` | `rigide` | 339 | review: merge |
+| `Trainerinne` | `Trainer` | 382 | review: merge |
+| `rigid` | `rigide` | 341 | review: merge |
 | `Citronensäure` | `Zitronensäure` | 338 | review: merge |
-| `Feuchtigkeitscrem` | `Feuchtigkeitscreme` | 338 | review: merge |
-| `Soldatinn` | `Soldatin` | 338 | review: merge |
-| `Verwechslunge` | `Verwechslung` | 338 | review: merge |
-| `überdi` | `überdies` | 338 | review: merge |
+| `Feuchtigkeitscrem` | `Feuchtigkeitscreme` | 162 | review: merge |
+| `überdi` | `überdies` | 345 | review: merge |
 | `BESCHREIBUNG` | `Beschreibung` | 337 | review: merge |
-| `Barfuß` | `barfuß` | 337 | review: merge |
-| `Brasil` | `Brasilien` | 337 | review: merge |
-| `Kindertagesstätt` | `Kindertagesstätte` | 337 | review: merge |
-| `Autoteile` | `Autoteil` | 336 | review: merge |
-| `Internetanbiete` | `Internetanbieter` | 336 | review: merge |
-| `Linear` | `linear` | 336 | review: merge |
-| `Netzteile` | `Netzteil` | 336 | review: merge |
-| `Produktempfehlunge` | `Produktempfehlung` | 336 | review: merge |
-| `Ranze` | `Ranzen` | 336 | review: merge |
-| `Referentinn` | `Referentin` | 336 | review: merge |
-| `Russ` | `Ruß` | 336 | review: merge |
+| `Barfuß` | `barfuß` | 265 | review: merge |
+| `Brasil` | `Brasilien` | 341 | review: merge |
+| `Corpus` | `Korpus` | 337 | review: merge |
+| `SALE` | `Sale` | 337 | review: merge |
+| `multiple` | `multipel` | 379 | review: merge |
+| `xxl` | `XXL` | 337 | review: merge |
+| `Autoteile` | `Autoteil` | 105 | review: merge |
+| `Caramel` | `Karamell` | 336 | review: merge |
+| `Linear` | `linear` | 337 | review: merge |
+| `Netzteile` | `Netzteil` | 179 | review: merge |
+| `Ranze` | `Ranzen` | 332 | review: merge |
+| `Referentinn` | `Referent` | 305 | review: merge |
+| `Russ` | `Ruß` | 338 | review: merge |
+| `Ufo` | `UFO` | 329 | review: merge |
 | `VISION` | `Vision` | 336 | review: merge |
-| `Zimbabwe` | `Simbabwe` | 336 | review: merge |
+| `Zimbabwe` | `Simbabwe` | 337 | review: merge |
 | `ARENA` | `Arena` | 335 | review: merge |
 | `BOX` | `Box` | 335 | review: merge |
+| `Euro-Land` | `Euroland` | 335 | review: merge |
 | `HERZLICH` | `herzlich` | 335 | review: merge |
-| `Kinderschmink` | `Kinderschminken` | 335 | review: merge |
-| `Marktdat` | `Marktdaten` | 335 | review: merge |
-| `Modular` | `modular` | 335 | review: merge |
-| `maschin` | `Maschine` | 335 | review: merge |
-| `Barmherzige` | `barmherzig` | 334 | review: merge |
-| `Fahnd` | `Fahnder` | 334 | review: merge |
+| `Kinderschmink` | `Kinderschminken` | 182 | review: merge |
+| `Marktdat` | `Marktdaten` | 294 | review: merge |
+| `Modular` | `modular` | 294 | review: merge |
+| `maschin` | `Maschine` | 121 | review: merge |
+| `Barmherzige` | `barmherzig` | 317 | review: merge |
 | `Fickt` | `ficken` | 334 | review: merge |
-| `Hint` | `hinten` | 334 | review: merge |
-| `Einkaufszentr` | `Einkaufszentrum` | 333 | review: merge |
-| `unbeeindrucken` | `unbeeindruckt` | 333 | review: merge |
+| `Hint` | `hinten` | 404 | review: merge |
+| `Top-Modell` | `Topmodell` | 336 | review: merge |
+| `AddOn` | `Add-on` | 332 | review: merge |
 | `GEBRAUCHSINFORMATION` | `Gebrauchsinformation` | 332 | review: merge |
-| `Notebooks` | `Notebook` | 332 | review: merge |
-| `INTERNATIONAL` | `international` | 331 | review: merge |
-| `Waschlappe` | `Waschlappen` | 331 | review: merge |
-| `Entrümpelunge` | `Entrümpelung` | 330 | review: merge |
-| `Sprachreisen` | `Sprachreise` | 814 | review: merge |
-| `steifen` | `steif` | 814 | review: merge |
-| `motor` | `Motor` | 813 | review: merge |
-| `Lehne` | `lehnen` | 812 | review: merge |
-| `cod` | `Code` | 812 | review: merge |
-| `fliessen` | `fließen` | 810 | review: merge |
-| `verzichte` | `verzichten` | 810 | review: merge |
-| `Polier` | `polieren` | 809 | review: merge |
-| `poker` | `Poker` | 809 | review: merge |
-| `Enthalte` | `enthalten` | 807 | review: merge |
-| `Erfassen` | `erfassen` | 807 | review: merge |
-| `typ` | `Typ` | 807 | review: merge |
-| `einvernehmen` | `Einvernehmen` | 805 | review: merge |
-| `Trad` | `Trade` | 803 | review: merge |
-| `erleuchtet` | `erleuchten` | 803 | review: merge |
-| `gruppe` | `Gruppe` | 803 | review: merge |
-| `fitt` | `fit` | 801 | review: merge |
-| `eingebracht` | `einbringen` | 799 | review: merge |
-| `Kreativ` | `kreativ` | 798 | review: merge |
-| `bräuchten` | `brauchen` | 798 | review: merge |
+| `Internet-Verbindung` | `Internetverbindung` | 329 | review: merge |
+| `Notebooks` | `Notebook` | 336 | review: merge |
+| `INTERNATIONAL` | `international` | 134 | review: merge |
+| `Waschlappe` | `Waschlappen` | 413 | review: merge |
+| `Entrümpelunge` | `Entrümpelung` | 321 | review: merge |
+| `Bafög` | `BAföG` | 324 | review: merge |
+| `Sprachreisen` | `Sprachreise` | 811 | review: merge |
+| `steifen` | `steif` | 1,084 | review: merge |
+| `motor` | `Motor` | 799 | review: merge |
+| `cod` | `Code` | 181 | review: merge |
+| `fliessen` | `fließen` | 736 | review: merge |
+| `verzichte` | `verzichten` | 722 | review: merge |
+| `Erfassen` | `erfassen` | 509 | review: merge |
+| `typ` | `Typ` | 1,006 | review: merge |
+| `Trad` | `Trade` | 730 | review: merge |
+| `erleuchtet` | `erleuchten` | 183 | review: merge |
+| `gruppe` | `Gruppe` | 816 | review: merge |
+| `aufgelöst` | `auflösen` | 800 | review: merge |
+| `fitt` | `fit` | 715 | review: merge |
+| `eingebracht` | `einbringen` | 348 | review: merge |
+| `Kreativ` | `kreativ` | 893 | review: merge |
 | `dargeboten` | `darbieten` | 798 | review: merge |
-| `holz` | `Holz` | 798 | review: merge |
-| `gescannt` | `scannen` | 797 | review: merge |
-| `moment` | `Moment` | 795 | review: merge |
-| `user` | `User` | 794 | review: merge |
-| `Artefakte` | `Artefakt` | 793 | review: merge |
-| `Liquids` | `Liquid` | 793 | review: merge |
-| `gesendet` | `senden` | 793 | review: merge |
-| `Echte` | `echt` | 791 | review: merge |
-| `lud` | `laden` | 790 | review: merge |
-| `besprochen` | `besprechen` | 789 | review: merge |
-| `Geschöpfe` | `Geschöpf` | 788 | review: merge |
+| `holz` | `Holz` | 799 | review: merge |
+| `gescannt` | `scannen` | 302 | review: merge |
+| `user` | `User` | 313 | review: merge |
+| `Liquids` | `Liquid` | 465 | review: merge |
+| `gesendet` | `senden` | 620 | review: merge |
+| `Echte` | `echt` | 749 | review: merge |
+| `lud` | `laden` | 140 | review: merge |
+| `besprochen` | `besprechen` | 790 | review: merge |
+| `Geschöpfe` | `Geschöpf` | 152 | review: merge |
 | `Paarim` | `Paar` | 786 | review: merge |
-| `Genial` | `genial` | 785 | review: merge |
+| `Genial` | `genial` | 814 | review: merge |
 | `Robust` | `robust` | 785 | review: merge |
-| `orangen` | `orange` | 785 | review: merge |
-| `Univers` | `Universum` | 783 | review: merge |
-| `gebracht` | `bringen` | 783 | review: merge |
-| `herausgenommen` | `herausnehmen` | 783 | review: merge |
-| `solls` | `sollen` | 783 | review: merge |
-| `sperma` | `Sperma` | 783 | review: merge |
-| `ebook` | `E-Book` | 782 | review: merge |
-| `Konfiguriere` | `konfigurieren` | 781 | review: merge |
-| `Tierversuche` | `Tierversuch` | 781 | review: merge |
-| `Zusammengefasst` | `zusammenfassen` | 781 | review: merge |
-| `verstellbaren` | `verstellbar` | 781 | review: merge |
+| `orangen` | `orange` | 352 | review: merge |
+| `gebracht` | `bringen` | 403 | review: merge |
+| `herausgenommen` | `herausnehmen` | 694 | review: merge |
+| `solls` | `sollen` | 795 | review: merge |
+| `sperma` | `Sperma` | 774 | review: merge |
+| `ebook` | `E-Book` | 804 | review: merge |
+| `Konfiguriere` | `konfigurieren` | 215 | review: merge |
+| `Zusammengefasst` | `zusammenfassen` | 756 | review: merge |
+| `verstellbaren` | `verstellbar` | 552 | review: merge |
 | `Okt` | `Oktober` | 780 | review: merge |
-| `ausbalanciert` | `ausbalancieren` | 780 | review: merge |
-| `mchte` | `mögen` | 779 | review: merge |
-| `Organisieren` | `organisieren` | 778 | review: merge |
-| `ernannt` | `ernennen` | 778 | review: merge |
+| `ausbalanciert` | `ausbalancieren` | 399 | review: merge |
+| `mchte` | `mögen` | 716 | review: merge |
+| `Organisieren` | `organisieren` | 441 | review: merge |
+| `ernannt` | `ernennen` | 63 | review: merge |
 | `Ausszeichnungssprache` | `Auszeichnungssprache` | 777 | review: merge |
-| `druck` | `Druck` | 776 | review: merge |
-| `rock` | `Rock` | 775 | review: merge |
-| `dellen` | `Delle` | 774 | review: merge |
-| `schaun` | `schauen` | 774 | review: merge |
-| `erfasste` | `erfassen` | 773 | review: merge |
-| `weiber` | `Weib` | 773 | review: merge |
-| `Steig` | `steigen` | 772 | review: merge |
-| `begrüsst` | `begrüßen` | 771 | review: merge |
-| `äusser` | `äußere` | 771 | review: merge |
-| `boden` | `Boden` | 769 | review: merge |
-| `Einschreibe` | `Einschreiben` | 768 | review: merge |
-| `Glücklicherweise` | `glücklicherweise` | 768 | review: merge |
-| `nummeriert` | `nummerieren` | 768 | review: merge |
-| `weihnachten` | `Weihnachten` | 768 | review: merge |
-| `Rundum` | `rundum` | 766 | review: merge |
-| `schn` | `schön` | 766 | review: merge |
-| `irgendw` | `irgendwer` | 765 | review: merge |
+| `druck` | `Druck` | 992 | review: merge |
+| `rock` | `Rock` | 729 | review: merge |
+| `dellen` | `Delle` | 770 | review: merge |
+| `schaun` | `schauen` | 775 | review: merge |
+| `erfasste` | `erfassen` | 309 | review: merge |
+| `weiber` | `Weib` | 772 | review: merge |
+| `begrüsst` | `begrüßen` | 777 | review: merge |
+| `äusser` | `äußere` | 208 | review: merge |
+| `boden` | `Boden` | 745 | review: merge |
+| `nummeriert` | `nummerieren` | 554 | review: merge |
+| `weihnachten` | `Weihnachten` | 747 | review: merge |
+| `Rundum` | `rundum` | 742 | review: merge |
+| `schn` | `schön` | 753 | review: merge |
 | `Bademäntel` | `Bademantel` | 705 | review: merge |
-| `gedanken` | `Gedanke` | 764 | review: merge |
-| `gehörend` | `gehören` | 764 | review: merge |
+| `gedanken` | `Gedanke` | 588 | review: merge |
+| `gehörend` | `gehören` | 87 | review: merge |
 | `Pur` | `pur` | 763 | review: merge |
-| `drück` | `drücken` | 763 | review: merge |
-| `gutschein` | `Gutschein` | 763 | review: merge |
-| `lsst` | `lassen` | 763 | review: merge |
-| `adaptiert` | `adaptieren` | 762 | review: merge |
-| `funktion` | `Funktion` | 761 | review: merge |
-| `öffnend` | `öffnen` | 761 | review: merge |
-| `Fünfter` | `fünfte` | 759 | review: merge |
-| `regierend` | `regieren` | 759 | review: merge |
-| `umgangen` | `umgehen` | 759 | review: merge |
-| `umschlossen` | `umschließen` | 759 | review: merge |
-| `exclusiv` | `exklusiv` | 758 | review: merge |
-| `schul` | `Schule` | 758 | review: merge |
-| `erwartend` | `erwarten` | 757 | review: merge |
-| `stielen` | `Stiel` | 756 | review: merge |
-| `Polar` | `polar` | 753 | review: merge |
-| `Komisch` | `komisch` | 752 | review: merge |
+| `drück` | `drücken` | 387 | review: merge |
+| `gutschein` | `Gutschein` | 752 | review: merge |
+| `lsst` | `lassen` | 760 | review: merge |
+| `adaptiert` | `adaptieren` | 380 | review: merge |
+| `funktion` | `Funktion` | 689 | review: merge |
+| `öffnend` | `öffnen` | 106 | review: merge |
+| `Fünfter` | `fünfte` | 752 | review: merge |
+| `regierend` | `regieren` | 200 | review: merge |
+| `umschlossen` | `umschließen` | 780 | review: merge |
+| `exclusiv` | `exklusiv` | 829 | review: merge |
+| `schul` | `Schule` | 118 | review: merge |
+| `erwartend` | `erwarten` | 97 | review: merge |
+| `stielen` | `Stiel` | 755 | review: merge |
+| `Polar` | `polar` | 743 | review: merge |
+| `Komisch` | `komisch` | 769 | review: merge |
 | `anläßlich` | `anlässlich` | 752 | review: merge |
-| `tiefst` | `tief` | 752 | review: merge |
-| `Hausbesuche` | `Hausbesuch` | 750 | review: merge |
-| `Musste` | `müssen` | 750 | review: merge |
-| `Nee` | `nee` | 750 | review: merge |
-| `recherchiert` | `recherchieren` | 749 | review: merge |
-| `Sehenswert` | `sehenswert` | 748 | review: merge |
-| `Wissenschaftliche` | `wissenschaftlich` | 748 | review: merge |
-| `Mint` | `mint` | 747 | review: merge |
-| `kämpfe` | `kämpfen` | 747 | review: merge |
-| `mitversichert` | `mitversichern` | 746 | review: merge |
-| `rat` | `Rat` | 746 | review: merge |
-| `seiten` | `Seite` | 746 | review: merge |
-| `Insoweit` | `insoweit` | 745 | review: merge |
-| `Eingreifen` | `eingreifen` | 744 | review: merge |
-| `Fränkische` | `fränkisch` | 744 | review: merge |
-| `wirkung` | `Wirkung` | 744 | review: merge |
-| `Übernacht` | `übernachten` | 740 | review: merge |
-| `hund` | `Hund` | 739 | review: merge |
-| `Angenehm` | `angenehm` | 737 | review: merge |
-| `Bzw` | `beziehungsweise` | 737 | review: merge |
-| `arzt` | `Arzt` | 736 | review: merge |
-| `bitcoin` | `Bitcoin` | 736 | review: merge |
-| `liste` | `Liste` | 736 | review: merge |
-| `programm` | `Programm` | 736 | review: merge |
-| `schlappen` | `Schlappe` | 735 | review: merge |
-| `KollegIn` | `Kollegin` | 734 | review: merge |
-| `beauftragt` | `Beauftragte` | 734 | review: merge |
-| `famili` | `Familie` | 733 | review: merge |
+| `tiefst` | `tief` | 86 | review: merge |
+| `Hausbesuche` | `Hausbesuch` | 718 | review: merge |
+| `Musste` | `müssen` | 764 | review: merge |
+| `Nee` | `nee` | 277 | review: merge |
+| `recherchiert` | `recherchieren` | 80 | review: merge |
+| `Sehenswert` | `sehenswert` | 1,122 | review: merge |
+| `Wissenschaftliche` | `wissenschaftlich` | 659 | review: merge |
+| `Mint` | `mint` | 768 | review: merge |
+| `kämpfe` | `kämpfen` | 411 | review: merge |
+| `mitversichert` | `mitversichern` | 751 | review: merge |
+| `rat` | `Rat` | 520 | review: merge |
+| `Insoweit` | `insoweit` | 714 | review: merge |
+| `Eingreifen` | `eingreifen` | 532 | review: merge |
+| `Fränkische` | `fränkisch` | 272 | review: merge |
+| `wirkung` | `Wirkung` | 750 | review: merge |
+| `Übernacht` | `übernachten` | 591 | review: merge |
+| `hund` | `Hund` | 820 | review: merge |
+| `Angenehm` | `angenehm` | 733 | review: merge |
+| `Bzw` | `beziehungsweise` | 739 | review: merge |
+| `arzt` | `Arzt` | 759 | review: merge |
+| `bitcoin` | `Bitcoin` | 729 | review: merge |
+| `liste` | `Liste` | 653 | review: merge |
+| `programm` | `Programm` | 765 | review: merge |
+| `beauftragt` | `Beauftragte` | 724 | review: merge |
+| `usb` | `USB` | 829 | review: merge |
+| `famili` | `Familie` | 91 | review: merge |
 | `orgasmus` | `Orgasmus` | 733 | review: merge |
-| `Zertifizierte` | `zertifiziert` | 732 | review: merge |
-| `Ausziehe` | `ausziehen` | 731 | review: merge |
-| `fan` | `Fan` | 731 | review: merge |
-| `feien` | `gefeit` | 730 | review: merge |
-| `mchten` | `möchten` | 729 | review: merge |
-| `Beende` | `beenden` | 728 | review: merge |
-| `inkl` | `inklusive` | 728 | review: merge |
+| `Zertifizierte` | `zertifiziert` | 757 | review: merge |
+| `Ausziehe` | `ausziehen` | 671 | review: merge |
+| `fan` | `Fan` | 876 | review: merge |
+| `feien` | `gefeit` | 736 | review: merge |
+| `mchten` | `möchten` | 720 | review: merge |
+| `Beende` | `beenden` | 739 | review: merge |
+| `inkl` | `inklusive` | 1,540 | review: merge |
 | `verfügung` | `Verfügung` | 727 | review: merge |
-| `wrde` | `würde` | 727 | review: merge |
-| `Weihnacht` | `Weihnachten` | 726 | review: merge |
-| `ham` | `haben` | 726 | review: merge |
-| `lösung` | `Lösung` | 726 | review: merge |
-| `Gurk` | `Gurke` | 725 | review: merge |
-| `kontakte` | `Kontakt` | 723 | review: merge |
-| `gedreht` | `drehen` | 722 | review: merge |
-| `Entladen` | `entladen` | 721 | review: merge |
-| `kryptowährungen` | `Kryptowährung` | 720 | review: merge |
-| `schiessen` | `schießen` | 720 | review: merge |
-| `neuste` | `neu` | 719 | review: merge |
-| `sond` | `sonder` | 719 | review: merge |
-| `tablette` | `Tablette` | 719 | review: merge |
-| `umschließt` | `umschließen` | 673 | review: merge |
-| `Riß` | `Riss` | 718 | review: merge |
-| `bestickt` | `besticken` | 718 | review: merge |
-| `bissel` | `bisschen` | 718 | review: merge |
-| `glas` | `Glas` | 718 | review: merge |
-| `hinzugekommen` | `hinzukommen` | 718 | review: merge |
-| `schoen` | `schön` | 718 | review: merge |
-| `Zöger` | `zögern` | 717 | review: merge |
-| `einsatz` | `Einsatz` | 717 | review: merge |
-| `Birk` | `Birke` | 716 | review: merge |
-| `Nachfahr` | `Nachfahre` | 716 | review: merge |
-| `darber` | `darüber` | 716 | review: merge |
-| `dildo` | `Dildo` | 715 | review: merge |
-| `gechipt` | `chippen` | 715 | review: merge |
-| `vermindert` | `vermindern` | 715 | review: merge |
-| `iPads` | `iPad` | 713 | review: merge |
+| `wrde` | `werden` | 696 | review: merge |
+| `Weihnacht` | `Weihnachten` | 788 | review: merge |
+| `ham` | `haben` | 741 | review: merge |
+| `lösung` | `Lösung` | 608 | review: merge |
+| `Gurk` | `Gurke` | 72 | review: merge |
+| `getönt` | `tönen` | 636 | review: merge |
+| `beschädigt` | `beschädigen` | 504 | review: merge |
+| `geölt` | `ölen` | 756 | review: merge |
+| `kontakte` | `Kontakt` | 185 | review: merge |
+| `gedreht` | `drehen` | 452 | review: merge |
+| `Entladen` | `entladen` | 734 | review: merge |
+| `kryptowährungen` | `Kryptowährung` | 889 | review: merge |
+| `schiessen` | `schießen` | 666 | review: merge |
+| `Riß` | `Riss` | 752 | review: merge |
+| `bestickt` | `besticken` | 395 | review: merge |
+| `bissel` | `bisschen` | 722 | review: merge |
+| `glas` | `Glas` | 435 | review: merge |
+| `hinzugekommen` | `hinzukommen` | 799 | review: merge |
+| `schoen` | `schön` | 966 | review: merge |
+| `einsatz` | `Einsatz` | 698 | review: merge |
+| `Birk` | `Birke` | 687 | review: merge |
+| `Nachfahr` | `Nachfahre` | 768 | review: merge |
+| `darber` | `darüber` | 507 | review: merge |
+| `dildo` | `Dildo` | 713 | review: merge |
+| `gechipt` | `chippen` | 718 | review: merge |
+| `vermindert` | `vermindern` | 713 | review: merge |
+| `iPads` | `iPad` | 170 | review: merge |
 | `Österreichischer` | `österreichisch` | 713 | review: merge |
-| `deko` | `Deko` | 712 | review: merge |
-| `Treu` | `treu` | 711 | review: merge |
+| `deko` | `Deko` | 727 | review: merge |
+| `Treu` | `treu` | 715 | review: merge |
 | `ausgeübt` | `ausüben` | 711 | review: merge |
-| `infiziert` | `infizieren` | 711 | review: merge |
-| `magazin` | `Magazin` | 711 | review: merge |
-| `verstrickt` | `verstricken` | 711 | review: merge |
-| `Kelt` | `Kelte` | 710 | review: merge |
-| `solang` | `solange` | 710 | review: merge |
-| `gewaschen` | `waschen` | 709 | review: merge |
-| `Prüfe` | `prüfen` | 708 | review: merge |
-| `abgelehnt` | `ablehnen` | 708 | review: merge |
-| `aktualisiert` | `aktualisieren` | 707 | review: merge |
-| `gelangt` | `gelangen` | 707 | review: merge |
-| `revidiert` | `revidieren` | 707 | review: merge |
-| `gepresst` | `pressen` | 706 | review: merge |
-| `tasch` | `Tasche` | 706 | review: merge |
-| `eingeschaltet` | `einschalten` | 704 | review: merge |
-| `getreten` | `treten` | 704 | review: merge |
-| `Grübel` | `grübeln` | 702 | review: merge |
-| `Zapfe` | `Zapfen` | 702 | review: merge |
-| `Biet` | `bieten` | 701 | review: merge |
-| `blowjob` | `Blowjob` | 700 | review: merge |
-| `gewicht` | `Gewicht` | 700 | review: merge |
-| `stehn` | `stehen` | 700 | review: merge |
-| `Phantasien` | `Phantasie` | 698 | review: merge |
-| `geschicht` | `Geschichte` | 698 | review: merge |
-| `gewiß` | `gewiss` | 698 | review: merge |
-| `verlobt` | `Verlobte` | 698 | review: merge |
-| `Lik` | `Like` | 697 | review: merge |
+| `infiziert` | `infizieren` | 716 | review: merge |
+| `magazin` | `Magazin` | 733 | review: merge |
+| `verstrickt` | `verstricken` | 65 | review: merge |
+| `Kelt` | `Kelte` | 716 | review: merge |
+| `solang` | `solange` | 711 | review: merge |
+| `gewaschen` | `waschen` | 589 | review: merge |
+| `Prüfe` | `prüfen` | 626 | review: merge |
+| `abgelehnt` | `ablehnen` | 417 | review: merge |
+| `aktualisiert` | `aktualisieren` | 696 | review: merge |
+| `gelangt` | `gelangen` | 1,031 | review: merge |
+| `revidiert` | `revidieren` | 217 | review: merge |
+| `gepresst` | `pressen` | 682 | review: merge |
+| `tasch` | `Tasche` | 788 | review: merge |
+| `eingeschaltet` | `einschalten` | 607 | review: merge |
+| `getreten` | `treten` | 441 | review: merge |
+| `Grübel` | `grübeln` | 602 | review: merge |
+| `Zapfe` | `Zapfen` | 792 | review: merge |
+| `Biet` | `bieten` | 661 | review: merge |
+| `blowjob` | `Blowjob` | 656 | review: merge |
+| `gewicht` | `Gewicht` | 710 | review: merge |
+| `stehn` | `stehen` | 654 | review: merge |
+| `Phantasien` | `Phantasie` | 689 | review: merge |
+| `geschicht` | `Geschichte` | 193 | review: merge |
+| `gewiß` | `gewiss` | 724 | review: merge |
 | `beworben` | `bewerben` | 696 | review: merge |
-| `option` | `Option` | 696 | review: merge |
-| `unsern` | `unser` | 696 | review: merge |
-| `versch` | `verschieden` | 696 | review: merge |
-| `Heb` | `heben` | 695 | review: merge |
-| `content` | `Content` | 695 | review: merge |
-| `zustzlich` | `zusätzlich` | 695 | review: merge |
-| `kreuz` | `Kreuz` | 694 | review: merge |
-| `exponieren` | `exponiert` | 693 | review: merge |
-| `gleichmässig` | `gleichmäßig` | 693 | review: merge |
+| `option` | `Option` | 768 | review: merge |
+| `unsern` | `unser` | 593 | review: merge |
+| `versch` | `verschieden` | 692 | review: merge |
+| `content` | `Content` | 696 | review: merge |
+| `zustzlich` | `zusätzlich` | 705 | review: merge |
+| `kreuz` | `Kreuz` | 697 | review: merge |
+| `exponieren` | `exponiert` | 695 | review: merge |
+| `gleichmässig` | `gleichmäßig` | 724 | review: merge |
 | `verregnen` | `verregnet` | 693 | review: merge |
-| `HABEN` | `haben` | 692 | review: merge |
-| `geschildert` | `schildern` | 692 | review: merge |
-| `läd` | `laden` | 424 | review: merge |
-| `weils` | `weil` | 691 | review: merge |
-| `Füttern` | `füttern` | 690 | review: merge |
-| `Charakteristisch` | `charakteristisch` | 689 | review: merge |
-| `Energetische` | `energetisch` | 689 | review: merge |
-| `optionen` | `Option` | 689 | review: merge |
-| `sohn` | `Sohn` | 689 | review: merge |
-| `unserm` | `unser` | 689 | review: merge |
-| `profil` | `Profil` | 688 | review: merge |
-| `öden` | `öde` | 688 | review: merge |
-| `Drohn` | `Drohne` | 687 | review: merge |
-| `Nö` | `nö` | 687 | review: merge |
-| `aufgeladen` | `aufladen` | 687 | review: merge |
+| `HABEN` | `haben` | 354 | review: merge |
+| `geschildert` | `schildern` | 398 | review: merge |
+| `weils` | `weil` | 756 | review: merge |
+| `Charakteristisch` | `charakteristisch` | 696 | review: merge |
+| `Energetische` | `energetisch` | 484 | review: merge |
+| `optionen` | `Option` | 617 | review: merge |
+| `sohn` | `Sohn` | 553 | review: merge |
+| `unserm` | `unser` | 698 | review: merge |
+| `Rhodo` | `Rhodos` | 262 | review: merge |
+| `profil` | `Profil` | 719 | review: merge |
+| `öden` | `öde` | 679 | review: merge |
+| `Nö` | `nö` | 68 | review: merge |
+| `aufgeladen` | `aufladen` | 682 | review: merge |
 | `beleuchtet` | `beleuchten` | 687 | review: merge |
-| `stein` | `Stein` | 685 | review: merge |
-| `wiedermal` | `wieder` | 685 | review: merge |
-| `Mitunter` | `mitunter` | 684 | review: merge |
-| `Tück` | `Tücke` | 622 | review: merge |
-| `beziehung` | `Beziehung` | 684 | review: merge |
-| `Badische` | `badisch` | 683 | review: merge |
-| `Grossteil` | `Großteil` | 683 | review: merge |
-| `siehts` | `aussehen` | 682 | review: merge |
-| `ausgegeben` | `ausgeben` | 681 | review: merge |
-| `Eur` | `Euro` | 680 | review: merge |
-| `Herrlich` | `herrlich` | 680 | review: merge |
-| `Kasern` | `Kaserne` | 679 | review: merge |
-| `Nirgendwo` | `nirgendwo` | 679 | review: merge |
-| `modell` | `Modell` | 679 | review: merge |
-| `talentierte` | `talentiert` | 679 | review: merge |
-| `besuch` | `Besuch` | 677 | review: merge |
+| `stein` | `Stein` | 568 | review: merge |
+| `wiedermal` | `wieder` | 679 | review: merge |
+| `Mitunter` | `mitunter` | 884 | review: merge |
+| `beziehung` | `Beziehung` | 664 | review: merge |
+| `Badische` | `badisch` | 524 | review: merge |
+| `Grossteil` | `Großteil` | 681 | review: merge |
+| `siehts` | `sehen` | 682 | review: merge |
+| `ausgegeben` | `ausgeben` | 685 | review: merge |
+| `Eur` | `Euro` | 681 | review: merge |
+| `Herrlich` | `herrlich` | 144 | review: merge |
+| `Kasern` | `Kaserne` | 726 | review: merge |
+| `Nirgendwo` | `nirgendwo` | 1,103 | review: merge |
+| `modell` | `Modell` | 724 | review: merge |
+| `talentierte` | `talentiert` | 416 | review: merge |
+| `besuch` | `Besuch` | 747 | review: merge |
 | `bevollmächtigt` | `Bevollmächtigte` | 677 | review: merge |
-| `eingeleitet` | `einleiten` | 677 | review: merge |
-| `geblockt` | `blocken` | 676 | review: merge |
-| `geäußert` | `äußern` | 676 | review: merge |
-| `massgeblich` | `maßgeblich` | 676 | review: merge |
-| `unterlagen` | `Unterlage` | 676 | review: merge |
-| `Permanent` | `permanent` | 675 | review: merge |
+| `eingeleitet` | `einleiten` | 418 | review: merge |
+| `geblockt` | `blocken` | 68 | review: merge |
+| `geäußert` | `äußern` | 210 | review: merge |
+| `massgeblich` | `maßgeblich` | 696 | review: merge |
+| `unterlagen` | `Unterlage` | 585 | review: merge |
+| `Permanent` | `permanent` | 692 | review: merge |
 | `Anonym` | `anonym` | 674 | review: merge |
+| `Wifi` | `WiFi` | 595 | review: merge |
 | `kredit` | `Kredit` | 674 | review: merge |
-| `gekommen` | `kommen` | 673 | review: merge |
-| `Cafe` | `Café` | 671 | review: merge |
-| `Veröffentlich` | `veröffentlichen` | 670 | review: merge |
-| `gesandt` | `Gesandter` | 670 | review: merge |
-| `neuestem` | `neu` | 670 | review: merge |
-| `udn` | `und` | 670 | review: merge |
-| `Schnarche` | `schnarchen` | 668 | review: merge |
-| `Überleg` | `überlegen` | 668 | review: merge |
-| `Dez` | `Dezember` | 667 | review: merge |
-| `vorteil` | `Vorteil` | 667 | review: merge |
+| `gekommen` | `kommen` | 670 | review: merge |
+| `Cafe` | `Café` | 3,594 | review: merge |
+| `gesandt` | `Gesandter` | 104 | review: merge |
+| `udn` | `und` | 668 | review: merge |
+| `Überleg` | `überlegen` | 125 | review: merge |
+| `Dez` | `Dezember` | 497 | review: merge |
+| `vorteil` | `Vorteil` | 691 | review: merge |
 | `zukunft` | `Zukunft` | 667 | review: merge |
-| `Haha` | `haha` | 666 | review: merge |
-| `werte` | `werten` | 666 | review: merge |
-| `Cach` | `Cache` | 664 | review: merge |
-| `fisch` | `Fisch` | 663 | review: merge |
-| `name` | `Name` | 663 | review: merge |
-| `unsr` | `unser` | 663 | review: merge |
-| `Schreibe` | `Schreiben` | 662 | review: merge |
-| `Apr` | `April` | 661 | review: merge |
-| `Kalt` | `kalt` | 661 | review: merge |
-| `Schwanger` | `schwanger` | 661 | review: merge |
-| `webcam` | `Webcam` | 661 | review: merge |
+| `Haha` | `haha` | 113 | review: merge |
+| `werte` | `Wert` | 716 | review: merge |
+| `Cach` | `Cache` | 3,366 | review: merge |
+| `fisch` | `Fisch` | 636 | review: merge |
+| `name` | `Name` | 1,822 | review: merge |
+| `unsr` | `unser` | 711 | review: merge |
+| `Schreibe` | `Schreiben` | 62 | review: merge |
+| `Apr` | `April` | 308 | review: merge |
+| `Kalt` | `kalt` | 679 | review: merge |
+| `Schwanger` | `schwanger` | 682 | review: merge |
+| `webcam` | `Webcam` | 668 | review: merge |
 | `Charakteristika` | `Charakteristikum` | 660 | review: merge |
-| `Erneuerbare` | `erneuerbar` | 660 | review: merge |
-| `guck` | `gucken` | 660 | review: merge |
-| `freizuschalten` | `freischalten` | 659 | review: merge |
-| `Appartment` | `Apartment` | 657 | review: merge |
-| `stoff` | `Stoff` | 657 | review: merge |
-| `Telefonisch` | `telefonisch` | 655 | review: merge |
-| `einflussreichsten` | `einflussreich` | 655 | review: merge |
-| `hän` | `Hand` | 655 | review: merge |
-| `scheiss` | `Scheiß` | 655 | review: merge |
-| `spielzeug` | `Spielzeug` | 655 | review: merge |
-| `Golfe` | `golfen` | 654 | review: merge |
-| `geilst` | `geil` | 654 | review: merge |
-| `sooooo` | `so` | 654 | review: merge |
-| `Auslese` | `auslesen` | 653 | review: merge |
-| `Längst` | `längst` | 653 | review: merge |
+| `Erneuerbare` | `erneuerbar` | 1,098 | review: merge |
+| `guck` | `gucken` | 1,032 | review: merge |
+| `freizuschalten` | `freischalten` | 609 | review: merge |
+| `Appartment` | `Apartment` | 688 | review: merge |
+| `stoff` | `Stoff` | 581 | review: merge |
+| `Telefonisch` | `telefonisch` | 723 | review: merge |
+| `hän` | `Hand` | 473 | review: merge |
+| `scheiss` | `Scheiß` | 616 | review: merge |
+| `spielzeug` | `Spielzeug` | 536 | review: merge |
+| `Golfe` | `golfen` | 385 | review: merge |
+| `geilst` | `geil` | 396 | review: merge |
+| `sooooo` | `so` | 652 | review: merge |
+| `Längst` | `längst` | 1,067 | review: merge |
 | `Reflektion` | `Reflexion` | 653 | review: merge |
-| `hochgeladen` | `hochladen` | 653 | review: merge |
-| `veröffentlich` | `veröffentlichen` | 653 | review: merge |
-| `zuwenig` | `wenig` | 652 | review: merge |
-| `begriff` | `begreifen` | 651 | review: merge |
-| `datei` | `Datei` | 650 | review: merge |
-| `gearbeitet` | `arbeiten` | 650 | review: merge |
-| `umfasst` | `umfassen` | 650 | review: merge |
-| `Abhängig` | `abhängig` | 649 | review: merge |
-| `Günstig` | `günstig` | 649 | review: merge |
-| `Verbinde` | `verbinden` | 649 | review: merge |
-| `anonymisierte` | `anonymisieren` | 648 | review: merge |
-| `feinschleifen` | `Feinschliff` | 648 | review: merge |
-| `Zitier` | `zitieren` | 647 | review: merge |
-| `erkrankt` | `erkranken` | 647 | review: merge |
-| `herangeführt` | `heranführen` | 647 | review: merge |
-| `skaliert` | `skalieren` | 647 | review: merge |
-| `Versende` | `versenden` | 646 | review: merge |
-| `installiert` | `installieren` | 646 | review: merge |
+| `hochgeladen` | `hochladen` | 121 | review: merge |
+| `zuwenig` | `wenig` | 666 | review: merge |
+| `Ram` | `RAM` | 715 | review: merge |
+| `begriff` | `Begriff` | 501 | review: merge |
+| `datei` | `Datei` | 666 | review: merge |
+| `gearbeitet` | `arbeiten` | 436 | review: merge |
+| `Abhängig` | `abhängig` | 159 | review: merge |
+| `Günstig` | `günstig` | 1,221 | review: merge |
+| `anonymisierte` | `anonymisieren` | 896 | review: merge |
+| `feinschleifen` | `Feinschliff` | 647 | review: merge |
+| `Zitier` | `zitieren` | 393 | review: merge |
+| `erkrankt` | `erkranken` | 746 | review: merge |
+| `herangeführt` | `heranführen` | 376 | review: merge |
+| `skaliert` | `skalieren` | 64 | review: merge |
+| `Versende` | `versenden` | 1,451 | review: merge |
+| `installiert` | `installieren` | 624 | review: merge |
 | `nachlässt` | `nachlassen` | 646 | review: merge |
-| `energie` | `Energie` | 645 | review: merge |
-| `liebenswerte` | `liebenswert` | 645 | review: merge |
-| `hatt` | `haben` | 644 | review: merge |
+| `energie` | `Energie` | 629 | review: merge |
+| `liebenswerte` | `liebenswert` | 357 | review: merge |
 | `hinzugefügt` | `hinzufügen` | 644 | review: merge |
-| `Teilnehmen` | `teilnehmen` | 643 | review: merge |
-| `großgeschrieben` | `großschreiben` | 643 | review: merge |
-| `beug` | `beugen` | 640 | review: merge |
+| `Teilnehmen` | `teilnehmen` | 824 | review: merge |
+| `großgeschrieben` | `großschreiben` | 642 | review: merge |
 | `geschmolzen` | `schmelzen` | 640 | review: merge |
-| `machts` | `machen` | 639 | review: merge |
-| `stil` | `Stil` | 639 | review: merge |
-| `telefon` | `Telefon` | 638 | review: merge |
-| `erster` | `erstere` | 637 | review: merge |
-| `geparkt` | `parken` | 637 | review: merge |
-| `versicherung` | `Versicherung` | 637 | review: merge |
-| `vertrieben` | `vertreiben` | 637 | review: merge |
-| `zerbrochen` | `zerbrechen` | 637 | review: merge |
+| `machts` | `machen` | 636 | review: merge |
+| `stil` | `Stil` | 653 | review: merge |
+| `telefon` | `Telefon` | 653 | review: merge |
+| `erster` | `erstere` | 770 | review: merge |
+| `geparkt` | `parken` | 620 | review: merge |
+| `versicherung` | `Versicherung` | 615 | review: merge |
+| `vertrieben` | `vertreiben` | 454 | review: merge |
+| `zerbrochen` | `zerbrechen` | 380 | review: merge |
 | `Traurig` | `traurig` | 635 | review: merge |
-| `reinigend` | `reinigen` | 635 | review: merge |
-| `Zurücksetze` | `zurücksetzen` | 634 | review: merge |
+| `reinigend` | `reinigen` | 608 | review: merge |
+| `Zurücksetze` | `zurücksetzen` | 359 | review: merge |
 | `Gastro` | `Gastronomie` | 633 | review: merge |
-| `Spielmodi` | `Spielmodus` | 633 | review: merge |
-| `dezente` | `dezent` | 633 | review: merge |
-| `groe` | `groß` | 632 | review: merge |
+| `Spielmodi` | `Spielmodus` | 642 | review: merge |
+| `dezente` | `dezent` | 524 | review: merge |
+| `groe` | `groß` | 634 | review: merge |
 | `Eiserne` | `eisern` | 631 | review: merge |
-| `dreh` | `drehen` | 631 | review: merge |
-| `gepflastert` | `pflastern` | 631 | review: merge |
-| `kommentar` | `Kommentar` | 631 | review: merge |
-| `login` | `Login` | 631 | review: merge |
-| `subventioniert` | `subventionieren` | 631 | review: merge |
-| `soetwas` | `so etwas` | 630 | review: merge |
+| `dreh` | `drehen` | 881 | review: merge |
+| `gepflastert` | `pflastern` | 251 | review: merge |
+| `kommentar` | `Kommentar` | 649 | review: merge |
+| `login` | `Login` | 628 | review: merge |
+| `subventioniert` | `subventionieren` | 245 | review: merge |
+| `soetwas` | `so etwas` | 629 | review: merge |
 | `ZUKUNFT` | `Zukunft` | 629 | review: merge |
-| `erzähl` | `erzählen` | 629 | review: merge |
-| `passten` | `passen` | 629 | review: merge |
-| `twitterte` | `twittern` | 629 | review: merge |
-| `Haselnuß` | `Haselnuss` | 628 | review: merge |
-| `Optionale` | `optional` | 628 | review: merge |
+| `Haselnuß` | `Haselnuss` | 502 | review: merge |
+| `Optionale` | `optional` | 574 | review: merge |
 | `beschenkt` | `Beschenkte` | 628 | review: merge |
-| `Deaktivier` | `deaktivieren` | 627 | review: merge |
-| `duch` | `durch` | 627 | review: merge |
-| `nenn` | `nennen` | 627 | review: merge |
-| `stillgelegt` | `stilllegen` | 627 | review: merge |
-| `vll` | `vielleicht` | 627 | review: merge |
-| `überdeckt` | `überdecken` | 627 | review: merge |
-| `anleitung` | `Anleitung` | 626 | review: merge |
-| `funzt` | `funzen` | 626 | review: merge |
-| `abgestellt` | `abstellen` | 625 | review: merge |
-| `aufgetreten` | `auftreten` | 625 | review: merge |
-| `fenster` | `Fenster` | 625 | review: merge |
-| `gesteckt` | `stecken` | 625 | review: merge |
-| `tür` | `Tür` | 625 | review: merge |
-| `ändernd` | `ändern` | 625 | review: merge |
-| `einzigen` | `einzig` | 624 | review: merge |
-| `Hinsehe` | `hinsehen` | 623 | review: merge |
-| `Systemische` | `systemisch` | 623 | review: merge |
-| `scho` | `schon` | 623 | review: merge |
-| `knnt` | `können` | 622 | review: merge |
-| `öfteren` | `öfter` | 622 | review: merge |
-| `Entdecke` | `entdecken` | 621 | review: merge |
-| `gekürzt` | `kürzen` | 621 | review: merge |
-| `geschwächt` | `schwächen` | 621 | review: merge |
-| `Achso` | `ach` | 620 | review: merge |
-| `Aff` | `Affe` | 620 | review: merge |
-| `account` | `Account` | 620 | review: merge |
-| `kan` | `können` | 620 | review: merge |
-| `schutz` | `Schutz` | 620 | review: merge |
-| `Sonnenlieg` | `Sonnenliege` | 618 | review: merge |
+| `Deaktivier` | `deaktivieren` | 552 | review: merge |
+| `duch` | `durch` | 636 | review: merge |
+| `nenn` | `nennen` | 661 | review: merge |
+| `stillgelegt` | `stilllegen` | 73 | review: merge |
+| `vll` | `vielleicht` | 630 | review: merge |
+| `anleitung` | `Anleitung` | 628 | review: merge |
+| `abgestellt` | `abstellen` | 552 | review: merge |
+| `aufgetreten` | `auftreten` | 605 | review: merge |
+| `fenster` | `Fenster` | 454 | review: merge |
+| `gesteckt` | `stecken` | 465 | review: merge |
+| `tür` | `Tür` | 650 | review: merge |
+| `ändernd` | `ändern` | 235 | review: merge |
+| `scho` | `schon` | 617 | review: merge |
+| `knnt` | `können` | 572 | review: merge |
+| `Entdecke` | `entdecken` | 618 | review: merge |
+| `Uno` | `UNO` | 627 | review: merge |
+| `gekürzt` | `kürzen` | 613 | review: merge |
+| `geschwächt` | `schwächen` | 476 | review: merge |
+| `Achso` | `ach` | 599 | review: merge |
+| `account` | `Account` | 715 | review: merge |
+| `kan` | `können` | 611 | review: merge |
+| `schutz` | `Schutz` | 621 | review: merge |
+| `Sonnenlieg` | `Sonnenliege` | 593 | review: merge |
 | `eidg` | `eidgenössisch` | 618 | review: merge |
-| `Volle` | `voll` | 617 | review: merge |
-| `Vorzugsweise` | `vorzugsweise` | 617 | review: merge |
-| `Wahre` | `wahr` | 617 | review: merge |
-| `entwicklung` | `Entwicklung` | 616 | review: merge |
-| `expertinnen` | `Expertin` | 616 | review: merge |
-| `kund` | `Kunde` | 616 | review: merge |
-| `Minis` | `Mini` | 615 | review: merge |
-| `angeboten` | `anbieten` | 615 | review: merge |
-| `wahl` | `Wahl` | 615 | review: merge |
-| `Flugreisen` | `Flugreise` | 614 | review: merge |
-| `Kompetent` | `kompetent` | 614 | review: merge |
-| `Reif` | `reif` | 614 | review: merge |
-| `gewinn` | `Gewinn` | 614 | review: merge |
-| `herren` | `Herr` | 614 | review: merge |
-| `Alt` | `alt` | 612 | review: merge |
-| `casinos` | `Casino` | 612 | review: merge |
-| `garnichts` | `nichts` | 612 | review: merge |
-| `unkomplizierte` | `unkompliziert` | 612 | review: merge |
-| `show` | `Show` | 611 | review: merge |
+| `Schwache` | `schwach` | 632 | review: merge |
+| `Volle` | `voll` | 637 | review: merge |
+| `Vorzugsweise` | `vorzugsweise` | 338 | review: merge |
+| `Wahre` | `wahr` | 775 | review: merge |
+| `entwicklung` | `Entwicklung` | 604 | review: merge |
+| `expertinnen` | `Experte` | 62 | review: merge |
+| `kund` | `Kunde#Masc` | 778 | review: merge |
+| `Minis` | `mini` | 465 | review: merge |
+| `angeboten` | `anbieten` | 573 | review: merge |
+| `wahl` | `Wahl` | 628 | review: merge |
+| `Kompetent` | `kompetent` | 617 | review: merge |
+| `gewinn` | `Gewinn` | 575 | review: merge |
+| `herren` | `Herr` | 1,193 | review: merge |
+| `Jüdin` | `Jude` | 614 | review: merge |
+| `Alt` | `alt` | 1,540 | review: merge |
+| `Vodka` | `Wodka` | 624 | review: merge |
+| `casinos` | `Casino` | 601 | review: merge |
+| `garnichts` | `nichts` | 505 | review: merge |
+| `unkomplizierte` | `unkompliziert` | 1,618 | review: merge |
+| `show` | `Show` | 627 | review: merge |
 | `verschoben` | `verschieben` | 610 | review: merge |
-| `Spielerisch` | `spielerisch` | 609 | review: merge |
-| `ausdauern` | `ausdauernd` | 609 | review: merge |
-| `hinzugezogen` | `hinzuziehen` | 609 | review: merge |
-| `mama` | `Mama` | 609 | review: merge |
-| `lt` | `laut` | 608 | review: merge |
+| `Spielerisch` | `spielerisch` | 618 | review: merge |
+| `ausdauern` | `ausdauernd` | 610 | review: merge |
+| `mama` | `Mama` | 583 | review: merge |
+| `lt` | `laut` | 275 | review: merge |
 | `mbh` | `GmbH` | 608 | review: merge |
-| `möglichkeiten` | `Möglichkeit` | 608 | review: merge |
-| `webbasierte` | `webbasiert` | 608 | review: merge |
-| `episode` | `Episode` | 607 | review: merge |
-| `monaten` | `Monat` | 607 | review: merge |
-| `stillschweigen` | `stillschweigend` | 607 | review: merge |
-| `Traumata` | `Trauma` | 606 | review: merge |
+| `möglichkeiten` | `Möglichkeit` | 617 | review: merge |
+| `webbasierte` | `webbasiert` | 592 | review: merge |
+| `episode` | `Episode` | 120 | review: merge |
+| `monaten` | `Monat` | 616 | review: merge |
+| `stillschweigen` | `stillschweigend` | 628 | review: merge |
+| `Traumata` | `Trauma` | 610 | review: merge |
 | `eingeschlagen` | `einschlagen` | 606 | review: merge |
-| `filter` | `Filter` | 606 | review: merge |
-| `verbindung` | `Verbindung` | 606 | review: merge |
+| `filter` | `Filter` | 219 | review: merge |
+| `verbindung` | `Verbindung` | 622 | review: merge |
 | `Verfgung` | `Verfügung` | 605 | review: merge |
-| `Kompressionsstrümpfe` | `Kompressionsstrumpf` | 604 | review: merge |
-| `Rollos` | `Rollo` | 604 | review: merge |
-| `Untere` | `unter` | 604 | review: merge |
-| `souveräne` | `souverän` | 604 | review: merge |
-| `story` | `Story` | 603 | review: merge |
-| `zutun` | `tun` | 603 | review: merge |
-| `Prüf` | `prüfen` | 602 | review: merge |
+| `Kompressionsstrümpfe` | `Kompressionsstrumpf` | 146 | review: merge |
+| `Langarm` | `langarm` | 604 | review: merge |
+| `Rollos` | `Rollo` | 383 | review: merge |
+| `Untere` | `untere` | 604 | review: merge |
+| `souveräne` | `souverän` | 542 | review: merge |
+| `story` | `Story` | 610 | review: merge |
+| `Prüf` | `prüfen` | 289 | review: merge |
 | `erlitten` | `erleiden` | 602 | review: merge |
-| `sau` | `Sau` | 602 | review: merge |
-| `Kombiniere` | `kombinieren` | 601 | review: merge |
-| `Diakonische` | `diakonisch` | 600 | review: merge |
-| `Verschenken` | `verschenken` | 600 | review: merge |
-| `Rogg` | `Roggen` | 599 | review: merge |
-| `tiefe` | `tief` | 599 | review: merge |
-| `Mnner` | `Mann` | 598 | review: merge |
-| `beispielweise` | `beispielsweise` | 598 | review: merge |
-| `ausgerüstet` | `ausrüsten` | 597 | review: merge |
-| `training` | `Training` | 597 | review: merge |
-| `willigen` | `willig` | 597 | review: merge |
-| `obs` | `ob` | 596 | review: merge |
-| `radio` | `Radio` | 596 | review: merge |
-| `Gend` | `Gender` | 595 | review: merge |
-| `Reparier` | `reparieren` | 594 | review: merge |
+| `sau` | `Sau` | 603 | review: merge |
+| `Kombiniere` | `kombinieren` | 628 | review: merge |
+| `Diakonische` | `diakonisch` | 692 | review: merge |
+| `Verschenken` | `verschenken` | 197 | review: merge |
+| `Rogg` | `Roggen` | 675 | review: merge |
+| `Mnner` | `Mann` | 599 | review: merge |
+| `beispielweise` | `beispielsweise` | 632 | review: merge |
+| `ausgerüstet` | `ausrüsten` | 428 | review: merge |
+| `training` | `Training` | 584 | review: merge |
+| `willigen` | `willig` | 673 | review: merge |
+| `obs` | `ob` | 618 | review: merge |
+| `radio` | `Radio` | 597 | review: merge |
 | `Stärkere` | `stark` | 594 | review: merge |
-| `ag` | `AG` | 594 | review: merge |
-| `Retrospektiv` | `Retrospektive` | 593 | review: merge |
-| `lesben` | `Lesbe` | 593 | review: merge |
-| `vorgesetzt` | `Vorgesetzter` | 593 | review: merge |
-| `Aussenbereich` | `Außenbereich` | 592 | review: merge |
-| `flächendecken` | `flächendeckend` | 592 | review: merge |
-| `umgebung` | `Umgebung` | 592 | review: merge |
-| `vorlagen` | `Vorlage` | 592 | review: merge |
-| `getränkt` | `tränken` | 591 | review: merge |
-| `weile` | `Weile` | 590 | review: merge |
-| `event` | `Event` | 589 | review: merge |
-| `grüß` | `grüßen` | 589 | review: merge |
-| `kleidung` | `Kleidung` | 589 | review: merge |
-| `Gewächse` | `Gewächs` | 588 | review: merge |
-| `Häkel` | `häkeln` | 588 | review: merge |
-| `Schenke` | `schenken` | 588 | review: merge |
-| `Zuständig` | `zuständig` | 588 | review: merge |
-| `geglaubt` | `glauben` | 588 | review: merge |
-| `Müsste` | `müssen` | 587 | review: merge |
-| `eingespeist` | `einspeisen` | 587 | review: merge |
-| `versand` | `Versand` | 587 | review: merge |
-| `Aussteig` | `aussteigen` | 586 | review: merge |
-| `herausgefordert` | `herausfordern` | 586 | review: merge |
-| `selbstfahren` | `selbstfahrend` | 586 | review: merge |
-| `anwendung` | `Anwendung` | 585 | review: merge |
-| `lieferung` | `Lieferung` | 585 | review: merge |
-| `ring` | `Ring` | 585 | review: merge |
-| `tagesaktuellen` | `tagesaktuell` | 585 | review: merge |
-| `Trennen` | `trennen` | 584 | review: merge |
-| `nummer` | `Nummer` | 584 | review: merge |
-| `Profitier` | `profitieren` | 583 | review: merge |
-| `gehend` | `gehen` | 583 | review: merge |
-| `schluss` | `Schluss` | 583 | review: merge |
-| `uraufgeführt` | `uraufführen` | 583 | review: merge |
-| `Augenlider` | `Augenlid` | 582 | review: merge |
-| `dazugehört` | `dazugehören` | 582 | review: merge |
+| `ag` | `AG` | 576 | review: merge |
+| `Retrospektiv` | `Retrospektive` | 68 | review: merge |
+| `lesben` | `Lesbe` | 608 | review: merge |
+| `vorgesetzt` | `Vorgesetzter` | 138 | review: merge |
+| `Aussenbereich` | `Außenbereich` | 583 | review: merge |
+| `flächendecken` | `flächendeckend` | 1,229 | review: merge |
+| `umgebung` | `Umgebung` | 590 | review: merge |
+| `vorlagen` | `vorliegen` | 541 | review: merge |
+| `getränkt` | `tränken` | 373 | review: merge |
+| `weile` | `Weile` | 235 | review: merge |
+| `event` | `Event` | 598 | review: merge |
+| `grüß` | `grüßen` | 72 | review: merge |
+| `kleidung` | `Kleidung` | 587 | review: merge |
+| `Gewächse` | `Gewächs` | 591 | review: merge |
+| `Häkel` | `häkeln` | 569 | review: merge |
+| `geglaubt` | `glauben` | 529 | review: merge |
+| `Müsste` | `müssen` | 622 | review: merge |
+| `eingespeist` | `einspeisen` | 655 | review: merge |
+| `versand` | `Versand` | 608 | review: merge |
+| `Aussteig` | `aussteigen` | 473 | review: merge |
+| `selbstfahren` | `selbstfahrend` | 371 | review: merge |
+| `anwendung` | `Anwendung` | 564 | review: merge |
+| `lieferung` | `Lieferung` | 588 | review: merge |
+| `ring` | `Ring` | 595 | review: merge |
+| `tagesaktuellen` | `tagesaktuell` | 237 | review: merge |
+| `Trennen` | `trennen` | 374 | review: merge |
+| `nummer` | `Nummer` | 232 | review: merge |
+| `Profitier` | `profitieren` | 719 | review: merge |
+| `gehend` | `gehen` | 205 | review: merge |
+| `schluss` | `Schluss` | 494 | review: merge |
+| `uraufgeführt` | `uraufführen` | 619 | review: merge |
+| `Augenlider` | `Augenlid` | 152 | review: merge |
 | `Microfaser` | `Mikrofaser` | 581 | review: merge |
-| `vergrössern` | `vergrößern` | 581 | review: merge |
-| `vater` | `Vater` | 580 | review: merge |
-| `Dips` | `Dip` | 579 | review: merge |
-| `Oberhalb` | `oberhalb` | 579 | review: merge |
-| `gebissen` | `beißen` | 579 | review: merge |
-| `wetter` | `Wetter` | 579 | review: merge |
-| `zusammengetan` | `zusammentun` | 578 | review: merge |
-| `Netzwerkes` | `Netzwerk` | 577 | review: merge |
-| `Quer` | `quer` | 577 | review: merge |
-| `sicht` | `Sicht` | 577 | review: merge |
-| `stumpfen` | `stumpf` | 577 | review: merge |
-| `Kapitalerträge` | `Kapitalertrag` | 575 | review: merge |
-| `Umschalte` | `umschalten` | 575 | review: merge |
-| `edition` | `Edition` | 575 | review: merge |
-| `Babie` | `Baby` | 574 | review: merge |
-| `warscheinlich` | `wahrscheinlich` | 574 | review: merge |
-| `wellen` | `Welle` | 574 | review: merge |
-| `Geiler` | `geil` | 573 | review: merge |
-| `auswahl` | `Auswahl` | 573 | review: merge |
-| `Aufwärme` | `aufwärmen` | 572 | review: merge |
-| `Mien` | `Miene` | 572 | review: merge |
-| `augen` | `Auge` | 572 | review: merge |
-| `Abstell` | `abstellen` | 571 | review: merge |
-| `gestreamt` | `streamen` | 571 | review: merge |
-| `infos` | `Info` | 571 | review: merge |
-| `leder` | `Leder` | 571 | review: merge |
-| `rechnung` | `Rechnung` | 571 | review: merge |
+| `vergrössern` | `vergrößern` | 630 | review: merge |
+| `vater` | `Vater` | 227 | review: merge |
+| `Dips` | `Dip` | 650 | review: merge |
+| `wetter` | `Wetter` | 311 | review: merge |
+| `zusammengetan` | `zusammentun` | 128 | review: merge |
+| `Quer` | `quer` | 593 | review: merge |
+| `Südtirols` | `Südtirol` | 370 | review: merge |
+| `sicht` | `Sicht` | 587 | review: merge |
+| `stumpfen` | `stumpf` | 800 | review: merge |
+| `Umschalte` | `umschalten` | 277 | review: merge |
+| `edition` | `Edition` | 580 | review: merge |
+| `warscheinlich` | `wahrscheinlich` | 577 | review: merge |
+| `wellen` | `Welle` | 522 | review: merge |
+| `Geiler` | `geil` | 535 | review: merge |
+| `auswahl` | `Auswahl` | 572 | review: merge |
+| `augen` | `Auge` | 91 | review: merge |
+| `Abstell` | `abstellen` | 125 | review: merge |
+| `infos` | `Info` | 220 | review: merge |
+| `leder` | `Leder` | 562 | review: merge |
+| `rechnung` | `Rechnung` | 582 | review: merge |
 | `vermochte` | `vermögen` | 571 | review: merge |
-| `Läuferinne` | `Läuferin` | 570 | review: merge |
-| `beiseit` | `beiseite` | 570 | review: merge |
-| `hammer` | `Hammer` | 569 | review: merge |
-| `Gemeinsamen` | `gemeinsam` | 568 | review: merge |
-| `Göttliche` | `göttlich` | 568 | review: merge |
-| `Steche` | `stechen` | 568 | review: merge |
-| `strand` | `Strand` | 567 | review: merge |
-| `gesagt` | `sagen` | 566 | review: merge |
-| `kreis` | `Kreis` | 566 | review: merge |
-| `sonn` | `Sonne` | 566 | review: merge |
-| `ansich` | `an sich` | 565 | review: merge |
-| `Färbe` | `färben` | 564 | review: merge |
-| `inclusiv` | `inklusive` | 564 | review: merge |
-| `Ausse` | `außen` | 563 | review: merge |
-| `kino` | `Kino` | 563 | review: merge |
-| `mitarbeiter` | `Mitarbeiter` | 563 | review: merge |
+| `Gemeinsamen` | `gemeinsam` | 1,041 | review: merge |
+| `Göttliche` | `göttlich` | 227 | review: merge |
+| `strand` | `Strand` | 564 | review: merge |
+| `gesagt` | `sagen` | 518 | review: merge |
+| `kreis` | `Kreis` | 577 | review: merge |
+| `sonn` | `Sonne` | 511 | review: merge |
+| `ansich` | `an sich` | 592 | review: merge |
+| `Färbe` | `färben` | 500 | review: merge |
+| `inclusiv` | `inklusive` | 548 | review: merge |
+| `Ausse` | `außen` | 423 | review: merge |
+| `kino` | `Kino` | 559 | review: merge |
+| `mitarbeiter` | `Mitarbeiter` | 585 | review: merge |
 | `rausgesucht` | `raussuchen` | 563 | review: merge |
-| `Releas` | `Release` | 562 | review: merge |
-| `Vorbereiten` | `vorbereiten` | 562 | review: merge |
-| `ungesättigte` | `ungesättigt` | 562 | review: merge |
-| `vorraus` | `voraus` | 562 | review: merge |
-| `ausgestreckt` | `ausstrecken` | 561 | review: merge |
-| `geförderte` | `fördern` | 561 | review: merge |
-| `tier` | `Tier` | 561 | review: merge |
-| `vollgepackt` | `vollpacken` | 561 | review: merge |
-| `Baudenkmäler` | `Baudenkmal` | 560 | review: merge |
-| `groen` | `groß` | 560 | review: merge |
-| `informationen` | `Information` | 560 | review: merge |
-| `pulen` | `Pult` | 560 | review: merge |
-| `Jährige` | `jährig` | 559 | review: merge |
-| `Styl` | `Style` | 559 | review: merge |
-| `Vorweg` | `vorweg` | 559 | review: merge |
-| `schlaf` | `Schlaf` | 559 | review: merge |
-| `werbung` | `Werbung` | 559 | review: merge |
-| `Wiederhole` | `wiederholen` | 558 | review: merge |
-| `knnte` | `können` | 558 | review: merge |
-| `Denkanstöße` | `Denkanstoß` | 557 | review: merge |
-| `ermäßigungen` | `Ermäßigung` | 557 | review: merge |
-| `getan` | `tun` | 557 | review: merge |
-| `million` | `Million` | 557 | review: merge |
-| `Fallstricke` | `Fallstrick` | 556 | review: merge |
-| `Fuer` | `für` | 556 | review: merge |
-| `Kommunale` | `kommunal` | 556 | review: merge |
-| `Shar` | `Share` | 556 | review: merge |
-| `gesehn` | `sehen` | 556 | review: merge |
-| `Tenside` | `Tensid` | 555 | review: merge |
-| `anvisiert` | `anvisieren` | 555 | review: merge |
-| `karten` | `Karte` | 555 | review: merge |
+| `Releas` | `Release` | 580 | review: merge |
+| `Vorbereiten` | `vorbereiten` | 251 | review: merge |
+| `ungesättigte` | `ungesättigt` | 416 | review: merge |
+| `vorraus` | `voraus` | 560 | review: merge |
+| `ausgestreckt` | `ausstrecken` | 780 | review: merge |
+| `po` | `Po` | 467 | review: merge |
+| `tier` | `Tier` | 490 | review: merge |
+| `vollgepackt` | `vollpacken` | 662 | review: merge |
+| `groen` | `groß` | 558 | review: merge |
+| `informationen` | `Information` | 723 | review: merge |
+| `Jährige` | `jährig` | 1,315 | review: merge |
+| `Styl` | `Style` | 270 | review: merge |
+| `Vorweg` | `vorweg` | 724 | review: merge |
+| `schlaf` | `Schlaf` | 501 | review: merge |
+| `werbung` | `Werbung` | 558 | review: merge |
+| `Wiederhole` | `wiederholen` | 237 | review: merge |
+| `knnte` | `können` | 617 | review: merge |
+| `ermäßigungen` | `Ermäßigung` | 647 | review: merge |
+| `getan` | `tun` | 556 | review: merge |
+| `million` | `Million` | 612 | review: merge |
+| `Fallstricke` | `Fallstrick` | 98 | review: merge |
+| `Fuer` | `für` | 345 | review: merge |
+| `Kommunale` | `kommunal` | 552 | review: merge |
+| `Shar` | `Share` | 184 | review: merge |
+| `gesehn` | `sehen` | 543 | review: merge |
+| `Tenside` | `Tensid` | 541 | review: merge |
+| `anvisiert` | `anvisieren` | 385 | review: merge |
+| `karten` | `Karte` | 458 | review: merge |
 | `sofa` | `Sofa` | 555 | review: merge |
-| `umwickelt` | `umwickeln` | 555 | review: merge |
-| `WO` | `wo` | 554 | review: merge |
-| `finger` | `Finger` | 553 | review: merge |
-| `treff` | `Treff` | 553 | review: merge |
-| `Pedelecs` | `Pedelec` | 552 | review: merge |
-| `gerufen` | `rufen` | 552 | review: merge |
-| `vorbeizuschauen` | `vorbeischauen` | 552 | review: merge |
-| `wasserdichte` | `wasserdicht` | 552 | review: merge |
-| `automaten` | `Automat` | 551 | review: merge |
-| `Energiespar` | `Energiesparen` | 550 | review: merge |
+| `umwickelt` | `umwickeln` | 102 | review: merge |
+| `WO` | `wo` | 670 | review: merge |
+| `treff` | `Treff` | 446 | review: merge |
+| `vorbeizuschauen` | `vorbeischauen` | 551 | review: merge |
+| `wasserdichte` | `wasserdicht` | 148 | review: merge |
+| `automaten` | `Automat` | 450 | review: merge |
+| `Energiespar` | `Energiesparen` | 619 | review: merge |
 | `PARTNER` | `Partner` | 550 | review: merge |
-| `eigendlich` | `eigentlich` | 550 | review: merge |
-| `schule` | `Schule` | 550 | review: merge |
-| `Reissverschluss` | `Reißverschluss` | 548 | review: merge |
-| `pack` | `packen` | 548 | review: merge |
-| `persnlich` | `persönlich` | 548 | review: merge |
+| `eigendlich` | `eigentlich` | 555 | review: merge |
+| `schule` | `Schule` | 1,133 | review: merge |
+| `Reissverschluss` | `Reißverschluss` | 542 | review: merge |
+| `pack` | `packen` | 549 | review: merge |
+| `persnlich` | `persönlich` | 569 | review: merge |
 | `rauh` | `rau` | 548 | review: merge |
-| `zukunftsorientierte` | `zukunftsorientiert` | 548 | review: merge |
-| `Radel` | `radeln` | 547 | review: merge |
-| `bauch` | `Bauch` | 547 | review: merge |
-| `bey` | `bei` | 547 | review: merge |
-| `bloggt` | `bloggen` | 547 | review: merge |
-| `bedienend` | `bedienen` | 546 | review: merge |
-| `häßlich` | `hässlich` | 546 | review: merge |
-| `Marg` | `Marge` | 545 | review: merge |
-| `filme` | `Film` | 545 | review: merge |
-| `fördernd` | `fördern` | 545 | review: merge |
+| `zukunftsorientierte` | `zukunftsorientiert` | 356 | review: merge |
+| `Radel` | `radeln` | 426 | review: merge |
+| `bauch` | `Bauch` | 539 | review: merge |
+| `bey` | `bei` | 505 | review: merge |
+| `bedienend` | `bedienen` | 893 | review: merge |
+| `häßlich` | `hässlich` | 551 | review: merge |
+| `Marg` | `Marge` | 729 | review: merge |
+| `fördernd` | `fördern` | 466 | review: merge |
 | `hülsen` | `Hülse` | 545 | review: merge |
-| `netz` | `Netz` | 545 | review: merge |
-| `trauernd` | `trauern` | 544 | review: merge |
+| `netz` | `Netz` | 571 | review: merge |
+| `trauernd` | `trauern` | 238 | review: merge |
 | `Dauerhaft` | `dauerhaft` | 543 | review: merge |
-| `Reiben` | `reiben` | 543 | review: merge |
-| `kunst` | `Kunst` | 543 | review: merge |
-| `wiederentdeckt` | `wiederentdecken` | 543 | review: merge |
-| `Anschließe` | `anschließen` | 542 | review: merge |
-| `Treibe` | `treiben` | 542 | review: merge |
-| `herstell` | `Hersteller` | 542 | review: merge |
-| `stream` | `Stream` | 542 | review: merge |
+| `Reiben` | `reiben` | 530 | review: merge |
+| `kunst` | `Kunst` | 532 | review: merge |
+| `wiederentdeckt` | `wiederentdecken` | 95 | review: merge |
+| `Anschließe` | `anschließen` | 403 | review: merge |
+| `herstell` | `Hersteller` | 567 | review: merge |
 | `Ruh` | `Ruhe` | 541 | review: merge |
-| `Westdeutsche` | `westdeutsch` | 541 | review: merge |
-| `berüchtigte` | `berüchtigt` | 541 | review: merge |
-| `gewonnen` | `gewinnen` | 541 | review: merge |
-| `Kau` | `kauen` | 540 | review: merge |
-| `hos` | `Hose` | 540 | review: merge |
-| `Manch` | `manch` | 539 | review: merge |
-| `Ordn` | `ordnen` | 539 | review: merge |
-| `Zitter` | `zittern` | 539 | review: merge |
-| `hoff` | `hoffen` | 539 | review: merge |
-| `setz` | `setzen` | 538 | review: merge |
-| `Fahr` | `fahren` | 537 | review: merge |
-| `Britische` | `britisch` | 536 | review: merge |
-| `Elektrische` | `elektrisch` | 536 | review: merge |
-| `Töten` | `töten` | 536 | review: merge |
-| `grins` | `grinsen` | 536 | review: merge |
+| `Westdeutsche` | `westdeutsch` | 376 | review: merge |
+| `gewonnen` | `gewinnen` | 526 | review: merge |
+| `Kau` | `kauen` | 511 | review: merge |
+| `hos` | `Hose` | 660 | review: merge |
+| `Ordn` | `ordnen` | 60 | review: merge |
+| `hoff` | `hoffen` | 515 | review: merge |
+| `setz` | `setzen` | 530 | review: merge |
+| `Elektrische` | `elektrisch` | 345 | review: merge |
+| `Töten` | `töten` | 430 | review: merge |
+| `grins` | `grinsen` | 418 | review: merge |
 | `nichtmehr` | `nicht mehr` | 536 | review: merge |
-| `beginn` | `Beginn` | 535 | review: merge |
-| `spießen` | `Spieß` | 475 | review: merge |
-| `computer` | `Computer` | 534 | review: merge |
-| `Staatlich` | `staatlich` | 533 | review: merge |
+| `beginn` | `Beginn` | 527 | review: merge |
+| `computer` | `Computer` | 527 | review: merge |
+| `Gezeit` | `Gezeiten` | 534 | review: merge |
+| `Staatlich` | `staatlich` | 458 | review: merge |
 | `Zweit` | `zweite` | 533 | review: merge |
-| `akku` | `Akku` | 531 | review: merge |
-| `sound` | `Sound` | 531 | review: merge |
-| `Ki` | `KI` | 530 | review: merge |
-| `Kleben` | `kleben` | 530 | review: merge |
-| `angefallen` | `anfallen` | 530 | review: merge |
-| `gefunden` | `finden` | 529 | review: merge |
-| `Häsch` | `Häschen` | 448 | review: merge |
+| `akku` | `Akku` | 457 | review: merge |
+| `sound` | `Sound` | 465 | review: merge |
+| `Ki` | `KI` | 380 | review: merge |
+| `Kleben` | `kleben` | 804 | review: merge |
+| `angefallen` | `anfallen` | 219 | review: merge |
+| `gefunden` | `finden` | 520 | review: merge |
 | `Vorraussetzung` | `Voraussetzung` | 528 | review: merge |
-| `mark` | `Marke` | 528 | review: merge |
-| `maus` | `Maus` | 528 | review: merge |
-| `muessen` | `müssen` | 528 | review: merge |
-| `Archiviert` | `archivieren` | 527 | review: merge |
-| `ausgetragen` | `austragen` | 527 | review: merge |
-| `freigegeben` | `freigeben` | 527 | review: merge |
-| `versierte` | `versiert` | 527 | review: merge |
-| `Herstell` | `herstellen` | 526 | review: merge |
-| `seperat` | `separat` | 526 | review: merge |
-| `Farbiger` | `farbig` | 525 | review: merge |
-| `behandlung` | `Behandlung` | 525 | review: merge |
-| `wechsel` | `wechseln` | 525 | review: merge |
-| `dutzende` | `Dutzend` | 524 | review: merge |
-| `handel` | `Handel` | 524 | review: merge |
-| `nutz` | `nutzen` | 524 | review: merge |
+| `mark` | `Mark` | 427 | review: merge |
+| `maus` | `Maus` | 531 | review: merge |
+| `muessen` | `müssen` | 573 | review: merge |
+| `Archiviert` | `archivieren` | 415 | review: merge |
+| `Balear` | `Balearen` | 751 | review: merge |
+| `freigegeben` | `freigeben` | 523 | review: merge |
+| `versierte` | `versiert` | 479 | review: merge |
+| `Herstell` | `herstellen` | 110 | review: merge |
+| `seperat` | `separat` | 622 | review: merge |
+| `Farbiger` | `farbig` | 361 | review: merge |
+| `behandlung` | `Behandlung` | 534 | review: merge |
+| `wechsel` | `wechseln` | 530 | review: merge |
+| `handel` | `Handel` | 548 | review: merge |
+| `nutz` | `nutzen` | 672 | review: merge |
 | `wohlgefühlt` | `sich wohlfühlen` | 524 | review: merge |
-| `zahl` | `Zahl` | 524 | review: merge |
-| `zeug` | `Zeug` | 524 | review: merge |
-| `ö` | `öde` | 524 | review: merge |
-| `Biege` | `biegen` | 523 | review: merge |
-| `Kuschel` | `kuscheln` | 523 | review: merge |
-| `bewertung` | `Bewertung` | 523 | review: merge |
-| `moeglich` | `möglich` | 523 | review: merge |
-| `meter` | `Meter` | 522 | review: merge |
-| `zurck` | `zurück` | 521 | review: merge |
-| `Komfortabel` | `komfortabel` | 520 | review: merge |
-| `situation` | `Situation` | 520 | review: merge |
-| `Kopfschüttel` | `Kopfschütteln` | 519 | review: merge |
-| `gestossen` | `stoßen` | 519 | review: merge |
-| `wein` | `Wein` | 519 | review: merge |
-| `Brauner` | `braun` | 518 | review: merge |
-| `gemobbt` | `mobben` | 518 | review: merge |
-| `lizenzfreie` | `lizenzfrei` | 518 | review: merge |
-| `Ausgehe` | `ausgehen` | 517 | review: merge |
-| `Kratze` | `kratzen` | 517 | review: merge |
+| `zahl` | `Zahl` | 530 | review: merge |
+| `zeug` | `Zeug` | 586 | review: merge |
+| `ö` | `öde` | 513 | review: merge |
+| `Biege` | `biegen` | 518 | review: merge |
+| `Kuschel` | `kuscheln` | 491 | review: merge |
+| `bewertung` | `Bewertung` | 491 | review: merge |
+| `moeglich` | `möglich` | 526 | review: merge |
+| `meter` | `Meter` | 557 | review: merge |
+| `zurck` | `zurück` | 551 | review: merge |
+| `Komfortabel` | `komfortabel` | 522 | review: merge |
+| `situation` | `Situation` | 540 | review: merge |
+| `gestossen` | `stoßen` | 797 | review: merge |
+| `wein` | `Wein` | 397 | review: merge |
+| `Brauner` | `braun` | 517 | review: merge |
+| `Ausgehe` | `ausgehen` | 599 | review: merge |
+| `Kratze` | `kratzen` | 635 | review: merge |
 | `eingeräumt` | `einräumen` | 517 | review: merge |
-| `serie` | `Serie` | 517 | review: merge |
-| `tglich` | `täglich` | 517 | review: merge |
-| `Geheime` | `geheim` | 516 | review: merge |
-| `Außerhalb` | `außerhalb` | 515 | review: merge |
-| `Kung` | `Kung-Fu` | 515 | review: merge |
+| `serie` | `Serie` | 548 | review: merge |
+| `tglich` | `täglich` | 518 | review: merge |
+| `Geheime` | `geheim` | 524 | review: merge |
+| `Kung` | `Kung-Fu` | 516 | review: merge |
 | `NAMEN` | `Name` | 515 | review: merge |
-| `management` | `Management` | 515 | review: merge |
-| `Übersetze` | `übersetzen` | 515 | review: merge |
-| `Chalets` | `Chalet` | 514 | review: merge |
-| `Schwing` | `schwingen` | 514 | review: merge |
-| `crem` | `Creme` | 514 | review: merge |
-| `erfassten` | `erfassen` | 514 | review: merge |
-| `Jogge` | `joggen` | 513 | review: merge |
-| `Sing` | `singen` | 513 | review: merge |
-| `wasser` | `Wasser` | 513 | review: merge |
-| `Blattläuse` | `Blattlaus` | 512 | review: merge |
-| `Ernste` | `Ernst` | 512 | review: merge |
-| `Poppe` | `poppen` | 512 | review: merge |
-| `stech` | `stechen` | 512 | review: merge |
-| `Auslösen` | `auslösen` | 511 | review: merge |
-| `Fremdgehe` | `fremdgehen` | 511 | review: merge |
-| `griech` | `griechisch` | 511 | review: merge |
-| `aufwach` | `aufwachen` | 510 | review: merge |
-| `freigeschalten` | `freischalten` | 510 | review: merge |
-| `masse` | `Masse` | 510 | review: merge |
-| `Verschleißteile` | `Verschleißteil` | 509 | review: merge |
+| `management` | `Management` | 516 | review: merge |
+| `Chalets` | `Chalet` | 277 | review: merge |
+| `Schwing` | `schwingen` | 459 | review: merge |
+| `crem` | `Creme` | 692 | review: merge |
+| `erfassten` | `erfassen` | 583 | review: merge |
+| `hardcore` | `Hardcore` | 571 | review: merge |
+| `Jogge` | `joggen` | 243 | review: merge |
+| `Sing` | `singen` | 743 | review: merge |
+| `wasser` | `Wasser` | 759 | review: merge |
+| `Blattläuse` | `Blattlaus` | 77 | review: merge |
+| `Ernste` | `ernst` | 512 | review: merge |
+| `Poppe` | `poppen` | 513 | review: merge |
+| `stech` | `stechen` | 114 | review: merge |
+| `Auslösen` | `auslösen` | 172 | review: merge |
+| `Fremdgehe` | `fremdgehen` | 409 | review: merge |
+| `freigeschalten` | `freischalten` | 280 | review: merge |
+| `masse` | `Masse` | 391 | review: merge |
+| `Verschleißteile` | `Verschleißteil` | 633 | review: merge |
 | `fürn` | `für` | 509 | review: merge |
-| `Einzelnachweise` | `Einzelnachweis` | 508 | review: merge |
-| `baust` | `bauen` | 508 | review: merge |
+| `Einzelnachweise` | `Einzelnachweis` | 791 | review: merge |
+| `baust` | `bauen` | 506 | review: merge |
 | `bock` | `Bock` | 508 | review: merge |
-| `lvl` | `Level` | 508 | review: merge |
-| `pol` | `Pol` | 508 | review: merge |
-| `titel` | `Titel` | 508 | review: merge |
-| `Grob` | `grob` | 507 | review: merge |
-| `Tot` | `tot` | 507 | review: merge |
-| `Zuschneide` | `zuschneiden` | 507 | review: merge |
-| `drfen` | `dürfen` | 507 | review: merge |
-| `sek` | `Sekunde` | 507 | review: merge |
-| `verströmt` | `verströmen` | 507 | review: merge |
-| `Ausmass` | `Ausmaß` | 506 | review: merge |
-| `lautsprecher` | `Lautsprecher` | 506 | review: merge |
-| `wasserfällen` | `Wasserfall` | 506 | review: merge |
-| `watt` | `Watt` | 506 | review: merge |
-| `büro` | `Büro` | 505 | review: merge |
-| `lied` | `Lied` | 505 | review: merge |
-| `loch` | `Loch` | 505 | review: merge |
-| `studierend` | `Studierende` | 505 | review: merge |
-| `vormontiert` | `vormontieren` | 505 | review: merge |
-| `Busreisen` | `Busreise` | 504 | review: merge |
-| `Verbring` | `verbringen` | 504 | review: merge |
-| `Vertikal` | `vertikal` | 504 | review: merge |
-| `gelscht` | `löschen` | 504 | review: merge |
-| `immense` | `immens` | 504 | review: merge |
-| `position` | `Position` | 504 | review: merge |
-| `reaktiviert` | `reaktivieren` | 504 | review: merge |
-| `Veränder` | `verändern` | 503 | review: merge |
-| `herausnehmbaren` | `herausnehmbar` | 503 | review: merge |
-| `Problematisch` | `problematisch` | 502 | review: merge |
-| `Rüsch` | `Rüsche` | 502 | review: merge |
-| `einlässt` | `einlassen` | 502 | review: merge |
-| `lag` | `Lager` | 502 | review: merge |
-| `vlt` | `vielleicht` | 502 | review: merge |
-| `Vielseitig` | `vielseitig` | 501 | review: merge |
+| `lvl` | `Level` | 509 | review: merge |
+| `pol` | `Pol` | 484 | review: merge |
+| `titel` | `Titel` | 502 | review: merge |
+| `Grob` | `grob` | 549 | review: merge |
+| `Tot` | `tot` | 494 | review: merge |
+| `Zuschneide` | `zuschneiden` | 400 | review: merge |
+| `drfen` | `dürfen` | 515 | review: merge |
+| `sek` | `Sekunde` | 571 | review: merge |
+| `Ausmass` | `Ausmaß` | 519 | review: merge |
+| `watt` | `Watt` | 495 | review: merge |
+| `büro` | `Büro` | 529 | review: merge |
+| `lied` | `Lied` | 507 | review: merge |
+| `loch` | `Loch` | 516 | review: merge |
+| `studierend` | `Studierende` | 645 | review: merge |
+| `vormontiert` | `vormontieren` | 328 | review: merge |
+| `Busreisen` | `Busreise` | 538 | review: merge |
+| `Verbring` | `verbringen` | 360 | review: merge |
+| `Vertikal` | `vertikal` | 434 | review: merge |
+| `gelscht` | `löschen` | 560 | review: merge |
+| `immense` | `immens` | 254 | review: merge |
+| `position` | `Position` | 509 | review: merge |
+| `Veränder` | `verändern` | 483 | review: merge |
+| `herausnehmbaren` | `herausnehmbar` | 435 | review: merge |
+| `Problematisch` | `problematisch` | 895 | review: merge |
+| `einlässt` | `einlassen` | 544 | review: merge |
+| `lag` | `Lager` | 367 | review: merge |
+| `vlt` | `vielleicht` | 457 | review: merge |
+| `Vielseitig` | `vielseitig` | 899 | review: merge |
 | `ausm` | `aus` | 501 | review: merge |
-| `bekanntschaften` | `Bekanntschaft` | 501 | review: merge |
-| `nocheinmal` | `noch einmal` | 501 | review: merge |
-| `rde` | `werden` | 501 | review: merge |
-| `reihe` | `Reihe` | 501 | review: merge |
-| `wre` | `sein` | 501 | review: merge |
-| `apach` | `Apache` | 500 | review: merge |
-| `Chemtrails` | `Chemtrail` | 499 | review: merge |
-| `darüberhinaus` | `darüber hinaus` | 499 | review: merge |
-| `dreien` | `drei` | 499 | review: merge |
-| `muster` | `Muster` | 499 | review: merge |
-| `Müde` | `müde` | 498 | review: merge |
-| `wett` | `wettmachen` | 498 | review: merge |
-| `kun` | `Kunde` | 497 | review: merge |
-| `aufgefasst` | `auffassen` | 496 | review: merge |
-| `bildend` | `bilden` | 496 | review: merge |
-| `installation` | `Installation` | 496 | review: merge |
-| `Gei` | `Geier` | 495 | review: merge |
-| `Versandkostenfreie` | `versandkostenfrei` | 495 | review: merge |
-| `Vierte` | `vierte` | 495 | review: merge |
-| `dafuer` | `dafür` | 495 | review: merge |
-| `durchdring` | `durchdringen` | 495 | review: merge |
-| `überwacht` | `überwachen` | 495 | review: merge |
-| `Unterstütze` | `unterstützen` | 494 | review: merge |
-| `abgespeckt` | `abspecken` | 494 | review: merge |
+| `bekanntschaften` | `Bekanntschaft` | 525 | review: merge |
+| `nocheinmal` | `noch einmal` | 499 | review: merge |
+| `rde` | `werden` | 502 | review: merge |
+| `reihe` | `Reihe` | 461 | review: merge |
+| `wre` | `sein` | 504 | review: merge |
+| `apach` | `Apache` | 869 | review: merge |
+| `Chemtrails` | `Chemtrail` | 487 | review: merge |
+| `dreien` | `drei` | 207 | review: merge |
+| `muster` | `Muster` | 130 | review: merge |
+| `Müde` | `müde` | 492 | review: merge |
+| `wett` | `wettmachen` | 781 | review: merge |
+| `kun` | `Kunde#Masc` | 211 | review: merge |
+| `aufgefasst` | `auffassen` | 476 | review: merge |
+| `bildend` | `bilden` | 3,119 | review: merge |
+| `installation` | `Installation` | 497 | review: merge |
+| `Gei` | `Geier` | 503 | review: merge |
+| `Versandkostenfreie` | `versandkostenfrei` | 506 | review: merge |
+| `Vierte` | `vierte` | 1,592 | review: merge |
+| `dafuer` | `dafür` | 492 | review: merge |
+| `gespalten` | `spalten` | 343 | review: merge |
+| `überwacht` | `überwachen` | 368 | review: merge |
+| `abgespeckt` | `abspecken` | 464 | review: merge |
 | `beigelegt` | `beilegen` | 494 | review: merge |
 | `erschlossen` | `erschließen` | 494 | review: merge |
-| `träg` | `träge` | 494 | review: merge |
-| `Gruppenreisen` | `Gruppenreise` | 493 | review: merge |
-| `Sozial` | `sozial` | 493 | review: merge |
-| `Unbewusst` | `unbewusst` | 493 | review: merge |
-| `erstellt` | `erstellen` | 493 | review: merge |
-| `reglementiert` | `reglementieren` | 493 | review: merge |
-| `Erzeuge` | `erzeugen` | 492 | review: merge |
-| `Lesen` | `lesen` | 492 | review: merge |
-| `bewussten` | `bewusst` | 492 | review: merge |
+| `träg` | `träge` | 457 | review: merge |
+| `Gruppenreisen` | `Gruppenreise` | 510 | review: merge |
+| `Sozial` | `sozial` | 607 | review: merge |
+| `Unbewusst` | `unbewusst` | 412 | review: merge |
+| `erstellt` | `erstellen` | 649 | review: merge |
+| `reglementiert` | `reglementieren` | 78 | review: merge |
+| `Erzeuge` | `erzeugen` | 164 | review: merge |
+| `Lesen` | `lesen` | 485 | review: merge |
+| `bewussten` | `bewusst` | 882 | review: merge |
 | `freude` | `Freude` | 492 | review: merge |
-| `twitter` | `twittern` | 492 | review: merge |
-| `umringt` | `umringen` | 492 | review: merge |
-| `überlegt` | `überlegen` | 492 | review: merge |
-| `Dreißigjährige` | `dreißigjährig` | 491 | review: merge |
-| `Toxine` | `Toxin` | 491 | review: merge |
-| `jap` | `ja` | 491 | review: merge |
-| `Freske` | `Fresko` | 490 | review: merge |
-| `Sauge` | `saugen` | 490 | review: merge |
-| `bezwungen` | `bezwingen` | 490 | review: merge |
-| `flasch` | `Flasche` | 490 | review: merge |
-| `geschlagen` | `schlagen` | 490 | review: merge |
-| `hälfte` | `Hälfte` | 490 | review: merge |
-| `regel` | `Regel` | 490 | review: merge |
+| `umringt` | `umringen` | 81 | review: merge |
+| `überlegt` | `überlegen` | 471 | review: merge |
+| `Dreißigjährige` | `dreißigjährig` | 499 | review: merge |
+| `Toxine` | `Toxin` | 483 | review: merge |
+| `Freske` | `Fresko` | 487 | review: merge |
+| `Hut` | `Hut#Masc` | 397 | review: merge |
+| `Sauge` | `saugen` | 449 | review: merge |
+| `bezwungen` | `bezwingen` | 480 | review: merge |
+| `flasch` | `Flasche` | 393 | review: merge |
+| `geschlagen` | `schlagen` | 212 | review: merge |
+| `hälfte` | `Hälfte` | 493 | review: merge |
+| `regel` | `Regel` | 481 | review: merge |
 | `Breit` | `breit` | 489 | review: merge |
-| `Lernprozeß` | `Lernprozess` | 489 | review: merge |
-| `Traditionelle` | `traditionell` | 489 | review: merge |
-| `gegn` | `Gegner` | 489 | review: merge |
-| `kalibriert` | `kalibrieren` | 489 | review: merge |
-| `zunchst` | `zunächst` | 489 | review: merge |
+| `Traditionelle` | `traditionell` | 488 | review: merge |
+| `gegn` | `Gegner` | 313 | review: merge |
+| `kalibriert` | `kalibrieren` | 113 | review: merge |
+| `zunchst` | `zunächst` | 486 | review: merge |
 | `getarnt` | `tarnen` | 488 | review: merge |
-| `punkt` | `Punkt` | 488 | review: merge |
-| `Kommende` | `kommend` | 487 | review: merge |
-| `Scheiss` | `Scheiß` | 487 | review: merge |
-| `gebastelt` | `basteln` | 487 | review: merge |
-| `gemahl` | `mahlen` | 487 | review: merge |
-| `arbeitend` | `arbeiten` | 486 | review: merge |
-| `gegossen` | `gießen` | 486 | review: merge |
-| `gespendet` | `spenden` | 486 | review: merge |
-| `tochter` | `Tochter` | 486 | review: merge |
-| `treiber` | `Treiber` | 486 | review: merge |
-| `Benutzerdefinierte` | `benutzerdefiniert` | 485 | review: merge |
-| `Hierin` | `hierin` | 485 | review: merge |
+| `punkt` | `Punkt` | 123 | review: merge |
+| `Apothekerin` | `Apotheker` | 462 | review: merge |
+| `Scheiss` | `Scheiß` | 647 | review: merge |
+| `gebastelt` | `basteln` | 458 | review: merge |
+| `gemahl` | `mahlen` | 478 | review: merge |
+| `Blond` | `blond` | 486 | review: merge |
+| `Offroad` | `offroad` | 468 | review: merge |
+| `arbeitend` | `arbeiten` | 788 | review: merge |
+| `gegossen` | `gießen` | 485 | review: merge |
+| `gespendet` | `spenden` | 313 | review: merge |
+| `treiber` | `Treiber` | 483 | review: merge |
+| `Benutzerdefinierte` | `benutzerdefiniert` | 274 | review: merge |
 | `abgewandelt` | `abwandeln` | 485 | review: merge |
-| `ausgesetzt` | `aussetzen` | 485 | review: merge |
-| `dusch` | `Dusche` | 485 | review: merge |
-| `ordnung` | `Ordnung` | 485 | review: merge |
-| `eintretend` | `eintreten` | 484 | review: merge |
-| `heikle` | `heikel` | 484 | review: merge |
-| `tod` | `Tod` | 484 | review: merge |
-| `waer` | `sein` | 484 | review: merge |
-| `Exakt` | `exakt` | 483 | review: merge |
-| `Wär` | `sein` | 483 | review: merge |
-| `automatenspiele` | `Automatenspiel` | 483 | review: merge |
-| `erteilt` | `erteilen` | 483 | review: merge |
-| `gesundheitsfördern` | `gesundheitsfördernd` | 483 | review: merge |
-| `Fetz` | `Fetzen` | 482 | review: merge |
-| `Hobbies` | `Hobby` | 482 | review: merge |
-| `apps` | `App` | 482 | review: merge |
-| `essentiellen` | `essentiell` | 482 | review: merge |
-| `meld` | `melden` | 482 | review: merge |
-| `destilliert` | `destillieren` | 481 | review: merge |
-| `kindern` | `Kind` | 481 | review: merge |
-| `lehne` | `lehnen` | 481 | review: merge |
-| `lichtdurchflutete` | `lichtdurchflutet` | 481 | review: merge |
-| `fing` | `fangen` | 480 | review: merge |
-| `grausame` | `grausam` | 480 | review: merge |
-| `möbel` | `Möbel` | 480 | review: merge |
-| `nachgebessert` | `nachbessern` | 480 | review: merge |
-| `übermässig` | `übermäßig` | 480 | review: merge |
-| `Anhebe` | `anheben` | 479 | review: merge |
-| `Industrieller` | `industriell` | 479 | review: merge |
-| `aktion` | `Aktion` | 479 | review: merge |
-| `angeguckt` | `angucken` | 479 | review: merge |
-| `familiengeführte` | `familiengeführt` | 479 | review: merge |
-| `gelinkten` | `linken` | 479 | review: merge |
-| `gestorben` | `sterben` | 479 | review: merge |
-| `Metastasen` | `Metastase` | 478 | review: merge |
-| `erreicht` | `erreichen` | 478 | review: merge |
+| `ausgesetzt` | `aussetzen` | 298 | review: merge |
+| `dusch` | `Dusche` | 450 | review: merge |
+| `ordnung` | `Ordnung` | 484 | review: merge |
+| `eintretend` | `eintreten` | 229 | review: merge |
+| `heikle` | `heikel` | 267 | review: merge |
+| `tod` | `Tod` | 424 | review: merge |
+| `waer` | `sein` | 306 | review: merge |
+| `Exakt` | `exakt` | 494 | review: merge |
+| `Wär` | `sein` | 200 | review: merge |
+| `automatenspiele` | `Automatenspiel` | 385 | review: merge |
+| `erteilt` | `erteilen` | 481 | review: merge |
+| `gesundheitsfördern` | `gesundheitsfördernd` | 342 | review: merge |
+| `Hobbies` | `Hobby` | 382 | review: merge |
+| `apps` | `App` | 65 | review: merge |
+| `essentiellen` | `essentiell` | 401 | review: merge |
+| `meld` | `melden` | 478 | review: merge |
+| `destilliert` | `destillieren` | 331 | review: merge |
+| `kindern` | `Kind` | 492 | review: merge |
+| `lehne` | `lehnen` | 358 | review: merge |
+| `lichtdurchflutete` | `lichtdurchflutet` | 467 | review: merge |
+| `fing` | `fangen` | 879 | review: merge |
+| `möbel` | `Möbel` | 491 | review: merge |
+| `nachgebessert` | `nachbessern` | 492 | review: merge |
+| `übermässig` | `übermäßig` | 475 | review: merge |
+| `Anhebe` | `anheben` | 127 | review: merge |
+| `Industrieller` | `industriell` | 713 | review: merge |
+| `aktion` | `Aktion` | 462 | review: merge |
+| `angeguckt` | `angucken` | 186 | review: merge |
+| `familiengeführte` | `familiengeführt` | 391 | review: merge |
+| `gelinkten` | `linken` | 171 | review: merge |
+| `gestorben` | `sterben` | 359 | review: merge |
+| `erreicht` | `erreichen` | 441 | review: merge |
 | `kunststoff` | `Kunststoff` | 478 | review: merge |
-| `politik` | `Politik` | 478 | review: merge |
-| `sms` | `SMS` | 478 | review: merge |
-| `Grosshandel` | `Großhandel` | 477 | review: merge |
-| `Reig` | `Reigen` | 477 | review: merge |
-| `code` | `Code` | 477 | review: merge |
-| `nebenwirkungen` | `Nebenwirkung` | 477 | review: merge |
-| `sympatisch` | `sympathisch` | 477 | review: merge |
-| `validiert` | `validieren` | 477 | review: merge |
-| `Orga` | `Organisation` | 476 | review: merge |
+| `politik` | `Politik` | 512 | review: merge |
+| `sms` | `SMS` | 471 | review: merge |
+| `Grosshandel` | `Großhandel` | 478 | review: merge |
+| `Reig` | `Reigen` | 466 | review: merge |
+| `code` | `Code` | 943 | review: merge |
+| `nebenwirkungen` | `Nebenwirkung` | 313 | review: merge |
+| `sympatisch` | `sympathisch` | 507 | review: merge |
+| `validiert` | `validieren` | 451 | review: merge |
+| `Orga` | `Organisation` | 513 | review: merge |
 | `abgerieben` | `abreiben` | 476 | review: merge |
-| `flauen` | `Flaute` | 475 | review: merge |
-| `sportwetten` | `Sportwette` | 475 | review: merge |
-| `gewissenhafte` | `gewissenhaft` | 474 | review: merge |
+| `flauen` | `Flaute` | 416 | review: merge |
+| `sportwetten` | `Sportwette` | 582 | review: merge |
+| `gewissenhafte` | `gewissenhaft` | 544 | review: merge |
 | `sodaß` | `sodass` | 474 | review: merge |
-| `Gulde` | `Gulden` | 473 | review: merge |
-| `Lehe` | `Lehen` | 473 | review: merge |
-| `Spate` | `Spaten` | 473 | review: merge |
-| `gelschte` | `löschen` | 473 | review: merge |
-| `tricks` | `Trick` | 473 | review: merge |
-| `Anhören` | `anhören` | 472 | review: merge |
-| `Richt` | `richten` | 472 | review: merge |
-| `Schicksalsschläge` | `Schicksalsschlag` | 472 | review: merge |
-| `herausragender` | `herausragend` | 471 | review: merge |
-| `Barrierefreie` | `barrierefrei` | 470 | review: merge |
-| `Konservativer` | `Konservative` | 470 | review: merge |
-| `Lupin` | `Lupine` | 470 | review: merge |
-| `Stecklinge` | `Steckling` | 470 | review: merge |
-| `Verschluß` | `Verschluss` | 470 | review: merge |
-| `Dehne` | `dehnen` | 469 | review: merge |
-| `Märkische` | `märkisch` | 469 | review: merge |
-| `Pr` | `PR` | 469 | review: merge |
-| `feinste` | `fein` | 469 | review: merge |
-| `Einchecke` | `einchecken` | 468 | review: merge |
-| `Schieb` | `schieben` | 468 | review: merge |
-| `einstellung` | `Einstellung` | 468 | review: merge |
-| `gaaanz` | `ganz` | 468 | review: merge |
-| `getaggt` | `taggen` | 468 | review: merge |
-| `kleinanzeigen` | `Kleinanzeige` | 468 | review: merge |
-| `Cranberries` | `Cranberry` | 467 | review: merge |
+| `Gulde` | `Gulden` | 112 | review: merge |
+| `Lehe` | `Lehen` | 444 | review: merge |
+| `Spate` | `Spaten` | 478 | review: merge |
+| `gelschte` | `löschen` | 544 | review: merge |
+| `tricks` | `Trick` | 447 | review: merge |
+| `Anhören` | `anhören` | 105 | review: merge |
+| `Richt` | `richten` | 243 | review: merge |
+| `Barrierefreie` | `barrierefrei` | 467 | review: merge |
+| `Lupin` | `Lupine` | 488 | review: merge |
+| `Stecklinge` | `Steckling` | 461 | review: merge |
+| `Verschluß` | `Verschluss` | 475 | review: merge |
+| `Pr` | `PR` | 473 | review: merge |
+| `Einchecke` | `einchecken` | 80 | review: merge |
+| `Schieb` | `schieben` | 101 | review: merge |
+| `einstellung` | `Einstellung` | 461 | review: merge |
+| `gaaanz` | `ganz` | 475 | review: merge |
+| `getaggt` | `taggen` | 239 | review: merge |
+| `kleinanzeigen` | `Kleinanzeige` | 99 | review: merge |
+| `Cranberries` | `Cranberry` | 509 | review: merge |
+| `Rolladen` | `Rollladen` | 490 | review: merge |
 | `Traumhaft` | `traumhaft` | 467 | review: merge |
-| `Wörtche` | `Wörtchen` | 467 | review: merge |
-| `sing` | `singen` | 467 | review: merge |
-| `stösst` | `stoßen` | 467 | review: merge |
-| `Stck` | `Stück` | 466 | review: merge |
-| `detailiert` | `detailliert` | 465 | review: merge |
-| `eich` | `Eiche` | 465 | review: merge |
-| `erscheinend` | `erscheinen` | 465 | review: merge |
-| `wiederholend` | `wiederholen` | 465 | review: merge |
-| `zugeteilt` | `zuteilen` | 465 | review: merge |
+| `sing` | `singen` | 178 | review: merge |
+| `stösst` | `stoßen` | 472 | review: merge |
+| `Stck` | `Stück` | 465 | review: merge |
+| `nachhause` | `nach Hause` | 465 | review: merge |
+| `detailiert` | `detailliert` | 435 | review: merge |
+| `eich` | `Eiche` | 428 | review: merge |
+| `erscheinend` | `erscheinen` | 154 | review: merge |
+| `wiederholend` | `wiederholen` | 135 | review: merge |
+| `zugeteilt` | `zuteilen` | 314 | review: merge |
 | `Duale` | `dual` | 464 | review: merge |
-| `Jage` | `jagen` | 464 | review: merge |
-| `katze` | `Katze` | 464 | review: merge |
-| `manag` | `Manager` | 464 | review: merge |
-| `Integrierte` | `integriert` | 463 | review: merge |
-| `Renovier` | `renovieren` | 463 | review: merge |
-| `unterrichte` | `unterrichten` | 463 | review: merge |
+| `Jage` | `jagen` | 88 | review: merge |
+| `katze` | `Katze` | 460 | review: merge |
+| `manag` | `Manager` | 516 | review: merge |
+| `Renovier` | `renovieren` | 88 | review: merge |
+| `lebend` | `leben` | 336 | review: merge |
+| `rbb` | `RBB` | 463 | review: merge |
 | `verwendung` | `Verwendung` | 463 | review: merge |
-| `Betätige` | `betätigen` | 462 | review: merge |
 | `Blöd` | `blöd` | 462 | review: merge |
-| `Weit` | `weit` | 462 | review: merge |
+| `Erlernte` | `erlernen` | 464 | review: merge |
 | `hintergrund` | `Hintergrund` | 462 | review: merge |
-| `leuten` | `Leute` | 462 | review: merge |
-| `sal` | `Sale` | 462 | review: merge |
-| `whlen` | `wählen` | 462 | review: merge |
-| `ersteinmal` | `erst einmal` | 461 | review: merge |
-| `intakte` | `intakt` | 461 | review: merge |
-| `trau` | `trauen` | 461 | review: merge |
-| `Liegestütze` | `Liegestütz` | 460 | review: merge |
-| `Ihrem` | `ihr` | 459 | review: merge |
-| `model` | `Model` | 459 | review: merge |
-| `Indigen` | `Indigene` | 458 | review: merge |
-| `album` | `Album` | 458 | review: merge |
-| `fetisch` | `Fetisch` | 458 | review: merge |
-| `konstante` | `konstant` | 458 | review: merge |
-| `projekt` | `Projekt` | 458 | review: merge |
-| `moechte` | `möchte` | 457 | review: merge |
-| `ebendiese` | `ebendieser` | 456 | review: merge |
-| `verliehen` | `verleihen` | 456 | review: merge |
-| `Deppe` | `Depp` | 455 | review: merge |
+| `leuten` | `Leute` | 568 | review: merge |
+| `sal` | `Sale` | 380 | review: merge |
+| `whlen` | `wählen` | 465 | review: merge |
+| `ersteinmal` | `erst einmal` | 459 | review: merge |
+| `trau` | `trauen` | 519 | review: merge |
+| `Liegestütze` | `Liegestütz` | 181 | review: merge |
+| `model` | `Model` | 470 | review: merge |
+| `album` | `Album` | 469 | review: merge |
+| `fetisch` | `Fetisch` | 461 | review: merge |
+| `konstante` | `konstant` | 994 | review: merge |
+| `projekt` | `Projekt` | 452 | review: merge |
+| `moechte` | `mögen` | 484 | review: merge |
+| `ebendiese` | `ebendieser` | 257 | review: merge |
+| `verliehen` | `verleihen` | 465 | review: merge |
+| `Deppe` | `Depp` | 456 | review: merge |
 | `pediküren` | `Pediküre` | 455 | review: merge |
-| `schwester` | `Schwester` | 455 | review: merge |
-| `zeitgemäss` | `zeitgemäß` | 455 | review: merge |
-| `Bolze` | `Bolzen` | 454 | review: merge |
-| `Trese` | `Tresen` | 454 | review: merge |
+| `schwester` | `Schwester` | 200 | review: merge |
+| `zeitgemäss` | `zeitgemäß` | 260 | review: merge |
+| `Bolze` | `Bolzen` | 680 | review: merge |
+| `Trese` | `Tresen` | 285 | review: merge |
 | `eingeblendet` | `einblenden` | 454 | review: merge |
-| `tourt` | `touren` | 454 | review: merge |
-| `Niese` | `niesen` | 453 | review: merge |
 | `gesellschaft` | `Gesellschaft` | 453 | review: merge |
-| `handgefertigten` | `handgefertigt` | 453 | review: merge |
-| `montag` | `Montag` | 453 | review: merge |
-| `nachricht` | `Nachricht` | 453 | review: merge |
+| `handgefertigten` | `handgefertigt` | 494 | review: merge |
+| `montag` | `Montag` | 276 | review: merge |
+| `nachricht` | `Nachricht` | 642 | review: merge |
 | `tantra` | `Tantra` | 453 | review: merge |
 | `unterstützung` | `Unterstützung` | 453 | review: merge |
-| `Mittendrin` | `mittendrin` | 452 | review: merge |
-| `aufwarts` | `aufwärts` | 452 | review: merge |
-| `brig` | `übrig` | 452 | review: merge |
-| `nehmend` | `nehmen` | 452 | review: merge |
+| `aufwarts` | `aufwärts` | 446 | review: merge |
+| `brig` | `übrig` | 163 | review: merge |
+| `nehmend` | `nehmen` | 228 | review: merge |
 | `Beispielhaft` | `beispielhaft` | 451 | review: merge |
 | `Pflegeleicht` | `pflegeleicht` | 451 | review: merge |
-| `Presets` | `Preset` | 451 | review: merge |
+| `Presets` | `Preset` | 137 | review: merge |
 | `WISSEN` | `wissen` | 451 | review: merge |
-| `ausbildung` | `Ausbildung` | 451 | review: merge |
-| `Rit` | `Ritus` | 450 | review: merge |
-| `medium` | `Medium` | 450 | review: merge |
-| `mist` | `Mist` | 450 | review: merge |
-| `satz` | `Satz` | 450 | review: merge |
-| `Deutschlandweit` | `deutschlandweit` | 449 | review: merge |
-| `Staud` | `Staude` | 449 | review: merge |
-| `adresse` | `Adresse` | 449 | review: merge |
-| `hren` | `hören` | 449 | review: merge |
-| `Überhole` | `überholen` | 449 | review: merge |
-| `Cas` | `Case` | 448 | review: merge |
-| `produziert` | `produzieren` | 448 | review: merge |
-| `Abweichende` | `abweichend` | 447 | review: merge |
-| `Zusammenschluß` | `Zusammenschluss` | 447 | review: merge |
-| `fünfjährigen` | `fünfjährig` | 447 | review: merge |
-| `gebrauch` | `Gebrauch` | 447 | review: merge |
-| `Hau` | `hauen` | 446 | review: merge |
-| `Saniere` | `sanieren` | 446 | review: merge |
-| `Südland` | `Südländer` | 446 | review: merge |
-| `reissen` | `reißen` | 446 | review: merge |
+| `ausbildung` | `Ausbildung` | 453 | review: merge |
+| `mist` | `Mist` | 440 | review: merge |
+| `satz` | `Satz` | 446 | review: merge |
+| `Deutschlandweit` | `deutschlandweit` | 767 | review: merge |
+| `Staud` | `Staude` | 1,044 | review: merge |
+| `adresse` | `Adresse` | 440 | review: merge |
+| `hren` | `hören` | 482 | review: merge |
+| `Überhole` | `überholen` | 94 | review: merge |
+| `Cas` | `Case` | 377 | review: merge |
+| `produziert` | `produzieren` | 349 | review: merge |
+| `Zusammenschluß` | `Zusammenschluss` | 323 | review: merge |
+| `fünfjährigen` | `fünfjährig` | 70 | review: merge |
+| `gebrauch` | `Gebrauch` | 450 | review: merge |
+| `Electro` | `Elektro` | 446 | review: merge |
+| `Hau` | `hauen` | 436 | review: merge |
+| `Saniere` | `sanieren` | 477 | review: merge |
+| `reissen` | `reißen` | 454 | review: merge |
 | `Kostenfrei` | `kostenfrei` | 445 | review: merge |
-| `Persönlich` | `persönlich` | 445 | review: merge |
+| `Persönlich` | `persönlich` | 496 | review: merge |
 | `Stabil` | `stabil` | 445 | review: merge |
-| `fabelhafte` | `fabelhaft` | 445 | review: merge |
-| `mitgelesen` | `mitlesen` | 445 | review: merge |
-| `zugesagt` | `zusagen` | 445 | review: merge |
-| `Relativ` | `relativ` | 444 | review: merge |
+| `mitgelesen` | `mitlesen` | 450 | review: merge |
+| `zugesagt` | `zusagen` | 417 | review: merge |
+| `Relativ` | `relativ` | 710 | review: merge |
 | `eingemacht` | `Eingemachte` | 444 | review: merge |
-| `haette` | `haben` | 444 | review: merge |
-| `stade` | `stad` | 444 | review: merge |
-| `angegeben` | `angeben` | 443 | review: merge |
-| `angelockt` | `anlocken` | 443 | review: merge |
-| `bin` | `sein` | 443 | review: merge |
-| `gerendert` | `rendern` | 443 | review: merge |
-| `Anfänglich` | `anfänglich` | 442 | review: merge |
-| `beratung` | `Beratung` | 442 | review: merge |
-| `extravaganten` | `extravagant` | 442 | review: merge |
-| `hnlich` | `ähnlich` | 442 | review: merge |
-| `Dunkelblau` | `dunkelblau` | 441 | review: merge |
-| `MEHR` | `mehr` | 441 | review: merge |
-| `ala` | `à la` | 441 | review: merge |
-| `leg` | `leger` | 441 | review: merge |
-| `trag` | `tragen` | 441 | review: merge |
-| `Behältnisse` | `Behältnis` | 440 | review: merge |
-| `Minusgrade` | `Minusgrad` | 440 | review: merge |
-| `Unglaublich` | `unglaublich` | 440 | review: merge |
-| `angefragt` | `anfragen` | 440 | review: merge |
-| `bedurfte` | `bedürfen` | 440 | review: merge |
-| `gefassten` | `fassen` | 440 | review: merge |
+| `haette` | `haben` | 411 | review: merge |
+| `stade` | `stad` | 63 | review: merge |
+| `angegeben` | `angeben` | 438 | review: merge |
+| `bin` | `sein` | 870 | review: merge |
+| `gerendert` | `rendern` | 78 | review: merge |
+| `Nasa` | `NASA` | 442 | review: merge |
+| `beratung` | `Beratung` | 441 | review: merge |
+| `extravaganten` | `extravagant` | 585 | review: merge |
+| `hnlich` | `ähnlich` | 452 | review: merge |
+| `Dunkelblau` | `dunkelblau` | 443 | review: merge |
+| `MEHR` | `mehr` | 1,439 | review: merge |
+| `ala` | `à la` | 425 | review: merge |
+| `leg` | `leger` | 679 | review: merge |
+| `trag` | `tragen` | 434 | review: merge |
+| `Behältnisse` | `Behältnis` | 141 | review: merge |
+| `Boxershort` | `Boxershorts` | 423 | review: merge |
+| `Minusgrade` | `Minusgrad` | 169 | review: merge |
+| `Unglaublich` | `unglaublich` | 325 | review: merge |
+| `angefragt` | `anfragen` | 362 | review: merge |
+| `bedurfte` | `bedürfen` | 439 | review: merge |
+| `eingeschrieben` | `einschreiben` | 440 | review: merge |
 | `pool` | `Pool` | 440 | review: merge |
-| `studio` | `Studio` | 440 | review: merge |
-| `wiederrum` | `wiederum` | 440 | review: merge |
-| `Schwer` | `schwer` | 439 | review: merge |
-| `schlag` | `schlagen` | 439 | review: merge |
-| `Benötige` | `benötigen` | 438 | review: merge |
-| `termin` | `Termin` | 438 | review: merge |
-| `Bedrucke` | `bedrucken` | 437 | review: merge |
-| `Verlinke` | `verlinken` | 437 | review: merge |
-| `ffentlich` | `öffentlich` | 437 | review: merge |
-| `geförderten` | `fördern` | 437 | review: merge |
-| `lösungsorientierte` | `lösungsorientiert` | 437 | review: merge |
-| `Besucherströme` | `Besucherstrom` | 436 | review: merge |
-| `Breitengrade` | `Breitengrad` | 436 | review: merge |
-| `Leichte` | `leicht` | 436 | review: merge |
-| `Nom` | `Nomen` | 436 | review: merge |
+| `studio` | `Studio` | 439 | review: merge |
+| `Schwer` | `schwer` | 264 | review: merge |
+| `schlag` | `Schlag` | 461 | review: merge |
+| `termin` | `Termin` | 435 | review: merge |
+| `Bedrucke` | `bedrucken` | 263 | review: merge |
+| `Verlinke` | `verlinken` | 400 | review: merge |
+| `ffentlich` | `öffentlich` | 430 | review: merge |
+| `geförderten` | `fördern` | 1,720 | review: merge |
+| `lösungsorientierte` | `lösungsorientiert` | 426 | review: merge |
+| `Besucherströme` | `Besucherstrom` | 438 | review: merge |
+| `Breitengrade` | `Breitengrad` | 89 | review: merge |
+| `Leichte` | `leicht` | 624 | review: merge |
+| `Nom` | `Nomen` | 133 | review: merge |
 | `Trockene` | `trocken` | 436 | review: merge |
-| `blogge` | `bloggen` | 436 | review: merge |
+| `blogge` | `bloggen` | 104 | review: merge |
 | `dargelegt` | `darlegen` | 436 | review: merge |
-| `eloxiert` | `eloxieren` | 436 | review: merge |
-| `gekoppelt` | `koppeln` | 436 | review: merge |
-| `laptop` | `Laptop` | 436 | review: merge |
-| `produkte` | `Produkt` | 436 | review: merge |
-| `Faszinierende` | `faszinierend` | 435 | review: merge |
-| `ehr` | `eher` | 435 | review: merge |
+| `eloxiert` | `eloxieren` | 261 | review: merge |
+| `gekoppelt` | `koppeln` | 345 | review: merge |
+| `laptop` | `Laptop` | 431 | review: merge |
+| `produkte` | `Produkt` | 306 | review: merge |
+| `ehr` | `eher` | 438 | review: merge |
 | `handvoll` | `Handvoll` | 435 | review: merge |
-| `Essstörungen` | `Essstörung` | 434 | review: merge |
-| `Schlecht` | `schlecht` | 434 | review: merge |
-| `Sonnenblumenkerne` | `Sonnenblumenkern` | 434 | review: merge |
+| `Schlecht` | `schlecht` | 801 | review: merge |
+| `Sonnenblumenkerne` | `Sonnenblumenkern` | 499 | review: merge |
 | `bemisst` | `bemessen` | 434 | review: merge |
-| `rausgekommen` | `rauskommen` | 434 | review: merge |
-| `technik` | `Technik` | 434 | review: merge |
-| `Hauf` | `Haufen` | 433 | review: merge |
-| `Mitwirke` | `mitwirken` | 433 | review: merge |
-| `Schütte` | `schütten` | 433 | review: merge |
-| `Toben` | `toben` | 433 | review: merge |
-| `eingelassen` | `einlassen` | 433 | review: merge |
-| `wichtigst` | `wichtig` | 433 | review: merge |
-| `angeklagt` | `Angeklagte` | 432 | review: merge |
-| `gestützt` | `stützen` | 432 | review: merge |
-| `scheisse` | `Scheiße` | 432 | review: merge |
+| `rausgekommen` | `rauskommen` | 459 | review: merge |
+| `technik` | `Technik` | 526 | review: merge |
+| `Hauf` | `Haufen` | 184 | review: merge |
+| `Schütte` | `schütten` | 406 | review: merge |
+| `Toben` | `toben` | 391 | review: merge |
+| `eingelassen` | `einlassen` | 434 | review: merge |
+| `gestützt` | `stützen` | 268 | review: merge |
+| `scheisse` | `Scheiße` | 518 | review: merge |
 | `wusstest` | `wissen` | 432 | review: merge |
-| `Finanzinstitute` | `Finanzinstitut` | 431 | review: merge |
-| `Paß` | `Pass` | 431 | review: merge |
-| `mattiert` | `mattieren` | 431 | review: merge |
-| `wertgeschätzt` | `wertschätzen` | 431 | review: merge |
-| `Falsche` | `falsch` | 430 | review: merge |
-| `Parabene` | `Paraben` | 430 | review: merge |
-| `aufjedenfall` | `auf jeden Fall` | 430 | review: merge |
-| `edelstahl` | `Edelstahl` | 430 | review: merge |
-| `einsetzend` | `einsetzen` | 430 | review: merge |
+| `Finanzinstitute` | `Finanzinstitut` | 248 | review: merge |
+| `Paß` | `Pass` | 506 | review: merge |
+| `mattiert` | `mattieren` | 291 | review: merge |
+| `wertgeschätzt` | `wertschätzen` | 424 | review: merge |
+| `Falsche` | `falsch` | 978 | review: merge |
+| `Parabene` | `Paraben` | 437 | review: merge |
+| `aufjedenfall` | `auf jeden Fall` | 389 | review: merge |
+| `edelstahl` | `Edelstahl` | 429 | review: merge |
+| `einsetzend` | `einsetzen` | 297 | review: merge |
 | `marketing` | `Marketing` | 430 | review: merge |
-| `miteinbezogen` | `miteinbeziehen` | 430 | review: merge |
+| `miteinbezogen` | `miteinbeziehen` | 419 | review: merge |
 | `Fabrikate` | `Fabrikat` | 429 | review: merge |
 | `Hierunter` | `hierunter` | 429 | review: merge |
-| `brand` | `Brand` | 429 | review: merge |
-| `gelaufen` | `laufen` | 429 | review: merge |
-| `verortet` | `verorten` | 429 | review: merge |
-| `Affiliat` | `Affiliate` | 428 | review: merge |
-| `Fak` | `Fake` | 428 | review: merge |
-| `Füll` | `füllen` | 428 | review: merge |
-| `Psychopathen` | `Psychopath` | 428 | review: merge |
-| `Bildende` | `bilden` | 427 | review: merge |
-| `Glasflächen` | `Glasfläche` | 427 | review: merge |
-| `Bewahr` | `bewahren` | 426 | review: merge |
-| `Abhebe` | `abheben` | 425 | review: merge |
-| `Dicht` | `dicht` | 425 | review: merge |
-| `Evangelien` | `Evangelium` | 425 | review: merge |
-| `Privat` | `privat` | 425 | review: merge |
-| `Vegetarisch` | `vegetarisch` | 425 | review: merge |
+| `brand` | `Brand` | 399 | review: merge |
+| `gelaufen` | `laufen` | 312 | review: merge |
+| `Affiliat` | `Affiliate` | 1,316 | review: merge |
+| `Fak` | `Fake` | 141 | review: merge |
+| `Füll` | `füllen` | 283 | review: merge |
+| `Psychopathen` | `Psychopath` | 442 | review: merge |
+| `Bildende` | `bilden` | 273 | review: merge |
+| `Bewahr` | `bewahren` | 382 | review: merge |
+| `Dicht` | `dicht` | 639 | review: merge |
+| `Privat` | `privat` | 266 | review: merge |
+| `Vegetarisch` | `vegetarisch` | 409 | review: merge |
 | `berhaupt` | `überhaupt` | 425 | review: merge |
-| `bestrichen` | `bestreichen` | 425 | review: merge |
-| `Speis` | `Speise` | 424 | review: merge |
-| `appliziert` | `applizieren` | 424 | review: merge |
-| `zubehör` | `Zubehör` | 424 | review: merge |
-| `Über` | `über` | 424 | review: merge |
-| `Blutergüsse` | `Bluterguss` | 423 | review: merge |
+| `bestrichen` | `bestreichen` | 405 | review: merge |
+| `gefestigt` | `festigen` | 305 | review: merge |
+| `Speis` | `Speise` | 435 | review: merge |
+| `appliziert` | `applizieren` | 422 | review: merge |
+| `zubehör` | `Zubehör` | 429 | review: merge |
+| `Blutergüsse` | `Bluterguss` | 380 | review: merge |
 | `Familieim` | `Familie` | 423 | review: merge |
-| `Geb` | `geboren` | 423 | review: merge |
-| `Vs` | `versus` | 423 | review: merge |
-| `beschieden` | `bescheiden` | 423 | review: merge |
-| `verpackung` | `Verpackung` | 423 | review: merge |
-| `wurd` | `werden` | 423 | review: merge |
-| `Interessanterweise` | `interessanterweise` | 422 | review: merge |
-| `fnf` | `fünf` | 422 | review: merge |
-| `naturnahe` | `naturnah` | 422 | review: merge |
-| `roulette` | `Roulette` | 422 | review: merge |
-| `verletzten` | `verletzen` | 422 | review: merge |
-| `vorgenannten` | `vorgenannt` | 422 | review: merge |
-| `Quell` | `Quelle` | 421 | review: merge |
-| `Verfolge` | `verfolgen` | 421 | review: merge |
-| `hinzubekommen` | `hinbekommen` | 421 | review: merge |
-| `hochglanz` | `Hochglanz` | 421 | review: merge |
-| `vertrag` | `Vertrag` | 421 | review: merge |
+| `Geb` | `geboren` | 462 | review: merge |
+| `Russin` | `Russe` | 414 | review: merge |
+| `Vs` | `versus` | 451 | review: merge |
+| `beschieden` | `bescheiden` | 418 | review: merge |
+| `verpackung` | `Verpackung` | 411 | review: merge |
+| `wurd` | `werden` | 422 | review: merge |
+| `Telegraph` | `Telegraf` | 368 | review: merge |
+| `fnf` | `fünf` | 423 | review: merge |
+| `roulette` | `Roulette` | 738 | review: merge |
+| `verletzten` | `verletzen` | 92 | review: merge |
+| `vorgenannten` | `vorgenannt` | 64 | review: merge |
+| `hinzubekommen` | `hinbekommen` | 117 | review: merge |
+| `hochglanz` | `Hochglanz` | 415 | review: merge |
+| `vertrag` | `Vertrag` | 396 | review: merge |
 | `zurueck` | `zurück` | 421 | review: merge |
-| `aufgegeben` | `aufgeben` | 420 | review: merge |
-| `cookies` | `Cookie` | 420 | review: merge |
-| `eingepflegt` | `einpflegen` | 420 | review: merge |
-| `geschmiedet` | `schmieden` | 420 | review: merge |
-| `Knacken` | `knacken` | 419 | review: merge |
-| `Pdf` | `PDF` | 419 | review: merge |
-| `gespeichert` | `speichern` | 419 | review: merge |
-| `kostüm` | `Kostüm` | 419 | review: merge |
-| `seufz` | `seufzen` | 419 | review: merge |
-| `sonntag` | `Sonntag` | 419 | review: merge |
-| `tip` | `Tipp` | 419 | review: merge |
-| `Offizielle` | `offiziell` | 418 | review: merge |
+| `aufgegeben` | `aufgeben` | 423 | review: merge |
+| `cookies` | `Cookie` | 62 | review: merge |
+| `eingepflegt` | `einpflegen` | 416 | review: merge |
+| `geschmiedet` | `schmieden` | 305 | review: merge |
+| `Knacken` | `knacken` | 424 | review: merge |
+| `Pdf` | `PDF` | 416 | review: merge |
+| `florierend` | `florieren` | 420 | review: merge |
+| `gespeichert` | `speichern` | 480 | review: merge |
+| `kostüm` | `Kostüm` | 447 | review: merge |
+| `seufz` | `seufzen` | 428 | review: merge |
+| `sonntag` | `Sonntag` | 415 | review: merge |
+| `tip` | `Tipp` | 421 | review: merge |
 | `elektr` | `elektrisch` | 418 | review: merge |
-| `hauptsache` | `Hauptsache` | 418 | review: merge |
 | `zugeführt` | `zuführen` | 418 | review: merge |
 | `Berühmt` | `berühmt` | 417 | review: merge |
-| `grösst` | `groß` | 417 | review: merge |
-| `hufig` | `häufig` | 417 | review: merge |
+| `Em` | `EM` | 455 | review: merge |
+| `grösst` | `groß` | 580 | review: merge |
+| `hufig` | `häufig` | 477 | review: merge |
 | `mai` | `Mai` | 417 | review: merge |
-| `park` | `Park` | 417 | review: merge |
-| `Deg` | `Degen` | 416 | review: merge |
-| `Erinnern` | `erinnern` | 416 | review: merge |
-| `Spazierengehe` | `spazierengehen` | 416 | review: merge |
+| `park` | `Park` | 366 | review: merge |
+| `Deg` | `Degen` | 448 | review: merge |
+| `Erinnern` | `erinnern` | 62 | review: merge |
+| `Spazierengehe` | `spazieren gehen` | 432 | review: merge |
 | `angedeutet` | `andeuten` | 416 | review: merge |
-| `befassten` | `sich befassen` | 416 | review: merge |
-| `beschleunigt` | `beschleunigen` | 416 | review: merge |
-| `bewegung` | `Bewegung` | 416 | review: merge |
-| `einzuloggen` | `einloggen` | 416 | review: merge |
-| `sekunden` | `Sekunde` | 416 | review: merge |
-| `visualisiert` | `visualisieren` | 416 | review: merge |
-| `Erlerne` | `erlernen` | 415 | review: merge |
-| `Psycholog` | `Psychologe` | 415 | review: merge |
-| `Selbstständiger` | `Selbstständige` | 415 | review: merge |
-| `geschmack` | `Geschmack` | 415 | review: merge |
-| `vorlage` | `Vorlage` | 415 | review: merge |
-| `Rechtsextrem` | `rechtsextrem` | 414 | review: merge |
-| `dauer` | `Dauer` | 414 | review: merge |
+| `beschleunigt` | `beschleunigen` | 427 | review: merge |
+| `bewegung` | `Bewegung` | 391 | review: merge |
+| `einzuloggen` | `einloggen` | 349 | review: merge |
+| `Psycholog` | `Psychologe` | 92 | review: merge |
+| `Selbstständiger` | `Selbstständige` | 275 | review: merge |
+| `geschmack` | `Geschmack` | 406 | review: merge |
+| `vorlage` | `Vorlage` | 436 | review: merge |
 | `firma` | `Firma` | 414 | review: merge |
-| `ih` | `ihr` | 414 | review: merge |
-| `versierten` | `versiert` | 414 | review: merge |
-| `zeichen` | `Zeichen` | 414 | review: merge |
-| `sicherzugehen` | `sichergehen` | 413 | review: merge |
-| `werbeflächen` | `Werbefläche` | 413 | review: merge |
+| `versierten` | `versiert` | 101 | review: merge |
+| `zeichen` | `Zeichen` | 381 | review: merge |
+| `sicherzugehen` | `sichergehen` | 414 | review: merge |
 | `Entsprechende` | `entsprechend` | 412 | review: merge |
 | `Feucht` | `feucht` | 412 | review: merge |
-| `Gallerie` | `Galerie` | 412 | review: merge |
 | `lampe` | `Lampe` | 412 | review: merge |
-| `samstag` | `Samstag` | 412 | review: merge |
+| `samstag` | `Samstag` | 429 | review: merge |
 | `stehts` | `stets` | 412 | review: merge |
-| `vorallem` | `vor allem` | 412 | review: merge |
-| `Unbeschadet` | `unbeschadet` | 411 | review: merge |
-| `angesammelt` | `ansammeln` | 411 | review: merge |
+| `vorallem` | `vor allem` | 674 | review: merge |
+| `angesammelt` | `ansammeln` | 301 | review: merge |
+| `auserwählt` | `auserwählen` | 407 | review: merge |
 | `ARTIKEL` | `Artikel` | 410 | review: merge |
-| `Antifaschistische` | `antifaschistisch` | 410 | review: merge |
-| `Wett` | `wettmachen` | 410 | review: merge |
-| `begünstigt` | `begünstigen` | 410 | review: merge |
-| `bescheidene` | `bescheiden` | 410 | review: merge |
-| `erzeugt` | `erzeugen` | 410 | review: merge |
-| `gewährt` | `gewähren` | 410 | review: merge |
-| `Hochladen` | `hochladen` | 409 | review: merge |
-| `bestell` | `bestellen` | 409 | review: merge |
-| `geschenkt` | `schenken` | 409 | review: merge |
-| `hervorgerufen` | `hervorrufen` | 409 | review: merge |
-| `hälst` | `halten` | 409 | review: merge |
-| `lern` | `lernen` | 409 | review: merge |
-| `minute` | `Minute` | 409 | review: merge |
-| `upgrade` | `Upgrade` | 409 | review: merge |
-| `Kaufmännische` | `kaufmännisch` | 408 | review: merge |
-| `kuchen` | `Kuchen` | 408 | review: merge |
-| `lage` | `Lage` | 408 | review: merge |
-| `BHs` | `BH` | 407 | review: merge |
-| `FreundIn` | `Freundin` | 407 | review: merge |
+| `Antifaschistische` | `antifaschistisch` | 391 | review: merge |
+| `Wett` | `wettmachen` | 442 | review: merge |
+| `begünstigt` | `begünstigen` | 388 | review: merge |
+| `erzeugt` | `erzeugen` | 269 | review: merge |
+| `gewährt` | `gewähren` | 91 | review: merge |
+| `bestell` | `bestellen` | 209 | review: merge |
+| `geschenkt` | `schenken` | 425 | review: merge |
+| `hervorgerufen` | `hervorrufen` | 410 | review: merge |
+| `hälst` | `halten` | 257 | review: merge |
+| `lern` | `lernen` | 398 | review: merge |
+| `minute` | `Minute` | 1,816 | review: merge |
+| `upgrade` | `Upgrade` | 498 | review: merge |
+| `Kaufmännische` | `kaufmännisch` | 260 | review: merge |
+| `kuchen` | `Kuchen` | 634 | review: merge |
+| `lage` | `Lage` | 543 | review: merge |
+| `BHs` | `BH` | 83 | review: merge |
 | `abgeschnitten` | `abschneiden` | 407 | review: merge |
-| `fermentiert` | `fermentieren` | 407 | review: merge |
+| `fermentiert` | `fermentieren` | 471 | review: merge |
 | `nachhinein` | `Nachhinein` | 407 | review: merge |
-| `Bestimmte` | `bestimmt` | 406 | review: merge |
-| `Chatt` | `chatten` | 406 | review: merge |
-| `Ergonomisch` | `ergonomisch` | 406 | review: merge |
-| `Vorraus` | `Voraus` | 406 | review: merge |
-| `Weblinks` | `Weblink` | 406 | review: merge |
-| `gelingend` | `gelingen` | 406 | review: merge |
-| `kampf` | `Kampf` | 406 | review: merge |
-| `modifiziert` | `modifizieren` | 406 | review: merge |
-| `nachrichten` | `Nachrichten` | 406 | review: merge |
-| `nr` | `Nummer` | 406 | review: merge |
-| `pornofilm` | `Pornofilm` | 406 | review: merge |
-| `stattgefunden` | `stattfinden` | 406 | review: merge |
-| `verein` | `Verein` | 406 | review: merge |
-| `bestellung` | `Bestellung` | 405 | review: merge |
-| `frh` | `früh` | 405 | review: merge |
-| `Anomali` | `Anomalie` | 404 | review: merge |
-| `Challeng` | `Challenge` | 404 | review: merge |
-| `Murr` | `murren` | 404 | review: merge |
-| `abspritz` | `abspritzen` | 404 | review: merge |
-| `prozent` | `Prozent` | 404 | review: merge |
-| `schaff` | `schaffen` | 404 | review: merge |
-| `Rubbellose` | `Rubbellos` | 403 | review: merge |
-| `Verkleben` | `verkleben` | 403 | review: merge |
-| `eingeschüchtert` | `einschüchtern` | 403 | review: merge |
-| `fÜr` | `für` | 403 | review: merge |
-| `gesundheit` | `Gesundheit` | 403 | review: merge |
-| `mittag` | `Mittag` | 403 | review: merge |
-| `Effizient` | `effizient` | 402 | review: merge |
-| `Erinner` | `erinnern` | 402 | review: merge |
-| `Mißbrauch` | `Missbrauch` | 402 | review: merge |
-| `Wenigste` | `wenig` | 402 | review: merge |
-| `angehäuft` | `anhäufen` | 402 | review: merge |
-| `angereist` | `anreisen` | 402 | review: merge |
-| `merkur` | `Merkur` | 402 | review: merge |
-| `vordefinierte` | `vordefiniert` | 402 | review: merge |
-| `Hautirritationen` | `Hautirritation` | 401 | review: merge |
+| `Bestimmte` | `bestimmt` | 91 | review: merge |
+| `Chatt` | `chatten` | 169 | review: merge |
+| `Ergonomisch` | `ergonomisch` | 405 | review: merge |
+| `Vorraus` | `voraus` | 408 | review: merge |
+| `Weblinks` | `Weblink` | 256 | review: merge |
+| `gelingend` | `gelingen` | 377 | review: merge |
+| `kampf` | `Kampf` | 408 | review: merge |
+| `modifiziert` | `modifizieren` | 260 | review: merge |
+| `nachrichten` | `Nachrichten` | 221 | review: merge |
+| `nr` | `Nummer` | 339 | review: merge |
+| `pornofilm` | `Pornofilm` | 511 | review: merge |
+| `verein` | `Verein` | 400 | review: merge |
+| `bestellung` | `Bestellung` | 418 | review: merge |
+| `frh` | `früh` | 407 | review: merge |
+| `Anomali` | `Anomalie` | 512 | review: merge |
+| `Challeng` | `Challenge` | 180 | review: merge |
+| `Murr` | `murren` | 234 | review: merge |
+| `prozent` | `Prozent` | 403 | review: merge |
+| `schaff` | `schaffen` | 442 | review: merge |
+| `Rubbellose` | `Rubbellos` | 446 | review: merge |
+| `Verkleben` | `verkleben` | 405 | review: merge |
+| `fÜr` | `für` | 398 | review: merge |
+| `gesundheit` | `Gesundheit` | 404 | review: merge |
+| `mittag` | `Mittag` | 402 | review: merge |
+| `Effizient` | `effizient` | 404 | review: merge |
+| `Mißbrauch` | `Missbrauch` | 428 | review: merge |
+| `Wenigste` | `wenig` | 401 | review: merge |
+| `angehäuft` | `anhäufen` | 77 | review: merge |
+| `angereist` | `anreisen` | 110 | review: merge |
+| `merkur` | `Merkur` | 399 | review: merge |
+| `vordefinierte` | `vordefiniert` | 235 | review: merge |
 | `Vorteilhaft` | `vorteilhaft` | 401 | review: merge |
-| `größen` | `Größe` | 401 | review: merge |
-| `heranzuziehen` | `heranziehen` | 401 | review: merge |
-| `individualisierte` | `individualisieren` | 401 | review: merge |
-| `maß` | `Maß` | 401 | review: merge |
-| `wahrscheinlicher` | `wahrscheinlich` | 401 | review: merge |
-| `zugreifend` | `zugreifen` | 401 | review: merge |
-| `Bange` | `bange` | 400 | review: merge |
-| `Eiweiss` | `Eiweiß` | 400 | review: merge |
-| `Erwähnenswert` | `erwähnenswert` | 400 | review: merge |
-| `Primär` | `primär` | 400 | review: merge |
-| `austretend` | `austreten` | 400 | review: merge |
+| `größen` | `Größe` | 464 | review: merge |
+| `heranzuziehen` | `heranziehen` | 409 | review: merge |
+| `maß` | `Maß` | 447 | review: merge |
+| `zugreifend` | `zugreifen` | 403 | review: merge |
+| `Eiweiss` | `Eiweiß` | 442 | review: merge |
+| `Erwähnenswert` | `erwähnenswert` | 372 | review: merge |
+| `Primär` | `primär` | 409 | review: merge |
+| `austretend` | `austreten` | 113 | review: merge |
 | `vibriert` | `vibrieren` | 400 | review: merge |
-| `vol` | `voll` | 400 | review: merge |
 | `Inhaltstoff` | `Inhaltsstoff` | 399 | review: merge |
-| `SUVs` | `SUV` | 399 | review: merge |
-| `anbieter` | `Anbieter` | 399 | review: merge |
-| `Sanft` | `sanft` | 398 | review: merge |
+| `anbieter` | `Anbieter` | 269 | review: merge |
+| `Sanft` | `sanft` | 472 | review: merge |
 | `doofe` | `doof` | 398 | review: merge |
-| `eingescannt` | `einscannen` | 398 | review: merge |
-| `kuratiert` | `kuratieren` | 398 | review: merge |
-| `sähen` | `sehen` | 398 | review: merge |
-| `titelte` | `titeln` | 398 | review: merge |
+| `eingescannt` | `einscannen` | 117 | review: merge |
+| `kuratiert` | `kuratieren` | 346 | review: merge |
+| `sähen` | `sehen` | 108 | review: merge |
 | `Pflanzenextrakte` | `Pflanzenextrakt` | 397 | review: merge |
-| `heist` | `heißen` | 397 | review: merge |
-| `konto` | `Konto` | 397 | review: merge |
-| `Ergänzende` | `ergänzend` | 396 | review: merge |
-| `Mem` | `Meme` | 396 | review: merge |
-| `Osmanische` | `osmanisch` | 396 | review: merge |
-| `Trocke` | `trocken` | 396 | review: merge |
-| `Verschließe` | `verschließen` | 396 | review: merge |
+| `heist` | `heißen` | 399 | review: merge |
+| `konto` | `Konto` | 402 | review: merge |
+| `Mem` | `Meme` | 342 | review: merge |
+| `Osmanische` | `osmanisch` | 413 | review: merge |
+| `Trocke` | `trocken` | 357 | review: merge |
 | `hintern` | `Hintern` | 396 | review: merge |
-| `müll` | `Müll` | 396 | review: merge |
-| `Barrierefrei` | `barrierefrei` | 395 | review: merge |
-| `Querverweise` | `Querverweis` | 395 | review: merge |
-| `Sozialpädagog` | `Sozialpädagoge` | 395 | review: merge |
-| `Wenn` | `wenn` | 395 | review: merge |
-| `erstenmal` | `Mal` | 395 | review: merge |
-| `gelegenheit` | `Gelegenheit` | 395 | review: merge |
-| `spter` | `später` | 395 | review: merge |
-| `dvd` | `DVD` | 394 | review: merge |
-| `heruntergefahren` | `herunterfahren` | 394 | review: merge |
+| `müll` | `Müll` | 398 | review: merge |
+| `Barrierefrei` | `barrierefrei` | 301 | review: merge |
+| `Querverweise` | `Querverweis` | 124 | review: merge |
+| `Wenn` | `wenn` | 703 | review: merge |
+| `fehlgeschlagen` | `fehlschlagen` | 396 | review: merge |
+| `gelegenheit` | `Gelegenheit` | 385 | review: merge |
+| `spter` | `später` | 346 | review: merge |
+| `Flint` | `Flinte` | 520 | review: merge |
+| `dvd` | `DVD` | 406 | review: merge |
 | `registrierung` | `Registrierung` | 394 | review: merge |
-| `verfassten` | `verfassen` | 394 | review: merge |
-| `wald` | `Wald` | 394 | review: merge |
-| `weiterverwendet` | `weiterverwenden` | 394 | review: merge |
-| `Kassenärztliche` | `kassenärztlich` | 393 | review: merge |
-| `Nasch` | `Naschen` | 393 | review: merge |
-| `bewahrheitet` | `sich bewahrheiten` | 393 | review: merge |
-| `machend` | `machen` | 393 | review: merge |
-| `werk` | `Werk` | 393 | review: merge |
-| `Flüchtlingsunterkünfte` | `Flüchtlingsunterkunft` | 392 | review: merge |
-| `Intensive` | `intensiv` | 392 | review: merge |
-| `Werfen` | `werfen` | 392 | review: merge |
-| `beleuchtung` | `Beleuchtung` | 392 | review: merge |
-| `bemehlten` | `bemehlen` | 392 | review: merge |
-| `mutt` | `Mutter` | 392 | review: merge |
-| `nutzerfreundlicher` | `nutzerfreundlich` | 392 | review: merge |
-| `rechten` | `recht` | 392 | review: merge |
-| `Blockieren` | `blockieren` | 391 | review: merge |
-| `MWSt` | `Mehrwertsteuer` | 391 | review: merge |
-| `Süss` | `süß` | 391 | review: merge |
-| `ergebnis` | `Ergebnis` | 391 | review: merge |
-| `papier` | `Papier` | 391 | review: merge |
-| `Tätige` | `tätigen` | 390 | review: merge |
-| `bericht` | `Bericht` | 390 | review: merge |
-| `erde` | `Erde` | 390 | review: merge |
-| `kaffee` | `Kaffee` | 390 | review: merge |
+| `wald` | `Wald` | 432 | review: merge |
+| `Scheitern` | `scheitern` | 393 | review: merge |
+| `machend` | `machen` | 297 | review: merge |
+| `werk` | `Werk` | 394 | review: merge |
+| `Intensive` | `intensiv` | 291 | review: merge |
+| `beleuchtung` | `Beleuchtung` | 391 | review: merge |
+| `bemehlten` | `bemehlen` | 92 | review: merge |
+| `Blockieren` | `blockieren` | 104 | review: merge |
+| `MWSt` | `Mehrwertsteuer` | 392 | review: merge |
+| `Süss` | `süß` | 183 | review: merge |
+| `ergebnis` | `Ergebnis` | 563 | review: merge |
+| `papier` | `Papier` | 477 | review: merge |
+| `Tätige` | `tätig` | 381 | review: merge |
+| `Tüv` | `TÜV` | 390 | review: merge |
+| `bericht` | `Bericht` | 459 | review: merge |
+| `erde` | `Erde` | 360 | review: merge |
+| `kaffee` | `Kaffee` | 398 | review: merge |
+| `leerstehend` | `leerstehen` | 330 | review: merge |
 | `unterbrochen` | `unterbrechen` | 390 | review: merge |
-| `Antragsstellung` | `Antragstellung` | 389 | review: merge |
-| `Ausdrücken` | `ausdrücken` | 389 | review: merge |
-| `Singleborse` | `Singlebörse` | 389 | review: merge |
-| `Domän` | `Domäne` | 388 | review: merge |
-| `hippen` | `hip` | 388 | review: merge |
-| `Innehalte` | `innehalten` | 387 | review: merge |
-| `einzigste` | `einzig` | 387 | review: merge |
-| `hygienischen` | `hygienisch` | 387 | review: merge |
-| `meer` | `Meer` | 387 | review: merge |
-| `paket` | `Paket` | 387 | review: merge |
-| `stress` | `Stress` | 387 | review: merge |
-| `umrissen` | `umreißen` | 387 | review: merge |
-| `balkon` | `Balkon` | 386 | review: merge |
-| `freitag` | `Freitag` | 386 | review: merge |
-| `gegensatz` | `Gegensatz` | 386 | review: merge |
-| `sep` | `September` | 386 | review: merge |
-| `Hellblau` | `hellblau` | 385 | review: merge |
-| `Unsicher` | `unsicher` | 385 | review: merge |
-| `mitzuführen` | `mitführen` | 385 | review: merge |
-| `ball` | `Ball` | 384 | review: merge |
+| `Antragsstellung` | `Antragstellung` | 408 | review: merge |
+| `Singleborse` | `Singlebörse` | 406 | review: merge |
+| `Innehalte` | `innehalten` | 272 | review: merge |
+| `einzigste` | `einzig` | 214 | review: merge |
+| `hygienischen` | `hygienisch` | 269 | review: merge |
+| `meer` | `Meer` | 396 | review: merge |
+| `paket` | `Paket` | 373 | review: merge |
+| `stress` | `Stress` | 383 | review: merge |
+| `umrissen` | `umreißen` | 404 | review: merge |
+| `balkon` | `Balkon` | 381 | review: merge |
+| `freitag` | `Freitag` | 377 | review: merge |
+| `gegensatz` | `Gegensatz` | 385 | review: merge |
+| `sep` | `September` | 469 | review: merge |
+| `Hellblau` | `hellblau` | 388 | review: merge |
+| `Unsicher` | `unsicher` | 389 | review: merge |
+| `ball` | `Ball` | 408 | review: merge |
 | `beigeordnet` | `Beigeordnete` | 384 | review: merge |
-| `fabrik` | `Fabrik` | 384 | review: merge |
-| `gespräch` | `Gespräch` | 384 | review: merge |
-| `Fa` | `Firma` | 383 | review: merge |
-| `grossen` | `groß` | 383 | review: merge |
-| `smartphon` | `Smartphone` | 383 | review: merge |
-| `technologie` | `Technologie` | 383 | review: merge |
-| `Wirre` | `wirr` | 382 | review: merge |
+| `fabrik` | `Fabrik` | 389 | review: merge |
+| `gespräch` | `Gespräch` | 379 | review: merge |
+| `Fa` | `Firma` | 371 | review: merge |
+| `grossen` | `groß` | 123 | review: merge |
+| `smartphon` | `Smartphone` | 122 | review: merge |
+| `technologie` | `Technologie` | 424 | review: merge |
 | `jobs` | `Job` | 382 | review: merge |
 | `reisst` | `reißen` | 382 | review: merge |
-| `schränkt` | `einschränken` | 382 | review: merge |
-| `stick` | `Stick` | 382 | review: merge |
-| `verstossen` | `verstoßen` | 382 | review: merge |
-| `Kahl` | `kahl` | 381 | review: merge |
-| `Luch` | `Luchs` | 381 | review: merge |
-| `akzeptiert` | `akzeptieren` | 381 | review: merge |
-| `gerettet` | `retten` | 381 | review: merge |
+| `stick` | `Stick` | 351 | review: merge |
+| `verstossen` | `verstoßen` | 375 | review: merge |
+| `Kahl` | `kahl` | 368 | review: merge |
+| `Luch` | `Luchs` | 333 | review: merge |
+| `akzeptiert` | `akzeptieren` | 376 | review: merge |
+| `gerettet` | `retten` | 452 | review: merge |
 | `herangetragen` | `herantragen` | 381 | review: merge |
-| `nebensachlich` | `nebensächlich` | 381 | review: merge |
-| `streamt` | `streamen` | 381 | review: merge |
-| `Ausbleibe` | `ausbleiben` | 380 | review: merge |
+| `nebensachlich` | `nebensächlich` | 357 | review: merge |
+| `streamt` | `streamen` | 380 | review: merge |
+| `Ausbleibe` | `ausbleiben` | 322 | review: merge |
 | `aufgezeichnet` | `aufzeichnen` | 380 | review: merge |
-| `ecke` | `Ecke` | 380 | review: merge |
+| `ecke` | `Ecke` | 376 | review: merge |
 | `eingeklemmt` | `einklemmen` | 380 | review: merge |
-| `verantwortungsbewussten` | `verantwortungsbewusst` | 380 | review: merge |
-| `Anwende` | `anwenden` | 379 | review: merge |
-| `Sechste` | `sechste` | 379 | review: merge |
-| `datenblatt` | `Datenblatt` | 379 | review: merge |
-| `herstellung` | `Herstellung` | 379 | review: merge |
-| `sehbehinderte` | `sehbehindert` | 379 | review: merge |
-| `sekundar` | `sekundär` | 379 | review: merge |
-| `metall` | `Metall` | 378 | review: merge |
-| `neig` | `neigen` | 378 | review: merge |
-| `waehrend` | `während` | 378 | review: merge |
-| `Abspritz` | `abspritzen` | 377 | review: merge |
-| `Nachschlage` | `nachschlagen` | 377 | review: merge |
-| `Ultras` | `Ultra` | 377 | review: merge |
-| `befragt` | `Befragte` | 377 | review: merge |
-| `brief` | `Brief` | 377 | review: merge |
-| `gewinnbringen` | `gewinnbringend` | 377 | review: merge |
-| `Christliche` | `christlich` | 376 | review: merge |
-| `Fer` | `fern` | 376 | review: merge |
-| `Glck` | `Glück` | 376 | review: merge |
-| `Hierüber` | `hierüber` | 376 | review: merge |
-| `berg` | `Berg` | 376 | review: merge |
-| `geschossen` | `schießen` | 376 | review: merge |
+| `verantwortungsbewussten` | `verantwortungsbewusst` | 271 | review: merge |
+| `Anwende` | `anwenden` | 68 | review: merge |
+| `Sechste` | `sechste` | 912 | review: merge |
+| `herstellung` | `Herstellung` | 378 | review: merge |
+| `sehbehinderte` | `sehbehindert` | 116 | review: merge |
+| `sekundar` | `sekundär` | 343 | review: merge |
+| `metall` | `Metall` | 381 | review: merge |
+| `neig` | `neigen` | 288 | review: merge |
+| `waehrend` | `während` | 381 | review: merge |
+| `Abspritz` | `abspritzen` | 117 | review: merge |
+| `Nachschlage` | `nachschlagen` | 358 | review: merge |
+| `befragt` | `Befragte` | 233 | review: merge |
+| `brief` | `Brief` | 363 | review: merge |
+| `gewinnbringen` | `gewinnbringend` | 88 | review: merge |
+| `Christliche` | `christlich` | 111 | review: merge |
+| `Glck` | `Glück` | 377 | review: merge |
+| `Hierüber` | `hierüber` | 375 | review: merge |
+| `berg` | `Berg` | 279 | review: merge |
+| `geschossen` | `schießen` | 377 | review: merge |
 | `teilzuhaben` | `teilhaben` | 376 | review: merge |
-| `vorkommend` | `vorkommen` | 376 | review: merge |
-| `zurückzulegen` | `zurücklegen` | 376 | review: merge |
-| `Blütenstände` | `Blütenstand` | 375 | review: merge |
-| `Brownies` | `Brownie` | 375 | review: merge |
-| `Dateianhänge` | `Dateianhang` | 375 | review: merge |
-| `Druckerzeugnisse` | `Druckerzeugnis` | 375 | review: merge |
-| `bemerkenswerte` | `bemerkenswert` | 375 | review: merge |
-| `ideen` | `Idee` | 375 | review: merge |
-| `Überzeuge` | `überzeugen` | 375 | review: merge |
+| `vorkommend` | `vorkommen` | 533 | review: merge |
+| `zurückzulegen` | `zurücklegen` | 373 | review: merge |
+| `Brownies` | `Brownie` | 335 | review: merge |
+| `ideen` | `Idee` | 1,006 | review: merge |
 | `Frühe` | `früh` | 374 | review: merge |
-| `Hooligans` | `Hooligan` | 374 | review: merge |
-| `Umsteige` | `umsteigen` | 374 | review: merge |
-| `kerl` | `Kerl` | 374 | review: merge |
-| `verringert` | `verringern` | 374 | review: merge |
+| `Hooligans` | `Hooligan` | 236 | review: merge |
+| `Umsteige` | `umsteigen` | 605 | review: merge |
+| `kerl` | `Kerl` | 370 | review: merge |
+| `verringert` | `verringern` | 368 | review: merge |
 | `Gebrauchte` | `gebraucht` | 373 | review: merge |
-| `Mysteri` | `Mysterium` | 373 | review: merge |
-| `Philosophische` | `philosophisch` | 373 | review: merge |
-| `Sextreffe` | `Sextreffen` | 373 | review: merge |
-| `anschluss` | `Anschluss` | 373 | review: merge |
-| `events` | `Event` | 373 | review: merge |
-| `gaaaanz` | `ganz` | 373 | review: merge |
-| `glitzert` | `glitzern` | 373 | review: merge |
-| `lter` | `alt` | 373 | review: merge |
-| `sprach` | `Sprache` | 373 | review: merge |
-| `verarbeitung` | `Verarbeitung` | 373 | review: merge |
-| `verlinkter` | `verlinken` | 373 | review: merge |
-| `Ablege` | `ablegen` | 372 | review: merge |
-| `Arbeitnehmende` | `Arbeitnehmer` | 372 | review: merge |
-| `Ausschluß` | `Ausschluss` | 372 | review: merge |
-| `fahrzeug` | `Fahrzeug` | 372 | review: merge |
-| `gesetz` | `Gesetz` | 372 | review: merge |
-| `kindgerechten` | `kindgerecht` | 372 | review: merge |
-| `Abg` | `Abgeordnete` | 371 | review: merge |
-| `Stör` | `stören` | 371 | review: merge |
-| `Vorbeigehe` | `vorbeigehen` | 371 | review: merge |
-| `badezimmer` | `Badezimmer` | 371 | review: merge |
-| `brave` | `brav` | 371 | review: merge |
-| `erreichend` | `erreichen` | 371 | review: merge |
-| `ingesamt` | `insgesamt` | 371 | review: merge |
+| `Mysteri` | `Mysterium` | 384 | review: merge |
+| `anschluss` | `Anschluss` | 389 | review: merge |
+| `events` | `Event` | 363 | review: merge |
+| `gaaaanz` | `ganz` | 366 | review: merge |
+| `glitzert` | `glitzern` | 356 | review: merge |
+| `lter` | `alt` | 349 | review: merge |
+| `sprach` | `Sprache` | 267 | review: merge |
+| `verarbeitung` | `Verarbeitung` | 375 | review: merge |
+| `Ablege` | `ablegen` | 121 | review: merge |
+| `Arbeitnehmende` | `Arbeitnehmer` | 381 | review: merge |
+| `Ausschluß` | `Ausschluss` | 453 | review: merge |
+| `fahrzeug` | `Fahrzeug` | 406 | review: merge |
+| `gesetz` | `Gesetz` | 333 | review: merge |
+| `kindgerechten` | `kindgerecht` | 153 | review: merge |
+| `Abg` | `Abgeordnete` | 373 | review: merge |
+| `Vorbeigehe` | `vorbeigehen` | 375 | review: merge |
+| `brave` | `brav` | 306 | review: merge |
+| `erreichend` | `erreichen` | 248 | review: merge |
+| `ingesamt` | `insgesamt` | 379 | review: merge |
 | `seeehr` | `sehr` | 371 | review: merge |
-| `spezial` | `speziell` | 371 | review: merge |
-| `vorneherein` | `vornherein` | 371 | review: merge |
-| `Atmungsaktiv` | `atmungsaktiv` | 370 | review: merge |
-| `Intern` | `intern` | 370 | review: merge |
-| `Profiteure` | `Profiteur` | 370 | review: merge |
-| `firmiert` | `firmieren` | 370 | review: merge |
-| `gebloggt` | `bloggen` | 370 | review: merge |
-| `rutsch` | `rutschen` | 370 | review: merge |
-| `tanz` | `tanzen` | 370 | review: merge |
-| `Erweiter` | `erweitern` | 369 | review: merge |
-| `Installiere` | `installieren` | 369 | review: merge |
-| `Op` | `Operation` | 369 | review: merge |
-| `netzwerk` | `Netzwerk` | 369 | review: merge |
-| `systems` | `System` | 369 | review: merge |
-| `teppich` | `Teppich` | 369 | review: merge |
-| `Dt` | `deutsch` | 368 | review: merge |
-| `Langweilig` | `langweilig` | 368 | review: merge |
-| `entsandt` | `entsenden` | 368 | review: merge |
-| `gehegt` | `hegen` | 368 | review: merge |
-| `roulett` | `Roulette` | 368 | review: merge |
-| `Akademische` | `akademisch` | 367 | review: merge |
-| `Baß` | `Bass` | 367 | review: merge |
-| `Erhitz` | `erhitzen` | 367 | review: merge |
-| `Koenig` | `König` | 367 | review: merge |
-| `ausgelö` | `auslösen` | 367 | review: merge |
-| `einladungskarten` | `Einladungskarte` | 367 | review: merge |
-| `ti` | `Tier` | 367 | review: merge |
-| `Meditier` | `meditieren` | 366 | review: merge |
-| `Universelle` | `universell` | 366 | review: merge |
-| `Zeitlos` | `zeitlos` | 366 | review: merge |
-| `blut` | `Blut` | 366 | review: merge |
+| `spezial` | `speziell` | 288 | review: merge |
+| `vorneherein` | `von vornherein` | 371 | review: merge |
+| `Atmungsaktiv` | `atmungsaktiv` | 186 | review: merge |
+| `Profiteure` | `Profiteur` | 349 | review: merge |
+| `gebloggt` | `bloggen` | 90 | review: merge |
+| `rutsch` | `rutschen` | 202 | review: merge |
+| `tanz` | `tanzen` | 241 | review: merge |
+| `Büffet` | `Buffet` | 390 | review: merge |
+| `Erweiter` | `erweitern` | 356 | review: merge |
+| `Op` | `Operation` | 389 | review: merge |
+| `netzwerk` | `Netzwerk` | 395 | review: merge |
+| `systems` | `System` | 414 | review: merge |
+| `teppich` | `Teppich` | 366 | review: merge |
+| `Langweilig` | `langweilig` | 77 | review: merge |
+| `gehegt` | `hegen` | 133 | review: merge |
+| `Baß` | `Bass` | 1,184 | review: merge |
+| `Erhitz` | `erhitzen` | 83 | review: merge |
+| `Koenig` | `König` | 361 | review: merge |
+| `einladungskarten` | `Einladungskarte` | 273 | review: merge |
+| `ti` | `Tier` | 463 | review: merge |
+| `Meditier` | `meditieren` | 339 | review: merge |
+| `Universelle` | `universell` | 325 | review: merge |
+| `Zeitlos` | `zeitlos` | 84 | review: merge |
+| `blut` | `Blut` | 362 | review: merge |
 | `Fünfte` | `fünfte` | 365 | review: merge |
 | `GELD` | `Geld` | 365 | review: merge |
-| `Grundlegend` | `grundlegend` | 365 | review: merge |
-| `recyceltem` | `recyceln` | 365 | review: merge |
-| `schränken` | `einschränken` | 365 | review: merge |
-| `Forsch` | `forschen` | 364 | review: merge |
-| `Luftfeucht` | `Luftfeuchte` | 364 | review: merge |
-| `Sera` | `Serum` | 364 | review: merge |
-| `abgesagt` | `absagen` | 363 | review: merge |
-| `angaben` | `Angabe` | 363 | review: merge |
-| `beigesteuert` | `beisteuern` | 363 | review: merge |
-| `entstanden` | `entstehen` | 363 | review: merge |
-| `hlt` | `halten` | 363 | review: merge |
-| `Bort` | `Borte` | 362 | review: merge |
-| `Rieg` | `Riege` | 362 | review: merge |
-| `kognitive` | `kognitiv` | 362 | review: merge |
-| `rasante` | `rasant` | 362 | review: merge |
-| `saturn` | `Saturn` | 362 | review: merge |
-| `straße` | `Straße` | 362 | review: merge |
+| `recyceltem` | `recyceln` | 406 | review: merge |
+| `schränken` | `einschränken` | 440 | review: merge |
+| `Sera` | `Serum` | 405 | review: merge |
+| `abgesagt` | `absagen` | 86 | review: merge |
+| `angaben` | `Angabe` | 365 | review: merge |
+| `entstanden` | `entstehen` | 364 | review: merge |
+| `hlt` | `halten` | 362 | review: merge |
+| `Bort` | `Borte` | 375 | review: merge |
+| `rasante` | `rasant` | 229 | review: merge |
+| `straße` | `Straße` | 247 | review: merge |
 | `techn` | `technisch` | 362 | review: merge |
-| `Parcour` | `Parcours` | 361 | review: merge |
-| `Wische` | `wischen` | 361 | review: merge |
-| `Zuschau` | `zuschauen` | 361 | review: merge |
-| `dutzend` | `Dutzend` | 361 | review: merge |
-| `hasste` | `hassen` | 361 | review: merge |
-| `kommunikation` | `Kommunikation` | 361 | review: merge |
-| `schwächelt` | `schwächeln` | 361 | review: merge |
-| `sehnlichst` | `sehnlich` | 361 | review: merge |
-| `tuen` | `tun` | 361 | review: merge |
-| `Bolz` | `bolzen` | 360 | review: merge |
-| `Inh` | `Inhaber` | 360 | review: merge |
+| `Parcour` | `Parcours` | 262 | review: merge |
+| `Zuschau` | `zuschauen` | 405 | review: merge |
+| `dutzend` | `Dutzend` | 1,248 | review: merge |
+| `kommunikation` | `Kommunikation` | 360 | review: merge |
+| `sehnlichst` | `sehnlich` | 364 | review: merge |
+| `tuen` | `tun` | 362 | review: merge |
+| `Bolz` | `bolzen` | 125 | review: merge |
+| `Inh` | `Inhaber` | 386 | review: merge |
 | `JAHRE` | `Jahr` | 360 | review: merge |
-| `Mopped` | `Moped` | 360 | review: merge |
-| `Unbekannt` | `unbekannt` | 360 | review: merge |
-| `beschreibung` | `Beschreibung` | 360 | review: merge |
-| `mißbrauchen` | `missbrauchen` | 360 | review: merge |
-| `transfer` | `Transfer` | 360 | review: merge |
-| `verstanden` | `verstehen` | 360 | review: merge |
-| `wieg` | `wiegen` | 360 | review: merge |
-| `Außergewöhnlich` | `außergewöhnlich` | 359 | review: merge |
-| `Irgendwas` | `irgendwas` | 359 | review: merge |
-| `Problemlos` | `problemlos` | 359 | review: merge |
-| `deal` | `Deal` | 359 | review: merge |
-| `moderne` | `modern` | 359 | review: merge |
-| `ohr` | `Ohr` | 359 | review: merge |
-| `sexualisierte` | `sexualisieren` | 359 | review: merge |
-| `Üben` | `üben` | 359 | review: merge |
-| `Aufgepasst` | `aufpassen` | 358 | review: merge |
+| `Mopped` | `Moped` | 366 | review: merge |
+| `Unbekannt` | `unbekannt` | 637 | review: merge |
+| `beschreibung` | `Beschreibung` | 353 | review: merge |
+| `mißbrauchen` | `missbrauchen` | 330 | review: merge |
+| `transfer` | `Transfer` | 160 | review: merge |
+| `verstanden` | `verstehen` | 356 | review: merge |
+| `Außergewöhnlich` | `außergewöhnlich` | 121 | review: merge |
+| `Irgendwas` | `irgendwas` | 111 | review: merge |
+| `Problemlos` | `problemlos` | 272 | review: merge |
+| `deal` | `Deal` | 381 | review: merge |
+| `moderne` | `modern` | 552 | review: merge |
+| `ohr` | `Ohr` | 382 | review: merge |
+| `Üben` | `üben` | 204 | review: merge |
+| `Aufgepasst` | `aufpassen` | 219 | review: merge |
 | `Aufkleben` | `aufkleben` | 358 | review: merge |
-| `geburt` | `Geburt` | 358 | review: merge |
-| `traum` | `Traum` | 358 | review: merge |
-| `vhs` | `Volkshochschule` | 358 | review: merge |
-| `Pädophil` | `pädophil` | 357 | review: merge |
-| `dekoration` | `Dekoration` | 357 | review: merge |
-| `Hinten` | `hinten` | 356 | review: merge |
-| `Teuer` | `teuer` | 356 | review: merge |
-| `Verstellbarer` | `verstellbar` | 356 | review: merge |
-| `bestätigt` | `bestätigen` | 356 | review: merge |
-| `kicker` | `Kicker` | 356 | review: merge |
-| `linie` | `Linie` | 356 | review: merge |
-| `Donuts` | `Donut` | 355 | review: merge |
-| `Idealerweise` | `idealerweise` | 355 | review: merge |
+| `Kürzere` | `kurz` | 358 | review: merge |
+| `geburt` | `Geburt` | 362 | review: merge |
+| `traum` | `Traum` | 360 | review: merge |
+| `vhs` | `Volkshochschule` | 361 | review: merge |
+| `Esch` | `Esche` | 534 | review: merge |
+| `Pädophil` | `pädophil` | 90 | review: merge |
+| `dekoration` | `Dekoration` | 362 | review: merge |
+| `Hinten` | `hinten` | 199 | review: merge |
+| `Teuer` | `teuer` | 374 | review: merge |
+| `Verstellbarer` | `verstellbar` | 367 | review: merge |
+| `bestätigt` | `bestätigen` | 180 | review: merge |
+| `linie` | `Linie` | 364 | review: merge |
+| `Donuts` | `Donut` | 363 | review: merge |
+| `Idealerweise` | `idealerweise` | 85 | review: merge |
 | `ausgestrahlt` | `ausstrahlen` | 355 | review: merge |
-| `bordell` | `Bordell` | 355 | review: merge |
-| `dermassen` | `dermaßen` | 355 | review: merge |
-| `mindesten` | `mindest` | 355 | review: merge |
-| `thun` | `tun` | 355 | review: merge |
-| `Cd` | `CD` | 354 | review: merge |
-| `Lenke` | `lenken` | 354 | review: merge |
-| `Persische` | `persisch` | 354 | review: merge |
-| `Preußische` | `preußisch` | 354 | review: merge |
-| `Saarländische` | `saarländisch` | 354 | review: merge |
-| `display` | `Display` | 354 | review: merge |
-| `Berufsbildende` | `berufsbildend` | 353 | review: merge |
+| `bordell` | `Bordell` | 140 | review: merge |
+| `dermassen` | `dermaßen` | 358 | review: merge |
+| `mindesten` | `mindeste` | 411 | review: merge |
+| `Cd` | `CD` | 355 | review: merge |
+| `Lenke` | `lenken` | 172 | review: merge |
+| `display` | `Display` | 364 | review: merge |
+| `Berufsbildende` | `berufsbildend` | 282 | review: merge |
 | `Fernreisen` | `Fernreise` | 353 | review: merge |
-| `Gleit` | `gleiten` | 353 | review: merge |
-| `begleitet` | `begleiten` | 353 | review: merge |
-| `errettet` | `erretten` | 353 | review: merge |
-| `loszulegen` | `loslegen` | 353 | review: merge |
-| `medikament` | `Medikament` | 353 | review: merge |
-| `verfgbar` | `verfügbar` | 353 | review: merge |
-| `zugeschaltet` | `zuschalten` | 353 | review: merge |
-| `Brandenburgische` | `brandenburgisch` | 352 | review: merge |
-| `Geringste` | `gering` | 352 | review: merge |
-| `Kampfjets` | `Kampfjet` | 352 | review: merge |
-| `grundiert` | `grundieren` | 352 | review: merge |
-| `missglückt` | `missglücken` | 352 | review: merge |
-| `mässig` | `mäßig` | 352 | review: merge |
-| `orginal` | `original` | 352 | review: merge |
-| `populärst` | `populär` | 352 | review: merge |
-| `reisend` | `reisen` | 352 | review: merge |
-| `wiki` | `Wiki` | 352 | review: merge |
-| `Geistige` | `geistig` | 351 | review: merge |
-| `PatientIn` | `Patientin` | 351 | review: merge |
-| `geliehen` | `leihen` | 351 | review: merge |
-| `gesenkt` | `senken` | 351 | review: merge |
-| `heranzukommen` | `herankommen` | 351 | review: merge |
-| `lippen` | `Lippe` | 351 | review: merge |
-| `migriert` | `migrieren` | 351 | review: merge |
-| `schwerbehinderte` | `schwerbehindert` | 351 | review: merge |
-| `selbstbewussten` | `selbstbewusst` | 351 | review: merge |
-| `zuck` | `Zucker` | 351 | review: merge |
-| `Bestehende` | `bestehend` | 350 | review: merge |
-| `MÜSSEN` | `müssen` | 350 | review: merge |
-| `Sideboards` | `Sideboard` | 350 | review: merge |
-| `beilaufig` | `beiläufig` | 350 | review: merge |
-| `vergrößert` | `vergrößern` | 350 | review: merge |
-| `Bandbreit` | `Bandbreite` | 349 | review: merge |
-| `Einmalig` | `einmalig` | 349 | review: merge |
-| `Himbeer` | `Himbeere` | 349 | review: merge |
-| `detail` | `Detail` | 349 | review: merge |
-| `drinne` | `drinnen` | 349 | review: merge |
-| `herbst` | `Herbst` | 349 | review: merge |
-| `steifer` | `steif` | 349 | review: merge |
+| `Gleit` | `gleiten` | 315 | review: merge |
+| `begleitet` | `begleiten` | 299 | review: merge |
+| `medikament` | `Medikament` | 442 | review: merge |
+| `verfgbar` | `verfügbar` | 370 | review: merge |
+| `zugeschaltet` | `zuschalten` | 357 | review: merge |
+| `Brandenburgische` | `brandenburgisch` | 80 | review: merge |
+| `Geringste` | `gering` | 549 | review: merge |
+| `grundiert` | `grundieren` | 78 | review: merge |
+| `missglückt` | `missglücken` | 191 | review: merge |
+| `mässig` | `mäßig` | 344 | review: merge |
+| `orginal` | `original` | 351 | review: merge |
+| `populärst` | `populär` | 346 | review: merge |
+| `reisend` | `Reisende` | 388 | review: merge |
+| `wiki` | `Wiki` | 304 | review: merge |
+| `Geistige` | `geistig` | 295 | review: merge |
+| `geliehen` | `leihen` | 352 | review: merge |
+| `gesenkt` | `senken` | 316 | review: merge |
+| `heranzukommen` | `herankommen` | 349 | review: merge |
+| `lippen` | `Lippe` | 312 | review: merge |
+| `schwerbehinderte` | `schwerbehindert` | 306 | review: merge |
+| `selbstbewussten` | `selbstbewusst` | 459 | review: merge |
+| `weiterbildend` | `weiterbilden` | 345 | review: merge |
+| `Bestehende` | `bestehend` | 142 | review: merge |
+| `MÜSSEN` | `müssen` | 384 | review: merge |
+| `Sideboards` | `Sideboard` | 191 | review: merge |
+| `beilaufig` | `beiläufig` | 322 | review: merge |
+| `vergrößert` | `vergrößern` | 320 | review: merge |
+| `Einmalig` | `einmalig` | 75 | review: merge |
+| `Himbeer` | `Himbeere` | 165 | review: merge |
+| `detail` | `Detail` | 257 | review: merge |
+| `herbst` | `Herbst` | 350 | review: merge |
+| `steifer` | `steif` | 199 | review: merge |
 | `FeWo` | `Ferienwohnung` | 348 | review: merge |
-| `IDs` | `ID` | 348 | review: merge |
-| `Rech` | `Rechen` | 348 | review: merge |
-| `Schneeschuhwander` | `Schneeschuhwandern` | 348 | review: merge |
-| `VIER` | `vier` | 348 | review: merge |
-| `beteiligten` | `beteiligen` | 348 | review: merge |
-| `dreissig` | `dreißig` | 348 | review: merge |
-| `getrieben` | `treiben` | 348 | review: merge |
-| `gruppen` | `Gruppe` | 348 | review: merge |
-| `pulverbeschichtetem` | `pulverbeschichtet` | 348 | review: merge |
-| `saison` | `Saison` | 348 | review: merge |
-| `Grüß` | `grüßen` | 347 | review: merge |
-| `Handlungsstränge` | `Handlungsstrang` | 347 | review: merge |
+| `IDs` | `ID` | 527 | review: merge |
+| `Rech` | `Rechen` | 353 | review: merge |
+| `Schneeschuhwander` | `Schneeschuhwandern` | 387 | review: merge |
+| `VIER` | `vier` | 237 | review: merge |
+| `dreissig` | `dreißig` | 361 | review: merge |
+| `getrieben` | `treiben` | 350 | review: merge |
+| `gruppen` | `Gruppe` | 353 | review: merge |
+| `saison` | `Saison` | 347 | review: merge |
+| `Grüß` | `grüßen` | 407 | review: merge |
+| `Handlungsstränge` | `Handlungsstrang` | 137 | review: merge |
+| `Persi` | `Persien` | 380 | review: merge |
 | `abgetreten` | `abtreten` | 347 | review: merge |
-| `ebenholz` | `Ebenholz` | 347 | review: merge |
-| `portal` | `Portal` | 347 | review: merge |
-| `restaurant` | `Restaurant` | 347 | review: merge |
-| `tee` | `Tee` | 347 | review: merge |
-| `änderung` | `Änderung` | 347 | review: merge |
-| `Klack` | `Klacks` | 346 | review: merge |
-| `Prompt` | `prompt` | 346 | review: merge |
+| `ebenholz` | `Ebenholz` | 321 | review: merge |
+| `flash` | `Flash` | 363 | review: merge |
+| `portal` | `Portal` | 351 | review: merge |
+| `restaurant` | `Restaurant` | 339 | review: merge |
+| `tee` | `Tee` | 297 | review: merge |
+| `änderung` | `Änderung` | 407 | review: merge |
+| `Klack` | `Klacks` | 289 | review: merge |
 | `award` | `Award` | 346 | review: merge |
-| `center` | `Center` | 346 | review: merge |
-| `eingeloggte` | `einloggen` | 346 | review: merge |
-| `kreiert` | `kreieren` | 346 | review: merge |
-| `Investier` | `investieren` | 345 | review: merge |
-| `Schnapp` | `schnappen` | 345 | review: merge |
-| `Sozialistische` | `sozialistisch` | 345 | review: merge |
-| `Wunderbares` | `wunderbar` | 345 | review: merge |
-| `dessous` | `Dessous` | 345 | review: merge |
-| `esst` | `essen` | 345 | review: merge |
-| `frites` | `Pommes` | 345 | review: merge |
-| `sechst` | `sechste` | 345 | review: merge |
-| `twittert` | `twittern` | 345 | review: merge |
-| `übern` | `über` | 345 | review: merge |
-| `Emotional` | `emotional` | 344 | review: merge |
-| `Tyrannen` | `Tyrann` | 344 | review: merge |
+| `center` | `Center` | 378 | review: merge |
+| `eingeloggte` | `einloggen` | 356 | review: merge |
+| `kreiert` | `kreieren` | 67 | review: merge |
+| `Investier` | `investieren` | 906 | review: merge |
+| `Schnapp` | `schnappen` | 217 | review: merge |
+| `Wunderbares` | `wunderbar` | 487 | review: merge |
+| `dessous` | `Dessous` | 185 | review: merge |
+| `frites` | `Pommes` | 344 | review: merge |
+| `sechst` | `sechste` | 223 | review: merge |
+| `übern` | `über` | 346 | review: merge |
+| `Emotional` | `emotional` | 340 | review: merge |
+| `Tyrannen` | `Tyrann` | 342 | review: merge |
 | `bersicht` | `Übersicht` | 344 | review: merge |
-| `boot` | `Boot` | 344 | review: merge |
-| `bus` | `Bus` | 344 | review: merge |
-| `erlernt` | `erlernen` | 344 | review: merge |
-| `klassich` | `klassisch` | 344 | review: merge |
-| `sieg` | `Sieg` | 344 | review: merge |
-| `Gnome` | `Gnom` | 343 | review: merge |
-| `Markier` | `markieren` | 343 | review: merge |
+| `boot` | `Boot` | 380 | review: merge |
+| `bus` | `Bus` | 351 | review: merge |
+| `erlernt` | `erlernen` | 329 | review: merge |
+| `klassich` | `klassisch` | 351 | review: merge |
+| `sieg` | `Sieg` | 299 | review: merge |
+| `Gnome` | `Gnom` | 295 | review: merge |
+| `Markier` | `markieren` | 413 | review: merge |
 | `Wfl` | `Wohnfläche` | 343 | review: merge |
-| `fhrt` | `führen` | 343 | review: merge |
-| `imag` | `Image` | 343 | review: merge |
-| `selbstkleben` | `selbstklebend` | 343 | review: merge |
-| `Abhole` | `abholen` | 342 | review: merge |
-| `Dachgeschoß` | `Dachgeschoss` | 342 | review: merge |
+| `fhrt` | `führen` | 334 | review: merge |
+| `imag` | `Image` | 566 | review: merge |
+| `selbstkleben` | `selbstklebend` | 468 | review: merge |
+| `Abhole` | `abholen` | 66 | review: merge |
+| `Dachgeschoß` | `Dachgeschoss` | 341 | review: merge |
 | `Krper` | `Körper` | 342 | review: merge |
-| `Mic` | `Mikrofon` | 342 | review: merge |
-| `Wurz` | `Wurzel` | 342 | review: merge |
-| `aufnahmen` | `Aufnahme` | 342 | review: merge |
-| `besucht` | `besuchen` | 342 | review: merge |
-| `gestärkt` | `stärken` | 342 | review: merge |
-| `medien` | `Medien` | 342 | review: merge |
-| `sexfilme` | `Sexfilm` | 342 | review: merge |
-| `zeitung` | `Zeitung` | 342 | review: merge |
-| `balance` | `Balance` | 341 | review: merge |
-| `laesst` | `lassen` | 341 | review: merge |
-| `selbsternannte` | `selbsternannt` | 341 | review: merge |
-| `wunsch` | `Wunsch` | 341 | review: merge |
-| `Minimal` | `minimal` | 340 | review: merge |
-| `gehört` | `hören` | 340 | review: merge |
-| `heile` | `heil` | 340 | review: merge |
-| `latex` | `Latex` | 340 | review: merge |
-| `wärend` | `während` | 340 | review: merge |
-| `Atlantische` | `atlantisch` | 339 | review: merge |
-| `Mecklenburgische` | `mecklenburgisch` | 339 | review: merge |
-| `festgehalten` | `festhalten` | 339 | review: merge |
-| `geist` | `Geist` | 339 | review: merge |
-| `mitglied` | `Mitglied` | 339 | review: merge |
-| `saug` | `saugen` | 339 | review: merge |
-| `startend` | `starten` | 339 | review: merge |
-| `Editier` | `editieren` | 338 | review: merge |
-| `Einsteig` | `einsteigen` | 338 | review: merge |
-| `Hindus` | `Hindu` | 338 | review: merge |
-| `Pfefferkörner` | `Pfefferkorn` | 338 | review: merge |
-| `Thal` | `Tal` | 338 | review: merge |
-| `diplomarbeit` | `Diplomarbeit` | 338 | review: merge |
-| `ergebnisse` | `Ergebnis` | 338 | review: merge |
+| `Mic` | `Mikrofon` | 365 | review: merge |
+| `Wurz` | `Wurzel` | 347 | review: merge |
+| `aufnahmen` | `Aufnahme` | 338 | review: merge |
+| `besucht` | `besuchen` | 287 | review: merge |
+| `gestärkt` | `stärken` | 231 | review: merge |
+| `medien` | `Medien` | 407 | review: merge |
+| `sexfilme` | `Sexfilm` | 196 | review: merge |
+| `zeitung` | `Zeitung` | 351 | review: merge |
+| `balance` | `Balance` | 235 | review: merge |
+| `laesst` | `lassen` | 343 | review: merge |
+| `selbsternannte` | `selbsternannt` | 670 | review: merge |
+| `wunsch` | `Wunsch` | 347 | review: merge |
+| `Minimal` | `minimal` | 365 | review: merge |
+| `gehört` | `hören` | 305 | review: merge |
+| `latex` | `Latex` | 378 | review: merge |
+| `wärend` | `während` | 184 | review: merge |
+| `Atlantische` | `atlantisch` | 190 | review: merge |
+| `Mecklenburgische` | `mecklenburgisch` | 236 | review: merge |
+| `festgehalten` | `festhalten` | 140 | review: merge |
+| `geist` | `Geist` | 345 | review: merge |
+| `mitglied` | `Mitglied` | 405 | review: merge |
+| `saug` | `saugen` | 534 | review: merge |
+| `startend` | `starten` | 310 | review: merge |
+| `Editier` | `editieren` | 340 | review: merge |
+| `Einsteig` | `einsteigen` | 112 | review: merge |
+| `Hindus` | `Hindu` | 304 | review: merge |
+| `Pfefferkörner` | `Pfefferkorn` | 375 | review: merge |
+| `Thal` | `Tal` | 301 | review: merge |
+| `diplomarbeit` | `Diplomarbeit` | 264 | review: merge |
+| `ergebnisse` | `Ergebnis` | 186 | review: merge |
 | `fahrrad` | `Fahrrad` | 338 | review: merge |
-| `gelösten` | `lösen` | 338 | review: merge |
-| `hall` | `Halle` | 338 | review: merge |
-| `interactiv` | `interaktiv` | 338 | review: merge |
-| `lizensiert` | `lizenzieren` | 338 | review: merge |
-| `pornokino` | `Pornokino` | 338 | review: merge |
-| `vergrössert` | `vergrößern` | 338 | review: merge |
-| `werd` | `werden` | 338 | review: merge |
-| `zahlung` | `Zahlung` | 338 | review: merge |
-| `Auflege` | `auflegen` | 337 | review: merge |
-| `Ausschlaggebend` | `ausschlaggebend` | 337 | review: merge |
+| `gelösten` | `lösen` | 444 | review: merge |
+| `hall` | `Halle` | 468 | review: merge |
+| `interactiv` | `interaktiv` | 133 | review: merge |
+| `lizensiert` | `lizenzieren` | 422 | review: merge |
+| `pornokino` | `Pornokino` | 342 | review: merge |
+| `vergrössert` | `vergrößern` | 375 | review: merge |
+| `werd` | `werden` | 89 | review: merge |
+| `zahlung` | `Zahlung` | 330 | review: merge |
 | `Begrüssung` | `Begrüßung` | 337 | review: merge |
-| `Erotisch` | `erotisch` | 337 | review: merge |
-| `Mountainbikes` | `Mountainbike` | 337 | review: merge |
-| `Vot` | `Vote` | 337 | review: merge |
-| `alliierte` | `alliiert` | 337 | review: merge |
-| `jeans` | `Jeans` | 337 | review: merge |
-| `polizei` | `Polizei` | 337 | review: merge |
-| `schuh` | `Schuh` | 337 | review: merge |
-| `übung` | `Übung` | 337 | review: merge |
-| `Diss` | `Dissertation` | 336 | review: merge |
-| `Muck` | `Mucks` | 336 | review: merge |
-| `Sach` | `Sache` | 336 | review: merge |
-| `Verf` | `Verfasser` | 336 | review: merge |
-| `block` | `Block` | 336 | review: merge |
-| `consulting` | `Consulting` | 336 | review: merge |
-| `existireren` | `existieren` | 336 | review: merge |
-| `fleisch` | `Fleisch` | 336 | review: merge |
-| `gegner` | `Gegner` | 336 | review: merge |
-| `herausgeholt` | `herausholen` | 336 | review: merge |
-| `mio` | `Million` | 336 | review: merge |
-| `ruck` | `Ruck` | 336 | review: merge |
-| `status` | `Status` | 336 | review: merge |
-| `widern` | `anwidern` | 336 | review: merge |
-| `Abschicke` | `abschicken` | 335 | review: merge |
-| `Auf` | `auf` | 335 | review: merge |
-| `Ausweiche` | `ausweichen` | 335 | review: merge |
+| `Erotisch` | `erotisch` | 61 | review: merge |
+| `Mountainbikes` | `Mountainbike` | 593 | review: merge |
+| `Vot` | `Vote` | 154 | review: merge |
+| `alliierte` | `alliiert` | 160 | review: merge |
+| `jeans` | `Jeans` | 299 | review: merge |
+| `polizei` | `Polizei` | 339 | review: merge |
+| `schuh` | `Schuh` | 967 | review: merge |
+| `übung` | `Übung` | 283 | review: merge |
+| `Diss` | `Dissertation` | 333 | review: merge |
+| `Muck` | `Mucke` | 478 | review: merge |
+| `Sach` | `Sache` | 167 | review: merge |
+| `Verf` | `Verfasser` | 312 | review: merge |
+| `block` | `Block` | 321 | review: merge |
+| `consulting` | `Consulting` | 333 | review: merge |
+| `existireren` | `existieren` | 279 | review: merge |
+| `fleisch` | `Fleisch` | 337 | review: merge |
+| `gegner` | `Gegner` | 519 | review: merge |
+| `herausgeholt` | `herausholen` | 163 | review: merge |
+| `mio` | `Million` | 395 | review: merge |
+| `ruck` | `Ruck` | 344 | review: merge |
+| `status` | `Status` | 333 | review: merge |
+| `Auf` | `auf` | 169 | review: merge |
+| `Ausweiche` | `ausweichen` | 357 | review: merge |
 | `Eßplatz` | `Essplatz` | 335 | review: merge |
-| `Sämlinge` | `Sämling` | 335 | review: merge |
-| `april` | `April` | 335 | review: merge |
-| `stars` | `Star` | 335 | review: merge |
-| `zielgerichteten` | `zielgerichtet` | 335 | review: merge |
-| `Atla` | `Atlas` | 334 | review: merge |
-| `Maritime` | `maritim` | 334 | review: merge |
-| `Orginal` | `Original` | 334 | review: merge |
+| `Sämlinge` | `Sämling` | 248 | review: merge |
+| `april` | `April` | 336 | review: merge |
+| `stars` | `Star` | 350 | review: merge |
+| `zielgerichteten` | `zielgerichtet` | 387 | review: merge |
+| `Atla` | `Atlas` | 634 | review: merge |
+| `Maritime` | `maritim` | 422 | review: merge |
+| `Orginal` | `Original` | 359 | review: merge |
 | `produktion` | `Produktion` | 334 | review: merge |
-| `Empfehl` | `empfehlen` | 333 | review: merge |
-| `Parallel` | `parallel` | 333 | review: merge |
-| `Pfr` | `Pfarrer` | 333 | review: merge |
-| `rissen` | `reißen` | 333 | review: merge |
-| `tank` | `Tank` | 333 | review: merge |
-| `Sechster` | `sechste` | 332 | review: merge |
-| `ausgehebelt` | `aushebeln` | 332 | review: merge |
+| `Empfehl` | `empfehlen` | 210 | review: merge |
+| `Parallel` | `Parallele` | 549 | review: merge |
+| `Pfr` | `Pfarrer` | 343 | review: merge |
+| `tank` | `Tank` | 342 | review: merge |
+| `ausgehebelt` | `aushebeln` | 270 | review: merge |
 | `gekannt` | `kennen` | 332 | review: merge |
-| `grösstenteils` | `größtenteils` | 332 | review: merge |
-| `kombination` | `Kombination` | 332 | review: merge |
-| `sterreich` | `Österreich` | 332 | review: merge |
-| `trink` | `trinken` | 332 | review: merge |
-| `wun` | `Wunde` | 332 | review: merge |
-| `Krass` | `krass` | 331 | review: merge |
-| `Verwandel` | `verwandeln` | 331 | review: merge |
-| `htte` | `haben` | 331 | review: merge |
-| `tatschlich` | `tatsächlich` | 331 | review: merge |
-| `ton` | `Ton` | 331 | review: merge |
-| `Aufnehmen` | `aufnehmen` | 330 | review: merge |
-| `Benehme` | `Benehmen` | 330 | review: merge |
-| `Identifizier` | `identifizieren` | 330 | review: merge |
-| `Sondern` | `sondern` | 330 | review: merge |
+| `grösstenteils` | `größtenteils` | 343 | review: merge |
+| `kombination` | `Kombination` | 333 | review: merge |
+| `sterreich` | `Österreich` | 341 | review: merge |
+| `trink` | `trinken` | 343 | review: merge |
+| `wun` | `Wunde` | 148 | review: merge |
+| `Krass` | `krass` | 282 | review: merge |
+| `Verwandel` | `verwandeln` | 313 | review: merge |
+| `htte` | `haben` | 349 | review: merge |
+| `tatschlich` | `tatsächlich` | 336 | review: merge |
+| `ton` | `Ton` | 340 | review: merge |
 | `Thür` | `Tür` | 276 | review: merge |
-| `aufgaben` | `Aufgabe` | 330 | review: merge |
-| `gönn` | `gönnen` | 330 | review: merge |
-| `hrt` | `hören` | 330 | review: merge |
-| `selbigen` | `selbig` | 330 | review: merge |
-| `Ander` | `ander` | 329 | review: merge |
-| `AG` | `Aktiengesellschaft` | 49,634 | review: merge |
-| `ober` | `obere` | 22,167 | review: merge |
-| `mittler` | `mittlere` | 21,926 | review: merge |
-| `selb` | `selbe` | 19,288 | review: merge |
-| `Super` | `super` | 18,786 | review: merge |
-| `Prozeß` | `Prozess` | 16,517 | review: merge |
-| `Neues` | `Neue` | 14,495 | review: merge |
-| `frau` | `Frau` | 13,823 | review: merge |
-| `Weitere` | `weiter` | 13,345 | review: merge |
-| `Tools` | `Tool` | 11,400 | review: merge |
-| `Würde` | `werden` | 11,282 | review: merge |
-| `casino` | `Casino` | 10,663 | review: merge |
-| `Spass` | `Spaß` | 9,559 | review: merge |
-| `ber` | `über` | 9,121 | review: merge |
-| `Große` | `groß` | 9,046 | review: merge |
-| `Klein` | `klein` | 8,780 | review: merge |
-| `Gleiche` | `gleich` | 8,628 | review: merge |
-| `WM` | `Weltmeisterschaft` | 8,615 | review: merge |
-| `NICHT` | `nicht` | 8,432 | review: merge |
-| `eingesetzt` | `einsetzen` | 7,531 | review: merge |
-| `dar` | `darstellen` | 7,417 | review: merge |
-| `Kurze` | `kurz` | 7,397 | review: merge |
-| `fuer` | `für` | 7,140 | review: merge |
-| `editiert` | `editieren` | 7,121 | review: merge |
-| `besseres` | `besser` | 7,107 | review: merge |
-| `Voraus` | `voraus` | 7,105 | review: merge |
-| `Keywords` | `Keyword` | 6,986 | review: merge |
-| `jahr` | `Jahr` | 6,914 | review: merge |
-| `bzw` | `beziehungsweise` | 6,814 | review: merge |
-| `Schöne` | `schön` | 6,686 | review: merge |
-| `nich` | `nicht` | 6,570 | review: merge |
-| `kurzem` | `kurz` | 6,034 | review: merge |
-| `geniessen` | `genießen` | 5,964 | review: merge |
-| `schonmal` | `schon` | 5,611 | review: merge |
-| `gross` | `groß` | 5,602 | review: merge |
-| `u` | `und` | 5,555 | review: merge |
-| `grösser` | `groß` | 5,554 | review: merge |
-| `gestellt` | `stellen` | 5,440 | review: merge |
-| `Andere` | `andere` | 5,437 | review: merge |
-| `Mögliche` | `möglich` | 5,280 | review: merge |
-| `präzis` | `präzise` | 5,171 | review: merge |
-| `Wichtigste` | `wichtig` | 5,131 | review: merge |
-| `porno` | `Porno` | 5,110 | review: merge |
-| `kehrt` | `kehren` | 5,042 | review: merge |
-| `zuviel` | `viel` | 5,032 | review: merge |
-| `Buche` | `buchen` | 5,003 | review: merge |
-| `nem` | `einem` | 4,896 | review: merge |
-| `Busse` | `Bus` | 4,869 | review: merge |
-| `Frei` | `frei` | 4,828 | review: merge |
-| `Becke` | `Becken` | 4,805 | review: merge |
-| `gekauft` | `kaufen` | 4,781 | review: merge |
-| `bereitgestellt` | `bereitstellen` | 4,777 | review: merge |
-| `erworben` | `erwerben` | 4,733 | review: merge |
-| `FH` | `Fachhochschule` | 4,725 | review: merge |
-| `kind` | `Kind` | 4,685 | review: merge |
-| `geliefert` | `liefern` | 4,639 | review: merge |
-| `fur` | `für` | 4,601 | review: merge |
-| `hergestellt` | `herstellen` | 4,591 | review: merge |
-| `EM` | `Europameisterschaft` | 4,583 | review: merge |
-| `Interessant` | `interessant` | 4,570 | review: merge |
-| `ausgenommen` | `ausnehmen` | 4,540 | review: merge |
-| `gesammelt` | `sammeln` | 4,529 | review: merge |
-| `email` | `E-Mail` | 4,526 | review: merge |
+| `aufgaben` | `Aufgabe` | 267 | review: merge |
+| `gönn` | `gönnen` | 255 | review: merge |
+| `hrt` | `hören` | 334 | review: merge |
+| `Ander` | `ander` | 377 | review: merge |
+| `ne` | `eine` | 26,899 | review: merge |
+| `ober` | `obere` | 20,951 | review: merge |
+| `mittler` | `mittlere` | 21,275 | review: merge |
+| `selb` | `selbe` | 23,197 | review: merge |
+| `Super` | `super` | 18,360 | review: merge |
+| `Allgemeine` | `allgemein` | 8,562 | review: merge |
+| `Folgende` | `folgend` | 15,788 | review: merge |
+| `Prozeß` | `Prozess` | 784 | review: merge |
+| `frau` | `Frau` | 16,795 | review: merge |
+| `Weitere` | `weiter` | 14,984 | review: merge |
+| `letzter` | `letztere` | 9,709 | review: merge |
+| `casino` | `Casino` | 10,674 | review: merge |
+| `ber` | `über` | 9,092 | review: merge |
+| `Große` | `groß` | 6,397 | review: merge |
+| `Klein` | `klein` | 8,929 | review: merge |
+| `Gleiche` | `gleich` | 9,465 | review: merge |
+| `NICHT` | `nicht` | 7,054 | review: merge |
+| `eingesetzt` | `einsetzen` | 2,918 | review: merge |
+| `Kurze` | `kurz` | 6,588 | review: merge |
+| `fuer` | `für` | 3,523 | review: merge |
+| `besseres` | `gut` | 531 | review: merge |
+| `Voraus` | `voraus` | 7,689 | review: merge |
+| `Keywords` | `Keyword` | 6,978 | review: merge |
+| `jahr` | `Jahr` | 8,438 | review: merge |
+| `bzw` | `beziehungsweise` | 6,812 | review: merge |
+| `Schöne` | `schön` | 10,699 | review: merge |
+| `nich` | `nicht` | 6,508 | review: merge |
+| `geniessen` | `genießen` | 4,774 | review: merge |
+| `schonmal` | `schon` | 5,662 | review: merge |
+| `gross` | `groß` | 5,133 | review: merge |
+| `u` | `und` | 5,297 | review: merge |
+| `grösser` | `groß` | 4,073 | review: merge |
+| `gestellt` | `stellen` | 463 | review: merge |
+| `Andere` | `andere` | 4,747 | review: merge |
+| `Mögliche` | `möglich` | 2,145 | review: merge |
+| `Wissenswerte` | `wissenswert` | 5,267 | review: merge |
+| `präzis` | `präzise` | 5,175 | review: merge |
+| `Wichtigste` | `wichtig` | 6,032 | review: merge |
+| `porno` | `Porno` | 5,115 | review: merge |
+| `zuviel` | `viel` | 429 | review: merge |
+| `nem` | `einem` | 5,091 | review: merge |
+| `Busse` | `Bus` | 1,540 | review: merge |
+| `Frei` | `frei` | 1,975 | review: merge |
+| `Becke` | `Becken` | 6,000 | review: merge |
+| `gekauft` | `kaufen` | 1,906 | review: merge |
+| `bereitgestellt` | `bereitstellen` | 1,171 | review: merge |
+| `erworben` | `erwerben` | 2,341 | review: merge |
+| `FH` | `Fachhochschule` | 4,709 | review: merge |
+| `kind` | `Kind` | 4,827 | review: merge |
+| `geliefert` | `liefern` | 2,697 | review: merge |
+| `fur` | `für` | 4,588 | review: merge |
+| `hergestellt` | `herstellen` | 2,725 | review: merge |
+| `gesammelt` | `sammeln` | 1,314 | review: merge |
+| `email` | `E-Mail` | 5,752 | review: merge |
+| `Deluxe` | `deluxe` | 4,586 | review: merge |
 | `vorgestellt` | `vorstellen` | 4,396 | review: merge |
-| `Tip` | `Tipp` | 4,356 | review: merge |
-| `dating` | `Dating` | 4,334 | review: merge |
-| `geschnitten` | `schneiden` | 4,282 | review: merge |
-| `geprägt` | `prägen` | 4,265 | review: merge |
-| `vorgeschrieben` | `vorschreiben` | 4,215 | review: merge |
-| `erschienen` | `erscheinen` | 4,181 | review: merge |
-| `geld` | `Geld` | 4,172 | review: merge |
-| `Grösse` | `Größe` | 4,150 | review: merge |
-| `getrocknet` | `trocknen` | 4,133 | review: merge |
-| `anmeldung` | `Anmeldung` | 4,076 | review: merge |
-| `Knote` | `Knoten` | 4,070 | review: merge |
-| `Kleiner` | `klein` | 4,065 | review: merge |
-| `Dass` | `dass` | 4,048 | review: merge |
-| `gemäss` | `gemäß` | 4,047 | review: merge |
-| `personenbezogene` | `personenbezogen` | 4,031 | review: merge |
-| `knnen` | `können` | 4,008 | review: merge |
-| `Einzige` | `einzig` | 3,975 | review: merge |
-| `gezeigt` | `zeigen` | 3,956 | review: merge |
-| `Aktuelle` | `aktuell` | 3,947 | review: merge |
-| `gefordert` | `fordern` | 3,926 | review: merge |
-| `preis` | `Preis` | 3,863 | review: merge |
-| `Anlaß` | `Anlass` | 3,577 | review: merge |
-| `ausschliesslich` | `ausschließlich` | 3,848 | review: merge |
-| `übermittelt` | `übermitteln` | 3,820 | review: merge |
-| `benannt` | `benennen` | 3,819 | review: merge |
-| `gebucht` | `buchen` | 3,806 | review: merge |
-| `seite` | `Seite` | 3,734 | review: merge |
-| `Fit` | `fit` | 3,692 | review: merge |
+| `Tip` | `Tipp` | 2,272 | review: merge |
+| `dating` | `Dating` | 4,124 | review: merge |
+| `geschnitten` | `schneiden` | 4,287 | review: merge |
+| `geprägt` | `prägen` | 2,068 | review: merge |
+| `vorgeschrieben` | `vorschreiben` | 1,795 | review: merge |
+| `erschienen` | `erscheinen` | 1,620 | review: merge |
+| `geld` | `Geld` | 4,175 | review: merge |
+| `Grösse` | `Größe` | 3,437 | review: merge |
+| `getrocknet` | `trocknen` | 2,622 | review: merge |
+| `anmeldung` | `Anmeldung` | 4,082 | review: merge |
+| `Dass` | `dass` | 828 | review: merge |
+| `gemäss` | `gemäß` | 4,045 | review: merge |
+| `personenbezogene` | `personenbezogen` | 70 | review: merge |
+| `knnen` | `können` | 5,033 | review: merge |
+| `Einzige` | `einzig` | 5,759 | review: merge |
+| `gezeigt` | `zeigen` | 165 | review: merge |
+| `Aktuelle` | `aktuell` | 6,030 | review: merge |
+| `gefordert` | `fordern` | 122 | review: merge |
+| `preis` | `Preis` | 2,913 | review: merge |
+| `Anlaß` | `Anlass` | 879 | review: merge |
+| `ausschliesslich` | `ausschließlich` | 3,912 | review: merge |
+| `übermittelt` | `übermitteln` | 1,223 | review: merge |
+| `benannt` | `benennen` | 2,541 | review: merge |
+| `gebucht` | `buchen` | 2,829 | review: merge |
+| `seite` | `Seite` | 2,563 | review: merge |
+| `Fit` | `fit` | 4,259 | review: merge |
 | `Sichere` | `sicher` | 3,675 | review: merge |
-| `ZU` | `zu` | 3,668 | review: merge |
-| `heissen` | `heißen` | 3,642 | review: merge |
-| `schliessen` | `schließen` | 3,602 | review: merge |
-| `CA` | `circa` | 3,583 | review: merge |
-| `Beliebe` | `Belieben` | 3,514 | review: merge |
-| `Schwarze` | `schwarz` | 3,488 | review: merge |
-| `Gerichte` | `Gericht` | 3,478 | review: merge |
-| `iM` | `im` | 3,477 | review: merge |
-| `resultierend` | `resultieren` | 3,379 | review: merge |
-| `frauen` | `Frau` | 3,319 | review: merge |
-| `mittel` | `Mittel` | 3,271 | review: merge |
-| `Mio` | `Million` | 3,263 | review: merge |
-| `gesünder` | `gesund` | 3,259 | review: merge |
-| `Awards` | `Award` | 3,166 | review: merge |
-| `Universal` | `universal` | 3,138 | review: merge |
-| `Absolut` | `absolut` | 3,096 | review: merge |
+| `ZU` | `zu` | 2,049 | review: merge |
+| `heissen` | `heißen` | 1,786 | review: merge |
+| `schliessen` | `schließen` | 1,973 | review: merge |
+| `CA` | `circa` | 3,595 | review: merge |
+| `Beliebe` | `Belieben` | 1,069 | review: merge |
+| `resultierend` | `resultieren` | 610 | review: merge |
+| `frauen` | `Frau` | 300 | review: merge |
+| `mittel` | `Mittel` | 3,274 | review: merge |
+| `Mio` | `Million` | 3,165 | review: merge |
+| `gesünder` | `gesund` | 992 | review: merge |
+| `Awards` | `Award` | 3,089 | review: merge |
+| `pdf` | `PDF` | 3,139 | review: merge |
+| `Universal` | `universal` | 3,038 | review: merge |
+| `Absolut` | `absolut` | 2,921 | review: merge |
 | `Neueste` | `neu` | 3,075 | review: merge |
-| `geschrieben` | `schreiben` | 3,059 | review: merge |
-| `Längere` | `lang` | 3,034 | review: merge |
-| `funktionierend` | `funktionieren` | 3,022 | review: merge |
-| `zugeschnitten` | `zuschneiden` | 3,020 | review: merge |
-| `wenns` | `wenn` | 3,010 | review: merge |
-| `Passende` | `passend` | 3,007 | review: merge |
-| `sohlen` | `Sohle` | 2,987 | review: merge |
-| `LEDs` | `LED` | 2,983 | review: merge |
-| `eingeloggt` | `einloggen` | 2,974 | review: merge |
-| `sooo` | `so` | 2,958 | review: merge |
-| `gegründet` | `gründen` | 2,954 | review: merge |
-| `ner` | `eine` | 2,930 | review: merge |
-| `gehalt` | `halten` | 2,928 | review: merge |
-| `Kompromiß` | `Kompromiss` | 2,924 | review: merge |
-| `wachsend` | `wachsen` | 2,924 | review: merge |
-| `ausgebildet` | `ausbilden` | 2,914 | review: merge |
-| `weiteres` | `weiter` | 2,900 | review: merge |
-| `mEHR` | `mehr` | 2,897 | review: merge |
-| `nähere` | `nah` | 2,882 | review: merge |
-| `mädchen` | `Mädchen` | 2,881 | review: merge |
+| `geschrieben` | `schreiben` | 1,840 | review: merge |
+| `funktionierend` | `funktionieren` | 2,046 | review: merge |
+| `zugeschnitten` | `zuschneiden` | 3,019 | review: merge |
+| `wenns` | `wenn` | 2,462 | review: merge |
+| `Passende` | `passend` | 1,001 | review: merge |
+| `Yorker` | `New Yorker` | 2,340 | review: merge |
+| `sohlen` | `Sohle` | 2,982 | review: merge |
+| `eingeloggt` | `einloggen` | 253 | review: merge |
+| `sooo` | `so` | 3,040 | review: merge |
+| `gegründet` | `gründen` | 2,890 | review: merge |
+| `ner` | `eine` | 3,357 | review: merge |
+| `gehalt` | `halten` | 84 | review: merge |
+| `Kompromiß` | `Kompromiss` | 363 | review: merge |
+| `wachsend` | `wachsen` | 1,197 | review: merge |
+| `ausgebildet` | `ausbilden` | 687 | review: merge |
+| `mEHR` | `mehr` | 1,899 | review: merge |
+| `mädchen` | `Mädchen` | 1,705 | review: merge |
 | `wars` | `sein` | 2,881 | review: merge |
-| `knn` | `können` | 2,861 | review: merge |
-| `freund` | `Freund` | 2,844 | review: merge |
-| `mäßigen` | `mäßig` | 2,844 | review: merge |
-| `herangezogen` | `heranziehen` | 2,840 | review: merge |
-| `aussen` | `außen` | 2,802 | review: merge |
-| `Fussball` | `Fußball` | 2,778 | review: merge |
-| `beid` | `beide` | 2,775 | review: merge |
-| `Inkl` | `inklusive` | 2,772 | review: merge |
-| `eingegeben` | `eingeben` | 2,771 | review: merge |
-| `Fair` | `fair` | 2,767 | review: merge |
-| `vorgeschlagen` | `vorschlagen` | 2,754 | review: merge |
-| `zulässt` | `zulassen` | 2,746 | review: merge |
-| `letzt` | `letzte` | 2,738 | review: merge |
-| `Optional` | `optional` | 2,733 | review: merge |
-| `Konkret` | `konkret` | 2,726 | review: merge |
-| `Anschluß` | `Anschluss` | 2,718 | review: merge |
+| `knn` | `können` | 1,851 | review: merge |
+| `Ähnliche` | `ähnlich` | 2,848 | review: merge |
+| `freund` | `Freund` | 3,868 | review: merge |
+| `herangezogen` | `heranziehen` | 2,846 | review: merge |
+| `skifahren` | `Ski fahren` | 2,802 | review: merge |
+| `aussen` | `außen` | 2,774 | review: merge |
+| `Fussball` | `Fußball` | 2,784 | review: merge |
+| `beid` | `beide` | 1,089 | review: merge |
+| `Inkl` | `inklusive` | 1,960 | review: merge |
+| `eingegeben` | `eingeben` | 2,758 | review: merge |
+| `Fair` | `fair` | 2,774 | review: merge |
+| `vorgeschlagen` | `vorschlagen` | 162 | review: merge |
+| `letzt` | `letzte` | 1,529 | review: merge |
+| `Optional` | `optional` | 1,033 | review: merge |
+| `Anschluß` | `Anschluss` | 3,154 | review: merge |
 | `erbracht` | `erbringen` | 2,706 | review: merge |
-| `Ficke` | `ficken` | 2,635 | review: merge |
-| `Script` | `Skript` | 2,595 | review: merge |
-| `Mobil` | `mobil` | 2,574 | review: merge |
-| `gutgeschrieben` | `gutschreiben` | 2,567 | review: merge |
-| `weis` | `wissen` | 2,554 | review: merge |
-| `engen` | `eng` | 2,553 | review: merge |
-| `Schwitz` | `schwitzen` | 2,547 | review: merge |
-| `SchülerIn` | `Schülerin` | 2,540 | review: merge |
-| `Verweile` | `verweilen` | 2,536 | review: merge |
-| `JA` | `ja` | 2,531 | review: merge |
-| `ONLINE` | `online` | 2,529 | review: merge |
-| `Palm` | `Palme` | 2,512 | review: merge |
-| `verblieben` | `verbleiben` | 2,507 | review: merge |
-| `Schluß` | `Schluss` | 2,498 | review: merge |
-| `seh` | `sehen` | 2,489 | review: merge |
-| `anschliessend` | `anschließend` | 2,469 | review: merge |
-| `Mega` | `mega` | 2,436 | review: merge |
-| `ueber` | `über` | 2,433 | review: merge |
-| `film` | `Film` | 2,428 | review: merge |
-| `getroffen` | `treffen` | 2,419 | review: merge |
-| `Frisch` | `frisch` | 2,399 | review: merge |
-| `spitze` | `spitz` | 2,384 | review: merge |
-| `Gesund` | `gesund` | 2,368 | review: merge |
-| `läng` | `lang` | 2,364 | review: merge |
-| `Via` | `via` | 2,355 | review: merge |
-| `mitgeliefert` | `mitliefern` | 2,353 | review: merge |
-| `heiss` | `heiß` | 2,344 | review: merge |
+| `Ficke` | `ficken` | 1,685 | review: merge |
+| `Script` | `Skript` | 2,101 | review: merge |
+| `Mobil` | `mobil` | 2,690 | review: merge |
+| `gutgeschrieben` | `gutschreiben` | 2,511 | review: merge |
+| `weis` | `wissen` | 2,600 | review: merge |
+| `engen` | `eng` | 2,565 | review: merge |
+| `Schwitz` | `schwitzen` | 2,214 | review: merge |
+| `Verweile` | `verweilen` | 265 | review: merge |
+| `JA` | `ja` | 2,529 | review: merge |
+| `ONLINE` | `online` | 1,775 | review: merge |
+| `Palm` | `Palme` | 2,218 | review: merge |
+| `verblieben` | `verbleiben` | 658 | review: merge |
+| `Schluß` | `Schluss` | 2,294 | review: merge |
+| `seh` | `sehen` | 2,556 | review: merge |
+| `anschliessend` | `anschließend` | 4,033 | review: merge |
+| `Mega` | `mega` | 2,827 | review: merge |
+| `ueber` | `über` | 882 | review: merge |
+| `film` | `Film` | 2,857 | review: merge |
+| `getroffen` | `treffen` | 2,375 | review: merge |
+| `Frisch` | `frisch` | 2,265 | review: merge |
+| `Gesund` | `gesund` | 2,374 | review: merge |
+| `läng` | `Länge` | 976 | review: merge |
+| `Via` | `via` | 2,433 | review: merge |
+| `mitgeliefert` | `mitliefern` | 4,938 | review: merge |
+| `heiss` | `heiß` | 3,637 | review: merge |
 | `Höchste` | `hoch` | 2,337 | review: merge |
-| `angestellt` | `Angestellter` | 2,334 | review: merge |
-| `bonus` | `Bonus` | 2,324 | review: merge |
-| `nächstes` | `nächst` | 2,321 | review: merge |
-| `Gruss` | `Gruß` | 2,320 | review: merge |
-| `Ausbild` | `Ausbilder` | 2,314 | review: merge |
-| `zertifizierten` | `zertifizieren` | 2,303 | review: merge |
-| `eingereicht` | `einreichen` | 2,297 | review: merge |
-| `inne` | `innehaben` | 2,291 | review: merge |
-| `verlinkt` | `verlinken` | 2,287 | review: merge |
-| `festgelegt` | `festlegen` | 2,285 | review: merge |
-| `eingeführt` | `einführen` | 2,284 | review: merge |
-| `Mass` | `Maß` | 2,279 | review: merge |
-| `Zurück` | `zurück` | 2,275 | review: merge |
-| `Hin` | `hin` | 2,271 | review: merge |
-| `gemacht` | `machen` | 2,271 | review: merge |
-| `durchgeführt` | `durchführen` | 2,261 | review: merge |
-| `bräuchen` | `brauchen` | 2,260 | review: merge |
+| `angestellt` | `Angestellter` | 1,394 | review: merge |
+| `bonus` | `Bonus` | 2,280 | review: merge |
+| `nächstes` | `nächst` | 1,441 | review: merge |
+| `Gruss` | `Gruß` | 1,266 | review: merge |
+| `Ausbild` | `Ausbilder` | 2,187 | review: merge |
+| `silber` | `Silber` | 2,267 | review: merge |
+| `eingereicht` | `einreichen` | 2,301 | review: merge |
+| `riesen` | `Riese` | 1,140 | review: merge |
+| `verlinkt` | `verlinken` | 4,001 | review: merge |
+| `festgelegt` | `festlegen` | 2,015 | review: merge |
+| `eingeführt` | `einführen` | 1,171 | review: merge |
+| `Mass` | `Maß` | 2,254 | review: merge |
+| `Zurück` | `zurück` | 1,827 | review: merge |
+| `Hin` | `hin` | 2,233 | review: merge |
+| `gemacht` | `machen` | 344 | review: merge |
+| `durchgeführt` | `durchführen` | 445 | review: merge |
 | `eingebaut` | `einbauen` | 2,259 | review: merge |
-| `Fahn` | `Fahne` | 2,246 | review: merge |
-| `erfahrung` | `Erfahrung` | 2,234 | review: merge |
-| `Startups` | `Startup` | 2,215 | review: merge |
-| `videos` | `Video` | 2,215 | review: merge |
-| `schi` | `schier` | 2,212 | review: merge |
-| `weiden` | `Weide` | 2,211 | review: merge |
-| `liess` | `lassen` | 2,209 | review: merge |
-| `geworden` | `werden` | 2,208 | review: merge |
-| `hand` | `Hand` | 2,207 | review: merge |
-| `Schweizerische` | `schweizerisch` | 2,205 | review: merge |
-| `geschaffen` | `schaffen` | 2,200 | review: merge |
-| `dahingehen` | `dahingehend` | 2,198 | review: merge |
-| `Abschluß` | `Abschluss` | 2,196 | review: merge |
-| `weissen` | `wissen` | 2,195 | review: merge |
-| `gestiegen` | `steigen` | 2,184 | review: merge |
-| `ding` | `Ding` | 2,181 | review: merge |
+| `erfahrung` | `Erfahrung` | 2,352 | review: merge |
+| `Startups` | `Startup` | 1,265 | review: merge |
+| `videos` | `Video` | 134 | review: merge |
+| `schi` | `schier` | 1,334 | review: merge |
+| `liess` | `lassen` | 2,206 | review: merge |
+| `geworden` | `werden` | 1,847 | review: merge |
+| `hand` | `Hand` | 2,245 | review: merge |
+| `Schweizerische` | `schweizerisch` | 588 | review: merge |
+| `geschaffen` | `schaffen` | 573 | review: merge |
+| `Abschluß` | `Abschluss` | 2,189 | review: merge |
+| `weissen` | `weiß` | 536 | review: merge |
+| `gestiegen` | `steigen` | 901 | review: merge |
+| `ding` | `Ding` | 2,245 | review: merge |
 | `vornherein` | `von vornherein` | 2,176 | review: merge |
-| `gabs` | `geben` | 2,168 | review: merge |
-| `Strasse` | `Straße` | 2,155 | review: merge |
-| `Kopiere` | `kopieren` | 2,154 | review: merge |
-| `stationäre` | `stationär` | 2,146 | review: merge |
-| `rezept` | `Rezept` | 2,137 | review: merge |
-| `Letzt` | `letzt` | 2,129 | review: merge |
-| `Jahrtausende` | `Jahrtausend` | 2,124 | review: merge |
-| `weiss` | `weiß` | 2,124 | review: merge |
-| `bewußt` | `bewusst` | 2,118 | review: merge |
-| `Änder` | `ändern` | 2,103 | review: merge |
-| `Vgl` | `vergleichen` | 2,101 | review: merge |
-| `Anklicke` | `anklicken` | 2,096 | review: merge |
-| `internet` | `Internet` | 2,088 | review: merge |
-| `Münchener` | `Münchner` | 2,068 | review: merge |
-| `äusserst` | `äußerst` | 2,066 | review: merge |
-| `herunterzuladen` | `herunterladen` | 2,062 | review: merge |
-| `arbeit` | `Arbeit` | 2,056 | review: merge |
-| `Balk` | `Balken` | 2,045 | review: merge |
-| `Weiter` | `weiter` | 2,040 | review: merge |
-| `satte` | `satt` | 2,026 | review: merge |
-| `Shoppe` | `shoppen` | 2,009 | review: merge |
-| `Sträucher` | `Strauch` | 2,004 | review: merge |
-| `einzige` | `einzig` | 2,004 | review: merge |
-| `produkt` | `Produkt` | 2,000 | review: merge |
-| `Km` | `Kilometer` | 1,998 | review: merge |
-| `habs` | `haben` | 1,995 | review: merge |
-| `Rühr` | `rühren` | 1,989 | review: merge |
-| `Komplett` | `komplett` | 1,978 | review: merge |
-| `gr` | `groß` | 1,962 | review: merge |
-| `irgendeiner` | `irgendein` | 1,961 | review: merge |
-| `wirds` | `werden` | 1,960 | review: merge |
+| `gabs` | `geben` | 2,111 | review: merge |
+| `Strasse` | `Straße` | 2,164 | review: merge |
+| `Kopiere` | `kopieren` | 2,130 | review: merge |
+| `rezept` | `Rezept` | 1,866 | review: merge |
+| `Jahrtausende` | `Jahrtausend` | 2,027 | review: merge |
+| `weiss` | `weiß` | 1,910 | review: merge |
+| `bewußt` | `bewusst` | 337 | review: merge |
+| `Änder` | `ändern` | 1,278 | review: merge |
+| `Vgl` | `vergleichen` | 2,128 | review: merge |
+| `internet` | `Internet` | 2,108 | review: merge |
+| `Münchener` | `Münchner` | 2,016 | review: merge |
+| `äusserst` | `äußerst` | 2,101 | review: merge |
+| `jedesmal` | `jedes Mal` | 2,184 | review: merge |
+| `herunterzuladen` | `herunterladen` | 2,093 | review: merge |
+| `arbeit` | `Arbeit` | 2,093 | review: merge |
+| `Weiter` | `weiter` | 1,017 | review: merge |
+| `satte` | `satt` | 2,000 | review: merge |
+| `Shoppe` | `shoppen` | 2,018 | review: merge |
+| `Sträucher` | `Strauch` | 2,239 | review: merge |
+| `produkt` | `Produkt` | 2,016 | review: merge |
+| `Km` | `Kilometer` | 1,951 | review: merge |
+| `habs` | `haben` | 409 | review: merge |
+| `Rühr` | `rühren` | 982 | review: merge |
+| `Komplett` | `komplett` | 1,898 | review: merge |
+| `gr` | `groß` | 1,835 | review: merge |
+| `wirds` | `werden` | 1,947 | review: merge |
 | `facebook` | `Facebook` | 1,954 | review: merge |
-| `stück` | `Stück` | 1,950 | review: merge |
-| `Geschäftsprozesse` | `Geschäftsprozess` | 1,942 | review: merge |
-| `Fel` | `Fels` | 1,939 | review: merge |
-| `Grosse` | `groß` | 1,929 | review: merge |
+| `stück` | `Stück` | 1,918 | review: merge |
+| `Fel` | `Fels` | 373 | review: merge |
+| `Grosse` | `groß` | 2,140 | review: merge |
 | `erfolgt` | `erfolgen` | 1,917 | review: merge |
-| `Regelmäßig` | `regelmäßig` | 1,912 | review: merge |
-| `woch` | `Woche` | 1,909 | review: merge |
-| `krieg` | `Krieg` | 1,908 | review: merge |
-| `Probier` | `probieren` | 1,903 | review: merge |
-| `Positiv` | `positiv` | 1,900 | review: merge |
-| `Virtuelle` | `virtuell` | 1,892 | review: merge |
-| `Heiz` | `heizen` | 1,889 | review: merge |
-| `erotik` | `Erotik` | 1,870 | review: merge |
-| `Schlei` | `Schleier` | 1,863 | review: merge |
-| `wünsch` | `wünschen` | 1,853 | review: merge |
-| `mitgelieferten` | `mitliefern` | 1,850 | review: merge |
-| `renommierte` | `renommiert` | 1,849 | review: merge |
-| `lust` | `Lust` | 1,838 | review: merge |
-| `NÖ` | `nö` | 1,831 | review: merge |
-| `Unabhängige` | `unabhängig` | 1,831 | review: merge |
-| `zweitgrößte` | `zweitgrößt` | 1,824 | review: merge |
-| `regelmässig` | `regelmäßig` | 1,816 | review: merge |
-| `max` | `maximal` | 1,805 | review: merge |
-| `nunmal` | `nun mal` | 1,805 | review: merge |
-| `größ` | `Größe` | 1,780 | review: merge |
-| `lach` | `lachen` | 1,771 | review: merge |
-| `Modi` | `Modus` | 1,769 | review: merge |
-| `ausgeführt` | `ausführen` | 1,769 | review: merge |
-| `kleid` | `Kleid` | 1,769 | review: merge |
-| `geleistet` | `leisten` | 1,754 | review: merge |
-| `spaß` | `Spaß` | 1,752 | review: merge |
-| `Frames` | `Frame` | 1,750 | review: merge |
-| `Kolbe` | `Kolben` | 1,748 | review: merge |
-| `meinung` | `Meinung` | 1,744 | review: merge |
-| `vorgegeben` | `vorgeben` | 1,739 | review: merge |
-| `koennen` | `können` | 1,737 | review: merge |
-| `Kat` | `Katalysator` | 1,732 | review: merge |
-| `beig` | `beige` | 1,731 | review: merge |
-| `angeführt` | `anführen` | 1,728 | review: merge |
-| `gezogen` | `ziehen` | 1,728 | review: merge |
-| `Brennen` | `brennen` | 1,726 | review: merge |
-| `steh` | `stehen` | 1,722 | review: merge |
-| `ausgelegt` | `auslegen` | 1,721 | review: merge |
-| `slots` | `Slot` | 1,721 | review: merge |
-| `auseinanderzusetzen` | `auseinandersetzen` | 1,718 | review: merge |
-| `kauf` | `Kauf` | 1,714 | review: merge |
-| `gefertigt` | `fertigen` | 1,710 | review: merge |
-| `mail` | `Mail` | 1,710 | review: merge |
-| `Azubis` | `Azubi` | 1,707 | review: merge |
-| `Typisch` | `typisch` | 1,704 | review: merge |
-| `zertifizierter` | `zertifizieren` | 1,703 | review: merge |
-| `Lade` | `laden` | 1,700 | review: merge |
-| `sach` | `Sache` | 1,696 | review: merge |
-| `Absende` | `absenden` | 1,695 | review: merge |
-| `bekanntwerden` | `Bekanntwerden` | 1,686 | review: merge |
-| `Nuß` | `Nuss` | 1,685 | review: merge |
-| `Telefoniere` | `telefonieren` | 1,681 | review: merge |
-| `muschi` | `Muschi` | 1,678 | review: merge |
-| `Technisch` | `technisch` | 1,671 | review: merge |
-| `Emailadresse` | `E-Mail-Adresse` | 1,667 | review: merge |
-| `plan` | `Plan` | 1,666 | review: merge |
-| `Aufl` | `Auflage` | 1,663 | review: merge |
-| `bett` | `Bett` | 1,662 | review: merge |
-| `personal` | `Personal` | 1,661 | review: merge |
-| `platz` | `Platz` | 1,661 | review: merge |
-| `Faste` | `fasten` | 1,657 | review: merge |
-| `ei` | `Ei` | 1,657 | review: merge |
-| `reg` | `rege` | 1,652 | review: merge |
-| `IM` | `im` | 1,651 | review: merge |
-| `dam` | `Dame` | 1,651 | review: merge |
-| `soooo` | `so` | 1,651 | review: merge |
-| `jahren` | `Jahr` | 1,646 | review: merge |
+| `Regelmäßig` | `regelmäßig` | 1,932 | review: merge |
+| `woch` | `Woche` | 2,551 | review: merge |
+| `krieg` | `Krieg` | 1,859 | review: merge |
+| `Probier` | `probieren` | 713 | review: merge |
+| `Positiv` | `positiv` | 531 | review: merge |
+| `Virtuelle` | `virtuell` | 1,746 | review: merge |
+| `Heiz` | `heizen` | 278 | review: merge |
+| `erotik` | `Erotik` | 1,872 | review: merge |
+| `wünsch` | `wünschen` | 1,720 | review: merge |
+| `mitgelieferten` | `mitliefern` | 99 | review: merge |
+| `lust` | `Lust` | 1,842 | review: merge |
+| `Unabhängige` | `unabhängig` | 1,330 | review: merge |
+| `regelmässig` | `regelmäßig` | 1,747 | review: merge |
+| `max` | `maximal` | 1,803 | review: merge |
+| `nunmal` | `nun mal` | 1,800 | review: merge |
+| `größ` | `Größe` | 78 | review: merge |
+| `lach` | `lachen` | 1,357 | review: merge |
+| `Modi` | `Modus` | 1,772 | review: merge |
+| `ausgeführt` | `ausführen` | 1,765 | review: merge |
+| `kleid` | `Kleid` | 1,210 | review: merge |
+| `geleistet` | `leisten` | 943 | review: merge |
+| `spaß` | `Spaß` | 1,742 | review: merge |
+| `Schlimmste` | `schlimm` | 1,751 | review: merge |
+| `Frames` | `Frame` | 1,659 | review: merge |
+| `Kolbe` | `Kolben` | 1,743 | review: merge |
+| `meinung` | `Meinung` | 1,693 | review: merge |
+| `vorgegeben` | `vorgeben` | 509 | review: merge |
+| `koennen` | `können` | 1,769 | review: merge |
+| `Kat` | `Katalysator` | 1,670 | review: merge |
+| `beig` | `beige` | 1,646 | review: merge |
+| `angeführt` | `anführen` | 61 | review: merge |
+| `gezogen` | `ziehen` | 1,733 | review: merge |
+| `Brennen` | `brennen` | 1,528 | review: merge |
+| `ausgelegt` | `auslegen` | 554 | review: merge |
+| `slots` | `Slot` | 1,924 | review: merge |
+| `auseinanderzusetzen` | `auseinandersetzen` | 1,717 | review: merge |
+| `kauf` | `Kauf` | 1,816 | review: merge |
+| `gefertigt` | `fertigen` | 1,681 | review: merge |
+| `mail` | `Mail` | 1,698 | review: merge |
+| `Azubis` | `Azubi` | 1,765 | review: merge |
+| `Typisch` | `typisch` | 1,753 | review: merge |
+| `zertifizierter` | `zertifizieren` | 417 | review: merge |
+| `Lade` | `laden` | 1,348 | review: merge |
+| `sach` | `Sache` | 2,019 | review: merge |
+| `Absende` | `absenden` | 1,384 | review: merge |
+| `Nuß` | `Nuss` | 69 | review: merge |
+| `Telefoniere` | `telefonieren` | 1,465 | review: merge |
+| `muschi` | `Muschi` | 1,682 | review: merge |
+| `Technisch` | `technisch` | 1,792 | review: merge |
+| `Emailadresse` | `E-Mail-Adresse` | 1,669 | review: merge |
+| `plan` | `Plan` | 885 | review: merge |
+| `Aufl` | `Auflage` | 1,913 | review: merge |
+| `bett` | `Bett` | 1,684 | review: merge |
+| `platz` | `Platz` | 1,605 | review: merge |
+| `ei` | `Ei` | 1,783 | review: merge |
+| `reg` | `rege` | 1,727 | review: merge |
+| `IM` | `im` | 5,126 | review: merge |
+| `dam` | `Dame` | 745 | review: merge |
+| `soooo` | `so` | 1,674 | review: merge |
+| `jahren` | `Jahr` | 119 | review: merge |
 | `Kleinste` | `klein` | 1,640 | review: merge |
-| `Kongreß` | `Kongress` | 1,639 | review: merge |
-| `archiviert` | `archivieren` | 1,627 | review: merge |
-| `Studier` | `studieren` | 1,623 | review: merge |
-| `dritt` | `dritte` | 1,623 | review: merge |
-| `chat` | `Chat` | 1,620 | review: merge |
-| `Optimal` | `optimal` | 1,614 | review: merge |
-| `monat` | `Monat` | 1,610 | review: merge |
-| `stunden` | `Stunde` | 1,610 | review: merge |
+| `Kongreß` | `Kongress` | 1,752 | review: merge |
+| `archiviert` | `archivieren` | 235 | review: merge |
+| `Studier` | `studieren` | 272 | review: merge |
+| `dritt` | `dritte` | 2,028 | review: merge |
+| `chat` | `Chat` | 1,589 | review: merge |
+| `Optimal` | `optimal` | 1,571 | review: merge |
+| `monat` | `Monat` | 1,700 | review: merge |
 | `HERR` | `Herr` | 1,605 | review: merge |
-| `natur` | `Natur` | 1,601 | review: merge |
+| `natur` | `Natur` | 1,609 | review: merge |
 | `Spezielle` | `speziell` | 1,599 | review: merge |
-| `kopf` | `Kopf` | 1,598 | review: merge |
-| `Jederzeit` | `jederzeit` | 1,597 | review: merge |
-| `Wohlfühle` | `wohlfühlen` | 1,593 | review: merge |
-| `gro` | `groß` | 1,586 | review: merge |
-| `google` | `Google` | 1,585 | review: merge |
+| `kopf` | `Kopf` | 1,572 | review: merge |
+| `Jederzeit` | `jederzeit` | 1,622 | review: merge |
+| `Wohlfühle` | `wohlfühlen` | 1,138 | review: merge |
+| `gro` | `groß` | 1,670 | review: merge |
+| `google` | `Google` | 1,555 | review: merge |
 | `ichs` | `ich` | 1,584 | review: merge |
-| `test` | `Test` | 1,584 | review: merge |
-| `freundin` | `Freundin` | 1,582 | review: merge |
-| `Putze` | `putzen` | 1,581 | review: merge |
-| `anfang` | `Anfang` | 1,578 | review: merge |
-| `einzahlung` | `Einzahlung` | 1,575 | review: merge |
-| `arsch` | `Arsch` | 1,571 | review: merge |
+| `test` | `Test` | 2,047 | review: merge |
+| `freundin` | `Freund` | 409 | review: merge |
+| `Putze` | `putzen` | 180 | review: merge |
+| `anfang` | `Anfang` | 1,607 | review: merge |
+| `einzahlung` | `Einzahlung` | 1,570 | review: merge |
+| `arsch` | `Arsch` | 1,573 | review: merge |
 | `Eindrücken` | `Eindruck` | 1,570 | review: merge |
-| `KEIN` | `kein` | 1,570 | review: merge |
-| `süss` | `süß` | 1,569 | review: merge |
-| `nichtmal` | `mal` | 1,557 | review: merge |
-| `bloss` | `bloß` | 1,555 | review: merge |
-| `letz` | `letzt` | 1,552 | review: merge |
-| `Alleine` | `alleine` | 1,551 | review: merge |
-| `Wichtige` | `wichtig` | 1,551 | review: merge |
-| `woche` | `Woche` | 1,550 | review: merge |
-| `zieh` | `ziehen` | 1,550 | review: merge |
-| `Wilder` | `wild` | 1,548 | review: merge |
-| `Eigen` | `eigen` | 1,545 | review: merge |
-| `Kaufleute` | `Kaufmann` | 1,542 | review: merge |
-| `Ausscheide` | `ausscheiden` | 1,540 | review: merge |
-| `Tapet` | `Tapete` | 1,537 | review: merge |
-| `Ziff` | `Ziffer` | 1,535 | review: merge |
-| `äussern` | `äußern` | 1,534 | review: merge |
-| `zurückgelegen` | `zurücklegen` | 1,533 | review: merge |
-| `Davor` | `davor` | 1,525 | review: merge |
-| `Hop` | `Hip-Hop` | 1,525 | review: merge |
-| `smarte` | `smart` | 1,517 | review: merge |
-| `platzsparen` | `platzsparend` | 1,516 | review: merge |
-| `vergleich` | `Vergleich` | 1,516 | review: merge |
-| `Polle` | `Pollen` | 1,515 | review: merge |
-| `viert` | `vierte` | 1,510 | review: merge |
-| `MitarbeiterIn` | `Mitarbeiterin` | 1,502 | review: merge |
-| `text` | `Text` | 1,502 | review: merge |
-| `Hur` | `Hure` | 1,500 | review: merge |
-| `buch` | `Buch` | 1,496 | review: merge |
-| `Keiner` | `keiner` | 1,494 | review: merge |
-| `nasse` | `nass` | 1,493 | review: merge |
-| `ÜBER` | `über` | 1,488 | review: merge |
-| `haar` | `Haar` | 1,484 | review: merge |
+| `süss` | `süß` | 1,476 | review: merge |
+| `fönen` | `föhnen` | 1,563 | review: merge |
+| `nichtmal` | `nicht` | 1,539 | review: merge |
+| `bloss` | `bloß` | 1,651 | review: merge |
+| `letz` | `letzte` | 354 | review: merge |
+| `Wichtige` | `wichtig` | 1,602 | review: merge |
+| `Indoor` | `indoor` | 1,382 | review: merge |
+| `zieh` | `ziehen` | 1,142 | review: merge |
+| `Wilder` | `Wilde` | 1,850 | review: merge |
+| `Eigen` | `eigen` | 1,466 | review: merge |
+| `Kaufleute` | `Kaufmann` | 1,482 | review: merge |
+| `Tapet` | `Tapete` | 213 | review: merge |
+| `Ziff` | `Ziffer` | 1,641 | review: merge |
+| `äussern` | `äußern` | 642 | review: merge |
+| `zurückgelegen` | `zurücklegen` | 360 | review: merge |
+| `Davor` | `davor` | 78 | review: merge |
+| `Hop` | `Hip-Hop` | 655 | review: merge |
+| `smarte` | `smart` | 1,324 | review: merge |
+| `platzsparen` | `platzsparend` | 253 | review: merge |
+| `vergleich` | `Vergleich` | 1,606 | review: merge |
+| `Polle` | `Pollen` | 276 | review: merge |
+| `viert` | `vierte` | 145 | review: merge |
+| `MitarbeiterIn` | `Mitarbeiterin` | 156 | review: merge |
+| `text` | `Text` | 1,487 | review: merge |
+| `Hur` | `Hure` | 1,680 | review: merge |
+| `buch` | `Buch` | 1,538 | review: merge |
+| `Keiner` | `keiner` | 99 | review: merge |
+| `nasse` | `nass` | 220 | review: merge |
+| `ÜBER` | `über` | 885 | review: merge |
+| `haar` | `Haar` | 1,495 | review: merge |
 | `Stolle` | `Stollen` | 1,477 | review: merge |
 | `NEUE` | `neu` | 1,475 | review: merge |
-| `website` | `Website` | 1,474 | review: merge |
-| `stammend` | `stammen` | 1,469 | review: merge |
-| `Mischen` | `mischen` | 1,468 | review: merge |
-| `grund` | `Grund` | 1,468 | review: merge |
-| `Kg` | `Kilogramm` | 1,465 | review: merge |
-| `Klare` | `klar` | 1,465 | review: merge |
-| `Optisch` | `optisch` | 1,464 | review: merge |
-| `Niederland` | `Niederländer` | 1,460 | review: merge |
-| `pornos` | `Porno` | 1,459 | review: merge |
-| `gings` | `gehen` | 1,457 | review: merge |
-| `ambitionierte` | `ambitioniert` | 1,455 | review: merge |
-| `bisch` | `bisschen` | 1,455 | review: merge |
-| `drückt` | `drücken` | 1,452 | review: merge |
-| `mitgebracht` | `mitbringen` | 1,447 | review: merge |
-| `Bohr` | `bohren` | 1,446 | review: merge |
+| `website` | `Website` | 878 | review: merge |
+| `stammend` | `stammen` | 229 | review: merge |
+| `Mischen` | `mischen` | 1,124 | review: merge |
+| `grund` | `Grund` | 1,408 | review: merge |
+| `Kg` | `Kilogramm` | 1,461 | review: merge |
+| `Klare` | `klar` | 1,466 | review: merge |
+| `Optisch` | `optisch` | 1,441 | review: merge |
+| `pornos` | `Porno` | 1,454 | review: merge |
+| `gings` | `gehen` | 1,454 | review: merge |
+| `bisch` | `bisschen` | 1,504 | review: merge |
+| `drückt` | `drücken` | 282 | review: merge |
+| `mitgebracht` | `mitbringen` | 646 | review: merge |
+| `Bohr` | `bohren` | 1,266 | review: merge |
 | `Schönste` | `schön` | 1,444 | review: merge |
-| `signiert` | `signieren` | 1,439 | review: merge |
-| `vorangetrieben` | `vorantreiben` | 1,439 | review: merge |
-| `Versandkostenfrei` | `versandkostenfrei` | 1,438 | review: merge |
-| `mssen` | `müssen` | 1,438 | review: merge |
-| `gesehen` | `sehen` | 1,437 | review: merge |
-| `bewusste` | `bewusst` | 1,436 | review: merge |
-| `wass` | `Wasser` | 1,435 | review: merge |
-| `Regional` | `regional` | 1,429 | review: merge |
-| `Scheiß` | `Scheiße` | 1,429 | review: merge |
-| `gestohlen` | `stehlen` | 1,429 | review: merge |
-| `sachen` | `Sache` | 1,429 | review: merge |
-| `vllt` | `vielleicht` | 1,429 | review: merge |
-| `loszuwerden` | `loswerden` | 1,428 | review: merge |
+| `signiert` | `signieren` | 730 | review: merge |
+| `vorangetrieben` | `vorantreiben` | 1,449 | review: merge |
+| `Versandkostenfrei` | `versandkostenfrei` | 1,549 | review: merge |
+| `mssen` | `müssen` | 1,538 | review: merge |
+| `gesehen` | `sehen` | 696 | review: merge |
+| `wass` | `Wasser` | 1,178 | review: merge |
+| `Regional` | `regional` | 1,192 | review: merge |
+| `gestohlen` | `stehlen` | 817 | review: merge |
+| `sachen` | `Sache` | 863 | review: merge |
+| `vllt` | `vielleicht` | 1,587 | review: merge |
 | `nachgewiesen` | `nachweisen` | 1,428 | review: merge |
-| `inneren` | `innert` | 1,427 | review: merge |
-| `respektiv` | `respektive` | 1,424 | review: merge |
-| `Blaue` | `blau` | 1,423 | review: merge |
-| `frag` | `fragen` | 1,423 | review: merge |
-| `club` | `Club` | 1,419 | review: merge |
-| `Zin` | `Zins` | 1,417 | review: merge |
-| `bilder` | `Bild` | 1,416 | review: merge |
-| `iss` | `essen` | 1,416 | review: merge |
-| `Misstraue` | `Misstrauen` | 1,415 | review: merge |
-| `FR` | `für` | 1,412 | review: merge |
-| `Einfluß` | `Einfluss` | 1,407 | review: merge |
-| `Schlitt` | `Schlitten` | 1,403 | review: merge |
-| `handy` | `Handy` | 1,403 | review: merge |
+| `respektiv` | `respektive` | 1,536 | review: merge |
+| `club` | `Club` | 74 | review: merge |
+| `Zin` | `Zins` | 192 | review: merge |
+| `iss` | `essen` | 698 | review: merge |
+| `Einfluß` | `Einfluss` | 1,659 | review: merge |
+| `Schlitt` | `Schlitten` | 1,412 | review: merge |
+| `handy` | `Handy` | 1,312 | review: merge |
 | `bestanden` | `bestehen` | 1,392 | review: merge |
-| `whrend` | `während` | 1,392 | review: merge |
-| `farbe` | `Farbe` | 1,390 | review: merge |
-| `beleg` | `belegen` | 1,386 | review: merge |
-| `versuch` | `versuchen` | 1,386 | review: merge |
-| `aufgesetzt` | `aufsetzen` | 1,385 | review: merge |
-| `angezeigt` | `anzeigen` | 1,384 | review: merge |
-| `stehend` | `stehen` | 1,384 | review: merge |
-| `klingend` | `klingen` | 1,383 | review: merge |
-| `Kalte` | `kalt` | 1,379 | review: merge |
-| `beschlossen` | `beschließen` | 1,379 | review: merge |
-| `Beschluß` | `Beschluss` | 1,378 | review: merge |
-| `Radikaler` | `Radikale` | 1,378 | review: merge |
+| `whrend` | `während` | 933 | review: merge |
+| `farbe` | `Farbe` | 893 | review: merge |
+| `versuch` | `versuchen` | 1,183 | review: merge |
+| `aufgesetzt` | `aufsetzen` | 1,283 | review: merge |
+| `angezeigt` | `anzeigen` | 649 | review: merge |
+| `stehend` | `stehen` | 1,428 | review: merge |
+| `teen` | `Teen` | 1,273 | review: merge |
+| `klingend` | `klingen` | 386 | review: merge |
+| `beschlossen` | `beschließen` | 96 | review: merge |
+| `Beschluß` | `Beschluss` | 1,140 | review: merge |
+| `Radikaler` | `Radikale` | 1,192 | review: merge |
 | `Größte` | `groß` | 1,376 | review: merge |
-| `Blogg` | `bloggen` | 1,375 | review: merge |
-| `eMail` | `E-Mail` | 1,372 | review: merge |
-| `Lappe` | `Lappen` | 1,371 | review: merge |
-| `material` | `Material` | 1,369 | review: merge |
-| `zimmer` | `Zimmer` | 1,366 | review: merge |
-| `Guides` | `Guide` | 1,365 | review: merge |
-| `geimpft` | `impfen` | 1,365 | review: merge |
-| `Ambient` | `Ambiente` | 1,364 | review: merge |
-| `Missverständnisse` | `Missverständnis` | 1,362 | review: merge |
-| `Offen` | `offen` | 1,360 | review: merge |
-| `idee` | `Idee` | 1,360 | review: merge |
-| `gam` | `Game` | 1,359 | review: merge |
-| `rest` | `Rest` | 1,354 | review: merge |
-| `zugedeckt` | `zudecken` | 1,353 | review: merge |
-| `beispiel` | `Beispiel` | 1,352 | review: merge |
-| `frohe` | `froh` | 1,352 | review: merge |
-| `beste` | `gut` | 1,350 | review: merge |
-| `form` | `Form` | 1,349 | review: merge |
-| `grossartig` | `großartig` | 1,349 | review: merge |
-| `Geile` | `geil` | 1,347 | review: merge |
-| `partnervermittlung` | `Partnervermittlung` | 1,347 | review: merge |
-| `Hip` | `hip` | 1,346 | review: merge |
-| `Mitnehme` | `mitnehmen` | 1,345 | review: merge |
-| `fängt` | `fangen` | 1,345 | review: merge |
-| `bad` | `Bad` | 1,339 | review: merge |
-| `vorgenommen` | `vornehmen` | 1,329 | review: merge |
-| `anpasst` | `anpassen` | 1,328 | review: merge |
-| `Ausfülle` | `ausfüllen` | 1,326 | review: merge |
-| `Schlechte` | `schlecht` | 1,325 | review: merge |
-| `bein` | `Bein` | 1,323 | review: merge |
-| `Hüte` | `Hut` | 1,322 | review: merge |
-| `shop` | `Shop` | 1,322 | review: merge |
-| `Funktioniere` | `funktionieren` | 1,321 | review: merge |
-| `hats` | `haben` | 1,320 | review: merge |
-| `statten` | `ausstatten` | 1,320 | review: merge |
-| `fick` | `ficken` | 1,319 | review: merge |
-| `slot` | `Slot` | 1,318 | review: merge |
-| `Installieren` | `installieren` | 1,317 | review: merge |
-| `baby` | `Baby` | 1,315 | review: merge |
-| `schrägen` | `schräg` | 1,312 | review: merge |
-| `Klickt` | `klicken` | 1,310 | review: merge |
-| `aufgepasst` | `aufpassen` | 1,310 | review: merge |
-| `geblieben` | `bleiben` | 1,308 | review: merge |
-| `ggf` | `gegebenenfalls` | 1,308 | review: merge |
-| `fange` | `fangen` | 1,306 | review: merge |
-| `Blind` | `blind` | 1,298 | review: merge |
-| `version` | `Version` | 1,298 | review: merge |
-| `angepassten` | `angepasst` | 1,296 | review: merge |
-| `natrlich` | `natürlich` | 1,291 | review: merge |
-| `land` | `Land` | 1,290 | review: merge |
-| `liessen` | `lassen` | 1,290 | review: merge |
-| `menschen` | `Mensch` | 1,285 | review: merge |
-| `titten` | `Titte` | 1,285 | review: merge |
-| `schritt` | `Schritt` | 1,284 | review: merge |
-| `fahr` | `fahren` | 1,281 | review: merge |
-| `person` | `Person` | 1,281 | review: merge |
-| `jen` | `jener` | 1,279 | review: merge |
-| `Vibrationen` | `Vibration` | 1,277 | review: merge |
-| `herausgekommen` | `herauskommen` | 1,269 | review: merge |
-| `Pilat` | `Pilates` | 1,266 | review: merge |
-| `geschenk` | `Geschenk` | 1,264 | review: merge |
-| `KM` | `Kilometer` | 1,262 | review: merge |
-| `Lecker` | `lecker` | 1,262 | review: merge |
-| `bescheid` | `Bescheid` | 1,257 | review: merge |
-| `od` | `oder` | 1,257 | review: merge |
-| `Toke` | `Token` | 1,256 | review: merge |
-| `begonnen` | `beginnen` | 1,253 | review: merge |
-| `genommen` | `nehmen` | 1,253 | review: merge |
-| `kontrolliert` | `kontrollieren` | 1,250 | review: merge |
-| `berichte` | `berichten` | 1,247 | review: merge |
-| `dichter` | `dicht` | 1,245 | review: merge |
-| `Theoretisch` | `theoretisch` | 1,244 | review: merge |
-| `Einstelle` | `einstellen` | 1,243 | review: merge |
-| `Empfehlenswert` | `empfehlenswert` | 1,240 | review: merge |
-| `Therm` | `Therme` | 1,239 | review: merge |
-| `Nass` | `nass` | 1,237 | review: merge |
-| `befüllt` | `befüllen` | 1,237 | review: merge |
-| `Beig` | `beige` | 1,236 | review: merge |
-| `Schuß` | `Schuss` | 1,235 | review: merge |
-| `mglich` | `möglich` | 1,235 | review: merge |
-| `sO` | `so` | 1,234 | review: merge |
-| `schweizer` | `Schweizer` | 1,230 | review: merge |
-| `Zentral` | `zentral` | 1,228 | review: merge |
-| `Individuell` | `individuell` | 1,226 | review: merge |
-| `blog` | `Blog` | 1,225 | review: merge |
-| `fleissig` | `fleißig` | 1,222 | review: merge |
-| `ausgeschieden` | `ausscheiden` | 1,221 | review: merge |
-| `eingegangen` | `eingehen` | 1,221 | review: merge |
-| `aufgerufen` | `aufrufen` | 1,218 | review: merge |
-| `minuten` | `Minute` | 1,216 | review: merge |
-| `Faß` | `Fass` | 1,215 | review: merge |
+| `Blogg` | `bloggen` | 69 | review: merge |
+| `eMail` | `E-Mail` | 73 | review: merge |
+| `Lappe` | `Lappen` | 1,372 | review: merge |
+| `material` | `Material` | 1,629 | review: merge |
+| `Guides` | `Guide` | 511 | review: merge |
+| `geimpft` | `impfen` | 1,413 | review: merge |
+| `Ambient` | `Ambiente` | 370 | review: merge |
+| `Offen` | `offen` | 1,003 | review: merge |
+| `idee` | `Idee` | 1,484 | review: merge |
+| `gam` | `Game` | 3,069 | review: merge |
+| `rest` | `Rest` | 1,382 | review: merge |
+| `zugedeckt` | `zudecken` | 1,522 | review: merge |
+| `beispiel` | `Beispiel` | 1,262 | review: merge |
+| `frohe` | `froh` | 83 | review: merge |
+| `form` | `Form` | 1,359 | review: merge |
+| `grossartig` | `großartig` | 883 | review: merge |
+| `Geile` | `geil` | 1,590 | review: merge |
+| `partnervermittlung` | `Partnervermittlung` | 1,357 | review: merge |
+| `Hip` | `hip` | 522 | review: merge |
+| `fängt` | `fangen` | 3,653 | review: merge |
+| `bad` | `Bad` | 1,255 | review: merge |
+| `vorgenommen` | `vornehmen` | 777 | review: merge |
+| `anpasst` | `anpassen` | 1,656 | review: merge |
+| `bein` | `Bein` | 1,362 | review: merge |
+| `shop` | `Shop` | 1,321 | review: merge |
+| `hats` | `haben` | 1,328 | review: merge |
+| `statten` | `gestatten` | 1,956 | review: merge |
+| `fick` | `ficken` | 1,363 | review: merge |
+| `slot` | `Slot` | 954 | review: merge |
+| `Installieren` | `installieren` | 125 | review: merge |
+| `baby` | `Baby` | 1,301 | review: merge |
+| `schrägen` | `schräg` | 789 | review: merge |
+| `Klickt` | `klicken` | 256 | review: merge |
+| `geblieben` | `bleiben` | 172 | review: merge |
+| `ggf` | `gegebenenfalls` | 1,510 | review: merge |
+| `Blind` | `blind` | 1,290 | review: merge |
+| `version` | `Version` | 1,281 | review: merge |
+| `angepassten` | `angepasst` | 73 | review: merge |
+| `natrlich` | `natürlich` | 1,303 | review: merge |
+| `land` | `Land` | 1,412 | review: merge |
+| `Feinste` | `fein` | 1,288 | review: merge |
+| `menschen` | `Mensch` | 1,232 | review: merge |
+| `titten` | `Titte` | 1,171 | review: merge |
+| `schritt` | `Schritt` | 727 | review: merge |
+| `fahr` | `fahren` | 985 | review: merge |
+| `person` | `Person` | 1,224 | review: merge |
+| `jen` | `jener` | 1,486 | review: merge |
+| `Vibrationen` | `Vibration` | 540 | review: merge |
+| `herausgekommen` | `herauskommen` | 427 | review: merge |
+| `Pilat` | `Pilates` | 1,085 | review: merge |
+| `geschenk` | `Geschenk` | 1,414 | review: merge |
+| `KM` | `Kilometer` | 1,258 | review: merge |
+| `Lecker` | `lecker` | 1,257 | review: merge |
+| `bescheid` | `Bescheid` | 1,286 | review: merge |
+| `od` | `oder` | 1,251 | review: merge |
+| `Toke` | `Token` | 885 | review: merge |
+| `begonnen` | `beginnen` | 1,223 | review: merge |
+| `genommen` | `nehmen` | 783 | review: merge |
+| `kontrolliert` | `kontrollieren` | 1,004 | review: merge |
+| `berichte` | `berichten` | 299 | review: merge |
+| `dichter` | `dicht` | 1,478 | review: merge |
+| `Theoretisch` | `theoretisch` | 1,313 | review: merge |
+| `Empfehlenswert` | `empfehlenswert` | 158 | review: merge |
+| `angehörig` | `Angehörige` | 1,247 | review: merge |
+| `Nass` | `nass` | 1,035 | review: merge |
+| `befüllt` | `befüllen` | 234 | review: merge |
+| `mglich` | `möglich` | 1,276 | review: merge |
+| `sO` | `so` | 787 | review: merge |
+| `schweizer` | `Schweizer` | 516 | review: merge |
+| `Zentral` | `zentral` | 1,050 | review: merge |
+| `Individuell` | `individuell` | 297 | review: merge |
+| `blog` | `Blog` | 944 | review: merge |
+| `fleissig` | `fleißig` | 1,245 | review: merge |
+| `ausgeschieden` | `ausscheiden` | 959 | review: merge |
+| `eingegangen` | `eingehen` | 939 | review: merge |
+| `aufgerufen` | `aufrufen` | 1,175 | review: merge |
+| `Faß` | `Fass` | 1,093 | review: merge |
 | `resp` | `respektive` | 1,209 | review: merge |
-| `naß` | `nass` | 1,208 | review: merge |
-| `Ne` | `eine` | 1,207 | review: merge |
-| `anschliessen` | `anschließen` | 1,207 | review: merge |
-| `naht` | `nahen` | 1,207 | review: merge |
+| `naß` | `nass` | 868 | review: merge |
+| `Ne` | `eine` | 379 | review: merge |
+| `anschliessen` | `anschließen` | 1,030 | review: merge |
 | `angst` | `Angst` | 1,205 | review: merge |
 | `glück` | `Glück` | 1,205 | review: merge |
-| `blick` | `Blick` | 1,201 | review: merge |
-| `konnen` | `können` | 1,201 | review: merge |
-| `übernahmen` | `übernehmen` | 1,201 | review: merge |
-| `Anm` | `Anmerkung` | 1,200 | review: merge |
-| `bereich` | `Bereich` | 1,200 | review: merge |
-| `mitgelieferte` | `mitliefern` | 1,200 | review: merge |
+| `blick` | `Blick` | 1,021 | review: merge |
+| `konnen` | `können` | 397 | review: merge |
+| `bereich` | `Bereich` | 1,098 | review: merge |
+| `mitgelieferte` | `mitliefern` | 364 | review: merge |
 | `jetz` | `jetzt` | 1,198 | review: merge |
-| `mund` | `Mund` | 1,198 | review: merge |
-| `Ziehe` | `ziehen` | 1,194 | review: merge |
-| `angebot` | `Angebot` | 1,194 | review: merge |
+| `mund` | `Mund` | 1,213 | review: merge |
+| `Ziehe` | `ziehen` | 1,449 | review: merge |
+| `angebot` | `Angebot` | 1,232 | review: merge |
 | `angefochten` | `anfechten` | 1,193 | review: merge |
-| `MwSt` | `Mehrwertsteuer` | 1,191 | review: merge |
-| `auseinandergesetzt` | `auseinandersetzen` | 1,191 | review: merge |
-| `gehn` | `gehen` | 1,190 | review: merge |
-| `hätt` | `haben` | 1,188 | review: merge |
-| `menge` | `Menge` | 1,188 | review: merge |
-| `Upgrad` | `Upgrade` | 1,185 | review: merge |
-| `versteh` | `verstehen` | 1,184 | review: merge |
-| `Analog` | `analog` | 1,183 | review: merge |
-| `Sicher` | `sichern` | 1,182 | review: merge |
-| `gefühl` | `Gefühl` | 1,178 | review: merge |
-| `Öfter` | `oft` | 1,178 | review: merge |
-| `gesicht` | `Gesicht` | 1,174 | review: merge |
-| `wei` | `weiß` | 1,174 | review: merge |
-| `Schießen` | `schießen` | 1,168 | review: merge |
-| `Abspiel` | `abspielen` | 1,166 | review: merge |
-| `Elegant` | `elegant` | 1,166 | review: merge |
-| `Versage` | `Versagen` | 1,165 | review: merge |
-| `gebaut` | `bauen` | 1,164 | review: merge |
-| `verbündet` | `Verbündeter` | 1,162 | review: merge |
-| `updat` | `Update` | 1,160 | review: merge |
-| `Lokomotiv` | `Lokomotive` | 1,158 | review: merge |
-| `aug` | `Auge` | 1,158 | review: merge |
-| `ergebend` | `ergeben` | 1,156 | review: merge |
-| `Krypto` | `Kryptowährung` | 1,154 | review: merge |
-| `Mglichkeit` | `Möglichkeit` | 1,154 | review: merge |
-| `Staatliche` | `staatlich` | 1,152 | review: merge |
-| `Rheinische` | `rheinisch` | 1,150 | review: merge |
-| `erfahrungen` | `Erfahrung` | 1,145 | review: merge |
-| `Üblicherweise` | `üblicherweise` | 1,145 | review: merge |
-| `leser` | `Leser` | 1,144 | review: merge |
-| `Historische` | `historisch` | 1,143 | review: merge |
-| `Sauber` | `sauber` | 1,142 | review: merge |
-| `körper` | `Körper` | 1,135 | review: merge |
-| `scheiß` | `Scheiß` | 1,135 | review: merge |
-| `gehostet` | `hosten` | 1,134 | review: merge |
-| `Brocke` | `Brocken` | 1,133 | review: merge |
+| `MwSt` | `Mehrwertsteuer` | 1,250 | review: merge |
+| `auseinandergesetzt` | `auseinandersetzen` | 1,104 | review: merge |
+| `hätt` | `haben` | 1,206 | review: merge |
+| `menge` | `Menge` | 922 | review: merge |
+| `Upgrad` | `Upgrade` | 1,192 | review: merge |
+| `versteh` | `verstehen` | 1,001 | review: merge |
+| `Analog` | `analog` | 1,228 | review: merge |
+| `Sicher` | `sichern` | 433 | review: merge |
+| `gefühl` | `Gefühl` | 1,134 | review: merge |
+| `Öfter` | `oft` | 1,287 | review: merge |
+| `gesicht` | `Gesicht` | 1,171 | review: merge |
+| `Schießen` | `schießen` | 139 | review: merge |
+| `Elegant` | `elegant` | 668 | review: merge |
+| `gebaut` | `bauen` | 491 | review: merge |
+| `verbündet` | `Verbündete` | 1,444 | review: merge |
+| `updat` | `Update` | 1,324 | review: merge |
+| `Lokomotiv` | `Lokomotive` | 1,277 | review: merge |
+| `aug` | `Auge` | 255 | review: merge |
+| `ergebend` | `ergeben` | 819 | review: merge |
+| `Mglichkeit` | `Möglichkeit` | 949 | review: merge |
+| `Rheinische` | `rheinisch` | 365 | review: merge |
+| `erfahrungen` | `Erfahrung` | 1,028 | review: merge |
+| `leser` | `Leser` | 282 | review: merge |
+| `Sauber` | `sauber` | 1,141 | review: merge |
+| `körper` | `Körper` | 1,137 | review: merge |
+| `gehostet` | `hosten` | 203 | review: merge |
+| `Brocke` | `Brocken` | 1,267 | review: merge |
 | `Stk` | `Stück` | 1,131 | review: merge |
-| `sexkontakte` | `Sexkontakt` | 1,131 | review: merge |
-| `suchaufkommen` | `Suchaufkommen` | 1,130 | review: merge |
-| `interviewt` | `interviewen` | 1,129 | review: merge |
-| `soo` | `so` | 1,128 | review: merge |
-| `spiel` | `Spieler` | 1,128 | review: merge |
-| `NGOs` | `NGO` | 1,127 | review: merge |
-| `Bemühe` | `Bemühen` | 1,125 | review: merge |
-| `Flexibel` | `flexibel` | 1,125 | review: merge |
-| `fu` | `für` | 1,124 | review: merge |
-| `ide` | `Idee` | 1,121 | review: merge |
-| `Inwieweit` | `inwieweit` | 1,120 | review: merge |
+| `sexkontakte` | `Sexkontakt` | 766 | review: merge |
+| `soo` | `so` | 1,131 | review: merge |
+| `spiel` | `Spiel` | 1,156 | review: merge |
+| `Flexibel` | `flexibel` | 1,138 | review: merge |
+| `fu` | `für` | 4,926 | review: merge |
+| `gedacht` | `denken` | 1,123 | review: merge |
+| `Lego` | `LEGO` | 1,535 | review: merge |
+| `ide` | `Idee` | 364 | review: merge |
 | `erhoben` | `erheben` | 1,119 | review: merge |
 | `dargestellt` | `darstellen` | 1,118 | review: merge |
-| `Rinder` | `Rind` | 1,116 | review: merge |
-| `kastriert` | `kastrieren` | 1,114 | review: merge |
-| `AGBs` | `AGB` | 1,112 | review: merge |
-| `getätigt` | `tätigen` | 1,111 | review: merge |
-| `hochzuladen` | `hochladen` | 1,111 | review: merge |
-| `Warm` | `warm` | 1,110 | review: merge |
-| `flirt` | `Flirt` | 1,110 | review: merge |
-| `fotos` | `Foto` | 1,110 | review: merge |
-| `Chinesische` | `chinesisch` | 1,108 | review: merge |
-| `Superlative` | `Superlativ` | 1,108 | review: merge |
-| `Beweg` | `bewegen` | 1,106 | review: merge |
-| `nam` | `Name` | 1,106 | review: merge |
-| `tisch` | `Tisch` | 1,105 | review: merge |
+| `Ergo` | `ergo` | 1,113 | review: merge |
+| `kastriert` | `kastrieren` | 216 | review: merge |
+| `AGBs` | `AGB` | 264 | review: merge |
+| `getätigt` | `tätigen` | 102 | review: merge |
+| `Warm` | `warm` | 1,122 | review: merge |
+| `flirt` | `Flirt` | 675 | review: merge |
+| `Jüngste` | `jung` | 1,129 | review: merge |
+| `Superlative` | `Superlativ` | 226 | review: merge |
+| `Beweg` | `bewegen` | 474 | review: merge |
+| `nam` | `Name` | 810 | review: merge |
+| `tisch` | `Tisch` | 1,084 | review: merge |
 | `apotheke` | `Apotheke` | 1,102 | review: merge |
-| `oma` | `Oma` | 1,102 | review: merge |
-| `swing` | `Swing` | 1,102 | review: merge |
-| `Wasserdicht` | `wasserdicht` | 1,101 | review: merge |
-| `musik` | `Musik` | 1,101 | review: merge |
-| `escort` | `Escort` | 1,100 | review: merge |
-| `verkauf` | `Verkauf` | 1,100 | review: merge |
-| `damen` | `Dame` | 1,097 | review: merge |
-| `kryptowährung` | `Kryptowährung` | 1,097 | review: merge |
+| `oma` | `Oma` | 1,109 | review: merge |
+| `swing` | `Swing` | 1,089 | review: merge |
+| `Wasserdicht` | `wasserdicht` | 1,100 | review: merge |
+| `musik` | `Musik` | 1,125 | review: merge |
+| `escort` | `Escort` | 839 | review: merge |
+| `verkauf` | `Verkauf` | 1,095 | review: merge |
+| `Datenschutzgrundverordnung` | `Datenschutz-Grundverordnung` | 1,092 | review: merge |
+| `damen` | `Dame` | 705 | review: merge |
+| `kryptowährung` | `Kryptowährung` | 928 | review: merge |
 | `Kompakt` | `kompakt` | 1,096 | review: merge |
-| `zeig` | `zeigen` | 1,096 | review: merge |
-| `benutzerdefinierte` | `benutzerdefiniert` | 1,094 | review: merge |
-| `Anschreibe` | `Anschreiben` | 1,093 | review: merge |
+| `zeig` | `zeigen` | 1,094 | review: merge |
+| `benutzerdefinierte` | `benutzerdefiniert` | 1,162 | review: merge |
 | `spass` | `Spaß` | 1,092 | review: merge |
-| `sinn` | `Sinn` | 1,089 | review: merge |
-| `Anpasse` | `anpassen` | 1,087 | review: merge |
-| `müsstest` | `müssen` | 1,087 | review: merge |
-| `Anschaue` | `anschauen` | 1,085 | review: merge |
-| `ergangen` | `ergehen` | 1,085 | review: merge |
-| `uber` | `über` | 1,084 | review: merge |
-| `Auffällig` | `auffällig` | 1,082 | review: merge |
-| `lanciert` | `lancieren` | 1,082 | review: merge |
-| `Werbezwecke` | `Werbezweck` | 1,079 | review: merge |
-| `möglichkeit` | `Möglichkeit` | 1,079 | review: merge |
-| `einher` | `einhergehen` | 1,076 | review: merge |
-| `magern` | `mager` | 1,076 | review: merge |
+| `sinn` | `Sinn` | 1,097 | review: merge |
+| `Anpasse` | `anpassen` | 278 | review: merge |
+| `Anschaue` | `anschauen` | 212 | review: merge |
+| `ergangen` | `ergehen` | 72 | review: merge |
+| `uber` | `über` | 1,061 | review: merge |
+| `Auffällig` | `auffällig` | 72 | review: merge |
+| `möglichkeit` | `Möglichkeit` | 1,070 | review: merge |
+| `einher` | `einhergehen` | 1,840 | review: merge |
+| `magern` | `mager` | 388 | review: merge |
 | `jedenfall` | `jedenfalls` | 1,075 | review: merge |
-| `eig` | `eigentlich` | 1,073 | review: merge |
-| `amateur` | `Amateur` | 1,071 | review: merge |
-| `Stor` | `Store` | 1,068 | review: merge |
-| `Gastronomen` | `Gastronom` | 1,067 | review: merge |
-| `urlaub` | `Urlaub` | 1,067 | review: merge |
-| `energiesparen` | `energiesparend` | 1,065 | review: merge |
-| `Einsetze` | `einsetzen` | 1,061 | review: merge |
-| `start` | `Start` | 1,059 | review: merge |
-| `massage` | `Massage` | 1,057 | review: merge |
-| `Genuß` | `Genuss` | 1,054 | review: merge |
-| `wg` | `Wohngemeinschaft` | 1,051 | review: merge |
-| `Streams` | `Stream` | 1,050 | review: merge |
-| `Lebende` | `lebend` | 1,049 | review: merge |
+| `eig` | `eigentlich` | 1,084 | review: merge |
+| `amateur` | `Amateur` | 826 | review: merge |
+| `Stor` | `Store` | 784 | review: merge |
+| `urlaub` | `Urlaub` | 1,096 | review: merge |
+| `energiesparen` | `energiesparend` | 1,109 | review: merge |
+| `start` | `Start` | 1,104 | review: merge |
+| `massage` | `Massage` | 1,255 | review: merge |
+| `Genuß` | `Genuss` | 625 | review: merge |
+| `verträumen` | `verträumt` | 1,054 | review: merge |
+| `wg` | `Wohngemeinschaft` | 1,086 | review: merge |
+| `Lebende` | `leben` | 1,068 | review: merge |
 | `Aug` | `Auge` | 1,045 | review: merge |
-| `Ficht` | `Fichte` | 1,043 | review: merge |
-| `artikel` | `Artikel` | 1,041 | review: merge |
-| `unterlegt` | `unterlegen` | 1,038 | review: merge |
-| `Bewußtsein` | `Bewusstsein` | 1,036 | review: merge |
-| `kanns` | `können` | 1,036 | review: merge |
-| `antwort` | `Antwort` | 1,033 | review: merge |
-| `hänge` | `hängen` | 1,031 | review: merge |
-| `Offene` | `offen` | 1,028 | review: merge |
-| `kunden` | `Kunde` | 1,028 | review: merge |
-| `bissl` | `bisschen` | 1,026 | review: merge |
-| `Trainiere` | `trainieren` | 1,024 | review: merge |
-| `hochzeit` | `Hochzeit` | 1,024 | review: merge |
-| `Erlernen` | `erlernen` | 1,022 | review: merge |
-| `Starke` | `stark` | 1,022 | review: merge |
-| `exkl` | `exklusive` | 1,020 | review: merge |
-| `fallend` | `fallen` | 1,018 | review: merge |
-| `schuhe` | `Schuh` | 1,016 | review: merge |
-| `Di` | `Dienstag` | 1,014 | review: merge |
+| `Ficht` | `Fichte` | 1,125 | review: merge |
+| `artikel` | `Artikel` | 1,072 | review: merge |
+| `unterlegt` | `unterlegen` | 413 | review: merge |
+| `Bewußtsein` | `Bewusstsein` | 1,039 | review: merge |
+| `kanns` | `können` | 511 | review: merge |
+| `antwort` | `Antwort` | 1,050 | review: merge |
+| `kunden` | `Kunde#Masc` | 1,217 | review: merge |
+| `bissl` | `bisschen` | 1,022 | review: merge |
+| `Trainiere` | `trainieren` | 1,015 | review: merge |
+| `hochzeit` | `Hochzeit` | 1,027 | review: merge |
+| `Starke` | `stark` | 1,524 | review: merge |
+| `exkl` | `exklusive` | 1,035 | review: merge |
+| `fallend` | `fallen` | 1,079 | review: merge |
+| `schuhe` | `Schuh` | 388 | review: merge |
+| `Di` | `Dienstag` | 779 | review: merge |
 | `mitgeteilt` | `mitteilen` | 1,014 | review: merge |
-| `web` | `Web` | 1,014 | review: merge |
-| `Psych` | `Psyche` | 1,013 | review: merge |
+| `web` | `Web` | 1,056 | review: merge |
+| `Psych` | `Psyche` | 188 | review: merge |
 | `ect` | `etc` | 1,013 | review: merge |
-| `mitte` | `Mitte` | 1,013 | review: merge |
-| `Kollage` | `Collage` | 1,011 | review: merge |
-| `Informieren` | `informieren` | 1,006 | review: merge |
-| `Mrz` | `März` | 1,006 | review: merge |
-| `benötigt` | `benötigen` | 1,004 | review: merge |
-| `Ausschalte` | `ausschalten` | 1,003 | review: merge |
-| `dr` | `Doktor` | 1,001 | review: merge |
-| `nennenswerte` | `nennenswert` | 1,001 | review: merge |
-| `Relaxen` | `relaxen` | 1,000 | review: merge |
-| `entscheide` | `entscheiden` | 1,000 | review: merge |
-| `Indische` | `indisch` | 999 | review: merge |
-| `Hilfreich` | `hilfreich` | 998 | review: merge |
-| `transparente` | `transparent` | 998 | review: merge |
-| `namen` | `Name` | 996 | review: merge |
-| `unterhaltsame` | `unterhaltsam` | 990 | review: merge |
-| `Bik` | `Bike` | 989 | review: merge |
-| `Vorn` | `vorn` | 987 | review: merge |
-| `rückblicken` | `rückblickend` | 987 | review: merge |
-| `Schloß` | `Schloss` | 986 | review: merge |
-| `fühl` | `fühlen` | 986 | review: merge |
-| `Pauschalreisen` | `Pauschalreise` | 985 | review: merge |
-| `begrüssen` | `begrüßen` | 983 | review: merge |
-| `zarte` | `zart` | 983 | review: merge |
-| `Ame` | `Amen` | 982 | review: merge |
-| `Fühle` | `fühlen` | 982 | review: merge |
-| `Cupcakes` | `Cupcake` | 981 | review: merge |
-| `detaillierter` | `detailliert` | 980 | review: merge |
-| `Bänder` | `Band` | 978 | review: merge |
-| `gefahren` | `fahren` | 978 | review: merge |
-| `kontakt` | `Kontakt` | 978 | review: merge |
-| `Goldene` | `golden` | 977 | review: merge |
-| `Gültig` | `gültig` | 976 | review: merge |
-| `fahrt` | `Fahrt` | 976 | review: merge |
-| `Automatisch` | `automatisch` | 975 | review: merge |
+| `mitte` | `Mitte` | 1,014 | review: merge |
+| `Kollage` | `Collage` | 942 | review: merge |
+| `Informieren` | `informieren` | 5,438 | review: merge |
+| `Mrz` | `März` | 1,064 | review: merge |
+| `aufsteigend` | `aufsteigen` | 310 | review: merge |
+| `benötigt` | `benötigen` | 1,259 | review: merge |
+| `dr` | `Doktor` | 1,006 | review: merge |
+| `Relaxen` | `relaxen` | 678 | review: merge |
+| `entscheide` | `entscheiden` | 1,083 | review: merge |
+| `Hilfreich` | `hilfreich` | 551 | review: merge |
+| `transparente` | `transparent` | 191 | review: merge |
+| `namen` | `Name` | 137 | review: merge |
+| `Bik` | `Bike` | 986 | review: merge |
+| `Vorn` | `vorn` | 959 | review: merge |
+| `rückblicken` | `rückblickend` | 997 | review: merge |
+| `Schloß` | `Schloss` | 103 | review: merge |
+| `fühl` | `fühlen` | 827 | review: merge |
+| `Pauschalreisen` | `Pauschalreise` | 973 | review: merge |
+| `zarte` | `zart` | 1,883 | review: merge |
+| `Cupcakes` | `Cupcake` | 804 | review: merge |
+| `detaillierter` | `detailliert` | 87 | review: merge |
+| `Bänder` | `Band` | 1,136 | review: merge |
+| `gefahren` | `fahren` | 1,043 | review: merge |
+| `kontakt` | `Kontakt` | 1,517 | review: merge |
+| `Gültig` | `gültig` | 902 | review: merge |
+| `fahrt` | `Fahrt` | 96 | review: merge |
+| `Automatisch` | `automatisch` | 977 | review: merge |
 | `Schmunzel` | `schmunzeln` | 975 | review: merge |
-| `Klassisch` | `klassisch` | 972 | review: merge |
-| `stossen` | `stoßen` | 972 | review: merge |
-| `Sortier` | `sortieren` | 971 | review: merge |
-| `gelegt` | `legen` | 968 | review: merge |
+| `Klassisch` | `klassisch` | 886 | review: merge |
+| `stossen` | `stoßen` | 615 | review: merge |
+| `Sortier` | `sortieren` | 977 | review: merge |
+| `gelegt` | `legen` | 136 | review: merge |
 | `erhälst` | `erhalten` | 966 | review: merge |
-| `markt` | `Markt` | 966 | review: merge |
-| `Außergewöhnliche` | `außergewöhnlich` | 965 | review: merge |
-| `beidem` | `beide` | 964 | review: merge |
-| `gesetzl` | `gesetzlich` | 964 | review: merge |
-| `Verleg` | `verlegen` | 962 | review: merge |
-| `Pflegebedürftiger` | `Pflegebedürftige` | 960 | review: merge |
-| `richtung` | `Richtung` | 957 | review: merge |
-| `Nachlaß` | `Nachlass` | 955 | review: merge |
-| `feuchten` | `feucht` | 955 | review: merge |
+| `markt` | `Markt` | 965 | review: merge |
+| `Außergewöhnliche` | `außergewöhnlich` | 845 | review: merge |
+| `beidem` | `beide` | 116 | review: merge |
+| `gesetzl` | `gesetzlich` | 966 | review: merge |
+| `Verleg` | `verlegen` | 986 | review: merge |
+| `Pflegebedürftiger` | `Pflegebedürftige` | 966 | review: merge |
+| `richtung` | `Richtung` | 955 | review: merge |
+| `Nachlaß` | `Nachlass` | 958 | review: merge |
+| `feuchten` | `feucht` | 979 | review: merge |
 | `übernommen` | `übernehmen` | 955 | review: merge |
-| `nciht` | `nicht` | 953 | review: merge |
-| `Zuschuß` | `Zuschuss` | 952 | review: merge |
-| `Anfasse` | `anfassen` | 950 | review: merge |
-| `Nicht` | `Nichte` | 947 | review: merge |
-| `grosszügig` | `großzügig` | 946 | review: merge |
+| `nciht` | `nicht` | 952 | review: merge |
+| `Zuschuß` | `Zuschuss` | 100 | review: merge |
+| `Anfasse` | `anfassen` | 120 | review: merge |
+| `herzlichst` | `herzlich` | 1,169 | review: merge |
+| `Zeugin` | `Zeuge` | 533 | review: merge |
+| `abgeleitet` | `ableiten` | 948 | review: merge |
+| `Nicht` | `nicht` | 1,012 | review: merge |
+| `grosszügig` | `großzügig` | 1,015 | review: merge |
 | `Bürgerliche` | `bürgerlich` | 945 | review: merge |
-| `UM` | `um` | 945 | review: merge |
-| `gefördert` | `fördern` | 945 | review: merge |
-| `ort` | `Ort` | 945 | review: merge |
-| `Lach` | `Lachs` | 944 | review: merge |
+| `UM` | `um` | 645 | review: merge |
+| `gefördert` | `fördern` | 307 | review: merge |
+| `ort` | `Ort` | 1,026 | review: merge |
+| `Lach` | `Lachs` | 395 | review: merge |
 | `unterschrieben` | `unterschreiben` | 944 | review: merge |
-| `jungs` | `Junge` | 943 | review: merge |
-| `Zand` | `Zander` | 941 | review: merge |
-| `singlebörse` | `Singlebörse` | 935 | review: merge |
-| `Bedien` | `bedienen` | 931 | review: merge |
-| `Gelernte` | `gelernt` | 931 | review: merge |
-| `einzelnen` | `einzeln` | 931 | review: merge |
-| `Briefumschläge` | `Briefumschlag` | 930 | review: merge |
+| `jungs` | `Junge#Masc` | 931 | review: merge |
+| `gekühlt` | `kühlen` | 942 | review: merge |
+| `pulverbeschichtet` | `pulverbeschichten` | 1,257 | review: merge |
+| `gesperrt` | `sperren` | 849 | review: merge |
+| `singlebörse` | `Singlebörse` | 686 | review: merge |
+| `Bedien` | `bedienen` | 545 | review: merge |
+| `Gelernte` | `gelernt` | 920 | review: merge |
+| `einzelnen` | `einzeln` | 2,896 | review: merge |
+| `Briefumschläge` | `Briefumschlag` | 197 | review: merge |
 | `eltern` | `Eltern` | 930 | review: merge |
-| `Fluß` | `Fluss` | 929 | review: merge |
-| `Offensichtlich` | `offensichtlich` | 929 | review: merge |
-| `Vierter` | `vierte` | 928 | review: merge |
-| `geburtstag` | `Geburtstag` | 928 | review: merge |
-| `Maser` | `Masern` | 927 | review: merge |
-| `farben` | `Farbe` | 927 | review: merge |
-| `nimm` | `nimmer` | 927 | review: merge |
-| `teilnahmen` | `teilnehmen` | 927 | review: merge |
-| `praxisnahe` | `praxisnah` | 926 | review: merge |
-| `Intelligent` | `intelligent` | 925 | review: merge |
-| `Treibhausgase` | `Treibhausgas` | 925 | review: merge |
+| `Fluß` | `Fluss` | 978 | review: merge |
+| `Offensichtlich` | `offensichtlich` | 157 | review: merge |
+| `geburtstag` | `Geburtstag` | 783 | review: merge |
+| `Maser` | `Masern` | 937 | review: merge |
+| `farben` | `Farbe` | 522 | review: merge |
+| `nimm` | `nimmer` | 1,353 | review: merge |
+| `praxisnahe` | `praxisnah` | 105 | review: merge |
+| `Intelligent` | `intelligent` | 861 | review: merge |
 | `interesse` | `Interesse` | 925 | review: merge |
-| `Geschenkgutscheine` | `Geschenkgutschein` | 923 | review: merge |
-| `Sep` | `September` | 921 | review: merge |
-| `echtgeld` | `Echtgeld` | 921 | review: merge |
-| `gang` | `Gang` | 921 | review: merge |
-| `Ausprobieren` | `ausprobieren` | 920 | review: merge |
-| `Betreibe` | `betreiben` | 920 | review: merge |
-| `hei` | `heiß` | 919 | review: merge |
-| `gegangen` | `gehen` | 916 | review: merge |
-| `Lösen` | `lösen` | 915 | review: merge |
-| `Selbstständig` | `selbstständig` | 914 | review: merge |
-| `Erdgeschoß` | `Erdgeschoss` | 913 | review: merge |
+| `Geschenkgutscheine` | `Geschenkgutschein` | 306 | review: merge |
+| `Sep` | `September` | 838 | review: merge |
+| `echtgeld` | `Echtgeld` | 907 | review: merge |
+| `gang` | `Gang` | 1,046 | review: merge |
+| `gegangen` | `gehen` | 861 | review: merge |
+| `Lösen` | `lösen` | 460 | review: merge |
+| `Selbstständig` | `selbstständig` | 303 | review: merge |
+| `Erdgeschoß` | `Erdgeschoss` | 834 | review: merge |
+| `KIT` | `Kit` | 924 | review: merge |
 | `dafr` | `dafür` | 911 | review: merge |
-| `Kommunistische` | `kommunistisch` | 907 | review: merge |
-| `gehandelt` | `handeln` | 907 | review: merge |
-| `geilen` | `geil` | 906 | review: merge |
-| `beitrag` | `Beitrag` | 905 | review: merge |
-| `Ausschuß` | `Ausschuss` | 904 | review: merge |
-| `mitgeführt` | `mitführen` | 904 | review: merge |
-| `wort` | `Wort` | 904 | review: merge |
-| `kabel` | `Kabel` | 903 | review: merge |
-| `unsre` | `unser` | 899 | review: merge |
-| `Abschalte` | `abschalten` | 898 | review: merge |
+| `gehandelt` | `handeln` | 492 | review: merge |
+| `geilen` | `geil` | 825 | review: merge |
+| `beitrag` | `Beitrag` | 907 | review: merge |
+| `mitgeführt` | `mitführen` | 532 | review: merge |
+| `wort` | `Wort` | 848 | review: merge |
+| `kabel` | `Kabel` | 896 | review: merge |
+| `bdsm` | `BDSM` | 902 | review: merge |
+| `unsre` | `unser` | 814 | review: merge |
+| `Abschalte` | `abschalten` | 839 | review: merge |
 | `Terasse` | `Terrasse` | 898 | review: merge |
-| `erlebt` | `erleben` | 898 | review: merge |
-| `populäre` | `populär` | 898 | review: merge |
-| `Experimentier` | `experimentieren` | 896 | review: merge |
+| `erlebt` | `erleben` | 890 | review: merge |
+| `Experimentier` | `experimentieren` | 641 | review: merge |
 | `einschl` | `einschließlich` | 896 | review: merge |
-| `vieleicht` | `vielleicht` | 895 | review: merge |
-| `zeitnahe` | `zeitnah` | 894 | review: merge |
-| `stunde` | `Stunde` | 893 | review: merge |
-| `box` | `Box` | 892 | review: merge |
+| `vieleicht` | `vielleicht` | 909 | review: merge |
+| `zeitnahe` | `zeitnah` | 130 | review: merge |
+| `stunde` | `Stunde` | 724 | review: merge |
+| `box` | `Box` | 914 | review: merge |
 | `job` | `Job` | 892 | review: merge |
-| `Bunt` | `bunt` | 891 | review: merge |
-| `Gefall` | `Gefälle` | 890 | review: merge |
-| `Jüdische` | `jüdisch` | 890 | review: merge |
-| `roll` | `Rolle` | 890 | review: merge |
-| `Sele` | `Selen` | 888 | review: merge |
-| `Freu` | `sich freuen` | 885 | review: merge |
-| `Zang` | `Zange` | 884 | review: merge |
-| `leistung` | `Leistung` | 884 | review: merge |
-| `Tschechische` | `tschechisch` | 883 | review: merge |
-| `Anziehe` | `anziehen` | 882 | review: merge |
-| `wärs` | `sein` | 882 | review: merge |
-| `Servieren` | `servieren` | 880 | review: merge |
-| `Gibts` | `geben` | 878 | review: merge |
-| `poste` | `posten` | 877 | review: merge |
-| `Geil` | `geil` | 876 | review: merge |
-| `Herberg` | `Herberge` | 876 | review: merge |
-| `Programmieren` | `programmieren` | 876 | review: merge |
-| `lik` | `Like` | 876 | review: merge |
-| `orang` | `orange` | 876 | review: merge |
-| `Anbringe` | `anbringen` | 875 | review: merge |
-| `admin` | `Admin` | 875 | review: merge |
-| `geschichte` | `Geschichte` | 875 | review: merge |
-| `charmante` | `charmant` | 872 | review: merge |
-| `Quo` | `Status quo` | 871 | review: merge |
-| `ziel` | `Ziel` | 871 | review: merge |
-| `Außen` | `außen` | 870 | review: merge |
-| `zurückgeschickt` | `zurückschicken` | 870 | review: merge |
+| `Gefall` | `Gefälle` | 892 | review: merge |
+| `Jüdische` | `jüdisch` | 862 | review: merge |
+| `roll` | `Rolle` | 798 | review: merge |
+| `Sele` | `Selen` | 890 | review: merge |
+| `Freu` | `sich freuen` | 652 | review: merge |
+| `Zang` | `Zange` | 70 | review: merge |
+| `leistung` | `Leistung` | 824 | review: merge |
+| `Anziehe` | `anziehen` | 565 | review: merge |
+| `wärs` | `sein` | 875 | review: merge |
+| `Gibts` | `geben` | 86 | review: merge |
+| `poste` | `posten` | 274 | review: merge |
+| `Geil` | `geil` | 716 | review: merge |
+| `Herberg` | `Herberge` | 741 | review: merge |
+| `Programmieren` | `programmieren` | 367 | review: merge |
+| `lik` | `Like` | 317 | review: merge |
+| `orang` | `orange` | 2,124 | review: merge |
+| `admin` | `Admin` | 860 | review: merge |
+| `geschichte` | `Geschichte` | 894 | review: merge |
+| `ziel` | `Ziel` | 591 | review: merge |
+| `Außen` | `außen` | 160 | review: merge |
+| `zurückgeschickt` | `zurückschicken` | 866 | review: merge |
 | `ahnung` | `Ahnung` | 869 | review: merge |
-| `evt` | `eventuell` | 869 | review: merge |
+| `evt` | `eventuell` | 981 | review: merge |
 | `höhe` | `Höhe` | 867 | review: merge |
-| `Katz` | `Katze` | 865 | review: merge |
-| `Westfälische` | `westfälisch` | 865 | review: merge |
-| `luft` | `Luft` | 862 | review: merge |
-| `aufm` | `auf` | 858 | review: merge |
-| `erneuerbaren` | `erneuerbar` | 858 | review: merge |
-| `Trete` | `treten` | 857 | review: merge |
-| `Programmier` | `programmieren` | 856 | review: merge |
-| `angesteuert` | `ansteuern` | 856 | review: merge |
+| `Westfälische` | `westfälisch` | 793 | review: merge |
+| `luft` | `Luft` | 863 | review: merge |
+| `aufm` | `auf` | 861 | review: merge |
+| `Programmier` | `programmieren` | 609 | review: merge |
+| `angesteuert` | `ansteuern` | 973 | review: merge |
 | `umgesetzt` | `umsetzen` | 856 | review: merge |
-| `Ambulante` | `ambulant` | 855 | review: merge |
-| `Pc` | `PC` | 852 | review: merge |
-| `Rach` | `Rachen` | 852 | review: merge |
-| `vgl` | `vergleichen` | 852 | review: merge |
+| `Ambulante` | `ambulant` | 1,002 | review: merge |
+| `nrw` | `NRW` | 808 | review: merge |
+| `Pc` | `PC` | 851 | review: merge |
+| `Rach` | `Rachen` | 193 | review: merge |
+| `vgl` | `vergleichen` | 826 | review: merge |
 | `angetrieben` | `antreiben` | 851 | review: merge |
-| `gestartet` | `starten` | 851 | review: merge |
-| `ists` | `sein` | 851 | review: merge |
-| `kannste` | `können` | 851 | review: merge |
-| `wuerde` | `würde` | 851 | review: merge |
-| `Höchst` | `höchst` | 850 | review: merge |
-| `erfolg` | `Erfolg` | 849 | review: merge |
-| `pass` | `Pass` | 849 | review: merge |
-| `zoll` | `Zoll` | 849 | review: merge |
+| `ists` | `sein` | 849 | review: merge |
+| `kannste` | `können` | 849 | review: merge |
+| `wuerde` | `werden` | 814 | review: merge |
+| `Höchst` | `höchst` | 1,053 | review: merge |
+| `komplizieren` | `kompliziert` | 1,295 | review: merge |
+| `erfolg` | `Erfolg` | 1,157 | review: merge |
+| `pass` | `passen` | 791 | review: merge |
+| `zoll` | `Zoll` | 1,072 | review: merge |
 | `Mwst` | `Mehrwertsteuer` | 847 | review: merge |
-| `bezug` | `Bezug` | 847 | review: merge |
-| `begangen` | `begehen` | 846 | review: merge |
-| `Botanische` | `botanisch` | 844 | review: merge |
-| `Ruhig` | `ruhig` | 844 | review: merge |
-| `Vorlese` | `vorlesen` | 844 | review: merge |
-| `gehren` | `gehören` | 844 | review: merge |
-| `gelinkt` | `linken` | 844 | review: merge |
-| `fang` | `fangen` | 842 | review: merge |
-| `fernzuhalten` | `fernhalten` | 841 | review: merge |
-| `vereinigt` | `vereinigen` | 839 | review: merge |
-| `Loslasse` | `loslassen` | 838 | review: merge |
-| `finds` | `finden` | 838 | review: merge |
-| `irgendeinen` | `irgendein` | 838 | review: merge |
-| `Selber` | `selber` | 836 | review: merge |
-| `Fein` | `fein` | 835 | review: merge |
-| `Mrd` | `Milliarde` | 835 | review: merge |
-| `abschliessen` | `abschließen` | 835 | review: merge |
+| `bezug` | `Bezug` | 848 | review: merge |
+| `begangen` | `begehen` | 100 | review: merge |
+| `Botanische` | `botanisch` | 851 | review: merge |
+| `Ruhig` | `ruhig` | 825 | review: merge |
+| `Vorlese` | `vorlesen` | 882 | review: merge |
+| `gelinkt` | `linken` | 83 | review: merge |
+| `Jüngere` | `jung` | 841 | review: merge |
+| `vereinigt` | `vereinigen` | 76 | review: merge |
+| `Loslasse` | `loslassen` | 603 | review: merge |
+| `finds` | `finden` | 837 | review: merge |
+| `Fein` | `fein` | 658 | review: merge |
+| `Mrd` | `Milliarde` | 855 | review: merge |
+| `abschliessen` | `abschließen` | 648 | review: merge |
 | `gestaltet` | `gestalten` | 835 | review: merge |
-| `Verfügbar` | `verfügbar` | 833 | review: merge |
-| `kraß` | `krass` | 831 | review: merge |
-| `natuerlich` | `natürlich` | 831 | review: merge |
-| `Kribbel` | `Kribbeln` | 830 | review: merge |
-| `genutzt` | `nutzen` | 830 | review: merge |
-| `entwurmt` | `entwurmen` | 828 | review: merge |
-| `getötet` | `töten` | 828 | review: merge |
-| `vereinbart` | `vereinbaren` | 828 | review: merge |
-| `Befülle` | `befüllen` | 826 | review: merge |
-| `aUCH` | `auch` | 824 | review: merge |
-| `potenziellen` | `potenziell` | 824 | review: merge |
+| `Verfügbar` | `verfügbar` | 1,395 | review: merge |
+| `kraß` | `krass` | 285 | review: merge |
+| `natuerlich` | `natürlich` | 844 | review: merge |
+| `Kribbel` | `kribbeln` | 924 | review: merge |
+| `genutzt` | `nutzen` | 778 | review: merge |
+| `vereinbart` | `vereinbaren` | 759 | review: merge |
+| `Befülle` | `befüllen` | 444 | review: merge |
+| `aUCH` | `auch` | 951 | review: merge |
 | `Dumme` | `dumm` | 823 | review: merge |
-| `bekomm` | `bekommen` | 822 | review: merge |
-| `cd` | `CD` | 821 | review: merge |
-| `Füsse` | `Fuß` | 819 | review: merge |
-| `herausgegeben` | `herausgeben` | 819 | review: merge |
+| `bekomm` | `bekommen` | 830 | review: merge |
+| `cd` | `CD` | 819 | review: merge |
+| `Fifa` | `FIFA` | 820 | review: merge |
+| `Füsse` | `Fuß` | 1,771 | review: merge |
+| `herausgegeben` | `herausgeben` | 401 | review: merge |
 | `jmd` | `jemand` | 819 | review: merge |
-| `multipliziert` | `multiplizieren` | 819 | review: merge |
-| `zulieb` | `zuliebe` | 818 | review: merge |
-| `Bünde` | `Bund` | 817 | review: merge |
-| `Förder` | `fördern` | 815 | review: merge |
-| `Knowhow` | `Know-how` | 814 | review: merge |
-| `m` | `M` | 85,123 | review: merge |
-| `x` | `X` | 62,245 | review: merge |
-| `s` | `S` | 45,190 | review: merge |
-| `g` | `G` | 42,147 | review: merge |
-| `Gern` | `gern` | 22,569 | review: merge |
-| `Online` | `online` | 21,201 | review: merge |
-| `b` | `B` | 19,977 | review: merge |
-| `e` | `E` | 14,515 | review: merge |
-| `l` | `L` | 11,795 | review: merge |
-| `c` | `C` | 11,581 | review: merge |
-| `t` | `T` | 10,447 | review: merge |
-| `Erste` | `erste` | 7,176 | review: merge |
-| `Highlights` | `Highlight` | 6,818 | review: merge |
-| `Mag` | `mögen` | 6,773 | review: merge |
-| `Nächste` | `nächste` | 6,011 | review: merge |
-| `eBook` | `Ebook` | 5,516 | review: merge |
-| `Lieber` | `lieber` | 4,623 | review: merge |
-| `fall` | `Fall` | 4,329 | review: merge |
-| `Arme` | `Arm` | 4,170 | review: merge |
-| `Mehr` | `mehr` | 4,118 | review: merge |
-| `Profitieren` | `profitieren` | 3,852 | review: merge |
-| `Grille` | `grillen` | 3,744 | review: merge |
-| `Werkstätte` | `Werkstatt` | 3,708 | review: merge |
-| `Tablets` | `Tablet` | 3,694 | review: merge |
+| `multipliziert` | `multiplizieren` | 803 | review: merge |
+| `Bünde` | `Bund` | 820 | review: merge |
+| `Förder` | `fördern` | 859 | review: merge |
+| `Norddeutsche` | `norddeutsch` | 559 | review: merge |
+| `Knowhow` | `Know-how` | 841 | review: merge |
+| `m` | `M` | 33,948 | review: merge |
+| `x` | `X` | 62,292 | review: merge |
+| `s` | `S` | 45,180 | review: merge |
+| `g` | `G` | 29,168 | review: merge |
+| `Gern` | `gern` | 22,904 | review: merge |
+| `Online` | `online` | 6,160 | review: merge |
+| `b` | `B` | 19,940 | review: merge |
+| `e` | `E` | 14,533 | review: merge |
+| `l` | `L` | 11,294 | review: merge |
+| `c` | `C` | 11,596 | review: merge |
+| `t` | `T` | 503 | review: merge |
+| `Erste` | `erste` | 10,396 | review: merge |
+| `Mag` | `mögen` | 6,748 | review: merge |
+| `Nächste` | `nächst` | 4,289 | review: merge |
+| `eBook` | `E-Book` | 5,527 | review: merge |
+| `radfahren` | `Rad fahren` | 4,700 | review: merge |
+| `Lieber` | `lieber` | 770 | review: merge |
+| `fall` | `Fall` | 3,560 | review: merge |
+| `Mehr` | `mehr` | 2,680 | review: merge |
+| `Werkstätte` | `Werkstatt` | 3,721 | review: merge |
+| `Tablets` | `Tablet` | 117 | review: merge |
 | `Praktische` | `praktisch` | 3,540 | review: merge |
-| `Perfekt` | `perfekt` | 3,276 | review: merge |
-| `Französische` | `französisch` | 3,255 | review: merge |
-| `Letzte` | `letzte` | 2,978 | review: merge |
-| `DVDs` | `DVD` | 2,976 | review: merge |
-| `Plakate` | `Plakat` | 2,905 | review: merge |
-| `hellen` | `hell` | 2,768 | review: merge |
-| `Potenziale` | `Potenzial` | 2,744 | review: merge |
-| `Personenbezogene` | `personenbezogen` | 2,513 | review: merge |
-| `Gewürze` | `Gewürz` | 2,442 | review: merge |
+| `Perfekt` | `perfekt` | 3,313 | review: merge |
+| `Letzte` | `letzte` | 1,335 | review: merge |
+| `DVDs` | `DVD` | 70 | review: merge |
+| `hellen` | `hell` | 2,449 | review: merge |
+| `Potenziale` | `Potenzial` | 2,743 | review: merge |
 | `Handeln` | `handeln` | 2,386 | review: merge |
-| `Dinger` | `Ding` | 2,384 | review: merge |
-| `Displays` | `Display` | 2,326 | review: merge |
-| `Überzeugen` | `überzeugen` | 2,220 | review: merge |
-| `Tweets` | `Tweet` | 2,176 | review: merge |
-| `Lassen` | `lassen` | 2,103 | review: merge |
-| `Tippen` | `tippen` | 2,065 | review: merge |
-| `Module` | `Modul` | 2,058 | review: merge |
-| `samen` | `Samen` | 2,003 | review: merge |
-| `Aktiv` | `aktiv` | 1,957 | review: merge |
-| `Angeblich` | `angeblich` | 1,888 | review: merge |
-| `Völlig` | `völlig` | 1,879 | review: merge |
-| `iN` | `in` | 1,876 | review: merge |
-| `Medizinische` | `medizinisch` | 1,861 | review: merge |
-| `klamm` | `Klammer` | 1,812 | review: merge |
-| `Mods` | `Mod` | 1,788 | review: merge |
+| `Dinger` | `Ding` | 2,393 | review: merge |
+| `Displays` | `Display` | 2,121 | review: merge |
+| `Lassen` | `lassen` | 93 | review: merge |
+| `Tippen` | `tippen` | 1,791 | review: merge |
+| `Module` | `Modul` | 2,334 | review: merge |
+| `samen` | `Samen` | 2,458 | review: merge |
+| `Aktiv` | `aktiv` | 1,688 | review: merge |
+| `Medizinische` | `medizinisch` | 1,672 | review: merge |
+| `Mods` | `Mod` | 969 | review: merge |
 | `Größere` | `groß` | 1,784 | review: merge |
-| `Pools` | `Pool` | 1,782 | review: merge |
-| `Kürzlich` | `kürzlich` | 1,779 | review: merge |
-| `Negativ` | `negativ` | 1,759 | review: merge |
-| `Prüfen` | `prüfen` | 1,672 | review: merge |
-| `nächste` | `nächst` | 1,653 | review: merge |
-| `uhr` | `Uhr` | 1,639 | review: merge |
-| `Hierzu` | `hierzu` | 1,611 | review: merge |
-| `Felsen` | `Fels` | 1,582 | review: merge |
-| `Jährlich` | `jährlich` | 1,569 | review: merge |
-| `Tattoos` | `Tattoo` | 1,517 | review: merge |
-| `Grabe` | `Graben` | 1,466 | review: merge |
-| `rüde` | `Rüde` | 1,428 | review: merge |
-| `Muslime` | `Muslim` | 1,421 | review: merge |
-| `Studiengänge` | `Studiengang` | 1,385 | review: merge |
-| `Kreditinstitute` | `Kreditinstitut` | 1,374 | review: merge |
-| `wii` | `Wii` | 1,367 | review: merge |
-| `nm` | `Nm` | 1,318 | review: merge |
-| `thema` | `Thema` | 1,287 | review: merge |
-| `Scannen` | `scannen` | 1,260 | review: merge |
-| `Gräber` | `Grab` | 1,051 | review: merge |
-| `Workflows` | `Workflow` | 1,251 | review: merge |
-| `pc` | `PC` | 1,240 | review: merge |
-| `Buse` | `Busen` | 1,226 | review: merge |
-| `Wohnmobile` | `Wohnmobil` | 1,213 | review: merge |
-| `Zelte` | `Zelt` | 1,189 | review: merge |
-| `Onlineshops` | `Onlineshop` | 1,159 | review: merge |
-| `Testen` | `testen` | 1,158 | review: merge |
-| `Grüsse` | `Gruss` | 1,154 | review: merge |
-| `Bildschirme` | `Bildschirm` | 1,148 | review: merge |
-| `Rausche` | `rauschen` | 1,144 | review: merge |
-| `Wunderbar` | `wunderbar` | 1,141 | review: merge |
-| `Staun` | `staunen` | 1,129 | review: merge |
-| `Automobile` | `Automobil` | 1,128 | review: merge |
-| `Digitale` | `digital` | 1,115 | review: merge |
-| `Maßgeblich` | `maßgeblich` | 1,108 | review: merge |
-| `ex` | `Ex` | 1,104 | review: merge |
-| `Labore` | `Labor` | 1,092 | review: merge |
-| `Gass` | `Gasse` | 1,089 | review: merge |
-| `Anschliessend` | `anschließend` | 1,078 | review: merge |
-| `Downloade` | `downloaden` | 1,071 | review: merge |
-| `Pedale` | `Pedal` | 1,060 | review: merge |
-| `Schals` | `Schal` | 1,058 | review: merge |
-| `Neugierig` | `neugierig` | 1,055 | review: merge |
-| `Kindertagesstätten` | `Kindertagesstätte` | 1,049 | review: merge |
-| `Wendungen` | `Wendung` | 1,044 | review: merge |
-| `Sonnenschirme` | `Sonnenschirm` | 1,038 | review: merge |
-| `Vorgehensweisen` | `Vorgehensweise` | 1,032 | review: merge |
-| `Grüße` | `Gruß` | 1,031 | review: merge |
-| `Schwierigkeitsgrade` | `Schwierigkeitsgrad` | 1,025 | review: merge |
-| `Jackpots` | `Jackpot` | 1,015 | review: merge |
-| `herz` | `Herz` | 1,003 | review: merge |
-| `Urlaube` | `Urlaub` | 1,001 | review: merge |
-| `Achja` | `achja` | 1,000 | review: merge |
-| `Nahezu` | `nahezu` | 995 | review: merge |
-| `ibiza` | `Ibiza` | 993 | review: merge |
-| `Wahlweise` | `wahlweise` | 983 | review: merge |
-| `Rote` | `rot` | 979 | review: merge |
-| `Tutorials` | `Tutorial` | 963 | review: merge |
-| `Musikalisch` | `musikalisch` | 956 | review: merge |
-| `Patche` | `Patch` | 936 | review: merge |
-| `Webinare` | `Webinar` | 931 | review: merge |
-| `Schnitte` | `Schnitt` | 930 | review: merge |
-| `Willen` | `Wille` | 929 | review: merge |
-| `Materiale` | `Material` | 927 | review: merge |
-| `Dates` | `Date` | 919 | review: merge |
-| `wichtigste` | `Wichtigste` | 914 | review: merge |
-| `Extrakte` | `Extrakt` | 905 | review: merge |
-| `gend` | `Gender` | 899 | review: merge |
-| `rauen` | `rau` | 893 | review: merge |
-| `ausser` | `außer` | 889 | review: merge |
-| `Bergische` | `bergisch` | 885 | review: merge |
+| `Pools` | `Pool` | 1,637 | review: merge |
+| `Negativ` | `negativ` | 1,318 | review: merge |
+| `Prüfen` | `prüfen` | 233 | review: merge |
+| `Single` | `Single#Masc` | 128 | review: merge |
+| `uhr` | `Uhr` | 1,493 | review: merge |
+| `Hierzu` | `hierzu` | 7,411 | review: merge |
+| `Tattoos` | `Tattoo` | 1,519 | review: merge |
+| `Studiengänge` | `Studiengang` | 231 | review: merge |
+| `Kreditinstitute` | `Kreditinstitut` | 1,057 | review: merge |
+| `wii` | `Wii` | 262 | review: merge |
+| `thema` | `Thema` | 1,323 | review: merge |
+| `Scannen` | `scannen` | 836 | review: merge |
+| `Gräber` | `Grab` | 1,050 | review: merge |
+| `Workflows` | `Workflow` | 1,028 | review: merge |
+| `pc` | `PC` | 1,239 | review: merge |
+| `Buse` | `Busen` | 1,066 | review: merge |
+| `Testen` | `testen` | 1,541 | review: merge |
+| `Grüsse` | `Gruß` | 711 | review: merge |
+| `Wunderbar` | `wunderbar` | 883 | review: merge |
+| `Staun` | `staunen` | 1,240 | review: merge |
+| `Automobile` | `Automobil` | 354 | review: merge |
+| `Digitale` | `digital` | 205 | review: merge |
+| `ex` | `Ex` | 1,011 | review: merge |
+| `Labore` | `Labor` | 993 | review: merge |
+| `Gass` | `Gasse` | 100 | review: merge |
+| `Downloade` | `downloaden` | 288 | review: merge |
+| `Pedale` | `Pedal` | 1,048 | review: merge |
+| `Schals` | `Schal` | 1,514 | review: merge |
+| `Neugierig` | `neugierig` | 1,092 | review: merge |
+| `Kindertagesstätten` | `Kindertagesstätte` | 1,524 | review: merge |
+| `Sonnenschirme` | `Sonnenschirm` | 356 | review: merge |
+| `Grüße` | `Gruß` | 166 | review: merge |
+| `Schwierigkeitsgrade` | `Schwierigkeitsgrad` | 574 | review: merge |
+| `Jackpots` | `Jackpot` | 967 | review: merge |
+| `herz` | `Herz` | 1,029 | review: merge |
+| `Urlaube` | `Urlaub` | 843 | review: merge |
+| `Achja` | `ach` | 1,000 | review: merge |
+| `Nahezu` | `nahezu` | 341 | review: merge |
+| `Wahlweise` | `wahlweise` | 434 | review: merge |
+| `Rote` | `rot` | 917 | review: merge |
+| `Tutorials` | `Tutorial` | 86 | review: merge |
+| `Musikalisch` | `musikalisch` | 997 | review: merge |
+| `Patche` | `Patch` | 261 | review: merge |
+| `Webinare` | `Webinar` | 985 | review: merge |
+| `Willen` | `Wille` | 356 | review: merge |
+| `Materiale` | `Material` | 917 | review: merge |
+| `Dates` | `Date` | 222 | review: merge |
+| `wichtigste` | `wichtig` | 497 | review: merge |
+| `rauen` | `rau` | 728 | review: merge |
+| `ausser` | `außer` | 929 | review: merge |
 | `ps` | `PS` | 878 | review: merge |
-| `PDFs` | `PDF` | 877 | review: merge |
-| `Backups` | `Backup` | 867 | review: merge |
-| `Auslaufen` | `auslaufen` | 855 | review: merge |
-| `iPhon` | `iPhone` | 850 | review: merge |
-| `icloud` | `iCloud` | 849 | review: merge |
-| `Gelbe` | `gelb` | 847 | review: merge |
-| `Allein` | `allein` | 834 | review: merge |
-| `kamera` | `Kamera` | 823 | review: merge |
-| `Vintage` | `vintage` | 818 | review: merge |
-| `Kombinieren` | `kombinieren` | 816 | review: merge |
-| `Fingerabdrücke` | `Fingerabdruck` | 813 | review: merge |
-| `Nr` | `Nummer` | 810 | review: merge |
-| `Mikrofone` | `Mikrofon` | 809 | review: merge |
-| `Rechtzeitig` | `rechtzeitig` | 806 | review: merge |
-| `Etikette` | `Etikett` | 804 | review: merge |
-| `Deutlich` | `deutlich` | 800 | review: merge |
-| `Schleimhäute` | `Schleimhaut` | 788 | review: merge |
-| `Erneuerbar` | `erneuerbar` | 787 | review: merge |
-| `Transparente` | `Transparent` | 786 | review: merge |
-| `Ü` | `ü` | 783 | review: merge |
-| `Unikate` | `Unikat` | 782 | review: merge |
-| `Vertragsverhältniss` | `Vertragsverhältnis` | 774 | review: merge |
-| `anm` | `Anmerkung` | 764 | review: merge |
-| `Geldbörsen` | `Geldbörse` | 763 | review: merge |
-| `Felse` | `Fels` | 758 | review: merge |
-| `Kreative` | `kreativ` | 758 | review: merge |
-| `Selfies` | `Selfie` | 746 | review: merge |
-| `Wandtattoos` | `Wandtattoo` | 738 | review: merge |
+| `PDFs` | `PDF` | 578 | review: merge |
+| `Auslaufen` | `auslaufen` | 649 | review: merge |
+| `iPhon` | `iPhone` | 306 | review: merge |
+| `icloud` | `iCloud` | 490 | review: merge |
+| `kamera` | `Kamera` | 773 | review: merge |
+| `Vintage` | `vintage` | 568 | review: merge |
+| `Nr` | `Nummer` | 877 | review: merge |
+| `Deutlich` | `deutlich` | 855 | review: merge |
+| `Schleimhäute` | `Schleimhaut` | 897 | review: merge |
+| `Erneuerbar` | `erneuerbar` | 1,947 | review: merge |
+| `Ü` | `ü` | 781 | review: merge |
+| `Unikate` | `Unikat` | 893 | review: merge |
+| `Kreative` | `kreativ` | 764 | review: merge |
 | `Shampoos` | `Shampoo` | 737 | review: merge |
-| `So` | `so` | 734 | review: merge |
-| `Kontaktformulars` | `Kontaktformular` | 733 | review: merge |
-| `Politische` | `politisch` | 731 | review: merge |
-| `Träume` | `Traum` | 729 | review: merge |
-| `LKWs` | `LKW` | 728 | review: merge |
-| `Eigene` | `eigen` | 727 | review: merge |
-| `Definitiv` | `definitiv` | 721 | review: merge |
-| `Spitäler` | `Spital` | 710 | review: merge |
-| `chance` | `Chance` | 710 | review: merge |
-| `Passe` | `passen` | 702 | review: merge |
-| `Städtereisen` | `Städtereise` | 694 | review: merge |
-| `examen` | `Examen` | 690 | review: merge |
-| `gute` | `gut` | 687 | review: merge |
-| `lumen` | `Lumen` | 680 | review: merge |
-| `Rundreisen` | `Rundreise` | 669 | review: merge |
-| `Passen` | `passen` | 667 | review: merge |
-| `Todesfälle` | `Todesfall` | 664 | review: merge |
-| `Terminals` | `Terminal` | 660 | review: merge |
-| `Nachhaltig` | `nachhaltig` | 650 | review: merge |
-| `Winde` | `Wind` | 650 | review: merge |
-| `Kaffees` | `Kaffee` | 649 | review: merge |
-| `Faxe` | `Fax` | 644 | review: merge |
-| `Wusstest` | `wissen` | 640 | review: merge |
-| `Bewusst` | `bewusst` | 637 | review: merge |
-| `Wunderschön` | `wunderschön` | 635 | review: merge |
-| `Delfine` | `Delfin` | 634 | review: merge |
-| `eau` | `Eau` | 630 | review: merge |
-| `Hmmm` | `hmmm` | 629 | review: merge |
-| `Ihrerseits` | `ihrerseits` | 626 | review: merge |
-| `Künftig` | `künftig` | 625 | review: merge |
-| `dasMehr` | `Mehr` | 625 | review: merge |
-| `Perücken` | `Perücke` | 621 | review: merge |
-| `eckdaten` | `Eckdaten` | 618 | review: merge |
-| `Mitteldeutsch` | `mitteldeutsch` | 609 | review: merge |
-| `lego` | `LEGO` | 609 | review: merge |
-| `Verstellbare` | `verstellbar` | 608 | review: merge |
-| `Campe` | `campen` | 607 | review: merge |
-| `Optimieren` | `optimieren` | 604 | review: merge |
-| `Ähm` | `ähm` | 602 | review: merge |
-| `selbermachen` | `Selbermachen` | 594 | review: merge |
-| `Tribute` | `Tribut` | 593 | review: merge |
-| `Sonderanfertigungen` | `Sonderanfertigung` | 591 | review: merge |
-| `Arbeiten` | `arbeiten` | 589 | review: merge |
-| `Headsets` | `Headset` | 589 | review: merge |
-| `Zähle` | `zählen` | 589 | review: merge |
-| `Schlagworte` | `Schlagwort` | 584 | review: merge |
-| `autofahren` | `Autofahren` | 583 | review: merge |
-| `details` | `Detail` | 582 | review: merge |
+| `So` | `so` | 2,162 | review: merge |
+| `Politische` | `politisch` | 303 | review: merge |
+| `Eigene` | `eigen` | 908 | review: merge |
+| `Definitiv` | `definitiv` | 102 | review: merge |
+| `Spitäler` | `Spital` | 91 | review: merge |
+| `chance` | `Chance` | 685 | review: merge |
+| `Städtereisen` | `Städtereise` | 661 | review: merge |
+| `lumen` | `Lumen` | 1,100 | review: merge |
+| `Rundreisen` | `Rundreise` | 668 | review: merge |
+| `Nachhaltig` | `nachhaltig` | 1,068 | review: merge |
+| `Faxe` | `Fax` | 603 | review: merge |
+| `Wusstest` | `wissen` | 642 | review: merge |
+| `Bewusst` | `bewusst` | 768 | review: merge |
+| `Wunderschön` | `wunderschön` | 249 | review: merge |
+| `eau` | `Eau` | 65 | review: merge |
+| `Hmmm` | `hmmm` | 664 | review: merge |
+| `Ihrerseits` | `ihrerseits` | 271 | review: merge |
+| `Künftig` | `künftig` | 1,495 | review: merge |
+| `dasMehr` | `mehr` | 613 | review: merge |
+| `eckdaten` | `Eckdaten` | 166 | review: merge |
+| `lego` | `LEGO` | 172 | review: merge |
+| `Verstellbare` | `verstellbar` | 567 | review: merge |
+| `Campe` | `campen` | 656 | review: merge |
+| `Optimieren` | `optimieren` | 355 | review: merge |
+| `Ähm` | `ähm` | 411 | review: merge |
+| `selbermachen` | `Selbermachen` | 182 | review: merge |
+| `Freien` | `Freie` | 4,924 | review: merge |
+| `Arbeiten` | `arbeiten` | 657 | review: merge |
+| `Headsets` | `Headset` | 142 | review: merge |
+| `autofahren` | `Auto fahren` | 1,732 | review: merge |
+| `details` | `Detail` | 675 | review: merge |
 | `Historisch` | `historisch` | 579 | review: merge |
-| `Objektive` | `Objektiv` | 576 | review: merge |
-| `Schreie` | `Schrei` | 574 | review: merge |
-| `ai` | `AI` | 566 | review: merge |
-| `Pulse` | `Puls` | 565 | review: merge |
-| `Lang` | `lang` | 564 | review: merge |
-| `Graphen` | `Graph` | 559 | review: merge |
-| `Griechische` | `Griechisch` | 554 | review: merge |
-| `Lippenstifte` | `Lippenstift` | 550 | review: merge |
-| `penis` | `Penis` | 549 | review: merge |
-| `Rotweine` | `Rotwein` | 547 | review: merge |
-| `Spanische` | `Spanisch` | 545 | review: merge |
-| `Vegane` | `vegan` | 542 | review: merge |
+| `Objektive` | `Objektiv` | 583 | review: merge |
+| `Schreie` | `Schrei` | 408 | review: merge |
+| `ai` | `AI` | 227 | review: merge |
+| `Pulse` | `Puls` | 561 | review: merge |
+| `Lang` | `lang` | 3,313 | review: merge |
+| `Graphen` | `Graph` | 71 | review: merge |
+| `Griechische` | `Griechisch` | 143 | review: merge |
+| `Lippenstifte` | `Lippenstift` | 160 | review: merge |
+| `penis` | `Penis` | 601 | review: merge |
+| `Rotweine` | `Rotwein` | 768 | review: merge |
+| `Vegane` | `vegan` | 557 | review: merge |
 | `Whirlpools` | `Whirlpool` | 540 | review: merge |
-| `Puzzles` | `Puzzle` | 539 | review: merge |
-| `schmerz` | `Schmerz` | 538 | review: merge |
-| `Verweisen` | `Verweis` | 533 | review: merge |
-| `ggmbH` | `gGmbH` | 533 | review: merge |
-| `Dampfen` | `dampfen` | 532 | review: merge |
-| `KMUs` | `KMU` | 532 | review: merge |
-| `Veränderungsprozesse` | `Veränderungsprozess` | 528 | review: merge |
-| `Bundesamts` | `Bundesamt` | 526 | review: merge |
-| `Hämorrhoiden` | `Hämorrhoide` | 524 | review: merge |
-| `Zertifiziert` | `zertifiziert` | 524 | review: merge |
-| `Produktionsprozesse` | `Produktionsprozess` | 519 | review: merge |
-| `Verbinden` | `verbinden` | 517 | review: merge |
-| `Japanische` | `Japanisch` | 513 | review: merge |
-| `davis` | `Davis` | 507 | review: merge |
-| `Hotspots` | `Hotspot` | 505 | review: merge |
-| `PKWs` | `PKW` | 503 | review: merge |
-| `Audits` | `Audit` | 501 | review: merge |
-| `Hoodies` | `Hoodie` | 501 | review: merge |
-| `Erweitern` | `erweitern` | 499 | review: merge |
-| `Lagerbestände` | `Lagerbestand` | 495 | review: merge |
-| `Tanke` | `tanken` | 495 | review: merge |
-| `Gewänder` | `Gewand` | 493 | review: merge |
-| `Schlafsäcke` | `Schlafsack` | 492 | review: merge |
-| `Grosser` | `groß` | 490 | review: merge |
-| `Huhu` | `huhu` | 487 | review: merge |
-| `Neuerscheinungen` | `Neuerscheinung` | 487 | review: merge |
-| `Livestreams` | `Livestream` | 486 | review: merge |
-| `Öffentlich` | `öffentlich` | 486 | review: merge |
-| `Gräbern` | `Grab` | 485 | review: merge |
-| `Arbeitsprozesse` | `Arbeitsprozess` | 484 | review: merge |
-| `Halb` | `halb` | 483 | review: merge |
-| `Räucher` | `räuchern` | 480 | review: merge |
-| `Slogans` | `Slogan` | 480 | review: merge |
-| `Dienstleistern` | `Dienstleister` | 479 | review: merge |
-| `Balladen` | `Ballade` | 478 | review: merge |
-| `kurs` | `Kurs` | 478 | review: merge |
+| `Puzzles` | `Puzzle` | 229 | review: merge |
+| `schmerz` | `Schmerz` | 809 | review: merge |
+| `ggmbH` | `gGmbH` | 1,335 | review: merge |
+| `Dampfen` | `dampfen` | 456 | review: merge |
+| `KMUs` | `KMU` | 529 | review: merge |
+| `Bundesamts` | `Bundesamt` | 623 | review: merge |
+| `Hämorrhoiden` | `Hämorrhoide` | 856 | review: merge |
+| `Zertifiziert` | `zertifiziert` | 572 | review: merge |
+| `Wohnen` | `wohnen` | 513 | review: merge |
+| `Hotspots` | `Hotspot` | 354 | review: merge |
+| `Audits` | `Audit` | 205 | review: merge |
+| `Hoodies` | `Hoodie` | 649 | review: merge |
+| `Tanke` | `tanken` | 598 | review: merge |
+| `Gewänder` | `Gewand` | 489 | review: merge |
+| `Schlafsäcke` | `Schlafsack` | 136 | review: merge |
+| `Grosser` | `groß` | 496 | review: merge |
+| `Huhu` | `huhu` | 509 | review: merge |
+| `Neuerscheinungen` | `Neuerscheinung` | 621 | review: merge |
+| `Öffentlich` | `öffentlich` | 584 | review: merge |
+| `Halb` | `halb` | 439 | review: merge |
+| `Räucher` | `räuchern` | 437 | review: merge |
+| `Balladen` | `Ballade` | 425 | review: merge |
+| `kurs` | `Kurs` | 522 | review: merge |
 | `oz` | `Oz` | 478 | review: merge |
-| `Balle` | `Ballen` | 477 | review: merge |
-| `Derivate` | `Derivat` | 476 | review: merge |
-| `Interessieren` | `interessieren` | 476 | review: merge |
-| `Patente` | `Patent` | 474 | review: merge |
-| `Staune` | `staunen` | 473 | review: merge |
-| `Seltsam` | `seltsam` | 472 | review: merge |
-| `Paneele` | `Paneel` | 471 | review: merge |
-| `Kuscheln` | `kuscheln` | 468 | review: merge |
-| `Solide` | `solide` | 468 | review: merge |
-| `Horden` | `Horde` | 467 | review: merge |
-| `Herausragend` | `herausragend` | 466 | review: merge |
-| `Königreiche` | `Königreich` | 466 | review: merge |
-| `Ausschließlich` | `ausschließlich` | 465 | review: merge |
-| `Unfassbar` | `unfassbar` | 462 | review: merge |
-| `Gesuche` | `Gesuch` | 460 | review: merge |
-| `Heile` | `heilen` | 460 | review: merge |
-| `Aufklebern` | `Aufkleber` | 459 | review: merge |
-| `Bewerbe` | `Bewerb` | 458 | review: merge |
-| `Geldscheine` | `Geldschein` | 458 | review: merge |
-| `einkaufszentren` | `Einkaufszentrum` | 457 | review: merge |
-| `Sicherheitslücken` | `Sicherheitslücke` | 456 | review: merge |
-| `Preisnachlässe` | `Preisnachlass` | 455 | review: merge |
-| `Sonnenuntergänge` | `Sonnenuntergang` | 455 | review: merge |
-| `Gewiss` | `gewiss` | 454 | review: merge |
-| `Sinnvoll` | `sinnvoll` | 454 | review: merge |
-| `Probieren` | `probieren` | 453 | review: merge |
+| `Balle` | `Ballen` | 448 | review: merge |
+| `Derivate` | `Derivat` | 94 | review: merge |
+| `Interessieren` | `interessieren` | 82 | review: merge |
+| `Seltsam` | `seltsam` | 66 | review: merge |
+| `Paneele` | `Paneel` | 123 | review: merge |
+| `Kuscheln` | `kuscheln` | 512 | review: merge |
+| `Solide` | `solide` | 640 | review: merge |
+| `Königreiche` | `Königreich` | 457 | review: merge |
+| `Unfassbar` | `unfassbar` | 108 | review: merge |
+| `Gesuche` | `Gesuch` | 576 | review: merge |
+| `Heile` | `heilen` | 658 | review: merge |
+| `Aufklebern` | `Aufkleber` | 460 | review: merge |
+| `Preisnachlässe` | `Preisnachlass` | 408 | review: merge |
+| `Sonnenuntergänge` | `Sonnenuntergang` | 312 | review: merge |
+| `Gewiss` | `gewiss` | 484 | review: merge |
+| `Sinnvoll` | `sinnvoll` | 997 | review: merge |
 | `Qualitativ` | `qualitativ` | 453 | review: merge |
-| `Ratschläge` | `Ratschlag` | 453 | review: merge |
-| `Moduls` | `Modul` | 451 | review: merge |
-| `Wichtig` | `wichtig` | 451 | review: merge |
-| `Weißweine` | `Weißwein` | 450 | review: merge |
-| `Messestände` | `Messestand` | 449 | review: merge |
-| `Wehre` | `Wehr` | 449 | review: merge |
-| `gb` | `GB` | 445 | review: merge |
-| `Ferienunterkünfte` | `Ferienunterkunft` | 444 | review: merge |
-| `Konstrukteure` | `Konstrukteur` | 443 | review: merge |
-| `Poloshirts` | `Poloshirt` | 443 | review: merge |
-| `Dashboards` | `Dashboard` | 442 | review: merge |
-| `Balke` | `Balken` | 441 | review: merge |
-| `Anhalte` | `anhalten` | 439 | review: merge |
-| `Denkweisen` | `Denkweise` | 438 | review: merge |
-| `Bedarfe` | `Bedarf` | 437 | review: merge |
-| `Altenheime` | `Altenheim` | 435 | review: merge |
-| `Spielotheke` | `Spielothek` | 432 | review: merge |
-| `Ausbildungsberufe` | `Ausbildungsberuf` | 427 | review: merge |
-| `Smileys` | `Smiley` | 427 | review: merge |
-| `Stadträte` | `Stadtrat` | 427 | review: merge |
-| `Innovativ` | `innovativ` | 423 | review: merge |
-| `Superfoods` | `Superfood` | 422 | review: merge |
-| `Urlaubsreisen` | `Urlaubsreise` | 421 | review: merge |
-| `Wollen` | `wollen` | 421 | review: merge |
-| `Baumstämme` | `Baumstamm` | 419 | review: merge |
-| `Buchs` | `Buchse` | 419 | review: merge |
-| `Teilnahmeberechtigt` | `teilnahmeberechtigt` | 419 | review: merge |
+| `Moduls` | `Modul` | 109 | review: merge |
+| `Weißweine` | `Weißwein` | 542 | review: merge |
+| `Messestände` | `Messestand` | 245 | review: merge |
+| `Wehre` | `Wehr` | 447 | review: merge |
+| `gb` | `GB` | 431 | review: merge |
+| `Konstrukteure` | `Konstrukteur` | 330 | review: merge |
+| `Dashboards` | `Dashboard` | 225 | review: merge |
+| `Bedarfe` | `Bedarf` | 808 | review: merge |
+| `Altenheime` | `Altenheim` | 306 | review: merge |
+| `Spielotheke` | `Spielothek` | 649 | review: merge |
+| `Smileys` | `Smiley` | 302 | review: merge |
+| `Stadträte` | `Stadtrat` | 172 | review: merge |
+| `Innovativ` | `innovativ` | 300 | review: merge |
+| `Urlaubsreisen` | `Urlaubsreise` | 437 | review: merge |
+| `Wollen` | `wollen` | 675 | review: merge |
+| `Teilnahmeberechtigt` | `teilnahmeberechtigt` | 420 | review: merge |
 | `q` | `Q` | 419 | review: merge |
-| `Lande` | `landen` | 417 | review: merge |
-| `Leckerlis` | `Leckerli` | 417 | review: merge |
-| `basiswissen` | `Basiswissen` | 417 | review: merge |
-| `Jugendämter` | `Jugendamt` | 416 | review: merge |
-| `zunge` | `Zunge` | 416 | review: merge |
-| `Hochwertig` | `hochwertig` | 415 | review: merge |
-| `Reisemobile` | `Reisemobil` | 412 | review: merge |
-| `Entscheidungsprozesse` | `Entscheidungsprozess` | 410 | review: merge |
-| `Hande` | `Hand` | 410 | review: merge |
+| `Leckerlis` | `Leckerli` | 312 | review: merge |
+| `zunge` | `Zunge` | 537 | review: merge |
+| `Hochwertig` | `hochwertig` | 358 | review: merge |
+| `Reisemobile` | `Reisemobil` | 158 | review: merge |
+| `Hande` | `Hand` | 68 | review: merge |
 | `Revolutionäre` | `Revolutionär` | 410 | review: merge |
-| `Geldgebern` | `Geldgeber` | 409 | review: merge |
-| `Synonyme` | `Synonym` | 407 | review: merge |
-| `Persönliche` | `persönlich` | 402 | review: merge |
-| `Dritten` | `drittens` | 400 | review: merge |
+| `Geldgebern` | `Geldgeber` | 412 | review: merge |
+| `Synonyme` | `Synonym` | 1,200 | review: merge |
+| `Dritten` | `dritte` | 1,847 | review: merge |
 | `Faire` | `fair` | 400 | review: merge |
-| `Gehölze` | `Gehölz` | 400 | review: merge |
-| `Sichtweisen` | `Sichtweise` | 399 | review: merge |
-| `Diebstähle` | `Diebstahl` | 398 | review: merge |
-| `Fahren` | `fahren` | 397 | review: merge |
-| `Spielen` | `spielen` | 397 | review: merge |
-| `walther` | `Walther` | 397 | review: merge |
-| `Wegen` | `wegen` | 396 | review: merge |
-| `Heut` | `heute` | 394 | review: merge |
-| `Pellets` | `Pellet` | 394 | review: merge |
-| `Wünsch` | `wünschen` | 393 | review: merge |
-| `Reisen` | `reisen` | 392 | review: merge |
-| `Jahresabschlüsse` | `Jahresabschluss` | 391 | review: merge |
-| `Hübsch` | `hübsch` | 390 | review: merge |
-| `erspart` | `Ersparte` | 390 | review: merge |
-| `Langlaufen` | `langlaufen` | 389 | review: merge |
-| `Schilde` | `Schild` | 388 | review: merge |
-| `Playliste` | `Playlist` | 386 | review: merge |
+| `Gehölze` | `Gehölz` | 780 | review: merge |
+| `Diebstähle` | `Diebstahl` | 134 | review: merge |
+| `Fahren` | `fahren` | 421 | review: merge |
+| `Spielen` | `spielen` | 312 | review: merge |
+| `Wegen` | `wegen` | 67 | review: merge |
+| `Heut` | `heute` | 111 | review: merge |
+| `Pellets` | `Pellet` | 137 | review: merge |
+| `Wünsch` | `wünschen` | 561 | review: merge |
+| `Reisen` | `reisen` | 334 | review: merge |
+| `Jahresabschlüsse` | `Jahresabschluss` | 402 | review: merge |
+| `Hübsch` | `hübsch` | 453 | review: merge |
+| `erspart` | `Ersparte` | 337 | review: merge |
+| `Langlaufen` | `langlaufen` | 334 | review: merge |
+| `Playliste` | `Playlist` | 60 | review: merge |
 | `Beete` | `Beet` | 385 | review: merge |
-| `Äußerlich` | `äußerlich` | 384 | review: merge |
-| `Ärgerlich` | `ärgerlich` | 381 | review: merge |
-| `Tannen` | `Tanne` | 380 | review: merge |
-| `kw` | `kW` | 380 | review: merge |
-| `Jedesmal` | `jedesmal` | 379 | review: merge |
+| `Tannen` | `Tanne` | 268 | review: merge |
+| `kw` | `kW` | 381 | review: merge |
+| `Jedesmal` | `jedes Mal` | 260 | review: merge |
 | `demo` | `Demo` | 377 | review: merge |
-| `Bellen` | `bellen` | 376 | review: merge |
-| `Übertrage` | `übertragen` | 376 | review: merge |
-| `Farbtöne` | `Farbton` | 375 | review: merge |
-| `Schwärme` | `Schwarm` | 374 | review: merge |
-| `cent` | `Cent` | 374 | review: merge |
-| `Sommerabende` | `Sommerabend` | 373 | review: merge |
-| `Geschosse` | `Geschoss` | 372 | review: merge |
-| `Wirtschafts` | `Wirtschaft` | 372 | review: merge |
-| `Anbringen` | `anbringen` | 369 | review: merge |
-| `Gesunde` | `gesund` | 369 | review: merge |
-| `Talkshows` | `Talkshow` | 369 | review: merge |
-| `Trau` | `trauen` | 369 | review: merge |
+| `Bellen` | `bellen` | 210 | review: merge |
+| `Farbtöne` | `Farbton` | 272 | review: merge |
+| `Schwärme` | `Schwarm` | 154 | review: merge |
+| `cent` | `Cent` | 336 | review: merge |
+| `Geschosse` | `Geschoss` | 542 | review: merge |
+| `Wirtschafts` | `Wirtschaft` | 378 | review: merge |
+| `Gesunde` | `gesund` | 328 | review: merge |
+| `Talkshows` | `Talkshow` | 262 | review: merge |
+| `Trau` | `trauen` | 364 | review: merge |
 | `xy` | `XY` | 369 | review: merge |
-| `Ergebniss` | `Ergebnis` | 368 | review: merge |
-| `Finanziell` | `finanziell` | 367 | review: merge |
-| `mb` | `MB` | 367 | review: merge |
-| `Lecke` | `lecken` | 366 | review: merge |
-| `Demnächst` | `demnächst` | 365 | review: merge |
-| `Löte` | `löten` | 365 | review: merge |
-| `Verstecke` | `Versteck` | 365 | review: merge |
-| `auerdem` | `außerdem` | 365 | review: merge |
-| `Ödeme` | `Ödem` | 363 | review: merge |
-| `Brokern` | `Broker` | 362 | review: merge |
-| `Mamis` | `Mami` | 361 | review: merge |
-| `Diagramme` | `Diagramm` | 360 | review: merge |
-| `amen` | `Amen` | 360 | review: merge |
-| `hopfen` | `Hopfen` | 360 | review: merge |
-| `Fraglich` | `fraglich` | 357 | review: merge |
-| `Zaubern` | `zaubern` | 356 | review: merge |
-| `Pioniere` | `Pionier` | 355 | review: merge |
-| `Lattenroste` | `Lattenrost` | 354 | review: merge |
-| `Antifas` | `Antifa` | 353 | review: merge |
-| `Importeure` | `Importeur` | 353 | review: merge |
-| `Regionale` | `regional` | 353 | review: merge |
+| `Ergebniss` | `Ergebnis` | 385 | review: merge |
+| `Finanziell` | `finanziell` | 105 | review: merge |
+| `mb` | `MB` | 361 | review: merge |
+| `Lecke` | `lecken#lick` | 273 | review: merge |
+| `Demnächst` | `demnächst` | 105 | review: merge |
+| `auerdem` | `außerdem` | 334 | review: merge |
+| `Ödeme` | `Ödem` | 362 | review: merge |
+| `Brokern` | `Broker` | 365 | review: merge |
+| `Mamis` | `Mami` | 359 | review: merge |
+| `Diagramme` | `Diagramm` | 367 | review: merge |
+| `amen` | `Amen` | 1,389 | review: merge |
+| `hopfen` | `Hopfen` | 198 | review: merge |
+| `Zaubern` | `zaubern` | 342 | review: merge |
+| `Lattenroste` | `Lattenrost` | 345 | review: merge |
+| `Antifas` | `Antifa` | 352 | review: merge |
+| `Importeure` | `Importeur` | 229 | review: merge |
+| `Regionale` | `regional` | 222 | review: merge |
 | `Bauen` | `bauen` | 352 | review: merge |
-| `Pseudonyme` | `Pseudonym` | 352 | review: merge |
-| `würstchen` | `Würstchen` | 352 | review: merge |
+| `Pseudonyme` | `Pseudonym` | 265 | review: merge |
 | `Ökologisch` | `ökologisch` | 352 | review: merge |
-| `Deiche` | `Deich` | 351 | review: merge |
-| `Mixen` | `mixen` | 350 | review: merge |
-| `Eigelbe` | `Eigelb` | 349 | review: merge |
-| `Elternabende` | `Elternabend` | 348 | review: merge |
-| `Auslandsaufenthalte` | `Auslandsaufenthalt` | 347 | review: merge |
-| `Treffe` | `Treffen` | 347 | review: merge |
-| `hefe` | `Hefe` | 346 | review: merge |
-| `pr` | `PR` | 344 | review: merge |
-| `Elektronische` | `elektronisch` | 343 | review: merge |
-| `Herzlichst` | `herzlichst` | 343 | review: merge |
-| `Tragegriffe` | `Tragegriff` | 343 | review: merge |
-| `Vllt` | `vielleicht` | 342 | review: merge |
+| `Mixen` | `mixen` | 410 | review: merge |
+| `Eigelbe` | `Eigelb` | 344 | review: merge |
+| `Auslandsaufenthalte` | `Auslandsaufenthalt` | 423 | review: merge |
+| `hefe` | `Hefe` | 148 | review: merge |
+| `pr` | `PR` | 347 | review: merge |
+| `Elektronische` | `elektronisch` | 204 | review: merge |
+| `Herzlichst` | `herzlich` | 123 | review: merge |
+| `Tragegriffe` | `Tragegriff` | 64 | review: merge |
+| `Vllt` | `vielleicht` | 184 | review: merge |
 | `Kupplunge` | `Kupplung` | 341 | review: merge |
-| `Rassisten` | `Rassist` | 341 | review: merge |
-| `Stickern` | `Sticker` | 341 | review: merge |
-| `winter` | `Winter` | 339 | review: merge |
-| `Datenbestände` | `Datenbestand` | 337 | review: merge |
-| `Süsse` | `süß` | 337 | review: merge |
-| `Widgets` | `Widget` | 337 | review: merge |
-| `Sorgfältig` | `sorgfältig` | 336 | review: merge |
-| `Wraps` | `Wrap` | 336 | review: merge |
-| `Dokus` | `Doku` | 335 | review: merge |
-| `Erfolgreich` | `erfolgreich` | 334 | review: merge |
-| `Blutgefäßen` | `Blutgefäß` | 333 | review: merge |
-| `Gatten` | `Gatte` | 333 | review: merge |
-| `Wärmepumpen` | `Wärmepumpe` | 333 | review: merge |
-| `Dekore` | `Dekor` | 332 | review: merge |
-| `Euronen` | `Euro` | 332 | review: merge |
-| `Circa` | `circa` | 331 | review: merge |
-| `Glätten` | `glätten` | 331 | review: merge |
-| `Hochdeutsche` | `hochdeutsch` | 331 | review: merge |
-| `Wettervorhersag` | `Wettervorhersage` | 329 | review: merge |
-| `kids` | `Kid` | 329 | review: merge |
-| `Ableg` | `ablegen` | 328 | review: merge |
-| `dresd` | `Dresden` | 328 | review: merge |
+| `Stickern` | `Sticker` | 339 | review: merge |
+| `Süsse` | `süß` | 563 | review: merge |
+| `Sorgfältig` | `sorgfältig` | 60 | review: merge |
+| `Wraps` | `Wrap` | 315 | review: merge |
+| `Dokus` | `Doku` | 333 | review: merge |
+| `Erfolgreich` | `erfolgreich` | 517 | review: merge |
+| `Blutgefäßen` | `Blutgefäß` | 69 | review: merge |
+| `Dekore` | `Dekor` | 317 | review: merge |
+| `Schwarz-Weiß` | `schwarz-weiß` | 594 | review: merge |
+| `kids` | `Kid` | 377 | review: merge |
 | `gestres` | `gestresst` | 328 | review: merge |
-| `Anfertig` | `anfertigen` | 327 | review: merge |
-| `Sneakers` | `Sneaker` | 327 | review: merge |
-| `füreinan` | `füreinander` | 326 | review: merge |
-| `BLOG` | `Blog` | 325 | review: merge |
-| `institutionalisiere` | `institutionalisieren` | 325 | review: merge |
-| `Silhouett` | `Silhouette` | 324 | review: merge |
-| `FOTO` | `Foto` | 323 | review: merge |
-| `Wassereinlagerunge` | `Wassereinlagerung` | 323 | review: merge |
-| `Zäpfche` | `Zäpfchen` | 323 | review: merge |
-| `Intensivpfleg` | `Intensivpflege` | 322 | review: merge |
-| `Lebensgemeinschafte` | `Lebensgemeinschaft` | 322 | review: merge |
-| `Rollenspiele` | `Rollenspiel` | 322 | review: merge |
-| `Verschwörungstheorien` | `Verschwörungstheorie` | 322 | review: merge |
+| `Anfertig` | `anfertigen` | 232 | review: merge |
+| `Sneakers` | `Sneaker` | 153 | review: merge |
+| `Goji` | `Gojibeere` | 332 | review: merge |
+| `füreinan` | `füreinander` | 726 | review: merge |
+| `BLOG` | `Blog` | 322 | review: merge |
+| `institutionalisiere` | `institutionalisieren` | 164 | review: merge |
+| `Silhouett` | `Silhouette` | 334 | review: merge |
+| `FOTO` | `Foto` | 324 | review: merge |
+| `Wassereinlagerunge` | `Wassereinlagerung` | 326 | review: merge |
+| `Rollenspiele` | `Rollenspiel` | 235 | review: merge |
+| `Sodann` | `sodann` | 488 | review: merge |
 | `WERBUNG` | `Werbung` | 321 | review: merge |
-| `Audiodat` | `Audiodaten` | 320 | review: merge |
-| `Aufzeichn` | `aufzeichnen` | 320 | review: merge |
+| `Audiodat` | `Audiodaten` | 312 | review: merge |
+| `Aufzeichn` | `aufzeichnen` | 143 | review: merge |
+| `Bachelor-Studium` | `Bachelorstudium` | 320 | review: merge |
 | `GESUNDHEIT` | `Gesundheit` | 320 | review: merge |
-| `MitarbeiterInn` | `Mitarbeiter` | 320 | review: merge |
-| `Scene` | `Szene` | 320 | review: merge |
-| `Werbeeinblendunge` | `Werbeeinblendung` | 320 | review: merge |
-| `Agier` | `agieren` | 319 | review: merge |
-| `Malerarbeite` | `Malerarbeit` | 319 | review: merge |
+| `MitarbeiterInn` | `Mitarbeiter` | 87 | review: merge |
+| `Scene` | `Szene` | 467 | review: merge |
+| `Agier` | `agieren` | 133 | review: merge |
+| `Malerarbeite` | `Malerarbeit` | 83 | review: merge |
 | `NATUR` | `Natur` | 319 | review: merge |
+| `Nicht-Mitglied` | `Nichtmitglied` | 334 | review: merge |
+| `Play-off` | `Playoff` | 255 | review: merge |
 | `ROCK` | `Rock` | 319 | review: merge |
-| `filmtabletten` | `Filmtablette` | 319 | review: merge |
+| `filmtabletten` | `Filmtablette` | 314 | review: merge |
 | `klaren` | `klar` | 319 | review: merge |
 | `ÜBERBLICK` | `Überblick` | 319 | review: merge |
-| `Augencrem` | `Augencreme` | 318 | review: merge |
+| `Augencrem` | `Augencreme` | 75 | review: merge |
 | `CASINO` | `Casino` | 318 | review: merge |
-| `Usa` | `USA` | 318 | review: merge |
-| `up-to-dat` | `up-to-date` | 318 | review: merge |
+| `Usa` | `USA` | 334 | review: merge |
+| `up-to-dat` | `up-to-date` | 337 | review: merge |
 | `Fantastisch` | `fantastisch` | 317 | review: merge |
-| `HIT` | `Hit` | 317 | review: merge |
-| `KUNDEN` | `Kunde` | 317 | review: merge |
-| `Verhandel` | `verhandeln` | 317 | review: merge |
-| `sprüch` | `Spruch` | 317 | review: merge |
+| `HIT` | `Hit` | 320 | review: merge |
+| `KUNDEN` | `Kunde#Masc` | 317 | review: merge |
+| `sprüch` | `Spruch` | 321 | review: merge |
 | `BLICK` | `Blick` | 316 | review: merge |
-| `Fettnäpfche` | `Fettnäpfchen` | 316 | review: merge |
-| `Kunterbunt` | `kunterbunt` | 316 | review: merge |
-| `Sardinie` | `Sardinien` | 316 | review: merge |
-| `amtsblatt` | `Amtsblatt` | 316 | review: merge |
+| `Kunterbunt` | `kunterbunt` | 317 | review: merge |
+| `amtsblatt` | `Amtsblatt` | 72 | review: merge |
 | `FINDEN` | `finden` | 315 | review: merge |
-| `maßgeben` | `maßgebend` | 315 | review: merge |
-| `Bauspare` | `Bausparen` | 314 | review: merge |
-| `Gewinnerinn` | `Gewinnerin` | 314 | review: merge |
-| `Hängeleucht` | `Hängeleuchte` | 314 | review: merge |
+| `Bauspare` | `Bausparen` | 215 | review: merge |
+| `Gewinnerinn` | `Gewinner` | 312 | review: merge |
+| `Hängeleucht` | `Hängeleuchte` | 369 | review: merge |
 | `Nebenan` | `nebenan` | 314 | review: merge |
-| `allerhöch` | `allerhöchst` | 314 | review: merge |
-| `schwin` | `schwinden` | 314 | review: merge |
+| `schwin` | `schwinden` | 90 | review: merge |
 | `ESSEN` | `Essen` | 313 | review: merge |
-| `Gläsche` | `Gläschen` | 313 | review: merge |
-| `Kerzenstände` | `Kerzenständer` | 313 | review: merge |
-| `Nistkast` | `Nistkasten` | 313 | review: merge |
-| `Rundfunkanstalte` | `Rundfunkanstalt` | 313 | review: merge |
-| `Sandstränd` | `Sandstrand` | 313 | review: merge |
-| `Zahncrem` | `Zahncreme` | 313 | review: merge |
-| `excellent` | `exzellent` | 313 | review: merge |
-| `meinerein` | `meinereiner` | 313 | review: merge |
-| `Affiliate-Links` | `Affiliate-Link` | 312 | review: merge |
-| `Glöckche` | `Glöckchen` | 312 | review: merge |
-| `Messlatt` | `Messlatte` | 312 | review: merge |
+| `Sandstränd` | `Sandstrand` | 160 | review: merge |
+| `Zahncrem` | `Zahncreme` | 321 | review: merge |
+| `excellent` | `exzellent` | 300 | review: merge |
+| `meinerein` | `meinereiner` | 665 | review: merge |
 | `VORTEILE` | `Vorteil` | 312 | review: merge |
-| `Angepasst` | `angepasst` | 311 | review: merge |
-| `E-Bik` | `E-Bike` | 311 | review: merge |
-| `Textstell` | `Textstelle` | 311 | review: merge |
-| `lack` | `Lack` | 311 | review: merge |
+| `Angepasst` | `angepasst` | 161 | review: merge |
+| `Burn-out` | `Burnout` | 318 | review: merge |
+| `E-Bik` | `E-Bike` | 97 | review: merge |
+| `Textstell` | `Textstelle` | 303 | review: merge |
+| `lack` | `Lack` | 289 | review: merge |
 | `ENERGIE` | `Energie` | 310 | review: merge |
-| `Mdche` | `Mädchen` | 310 | review: merge |
-| `anfäng` | `Anfänger` | 310 | review: merge |
-| `held` | `Held` | 310 | review: merge |
-| `Abdicht` | `abdichten` | 309 | review: merge |
-| `DOCH` | `doch` | 309 | review: merge |
-| `Druckerpatron` | `Druckerpatrone` | 309 | review: merge |
-| `Dörr` | `dörren` | 309 | review: merge |
+| `V-Leute` | `V-Mann` | 334 | review: merge |
+| `anfäng` | `Anfänger` | 316 | review: merge |
+| `held` | `Held` | 226 | review: merge |
+| `Abdicht` | `abdichten` | 85 | review: merge |
+| `DOCH` | `doch` | 308 | review: merge |
+| `Druckerpatron` | `Druckerpatrone` | 469 | review: merge |
 | `GPS-Dat` | `GPS-Daten` | 309 | review: merge |
-| `Jasminute` | `Jasmin` | 309 | review: merge |
-| `Laboruntersuchunge` | `Laboruntersuchung` | 309 | review: merge |
-| `Lesenswert` | `lesenswert` | 309 | review: merge |
+| `Info-Veranstaltung` | `Infoveranstaltung` | 312 | review: merge |
+| `KFZ-Versicherung` | `Kfz-Versicherung` | 309 | review: merge |
 | `SONNTAG` | `Sonntag` | 309 | review: merge |
-| `marktführen` | `marktführend` | 309 | review: merge |
-| `Getaggt` | `taggen` | 308 | review: merge |
+| `marktführen` | `marktführend` | 126 | review: merge |
+| `DOM` | `Dom` | 312 | review: merge |
+| `EXPO` | `Expo` | 308 | review: merge |
+| `Getaggt` | `taggen` | 337 | review: merge |
 | `SOFTWARE` | `Software` | 308 | review: merge |
 | `STOP` | `Stopp` | 308 | review: merge |
-| `Suchbegriffe` | `Suchbegriff` | 308 | review: merge |
-| `fachübergreifen` | `fachübergreifend` | 308 | review: merge |
-| `Aktienfond` | `Aktienfonds` | 307 | review: merge |
-| `Aktivistinn` | `Aktivistin` | 307 | review: merge |
-| `Denkspiele` | `Denkspiel` | 307 | review: merge |
-| `Nachkoch` | `nachkochen` | 307 | review: merge |
-| `Parkfläch` | `Parkfläche` | 307 | review: merge |
-| `Äusserunge` | `Äußerung` | 307 | review: merge |
-| `Kündigungsschreibe` | `Kündigungsschreiben` | 306 | review: merge |
-| `gebrauchtwar` | `Gebrauchtware` | 306 | review: merge |
-| `ArbeiterInne` | `Arbeiter` | 305 | review: merge |
-| `Chilischot` | `Chilischote` | 305 | review: merge |
-| `Edelweiss` | `Edelweiß` | 305 | review: merge |
-| `Erfreulicherweis` | `erfreulicherweise` | 305 | review: merge |
-| `Gelenkbeschwerde` | `Gelenkbeschwerden` | 305 | review: merge |
-| `Gebietskörperschafte` | `Gebietskörperschaft` | 304 | review: merge |
-| `Nasenblut` | `Nasenbluten` | 304 | review: merge |
-| `Bändche` | `Bändchen` | 303 | review: merge |
-| `Fellpfleg` | `Fellpflege` | 303 | review: merge |
-| `Kurzerhand` | `kurzerhand` | 303 | review: merge |
-| `Naturgewalte` | `Naturgewalt` | 303 | review: merge |
-| `Unwägbarkeite` | `Unwägbarkeit` | 303 | review: merge |
+| `fachübergreifen` | `fachübergreifend` | 113 | review: merge |
+| `Aktienfond` | `Aktienfonds` | 240 | review: merge |
+| `Denkspiele` | `Denkspiel` | 93 | review: merge |
+| `Kündigungsschreibe` | `Kündigungsschreiben` | 385 | review: merge |
+| `Chilischot` | `Chilischote` | 289 | review: merge |
+| `Edelweiss` | `Edelweiß` | 329 | review: merge |
+| `Erfreulicherweis` | `erfreulicherweise` | 358 | review: merge |
+| `Open-Air` | `Open Air` | 305 | review: merge |
+| `Gebietskörperschafte` | `Gebietskörperschaft` | 286 | review: merge |
+| `Schwarzweiß` | `schwarz-weiß` | 303 | review: merge |
+| `angetraut` | `Angetraute` | 304 | review: merge |
+| `Kurzerhand` | `kurzerhand` | 302 | review: merge |
+| `Service-Angebot` | `Serviceangebot` | 301 | review: merge |
+| `Shuttle-Service` | `Shuttleservice` | 303 | review: merge |
+| `Unwägbarkeite` | `Unwägbarkeit` | 256 | review: merge |
 | `ZOOM` | `Zoom` | 303 | review: merge |
-| `teenag` | `Teenager` | 303 | review: merge |
+| `teenag` | `Teenager` | 181 | review: merge |
 | `ALT` | `alt` | 302 | review: merge |
-| `scroll` | `scrollen` | 302 | review: merge |
+| `PO` | `Po` | 311 | review: merge |
+| `scroll` | `scrollen` | 286 | review: merge |
 | `BEIM` | `beim` | 301 | review: merge |
-| `Halbe` | `halb` | 301 | review: merge |
-| `TVs` | `TV` | 301 | review: merge |
-| `Zusammenstell` | `zusammenstellen` | 301 | review: merge |
-| `Badeseen` | `Badesee` | 300 | review: merge |
-| `Landeszentral` | `Landeszentrale` | 300 | review: merge |
-| `loszuwer` | `loswerden` | 300 | review: merge |
-| `Brilliant` | `Brillant` | 299 | review: merge |
+| `Ersteres` | `erstere` | 326 | review: merge |
+| `Halbe` | `halb` | 480 | review: merge |
+| `TVs` | `TV` | 126 | review: merge |
+| `Zusammenstell` | `zusammenstellen` | 164 | review: merge |
+| `Badeseen` | `Badesee` | 385 | review: merge |
+| `Landeszentral` | `Landeszentrale` | 201 | review: merge |
+| `Brilliant` | `Brillant` | 293 | review: merge |
 | `FAZIT` | `Fazit` | 299 | review: merge |
 | `Innengewind` | `Innengewinde` | 299 | review: merge |
-| `Juniorinn` | `Juniorin` | 299 | review: merge |
 | `KUNST` | `Kunst` | 299 | review: merge |
 | `KURIER` | `Kurier` | 299 | review: merge |
-| `Vans` | `Van` | 299 | review: merge |
-| `schwänz` | `Schwanz` | 299 | review: merge |
-| `Bürgerinitiativen` | `Bürgerinitiative` | 298 | review: merge |
+| `Vans` | `Van` | 106 | review: merge |
+| `schwänz` | `Schwanz` | 157 | review: merge |
+| `Bürgerinitiativen` | `Bürgerinitiative` | 199 | review: merge |
 | `ERFOLG` | `Erfolg` | 298 | review: merge |
 | `FREIE` | `frei` | 298 | review: merge |
 | `GEMEINSAM` | `gemeinsam` | 298 | review: merge |
 | `Meßgerät` | `Messgerät` | 298 | review: merge |
-| `innenliegen` | `innenliegend` | 298 | review: merge |
-| `Betriebsstätt` | `Betriebsstätte` | 297 | review: merge |
-| `Gateways` | `Gateway` | 297 | review: merge |
-| `Login-Dat` | `Login-Daten` | 297 | review: merge |
-| `Stöckche` | `Stöckchen` | 297 | review: merge |
-| `Tapes` | `Tape` | 297 | review: merge |
-| `Hiernach` | `hiernach` | 296 | review: merge |
-| `Komischerweis` | `komischerweise` | 296 | review: merge |
-| `Wasserschäden` | `Wasserschaden` | 296 | review: merge |
-| `erfas` | `erfassen` | 296 | review: merge |
-| `i-Tüpfelch` | `i-Tüpfelchen` | 296 | review: merge |
-| `Bäumche` | `Bäumchen` | 295 | review: merge |
-| `Hochzeitsreportag` | `Hochzeitsreportage` | 295 | review: merge |
+| `innenliegen` | `innenliegend` | 299 | review: merge |
+| `Betriebsstätt` | `Betriebsstätte` | 311 | review: merge |
+| `Gateways` | `Gateway` | 195 | review: merge |
+| `Login-Dat` | `Login-Daten` | 417 | review: merge |
+| `Tapes` | `Tape` | 234 | review: merge |
+| `Zimmer-Wohnung` | `Wohnung` | 296 | review: merge |
+| `Hiernach` | `hiernach` | 293 | review: merge |
+| `Komischerweis` | `komischerweise` | 279 | review: merge |
+| `erfas` | `erfassen` | 239 | review: merge |
+| `Hochzeitsreportag` | `Hochzeitsreportage` | 103 | review: merge |
 | `INS` | `in` | 295 | review: merge |
-| `Livewett` | `Livewette` | 295 | review: merge |
-| `Gentleme` | `Gentleman` | 294 | review: merge |
+| `Livewett` | `Livewette` | 235 | review: merge |
+| `Gentleme` | `Gentleman` | 160 | review: merge |
 | `SEHEN` | `sehen` | 294 | review: merge |
-| `Treppche` | `Treppchen` | 294 | review: merge |
 | `UNI` | `Uni` | 294 | review: merge |
-| `darnach` | `danach` | 294 | review: merge |
-| `vormach` | `vormachen` | 294 | review: merge |
-| `Hilfslinien` | `Hilfslinie` | 293 | review: merge |
+| `darnach` | `danach` | 324 | review: merge |
+| `Hilfslinien` | `Hilfslinie` | 421 | review: merge |
+| `Internet-Portal` | `Internetportal` | 330 | review: merge |
 | `MITMACHEN` | `mitmachen` | 293 | review: merge |
 | `MÖGLICH` | `möglich` | 293 | review: merge |
 | `WANN` | `wann` | 293 | review: merge |
-| `wahlberechtigen` | `wahlberechtigt` | 293 | review: merge |
 | `BERATUNG` | `Beratung` | 292 | review: merge |
 | `KLEINE` | `klein` | 292 | review: merge |
 | `VERSAND` | `Versand` | 292 | review: merge |
-| `Wetterdat` | `Wetterdaten` | 292 | review: merge |
-| `Antioxidan` | `Antioxidans` | 291 | review: merge |
-| `Gastriti` | `Gastritis` | 291 | review: merge |
-| `Keinesfall` | `keinesfalls` | 291 | review: merge |
-| `Problemch` | `Problemchen` | 291 | review: merge |
+| `Wetterdat` | `Wetterdaten` | 508 | review: merge |
+| `Antioxidan` | `Antioxidans` | 322 | review: merge |
+| `Gastriti` | `Gastritis` | 189 | review: merge |
 | `Verbindungsdat` | `Verbindungsdaten` | 291 | review: merge |
-| `vorsitzend` | `Vorsitzende` | 291 | review: merge |
-| `Aufspür` | `aufspüren` | 290 | review: merge |
-| `Erdbeer` | `Erdbeere` | 290 | review: merge |
-| `Kleidche` | `Kleidchen` | 290 | review: merge |
-| `Motivationsschreibe` | `Motivationsschreiben` | 290 | review: merge |
-| `Südost` | `Südosten` | 290 | review: merge |
-| `Tauziehe` | `Tauziehen` | 290 | review: merge |
-| `Verhaltensauffälligkeite` | `Verhaltensauffälligkeit` | 290 | review: merge |
-| `Villas` | `Villa` | 290 | review: merge |
+| `vorsitzend` | `Vorsitzende` | 276 | review: merge |
+| `Aufspür` | `aufspüren` | 105 | review: merge |
+| `Erdbeer` | `Erdbeere` | 281 | review: merge |
+| `Motivationsschreibe` | `Motivationsschreiben` | 482 | review: merge |
+| `Südost` | `Südosten` | 268 | review: merge |
+| `Villas` | `Villa` | 184 | review: merge |
+| `Bambini` | `Bambino` | 288 | review: merge |
 | `FRAU` | `Frau` | 289 | review: merge |
-| `Lichtstrahle` | `Lichtstrahl` | 289 | review: merge |
-| `Mecklenburg-Vorpommerns` | `Mecklenburg-Vorpommern` | 289 | review: merge |
-| `Protokolldat` | `Protokolldaten` | 289 | review: merge |
+| `Mecklenburg-Vorpommerns` | `Mecklenburg-Vorpommern` | 97 | review: merge |
+| `Protokolldat` | `Protokolldaten` | 260 | review: merge |
 | `ANWENDER` | `Anwender` | 288 | review: merge |
-| `Kantat` | `Kantate` | 288 | review: merge |
-| `Pauschal` | `pauschal` | 288 | review: merge |
-| `Plastike` | `Plastik` | 288 | review: merge |
-| `Wohlfahrtspfleg` | `Wohlfahrtspflege` | 288 | review: merge |
+| `CLOUD` | `Cloud` | 288 | review: merge |
+| `Kantat` | `Kantate` | 125 | review: merge |
+| `Pauschal` | `pauschal` | 289 | review: merge |
+| `Plastike` | `Plastik` | 282 | review: merge |
 | `FAST` | `fast` | 287 | review: merge |
-| `Kurzzeitpfleg` | `Kurzzeitpflege` | 287 | review: merge |
-| `POP` | `Pop` | 287 | review: merge |
+| `POP` | `Pop` | 304 | review: merge |
 | `WEISS` | `weiß` | 287 | review: merge |
-| `Auflös` | `auflösen` | 286 | review: merge |
-| `Ausbildungsstell` | `Ausbildungsstelle` | 286 | review: merge |
-| `Buttercrem` | `Buttercreme` | 286 | review: merge |
-| `PolitikerInn` | `Politiker` | 286 | review: merge |
-| `zielführen` | `zielführend` | 286 | review: merge |
-| `Bierhef` | `Bierhefe` | 285 | review: merge |
-| `Bloggerinne` | `Bloggerin` | 285 | review: merge |
-| `Existenzgründunge` | `Existenzgründung` | 285 | review: merge |
-| `Ohrenschmerz` | `Ohrenschmerzen` | 285 | review: merge |
-| `Satte` | `satt` | 285 | review: merge |
+| `eLearning` | `E-Learning` | 278 | review: merge |
+| `Auflös` | `auflösen` | 169 | review: merge |
+| `Buttercrem` | `Buttercreme` | 317 | review: merge |
+| `zielführen` | `zielführend` | 390 | review: merge |
+| `BAR` | `Bar#Fem` | 286 | review: merge |
+| `ECHO` | `Echo` | 285 | review: merge |
+| `Existenzgründunge` | `Existenzgründung` | 209 | review: merge |
+| `Express-Versand` | `Expressversand` | 285 | review: merge |
+| `JOB` | `Job` | 285 | review: merge |
+| `Ohrenschmerz` | `Ohrenschmerzen` | 286 | review: merge |
+| `Satte` | `satt` | 293 | review: merge |
 | `TIPPS` | `Tipp` | 285 | review: merge |
-| `Beraterinne` | `Beraterin` | 284 | review: merge |
-| `Durchblatt` | `durchblättern` | 284 | review: merge |
-| `Fahrzeugdat` | `Fahrzeugdaten` | 284 | review: merge |
+| `Team-Mitglied` | `Teammitglied` | 289 | review: merge |
+| `Durchblatt` | `durchblättern` | 283 | review: merge |
+| `Fahrzeugdat` | `Fahrzeugdaten` | 287 | review: merge |
 | `AKTUELL` | `aktuell` | 283 | review: merge |
-| `Behandlungspfleg` | `Behandlungspflege` | 283 | review: merge |
-| `Eckdate` | `Eckdaten` | 283 | review: merge |
-| `Freitagmorg` | `Freitagmorgen` | 283 | review: merge |
-| `Kernbuch` | `Kernbuche` | 283 | review: merge |
-| `Samples` | `Sample` | 283 | review: merge |
-| `Seepferdche` | `Seepferdchen` | 283 | review: merge |
+| `Freitagmorg` | `Freitagmorgen` | 161 | review: merge |
+| `Kernbuch` | `Kernbuche` | 288 | review: merge |
+| `Samples` | `Sample` | 206 | review: merge |
 | `Sicherheitsfrag` | `Sicherheitsfrage` | 283 | review: merge |
-| `these` | `These` | 283 | review: merge |
-| `AHA` | `aha` | 282 | review: merge |
+| `Web-Server` | `Webserver` | 381 | review: merge |
+| `these` | `These` | 405 | review: merge |
+| `AHA` | `aha` | 283 | review: merge |
 | `ANGEBOT` | `Angebot` | 282 | review: merge |
 | `Antihistaminika` | `Antihistaminikum` | 282 | review: merge |
-| `Blu-rays` | `Blu-ray` | 282 | review: merge |
-| `Eu` | `EU` | 282 | review: merge |
+| `Blu-rays` | `Blu-ray` | 295 | review: merge |
+| `Eu` | `EU` | 281 | review: merge |
 | `FREIHEIT` | `Freiheit` | 282 | review: merge |
 | `NAME` | `Name` | 282 | review: merge |
-| `Quäntche` | `Quäntchen` | 282 | review: merge |
-| `ABO` | `Abo` | 281 | review: merge |
-| `Blumentöpf` | `Blumentopf` | 281 | review: merge |
-| `Östrog` | `Östrogen` | 281 | review: merge |
-| `Ausbildungsstätt` | `Ausbildungsstätte` | 280 | review: merge |
+| `ABO` | `Abo` | 301 | review: merge |
+| `Blumentöpf` | `Blumentopf` | 225 | review: merge |
+| `Östrog` | `Östrogen` | 389 | review: merge |
+| `Ausbildungsstätt` | `Ausbildungsstätte` | 173 | review: merge |
 | `ENDE` | `Ende` | 280 | review: merge |
-| `Firmendat` | `Firmendaten` | 280 | review: merge |
-| `GENAU` | `genau` | 279 | review: merge |
-| `Girland` | `Girlande` | 279 | review: merge |
-| `Idealerweis` | `idealerweise` | 279 | review: merge |
-| `Karrierechancen` | `Karrierechance` | 279 | review: merge |
-| `Taktrat` | `Taktrate` | 279 | review: merge |
-| `Webservices` | `Webservice` | 279 | review: merge |
-| `Wirtschaftsjuniore` | `Wirtschaftsjunior` | 279 | review: merge |
-| `verdünn` | `verdünnen` | 279 | review: merge |
-| `BUCHEN` | `buchen` | 278 | review: merge |
-| `Grün-weiß` | `grün-weiß` | 278 | review: merge |
+| `Firmendat` | `Firmendaten` | 336 | review: merge |
+| `Website-Besucher` | `Websitebesucher` | 281 | review: merge |
+| `GENAU` | `genau` | 172 | review: merge |
+| `Girland` | `Girlande` | 270 | review: merge |
+| `Idealerweis` | `idealerweise` | 587 | review: merge |
+| `Karrierechancen` | `Karrierechance` | 211 | review: merge |
+| `Taktrat` | `Taktrate` | 246 | review: merge |
+| `Webservices` | `Webservice` | 275 | review: merge |
+| `verdünn` | `verdünnen` | 266 | review: merge |
+| `BUCHEN` | `buchen` | 277 | review: merge |
+| `CITY` | `City` | 275 | review: merge |
+| `Grün-weiß` | `grün-weiß` | 258 | review: merge |
 | `HANNOVER` | `Hannover` | 278 | review: merge |
-| `Hitzewallunge` | `Hitzewallung` | 278 | review: merge |
+| `Hitzewallunge` | `Hitzewallung` | 415 | review: merge |
 | `POST` | `Post` | 278 | review: merge |
-| `Stehleucht` | `Stehleuchte` | 278 | review: merge |
-| `Diplome` | `Diplom` | 277 | review: merge |
-| `Geldverdien` | `Geldverdienen` | 277 | review: merge |
-| `Optimier` | `optimieren` | 277 | review: merge |
-| `Ponyreit` | `Ponyreiten` | 277 | review: merge |
-| `ROT` | `rot` | 277 | review: merge |
-| `Abtaste` | `abtasten` | 276 | review: merge |
-| `Aufnehm` | `aufnehmen` | 276 | review: merge |
+| `Stehleucht` | `Stehleuchte` | 426 | review: merge |
+| `Diplome` | `Diplom` | 150 | review: merge |
+| `Optimier` | `optimieren` | 566 | review: merge |
+| `Ponyreit` | `Ponyreiten` | 273 | review: merge |
+| `ROT` | `rot` | 281 | review: merge |
+| `Abtaste` | `abtasten` | 282 | review: merge |
+| `Aufnehm` | `aufnehmen` | 214 | review: merge |
 | `EINFÜHRUNG` | `Einführung` | 276 | review: merge |
-| `Forscherinn` | `Forscherin` | 276 | review: merge |
-| `Gastgeberinne` | `Gastgeberin` | 276 | review: merge |
-| `Kehren` | `kehren` | 276 | review: merge |
+| `Kehren` | `kehren` | 141 | review: merge |
 | `PRAXIS` | `Praxis` | 276 | review: merge |
-| `Rasenfläch` | `Rasenfläche` | 276 | review: merge |
 | `STERN` | `Stern` | 276 | review: merge |
 | `Styliste` | `Stylist` | 276 | review: merge |
-| `Zuallererst` | `zuallererst` | 276 | review: merge |
+| `Zuallererst` | `zuallererst` | 399 | review: merge |
 | `DUO` | `Duo` | 275 | review: merge |
 | `FRAUEN` | `Frau` | 275 | review: merge |
-| `Fahnenstang` | `Fahnenstange` | 275 | review: merge |
-| `Kräftemesse` | `Kräftemessen` | 275 | review: merge |
+| `Kräftemesse` | `Kräftemessen` | 278 | review: merge |
 | `LICHT` | `Licht` | 275 | review: merge |
-| `Regatt` | `Regatta` | 275 | review: merge |
-| `Röhrch` | `Röhrchen` | 275 | review: merge |
-| `blinde` | `blind` | 300 | review: merge |
-| `geleakt` | `leaken` | 300 | review: merge |
-| `handumdreh` | `Handumdrehen` | 300 | review: merge |
-| `himmel` | `Himmel` | 300 | review: merge |
-| `personen` | `Person` | 300 | review: merge |
-| `umrundet` | `umrunden` | 300 | review: merge |
-| `Bd` | `Band` | 299 | review: merge |
+| `pill` | `Pille` | 365 | review: merge |
+| `geleakt` | `leaken` | 314 | review: merge |
+| `handumdreh` | `Handumdrehen` | 145 | review: merge |
+| `himmel` | `Himmel` | 318 | review: merge |
+| `personen` | `Person` | 360 | review: merge |
+| `Bd` | `Band` | 147 | review: merge |
 | `Rechtsakte` | `Rechtsakt` | 299 | review: merge |
 | `ausschliessen` | `ausschließen` | 299 | review: merge |
-| `effekt` | `Effekt` | 299 | review: merge |
-| `frühstück` | `Frühstück` | 299 | review: merge |
+| `effekt` | `Effekt` | 321 | review: merge |
+| `frühstück` | `Frühstück` | 303 | review: merge |
 | `girocard` | `Girocard` | 299 | review: merge |
-| `losgefahren` | `losfahren` | 299 | review: merge |
-| `persoenlich` | `persönlich` | 299 | review: merge |
-| `vintag` | `vintage` | 299 | review: merge |
-| `weitern` | `weiter` | 299 | review: merge |
-| `Definiere` | `definieren` | 298 | review: merge |
-| `Dien` | `dienen` | 298 | review: merge |
-| `Gleichgesinnt` | `gleichgesinnt` | 298 | review: merge |
-| `Modellier` | `modellieren` | 298 | review: merge |
-| `Niedrig` | `niedrig` | 298 | review: merge |
-| `Ran` | `heran` | 298 | review: merge |
-| `Rechtsbehelfe` | `Rechtsbehelf` | 298 | review: merge |
-| `Shak` | `Shake` | 298 | review: merge |
-| `funktionsstörungen` | `Funktionsstörung` | 298 | review: merge |
-| `miete` | `mieten` | 298 | review: merge |
-| `minut` | `Minute` | 298 | review: merge |
-| `saft` | `Saft` | 298 | review: merge |
-| `Attraktiv` | `attraktiv` | 297 | review: merge |
-| `Fliegende` | `fliegend` | 297 | review: merge |
-| `Handgefertigt` | `handgefertigt` | 297 | review: merge |
-| `Weihnachtsgrüße` | `Weihnachtsgruß` | 297 | review: merge |
-| `dutzen` | `Dutzend` | 297 | review: merge |
-| `garkein` | `kein` | 297 | review: merge |
-| `geeignetsten` | `geeignet` | 297 | review: merge |
-| `verlässlicher` | `verlässlich` | 297 | review: merge |
-| `Durchhalte` | `durchhalten` | 296 | review: merge |
-| `Glückliche` | `glücklich` | 296 | review: merge |
-| `Knochenbrüche` | `Knochenbruch` | 296 | review: merge |
-| `Osteopathen` | `Osteopath` | 296 | review: merge |
+| `persoenlich` | `persönlich` | 301 | review: merge |
+| `vintag` | `vintage` | 296 | review: merge |
+| `weitern` | `weiter` | 295 | review: merge |
+| `Definiere` | `definieren` | 294 | review: merge |
+| `Dien` | `dienen` | 86 | review: merge |
+| `Gleichgesinnt` | `gleichgesinnt` | 515 | review: merge |
+| `Modellier` | `modellieren` | 243 | review: merge |
+| `Niedrig` | `niedrig` | 280 | review: merge |
+| `Ran` | `heran` | 236 | review: merge |
+| `Rechtsbehelfe` | `Rechtsbehelf` | 188 | review: merge |
+| `Shak` | `Shake` | 159 | review: merge |
+| `miete` | `mieten` | 295 | review: merge |
+| `peu` | `peu à peu` | 287 | review: merge |
+| `saft` | `Saft` | 297 | review: merge |
+| `Attraktiv` | `attraktiv` | 114 | review: merge |
+| `Fliegende` | `fliegen` | 305 | review: merge |
+| `Handgefertigt` | `handgefertigt` | 285 | review: merge |
+| `Weihnachtsgrüße` | `Weihnachtsgruß` | 248 | review: merge |
+| `garkein` | `kein` | 281 | review: merge |
+| `geeignetsten` | `geeignet` | 81 | review: merge |
+| `Durchhalte` | `durchhalten` | 276 | review: merge |
+| `Knochenbrüche` | `Knochenbruch` | 276 | review: merge |
+| `Osteopathen` | `Osteopath` | 301 | review: merge |
 | `Sehen` | `sehen` | 296 | review: merge |
-| `Thais` | `Thai` | 296 | review: merge |
-| `Wässer` | `Wasser` | 296 | review: merge |
-| `abstand` | `Abstand` | 296 | review: merge |
-| `aloe` | `Aloe` | 296 | review: merge |
-| `blockt` | `blocken` | 296 | review: merge |
-| `chef` | `Chef` | 296 | review: merge |
-| `deckel` | `Deckel` | 296 | review: merge |
-| `diesesmal` | `diesmal` | 296 | review: merge |
-| `konzept` | `Konzept` | 296 | review: merge |
-| `letztemal` | `Mal` | 296 | review: merge |
-| `lückenlosen` | `lückenlos` | 296 | review: merge |
-| `vergoren` | `vergären` | 296 | review: merge |
-| `videokonferenzen` | `Videokonferenz` | 296 | review: merge |
+| `Thaler` | `Taler` | 295 | review: merge |
+| `Wässer` | `Wasser` | 300 | review: merge |
+| `abstand` | `Abstand` | 255 | review: merge |
+| `chef` | `Chef` | 343 | review: merge |
+| `deckel` | `Deckel` | 299 | review: merge |
+| `diesesmal` | `diesmal` | 79 | review: merge |
+| `konzept` | `Konzept` | 241 | review: merge |
+| `vergoren` | `vergären` | 322 | review: merge |
 | `Eidg` | `eidgenössisch` | 295 | review: merge |
-| `Staubsauge` | `staubsaugen` | 295 | review: merge |
-| `Wetterfest` | `wetterfest` | 295 | review: merge |
-| `auszahlung` | `Auszahlung` | 295 | review: merge |
-| `bekannten` | `bekannt` | 295 | review: merge |
-| `duell` | `Duell` | 295 | review: merge |
-| `hoffnung` | `Hoffnung` | 295 | review: merge |
+| `Staubsauge` | `staubsaugen` | 297 | review: merge |
+| `Wetterfest` | `wetterfest` | 274 | review: merge |
+| `auszahlung` | `Auszahlung` | 276 | review: merge |
+| `bekannten` | `bekannt` | 140 | review: merge |
+| `duell` | `Duell` | 115 | review: merge |
+| `hoffnung` | `Hoffnung` | 300 | review: merge |
 | `MARKETING` | `Marketing` | 294 | review: merge |
-| `Netzbetreibern` | `Netzbetreiber` | 294 | review: merge |
-| `Scirocco` | `Schirokko` | 294 | review: merge |
-| `Vergleichbar` | `vergleichbar` | 294 | review: merge |
-| `Wm` | `WM` | 294 | review: merge |
-| `aue` | `Aue` | 294 | review: merge |
-| `delux` | `deluxe` | 294 | review: merge |
-| `generation` | `Generation` | 294 | review: merge |
-| `Darstellende` | `darstellend` | 293 | review: merge |
-| `Freiheitliche` | `freiheitlich` | 293 | review: merge |
-| `Kakerlaken` | `Kakerlake` | 293 | review: merge |
-| `Leit` | `leiten` | 293 | review: merge |
-| `Qualitt` | `Qualität` | 293 | review: merge |
-| `Reiß` | `reißen` | 293 | review: merge |
-| `Schultergurte` | `Schultergurt` | 293 | review: merge |
-| `beeinflussten` | `beeinflussen` | 293 | review: merge |
-| `benutz` | `benutzen` | 293 | review: merge |
-| `binäre` | `binär` | 293 | review: merge |
-| `händl` | `Händler` | 293 | review: merge |
-| `inspiration` | `Inspiration` | 293 | review: merge |
-| `sonde` | `Sonde` | 293 | review: merge |
-| `Berate` | `beraten` | 292 | review: merge |
-| `Bespiel` | `Beispiel` | 292 | review: merge |
-| `Buß` | `Buße` | 292 | review: merge |
-| `Fachspezifische` | `fachspezifisch` | 292 | review: merge |
-| `Kürz` | `kürzen` | 292 | review: merge |
-| `Pazifische` | `pazifisch` | 292 | review: merge |
-| `Reagier` | `reagieren` | 292 | review: merge |
-| `Relevant` | `relevant` | 292 | review: merge |
-| `coloriert` | `kolorieren` | 292 | review: merge |
-| `element` | `Element` | 292 | review: merge |
-| `grenzend` | `grenzen` | 292 | review: merge |
-| `herauszufordern` | `herausfordern` | 292 | review: merge |
+| `Netzbetreibern` | `Netzbetreiber` | 275 | review: merge |
+| `Scirocco` | `Schirokko` | 301 | review: merge |
+| `Vergleichbar` | `vergleichbar` | 327 | review: merge |
+| `Wm` | `WM` | 348 | review: merge |
+| `delux` | `deluxe` | 77 | review: merge |
+| `generation` | `Generation` | 293 | review: merge |
+| `Darstellende` | `darstellen` | 241 | review: merge |
+| `Freiheitliche` | `freiheitlich` | 83 | review: merge |
+| `Leit` | `leiten` | 125 | review: merge |
+| `Qualitt` | `Qualität` | 292 | review: merge |
+| `Reiß` | `reißen` | 188 | review: merge |
+| `Schultergurte` | `Schultergurt` | 344 | review: merge |
+| `beeinflussten` | `beeinflussen` | 307 | review: merge |
+| `benutz` | `benutzen` | 374 | review: merge |
+| `händl` | `Händler` | 291 | review: merge |
+| `inspiration` | `Inspiration` | 230 | review: merge |
+| `Bespiel` | `Beispiel` | 221 | review: merge |
+| `Buß` | `Buße` | 92 | review: merge |
+| `Kürz` | `kürzen` | 266 | review: merge |
+| `Reagier` | `reagieren` | 114 | review: merge |
+| `Relevant` | `relevant` | 290 | review: merge |
+| `coloriert` | `kolorieren` | 325 | review: merge |
+| `element` | `Element` | 301 | review: merge |
+| `grenzend` | `grenzen` | 226 | review: merge |
+| `herauszufordern` | `herausfordern` | 252 | review: merge |
 | `männern` | `Mann` | 292 | review: merge |
-| `märchenhafte` | `märchenhaft` | 292 | review: merge |
-| `parallele` | `parallel` | 292 | review: merge |
-| `zähne` | `Zahn` | 292 | review: merge |
-| `Öbung` | `Übung` | 292 | review: merge |
-| `Einpark` | `einparken` | 291 | review: merge |
-| `Elektrisch` | `elektrisch` | 291 | review: merge |
-| `Happ` | `Happen` | 291 | review: merge |
-| `Leckerlie` | `Leckerli` | 291 | review: merge |
-| `Montier` | `montieren` | 291 | review: merge |
-| `Stellvertretend` | `stellvertretend` | 291 | review: merge |
-| `Tränensäcke` | `Tränensack` | 291 | review: merge |
-| `UnternehmenMehr` | `Unternehmen` | 291 | review: merge |
-| `Vieleicht` | `vielleicht` | 291 | review: merge |
-| `schrank` | `Schrank` | 291 | review: merge |
-| `shirt` | `Shirt` | 291 | review: merge |
-| `versierter` | `versiert` | 291 | review: merge |
-| `Hhe` | `Höhe` | 290 | review: merge |
-| `Klettersteige` | `Klettersteig` | 290 | review: merge |
-| `Liefer` | `liefern` | 290 | review: merge |
-| `Mehrfach` | `mehrfach` | 290 | review: merge |
-| `aufgezeigt` | `aufzeigen` | 290 | review: merge |
-| `prägnante` | `prägnant` | 290 | review: merge |
-| `Blinke` | `blinken` | 289 | review: merge |
-| `Kannen` | `Kanne` | 289 | review: merge |
-| `Strandkörbe` | `Strandkorb` | 289 | review: merge |
-| `abzuschliessen` | `abschließen` | 289 | review: merge |
-| `batterie` | `Batterie` | 289 | review: merge |
-| `brillanter` | `brillant` | 289 | review: merge |
-| `daumen` | `Daumen` | 289 | review: merge |
-| `grafik` | `Grafik` | 289 | review: merge |
-| `mitfinanziert` | `mitfinanzieren` | 289 | review: merge |
-| `stuhl` | `Stuhl` | 289 | review: merge |
+| `märchenhafte` | `märchenhaft` | 454 | review: merge |
+| `zähne` | `Zahn` | 307 | review: merge |
+| `Öbung` | `Übung` | 118 | review: merge |
+| `Einpark` | `einparken` | 168 | review: merge |
+| `Elektrisch` | `elektrisch` | 365 | review: merge |
+| `Happ` | `Happen` | 155 | review: merge |
+| `Leckerlie` | `Leckerli` | 141 | review: merge |
+| `Montier` | `montieren` | 313 | review: merge |
+| `Stellvertretend` | `stellvertretend` | 337 | review: merge |
+| `Tränensäcke` | `Tränensack` | 296 | review: merge |
+| `UnternehmenMehr` | `Unternehmen` | 300 | review: merge |
+| `Vieleicht` | `vielleicht` | 277 | review: merge |
+| `schrank` | `Schrank` | 287 | review: merge |
+| `shirt` | `Shirt` | 290 | review: merge |
+| `versierter` | `versiert` | 255 | review: merge |
+| `Hhe` | `Höhe` | 296 | review: merge |
+| `Klettersteige` | `Klettersteig` | 286 | review: merge |
+| `Liefer` | `liefern` | 183 | review: merge |
+| `Mehrfach` | `mehrfach` | 480 | review: merge |
+| `aufgezeigt` | `aufzeigen` | 289 | review: merge |
+| `Blinke` | `blinken` | 150 | review: merge |
+| `Strandkörbe` | `Strandkorb` | 292 | review: merge |
+| `Württembergische` | `württembergisch` | 250 | review: merge |
+| `abzuschliessen` | `abschließen` | 288 | review: merge |
+| `batterie` | `Batterie` | 303 | review: merge |
+| `daumen` | `Daumen` | 277 | review: merge |
+| `grafik` | `Grafik` | 271 | review: merge |
+| `stuhl` | `Stuhl` | 290 | review: merge |
 | `vollzogen` | `vollziehen` | 289 | review: merge |
-| `Freiwillig` | `freiwillig` | 288 | review: merge |
-| `Heiligtümer` | `Heiligtum` | 288 | review: merge |
+| `Heiligtümer` | `Heiligtum` | 286 | review: merge |
 | `Pseudonyms` | `Pseudonym` | 288 | review: merge |
-| `Psychologische` | `psychologisch` | 288 | review: merge |
-| `bestenfall` | `bestenfalls` | 288 | review: merge |
-| `geklaut` | `klauen` | 288 | review: merge |
-| `gerät` | `Gerät` | 288 | review: merge |
-| `geschäftsbereich` | `Geschäftsbereich` | 288 | review: merge |
-| `materialien` | `Material` | 288 | review: merge |
-| `mitlerweil` | `mittlerweile` | 288 | review: merge |
-| `steig` | `steigen` | 288 | review: merge |
-| `wacher` | `wach` | 288 | review: merge |
-| `wartend` | `warten` | 288 | review: merge |
+| `geklaut` | `klauen` | 170 | review: merge |
+| `gerät` | `Gerät` | 206 | review: merge |
+| `geschäftsbereich` | `Geschäftsbereich` | 78 | review: merge |
+| `materialien` | `Material` | 73 | review: merge |
+| `mitlerweil` | `mittlerweile` | 269 | review: merge |
+| `steig` | `steigen` | 66 | review: merge |
+| `wartend` | `warten` | 125 | review: merge |
 | `Flaniere` | `flanieren` | 287 | review: merge |
-| `Forschungsinstitute` | `Forschungsinstitut` | 287 | review: merge |
-| `Klatschen` | `klatschen` | 287 | review: merge |
-| `Lockerungen` | `Lockerung` | 287 | review: merge |
+| `Klatschen` | `klatschen` | 285 | review: merge |
+| `Lockerungen` | `Lockerung` | 949 | review: merge |
 | `Mißverständnis` | `Missverständnis` | 287 | review: merge |
-| `ausbreitend` | `ausbreiten` | 287 | review: merge |
-| `diät` | `Diät` | 287 | review: merge |
-| `fabriziert` | `fabrizieren` | 287 | review: merge |
+| `ausbreitend` | `ausbreiten` | 180 | review: merge |
+| `diät` | `Diät` | 290 | review: merge |
+| `fabriziert` | `fabrizieren` | 233 | review: merge |
 | `parkplatz` | `Parkplatz` | 287 | review: merge |
-| `rausgeholt` | `rausholen` | 287 | review: merge |
-| `überweisung` | `Überweisung` | 287 | review: merge |
-| `MO` | `Montag` | 286 | review: merge |
-| `Verkaufen` | `verkaufen` | 286 | review: merge |
-| `ausstellung` | `Ausstellung` | 286 | review: merge |
-| `blaß` | `blass` | 286 | review: merge |
-| `börsennotierte` | `börsennotiert` | 286 | review: merge |
-| `draufsteht` | `draufstehen` | 286 | review: merge |
-| `fachausweis` | `Fachausweis` | 286 | review: merge |
-| `kundgetan` | `kundtun` | 286 | review: merge |
-| `lebensmittel` | `Lebensmittel` | 286 | review: merge |
+| `rausgeholt` | `rausholen` | 248 | review: merge |
+| `überweisung` | `Überweisung` | 279 | review: merge |
+| `MO` | `Montag` | 287 | review: merge |
+| `ausstellung` | `Ausstellung` | 288 | review: merge |
+| `blaß` | `blass` | 438 | review: merge |
+| `börsennotierte` | `börsennotiert` | 100 | review: merge |
+| `lebensmittel` | `Lebensmittel` | 285 | review: merge |
 | `wüsstest` | `wissen` | 286 | review: merge |
-| `Anspreche` | `ansprechen` | 285 | review: merge |
-| `Berechn` | `berechnen` | 285 | review: merge |
-| `Einnehmen` | `einnehmen` | 285 | review: merge |
-| `Lsung` | `Lösung` | 285 | review: merge |
-| `Mitbringen` | `mitbringen` | 285 | review: merge |
-| `Vieren` | `Vier` | 285 | review: merge |
+| `Einnehmen` | `einnehmen` | 360 | review: merge |
+| `Lsung` | `Lösung` | 270 | review: merge |
+| `Vieren` | `Vier` | 120 | review: merge |
 | `Wohlgemerkt` | `wohlgemerkt` | 285 | review: merge |
-| `bedaure` | `bedauern` | 285 | review: merge |
-| `bluetooth` | `Bluetooth` | 285 | review: merge |
-| `button` | `Button` | 285 | review: merge |
-| `charakter` | `Charakter` | 285 | review: merge |
-| `ders` | `derselbe` | 285 | review: merge |
-| `durchsagen` | `Durchsage` | 285 | review: merge |
-| `erklär` | `erklären` | 285 | review: merge |
-| `erlei` | `erleiden` | 285 | review: merge |
+| `bluetooth` | `Bluetooth` | 286 | review: merge |
+| `button` | `Button` | 286 | review: merge |
+| `charakter` | `Charakter` | 114 | review: merge |
+| `erklär` | `erklären` | 313 | review: merge |
 | `genehmigt` | `genehmigen` | 285 | review: merge |
-| `neugestaltet` | `neugestalten` | 285 | review: merge |
-| `verffentlicht` | `veröffentlichen` | 285 | review: merge |
-| `Inhaltlich` | `inhaltlich` | 284 | review: merge |
-| `Kopier` | `kopieren` | 284 | review: merge |
-| `Krapf` | `Krapfen` | 284 | review: merge |
-| `Paritätische` | `paritätisch` | 284 | review: merge |
+| `neugestaltet` | `neugestalten` | 182 | review: merge |
+| `verffentlicht` | `veröffentlichen` | 294 | review: merge |
+| `Inhaltlich` | `inhaltlich` | 114 | review: merge |
+| `Kopier` | `kopieren` | 160 | review: merge |
+| `Krapf` | `Krapfen` | 250 | review: merge |
 | `ausgezahlt` | `auszahlen` | 284 | review: merge |
-| `behandelnd` | `behandeln` | 284 | review: merge |
-| `bier` | `Bier` | 284 | review: merge |
+| `behandelnd` | `behandeln` | 1,222 | review: merge |
+| `bier` | `Bier` | 363 | review: merge |
 | `delegiert` | `Delegierte` | 284 | review: merge |
-| `einnahmen` | `Einnahmen` | 284 | review: merge |
-| `erpresst` | `erpressen` | 284 | review: merge |
-| `jacke` | `Jacke` | 284 | review: merge |
-| `verschliessen` | `verschließen` | 284 | review: merge |
-| `vertretend` | `vertreten` | 284 | review: merge |
-| `Bunte` | `bunt` | 283 | review: merge |
-| `Matche` | `Match` | 283 | review: merge |
-| `geheiligt` | `heiligen` | 283 | review: merge |
-| `hingekommen` | `hinkommen` | 283 | review: merge |
+| `einnahmen` | `Einnahme` | 290 | review: merge |
+| `jacke` | `Jacke` | 177 | review: merge |
+| `verschliessen` | `verschließen` | 274 | review: merge |
+| `vertretend` | `vertreten` | 474 | review: merge |
+| `Bunte` | `bunt` | 172 | review: merge |
 | `rad` | `Rad` | 283 | review: merge |
-| `schoene` | `schön` | 283 | review: merge |
 | `vorgebracht` | `vorbringen` | 283 | review: merge |
-| `werkzeug` | `Werkzeug` | 283 | review: merge |
-| `Arbeitsgerichts` | `Arbeitsgericht` | 282 | review: merge |
-| `Bergsteige` | `bergsteigen` | 282 | review: merge |
-| `Garniere` | `garnieren` | 282 | review: merge |
-| `Jahrzehntelang` | `jahrzehntelang` | 282 | review: merge |
-| `Potenzielle` | `potenziell` | 282 | review: merge |
-| `Unterstützende` | `unterstützen` | 282 | review: merge |
-| `abgeschottet` | `abschotten` | 282 | review: merge |
-| `anforderungen` | `Anforderung` | 282 | review: merge |
-| `bezwang` | `bezwingen` | 282 | review: merge |
-| `blos` | `bloß` | 282 | review: merge |
-| `ensteht` | `entstehen` | 282 | review: merge |
-| `farb` | `Farbe` | 282 | review: merge |
-| `gespart` | `sparen` | 282 | review: merge |
-| `werdende` | `werden` | 282 | review: merge |
-| `Klöße` | `Kloß` | 281 | review: merge |
-| `Personenbezogen` | `personenbezogen` | 281 | review: merge |
-| `Spät` | `spät` | 281 | review: merge |
-| `allerbeste` | `allerbest` | 281 | review: merge |
-| `anzusteuern` | `ansteuern` | 281 | review: merge |
+| `werkzeug` | `Werkzeug` | 285 | review: merge |
+| `Garniere` | `garnieren` | 272 | review: merge |
+| `Jahrzehntelang` | `jahrzehntelang` | 276 | review: merge |
+| `Unterstützende` | `unterstützen` | 128 | review: merge |
+| `abgeschottet` | `abschotten` | 326 | review: merge |
+| `anforderungen` | `Anforderung` | 247 | review: merge |
+| `blos` | `bloß` | 271 | review: merge |
+| `ensteht` | `entstehen` | 283 | review: merge |
+| `farb` | `Farbe` | 1,187 | review: merge |
+| `gespart` | `sparen` | 325 | review: merge |
+| `quest` | `Quest` | 281 | review: merge |
+| `Klöße` | `Kloß` | 255 | review: merge |
+| `Personenbezogen` | `personenbezogen` | 286 | review: merge |
+| `Spät` | `spät` | 284 | review: merge |
+| `allerbeste` | `allerbest` | 403 | review: merge |
+| `anzusteuern` | `ansteuern` | 163 | review: merge |
 | `austria` | `Österreich` | 281 | review: merge |
-| `garanti` | `Garantie` | 281 | review: merge |
-| `norden` | `Norden` | 281 | review: merge |
-| `schlaffen` | `schlaff` | 281 | review: merge |
-| `verschrieben` | `verschreiben` | 281 | review: merge |
-| `Ausnahmsweise` | `ausnahmsweise` | 280 | review: merge |
-| `Bastel` | `basteln` | 280 | review: merge |
-| `Hamburgische` | `hamburgisch` | 280 | review: merge |
-| `Lipide` | `Lipid` | 280 | review: merge |
-| `Reißverschlüssen` | `Reißverschluss` | 280 | review: merge |
-| `Smilies` | `Smiley` | 280 | review: merge |
-| `ain` | `ein` | 280 | review: merge |
-| `gestapelt` | `stapeln` | 280 | review: merge |
-| `wahrzeichen` | `Wahrzeichen` | 280 | review: merge |
-| `zurückgelegt` | `zurücklegen` | 280 | review: merge |
-| `Adaptive` | `adaptiv` | 279 | review: merge |
-| `Einspiel` | `einspielen` | 279 | review: merge |
-| `Kenn` | `kennen` | 279 | review: merge |
-| `aufgehend` | `aufgehen` | 279 | review: merge |
-| `aufgeschaltet` | `aufschalten` | 279 | review: merge |
-| `partnerbörse` | `Partnerbörse` | 279 | review: merge |
-| `spröd` | `spröde` | 279 | review: merge |
-| `wrden` | `werden` | 279 | review: merge |
-| `Empfind` | `empfinden` | 278 | review: merge |
-| `Zeitabständen` | `Zeitabstand` | 278 | review: merge |
-| `dämonen` | `Dämon` | 278 | review: merge |
-| `ersteres` | `erste` | 278 | review: merge |
-| `verwirkt` | `verwirken` | 278 | review: merge |
+| `norden` | `Norden` | 275 | review: merge |
+| `schlaffen` | `schlaff` | 336 | review: merge |
+| `verschrieben` | `verschreiben` | 259 | review: merge |
+| `Bastel` | `basteln` | 1,611 | review: merge |
+| `Hamburgische` | `hamburgisch` | 258 | review: merge |
+| `Lipide` | `Lipid` | 163 | review: merge |
+| `Smilies` | `Smiley` | 257 | review: merge |
+| `ain` | `ein` | 295 | review: merge |
+| `gestapelt` | `stapeln` | 166 | review: merge |
+| `zurückgelegt` | `zurücklegen` | 155 | review: merge |
+| `Adaptive` | `adaptiv` | 241 | review: merge |
+| `Einspiel` | `einspielen` | 284 | review: merge |
+| `Kenn` | `kennen` | 68 | review: merge |
+| `aufgehend` | `aufgehen` | 126 | review: merge |
+| `partnerbörse` | `Partnerbörse` | 74 | review: merge |
+| `wrden` | `werden` | 289 | review: merge |
 | `Durchstöbern` | `durchstöbern` | 277 | review: merge |
-| `Erster` | `erste` | 277 | review: merge |
-| `Geldbußen` | `Geldbuße` | 277 | review: merge |
+| `Erster` | `erste` | 61 | review: merge |
 | `THEMA` | `Thema` | 277 | review: merge |
-| `Volum` | `Volumen` | 277 | review: merge |
-| `WLANs` | `WLAN` | 277 | review: merge |
-| `brok` | `Broker` | 277 | review: merge |
-| `haftend` | `haften` | 277 | review: merge |
-| `ibis` | `Ibis` | 277 | review: merge |
-| `motorrad` | `Motorrad` | 277 | review: merge |
-| `ndern` | `ändern` | 277 | review: merge |
-| `Beladen` | `beladen` | 276 | review: merge |
-| `Hompage` | `Homepage` | 276 | review: merge |
+| `Volum` | `Volumen` | 81 | review: merge |
+| `WLANs` | `WLAN` | 309 | review: merge |
+| `brok` | `Broker` | 353 | review: merge |
+| `haftend` | `haften` | 285 | review: merge |
+| `ibis` | `Ibis` | 280 | review: merge |
+| `motorrad` | `Motorrad` | 278 | review: merge |
+| `ndern` | `ändern` | 267 | review: merge |
+| `Beladen` | `beladen` | 264 | review: merge |
+| `Hompage` | `Homepage` | 275 | review: merge |
 | `Pesos` | `Peso` | 276 | review: merge |
-| `Wenige` | `wenig` | 276 | review: merge |
-| `dagewesenen` | `dagewesen` | 276 | review: merge |
-| `durchgesickert` | `durchsickern` | 276 | review: merge |
-| `fernseh` | `fernsehen` | 276 | review: merge |
+| `Wenige` | `wenig` | 274 | review: merge |
+| `dagewesenen` | `dagewesen` | 72 | review: merge |
+| `durchgesickert` | `durchsickern` | 260 | review: merge |
+| `fernseh` | `fernsehen` | 256 | review: merge |
 | `hosen` | `Hose` | 276 | review: merge |
-| `mietwagen` | `Mietwagen` | 276 | review: merge |
-| `Ausblende` | `ausblenden` | 275 | review: merge |
-| `Erfasst` | `erfassen` | 275 | review: merge |
+| `Ausblende` | `ausblenden` | 106 | review: merge |
+| `Erfasst` | `erfassen` | 126 | review: merge |
 | `Gurus` | `Guru` | 275 | review: merge |
-| `Klonen` | `klonen` | 275 | review: merge |
-| `Lebensstile` | `Lebensstil` | 275 | review: merge |
-| `Nachladen` | `nachladen` | 275 | review: merge |
-| `Puzzleteile` | `Puzzleteil` | 275 | review: merge |
+| `Nachladen` | `nachladen` | 272 | review: merge |
 | `abgedunkelt` | `abdunkeln` | 275 | review: merge |
 | `gekreuzt` | `kreuzen` | 275 | review: merge |
-| `tools` | `Tool` | 275 | review: merge |
-| `unterschätzt` | `unterschätzen` | 275 | review: merge |
+| `tools` | `Tool` | 206 | review: merge |
+| `unterschätzt` | `unterschätzen` | 270 | review: merge |
 | `verzögert` | `verzögern` | 275 | review: merge |
 | `vorangekommen` | `vorankommen` | 275 | review: merge |
-| `Abhör` | `abhören` | 274 | review: merge |
-| `Aufhöre` | `aufhören` | 274 | review: merge |
-| `Erhöhe` | `erhöhen` | 274 | review: merge |
-| `Kommunikationsdat` | `Kommunikationsdaten` | 274 | review: merge |
-| `Rosett` | `Rosette` | 274 | review: merge |
+| `Abhör` | `abhören` | 171 | review: merge |
+| `Aufhöre` | `aufhören` | 311 | review: merge |
+| `Erhöhe` | `erhöhen` | 217 | review: merge |
 | `SERVICES` | `Service` | 274 | review: merge |
-| `Selbstbewusst` | `selbstbewusst` | 274 | review: merge |
-| `Softdrinks` | `Softdrink` | 274 | review: merge |
+| `Selbstbewusst` | `selbstbewusst` | 199 | review: merge |
+| `Softdrinks` | `Softdrink` | 341 | review: merge |
 | `VERARBEITUNG` | `Verarbeitung` | 274 | review: merge |
-| `Betrügereie` | `Betrügerei` | 273 | review: merge |
-| `Chilli` | `Chili` | 273 | review: merge |
+| `Chilli` | `Chili` | 271 | review: merge |
 | `TECHNISCHE` | `technisch` | 273 | review: merge |
-| `ranghoh` | `ranghoch` | 273 | review: merge |
 | `Formulardat` | `Formulardaten` | 272 | review: merge |
-| `Fotomontag` | `Fotomontage` | 272 | review: merge |
+| `Fotomontag` | `Fotomontage` | 270 | review: merge |
 | `WEBSITE` | `Website` | 272 | review: merge |
-| `Zealand` | `Neuseeland` | 272 | review: merge |
-| `Zuschauerinn` | `Zuschauerin` | 272 | review: merge |
-| `nebenstehen` | `nebenstehend` | 272 | review: merge |
-| `Achillessehn` | `Achillessehne` | 271 | review: merge |
-| `Apart` | `apart` | 271 | review: merge |
-| `ArbeitnehmerInne` | `Arbeitnehmer` | 271 | review: merge |
-| `Aufzeig` | `aufzeigen` | 271 | review: merge |
-| `Clevere` | `clever` | 271 | review: merge |
-| `Farbtö` | `Farbton` | 271 | review: merge |
+| `Zealand` | `Neuseeland` | 271 | review: merge |
+| `Zuschauerinn` | `Zuschauer` | 272 | review: merge |
+| `Achillessehn` | `Achillessehne` | 98 | review: merge |
+| `Apart` | `apart` | 254 | review: merge |
+| `Aufzeig` | `aufzeigen` | 278 | review: merge |
+| `Clevere` | `clever` | 263 | review: merge |
 | `Ferienhaeuser` | `Ferienhaus` | 271 | review: merge |
-| `LOS` | `los` | 271 | review: merge |
-| `Pankreatiti` | `Pankreatitis` | 271 | review: merge |
-| `Projektteams` | `Projektteam` | 271 | review: merge |
+| `LOS` | `los` | 273 | review: merge |
+| `OpenSource` | `Open-Source` | 270 | review: merge |
 | `RADIO` | `Radio` | 271 | review: merge |
-| `Syphili` | `Syphilis` | 271 | review: merge |
 | `Toscana` | `Toskana` | 271 | review: merge |
-| `grenzüberschreiten` | `grenzüberschreitend` | 271 | review: merge |
-| `AGENDA` | `Agenda` | 270 | review: merge |
+| `grenzüberschreiten` | `grenzüberschreitend` | 143 | review: merge |
+| `AGENDA` | `Agenda` | 269 | review: merge |
 | `Fernab` | `fernab` | 270 | review: merge |
-| `Kartonag` | `Kartonage` | 270 | review: merge |
+| `Kartonag` | `Kartonage` | 126 | review: merge |
 | `SUCHE` | `Suche` | 270 | review: merge |
-| `Wüst` | `wüst` | 270 | review: merge |
-| `Communities` | `Community` | 269 | review: merge |
-| `Einmalein` | `Einmaleins` | 269 | review: merge |
-| `Fauxpa` | `Fauxpas` | 269 | review: merge |
-| `Landingpag` | `Landingpage` | 269 | review: merge |
-| `Nachtesse` | `Nachtessen` | 269 | review: merge |
+| `Wüst` | `wüst` | 257 | review: merge |
+| `nicht-öffentlich` | `nichtöffentlich` | 265 | review: merge |
+| `Communities` | `Community` | 357 | review: merge |
+| `Einmalein` | `Einmaleins` | 274 | review: merge |
 | `SCHRITT` | `Schritt` | 269 | review: merge |
-| `ingam` | `ingame` | 269 | review: merge |
-| `Abspeicher` | `abspeichern` | 268 | review: merge |
-| `EINLEITUNG` | `Einleitung` | 268 | review: merge |
-| `EXPRESS` | `Express` | 268 | review: merge |
-| `Hautbarrier` | `Hautbarriere` | 268 | review: merge |
-| `Konjunkturdat` | `Konjunkturdaten` | 268 | review: merge |
+| `ingam` | `ingame` | 220 | review: merge |
+| `Abspeicher` | `abspeichern` | 245 | review: merge |
+| `EINLEITUNG` | `Einleitung` | 235 | review: merge |
+| `EXPRESS` | `Express` | 269 | review: merge |
+| `Hautbarrier` | `Hautbarriere` | 276 | review: merge |
+| `Konjunkturdat` | `Konjunkturdaten` | 242 | review: merge |
+| `Lineup` | `Line-Up` | 280 | review: merge |
 | `PLAYMOBIL` | `Playmobil` | 268 | review: merge |
 | `PRODUKTE` | `Produkt` | 268 | review: merge |
-| `Spezialwisse` | `Spezialwissen` | 268 | review: merge |
+| `Spezialwisse` | `Spezialwissen` | 128 | review: merge |
 | `Verkehrsdat` | `Verkehrsdaten` | 268 | review: merge |
-| `Verwicklunge` | `Verwicklung` | 268 | review: merge |
-| `tips` | `Tipp` | 268 | review: merge |
-| `Bisweile` | `bisweilen` | 267 | review: merge |
+| `Verwicklunge` | `Verwicklung` | 267 | review: merge |
+| `tips` | `Tipp` | 265 | review: merge |
 | `GRÜN` | `grün` | 267 | review: merge |
-| `Samtpfot` | `Samtpfote` | 267 | review: merge |
-| `Starr` | `starr` | 267 | review: merge |
-| `Wurzelballe` | `Wurzelballen` | 267 | review: merge |
-| `jenig` | `derjenige` | 267 | review: merge |
-| `spring` | `springen` | 267 | review: merge |
-| `wohnwagen` | `Wohnwagen` | 267 | review: merge |
-| `Aphorisme` | `Aphorismus` | 266 | review: merge |
-| `Leistungsbeschreibunge` | `Leistungsbeschreibung` | 266 | review: merge |
-| `Schwarz-wissen` | `Schwarz-Weiß` | 266 | review: merge |
-| `Zigarettenanzünd` | `Zigarettenanzünder` | 266 | review: merge |
-| `Bestelldat` | `Bestelldatum` | 265 | review: merge |
-| `Holzbalk` | `Holzbalken` | 265 | review: merge |
-| `Skispring` | `Skispringen` | 265 | review: merge |
+| `Samtpfot` | `Samtpfote` | 179 | review: merge |
+| `Starr` | `starr` | 265 | review: merge |
+| `Wurzelballe` | `Wurzelballen` | 232 | review: merge |
+| `jenig` | `derjenige` | 235 | review: merge |
+| `spring` | `springen` | 270 | review: merge |
+| `wohnwagen` | `Wohnwagen` | 186 | review: merge |
+| `Skispring` | `Skispringen` | 285 | review: merge |
 | `VERLAG` | `Verlag` | 265 | review: merge |
-| `Vertragsdate` | `Vertragsdatum` | 265 | review: merge |
-| `Outlets` | `Outlet` | 264 | review: merge |
-| `Schlagober` | `Schlagobers` | 264 | review: merge |
-| `western` | `Western` | 264 | review: merge |
-| `Ansammlunge` | `Ansammlung` | 263 | review: merge |
+| `BluRay` | `Blu-ray` | 265 | review: merge |
+| `Outlets` | `Outlet` | 112 | review: merge |
+| `Schlagober` | `Schlagobers` | 330 | review: merge |
+| `Service-Leistung` | `Serviceleistung` | 264 | review: merge |
+| `western` | `Western` | 209 | review: merge |
+| `Ansammlunge` | `Ansammlung` | 265 | review: merge |
 | `INFOS` | `Info` | 263 | review: merge |
 | `JAHR` | `Jahr` | 263 | review: merge |
-| `Sardini` | `Sardinien` | 263 | review: merge |
-| `Schäfche` | `Schäfchen` | 263 | review: merge |
-| `StudentInne` | `Student` | 263 | review: merge |
-| `WOLLEN` | `wollen` | 263 | review: merge |
-| `infrag` | `infrage` | 263 | review: merge |
-| `Gartenpfleg` | `Gartenpflege` | 262 | review: merge |
+| `Sardini` | `Sardinien` | 95 | review: merge |
+| `SmartHome` | `Smart Home` | 264 | review: merge |
+| `WOLLEN` | `wollen` | 265 | review: merge |
+| `al-Qaida` | `Al-Qaida` | 273 | review: merge |
+| `Debüt-Album` | `Debütalbum` | 194 | review: merge |
+| `Herz-Kreislaufsystem` | `Herz-Kreislauf-System` | 263 | review: merge |
+| `Internet-Plattform` | `Internetplattform` | 263 | review: merge |
 | `MESSE` | `Messe` | 262 | review: merge |
-| `Meteorite` | `Meteorit` | 262 | review: merge |
-| `Schaltfläch` | `Schaltfläche` | 262 | review: merge |
-| `Textile` | `textil` | 262 | review: merge |
-| `allergrößt` | `groß` | 262 | review: merge |
-| `Ausschneid` | `ausschneiden` | 261 | review: merge |
+| `Master-Abschluss` | `Masterabschluss` | 270 | review: merge |
+| `Textile` | `textil` | 219 | review: merge |
+| `allergrößt` | `groß` | 222 | review: merge |
+| `pubertierend` | `pubertieren` | 257 | review: merge |
 | `MENSCH` | `Mensch` | 261 | review: merge |
-| `Tagsüber` | `tagsüber` | 271 | review: merge |
-| `Trink` | `trinken` | 271 | review: merge |
-| `aufbau` | `Aufbau` | 271 | review: merge |
-| `gepostet` | `posten` | 271 | review: merge |
-| `geschaltet` | `schalten` | 271 | review: merge |
-| `Übergewichtig` | `übergewichtig` | 271 | review: merge |
-| `Überraschenderweise` | `überraschenderweise` | 271 | review: merge |
-| `Auße` | `außen` | 270 | review: merge |
-| `Typischerweise` | `typischerweise` | 270 | review: merge |
-| `frieden` | `Frieden` | 270 | review: merge |
-| `maßen` | `messen` | 270 | review: merge |
-| `zurückgegeben` | `zurückgeben` | 270 | review: merge |
-| `Drinn` | `drinnen` | 269 | review: merge |
-| `Nhe` | `Nähe` | 269 | review: merge |
-| `drapiert` | `drapieren` | 269 | review: merge |
-| `eingeschweißt` | `einschweißen` | 269 | review: merge |
-| `frühlingshaften` | `frühlingshaft` | 269 | review: merge |
+| `Tagsüber` | `tagsüber` | 1,126 | review: merge |
+| `Trink` | `trinken` | 267 | review: merge |
+| `aufbau` | `Aufbau` | 274 | review: merge |
+| `gepostet` | `posten` | 192 | review: merge |
+| `geschaltet` | `schalten` | 232 | review: merge |
+| `Übergewichtig` | `übergewichtig` | 217 | review: merge |
+| `Typischerweise` | `typischerweise` | 166 | review: merge |
+| `frieden` | `Frieden` | 328 | review: merge |
+| `maßen` | `messen` | 224 | review: merge |
+| `zurückgegeben` | `zurückgeben` | 273 | review: merge |
+| `Drinn` | `drinnen` | 433 | review: merge |
+| `Nhe` | `Nähe` | 265 | review: merge |
+| `eingeschweißt` | `einschweißen` | 248 | review: merge |
+| `frühlingshaften` | `frühlingshaft` | 168 | review: merge |
 | `fussball` | `Fußball` | 269 | review: merge |
-| `fänd` | `finden` | 269 | review: merge |
-| `gelauncht` | `launchen` | 269 | review: merge |
-| `sog` | `sogenannt` | 269 | review: merge |
-| `untern` | `unter` | 269 | review: merge |
-| `verbrauch` | `Verbrauch` | 269 | review: merge |
-| `zurückgeschnitten` | `zurückschneiden` | 269 | review: merge |
-| `Übrig` | `übrig` | 269 | review: merge |
-| `Bestenfall` | `bestenfalls` | 268 | review: merge |
-| `Flurförderzeuge` | `Flurförderzeug` | 268 | review: merge |
-| `Milliardäre` | `Milliardär` | 268 | review: merge |
-| `Patter` | `Pattern` | 268 | review: merge |
-| `Sedcards` | `Sedcard` | 268 | review: merge |
-| `aufgehübscht` | `aufhübschen` | 268 | review: merge |
-| `feedback` | `Feedback` | 268 | review: merge |
-| `gewidmet` | `widmen` | 268 | review: merge |
-| `kissen` | `Kissen` | 268 | review: merge |
-| `koloriert` | `kolorieren` | 268 | review: merge |
-| `nippel` | `Nippel` | 268 | review: merge |
-| `singles` | `Single` | 268 | review: merge |
-| `unterhalte` | `unterhalten` | 268 | review: merge |
-| `verhassten` | `verhasst` | 268 | review: merge |
-| `verstehn` | `verstehen` | 268 | review: merge |
-| `Gefolgsleute` | `Gefolgsmann` | 267 | review: merge |
-| `Pamper` | `Pampers` | 267 | review: merge |
-| `Schwangerschaftsabbrüche` | `Schwangerschaftsabbruch` | 267 | review: merge |
-| `Silberne` | `silbern` | 267 | review: merge |
-| `Skalieren` | `skalieren` | 267 | review: merge |
-| `Spik` | `Spike` | 267 | review: merge |
-| `Vegetarische` | `vegetarisch` | 267 | review: merge |
-| `Worum` | `worum` | 267 | review: merge |
-| `Zweigstellen` | `Zweigstelle` | 267 | review: merge |
-| `aufgefunden` | `auffinden` | 267 | review: merge |
-| `aufgeteilt` | `aufteilen` | 267 | review: merge |
-| `dis` | `dieser` | 267 | review: merge |
-| `ehefrau` | `Ehefrau` | 267 | review: merge |
-| `entgültig` | `endgültig` | 267 | review: merge |
-| `gestreut` | `streuen` | 267 | review: merge |
-| `kontroverse` | `kontrovers` | 267 | review: merge |
-| `oxidativem` | `oxidativ` | 267 | review: merge |
-| `süsse` | `süß` | 267 | review: merge |
-| `Dynamiken` | `Dynamik` | 266 | review: merge |
-| `Gadgets` | `Gadget` | 266 | review: merge |
-| `Gynäkolog` | `Gynäkologe` | 266 | review: merge |
-| `Heimlich` | `heimlich` | 266 | review: merge |
-| `Rötel` | `Röteln` | 266 | review: merge |
-| `Selbige` | `selbig` | 266 | review: merge |
-| `Zahnarztpraxen` | `Zahnarztpraxis` | 266 | review: merge |
-| `agressiv` | `aggressiv` | 266 | review: merge |
-| `gepusht` | `pushen` | 266 | review: merge |
-| `gestiftet` | `stiften` | 266 | review: merge |
-| `lancierte` | `lancieren` | 266 | review: merge |
-| `massgebend` | `maßgebend` | 266 | review: merge |
+| `fänd` | `finden` | 267 | review: merge |
+| `untern` | `unter` | 281 | review: merge |
+| `verbrauch` | `Verbrauch` | 300 | review: merge |
+| `zurückgeschnitten` | `zurückschneiden` | 267 | review: merge |
+| `Übrig` | `übrig` | 85 | review: merge |
+| `Bestenfall` | `bestenfalls` | 101 | review: merge |
+| `Flurförderzeuge` | `Flurförderzeug` | 275 | review: merge |
+| `Milliardäre` | `Milliardär` | 66 | review: merge |
+| `Patter` | `Pattern` | 249 | review: merge |
+| `aufgehübscht` | `aufhübschen` | 118 | review: merge |
+| `feedback` | `Feedback` | 266 | review: merge |
+| `gewidmet` | `widmen` | 157 | review: merge |
+| `kissen` | `Kissen` | 270 | review: merge |
+| `koloriert` | `kolorieren` | 139 | review: merge |
+| `nippel` | `Nippel` | 271 | review: merge |
+| `singles` | `Single#Masc` | 1,558 | review: merge |
+| `verhassten` | `verhasst` | 270 | review: merge |
+| `verstehn` | `verstehen` | 269 | review: merge |
+| `Gefolgsleute` | `Gefolgsmann` | 266 | review: merge |
+| `Pamper` | `Pampers` | 258 | review: merge |
+| `Schwangerschaftsabbrüche` | `Schwangerschaftsabbruch` | 224 | review: merge |
+| `Silberne` | `silbern` | 222 | review: merge |
+| `Vegetarische` | `vegetarisch` | 161 | review: merge |
+| `aufgefunden` | `auffinden` | 117 | review: merge |
+| `aufgeteilt` | `aufteilen` | 255 | review: merge |
+| `dis` | `dieser` | 287 | review: merge |
+| `ehefrau` | `Ehefrau` | 256 | review: merge |
+| `entgültig` | `endgültig` | 272 | review: merge |
+| `gestreut` | `streuen` | 79 | review: merge |
+| `ko` | `k.o.` | 270 | review: merge |
+| `süsse` | `süß` | 223 | review: merge |
+| `Gynäkolog` | `Gynäkologe` | 421 | review: merge |
+| `Heimlich` | `heimlich` | 267 | review: merge |
+| `Selbige` | `selbig` | 247 | review: merge |
+| `agressiv` | `aggressiv` | 286 | review: merge |
+| `gepusht` | `pushen` | 95 | review: merge |
+| `gestiftet` | `stiften` | 184 | review: merge |
+| `lancierte` | `lancieren` | 256 | review: merge |
+| `massgebend` | `maßgebend` | 353 | review: merge |
 | `zugesetzt` | `zusetzen` | 266 | review: merge |
-| `Antippe` | `antippen` | 265 | review: merge |
-| `Hochs` | `Hoch` | 265 | review: merge |
-| `Reimen` | `Reim` | 265 | review: merge |
-| `Servier` | `servieren` | 265 | review: merge |
-| `Vorstösse` | `Vorstoß` | 265 | review: merge |
-| `Wasserhähne` | `Wasserhahn` | 265 | review: merge |
-| `aufgespannt` | `aufspannen` | 265 | review: merge |
-| `ausland` | `Ausland` | 265 | review: merge |
+| `Antippe` | `antippen` | 119 | review: merge |
+| `Hochs` | `Hoch` | 263 | review: merge |
+| `Reimen` | `Reim` | 181 | review: merge |
+| `Servier` | `servieren` | 1,089 | review: merge |
+| `Vorstösse` | `Vorstoß` | 105 | review: merge |
+| `Wasserhähne` | `Wasserhahn` | 211 | review: merge |
+| `aufgespannt` | `aufspannen` | 260 | review: merge |
+| `ausland` | `Ausland` | 257 | review: merge |
 | `blackjack` | `Blackjack` | 265 | review: merge |
-| `relativiert` | `relativieren` | 265 | review: merge |
-| `räume` | `räumen` | 265 | review: merge |
-| `schlüssel` | `Schlüssel` | 265 | review: merge |
-| `Abrolle` | `abrollen` | 264 | review: merge |
-| `Lokale` | `lokal` | 264 | review: merge |
-| `Retweets` | `Retweet` | 264 | review: merge |
-| `Ungeimpft` | `ungeimpft` | 264 | review: merge |
-| `Vermiete` | `vermieten` | 264 | review: merge |
-| `burg` | `Burg` | 264 | review: merge |
-| `erzieher` | `Erzieher` | 264 | review: merge |
-| `gaming` | `Gaming` | 264 | review: merge |
+| `räume` | `räumen` | 304 | review: merge |
+| `schlüssel` | `Schlüssel` | 266 | review: merge |
+| `Lokale` | `Lokal` | 963 | review: merge |
+| `Vermiete` | `vermieten` | 265 | review: merge |
+| `burg` | `Burg` | 268 | review: merge |
+| `gaming` | `Gaming` | 263 | review: merge |
 | `gegebenfalls` | `gegebenenfalls` | 264 | review: merge |
-| `merk` | `merken` | 264 | review: merge |
-| `wiedereröffnet` | `wiedereröffnen` | 264 | review: merge |
-| `Fingerabdrücken` | `Fingerabdruck` | 263 | review: merge |
-| `GenossInnen` | `Genosse` | 263 | review: merge |
-| `Heuschrecken` | `Heuschrecke` | 263 | review: merge |
-| `Maßgebend` | `maßgebend` | 263 | review: merge |
-| `Oel` | `Öl` | 263 | review: merge |
+| `merk` | `merken` | 222 | review: merge |
+| `Fingerabdrücken` | `Fingerabdruck` | 262 | review: merge |
+| `GenossInnen` | `Genosse` | 409 | review: merge |
+| `Heuschrecken` | `Heuschrecke` | 297 | review: merge |
+| `Maßgebend` | `maßgebend` | 294 | review: merge |
+| `Oel` | `Öl` | 258 | review: merge |
 | `berall` | `überall` | 263 | review: merge |
-| `enthaltend` | `enthalten` | 263 | review: merge |
+| `enthaltend` | `enthalten` | 308 | review: merge |
 | `ersatz` | `Ersatz` | 263 | review: merge |
-| `fliessend` | `fließend` | 263 | review: merge |
-| `heuschnupfen` | `Heuschnupfen` | 263 | review: merge |
-| `minimum` | `Minimum` | 263 | review: merge |
-| `nachbearbeitet` | `nachbearbeiten` | 263 | review: merge |
-| `silikon` | `Silikon` | 263 | review: merge |
-| `wohlschmecken` | `wohlschmeckend` | 263 | review: merge |
-| `Kulturdenkmäler` | `Kulturdenkmal` | 262 | review: merge |
-| `Motorsports` | `Motorsport` | 262 | review: merge |
+| `fliessend` | `fließend` | 397 | review: merge |
+| `minimum` | `Minimum` | 264 | review: merge |
+| `silikon` | `Silikon` | 265 | review: merge |
+| `wohlschmecken` | `wohlschmeckend` | 167 | review: merge |
 | `Provisionsfrei` | `provisionsfrei` | 262 | review: merge |
-| `Synchro` | `Synchronisation` | 262 | review: merge |
-| `Verschiedene` | `verschieden` | 262 | review: merge |
-| `Verschlucke` | `verschlucken` | 262 | review: merge |
-| `eingepasst` | `einpassen` | 262 | review: merge |
-| `verlaufend` | `verlaufen` | 262 | review: merge |
-| `wasserlassen` | `Wasserlassen` | 262 | review: merge |
-| `Gürtelschlaufen` | `Gürtelschlaufe` | 261 | review: merge |
-| `Herzkranzgefäße` | `Herzkranzgefäß` | 261 | review: merge |
-| `Menstruationsbeschwerde` | `Menstruationsbeschwerden` | 261 | review: merge |
-| `Wehwehche` | `Wehwehchen` | 261 | review: merge |
-| `Arse` | `Arsen` | 260 | review: merge |
-| `Auswert` | `auswerten` | 260 | review: merge |
-| `Heerschare` | `Heerschar` | 260 | review: merge |
-| `Hiergeg` | `hiergegen` | 260 | review: merge |
+| `Synchro` | `Synchronisation` | 259 | review: merge |
+| `Verschiedene` | `verschieden` | 304 | review: merge |
+| `eingepasst` | `einpassen` | 235 | review: merge |
+| `verlaufend` | `verlaufen` | 461 | review: merge |
+| `wasserlassen` | `Wasserlassen` | 375 | review: merge |
+| `Gürtelschlaufen` | `Gürtelschlaufe` | 298 | review: merge |
+| `Herzkranzgefäße` | `Herzkranzgefäß` | 268 | review: merge |
+| `Menstruationsbeschwerde` | `Menstruationsbeschwerden` | 257 | review: merge |
+| `Warmweiß` | `warmweiß` | 262 | review: merge |
+| `Arse` | `Arsen` | 284 | review: merge |
+| `Auswert` | `auswerten` | 217 | review: merge |
+| `Hiergeg` | `hiergegen` | 251 | review: merge |
 | `LEICHT` | `leicht` | 260 | review: merge |
-| `Schleswig-Holsteinische` | `schleswig-holsteinisch` | 260 | review: merge |
-| `Strumpfhosen` | `Strumpfhose` | 260 | review: merge |
-| `schiefgeh` | `schiefgehen` | 260 | review: merge |
-| `Bundesministerie` | `Bundesministerium` | 259 | review: merge |
+| `Schleswig-Holsteinische` | `schleswig-holsteinisch` | 293 | review: merge |
+| `Strumpfhosen` | `Strumpfhose` | 146 | review: merge |
+| `Call-Center` | `Callcenter` | 288 | review: merge |
 | `KFW` | `KfW` | 259 | review: merge |
-| `Lebensläuf` | `Lebenslauf` | 259 | review: merge |
 | `SCHWEIZ` | `Schweiz` | 259 | review: merge |
-| `Derart` | `derart` | 258 | review: merge |
+| `Wester` | `Western` | 587 | review: merge |
 | `GARANTIE` | `Garantie` | 258 | review: merge |
 | `GESCHÄFTSBEDINGUNGEN` | `Geschäftsbedingung` | 258 | review: merge |
 | `LERNEN` | `lernen` | 258 | review: merge |
 | `MORGEN` | `morgen` | 258 | review: merge |
-| `Manschettenknöpfe` | `Manschettenknopf` | 258 | review: merge |
-| `Präsen` | `Präsens` | 258 | review: merge |
+| `Manschettenknöpfe` | `Manschettenknopf` | 185 | review: merge |
+| `Präsen` | `Präsens` | 307 | review: merge |
 | `LIEFERUNG` | `Lieferung` | 257 | review: merge |
 | `LÖSUNGEN` | `Lösung` | 257 | review: merge |
-| `Lähmunge` | `Lähmung` | 257 | review: merge |
-| `Selig` | `selig` | 261 | review: merge |
-| `Uploads` | `Upload` | 261 | review: merge |
-| `ermglicht` | `ermöglichen` | 261 | review: merge |
-| `heranzuführen` | `heranführen` | 261 | review: merge |
-| `insg` | `insgesamt` | 261 | review: merge |
-| `steten` | `stet` | 261 | review: merge |
-| `temperatur` | `Temperatur` | 261 | review: merge |
+| `Selig` | `selig` | 178 | review: merge |
+| `bob` | `Bob` | 261 | review: merge |
+| `ermglicht` | `ermöglichen` | 256 | review: merge |
+| `insg` | `insgesamt` | 285 | review: merge |
+| `temperatur` | `Temperatur` | 260 | review: merge |
 | `wenigkeit` | `Wenigkeit` | 261 | review: merge |
-| `Behördengänge` | `Behördengang` | 260 | review: merge |
-| `Erneuerbarer` | `erneuerbar` | 260 | review: merge |
-| `Gedanken` | `Gedanke` | 260 | review: merge |
-| `Grooves` | `Groove` | 260 | review: merge |
-| `Sträuchern` | `Strauch` | 260 | review: merge |
-| `darueber` | `darüber` | 260 | review: merge |
+| `Behördengänge` | `Behördengang` | 226 | review: merge |
+| `Erneuerbarer` | `erneuerbar` | 264 | review: merge |
+| `Gedanken` | `Gedanke` | 265 | review: merge |
+| `Grooves` | `Groove` | 217 | review: merge |
+| `darueber` | `darüber` | 241 | review: merge |
 | `februar` | `Februar` | 260 | review: merge |
-| `guenstig` | `günstig` | 260 | review: merge |
-| `kit` | `Kit` | 260 | review: merge |
-| `kurze` | `kurz` | 260 | review: merge |
-| `schmeckend` | `schmecken` | 260 | review: merge |
+| `guenstig` | `günstig` | 263 | review: merge |
+| `kit` | `Kit` | 206 | review: merge |
+| `schmeckend` | `schmecken` | 189 | review: merge |
 | `schwangerschaft` | `Schwangerschaft` | 260 | review: merge |
-| `sklavin` | `Sklavin` | 260 | review: merge |
-| `startguthaben` | `Startguthaben` | 260 | review: merge |
-| `vorwissen` | `Vorwissen` | 260 | review: merge |
-| `Aufsteig` | `aufsteigen` | 259 | review: merge |
-| `Dünge` | `düngen` | 259 | review: merge |
-| `Fingernägel` | `Fingernagel` | 259 | review: merge |
-| `Geschriebene` | `schreiben` | 259 | review: merge |
-| `Nachrüst` | `nachrüsten` | 259 | review: merge |
-| `Passier` | `passieren` | 259 | review: merge |
-| `Pflegegrade` | `Pflegegrad` | 259 | review: merge |
-| `Psychosomatisch` | `psychosomatisch` | 259 | review: merge |
-| `Scheuen` | `scheuen` | 259 | review: merge |
-| `Sprösslinge` | `Sprössling` | 259 | review: merge |
+| `sklavin` | `Sklave` | 259 | review: merge |
+| `startguthaben` | `Startguthaben` | 309 | review: merge |
+| `Aufsteig` | `aufsteigen` | 193 | review: merge |
+| `Geschriebene` | `schreiben` | 267 | review: merge |
+| `Passier` | `passieren` | 191 | review: merge |
+| `Pflegegrade` | `Pflegegrad` | 197 | review: merge |
+| `Psychosomatisch` | `psychosomatisch` | 263 | review: merge |
 | `Sulfite` | `Sulfit` | 259 | review: merge |
-| `denkmals` | `Denkmal` | 259 | review: merge |
-| `enstehen` | `entstehen` | 259 | review: merge |
-| `entwässert` | `entwässern` | 259 | review: merge |
+| `enstehen` | `entstehen` | 253 | review: merge |
 | `fitness` | `Fitness` | 259 | review: merge |
 | `nutzung` | `Nutzung` | 259 | review: merge |
-| `rüberkommt` | `rüberkommen` | 259 | review: merge |
-| `zurich` | `Zürich` | 259 | review: merge |
-| `Behandel` | `behandeln` | 258 | review: merge |
-| `Fühl` | `fühlen` | 258 | review: merge |
-| `Negative` | `negativ` | 258 | review: merge |
-| `Providern` | `Provider` | 258 | review: merge |
-| `Unglücklicherweise` | `unglücklicherweise` | 258 | review: merge |
-| `Virtuell` | `virtuell` | 258 | review: merge |
-| `Werd` | `werden` | 258 | review: merge |
-| `ernährung` | `Ernährung` | 258 | review: merge |
-| `partei` | `Partei` | 258 | review: merge |
-| `rhodiniert` | `rhodinieren` | 258 | review: merge |
-| `Leggin` | `Leggings` | 257 | review: merge |
-| `Preisvergleiche` | `Preisvergleich` | 257 | review: merge |
-| `Verhinder` | `verhindern` | 257 | review: merge |
+| `zurich` | `Zürich` | 161 | review: merge |
+| `Behandel` | `behandeln` | 424 | review: merge |
+| `Fühl` | `fühlen` | 164 | review: merge |
+| `Negative` | `negativ` | 1,445 | review: merge |
+| `Unglücklicherweise` | `unglücklicherweise` | 238 | review: merge |
+| `Virtuell` | `virtuell` | 265 | review: merge |
+| `Werd` | `werden` | 521 | review: merge |
+| `ernährung` | `Ernährung` | 259 | review: merge |
+| `partei` | `Partei` | 274 | review: merge |
+| `rhodiniert` | `rhodinieren` | 116 | review: merge |
+| `Leggin` | `Leggings` | 264 | review: merge |
+| `Preisvergleiche` | `Preisvergleich` | 174 | review: merge |
+| `Sicherheits-Update` | `Sicherheitsupdate` | 330 | review: merge |
+| `Verhinder` | `verhindern` | 338 | review: merge |
 | `BAYERN` | `Bayern` | 256 | review: merge |
-| `Blockflöt` | `Blockflöte` | 256 | review: merge |
-| `Razzien` | `Razzia` | 256 | review: merge |
-| `horren` | `horrend` | 256 | review: merge |
-| `Allenfall` | `allenfalls` | 255 | review: merge |
-| `alkohol` | `Alkohol` | 257 | review: merge |
-| `drinn` | `drinnen` | 257 | review: merge |
-| `ess` | `essen` | 257 | review: merge |
-| `führ` | `führen` | 257 | review: merge |
-| `innehatte` | `innehaben` | 257 | review: merge |
-| `katz` | `Katze` | 257 | review: merge |
-| `papa` | `Papa` | 257 | review: merge |
-| `patient` | `Patient` | 257 | review: merge |
-| `rauszuholen` | `rausholen` | 257 | review: merge |
-| `trainer` | `Trainer` | 257 | review: merge |
-| `wirksamste` | `wirksam` | 257 | review: merge |
-| `zielorientierte` | `zielorientiert` | 257 | review: merge |
+| `Blockflöt` | `Blockflöte` | 96 | review: merge |
+| `Pence` | `Penny` | 256 | review: merge |
+| `alkohol` | `Alkohol` | 261 | review: merge |
+| `drinn` | `drinnen` | 251 | review: merge |
+| `ess` | `essen` | 299 | review: merge |
+| `führ` | `führen` | 251 | review: merge |
+| `innehatte` | `innehaben` | 126 | review: merge |
+| `katz` | `Katze` | 119 | review: merge |
+| `papa` | `Papa` | 243 | review: merge |
+| `patient` | `Patient` | 218 | review: merge |
+| `rauszuholen` | `rausholen` | 282 | review: merge |
+| `trainer` | `Trainer` | 83 | review: merge |
+| `wirksamste` | `wirksam` | 105 | review: merge |
+| `zielorientierte` | `zielorientiert` | 337 | review: merge |
 | `zusammenarbeit` | `Zusammenarbeit` | 257 | review: merge |
-| `Aufstehe` | `aufstehen` | 256 | review: merge |
-| `Grossbank` | `Großbank` | 256 | review: merge |
-| `Kaiserliche` | `kaiserlich` | 256 | review: merge |
-| `Klumpe` | `Klumpen` | 256 | review: merge |
-| `Themenbereiche` | `Themenbereich` | 256 | review: merge |
-| `Unendlich` | `unendlich` | 256 | review: merge |
+| `Grossbank` | `Großbank` | 255 | review: merge |
+| `Klumpe` | `Klumpen` | 488 | review: merge |
+| `Themenbereiche` | `Themenbereich` | 123 | review: merge |
+| `Unendlich` | `unendlich` | 130 | review: merge |
 | `Volumina` | `Volumen` | 256 | review: merge |
-| `ausserhalb` | `außerhalb` | 256 | review: merge |
-| `leistungsgerechte` | `leistungsgerecht` | 256 | review: merge |
-| `medizin` | `Medizin` | 256 | review: merge |
+| `ausserhalb` | `außerhalb` | 258 | review: merge |
+| `medizin` | `Medizin` | 275 | review: merge |
 | `prinzip` | `Prinzip` | 256 | review: merge |
-| `referenziert` | `referenzieren` | 256 | review: merge |
-| `remis` | `Remis` | 256 | review: merge |
-| `ueberhaupt` | `überhaupt` | 256 | review: merge |
-| `Abfüll` | `abfüllen` | 255 | review: merge |
-| `Coutur` | `Couture` | 255 | review: merge |
-| `Ignorier` | `ignorieren` | 255 | review: merge |
+| `remis` | `Remis` | 184 | review: merge |
+| `ueberhaupt` | `überhaupt` | 264 | review: merge |
+| `Abfüll` | `abfüllen` | 165 | review: merge |
+| `Coutur` | `Couture` | 145 | review: merge |
+| `Kapitänin` | `Kapitän` | 255 | review: merge |
 | `Praktikern` | `Praktiker` | 255 | review: merge |
 | `Rouladen` | `Roulade` | 255 | review: merge |
-| `Sprachenlerne` | `Sprachenlernen` | 255 | review: merge |
-| `Wiederherstellen` | `wiederherstellen` | 255 | review: merge |
-| `aufgeboten` | `aufbieten` | 255 | review: merge |
-| `beispielhafte` | `beispielhaft` | 255 | review: merge |
-| `singend` | `singen` | 395 | review: merge |
-| `gesungen` | `singen` | 394 | review: merge |
-| `riechend` | `riechen` | 393 | review: merge |
-| `vollstreckt` | `vollstrecken` | 393 | review: merge |
+| `Sprachenlerne` | `Sprachenlernen` | 67 | review: merge |
+| `Wiederherstellen` | `wiederherstellen` | 62 | review: merge |
+| `aufgeboten` | `aufbieten` | 253 | review: merge |
+| `singend` | `singen` | 480 | review: merge |
+| `gesungen` | `singen` | 393 | review: merge |
+| `riechend` | `riechen` | 304 | review: merge |
 | `gehäkelt` | `häkeln` | 391 | review: merge |
+| `ausgeschlossen` | `ausschließen` | 387 | review: merge |
 | `eingefroren` | `einfrieren` | 389 | review: merge |
-| `stimulierend` | `stimulieren` | 389 | review: merge |
-| `Ausruhen` | `ausruhen` | 383 | review: merge |
-| `Mähen` | `mähen` | 382 | review: merge |
-| `Hui` | `hui` | 381 | review: merge |
-| `Lehrbeauftragter` | `Lehrbeauftragte` | 377 | review: merge |
-| `grassierend` | `grassieren` | 375 | review: merge |
+| `stimulierend` | `stimulieren` | 383 | review: merge |
+| `Mähen` | `mähen` | 511 | review: merge |
+| `Youtuber` | `YouTuber` | 411 | review: merge |
+| `Hui` | `hui` | 409 | review: merge |
+| `Nirvana` | `Nirwana` | 375 | review: merge |
+| `Lehrbeauftragter` | `Lehrbeauftragte` | 390 | review: merge |
+| `grassierend` | `grassieren` | 263 | review: merge |
 | `knisternd` | `knistern` | 375 | review: merge |
 | `nachgefragt` | `nachfragen` | 374 | review: merge |
-| `gleichgestellt` | `gleichstellen` | 373 | review: merge |
-| `dampfend` | `dampfen` | 372 | review: merge |
-| `allerletzte` | `allerletzt` | 367 | review: merge |
-| `praxisorientierte` | `praxisorientiert` | 367 | review: merge |
-| `signierte` | `signieren` | 367 | review: merge |
+| `gleichgestellt` | `gleichstellen` | 226 | review: merge |
+| `dampfend` | `dampfen` | 395 | review: merge |
+| `allerletzte` | `allerletzt` | 111 | review: merge |
+| `praxisorientierte` | `praxisorientiert` | 304 | review: merge |
 | `eingezogen` | `einziehen` | 366 | review: merge |
-| `lesend` | `lesen` | 364 | review: merge |
+| `lesend` | `lesen` | 324 | review: merge |
 | `anzulocken` | `anlocken` | 362 | review: merge |
 | `eingenäht` | `einnähen` | 362 | review: merge |
-| `entgegengebracht` | `entgegenbringen` | 362 | review: merge |
-| `massgeschneidert` | `maßgeschneidert` | 362 | review: merge |
-| `karamellisiert` | `karamellisieren` | 361 | review: merge |
+| `massgeschneidert` | `maßgeschneidert` | 452 | review: merge |
+| `karamellisiert` | `karamellisieren` | 219 | review: merge |
 | `mitgereist` | `mitreisen` | 361 | review: merge |
-| `allzuviel` | `viel` | 360 | review: merge |
+| `allzuviel` | `viel` | 366 | review: merge |
 | `eingefärbt` | `einfärben` | 360 | review: merge |
-| `kodiert` | `kodieren` | 360 | review: merge |
-| `beglaubigt` | `beglaubigen` | 359 | review: merge |
-| `gepackt` | `packen` | 359 | review: merge |
-| `gegart` | `garen` | 358 | review: merge |
-| `schließend` | `schließen` | 358 | review: merge |
-| `eingespart` | `einsparen` | 356 | review: merge |
-| `abgestuft` | `abstufen` | 354 | review: merge |
+| `kodiert` | `kodieren` | 90 | review: merge |
+| `beglaubigt` | `beglaubigen` | 336 | review: merge |
+| `gepackt` | `packen` | 202 | review: merge |
+| `gegart` | `garen` | 357 | review: merge |
+| `schließend` | `schließen` | 271 | review: merge |
+| `eingespart` | `einsparen` | 350 | review: merge |
+| `abgestuft` | `abstufen` | 254 | review: merge |
 | `festgeschrieben` | `festschreiben` | 354 | review: merge |
-| `feuerverzinkt` | `feuerverzinken` | 353 | review: merge |
-| `nährend` | `nähren` | 352 | review: merge |
+| `feuerverzinkt` | `feuerverzinken` | 262 | review: merge |
+| `nährend` | `nähren` | 363 | review: merge |
 | `angemietet` | `anmieten` | 346 | review: merge |
-| `einfallend` | `einfallen` | 346 | review: merge |
-| `zubereitet` | `zubereiten` | 345 | review: merge |
-| `unbewußt` | `unbewusst` | 344 | review: merge |
-| `abgedeckt` | `abdecken` | 343 | review: merge |
-| `Kleck` | `Klecks` | 342 | review: merge |
-| `verschmutzt` | `verschmutzen` | 342 | review: merge |
-| `geschmort` | `schmoren` | 336 | review: merge |
-| `gesplittet` | `splitten` | 336 | review: merge |
+| `einfallend` | `einfallen` | 207 | review: merge |
+| `zubereitet` | `zubereiten` | 344 | review: merge |
+| `unbewußt` | `unbewusst` | 92 | review: merge |
+| `abgedeckt` | `abdecken` | 367 | review: merge |
+| `Kleck` | `Klecks` | 303 | review: merge |
+| `verschmutzt` | `verschmutzen` | 203 | review: merge |
+| `geschmort` | `schmoren` | 329 | review: merge |
+| `gesplittet` | `splitten` | 220 | review: merge |
 | `angepeilt` | `anpeilen` | 335 | review: merge |
 | `abgeflacht` | `abflachen` | 333 | review: merge |
 | `angebrochen` | `anbrechen` | 333 | review: merge |
-| `sachte` | `sacht` | 333 | review: merge |
-| `zerstört` | `zerstören` | 333 | review: merge |
+| `sachte` | `sacht` | 139 | review: merge |
+| `zerstört` | `zerstören` | 323 | review: merge |
 | `angefeuchtet` | `anfeuchten` | 332 | review: merge |
-| `ausgeschnitten` | `ausschneiden` | 332 | review: merge |
-| `initiiert` | `initiieren` | 332 | review: merge |
+| `ausgeschnitten` | `ausschneiden` | 333 | review: merge |
 | `angezogen` | `anziehen` | 331 | review: merge |
-| `entnommen` | `entnehmen` | 331 | review: merge |
-| `Nebenerzeugnisse` | `Nebenerzeugnis` | 329 | review: merge |
-| `Setups` | `Setup` | 329 | review: merge |
-| `Sicherstelle` | `sicherstellen` | 329 | review: merge |
-| `Säubern` | `säubern` | 329 | review: merge |
-| `Theil` | `Teil` | 329 | review: merge |
-| `Wichsen` | `wichsen` | 329 | review: merge |
-| `auff` | `auf` | 329 | review: merge |
+| `entnommen` | `entnehmen` | 330 | review: merge |
+| `Setups` | `Setup` | 148 | review: merge |
+| `Sicherstelle` | `sicherstellen` | 317 | review: merge |
+| `Säubern` | `säubern` | 322 | review: merge |
+| `Theil` | `Teil` | 342 | review: merge |
+| `Wichsen` | `wichsen` | 188 | review: merge |
+| `auff` | `auf` | 323 | review: merge |
 | `basis` | `Basis` | 329 | review: merge |
-| `verfasst` | `verfassen` | 329 | review: merge |
-| `zukunftsorientierten` | `zukunftsorientiert` | 329 | review: merge |
-| `Gestelle` | `Gestell` | 328 | review: merge |
-| `Kartuschen` | `Kartusche` | 328 | review: merge |
-| `Landstriche` | `Landstrich` | 328 | review: merge |
-| `Männlich` | `männlich` | 328 | review: merge |
-| `Selbe` | `selbe` | 328 | review: merge |
-| `Strateg` | `Stratege` | 328 | review: merge |
-| `Tobe` | `toben` | 328 | review: merge |
-| `ausgelösten` | `auslösen` | 328 | review: merge |
-| `bewusster` | `bewusst` | 328 | review: merge |
-| `definitv` | `definitiv` | 328 | review: merge |
-| `favorisierte` | `favorisieren` | 328 | review: merge |
+| `verfasst` | `verfassen` | 103 | review: merge |
+| `zukunftsorientierten` | `zukunftsorientiert` | 609 | review: merge |
+| `Gestelle` | `Gestell` | 263 | review: merge |
+| `Kartuschen` | `Kartusche` | 333 | review: merge |
+| `Landstriche` | `Landstrich` | 329 | review: merge |
+| `Männlich` | `männlich` | 304 | review: merge |
+| `Selbe` | `selbe` | 349 | review: merge |
+| `Strateg` | `Stratege` | 306 | review: merge |
+| `Tobe` | `toben` | 358 | review: merge |
+| `ausgelösten` | `auslösen` | 427 | review: merge |
+| `bewusster` | `bewusst` | 305 | review: merge |
+| `definitv` | `definitiv` | 312 | review: merge |
 | `kommts` | `kommen` | 328 | review: merge |
 | `rausgenommen` | `rausnehmen` | 328 | review: merge |
 | `zeitpunkt` | `Zeitpunkt` | 328 | review: merge |
-| `Bugfixes` | `Bugfix` | 327 | review: merge |
+| `Bugfixes` | `Bugfix` | 193 | review: merge |
 | `aufgezählt` | `aufzählen` | 327 | review: merge |
-| `deck` | `decken` | 327 | review: merge |
-| `einzuschüchtern` | `einschüchtern` | 327 | review: merge |
-| `inclusive` | `inklusive` | 327 | review: merge |
-| `kämpfend` | `kämpfen` | 327 | review: merge |
-| `song` | `Song` | 327 | review: merge |
-| `Auftraggebern` | `Auftraggeber` | 326 | review: merge |
-| `Elben` | `Elb` | 326 | review: merge |
-| `Inlays` | `Inlay` | 326 | review: merge |
+| `deck` | `decken` | 218 | review: merge |
+| `einzuschüchtern` | `einschüchtern` | 326 | review: merge |
+| `inclusive` | `inklusive` | 345 | review: merge |
+| `kämpfend` | `kämpfen` | 249 | review: merge |
+| `song` | `Song` | 310 | review: merge |
+| `Elben` | `Elb` | 228 | review: merge |
+| `Inlays` | `Inlay` | 92 | review: merge |
 | `abgefragt` | `abfragen` | 326 | review: merge |
-| `fhren` | `führen` | 326 | review: merge |
-| `hausfrau` | `Hausfrau` | 326 | review: merge |
+| `fhren` | `führen` | 334 | review: merge |
+| `hausfrau` | `Hausfrau` | 501 | review: merge |
 | `kfz` | `Kfz` | 326 | review: merge |
-| `Anbraten` | `anbraten` | 325 | review: merge |
 | `Beschaeftigungsverhaeltnis` | `Beschäftigungsverhältnis` | 325 | review: merge |
-| `Integrieren` | `integrieren` | 325 | review: merge |
-| `Kickbox` | `Kickboxen` | 325 | review: merge |
-| `Mitochondrien` | `Mitochondrium` | 325 | review: merge |
-| `Polstern` | `Polster` | 325 | review: merge |
+| `Integrieren` | `integrieren` | 296 | review: merge |
+| `Kickbox` | `Kickboxen` | 277 | review: merge |
+| `Polstern` | `Polster` | 328 | review: merge |
 | `Reine` | `rein` | 325 | review: merge |
 | `Sextoys` | `Sextoy` | 325 | review: merge |
 | `eingesandt` | `einsenden` | 325 | review: merge |
-| `favorit` | `Favorit` | 325 | review: merge |
-| `stellung` | `Stellung` | 325 | review: merge |
-| `Bereitstelle` | `bereitstellen` | 324 | review: merge |
-| `Scherg` | `Scherge` | 324 | review: merge |
+| `favorit` | `Favorit` | 379 | review: merge |
+| `stellung` | `Stellung` | 297 | review: merge |
+| `Scherg` | `Scherge` | 326 | review: merge |
 | `Warten` | `warten` | 324 | review: merge |
 | `Wirkliche` | `wirklich` | 324 | review: merge |
-| `angeraut` | `anrauen` | 324 | review: merge |
-| `geschäft` | `Geschäft` | 324 | review: merge |
-| `kundenorientierte` | `kundenorientiert` | 324 | review: merge |
+| `angeraut` | `anrauen` | 142 | review: merge |
+| `din` | `DIN` | 268 | review: merge |
+| `geschäft` | `Geschäft` | 299 | review: merge |
+| `kundenorientierte` | `kundenorientiert` | 305 | review: merge |
 | `milch` | `Milch` | 324 | review: merge |
 | `wikipedia` | `Wikipedia` | 324 | review: merge |
-| `überstanden` | `überstehen` | 324 | review: merge |
-| `Arbeitszeugnisse` | `Arbeitszeugnis` | 323 | review: merge |
-| `Chatte` | `chatten` | 323 | review: merge |
-| `Ihrer` | `ihr` | 323 | review: merge |
-| `Maximal` | `maximal` | 323 | review: merge |
+| `überstanden` | `überstehen` | 325 | review: merge |
+| `Arbeitszeugnisse` | `Arbeitszeugnis` | 378 | review: merge |
+| `Chatte` | `chatten` | 714 | review: merge |
+| `Maximal` | `maximal` | 984 | review: merge |
 | `Rauchen` | `rauchen` | 323 | review: merge |
-| `UFOs` | `UFO` | 323 | review: merge |
-| `Würd` | `werden` | 323 | review: merge |
-| `geflasht` | `flashen` | 323 | review: merge |
-| `kultur` | `Kultur` | 323 | review: merge |
-| `mutte` | `Mutter` | 323 | review: merge |
-| `püriert` | `pürieren` | 323 | review: merge |
-| `schaft` | `Schaft` | 323 | review: merge |
-| `Fll` | `Fall` | 322 | review: merge |
-| `Gat` | `Gate` | 322 | review: merge |
-| `Konsequent` | `konsequent` | 322 | review: merge |
-| `Nordische` | `nordisch` | 322 | review: merge |
-| `adapter` | `Adapter` | 322 | review: merge |
-| `format` | `Format` | 322 | review: merge |
-| `gehoert` | `gehören` | 322 | review: merge |
-| `markiert` | `markieren` | 322 | review: merge |
-| `satiniert` | `satinieren` | 322 | review: merge |
-| `verdickt` | `verdicken` | 322 | review: merge |
-| `Übersichtlich` | `übersichtlich` | 322 | review: merge |
+| `Würd` | `werden` | 334 | review: merge |
+| `geflasht` | `flashen` | 107 | review: merge |
+| `kultur` | `Kultur` | 325 | review: merge |
+| `püriert` | `pürieren` | 223 | review: merge |
+| `schaft` | `Schaft` | 331 | review: merge |
+| `Fll` | `Fall` | 235 | review: merge |
+| `Konsequent` | `konsequent` | 323 | review: merge |
+| `Nordische` | `nordisch` | 312 | review: merge |
+| `format` | `Format` | 335 | review: merge |
+| `gehoert` | `gehören` | 325 | review: merge |
+| `markiert` | `markieren` | 311 | review: merge |
+| `satiniert` | `satinieren` | 165 | review: merge |
+| `verdickt` | `verdicken` | 157 | review: merge |
 | `Antik` | `antik` | 321 | review: merge |
-| `Höchsten` | `höchstens` | 321 | review: merge |
-| `hals` | `Hals` | 321 | review: merge |
-| `sprüh` | `sprühen` | 321 | review: merge |
-| `zuen` | `zuende` | 321 | review: merge |
-| `Bevölkerungsdicht` | `Bevölkerungsdichte` | 320 | review: merge |
-| `Greifen` | `greifen` | 320 | review: merge |
+| `Höchsten` | `höchstens` | 134 | review: merge |
+| `hals` | `Hals` | 322 | review: merge |
+| `sprüh` | `sprühen` | 102 | review: merge |
+| `Bevölkerungsdicht` | `Bevölkerungsdichte` | 515 | review: merge |
+| `Greifen` | `greifen` | 864 | review: merge |
 | `InhaltsverzeichnisMehr` | `Inhaltsverzeichnis` | 320 | review: merge |
-| `Mnchen` | `München` | 320 | review: merge |
-| `Professionell` | `professionell` | 320 | review: merge |
+| `Mnchen` | `München` | 317 | review: merge |
+| `Professionell` | `professionell` | 444 | review: merge |
 | `Schärfste` | `scharf` | 320 | review: merge |
-| `abgepackt` | `abpacken` | 320 | review: merge |
-| `alpha` | `Alpha` | 320 | review: merge |
-| `bewerbung` | `Bewerbung` | 320 | review: merge |
-| `geerntet` | `ernten` | 320 | review: merge |
-| `mädels` | `Mädel` | 320 | review: merge |
-| `wüssten` | `wissen` | 320 | review: merge |
-| `Betriebliche` | `betrieblich` | 319 | review: merge |
-| `Fecht` | `fechten` | 319 | review: merge |
-| `Lackier` | `lackieren` | 319 | review: merge |
-| `Münde` | `münden` | 319 | review: merge |
-| `Schüttel` | `schütteln` | 319 | review: merge |
-| `Spikes` | `Spike` | 319 | review: merge |
-| `Wünschenswert` | `wünschenswert` | 319 | review: merge |
-| `Zeitreisen` | `Zeitreise` | 319 | review: merge |
-| `auszieh` | `ausziehen` | 319 | review: merge |
-| `deutschlandweite` | `deutschlandweit` | 319 | review: merge |
-| `hochgezogen` | `hochziehen` | 319 | review: merge |
-| `rabatt` | `Rabatt` | 319 | review: merge |
-| `ros` | `rosé` | 319 | review: merge |
-| `titelt` | `titeln` | 319 | review: merge |
-| `Asiatisch` | `asiatisch` | 318 | review: merge |
-| `Grnde` | `Grund` | 318 | review: merge |
-| `bissen` | `beißen` | 318 | review: merge |
-| `rechn` | `Rechner` | 318 | review: merge |
-| `region` | `Region` | 318 | review: merge |
-| `schnapp` | `schnappen` | 318 | review: merge |
-| `umfasste` | `umfassen` | 318 | review: merge |
-| `Übe` | `üben` | 318 | review: merge |
+| `abgepackt` | `abpacken` | 166 | review: merge |
+| `alpha` | `Alpha` | 318 | review: merge |
+| `bewerbung` | `Bewerbung` | 313 | review: merge |
+| `geerntet` | `ernten` | 98 | review: merge |
+| `mädels` | `Mädel` | 298 | review: merge |
+| `wüssten` | `wissen` | 878 | review: merge |
+| `Fecht` | `fechten` | 318 | review: merge |
+| `Münde` | `münden` | 276 | review: merge |
+| `Schüttel` | `schütteln` | 366 | review: merge |
+| `Spikes` | `Spike` | 477 | review: merge |
+| `Wünschenswert` | `wünschenswert` | 206 | review: merge |
+| `Zeitreisen` | `Zeitreise` | 312 | review: merge |
+| `deutschlandweite` | `deutschlandweit` | 114 | review: merge |
+| `hochgezogen` | `hochziehen` | 315 | review: merge |
+| `rabatt` | `Rabatt` | 314 | review: merge |
+| `ros` | `rosé` | 431 | review: merge |
+| `Asiatisch` | `asiatisch` | 320 | review: merge |
+| `Grnde` | `Grund` | 140 | review: merge |
+| `rechn` | `Rechner` | 451 | review: merge |
+| `region` | `Region` | 320 | review: merge |
+| `schnapp` | `schnappen` | 309 | review: merge |
+| `umfasste` | `umfassen` | 1,203 | review: merge |
 | `Ernsthaft` | `ernsthaft` | 317 | review: merge |
-| `Quitt` | `quitt` | 317 | review: merge |
-| `Testern` | `Tester` | 317 | review: merge |
+| `Testern` | `Tester` | 320 | review: merge |
 | `angegliedert` | `angliedern` | 317 | review: merge |
-| `anzahl` | `Anzahl` | 317 | review: merge |
-| `heilsame` | `heilsam` | 317 | review: merge |
-| `schein` | `Schein` | 317 | review: merge |
-| `veröffentlicht` | `veröffentlichen` | 317 | review: merge |
-| `wahrheit` | `Wahrheit` | 317 | review: merge |
-| `Codecs` | `Codec` | 316 | review: merge |
-| `Energieeffizient` | `energieeffizient` | 316 | review: merge |
-| `Forschen` | `forschen` | 316 | review: merge |
-| `Glutenfrei` | `glutenfrei` | 316 | review: merge |
-| `Mediatheken` | `Mediathek` | 316 | review: merge |
-| `Mobs` | `Mob` | 316 | review: merge |
+| `anzahl` | `Anzahl` | 351 | review: merge |
+| `schein` | `Schein` | 326 | review: merge |
+| `veröffentlicht` | `veröffentlichen` | 287 | review: merge |
+| `wahrheit` | `Wahrheit` | 319 | review: merge |
+| `Codecs` | `Codec` | 314 | review: merge |
+| `Energieeffizient` | `energieeffizient` | 253 | review: merge |
+| `Forschen` | `forschen` | 602 | review: merge |
+| `Glutenfrei` | `glutenfrei` | 309 | review: merge |
+| `Mediatheken` | `Mediathek` | 281 | review: merge |
+| `Mobs` | `Mob` | 326 | review: merge |
 | `angeleitet` | `anleiten` | 316 | review: merge |
-| `bestückt` | `bestücken` | 316 | review: merge |
-| `inszeniert` | `inszenieren` | 316 | review: merge |
-| `notwenig` | `notwendig` | 316 | review: merge |
-| `pferd` | `Pferd` | 316 | review: merge |
+| `bestückt` | `bestücken` | 344 | review: merge |
+| `inszeniert` | `inszenieren` | 224 | review: merge |
+| `notwenig` | `notwendig` | 345 | review: merge |
+| `pferd` | `Pferd` | 378 | review: merge |
 | `voranzukommen` | `vorankommen` | 316 | review: merge |
-| `wiedergegeben` | `wiedergeben` | 316 | review: merge |
-| `wiederspiegelt` | `widerspiegeln` | 316 | review: merge |
-| `Flüstern` | `flüstern` | 315 | review: merge |
-| `Fuss` | `Fuß` | 315 | review: merge |
-| `Kufen` | `Kufe` | 315 | review: merge |
-| `Präsentieren` | `präsentieren` | 315 | review: merge |
-| `Spannen` | `spannen` | 315 | review: merge |
-| `angelehnt` | `anlehnen` | 315 | review: merge |
+| `wiedergegeben` | `wiedergeben` | 315 | review: merge |
+| `Flüstern` | `flüstern` | 318 | review: merge |
+| `Fuss` | `Fuß` | 1,427 | review: merge |
+| `Kufen` | `Kufe` | 313 | review: merge |
+| `angelehnt` | `anlehnen` | 304 | review: merge |
 | `angerichtet` | `anrichten` | 315 | review: merge |
-| `geschichten` | `Geschichte` | 315 | review: merge |
-| `getaktet` | `takten` | 315 | review: merge |
-| `komprimiert` | `komprimieren` | 315 | review: merge |
-| `nachteil` | `Nachteil` | 315 | review: merge |
-| `reichend` | `reichen` | 315 | review: merge |
-| `Antragssteller` | `Antragsteller` | 314 | review: merge |
-| `Archäologische` | `archäologisch` | 314 | review: merge |
-| `Pflanzenöle` | `Pflanzenöl` | 314 | review: merge |
-| `Pharaon` | `Pharao` | 314 | review: merge |
-| `Umfalle` | `umfallen` | 314 | review: merge |
-| `Umziehe` | `umziehen` | 314 | review: merge |
-| `Wellensittiche` | `Wellensittich` | 314 | review: merge |
-| `alters` | `Alter` | 314 | review: merge |
-| `dachen` | `denken` | 314 | review: merge |
-| `lschen` | `löschen` | 314 | review: merge |
-| `stock` | `Stock` | 314 | review: merge |
-| `switch` | `switchen` | 314 | review: merge |
-| `vordefinierten` | `vordefiniert` | 314 | review: merge |
+| `benachteiligt` | `benachteiligen` | 254 | review: merge |
+| `geschichten` | `Geschichte` | 1,282 | review: merge |
+| `komprimiert` | `komprimieren` | 311 | review: merge |
+| `nachteil` | `Nachteil` | 278 | review: merge |
+| `reichend` | `reichen` | 98 | review: merge |
+| `Antragssteller` | `Antragsteller` | 325 | review: merge |
+| `Pflanzenöle` | `Pflanzenöl` | 256 | review: merge |
+| `Umfalle` | `umfallen` | 313 | review: merge |
+| `Umziehe` | `umziehen` | 258 | review: merge |
+| `Wellensittiche` | `Wellensittich` | 242 | review: merge |
+| `alters` | `Alter` | 304 | review: merge |
+| `dachen` | `denken` | 313 | review: merge |
+| `lschen` | `löschen` | 290 | review: merge |
+| `stock` | `Stock` | 311 | review: merge |
+| `switch` | `switchen` | 305 | review: merge |
+| `vordefinierten` | `vordefiniert` | 190 | review: merge |
 | `Peinlich` | `peinlich` | 313 | review: merge |
-| `Recherchier` | `recherchieren` | 313 | review: merge |
-| `Schnupper` | `schnuppern` | 313 | review: merge |
-| `Verlier` | `verlieren` | 313 | review: merge |
-| `aggregiert` | `aggregieren` | 313 | review: merge |
-| `liebend` | `lieben` | 313 | review: merge |
+| `Recherchier` | `recherchieren` | 66 | review: merge |
+| `Schnupper` | `schnuppern` | 283 | review: merge |
+| `Verlier` | `verlieren` | 242 | review: merge |
+| `aggregiert` | `aggregieren` | 162 | review: merge |
+| `liebend` | `lieben` | 557 | review: merge |
 | `zuMehr` | `mehr` | 313 | review: merge |
-| `Lider` | `Lid` | 312 | review: merge |
-| `Theologische` | `theologisch` | 312 | review: merge |
-| `Zarg` | `Zarge` | 312 | review: merge |
-| `diskussion` | `Diskussion` | 312 | review: merge |
+| `Lider` | `Lid` | 91 | review: merge |
+| `Zarg` | `Zarge` | 281 | review: merge |
+| `diskussion` | `Diskussion` | 272 | review: merge |
 | `stk` | `Stück` | 312 | review: merge |
-| `ungewiß` | `ungewiss` | 312 | review: merge |
 | `untergebracht` | `unterbringen` | 312 | review: merge |
-| `Abdecke` | `abdecken` | 311 | review: merge |
-| `Febr` | `Februar` | 311 | review: merge |
-| `Jobbörsen` | `Jobbörse` | 311 | review: merge |
 | `Korrekt` | `korrekt` | 311 | review: merge |
-| `Normale` | `normal` | 311 | review: merge |
-| `Runter` | `runter` | 311 | review: merge |
-| `Verfasse` | `verfassen` | 311 | review: merge |
-| `Vorallem` | `vor allem` | 311 | review: merge |
+| `Normale` | `normal` | 740 | review: merge |
+| `Runter` | `runter` | 313 | review: merge |
 | `bedeutung` | `Bedeutung` | 311 | review: merge |
-| `dazugehörend` | `dazugehören` | 311 | review: merge |
+| `dazugehörend` | `dazugehören` | 306 | review: merge |
 | `gemanagt` | `managen` | 311 | review: merge |
-| `hause` | `Haus` | 311 | review: merge |
-| `tituliert` | `titulieren` | 311 | review: merge |
-| `verfolgt` | `verfolgen` | 311 | review: merge |
-| `Aufwache` | `aufwachen` | 310 | review: merge |
-| `Bergsteig` | `bergsteigen` | 310 | review: merge |
-| `Gesetzliche` | `gesetzlich` | 310 | review: merge |
-| `Größenordnungen` | `Größenordnung` | 310 | review: merge |
+| `verfolgt` | `verfolgen` | 66 | review: merge |
+| `Aufwache` | `aufwachen` | 356 | review: merge |
+| `Gesetzliche` | `gesetzlich` | 304 | review: merge |
 | `angeliefert` | `anliefern` | 310 | review: merge |
-| `couch` | `Couch` | 310 | review: merge |
-| `lizenzierten` | `lizenzieren` | 310 | review: merge |
-| `nachfrag` | `nachfragen` | 310 | review: merge |
-| `überschüttet` | `überschütten` | 310 | review: merge |
-| `Allerg` | `Allergen` | 309 | review: merge |
-| `Funkel` | `funkeln` | 309 | review: merge |
-| `Krücken` | `Krücke` | 309 | review: merge |
-| `Neuronen` | `Neuron` | 309 | review: merge |
+| `couch` | `Couch` | 316 | review: merge |
+| `Allerg` | `Allergen` | 443 | review: merge |
+| `Funkel` | `funkeln` | 374 | review: merge |
+| `Krücken` | `Krücke` | 314 | review: merge |
+| `Neuronen` | `Neuron` | 306 | review: merge |
 | `Niederländische` | `niederländisch` | 309 | review: merge |
-| `Rett` | `retten` | 309 | review: merge |
-| `ambulante` | `ambulant` | 309 | review: merge |
-| `cleverer` | `clever` | 309 | review: merge |
-| `gas` | `Gas` | 309 | review: merge |
+| `Rett` | `retten` | 332 | review: merge |
+| `ambulante` | `ambulant` | 930 | review: merge |
+| `gas` | `Gas` | 318 | review: merge |
 | `gegenteil` | `Gegenteil` | 309 | review: merge |
-| `loslässt` | `loslassen` | 309 | review: merge |
-| `nurnoch` | `nur` | 309 | review: merge |
-| `symbol` | `Symbol` | 309 | review: merge |
-| `verweise` | `verweisen` | 309 | review: merge |
-| `zweck` | `Zweck` | 309 | review: merge |
+| `loslässt` | `loslassen` | 213 | review: merge |
+| `nurnoch` | `nur` | 305 | review: merge |
+| `symbol` | `Symbol` | 301 | review: merge |
+| `verweise` | `verweisen` | 453 | review: merge |
+| `zweck` | `Zweck` | 274 | review: merge |
 | `GIFs` | `GIF` | 308 | review: merge |
-| `Klassische` | `klassisch` | 308 | review: merge |
-| `Manuell` | `manuell` | 308 | review: merge |
+| `Manuell` | `manuell` | 289 | review: merge |
 | `Multipler` | `multipel` | 308 | review: merge |
-| `Singlebörsen` | `Singlebörse` | 308 | review: merge |
-| `elch` | `Elch` | 308 | review: merge |
-| `iQ` | `IQ` | 308 | review: merge |
-| `lady` | `Lady` | 308 | review: merge |
-| `männer` | `Mann` | 308 | review: merge |
-| `retourniert` | `retournieren` | 308 | review: merge |
-| `worte` | `Wort` | 308 | review: merge |
-| `Allround` | `allround` | 307 | review: merge |
-| `Betreuerinn` | `Betreuerin` | 307 | review: merge |
-| `Offert` | `Offerte` | 307 | review: merge |
-| `Vermittel` | `vermitteln` | 307 | review: merge |
-| `erz` | `Erz` | 307 | review: merge |
-| `kritik` | `Kritik` | 307 | review: merge |
-| `teams` | `Team` | 307 | review: merge |
-| `willkommener` | `willkommen` | 307 | review: merge |
+| `iQ` | `IQ` | 185 | review: merge |
+| `lady` | `Lady` | 309 | review: merge |
+| `männer` | `Mann` | 321 | review: merge |
+| `worte` | `Wort` | 376 | review: merge |
+| `Allround` | `allround` | 303 | review: merge |
+| `Betreuerinn` | `Betreuer` | 325 | review: merge |
+| `Vermittel` | `vermitteln` | 310 | review: merge |
+| `erz` | `Erz` | 147 | review: merge |
+| `kritik` | `Kritik` | 317 | review: merge |
 | `zugesandt` | `zusenden` | 307 | review: merge |
-| `Überschuß` | `Überschuss` | 307 | review: merge |
 | `öffentlichkeit` | `Öffentlichkeit` | 307 | review: merge |
-| `Auftaue` | `auftauen` | 306 | review: merge |
-| `Austattung` | `Ausstattung` | 306 | review: merge |
-| `Beitrge` | `Beitrag` | 306 | review: merge |
-| `Bios` | `Bio` | 306 | review: merge |
-| `Bisschen` | `bisschen` | 306 | review: merge |
-| `Ermittel` | `ermitteln` | 306 | review: merge |
-| `Hause` | `Haus` | 306 | review: merge |
-| `Norddeutsch` | `norddeutsch` | 306 | review: merge |
+| `Austattung` | `Ausstattung` | 302 | review: merge |
+| `Beitrge` | `Beitrag` | 308 | review: merge |
+| `Bisschen` | `bisschen` | 293 | review: merge |
+| `Ermittel` | `ermitteln` | 329 | review: merge |
 | `PREIS` | `Preis` | 306 | review: merge |
-| `Sparr` | `Sparren` | 306 | review: merge |
-| `Treppensteig` | `treppensteigen` | 306 | review: merge |
-| `etw` | `etwas` | 306 | review: merge |
-| `hausfrauen` | `Hausfrau` | 306 | review: merge |
-| `herausgebildet` | `sich herausbilden` | 306 | review: merge |
-| `iwie` | `irgendwie` | 306 | review: merge |
-| `neuer` | `neu` | 306 | review: merge |
-| `tren` | `Trend` | 306 | review: merge |
-| `zeitlang` | `Zeitlang` | 306 | review: merge |
-| `Aborigines` | `Aborigine` | 305 | review: merge |
-| `Microfasertuch` | `Mikrofasertuch` | 305 | review: merge |
-| `Platziert` | `platzieren` | 305 | review: merge |
-| `Rechtssprechung` | `Rechtsprechung` | 305 | review: merge |
-| `Schmökern` | `schmökern` | 305 | review: merge |
-| `Streichel` | `streicheln` | 305 | review: merge |
-| `Swimmingpools` | `Swimmingpool` | 305 | review: merge |
-| `bruder` | `Bruder` | 305 | review: merge |
-| `gemeint` | `meinen` | 305 | review: merge |
-| `häkchen` | `Häkchen` | 305 | review: merge |
-| `staat` | `Staat` | 305 | review: merge |
-| `stiess` | `stoßen` | 305 | review: merge |
-| `übergewichtigen` | `übergewichtig` | 305 | review: merge |
-| `überm` | `über` | 305 | review: merge |
-| `ArbeiterInnen` | `Arbeiter` | 304 | review: merge |
-| `Durchaus` | `durchaus` | 304 | review: merge |
+| `Sparr` | `Sparren` | 301 | review: merge |
+| `etw` | `etwas` | 308 | review: merge |
+| `hausfrauen` | `Hausfrau` | 131 | review: merge |
+| `herausgebildet` | `sich herausbilden` | 305 | review: merge |
+| `iwie` | `irgendwie` | 343 | review: merge |
+| `zeitlang` | `Zeitlang` | 302 | review: merge |
+| `Microfasertuch` | `Mikrofasertuch` | 317 | review: merge |
+| `Platziert` | `platzieren` | 71 | review: merge |
+| `Schmökern` | `schmökern` | 332 | review: merge |
+| `Streichel` | `streicheln` | 426 | review: merge |
+| `bruder` | `Bruder` | 313 | review: merge |
+| `gekränkt` | `kränken` | 326 | review: merge |
+| `gemeint` | `meinen` | 377 | review: merge |
+| `staat` | `Staat` | 313 | review: merge |
+| `stiess` | `stoßen` | 308 | review: merge |
+| `überm` | `über` | 286 | review: merge |
+| `Antipasti` | `Antipasto` | 398 | review: merge |
+| `ArbeiterInnen` | `Arbeiter` | 610 | review: merge |
 | `Gesamte` | `gesamt` | 304 | review: merge |
-| `Melass` | `Melasse` | 304 | review: merge |
-| `Zweifelsfalle` | `Zweifelsfall` | 304 | review: merge |
-| `auszuschliessen` | `ausschließen` | 304 | review: merge |
-| `emittiert` | `emittieren` | 304 | review: merge |
-| `entscheidung` | `Entscheidung` | 304 | review: merge |
-| `ffnen` | `öffnen` | 304 | review: merge |
-| `firmeneinträge` | `Firmeneintrag` | 304 | review: merge |
-| `Brumme` | `brummen` | 303 | review: merge |
-| `Jhdt` | `Jahrhundert` | 303 | review: merge |
-| `auftrag` | `Auftrag` | 303 | review: merge |
-| `eingeschickt` | `einschicken` | 303 | review: merge |
-| `nmlich` | `nämlich` | 303 | review: merge |
-| `ser` | `unser` | 303 | review: merge |
-| `ungeschlagenen` | `ungeschlagen` | 303 | review: merge |
-| `verscheiden` | `verschieden` | 303 | review: merge |
+| `Melass` | `Melasse` | 68 | review: merge |
+| `Zweifelsfalle` | `Zweifelsfall` | 303 | review: merge |
+| `auszuschliessen` | `ausschließen` | 305 | review: merge |
+| `emittiert` | `emittieren` | 264 | review: merge |
+| `entscheidung` | `Entscheidung` | 327 | review: merge |
+| `ffnen` | `öffnen` | 309 | review: merge |
+| `Brumme` | `brummen` | 170 | review: merge |
+| `Jhdt` | `Jahrhundert` | 330 | review: merge |
+| `auftrag` | `Auftrag` | 301 | review: merge |
+| `eingeschickt` | `einschicken` | 214 | review: merge |
+| `nmlich` | `nämlich` | 294 | review: merge |
+| `ser` | `unser` | 258 | review: merge |
+| `ungeschlagenen` | `ungeschlagen` | 233 | review: merge |
+| `verscheiden` | `verschieden` | 312 | review: merge |
 | `vielzahl` | `Vielzahl` | 303 | review: merge |
-| `Beantrage` | `beantragen` | 302 | review: merge |
-| `Globale` | `global` | 302 | review: merge |
-| `Grosses` | `groß` | 302 | review: merge |
+| `Beantrage` | `beantragen` | 313 | review: merge |
+| `Grosses` | `groß` | 185 | review: merge |
 | `Interkulturelle` | `interkulturell` | 302 | review: merge |
-| `Lebensentwürfe` | `Lebensentwurf` | 302 | review: merge |
-| `artgerechten` | `artgerecht` | 302 | review: merge |
-| `derselb` | `derselbe` | 302 | review: merge |
-| `gebiet` | `Gebiet` | 302 | review: merge |
+| `Lebensentwürfe` | `Lebensentwurf` | 79 | review: merge |
+| `artgerechten` | `artgerecht` | 284 | review: merge |
+| `derselb` | `derselbe` | 1,284 | review: merge |
+| `gebiet` | `Gebiet` | 263 | review: merge |
 | `risiko` | `Risiko` | 302 | review: merge |
-| `Anzünde` | `anzünden` | 301 | review: merge |
-| `Beginne` | `beginnen` | 301 | review: merge |
-| `Dreijährig` | `dreijährig` | 301 | review: merge |
-| `Entwickel` | `entwickeln` | 301 | review: merge |
-| `Followern` | `Follower` | 301 | review: merge |
-| `Homöopathen` | `Homöopath` | 301 | review: merge |
-| `Hüft` | `Hüfte` | 301 | review: merge |
-| `Lnder` | `Land` | 301 | review: merge |
-| `Wasserfest` | `wasserfest` | 301 | review: merge |
-| `Zubettgehe` | `zubettgehen` | 301 | review: merge |
-| `brill` | `Brille` | 301 | review: merge |
+| `Anzünde` | `anzünden` | 78 | review: merge |
+| `Entwickel` | `entwickeln` | 670 | review: merge |
+| `Homöopathen` | `Homöopath` | 313 | review: merge |
+| `Lnder` | `Land` | 387 | review: merge |
+| `Wasserfest` | `wasserfest` | 318 | review: merge |
+| `Zubettgehe` | `zu Bett gehen` | 304 | review: merge |
+| `brill` | `Brille` | 331 | review: merge |
 | `domina` | `Domina` | 301 | review: merge |
-| `freigesetzt` | `freisetzen` | 301 | review: merge |
-| `insbes` | `insbesondere` | 301 | review: merge |
-| `kirch` | `Kirche` | 301 | review: merge |
-| `lächelnd` | `lächeln` | 301 | review: merge |
-| `quatsch` | `Quatsch` | 301 | review: merge |
-| `gerahmt` | `rahmen` | 300 | review: merge |
-| `hinausgehend` | `hinausgehen` | 300 | review: merge |
-| `runderneuert` | `runderneuern` | 300 | review: merge |
-| `staunend` | `staunen` | 300 | review: merge |
+| `freigesetzt` | `freisetzen` | 167 | review: merge |
+| `kirch` | `Kirche` | 297 | review: merge |
+| `lächelnd` | `lächeln` | 100 | review: merge |
+| `quatsch` | `Quatsch` | 328 | review: merge |
+| `gerahmt` | `rahmen` | 252 | review: merge |
+| `hinausgehend` | `hinausgehen` | 245 | review: merge |
+| `runderneuert` | `runderneuern` | 266 | review: merge |
+| `staunend` | `staunen` | 298 | review: merge |
 | `auferstanden` | `auferstehen` | 299 | review: merge |
-| `explodierend` | `explodieren` | 299 | review: merge |
-| `trocknend` | `trocknen` | 298 | review: merge |
+| `explodierend` | `explodieren` | 404 | review: merge |
+| `trocknend` | `trocknen` | 159 | review: merge |
 | `aufgebläht` | `aufblähen` | 297 | review: merge |
 | `erdacht` | `erdenken` | 297 | review: merge |
-| `weinend` | `weinen` | 297 | review: merge |
-| `angespart` | `ansparen` | 296 | review: merge |
-| `gestrandet` | `stranden` | 295 | review: merge |
-| `ausgelöst` | `auslösen` | 293 | review: merge |
-| `WLan` | `WLAN` | 292 | review: merge |
-| `Keinerlei` | `keinerlei` | 289 | review: merge |
-| `Neunte` | `neunte` | 288 | review: merge |
+| `weinend` | `weinen` | 128 | review: merge |
+| `angespart` | `ansparen` | 292 | review: merge |
+| `geriffelt` | `riffeln` | 295 | review: merge |
+| `gestrandet` | `stranden` | 72 | review: merge |
+| `ausgelöst` | `auslösen` | 138 | review: merge |
+| `WLan` | `WLAN` | 291 | review: merge |
+| `Neunte` | `neunte` | 332 | review: merge |
 | `flackernd` | `flackern` | 286 | review: merge |
-| `dringendst` | `dringend` | 285 | review: merge |
-| `gebleicht` | `bleichen` | 284 | review: merge |
-| `Gyro` | `Gyros` | 282 | review: merge |
-| `Grafisch` | `grafisch` | 274 | review: merge |
-| `Mantras` | `Mantra` | 274 | review: merge |
-| `Slaw` | `Slawe` | 274 | review: merge |
-| `Sukkulent` | `Sukkulente` | 274 | review: merge |
+| `dringendst` | `dringend` | 133 | review: merge |
+| `gebleicht` | `bleichen` | 207 | review: merge |
+| `Gyro` | `Gyros` | 160 | review: merge |
+| `Slaw` | `Slawe` | 262 | review: merge |
 | `Versteh` | `verstehen` | 274 | review: merge |
-| `agentur` | `Agentur` | 274 | review: merge |
+| `agentur` | `Agentur` | 271 | review: merge |
 | `bildergalerie` | `Bildergalerie` | 274 | review: merge |
 | `seyn` | `sein` | 274 | review: merge |
-| `stattfindend` | `stattfinden` | 274 | review: merge |
-| `strategie` | `Strategie` | 274 | review: merge |
-| `transnationalen` | `transnational` | 274 | review: merge |
-| `warn` | `sein` | 274 | review: merge |
-| `Bloß` | `bloß` | 273 | review: merge |
+| `stattfindend` | `stattfinden` | 178 | review: merge |
+| `strategie` | `Strategie` | 309 | review: merge |
+| `transnationalen` | `transnational` | 79 | review: merge |
+| `warn` | `sein` | 272 | review: merge |
+| `Bloß` | `bloß` | 807 | review: merge |
 | `Evang` | `evangelisch` | 273 | review: merge |
-| `Umkleiden` | `Umkleide` | 273 | review: merge |
-| `dahintersteckt` | `dahinterstecken` | 273 | review: merge |
 | `eichel` | `Eichel` | 273 | review: merge |
-| `eis` | `Eis` | 273 | review: merge |
-| `liebsen` | `lieb` | 273 | review: merge |
-| `montiert` | `montieren` | 273 | review: merge |
+| `eis` | `Eis` | 281 | review: merge |
+| `montiert` | `montieren` | 266 | review: merge |
 | `std` | `Stunde` | 273 | review: merge |
-| `unger` | `ungern` | 273 | review: merge |
 | `verfgt` | `verfügen` | 273 | review: merge |
-| `zuschau` | `zuschauen` | 273 | review: merge |
+| `zuschau` | `zuschauen` | 74 | review: merge |
 | `überhand` | `überhandnehmen` | 273 | review: merge |
-| `Familienfreundliche` | `familienfreundlich` | 272 | review: merge |
-| `Goodies` | `Goodie` | 272 | review: merge |
-| `Heimwerk` | `heimwerken` | 272 | review: merge |
-| `Röm` | `römisch` | 272 | review: merge |
-| `Sportfreunde` | `Sportfreund` | 272 | review: merge |
-| `Unternehmensprozesse` | `Unternehmensprozess` | 272 | review: merge |
-| `Verzieren` | `verzieren` | 272 | review: merge |
-| `blumen` | `Blume` | 272 | review: merge |
+| `Familienfreundliche` | `familienfreundlich` | 111 | review: merge |
+| `Goodies` | `Goodie` | 402 | review: merge |
+| `Heimwerk` | `heimwerken` | 278 | review: merge |
+| `Röm` | `römisch` | 271 | review: merge |
+| `Sportfreunde` | `Sportfreund` | 78 | review: merge |
+| `Verzieren` | `verzieren` | 128 | review: merge |
+| `blumen` | `Blume` | 264 | review: merge |
 | `gehobelt` | `hobeln` | 272 | review: merge |
-| `hippe` | `hip` | 272 | review: merge |
-| `hunde` | `Hund` | 272 | review: merge |
-| `mix` | `Mix` | 272 | review: merge |
-| `moglich` | `möglich` | 272 | review: merge |
-| `reinigung` | `Reinigung` | 272 | review: merge |
-| `rohr` | `Rohr` | 272 | review: merge |
-| `slip` | `Slip` | 272 | review: merge |
-| `Ggf` | `gegebenenfalls` | 271 | review: merge |
-| `Ländliche` | `ländlich` | 271 | review: merge |
-| `Pressen` | `pressen` | 271 | review: merge |
-| `anstehend` | `anstehen` | 271 | review: merge |
-| `Dolmetschen` | `dolmetschen` | 270 | review: merge |
-| `mitreisend` | `mitreisen` | 270 | review: merge |
-| `aufgewachsen` | `aufwachsen` | 269 | review: merge |
-| `schreibend` | `schreiben` | 266 | review: merge |
-| `aufbereitet` | `aufbereiten` | 265 | review: merge |
-| `bemehlt` | `bemehlen` | 265 | review: merge |
+| `hippe` | `hip` | 271 | review: merge |
+| `hunde` | `Hund` | 159 | review: merge |
+| `mix` | `Mix` | 311 | review: merge |
+| `moglich` | `möglich` | 270 | review: merge |
+| `reinigung` | `Reinigung` | 270 | review: merge |
+| `rohr` | `Rohr` | 257 | review: merge |
+| `slip` | `Slip` | 262 | review: merge |
+| `Ggf` | `gegebenenfalls` | 68 | review: merge |
+| `Ländliche` | `ländlich` | 241 | review: merge |
+| `Pressen` | `pressen` | 66 | review: merge |
+| `anstehend` | `anstehen` | 184 | review: merge |
+| `Dolmetschen` | `dolmetschen` | 276 | review: merge |
+| `mitreisend` | `mitreisen` | 264 | review: merge |
+| `aufgewachsen` | `aufwachsen` | 268 | review: merge |
+| `schreibend` | `schreiben` | 237 | review: merge |
+| `aufbereitet` | `aufbereiten` | 266 | review: merge |
+| `bemehlt` | `bemehlen` | 280 | review: merge |
 | `gefräst` | `fräsen` | 265 | review: merge |
-| `parkend` | `parken` | 265 | review: merge |
-| `versucht` | `versuchen` | 264 | review: merge |
-| `Äh` | `äh` | 264 | review: merge |
-| `aufkeimend` | `aufkeimen` | 263 | review: merge |
+| `parkend` | `parken` | 242 | review: merge |
+| `versucht` | `versuchen` | 217 | review: merge |
+| `Äh` | `äh` | 571 | review: merge |
 | `eingeweicht` | `einweichen` | 263 | review: merge |
 | `gezapft` | `zapfen` | 263 | review: merge |
-| `Joa` | `joa` | 260 | review: merge |
-| `Einlesen` | `einlesen` | 259 | review: merge |
+| `Joa` | `joa` | 286 | review: merge |
+| `Einlesen` | `einlesen` | 88 | review: merge |
 | `Erweiterte` | `erweitern` | 256 | review: merge |
-| `ausgelagert` | `auslagern` | 256 | review: merge |
-| `geeint` | `einen` | 256 | review: merge |
-| `tiefgefroren` | `tiefgefrieren` | 256 | review: merge |
-| `fassten` | `fassen` | 255 | review: merge |
-| `gleichkommt` | `gleichkommen` | 255 | review: merge |
-| `gramm` | `Gramm` | 255 | review: merge |
-| `Aussetz` | `aussetzen` | 254 | review: merge |
-| `Endmontag` | `Endmontage` | 254 | review: merge |
-| `Farbtön` | `Farbton` | 254 | review: merge |
-| `Festsetzunge` | `Festsetzung` | 254 | review: merge |
+| `ausgelagert` | `auslagern` | 247 | review: merge |
+| `geeint` | `einen` | 240 | review: merge |
+| `tiefgefroren` | `tiefgefrieren` | 241 | review: merge |
+| `gramm` | `Gramm` | 283 | review: merge |
+| `Endmontag` | `Endmontage` | 242 | review: merge |
+| `Festsetzunge` | `Festsetzung` | 90 | review: merge |
 | `GROSSE` | `groß` | 254 | review: merge |
 | `Magnolia` | `Magnolie` | 254 | review: merge |
-| `Publizier` | `publizieren` | 254 | review: merge |
+| `Publizier` | `publizieren` | 346 | review: merge |
 | `dahinterstehend` | `dahinterstehen` | 254 | review: merge |
-| `durchring` | `durchringen` | 254 | review: merge |
-| `gemeinden` | `Gemeinde` | 254 | review: merge |
-| `richtungsweisen` | `richtungsweisend` | 254 | review: merge |
-| `Animes` | `Anime` | 253 | review: merge |
-| `Beschrift` | `beschriften` | 253 | review: merge |
+| `gemeinden` | `Gemeinde` | 213 | review: merge |
+| `richtungsweisen` | `richtungsweisend` | 169 | review: merge |
+| `Animes` | `Anime` | 182 | review: merge |
+| `Beschrift` | `beschriften` | 154 | review: merge |
 | `EDITION` | `Edition` | 253 | review: merge |
 | `KLICKEN` | `klicken` | 253 | review: merge |
-| `Tagescrem` | `Tagescreme` | 253 | review: merge |
-| `Transformier` | `transformieren` | 253 | review: merge |
-| `UNIVERSITÄT` | `Universität` | 253 | review: merge |
+| `Shop-Betreiber` | `Shopbetreiber` | 253 | review: merge |
+| `Tagescrem` | `Tagescreme` | 284 | review: merge |
+| `Transformier` | `transformieren` | 177 | review: merge |
+| `UNIVERSITÄT` | `Universität` | 256 | review: merge |
 | `WASSER` | `Wasser` | 253 | review: merge |
-| `zurückzusendend` | `zurücksenden` | 253 | review: merge |
+| `zurückzusendend` | `zurücksenden` | 247 | review: merge |
 | `AWARD` | `Award` | 252 | review: merge |
-| `Baden-Wrttemberg` | `Baden-Württemberg` | 252 | review: merge |
-| `Buchempfehlunge` | `Buchempfehlung` | 252 | review: merge |
+| `Baden-Wrttemberg` | `Baden-Württemberg` | 258 | review: merge |
 | `DÜSSELDORF` | `Düsseldorf` | 252 | review: merge |
-| `GLOBAL` | `global` | 252 | review: merge |
-| `Kohort` | `Kohorte` | 252 | review: merge |
-| `Rechtspfleg` | `Rechtspflege` | 252 | review: merge |
-| `Büchereie` | `Bücherei` | 251 | review: merge |
-| `Datenrat` | `Datenrate` | 251 | review: merge |
+| `GLOBAL` | `global` | 248 | review: merge |
+| `Kohort` | `Kohorte` | 257 | review: merge |
+| `Pop-Up` | `Popup` | 251 | review: merge |
+| `hung` | `Hunger` | 257 | review: merge |
+| `Büchereie` | `Bücherei` | 289 | review: merge |
+| `Datenrat` | `Datenrate` | 238 | review: merge |
 | `FAX` | `Fax` | 251 | review: merge |
-| `Gerst` | `Gerste` | 251 | review: merge |
-| `Kleiderstang` | `Kleiderstange` | 251 | review: merge |
-| `Körperpfleg` | `Körperpflege` | 251 | review: merge |
-| `Praxisbeispiele` | `Praxisbeispiel` | 251 | review: merge |
-| `RUNDSCHAU` | `Rundschau` | 251 | review: merge |
-| `Stickereien` | `Stickerei` | 251 | review: merge |
-| `Webcams` | `Webcam` | 251 | review: merge |
-| `Böhmische` | `böhmisch` | 252 | review: merge |
-| `Einsteigen` | `einsteigen` | 252 | review: merge |
-| `Est` | `Este` | 252 | review: merge |
-| `Fantastische` | `fantastisch` | 252 | review: merge |
-| `Gabion` | `Gabione` | 252 | review: merge |
-| `Pflanzgefäße` | `Pflanzgefäß` | 252 | review: merge |
-| `Rezi` | `Rezension` | 252 | review: merge |
-| `Spazier` | `spazieren` | 252 | review: merge |
-| `allermeisten` | `meist` | 252 | review: merge |
-| `ausgerufen` | `ausrufen` | 252 | review: merge |
+| `Gerst` | `Gerste` | 295 | review: merge |
+| `Markenlos` | `markenlos` | 251 | review: merge |
+| `Praxisbeispiele` | `Praxisbeispiel` | 424 | review: merge |
+| `RUNDSCHAU` | `Rundschau` | 252 | review: merge |
+| `Böhmische` | `böhmisch` | 111 | review: merge |
+| `Einsteigen` | `einsteigen` | 548 | review: merge |
+| `Est` | `Este` | 290 | review: merge |
+| `Gabion` | `Gabione` | 171 | review: merge |
+| `Pflanzgefäße` | `Pflanzgefäß` | 245 | review: merge |
+| `Rezi` | `Rezension` | 249 | review: merge |
+| `Spazier` | `spazieren` | 610 | review: merge |
+| `allermeisten` | `meist` | 1,601 | review: merge |
+| `ausgerufen` | `ausrufen` | 236 | review: merge |
 | `biedern` | `bieder` | 252 | review: merge |
-| `bildern` | `Bild` | 252 | review: merge |
-| `gegenber` | `gegenüber` | 252 | review: merge |
-| `gehypt` | `hypen` | 252 | review: merge |
+| `bildern` | `Bild` | 253 | review: merge |
+| `gegenber` | `gegenüber` | 257 | review: merge |
+| `gehypt` | `hypen` | 132 | review: merge |
 | `letzlich` | `letztlich` | 252 | review: merge |
 | `mails` | `Mail` | 252 | review: merge |
 | `müsstet` | `müssen` | 252 | review: merge |
-| `vorsicht` | `Vorsicht` | 252 | review: merge |
-| `wollend` | `wollen` | 252 | review: merge |
-| `zweckmässig` | `zweckmäßig` | 252 | review: merge |
-| `Buggys` | `Buggy` | 251 | review: merge |
-| `Fertigungsprozesse` | `Fertigungsprozess` | 251 | review: merge |
-| `Kontrakte` | `Kontrakt` | 251 | review: merge |
-| `Käpt` | `Kapitän` | 251 | review: merge |
-| `Mainboards` | `Mainboard` | 251 | review: merge |
-| `Nachteilig` | `nachteilig` | 251 | review: merge |
-| `Rtl` | `RTL` | 251 | review: merge |
-| `Sparfüchse` | `Sparfuchs` | 251 | review: merge |
+| `vorsicht` | `Vorsicht` | 251 | review: merge |
+| `wollend` | `wollen` | 71 | review: merge |
+| `zweckmässig` | `zweckmäßig` | 259 | review: merge |
+| `Buggys` | `Buggy` | 266 | review: merge |
+| `Kontrakte` | `Kontrakt` | 252 | review: merge |
+| `Käpt` | `Kapitän` | 229 | review: merge |
+| `Nachteilig` | `nachteilig` | 204 | review: merge |
+| `Rtl` | `RTL` | 250 | review: merge |
 | `UHR` | `Uhr` | 251 | review: merge |
-| `Verfassen` | `verfassen` | 251 | review: merge |
-| `abgesperrt` | `absperren` | 251 | review: merge |
-| `ausgeliehen` | `ausleihen` | 251 | review: merge |
-| `durchzuführen` | `durchführen` | 251 | review: merge |
-| `flankierend` | `flankieren` | 251 | review: merge |
-| `katzen` | `Katze` | 251 | review: merge |
-| `vorhänge` | `Vorhang` | 251 | review: merge |
-| `Devot` | `devot` | 250 | review: merge |
-| `Diuretika` | `Diuretikum` | 250 | review: merge |
-| `Fußsohl` | `Fußsohle` | 250 | review: merge |
-| `Kundenwünsch` | `Kundenwunsch` | 250 | review: merge |
+| `abgesperrt` | `absperren` | 260 | review: merge |
+| `ausgeliehen` | `ausleihen` | 250 | review: merge |
+| `durchzuführen` | `durchführen` | 126 | review: merge |
+| `flankierend` | `flankieren` | 277 | review: merge |
+| `katzen` | `Katze` | 381 | review: merge |
+| `Devot` | `devot` | 202 | review: merge |
+| `Diuretika` | `Diuretikum` | 237 | review: merge |
+| `Euro-Raum` | `Euroraum` | 253 | review: merge |
+| `Fußsohl` | `Fußsohle` | 331 | review: merge |
 | `SUCHEN` | `suchen` | 250 | review: merge |
-| `Herunterfahre` | `herunterfahren` | 249 | review: merge |
-| `Meckern` | `meckern` | 250 | review: merge |
-| `Moeglichkeit` | `Möglichkeit` | 250 | review: merge |
-| `anspruch` | `Anspruch` | 250 | review: merge |
+| `Herunterfahre` | `herunterfahren` | 90 | review: merge |
+| `Meckern` | `meckern` | 248 | review: merge |
+| `Moeglichkeit` | `Möglichkeit` | 179 | review: merge |
+| `anspruch` | `Anspruch` | 247 | review: merge |
 | `aufragend` | `aufragen` | 250 | review: merge |
-| `ausgelaufen` | `auslaufen` | 250 | review: merge |
+| `ausgelaufen` | `auslaufen` | 249 | review: merge |
 | `einzuhauchen` | `einhauchen` | 250 | review: merge |
-| `gefütterte` | `gefüttert` | 250 | review: merge |
-| `gestrafft` | `straffen` | 250 | review: merge |
-| `gestuft` | `stufen` | 250 | review: merge |
-| `inkludiert` | `inkludieren` | 250 | review: merge |
-| `regal` | `Regal` | 250 | review: merge |
-| `revitalisiert` | `revitalisieren` | 250 | review: merge |
-| `salz` | `Salz` | 250 | review: merge |
-| `spielend` | `spielen` | 250 | review: merge |
-| `umjubelt` | `umjubeln` | 250 | review: merge |
-| `unbefugtem` | `unbefugt` | 250 | review: merge |
-| `wiederaufgebaut` | `wiederaufbauen` | 250 | review: merge |
+| `gestrafft` | `straffen` | 127 | review: merge |
+| `gestuft` | `stufen` | 129 | review: merge |
+| `regal` | `Regal` | 264 | review: merge |
+| `salz` | `salzen` | 1,002 | review: merge |
+| `umjubelt` | `umjubeln` | 279 | review: merge |
+| `wiederaufgebaut` | `wiederaufbauen` | 223 | review: merge |
 | `ziehn` | `ziehen` | 250 | review: merge |
-| `zwickt` | `zwicken` | 250 | review: merge |
-| `Boß` | `Boss` | 249 | review: merge |
-| `Kajaks` | `Kajak` | 249 | review: merge |
+| `Boß` | `Boss` | 207 | review: merge |
+| `Hehe` | `hehe` | 257 | review: merge |
+| `Kajaks` | `Kajak` | 367 | review: merge |
 | `Karnevaliste` | `Karnevalist` | 249 | review: merge |
-| `Kommunistisch` | `kommunistisch` | 249 | review: merge |
-| `Königlich` | `königlich` | 249 | review: merge |
-| `Lkr` | `Landkreis` | 249 | review: merge |
-| `Objekte` | `Objekt` | 249 | review: merge |
-| `Pris` | `Prise` | 249 | review: merge |
-| `Sitzbänk` | `Sitzbank` | 249 | review: merge |
-| `Südliche` | `südlich` | 249 | review: merge |
-| `Traden` | `traden` | 249 | review: merge |
+| `Lkr` | `Landkreis` | 271 | review: merge |
+| `Pris` | `Prise` | 189 | review: merge |
+| `Traden` | `traden` | 93 | review: merge |
 | `angerufen` | `anrufen` | 249 | review: merge |
-| `blondin` | `Blondine` | 249 | review: merge |
-| `gewalt` | `Gewalt` | 249 | review: merge |
-| `cover` | `Cover` | 249 | review: merge |
-| `hamm` | `haben` | 249 | review: merge |
-| `Gunter` | `Günter` | 691 | accented spelling 9,395 vs 691 |
-| `Gartner` | `Gärtner` | 643 | accented spelling 6,048 vs 643 |
-| `Lucke` | `Lücke` | 520 | accented spelling 12,605 vs 520 |
-| `Kohler` | `Köhler` | 512 | accented spelling 3,870 vs 512 |
-| `Gunther` | `Günther` | 483 | accented spelling 8,814 vs 483 |
-| `OVP` | `ÖVP` | 433 | accented spelling 5,088 vs 433 |
-| `Gruner` | `grün` | 431 | accented spelling 5,556 vs 431 |
-| `Bader` | `Bad` | 409 | accented spelling 2,936 vs 409 |
-| `Giessen` | `gießen` | 310 | accented spelling 19,402 vs 310 |
-| `Jaeger` | `Jäger` | 307 | accented spelling 12,184 vs 307 |
-| `massgeschneiderte` | `maßgeschneidert` | 295 | accented spelling 3,949 vs 295 |
-| `beschworen` | `beschwören` | 288 | accented spelling 1,942 vs 288 |
-| `anlassen` | `Anlaß` | 277 | accented spelling 2,665 vs 277 |
-| `Schroeder` | `Schröder` | 277 | accented spelling 7,229 vs 277 |
-| `Grossmutter#mother` | `Großmutter` | 277 | accented spelling 5,784 vs 277 |
-| `Tribune` | `Tribüne` | 274 | accented spelling 2,362 vs 274 |
-| `gewahr` | `Gewähr` | 273 | accented spelling 16,174 vs 273 |
+| `blondin` | `Blondine` | 196 | review: merge |
+| `gewalt` | `Gewalt` | 252 | review: merge |
+| `gleichbleiben` | `gleichbleibend` | 667 | review: merge |
+| `cover` | `Cover` | 88 | review: merge |
+| `hamm` | `haben` | 819 | review: merge |
+| `Ähnlichkeitsmerkmale` | `Ähnlichkeitsmerkmal` | 7,461 | review: merge |
+| `Kids` | `Kid` | 7,428 | review: merge |
+| `Jobs` | `Job` | 5,365 | review: merge |
+| `Girls` | `Girl` | 4,912 | review: merge |
+| `Kliente` | `Klient` | 4,420 | review: merge |
+| `War` | `sein` | 4,120 | review: merge |
+| `deutschland` | `Deutschland` | 3,689 | review: merge |
+| `Pink` | `pink` | 3,327 | review: merge |
+| `ok` | `okay` | 3,236 | review: merge |
+| `Weiss` | `weiß` | 3,165 | review: merge |
+| `Man` | `man` | 2,653 | review: merge |
+| `Vintag` | `vintage` | 2,559 | review: merge |
+| `Systems` | `System` | 2,420 | review: merge |
+| `Schwachstell` | `Schwachstelle` | 2,244 | review: merge |
+| `Umgebunge` | `Umgebung` | 2,213 | review: merge |
+| `übermittel` | `übermitteln` | 2,047 | review: merge |
+| `Carita` | `Caritas` | 1,935 | review: merge |
+| `angepas` | `anpassen` | 1,923 | review: merge |
+| `ER` | `er` | 1,887 | review: merge |
+| `Merken` | `merken` | 1,843 | review: merge |
+| `Mikroorganisme` | `Mikroorganismus` | 1,827 | review: merge |
+| `Lila` | `lila` | 1,813 | review: merge |
+| `gröss` | `groß` | 1,791 | review: merge |
+| `Stars` | `Star` | 1,711 | review: merge |
+| `Grüs` | `Gruß` | 1,590 | review: merge |
+| `zU` | `zu` | 1,655 | review: merge |
+| `clev` | `clever` | 1,641 | review: merge |
+| `dU` | `du` | 1,641 | review: merge |
+| `Verbraucherzentral` | `Verbraucherzentrale` | 1,628 | review: merge |
+| `Ausprobier` | `ausprobieren` | 1,585 | review: merge |
+| `zimm` | `Zimmer` | 1,523 | review: merge |
+| `Moore` | `Moor` | 1,505 | review: merge |
+| `Nato` | `NATO` | 1,482 | review: merge |
+| `ueb` | `über` | 1,448 | review: merge |
+| `Anders` | `anders` | 1,440 | review: merge |
+| `Freizeitzündung` | `Freizeit` | 1,434 | review: merge |
+| `Nikot` | `Nikotin` | 1,374 | review: merge |
+| `punken` | `Punkt` | 1,345 | review: merge |
+| `mädch` | `Mädchen` | 1,304 | review: merge |
+| `ph-wert` | `pH-Wert` | 1,292 | review: merge |
+| `Arztprax` | `Arztpraxis` | 1,237 | review: merge |
+| `He` | `he` | 1,226 | review: merge |
+| `ausschelten` | `ausschalten` | 1,172 | review: merge |
+| `Gegebenenfall` | `gegebenenfalls` | 1,136 | review: merge |
+| `Kleinreise` | `klein` | 1,129 | review: merge |
+| `Resorts` | `Resort` | 1,122 | review: merge |
+| `Cholester` | `Cholesterin` | 1,080 | review: merge |
+| `Motors` | `Motor` | 1,032 | review: merge |
+| `Session-Cookies` | `Session-Cookie` | 1,032 | review: merge |
+| `Videosequenze` | `Videosequenz` | 1,022 | review: merge |
+| `Abzock` | `Abzocke` | 1,002 | review: merge |
+| `Ok` | `okay` | 1,000 | review: merge |
+| `affiliat` | `Affiliate` | 996 | review: merge |
+| `Verkaufsstell` | `Verkaufsstelle` | 979 | review: merge |
+| `Abseit` | `Abseits` | 962 | review: merge |
+| `Bits` | `Bit` | 924 | review: merge |
+| `Binäre` | `binär` | 923 | review: merge |
+| `Nächstenlieb` | `Nächstenliebe` | 921 | review: merge |
+| `Offline` | `offline` | 916 | review: merge |
+| `Adressdate` | `Adressdaten` | 903 | review: merge |
+| `Auffälligkeite` | `Auffälligkeit` | 885 | review: merge |
+| `Suites` | `Suite` | 871 | review: merge |
+| `Hm` | `hm` | 870 | review: merge |
+| `Anbei` | `anbei` | 867 | review: merge |
+| `dt` | `deutsch` | 860 | review: merge |
+| `Unisex` | `unisex` | 853 | review: merge |
+| `Plantag` | `Plantage` | 849 | review: merge |
+| `Verantwortlichkeite` | `Verantwortlichkeit` | 848 | review: merge |
+| `Abituriente` | `Abiturient` | 814 | review: merge |
+| `pok` | `Poker` | 811 | review: merge |
+| `Rassiste` | `Rassist` | 810 | review: merge |
+| `Stadträt` | `Stadtrat` | 804 | review: merge |
+| `Glycer` | `Glycerin` | 803 | review: merge |
+| `Hurra` | `hurra` | 782 | review: merge |
+| `Überdies` | `überdies` | 776 | review: merge |
+| `Vlie` | `Vlies` | 764 | review: merge |
+| `Hong Kong` | `Hongkong` | 758 | review: merge |
+| `Styles` | `Style` | 758 | review: merge |
+| `Plug-ins` | `Plugin` | 749 | review: merge |
+| `UV-Strahlen` | `UV-Strahl` | 740 | review: merge |
+| `websit` | `Website` | 738 | review: merge |
+| `Zack` | `zack` | 735 | review: merge |
+| `Menüleist` | `Menüleiste` | 723 | review: merge |
+| `tocht` | `Tochter` | 721 | review: merge |
+| `abbieg` | `abbiegen` | 720 | review: merge |
+| `Nachtruh` | `Nachtruhe` | 708 | review: merge |
+| `Wasserfäll` | `Wasserfall` | 692 | review: merge |
+| `Jalousien` | `Jalousie` | 686 | review: merge |
+| `Stellenausschreibunge` | `Stellenausschreibung` | 672 | review: merge |
+| `Sportwett` | `Sportwette` | 668 | review: merge |
+| `Elektrogeräte` | `Elektrogerät` | 666 | review: merge |
+| `Videokonferenze` | `Videokonferenz` | 664 | review: merge |
+| `Broschiertes` | `broschiert` | 663 | review: merge |
+| `Gebruder` | `Gebrüder` | 653 | review: merge |
+| `Aubergin` | `Aubergine` | 641 | review: merge |
+| `einbezieh` | `einbeziehen` | 638 | review: merge |
+| `Spermien` | `Spermium` | 627 | review: merge |
+| `Slid` | `Slider` | 621 | review: merge |
+| `Körperstell` | `Körperstelle` | 620 | review: merge |
+| `Emittente` | `Emittent` | 616 | review: merge |
+| `Verfügbarkeite` | `Verfügbarkeit` | 607 | review: merge |
+| `Expertenwisse` | `Expertenwissen` | 599 | review: merge |
+| `Reservierunge` | `Reservierung` | 596 | review: merge |
+| `Hacks` | `Hack` | 594 | review: merge |
+| `Polyethyle` | `Polyethylen` | 590 | review: merge |
+| `Asse` | `Ass` | 586 | review: merge |
+| `n#Maec` | `eine` | 584 | review: merge |
+| `Ey` | `ey` | 580 | review: merge |
+| `badezimm` | `Badezimmer` | 580 | review: merge |
+| `Hat` | `haben` | 578 | review: merge |
+| `erfindungsgemäßen` | `erfindungsgemäß` | 565 | review: merge |
+| `unzutreffen` | `unzutreffend` | 558 | review: merge |
+| `Flüssigga` | `Flüssiggas` | 556 | review: merge |
+| `Kleingruppen` | `Kleingruppe` | 551 | review: merge |
+| `Psychopharmaka` | `Psychopharmakon` | 551 | review: merge |
+| `eS` | `es` | 538 | review: merge |
+| `Gegenübersetzer` | `Gegenüber` | 536 | review: merge |
+| `Gutscheincodes` | `Gutscheincode` | 520 | review: merge |
+| `Textdateie` | `Textdatei` | 520 | review: merge |
+| `Informationsmaterialien` | `Informationsmaterial` | 519 | review: merge |
+| `Mediadat` | `Mediadaten` | 513 | review: merge |
+| `Kreditkartendate` | `Kreditkartendaten` | 512 | review: merge |
+| `cooki` | `Cookie` | 510 | review: merge |
+| `Schlafsäck` | `Schlafsack` | 506 | review: merge |
+| `stilsich` | `stilsicher` | 505 | review: merge |
+| `Dias` | `Dia` | 500 | review: merge |
+| `drittgroß` | `drittgrößte` | 499 | review: merge |
+| `Jaja` | `jaja` | 494 | review: merge |
+| `aN` | `an` | 486 | review: merge |
+| `PatientInnen` | `Patient` | 484 | review: merge |
+| `Küchenutensilie` | `Küchenutensil` | 479 | review: merge |
+| `Dummerweis` | `dummerweise` | 477 | review: merge |
+| `Innereie` | `Innereien` | 477 | review: merge |
+| `Vertragsdat` | `Vertragsdaten` | 477 | review: merge |
+| `Arbeitsstell` | `Arbeitsstelle` | 473 | review: merge |
+| `Volkswirtschafte` | `Volkswirtschaft` | 471 | review: merge |
+| `Leckereien` | `Leckerei` | 470 | review: merge |
+| `Einlogg` | `einloggen` | 469 | review: merge |
+| `Gesetzmäßigkeite` | `Gesetzmäßigkeit` | 469 | review: merge |
+| `Betätig` | `betätigen` | 468 | review: merge |
+| `Knopfleist` | `Knopfleiste` | 465 | review: merge |
+| `verbun` | `verbinden` | 460 | review: merge |
+| `Minijobs` | `Minijob` | 459 | review: merge |
+| `Karabine` | `Karabiner` | 456 | review: merge |
+| `Diebstähl` | `Diebstahl` | 454 | review: merge |
+| `Kollisione` | `Kollision` | 454 | review: merge |
+| `Wahlweis` | `wahlweise` | 453 | review: merge |
+| `Feuermanagementagentur` | `Feuer` | 449 | review: merge |
+| `uM` | `um` | 447 | review: merge |
+| `Abends` | `abends` | 445 | review: merge |
+| `Guidelines` | `Guideline` | 444 | review: merge |
+| `Konfigurier` | `konfigurieren` | 443 | review: merge |
+| `Personendate` | `Personendaten` | 443 | review: merge |
+| `Geodate` | `Geodaten` | 441 | review: merge |
+| `Nordamerikas` | `Nordamerika` | 440 | review: merge |
+| `ausschnei` | `ausschneiden` | 436 | review: merge |
+| `Lyric` | `Lyrics` | 435 | review: merge |
+| `seelber` | `selber` | 435 | review: merge |
+| `Gerne` | `gern` | 434 | review: merge |
+| `L-Carnit` | `L-Carnitin` | 432 | review: merge |
+| `Nebenjobs` | `Nebenjob` | 432 | review: merge |
+| `Corona-Regeln` | `Corona-Regel` | 429 | review: merge |
+| `Gunstgewerbler` | `Gunstgewerblerin` | 427 | review: merge |
+| `Hintergrundwisse` | `Hintergrundwissen` | 427 | review: merge |
+| `Steuer` | `Steuer#Fem` | 421 | review: merge |
+| `Mittendr` | `mittendrin` | 418 | review: merge |
+| `kleinanzeig` | `Kleinanzeige` | 416 | review: merge |
+| `Düng` | `düngen` | 413 | review: merge |
+| `china` | `China` | 411 | review: merge |
+| `viertgrößt` | `viertgrößte` | 410 | review: merge |
+| `Ihrerseit` | `ihrerseits` | 407 | review: merge |
+| `verantwortungsbewus` | `verantwortungsbewusst` | 407 | review: merge |
+| `Jesuite` | `Jesuit` | 405 | review: merge |
+| `Hifi` | `HiFi` | 402 | review: merge |
+| `übrigbleiben` | `übrig bleiben` | 401 | review: merge |
+| `Befahr` | `befahren` | 400 | review: merge |
+| `Hab` | `haben` | 400 | review: merge |
+| `ausgezeichnen` | `ausgezeichnet` | 400 | review: merge |
+| `Maisstärk` | `Maisstärke` | 399 | review: merge |
+| `Dungeons` | `Dungeon` | 397 | review: merge |
+| `Web-Site` | `Website` | 392 | review: merge |
+| `Naturmaterialien` | `Naturmaterial` | 391 | review: merge |
+| `Resistenze` | `Resistenz` | 391 | review: merge |
+| `Makros` | `Makro` | 389 | review: merge |
+| `Bilden` | `bilden` | 388 | review: merge |
+| `arte` | `ARTE` | 388 | review: merge |
+| `wARUM` | `warum` | 387 | review: merge |
+| `Einbring` | `einbringen` | 385 | review: merge |
+| `Wohlgefalle` | `Wohlgefallen` | 381 | review: merge |
+| `Ports` | `Port` | 380 | review: merge |
+| `Evangelie` | `Evangelium` | 379 | review: merge |
+| `Spätfolg` | `Spätfolge` | 378 | review: merge |
+| `Saudi Arabien` | `Saudi-Arabien` | 375 | review: merge |
+| `Talks` | `Talk` | 374 | review: merge |
+| `Wohnimmobilien` | `Wohnimmobilie` | 372 | review: merge |
+| `filt` | `Filter` | 367 | review: merge |
+| `Vorbereit` | `vorbereiten` | 365 | review: merge |
+| `Klitori` | `Klitoris` | 364 | review: merge |
+| `ärg` | `arg` | 364 | review: merge |
+| `ERSTE` | `erste` | 363 | review: merge |
+| `Laufruhr` | `Laufruhe` | 363 | review: merge |
+| `aufkommend` | `aufkommen` | 362 | review: merge |
+| `Shakes` | `Shake` | 361 | review: merge |
+| `immobiliensuch` | `Immobiliensuche` | 361 | review: merge |
+| `schmerzlindern` | `schmerzlindernd` | 361 | review: merge |
+| `Zahlungsmethoden` | `Zahlungsmethode` | 360 | review: merge |
+| `Rohdat` | `Rohdaten` | 359 | review: merge |
+| `Forscherinne` | `Forscher` | 358 | review: merge |
+| `Keyfram` | `Keyframe` | 358 | review: merge |
+| `anhäng` | `anhängen` | 358 | review: merge |
+| `Halse` | `Hals` | 357 | review: merge |
+| `gedank` | `Gedanke` | 355 | review: merge |
+| `numm` | `Nummer` | 355 | review: merge |
+| `Pädagogin` | `Pädagoge` | 354 | review: merge |
+| `Teigwar` | `Teigwaren` | 354 | review: merge |
+| `Steinreise` | `Stein` | 353 | review: merge |
+| `Allgemeinreise` | `allgemein` | 352 | review: merge |
+| `italien` | `Italien` | 352 | review: merge |
+| `Kartusch` | `Kartusche` | 351 | review: merge |
+| `Leasingrat` | `Leasingrate` | 344 | review: merge |
+| `Schreien` | `schreien` | 342 | review: merge |
+| `Asanas` | `Asana` | 340 | review: merge |
+| `Witzig` | `witzig` | 339 | review: merge |
+| `Schriftroll` | `Schriftrolle` | 338 | review: merge |
+| `Läsione` | `Läsion` | 337 | review: merge |
+| `Sockelleist` | `Sockelleiste` | 337 | review: merge |
+| `zielsich` | `zielsicher` | 337 | review: merge |
+| `Tabakwar` | `Tabakwaren` | 336 | review: merge |
+| `Bürgschafte` | `Bürgschaft` | 335 | review: merge |
+| `Motorradfahre` | `Motorradfahren` | 334 | review: merge |
+| `Landrät` | `Landrat` | 333 | review: merge |
+| `Geschlechterroll` | `Geschlechterrolle` | 332 | review: merge |
+| `Chilis` | `Chili` | 331 | review: merge |
+| `Gebrauchtwar` | `Gebrauchtware` | 331 | review: merge |
+| `Tabellenletzt` | `Tabellenletzte` | 327 | review: merge |
+| `runterla` | `runterladen` | 327 | review: merge |
+| `Kommunikationsstärk` | `Kommunikationsstärke` | 324 | review: merge |
+| `Kartendat` | `Kartendaten` | 320 | review: merge |
+| `Lothring` | `Lothringen` | 320 | review: merge |
+| `zuwi` | `zuwider` | 318 | review: merge |
+| `Finals` | `Finale` | 317 | review: merge |
+| `Reißverschluß` | `Reißverschluss` | 317 | review: merge |
+| `Schimmelpilze` | `Schimmelpilz` | 317 | review: merge |
+| `Bestseller-Autor` | `Bestsellerautor` | 315 | review: merge |
+| `Sopranist` | `Sopranistin` | 315 | review: merge |
+| `Ferienhäuser` | `Ferienhaus` | 314 | review: merge |
+| `Gräfin` | `Graf` | 314 | review: merge |
+| `Bienenwach` | `Bienenwachs` | 313 | review: merge |
+| `unterrühr` | `unterrühren` | 313 | review: merge |
+| `Textpassag` | `Textpassage` | 312 | review: merge |
+| `Abbieg` | `abbiegen` | 310 | review: merge |
+| `Propoli` | `Propolis` | 310 | review: merge |
+| `abschnei` | `abschneiden` | 309 | review: merge |
+| `treffsich` | `treffsicher` | 309 | review: merge |
+| `Icons` | `Icon` | 307 | review: merge |
+| `Typischerweis` | `typischerweise` | 306 | review: merge |
+| `Syndrome` | `Syndrom` | 305 | review: merge |
+| `Doktr` | `Doktrin` | 304 | review: merge |
+| `Handlungssträng` | `Handlungsstrang` | 303 | review: merge |
+| `Glätt` | `glätten` | 302 | review: merge |
+| `Nix` | `nix` | 302 | review: merge |
+| `Providers` | `Provider` | 302 | review: merge |
+| `Allerlei` | `allerlei` | 300 | review: merge |
+| `Pipelines` | `Pipeline` | 300 | review: merge |
+| `Spas` | `Spa` | 300 | review: merge |
+| `Beanspruchunge` | `Beanspruchung` | 299 | review: merge |
+| `Computerspiele` | `Computerspiel` | 299 | review: merge |
+| `Energiedicht` | `Energiedichte` | 299 | review: merge |
+| `Lehr` | `Lehre` | 299 | review: merge |
+| `OH` | `oh` | 299 | review: merge |
+| `Haushaltswar` | `Haushaltswaren` | 297 | review: merge |
+| `Jen` | `jener` | 297 | review: merge |
+| `Kommunizier` | `kommunizieren` | 297 | review: merge |
+| `Heilen` | `heilen` | 296 | review: merge |
+| `Istrie` | `Istrien` | 295 | review: merge |
+| `Versaille` | `Versailles` | 295 | review: merge |
+| `Arzneien` | `Arznei` | 293 | review: merge |
+| `Auswärt` | `auswärts` | 293 | review: merge |
+| `Monde` | `Mond` | 291 | review: merge |
+| `Werbeagenture` | `Werbeagentur` | 291 | review: merge |
+| `bevölkerungsreichst` | `bevölkerungsreich` | 291 | review: merge |
+| `Goldbarr` | `Goldbarren` | 290 | review: merge |
+| `Wiederholen` | `wiederholen` | 290 | review: merge |
+| `umsatzstärkst` | `umsatzstark` | 290 | review: merge |
+| `Zusatznutz` | `Zusatznutzen` | 289 | review: merge |
+| `Analyse-Tool` | `Analysetool` | 288 | review: merge |
+| `Appstore` | `App-Store` | 288 | review: merge |
+| `Lichtverhältniss` | `Lichtverhältnisse` | 288 | review: merge |
+| `Rechtsanwältinne` | `Rechtsanwalt` | 288 | review: merge |
+| `Initiante` | `Initiant` | 287 | review: merge |
+| `Blütenständ` | `Blütenstand` | 286 | review: merge |
+| `Ostereier` | `Osterei` | 286 | review: merge |
+| `Praxiswiss` | `Praxiswissen` | 286 | review: merge |
+| `Lötkolbe` | `Lötkolben` | 283 | review: merge |
+| `Master-Studiengäng` | `Masterstudiengang` | 283 | review: merge |
+| `Video-Clip` | `Videoclip` | 283 | review: merge |
+| `modebewus` | `modebewusst` | 282 | review: merge |
+| `Urkundsbeamt` | `Urkundsbeamte` | 281 | review: merge |
+| `Harnröhr` | `Harnröhre` | 280 | review: merge |
+| `Kundin` | `Kunde#Masc` | 280 | review: merge |
+| `Meteoritus` | `Meteorit` | 280 | review: merge |
+| `Audio-Datei` | `Audiodatei` | 279 | review: merge |
+| `Juniors` | `Junior` | 278 | review: merge |
+| `Mietzin` | `Mietzins` | 278 | review: merge |
+| `Bachelor-Studiengäng` | `Bachelorstudiengang` | 277 | review: merge |
+| `Frites` | `Pommes frites` | 277 | review: merge |
+| `Gutdünk` | `Gutdünken` | 277 | review: merge |
+| `Nachtcrem` | `Nachtcreme` | 277 | review: merge |
+| `Beta-Carot` | `Beta-Carotin` | 276 | review: merge |
+| `Dachschräg` | `Dachschräge` | 276 | review: merge |
+| `Grabstätt` | `Grabstätte` | 275 | review: merge |
+| `Adliga` | `Adlige` | 274 | review: merge |
+| `Barrierefreies` | `barrierefrei` | 274 | review: merge |
+| `Prämis` | `Prämisse` | 274 | review: merge |
+| `obliegend` | `obliegen` | 273 | review: merge |
+| `Handschlauf` | `Handschlaufe` | 272 | review: merge |
+| `Pick-up` | `Pickup` | 272 | review: merge |
+| `Uff` | `uff` | 272 | review: merge |
+| `Website-Betreiber` | `Websitebetreiber` | 272 | review: merge |
+| `Android-Geräte` | `Android-Gerät` | 271 | review: merge |
+| `Nichterscheine` | `Nichterscheinen` | 271 | review: merge |
+| `teil` | `Teil` | 16,007 | review: merge |
+| `Rückgängig` | `rückgängig` | 15,246 | review: merge |
+| `geboten` | `bieten` | 11,901 | review: merge |
+| `zeit` | `Zeit` | 7,255 | review: merge |
+| `Besten` | `Beste` | 7,115 | review: merge |
+| `Ebook` | `E-Book` | 981 | review: merge |
+| `bild` | `Bild` | 6,167 | review: merge |
+| `Laufende` | `laufend` | 5,581 | review: merge |
+| `video` | `Video` | 5,513 | review: merge |
+| `Outdoor` | `outdoor` | 5,231 | review: merge |
+| `empfohlen` | `empfehlen` | 4,568 | review: merge |
+| `tag` | `Tag#day` | 4,359 | review: merge |
+| `problem` | `Problem` | 4,050 | review: merge |
+| `design` | `Design` | 3,673 | review: merge |
+| `evtl` | `eventuell` | 1,709 | review: merge |
+| `zertifizierte` | `zertifizieren` | 3,070 | review: merge |
+| `download` | `Download` | 3,031 | review: merge |
+| `desweiteren` | `des Weiteren` | 396 | review: merge |
+| `gehalten` | `halten` | 2,800 | review: merge |
+| `mensch` | `Mensch` | 2,781 | review: merge |
+| `wirkend` | `wirken` | 2,742 | review: merge |
+| `wesentlichen` | `wesentlich` | 2,739 | review: merge |
+| `berlin` | `Berlin` | 2,732 | review: merge |
+| `Tolle` | `toll` | 2,669 | review: merge |
+| `Interessante` | `interessant` | 2,601 | review: merge |
+| `auto` | `Auto` | 2,587 | review: merge |
+| `beschrieben` | `beschreiben` | 2,577 | review: merge |
+| `geprüft` | `prüfen` | 2,548 | review: merge |
+| `app` | `App` | 2,544 | review: merge |
+| `single` | `Single#Masc` | 2,537 | review: merge |
+| `Freiwilligen` | `Freiwillige` | 2,528 | review: merge |
+| `art` | `Art` | 2,432 | review: merge |
+| `wahrsten` | `wahr` | 2,404 | review: merge |
+| `Kund` | `Kunde#Masc` | 2,397 | review: merge |
+| `Hündin` | `Hund` | 2,380 | review: merge |
+| `Private` | `privat` | 2,364 | review: merge |
+| `Nähere` | `nah` | 2,324 | review: merge |
+| `aufgestellt` | `aufstellen` | 2,301 | review: merge |
+| `euro` | `Euro` | 2,287 | review: merge |
+| `info` | `Info` | 2,205 | review: merge |
+| `welt` | `Welt` | 2,203 | review: merge |
+| `bräuchte` | `brauchen` | 2,202 | review: merge |
+| `Maschen` | `Masche` | 2,175 | review: merge |
+| `gelebt` | `leben` | 2,159 | review: merge |
+| `abgebildet` | `abbilden` | 2,155 | review: merge |
+| `gold` | `Gold` | 2,136 | review: merge |
+| `auftretend` | `auftreten` | 2,135 | review: merge |
+| `tag#day` | `Tag#day` | 2,105 | review: merge |
+| `Kirschen` | `Kirsche` | 2,023 | review: merge |
+| `Verweilen` | `verweilen` | 2,023 | review: merge |
+| `Sonnenstrahlen` | `Sonnenstrahl` | 2,014 | review: merge |
+| `klick` | `klicken` | 2,005 | review: merge |
+| `Zweite` | `zweite` | 1,964 | review: merge |
+| `Senden` | `senden` | 1,957 | review: merge |
+| `genannt` | `nennen` | 1,942 | review: merge |
+| `vorgeheizt` | `vorheizen` | 1,932 | review: merge |
+| `foto` | `Foto` | 1,918 | review: merge |
+| `ausgestellt` | `ausstellen` | 1,912 | review: merge |
+| `angesprochen` | `ansprechen` | 1,910 | review: merge |
+| `TeilnehmerInnen` | `Teilnehmer` | 1,908 | review: merge |
+| `pflegend` | `pflegen` | 1,862 | review: merge |
+| `Boys` | `Boy` | 1,860 | review: merge |
+| `team` | `Team` | 1,828 | review: merge |
+| `Einfache` | `einfach` | 1,811 | review: merge |
+| `Einstellen` | `einstellen` | 1,809 | review: merge |
+| `geführt` | `führen` | 1,804 | review: merge |
+| `Strahlen` | `Strahl` | 1,800 | review: merge |
+| `registriert` | `registrieren` | 1,798 | review: merge |
+| `jETZT` | `jetzt` | 1,794 | review: merge |
+| `Nachfolgende` | `nachfolgend` | 1,793 | review: merge |
+| `service` | `Service` | 1,782 | review: merge |
+| `gekennzeichnet` | `kennzeichnen` | 1,760 | review: merge |
+| `Englische` | `englisch` | 1,754 | review: merge |
+| `größe` | `Größe` | 1,750 | review: merge |
+| `tipp` | `Tipp` | 1,742 | review: merge |
+| `designt` | `designen` | 1,721 | review: merge |
+| `qualität` | `Qualität` | 1,704 | review: merge |
+| `aufgebaut` | `aufbauen` | 1,702 | review: merge |
+| `aussergewöhnlich` | `außergewöhnlich` | 1,686 | review: merge |
+| `spielautomaten` | `Spielautomat` | 1,667 | review: merge |
+| `eingebettet` | `einbetten` | 1,665 | review: merge |
+| `Implantate` | `Implantat` | 1,664 | review: merge |
+| `auge` | `Auge` | 1,660 | review: merge |
+| `gekocht` | `kochen` | 1,640 | review: merge |
+| `joch` | `Joch` | 1,633 | review: merge |
+| `optimiert` | `optimieren` | 1,623 | review: merge |
+| `Mir` | `mir` | 1,618 | review: merge |
+| `Dir` | `du` | 1,604 | review: merge |
+| `verwendet` | `verwenden` | 1,603 | review: merge |
+| `Blutgefäße` | `Blutgefäß` | 1,593 | review: merge |
+| `schweiz` | `Schweiz` | 1,584 | review: merge |
+| `system` | `System` | 1,571 | review: merge |
+| `Trage` | `tragen` | 1,551 | review: merge |
+| `labels` | `Label` | 1,533 | review: merge |
+| `dame` | `Dame` | 1,530 | review: merge |
+| `Teste` | `testen` | 1,506 | review: merge |
+| `hab` | `haben` | 1,504 | review: merge |
+| `ran` | `heran` | 1,498 | review: merge |
+| `Schweizerischen` | `schweizerisch` | 1,497 | review: merge |
+| `Angeboten` | `anbieten` | 1,495 | review: merge |
+| `Installier` | `installieren` | 1,495 | review: merge |
+| `Gönne` | `gönnen` | 1,488 | review: merge |
+| `Entlang` | `entlang` | 1,487 | review: merge |
+| `Wiking` | `Wikinger` | 1,469 | review: merge |
+| `hilfe` | `Hilfe` | 1,466 | review: merge |
+| `Sowas` | `sowas` | 1,454 | review: merge |
+| `Kurz` | `kurz` | 1,444 | review: merge |
+| `les` | `Leser` | 1,439 | review: merge |
+| `lässt` | `lassen` | 1,436 | review: merge |
+| `angefordert` | `anfordern` | 1,415 | review: merge |
+| `Aufenthalts` | `Aufenthalt` | 1,406 | review: merge |
+| `nICHT` | `nicht` | 1,405 | review: merge |
+| `betreut` | `betreuen` | 1,398 | review: merge |
+| `gewünscht` | `wünschen` | 1,395 | review: merge |
+| `party` | `Party` | 1,395 | review: merge |
+| `getragen` | `tragen` | 1,390 | review: merge |
+| `gerichtet` | `richten` | 1,387 | review: merge |
+| `Den` | `der` | 1,381 | review: merge |
+| `Ord` | `Orden` | 1,375 | review: merge |
+| `ries` | `Riese` | 1,372 | review: merge |
+| `Sessions` | `Session` | 1,370 | review: merge |
+| `Welch` | `welcher` | 1,364 | review: merge |
+| `moment#Masc` | `Moment` | 1,347 | review: merge |
+| `stadt` | `Stadt` | 1,345 | review: merge |
+| `zeuge` | `zeugen` | 1,345 | review: merge |
+| `mutter#mother` | `Mutter#mother` | 1,334 | review: merge |
+| `Smoothies` | `Smoothie` | 1,326 | review: merge |
+| `hamburg` | `Hamburg` | 1,325 | review: merge |
+| `gehärtet` | `härten` | 1,324 | review: merge |
+| `autonome` | `autonom` | 1,287 | review: merge |
+| `schliesst` | `schließen` | 1,285 | review: merge |
+| `Sieben` | `sieben` | 1,268 | review: merge |
+| `funkelnd` | `funkeln` | 1,255 | review: merge |
+| `sport` | `Sport` | 1,237 | review: merge |
+| `ausgestattet` | `ausstatten` | 1,236 | review: merge |
+| `gereinigt` | `reinigen` | 1,235 | review: merge |
+| `Pads` | `Pad` | 1,233 | review: merge |
+| `achja` | `ach` | 231 | review: merge |
+| `Auftragen` | `auftragen` | 1,206 | review: merge |
+| `gmbh` | `GmbH` | 1,201 | review: merge |
+| `veganen` | `vegan` | 1,160 | review: merge |
+| `herr` | `Herr` | 1,159 | review: merge |
+| `Handgriffe` | `Handgriff` | 1,156 | review: merge |
+| `gelesen` | `lesen` | 1,156 | review: merge |
+| `verlängert` | `verlängern` | 1,156 | review: merge |
+| `rotierend` | `rotieren` | 1,149 | review: merge |
+| `hotel` | `Hotel` | 1,147 | review: merge |
+| `zugewiesen` | `zuweisen` | 1,147 | review: merge |
+| `Bewegen` | `bewegen` | 1,144 | review: merge |
+| `Solche` | `solcher` | 1,142 | review: merge |
+| `Ökonomen` | `Ökonom` | 1,139 | review: merge |
+| `österreich` | `Österreich` | 1,127 | review: merge |
+| `basierend` | `basieren` | 1,126 | review: merge |
+| `Heiden` | `Heide` | 1,116 | review: merge |
+| `Trainerin` | `Trainer` | 715 | review: merge |
+| `Bandes` | `Band` | 1,091 | review: merge |
+| `Schätze` | `Schatz` | 1,091 | review: merge |
+| `Führende` | `führend` | 1,078 | review: merge |
+| `drum` | `darum` | 1,073 | review: merge |
+| `zusammengestellt` | `zusammenstellen` | 1,052 | review: merge |
+| `eingebunden` | `einbinden` | 1,051 | review: merge |
+| `eingearbeitet` | `einarbeiten` | 1,048 | review: merge |
+| `aufgedruckt` | `aufdrucken` | 1,034 | review: merge |
+| `Ersatzteilen` | `Ersatzteil` | 1,032 | review: merge |
+| `aufgelistet` | `auflisten` | 1,028 | review: merge |
+| `produzierend` | `produzieren` | 1,020 | review: merge |
+| `Pigmente` | `Pigment` | 1,016 | review: merge |
+| `Users` | `User` | 1,016 | review: merge |
+| `Benötigen` | `benötigen` | 1,015 | review: merge |
+| `Grossen` | `groß` | 1,014 | review: merge |
+| `wochen` | `Woche` | 1,013 | review: merge |
+| `aussehend` | `aussehen` | 1,012 | review: merge |
+| `entworfen` | `entwerfen` | 996 | review: merge |
+| `abgesichert` | `absichern` | 991 | review: merge |
+| `Bessere` | `gut` | 990 | review: merge |
+| `keinster` | `kein` | 986 | review: merge |
+| `familie` | `Familie` | 977 | review: merge |
+| `platziert` | `platzieren` | 950 | review: merge |
+| `kühlend` | `kühlen` | 947 | review: merge |
+| `Hole` | `holen` | 938 | review: merge |
+| `information` | `Information` | 938 | review: merge |
+| `Rutschen` | `Rutsche` | 935 | review: merge |
+| `Guid` | `Guide` | 929 | review: merge |
+| `abgerufen` | `abrufen` | 926 | review: merge |
+| `gesprochen` | `sprechen` | 923 | review: merge |
+| `Veröffentlichen` | `veröffentlichen` | 922 | review: merge |
+| `Retour` | `Retoure` | 920 | review: merge |
+| `sorg` | `sorgen` | 916 | review: merge |
+| `gott` | `Gott` | 910 | review: merge |
+| `eingerichtet` | `einrichten` | 906 | review: merge |
+| `herauszuholen` | `herausholen` | 904 | review: merge |
+| `Robben` | `Robbe` | 902 | review: merge |
+| `Psychologin` | `Psychologe` | 900 | review: merge |
+| `Sauer` | `sauer` | 900 | review: merge |
+| `aktiviert` | `aktivieren` | 900 | review: merge |
+| `ertönt` | `ertönen` | 900 | review: merge |
+| `lies` | `lesen` | 898 | review: merge |
+| `denkend` | `denken` | 896 | review: merge |
+| `empfunden` | `empfinden` | 895 | review: merge |
+| `Lässt` | `lassen` | 889 | review: merge |
+| `definiert` | `definieren` | 886 | review: merge |
+| `wien` | `Wien` | 886 | review: merge |
+| `Kost#mail` | `Kost` | 881 | review: merge |
+| `entgangen` | `entgehen` | 881 | review: merge |
+| `Acts` | `Act` | 875 | review: merge |
+| `Glute` | `Gluten` | 875 | review: merge |
+| `klickt` | `klicken` | 871 | review: merge |
+| `versandt` | `versenden` | 871 | review: merge |
+| `Steuerpflichtiger` | `Steuerpflichtige` | 870 | review: merge |
+| `fkk` | `FKK` | 870 | review: merge |
+| `längsten` | `lang` | 869 | review: merge |
+| `versichert` | `versichern` | 869 | review: merge |
+| `sicherheit` | `Sicherheit` | 867 | review: merge |
+| `Bewerberin` | `Bewerber` | 865 | review: merge |
+| `beunruhigt` | `beunruhigen` | 860 | review: merge |
+| `hinterm` | `hinter` | 859 | review: merge |
+| `angeordnet` | `anordnen` | 857 | review: merge |
+| `Tschechischen` | `tschechisch` | 855 | review: merge |
+| `gesteigert` | `steigern` | 841 | review: merge |
+| `Guck` | `gucken` | 837 | review: merge |
+| `angelegt` | `anlegen` | 830 | review: merge |
+| `vereinfacht` | `vereinfachen` | 826 | review: merge |
+| `KollegInnen` | `Kollege` | 825 | review: merge |
+| `erzwungen` | `erzwingen` | 824 | review: merge |
+| `gibts` | `geben` | 821 | review: merge |
+| `Referentin` | `Referent` | 515 | review: merge |
+| `Weil` | `weil` | 807 | review: merge |
+| `Armaturen` | `Armatur` | 796 | review: merge |
+| `tv` | `TV` | 793 | review: merge |
+| `standard` | `Standard` | 791 | review: merge |
+| `Expertinnen` | `Experte` | 788 | review: merge |
+| `bank#bank` | `Bank` | 786 | review: merge |
+| `Einbinden` | `einbinden` | 782 | review: merge |
+| `Patches` | `Patch` | 782 | review: merge |
+| `Fragmente` | `Fragment` | 781 | review: merge |
+| `Besonderes` | `besondere` | 772 | review: merge |
+| `Neu` | `neu` | 768 | review: merge |
+| `gelistet` | `listen` | 767 | review: merge |
+| `gem` | `gemäß` | 765 | review: merge |
+| `sehenswerte` | `sehenswert` | 764 | review: merge |
+| `Sportwetten` | `Sportwette` | 760 | review: merge |
+| `münchen` | `München` | 758 | review: merge |
+| `Gräf` | `Graf` | 657 | review: merge |
+| `angebaut` | `anbauen` | 753 | review: merge |
+| `hint` | `hintere` | 752 | review: merge |
+| `Durchschnittlich` | `durchschnittlich` | 751 | review: merge |
+| `Downloaden` | `downloaden` | 749 | review: merge |
+| `wahrgenommen` | `wahrnehmen` | 748 | review: merge |
+| `angefangen` | `anfangen` | 747 | review: merge |
+| `verwoben` | `verweben` | 741 | review: merge |
+| `Stories` | `Story` | 740 | review: merge |
+| `vorgetragen` | `vortragen` | 739 | review: merge |
+| `verarbeitet` | `verarbeiten` | 737 | review: merge |
+| `abgetrennt` | `abtrennen` | 735 | review: merge |
+| `bITTE` | `bitte` | 734 | review: merge |
+| `Unterm` | `unter` | 732 | review: merge |
+| `tabletten` | `Tablette` | 731 | review: merge |
+| `fertiggestellt` | `fertigstellen` | 726 | review: merge |
+| `favorisiert` | `favorisieren` | 723 | review: merge |
+| `empfehlenswerte` | `empfehlenswert` | 722 | review: merge |
+| `Kulinarische` | `kulinarisch` | 718 | review: merge |
+| `mode` | `Mode` | 714 | review: merge |
+| `Ornamente` | `Ornament` | 703 | review: merge |
+| `bestellt` | `bestellen` | 702 | review: merge |
+| `handgefertigte` | `handgefertigt` | 700 | review: merge |
+| `Vereines` | `Verein` | 696 | review: merge |
+| `isses` | `sein` | 695 | review: merge |
+| `Admins` | `Admin` | 691 | review: merge |
+| `Gröss` | `Größe` | 686 | review: merge |
+| `Koko` | `Kokos` | 686 | review: merge |
+| `bau` | `Bau` | 685 | review: merge |
+| `Pers` | `Person` | 681 | review: merge |
+| `Bugs` | `Bug` | 680 | review: merge |
+| `küsst` | `küssen` | 680 | review: merge |
+| `Falls` | `falls` | 673 | review: merge |
+| `Füg` | `fügen` | 669 | review: merge |
+| `Anim` | `Anime` | 668 | review: merge |
+| `Steinen` | `Stein` | 668 | review: merge |
+| `eingezahlt` | `einzahlen` | 666 | review: merge |
+| `cleveren` | `clever` | 664 | review: merge |
+| `abgesetzt` | `absetzen` | 662 | review: merge |
+| `Vorpommer` | `Vorpommern` | 659 | review: merge |
+| `umgebaut` | `umbauen` | 659 | review: merge |
+| `wint` | `Winter` | 659 | review: merge |
+| `premium` | `Premium` | 658 | review: merge |
+| `gefaltet` | `falten` | 657 | review: merge |
+| `schwimmend` | `schwimmen` | 655 | review: merge |
+| `angewendet` | `anwenden` | 654 | review: merge |
+| `fortgesetzt` | `fortsetzen` | 654 | review: merge |
+| `Erwache` | `erwachen` | 652 | review: merge |
+| `BürgerInnen` | `Bürger` | 650 | review: merge |
+| `eingeschlossen` | `einschließen` | 648 | review: merge |
+| `Fügen` | `fügen` | 647 | review: merge |
+| `frankfurt` | `Frankfurt` | 645 | review: merge |
+| `Zehnte` | `zehnte` | 640 | review: merge |
+| `Fütter` | `füttern` | 639 | review: merge |
+| `Sünd` | `Sünde` | 451 | review: merge |
+| `Geniessen` | `genießen` | 635 | review: merge |
+| `Remi` | `Remis` | 634 | review: merge |
+| `karte` | `Karte` | 634 | review: merge |
+| `Verarbeite` | `verarbeiten` | 632 | review: merge |
+| `tube` | `Tube` | 630 | review: merge |
+| `Creat` | `Kreatin` | 627 | review: merge |
+| `Orde` | `Orden` | 627 | review: merge |
+| `Mittleren` | `mittlere` | 620 | review: merge |
+| `gefettet` | `fetten` | 618 | review: merge |
+| `geschätzt` | `schätzen` | 618 | review: merge |
+| `vorgelegt` | `vorlegen` | 616 | review: merge |
+| `recherchierte` | `recherchieren` | 615 | review: merge |
+| `entwickelnd` | `entwickeln` | 614 | review: merge |
+| `kann` | `können` | 614 | review: merge |
+| `Biot` | `Biotin` | 613 | review: merge |
+| `Cops` | `Cop` | 611 | review: merge |
+| `Nachsehe` | `Nachsehen` | 610 | review: merge |
+| `festgestellt` | `feststellen` | 610 | review: merge |
+| `gemalt` | `malen` | 608 | review: merge |
+| `mindest` | `mindeste` | 196 | review: merge |
+| `üBER` | `über` | 607 | review: merge |
+| `pi` | `Pi` | 605 | review: merge |
+| `uni` | `Uni` | 601 | review: merge |
+| `Kontrollieren` | `kontrollieren` | 599 | review: merge |
+| `nas` | `Nase` | 593 | review: merge |
+| `öl` | `Öl` | 593 | review: merge |
+| `Besuche` | `Besuch` | 591 | review: merge |
+| `altbekannten` | `altbekannt` | 591 | review: merge |
+| `Expertin` | `Experte` | 301 | review: merge |
+| `ergattert` | `ergattern` | 589 | review: merge |
+| `geschmückt` | `schmücken` | 588 | review: merge |
+| `spazierengehen` | `spazieren gehen` | 156 | review: merge |
+| `gefeiert` | `feiern` | 587 | review: merge |
+| `gesteuert` | `steuern` | 587 | review: merge |
+| `Workouts` | `Workout` | 586 | review: merge |
+| `abschliessend` | `abschließend` | 586 | review: merge |
+| `star` | `Star` | 585 | review: merge |
+| `KünstlerInnen` | `Künstler` | 584 | review: merge |
+| `Vorlieb` | `Vorliebe` | 584 | review: merge |
+| `Waden` | `Wade` | 583 | review: merge |
+| `Bestimme` | `bestimmen` | 578 | review: merge |
+| `Statute` | `Statut` | 578 | review: merge |
+| `MigrantInnen` | `Migrant` | 576 | review: merge |
+| `Willens` | `Wille` | 573 | review: merge |
+| `Zumeist` | `zumeist` | 573 | review: merge |
+| `zeiten` | `Zeit` | 573 | review: merge |
+| `verifiziert` | `verifizieren` | 567 | review: merge |
+| `gewebt` | `weben` | 566 | review: merge |
+| `Mütz` | `Mütze` | 565 | review: merge |
+| `plazieren` | `platzieren` | 565 | review: merge |
+| `drehend` | `drehen` | 563 | review: merge |
+| `eingeladen` | `einladen` | 563 | review: merge |
+| `Organisiere` | `organisieren` | 562 | review: merge |
+| `Befolgen` | `befolgen` | 558 | review: merge |
+| `Feministin` | `Feminist` | 557 | review: merge |
+| `Kaffe` | `Kaffee` | 556 | review: merge |
+| `brillante` | `brillant` | 555 | review: merge |
+| `Nachher` | `nachher` | 549 | review: merge |
+| `Bieten` | `bieten` | 548 | review: merge |
+| `Kassenärztlichen` | `kassenärztlich` | 543 | review: merge |
+| `Vorwärts` | `vorwärts` | 543 | review: merge |
+| `Zieh` | `ziehen` | 541 | review: merge |
+| `maschine` | `Maschine` | 541 | review: merge |
+| `ummantelt` | `ummanteln` | 541 | review: merge |
+| `hau` | `hauen` | 538 | review: merge |
+| `inhalt` | `Inhalt` | 537 | review: merge |
+| `eingestuft` | `einstufen` | 536 | review: merge |
+| `Edel` | `edel` | 534 | review: merge |
+| `bogenschießen` | `Bogenschießen` | 534 | review: merge |
+| `brillanten` | `brillant` | 534 | review: merge |
+| `LeserInnen` | `Leser` | 533 | review: merge |
+| `dau` | `Dauer` | 533 | review: merge |
+| `zug` | `Zug` | 533 | review: merge |
+| `Doktoranden` | `Doktorand` | 531 | review: merge |
+| `Graue` | `Grauen` | 531 | review: merge |
+| `grill` | `Grill` | 530 | review: merge |
+| `Betriebsräte` | `Betriebsrat` | 529 | review: merge |
+| `imprägniert` | `imprägnieren` | 529 | review: merge |
+| `Zubereite` | `zubereiten` | 528 | review: merge |
+| `graviert` | `gravieren` | 525 | review: merge |
+| `gerösteten` | `rösten` | 524 | review: merge |
+| `usa` | `USA` | 522 | review: merge |
+| `Unweit` | `unweit` | 521 | review: merge |
+| `Stutz` | `Stutzen` | 519 | review: merge |
+| `stuttgart` | `Stuttgart` | 519 | review: merge |
+| `brust` | `Brust` | 518 | review: merge |
+| `nchsten` | `nächst` | 517 | review: merge |
+| `kick` | `Kick` | 516 | review: merge |
+| `Verlieben` | `verlieben` | 515 | review: merge |
+| `Zweimal` | `zweimal` | 515 | review: merge |
+| `eingedeckt` | `eindecken` | 515 | review: merge |
+| `handgemachte` | `handgemacht` | 514 | review: merge |
+| `leipzig` | `Leipzig` | 513 | review: merge |
+| `zurücksende` | `zurücksenden` | 513 | review: merge |
+| `Bremsscheiben` | `Bremsscheibe` | 512 | review: merge |
+| `wohlfühl` | `wohlfühlen` | 512 | review: merge |
+| `angefasst` | `anfassen` | 511 | review: merge |
+| `software` | `Software` | 511 | review: merge |
+| `deutschlandweiten` | `deutschlandweit` | 510 | review: merge |
+| `Hiervon` | `hiervon` | 509 | review: merge |
+| `angemeldet` | `anmelden` | 509 | review: merge |
+| `geändert` | `ändern` | 509 | review: merge |
+| `schlafend` | `schlafen` | 509 | review: merge |
+| `Rüschen` | `Rüsche` | 506 | review: merge |
+| `Arbeitsverhältnisse` | `Arbeitsverhältnis` | 504 | review: merge |
+| `Radwegen` | `Radweg` | 503 | review: merge |
+| `Sakramente` | `Sakrament` | 501 | review: merge |
+| `community` | `Community` | 501 | review: merge |
+| `heisse` | `heiß` | 501 | review: merge |
+| `Nomaden` | `Nomade` | 500 | review: merge |
+| `sauna` | `Sauna` | 500 | review: merge |
+| `gemauert` | `mauern` | 499 | review: merge |
+| `hauptsach` | `Hauptsache` | 499 | review: merge |
+| `Lackieren` | `lackieren` | 498 | review: merge |
+| `ausgeschaltet` | `ausschalten` | 498 | review: merge |
+| `Wählerin` | `Wähler` | 497 | review: merge |
+| `Landen` | `landen` | 496 | review: merge |
+| `Tannine` | `Tannin` | 496 | review: merge |
+| `beruhend` | `beruhen` | 495 | review: merge |
+| `liegend` | `liegen` | 493 | review: merge |
+| `Cannabinoide` | `Cannabinoid` | 491 | review: merge |
+| `Großes` | `groß` | 491 | review: merge |
+| `apr` | `April` | 489 | review: merge |
+| `Addons` | `Add-on` | 487 | review: merge |
+| `Bedürftiger` | `Bedürftige` | 487 | review: merge |
+| `Hier` | `hierin` | 486 | review: merge |
+| `Kameradin` | `Kamerad` | 486 | review: merge |
+| `Oberfrank` | `Oberfranken` | 484 | review: merge |
+| `Außerirdischen` | `Außerirdische` | 481 | review: merge |
+| `anonymisierter` | `anonymisieren` | 481 | review: merge |
+| `äusseren` | `äußere` | 481 | review: merge |
+| `gelöscht` | `löschen` | 479 | review: merge |
+| `Tops` | `Top` | 478 | review: merge |
+| `Herstelle` | `herstellen` | 477 | review: merge |
+| `Schwierigkeitsgraden` | `Schwierigkeitsgrad` | 477 | review: merge |
+| `genäht` | `nähen` | 477 | review: merge |
+| `Kniebeugen` | `Kniebeuge` | 476 | review: merge |
+| `Sitzbänke` | `Sitzbank` | 476 | review: merge |
+| `beulen` | `Beule` | 476 | review: merge |
+| `erwartet` | `erwarten` | 476 | review: merge |
+| `AutorInnen` | `Autor` | 475 | review: merge |
+| `Sonnenblumen` | `Sonnenblume` | 474 | review: merge |
+| `vegane` | `vegan` | 474 | review: merge |
+| `Aquarien` | `Aquarium` | 472 | review: merge |
+| `Fränkischen` | `fränkisch` | 472 | review: merge |
+| `benutzerdefinierten` | `benutzerdefiniert` | 471 | review: merge |
+| `verteilt` | `verteilen` | 471 | review: merge |
+| `vorgeformt` | `vorformen` | 471 | review: merge |
+| `überlebend` | `überleben` | 471 | review: merge |
+| `inn` | `inner` | 469 | review: merge |
+| `Präsente` | `Präsent` | 468 | review: merge |
+| `eingetreten` | `eintreten` | 468 | review: merge |
+| `Irgendetwas` | `irgendetwas` | 467 | review: merge |
+| `Orks` | `Ork` | 467 | review: merge |
+| `Spiral` | `Spirale` | 465 | review: merge |
+| `abzieh` | `abziehen` | 464 | review: merge |
+| `gäbe` | `geben` | 464 | review: merge |
+| `hinweise` | `hinweisen` | 464 | review: merge |
+| `überrascht` | `überraschen` | 464 | review: merge |
+| `Empfehlen` | `empfehlen` | 463 | review: merge |
+| `Verschulde` | `Verschulden` | 463 | review: merge |
+| `homepage` | `Homepage` | 462 | review: merge |
+| `Brau` | `brauen` | 461 | review: merge |
+| `gestrickt` | `stricken` | 460 | review: merge |
+| `Fern` | `fern` | 459 | review: merge |
+| `Norddeutscher` | `norddeutsch` | 459 | review: merge |
+| `Schlimm` | `schlimm` | 459 | review: merge |
+| `whren` | `während` | 458 | review: merge |
+| `gerundet` | `runden` | 457 | review: merge |
+| `niederösterreich` | `Niederösterreich` | 457 | review: merge |
+| `Betriebswirtschaftliche` | `betriebswirtschaftlich` | 456 | review: merge |
+| `beieinand` | `beieinander` | 456 | review: merge |
+| `bildschirmen` | `Bildschirm` | 456 | review: merge |
+| `Photographie` | `Fotografie` | 455 | review: merge |
+| `Vergrößern` | `vergrößern` | 455 | review: merge |
+| `bremen` | `Bremen` | 455 | review: merge |
+| `tick` | `ticken` | 455 | review: merge |
+| `behandelt` | `behandeln` | 454 | review: merge |
+| `hervorgehoben` | `hervorheben` | 454 | review: merge |
+| `Travers` | `Traverse` | 452 | review: merge |
+| `heut` | `heute` | 451 | review: merge |
+| `Flecht` | `Flechte` | 450 | review: merge |
+| `weitergereicht` | `weiterreichen` | 450 | review: merge |
+| `Springe` | `springen` | 449 | review: merge |
+| `Niemand` | `niemand` | 446 | review: merge |
+| `Freaks` | `Freak` | 445 | review: merge |
+| `Politikerin` | `Politiker` | 445 | review: merge |
+| `europa` | `Europa` | 443 | review: merge |
+| `print` | `Print` | 443 | review: merge |
+| `Bemerkenswerte` | `bemerkenswert` | 442 | review: merge |
+| `bayern` | `Bayern` | 442 | review: merge |
+| `stand` | `Stand` | 439 | review: merge |
+| `Griechischen` | `Griechisch` | 438 | review: merge |
+| `Keinesfalls` | `keinesfalls` | 437 | review: merge |
+| `epaper` | `E-Paper` | 437 | review: merge |
+| `Faszien` | `Faszie` | 435 | review: merge |
+| `vorangestellt` | `voranstellen` | 435 | review: merge |
+| `brigen` | `übrig` | 434 | review: merge |
+| `zeitsparen` | `zeitsparend` | 434 | review: merge |
+| `Beamt` | `Beamte` | 432 | review: merge |
+| `ExpertInnen` | `Experte` | 430 | review: merge |
+| `Portfolios` | `Portfolio` | 429 | review: merge |
+| `Leitfäden` | `Leitfaden` | 428 | review: merge |
+| `VertreterInnen` | `Vertreter` | 428 | review: merge |
+| `eingraviert` | `eingravieren` | 428 | review: merge |
+| `vorgehalten` | `vorhalten` | 428 | review: merge |
+| `Farbpigmente` | `Farbpigment` | 427 | review: merge |
+| `erklärend` | `erklären` | 427 | review: merge |
+| `zugesichert` | `zusichern` | 427 | review: merge |
+| `älterwerden` | `Älterwerden` | 426 | review: merge |
+| `Cowboys` | `Cowboy` | 425 | review: merge |
+| `Labels` | `Label` | 425 | review: merge |
+| `Abschicken` | `abschicken` | 424 | review: merge |
+| `Naß` | `nass` | 424 | review: merge |
+| `unkomplizierter` | `unkompliziert` | 424 | review: merge |
+| `Überlegen` | `überlegen` | 424 | review: merge |
+| `Eintragen` | `eintragen` | 422 | review: merge |
+| `Challenges` | `Challenge` | 421 | review: merge |
+| `miese` | `mies` | 421 | review: merge |
+| `Andenk` | `Andenken` | 420 | review: merge |
+| `Bleiche` | `bleichen` | 420 | review: merge |
+| `Kreat` | `Kreatin` | 420 | review: merge |
+| `energieeffizienten` | `energieeffizient` | 420 | review: merge |
+| `hABEN` | `haben` | 420 | review: merge |
+| `Berühren` | `berühren` | 419 | review: merge |
+| `durchatme` | `durchatmen` | 419 | review: merge |
+| `meng` | `Menge` | 419 | review: merge |
+| `Jag` | `jagen` | 418 | review: merge |
+| `Memoire` | `Memoiren` | 417 | review: merge |
+| `Untot` | `Untote` | 417 | review: merge |
+| `alm` | `Alm` | 417 | review: merge |
+| `Haben` | `haben` | 416 | review: merge |
+| `Monatlich` | `monatlich` | 416 | review: merge |
+| `Protagonistin` | `Protagonist` | 416 | review: merge |
+| `netzteil` | `Netzteil` | 416 | review: merge |
+| `Turnerin` | `Turner` | 415 | review: merge |
+| `image` | `Image` | 415 | review: merge |
+| `list` | `List` | 412 | review: merge |
+| `äussert` | `äußern` | 411 | review: merge |
+| `illustriert` | `illustrieren` | 410 | review: merge |
+| `Handen` | `Hand` | 406 | review: merge |
+| `Identitär` | `identitär` | 406 | review: merge |
+| `Löt` | `löten` | 405 | review: merge |
+| `Scripts` | `Skript` | 405 | review: merge |
+| `violette` | `violett` | 404 | review: merge |
+| `Klar` | `klar` | 403 | review: merge |
+| `Zahnimplantate` | `Zahnimplantat` | 403 | review: merge |
+| `fuß` | `Fuß` | 403 | review: merge |
+| `gin` | `Gin` | 403 | review: merge |
+| `vat` | `Vater` | 401 | review: merge |
+| `designe` | `designen` | 400 | review: merge |
+| `laufenden` | `laufend` | 400 | review: merge |
+| `chip` | `Chip` | 399 | review: merge |
+| `selbstbestimmte` | `selbstbestimmt` | 399 | review: merge |
+| `tra` | `traden` | 398 | review: merge |
+| `aufgetragen` | `auftragen` | 394 | review: merge |
+| `Stengel` | `Stängel` | 393 | review: merge |
+| `Zertifizierter` | `zertifizieren` | 393 | review: merge |
+| `Eindringlinge` | `Eindringling` | 392 | review: merge |
+| `Monatsraten` | `Monatsrate` | 392 | review: merge |
+| `Schweiße` | `schweißen` | 392 | review: merge |
+| `geäussert` | `äußern` | 392 | review: merge |
+| `Tippe` | `tippen` | 391 | review: merge |
+| `Beobachte` | `beobachten` | 390 | review: merge |
+| `Löse` | `lösen` | 390 | review: merge |
+| `hinweis` | `Hinweis` | 390 | review: merge |
+| `Benötig` | `benötigen` | 389 | review: merge |
+| `haferflocken` | `Haferflocken` | 389 | review: merge |
+| `Email` | `E-Mail` | 388 | review: merge |
+| `Monarchen` | `Monarch` | 388 | review: merge |
+| `Charg` | `Charge` | 387 | review: merge |
+| `Beschleunigen` | `beschleunigen` | 385 | review: merge |
+| `blas` | `blasen` | 384 | review: merge |
+| `Druckknöpfe` | `Druckknopf` | 383 | review: merge |
+| `contra` | `kontra` | 383 | review: merge |
+| `bank` | `Bank` | 382 | review: merge |
+| `zähneputzen` | `Zähneputzen` | 382 | review: merge |
+| `Einlöse` | `einlösen` | 380 | review: merge |
+| `spin` | `Spin` | 380 | review: merge |
+| `Achte` | `achte` | 378 | review: merge |
+| `Berechne` | `berechnen` | 378 | review: merge |
+| `Erhöhen` | `erhöhen` | 378 | review: merge |
+| `Pinienkerne` | `Pinienkern` | 376 | review: merge |
+| `Verschiebe` | `verschieben` | 375 | review: merge |
+| `Äusserung` | `Äußerung` | 375 | review: merge |
+| `genauesten` | `genau` | 374 | review: merge |
+| `wohlwollen` | `wohlwollend` | 374 | review: merge |
+| `FreundInnen` | `Freund` | 373 | review: merge |
+| `Erkunde` | `erkunden` | 371 | review: merge |
+| `BesucherInnen` | `Besucher` | 370 | review: merge |
+| `Christin` | `Christ` | 370 | review: merge |
+| `Verschenke` | `verschenken` | 370 | review: merge |
+| `Ärmste` | `arm` | 370 | review: merge |
+| `Nunmehr` | `nunmehr` | 367 | review: merge |
+| `Warme` | `warm` | 367 | review: merge |
+| `verbot` | `Verbot` | 367 | review: merge |
+| `Genaueres` | `genau` | 366 | review: merge |
+| `Richterin` | `Richter` | 365 | review: merge |
+| `aufgeklärten` | `aufgeklärt` | 365 | review: merge |
+| `lehr` | `Lehre` | 365 | review: merge |
+| `Viecher` | `Viech` | 364 | review: merge |
+| `potentiellen` | `potentiell` | 364 | review: merge |
+| `Brit` | `Brite` | 363 | review: merge |
+| `Nachrüste` | `nachrüsten` | 363 | review: merge |
+| `Unkomplizierte` | `unkompliziert` | 363 | review: merge |
+| `Bettwar` | `Bettwaren` | 362 | review: merge |
+| `Erstere` | `erstere` | 362 | review: merge |
+| `Ideale` | `Ideal` | 362 | review: merge |
+| `Medizinisch` | `medizinisch` | 362 | review: merge |
+| `Vatikanische` | `vatikanisch` | 362 | review: merge |
+| `Limonaden` | `Limonade` | 361 | review: merge |
+| `Studiere` | `studieren` | 361 | review: merge |
+| `gest` | `sterben` | 361 | review: merge |
+| `spiegel` | `Spiegel` | 361 | review: merge |
+| `Skripts` | `Skript` | 360 | review: merge |
+| `Festlege` | `festlegen` | 359 | review: merge |
+| `lieferzeit` | `Lieferzeit` | 359 | review: merge |
+| `Maron` | `Marone` | 358 | review: merge |
+| `autor` | `Autor` | 358 | review: merge |
+| `scha` | `Schaden` | 358 | review: merge |
+| `Vielfach` | `vielfach` | 357 | review: merge |
+| `clip` | `Clip` | 357 | review: merge |
+| `dresden` | `Dresden` | 356 | review: merge |
+| `grin` | `grinsen` | 356 | review: merge |
+| `Begleit` | `begleiten` | 355 | review: merge |
+| `Schreib` | `schreiben` | 355 | review: merge |
+| `Trolleys` | `Trolley` | 354 | review: merge |
+| `Vertreten` | `vertreten` | 354 | review: merge |
+| `Jüngst` | `jüngst` | 353 | review: merge |
+| `probleme` | `Problem` | 353 | review: merge |
+| `waffen` | `Waffe` | 353 | review: merge |
+| `tool` | `Tool` | 352 | review: merge |
+| `nachbar` | `Nachbar` | 351 | review: merge |
+| `Lorbeere` | `Lorbeer` | 350 | review: merge |
+| `Breitengraden` | `Breitengrad` | 349 | review: merge |
+| `Durchatme` | `durchatmen` | 347 | review: merge |
+| `Preislich` | `preislich` | 347 | review: merge |
+| `Protests` | `Protest` | 347 | review: merge |
+| `einsteig` | `Einsteiger` | 347 | review: merge |
+| `gekleidet` | `kleiden` | 347 | review: merge |
+| `Bytes` | `Byte` | 346 | review: merge |
+| `Mobiltelefone` | `Mobiltelefon` | 346 | review: merge |
+| `insb` | `insbesondere` | 346 | review: merge |
+| `schliesse` | `schließen` | 345 | review: merge |
+| `Kundenwünschen` | `Kundenwunsch` | 343 | review: merge |
+| `Rezepturen` | `Rezeptur` | 343 | review: merge |
+| `rezepte` | `Rezept` | 343 | review: merge |
+| `folgenden` | `folgend` | 342 | review: merge |
+| `Göttlichen` | `göttlich` | 341 | review: merge |
+| `Möhr` | `Möhre` | 341 | review: merge |
+| `Nock` | `Nocken` | 341 | review: merge |
+| `Scripte` | `Skript` | 339 | review: merge |
+| `Mdchen` | `Mädchen` | 338 | review: merge |
+| `chill` | `chillen` | 338 | review: merge |
+| `düsseldorf` | `Düsseldorf` | 338 | review: merge |
+| `restaurierte` | `restaurieren` | 338 | review: merge |
+| `ArbeitnehmerInnen` | `Arbeitnehmer` | 337 | review: merge |
+| `Sozialpädagogin` | `Sozialpädagoge` | 337 | review: merge |
+| `suchend` | `suchen` | 337 | review: merge |
+| `Reißverschlüsse` | `Reißverschluss` | 336 | review: merge |
+| `Stellv` | `stellvertretend` | 336 | review: merge |
+| `Steueroasen` | `Steueroase` | 336 | review: merge |
+| `Ueber` | `über` | 336 | review: merge |
+| `begabte` | `begabt` | 336 | review: merge |
+| `wENN` | `wenn` | 336 | review: merge |
+| `befestigt` | `befestigen` | 335 | review: merge |
+| `geschält` | `schälen` | 335 | review: merge |
+| `Mutig` | `mutig` | 334 | review: merge |
+| `Urteile` | `Urteil` | 334 | review: merge |
+| `zünde` | `zünden` | 334 | review: merge |
+| `becken` | `Becken` | 333 | review: merge |
+| `immobilie` | `Immobilie` | 333 | review: merge |
+| `spaet` | `spät` | 333 | review: merge |
+| `unterstützt` | `unterstützen` | 333 | review: merge |
+| `Leaks` | `Leak` | 332 | review: merge |
+| `Hochdeutschen` | `Hochdeutsch` | 331 | review: merge |
+| `süssen` | `süßen` | 331 | review: merge |
+| `Erforschen` | `erforschen` | 330 | review: merge |
+| `heruntergeladenen` | `herunterladen` | 329 | review: merge |
+| `Fließe` | `fließen` | 328 | review: merge |
+| `adapt` | `Adapter` | 328 | review: merge |
+| `gruß` | `Gruß` | 328 | review: merge |
+| `wär` | `sein` | 328 | review: merge |
+| `knnten` | `können` | 327 | review: merge |
+| `Euron` | `Euro` | 326 | review: merge |
+| `vorgesehen` | `vorsehen` | 326 | review: merge |
+| `Schieße` | `schießen` | 325 | review: merge |
+| `spielregeln` | `Spielregel` | 325 | review: merge |
+| `zukunftssichere` | `zukunftssicher` | 325 | review: merge |
+| `Abbrechen` | `abbrechen` | 324 | review: merge |
+| `Schler` | `Schüler` | 324 | review: merge |
+| `Trocken` | `trocken` | 324 | review: merge |
+| `abzeichnend` | `abzeichnen` | 324 | review: merge |
+| `nerv` | `Nerv` | 324 | review: merge |
+| `track` | `Track` | 324 | review: merge |
+| `Bundesrät` | `Bundesrat` | 323 | review: merge |
+| `busen` | `Busen` | 323 | review: merge |
+| `gescheitert` | `scheitern` | 323 | review: merge |
+| `märz` | `März` | 323 | review: merge |
+| `aufgenommen` | `aufnehmen` | 322 | review: merge |
+| `fassend` | `fassen` | 322 | review: merge |
+| `hannover` | `Hannover` | 322 | review: merge |
+| `rollend` | `rollen` | 322 | review: merge |
+| `smartphone` | `Smartphone` | 322 | review: merge |
+| `soviele` | `viel` | 322 | review: merge |
+| `Eiskönig` | `Eiskönigin` | 321 | review: merge |
+| `Renovieren` | `renovieren` | 321 | review: merge |
+| `Verweil` | `verweilen` | 321 | review: merge |
+| `garantie` | `Garantie` | 321 | review: merge |
+| `Agieren` | `agieren` | 320 | review: merge |
+| `Beenden` | `beenden` | 320 | review: merge |
+| `Unterhalb` | `unterhalb` | 320 | review: merge |
+| `berliner` | `Berliner` | 320 | review: merge |
+| `innehat` | `innehaben` | 320 | review: merge |
+| `Werbe` | `werben` | 319 | review: merge |
+| `flow` | `Flow` | 319 | review: merge |
+| `getestet` | `testen` | 319 | review: merge |
+| `karge` | `karg` | 319 | review: merge |
+| `volk` | `Volk` | 319 | review: merge |
+| `Würz` | `würzen` | 318 | review: merge |
+| `audio` | `Audio` | 318 | review: merge |
+| `listet` | `listen` | 318 | review: merge |
+| `Spielerin` | `Spieler` | 317 | review: merge |
+| `Authentisch` | `authentisch` | 316 | review: merge |
+| `Diabetikern` | `Diabetiker` | 316 | review: merge |
+| `werkstücken` | `Werkstück` | 316 | review: merge |
+| `Ebooks` | `E-Book` | 315 | review: merge |
+| `lebens` | `Leben` | 315 | review: merge |
+| `praxisorientierten` | `praxisorientiert` | 315 | review: merge |
+| `spt` | `spät` | 315 | review: merge |
+| `Schwed` | `Schwede` | 314 | review: merge |
+| `cremigen` | `cremig` | 314 | review: merge |
+| `ermäßigten` | `ermäßigen` | 313 | review: merge |
+| `Aggregate` | `Aggregat` | 312 | review: merge |
+| `mass` | `Maß` | 312 | review: merge |
+| `student` | `Student` | 312 | review: merge |
+| `überleg` | `überlegen` | 312 | review: merge |
+| `activ` | `aktiv` | 311 | review: merge |
+| `schmeiß` | `schmeißen` | 244 | review: merge |
+| `Blumensträuße` | `Blumenstrauß` | 310 | review: merge |
+| `Vermeiden` | `vermeiden` | 310 | review: merge |
+| `schiefen` | `schief` | 310 | review: merge |
+| `strom` | `Strom` | 310 | review: merge |
+| `Staatlichen` | `staatlich` | 309 | review: merge |
+| `StudentInnen` | `Student` | 309 | review: merge |
+| `Tumore` | `Tumor` | 309 | review: merge |
+| `begabten` | `begabt` | 309 | review: merge |
+| `energieeffiziente` | `energieeffizient` | 309 | review: merge |
+| `Freigebe` | `freigeben` | 308 | review: merge |
+| `Laschen` | `Lasche` | 308 | review: merge |
+| `anwendungsbereich` | `Anwendungsbereich` | 308 | review: merge |
+| `ernstzunehmen` | `ernstzunehmend` | 308 | review: merge |
+| `karst` | `Karst` | 308 | review: merge |
+| `Erklären` | `erklären` | 307 | review: merge |
+| `Muskelkrämpfe` | `Muskelkrampf` | 307 | review: merge |
+| `Schwärmen` | `schwärmen` | 307 | review: merge |
+| `auswärtsspielen` | `Auswärtsspiel` | 307 | review: merge |
+| `wind` | `Wind` | 307 | review: merge |
+| `Glücklichen` | `glücklich` | 306 | review: merge |
+| `Konfigurieren` | `konfigurieren` | 306 | review: merge |
+| `Leiten` | `leiten` | 306 | review: merge |
+| `steck` | `stecken` | 306 | review: merge |
+| `Erbin` | `Erbe` | 305 | review: merge |
+| `Lebensläufe` | `Lebenslauf` | 305 | review: merge |
+| `Sonnenuntergäng` | `Sonnenuntergang` | 305 | review: merge |
+| `Loops` | `Loop` | 304 | review: merge |
+| `Hinterfrag` | `hinterfragen` | 303 | review: merge |
+| `Konfirmanden` | `Konfirmand` | 302 | review: merge |
+| `Selbiges` | `selbig` | 302 | review: merge |
+| `mittelständig` | `mittelständisch` | 302 | review: merge |
+| `sexualisierter` | `sexualisieren` | 302 | review: merge |
+| `Batz` | `Batzen` | 301 | review: merge |
+| `Beruflich` | `beruflich` | 301 | review: merge |
+| `cach` | `Cache` | 301 | review: merge |
+| `chatt` | `chatten` | 301 | review: merge |
+| `einsatzbereich` | `Einsatzbereich` | 301 | review: merge |
+| `montage` | `Montage` | 301 | review: merge |
+| `performance` | `Performance` | 301 | review: merge |
+| `themen` | `Thema` | 301 | review: merge |
+| `unbehandelte` | `unbehandelt` | 301 | review: merge |
+| `Ignoriere` | `ignorieren` | 300 | review: merge |
+| `Rechtlich` | `rechtlich` | 300 | review: merge |
+| `Ulcus` | `Ulkus` | 300 | review: merge |
+| `provisionsfreien` | `provisionsfrei` | 300 | review: merge |
+| `rechte` | `recht` | 300 | review: merge |
+| `spruch` | `Spruch` | 300 | review: merge |
+| `anlage` | `Anlage` | 299 | review: merge |
+| `Gespanne` | `Gespann` | 298 | review: merge |
+| `Gesuchte` | `suchen` | 298 | review: merge |
+| `PolitikerInnen` | `Politiker` | 298 | review: merge |
+| `eindruck` | `Eindruck` | 298 | review: merge |
+| `mann` | `Mann` | 298 | review: merge |
+| `trend` | `Trend` | 298 | review: merge |
+| `altersbedingte` | `altersbedingt` | 297 | review: merge |
+| `heruntergeladene` | `herunterladen` | 297 | review: merge |
+| `Maisch` | `Maische` | 296 | review: merge |
+| `Palliative` | `palliativ` | 296 | review: merge |
+| `Supplemente` | `Supplement` | 296 | review: merge |
+| `sexkontakt` | `Sexkontakt` | 296 | review: merge |
+| `Betrieblichen` | `betrieblich` | 295 | review: merge |
+| `Pastinaken` | `Pastinake` | 295 | review: merge |
+| `Werbespots` | `Werbespot` | 295 | review: merge |
+| `brünette` | `brünett` | 295 | review: merge |
+| `smiley` | `Smiley` | 294 | review: merge |
+| `Tabletts` | `Tablett` | 293 | review: merge |
+| `grüsse` | `Gruß` | 293 | review: merge |
+| `Beobachten` | `beobachten` | 292 | review: merge |
+| `Preisleistungsverhältnis` | `Preis-Leistungs-Verhältnis` | 292 | review: merge |
+| `saniert` | `sanieren` | 292 | review: merge |
+| `Vorbehaltlich` | `vorbehaltlich` | 291 | review: merge |
+| `dreie` | `drei` | 291 | review: merge |
+| `mün` | `münden` | 291 | review: merge |
+| `vernickelt` | `vernickeln` | 291 | review: merge |
+| `Generieren` | `generieren` | 290 | review: merge |
+| `Vorstell` | `vorstellen` | 289 | review: merge |
+| `ass` | `Ass` | 289 | review: merge |
+| `Erfas` | `erfassen` | 288 | review: merge |
+| `Patriarchen` | `Patriarch` | 288 | review: merge |
+| `atlas` | `Atlas` | 288 | review: merge |
+| `gekonnten` | `gekonnt` | 288 | review: merge |
+| `patienten` | `Patient` | 288 | review: merge |
+| `studie` | `Studie` | 288 | review: merge |
+| `gleichgroß` | `groß` | 287 | review: merge |
+| `öffnungszeiten` | `Öffnungszeit` | 287 | review: merge |
+| `Sedimente` | `Sediment` | 286 | review: merge |
+| `gegend` | `Gegend` | 286 | review: merge |
+| `händen` | `Hand` | 286 | review: merge |
+| `wirtschaft` | `Wirtschaft` | 286 | review: merge |
+| `Genaue` | `genau` | 285 | review: merge |
+| `Lichtstrahlen` | `Lichtstrahl` | 285 | review: merge |
+| `Stundenlang` | `stundenlang` | 285 | review: merge |
+| `Versandfertig` | `versandfertig` | 285 | review: merge |
+| `frankreich` | `Frankreich` | 285 | review: merge |
+| `zock` | `zocken` | 285 | review: merge |
+| `ErzieherInnen` | `Erzieher` | 284 | review: merge |
+| `golf` | `Golf` | 284 | review: merge |
+| `sache` | `Sache` | 284 | review: merge |
+| `zielgerichteter` | `zielgerichtet` | 284 | review: merge |
+| `Grünen` | `Grüne` | 283 | review: merge |
+| `Templates` | `Template` | 283 | review: merge |
+| `Theologischen` | `theologisch` | 283 | review: merge |
+| `Aufstoße` | `aufstoßen` | 282 | review: merge |
+| `Handyhüllen` | `Handyhülle` | 282 | review: merge |
+| `Näher` | `Näherin` | 282 | review: merge |
+| `Vererbe` | `vererben` | 282 | review: merge |
+| `bedingung` | `Bedingung` | 282 | review: merge |
+| `identität` | `Identität` | 282 | review: merge |
+| `project` | `Projekt` | 282 | review: merge |
+| `sand` | `Sand` | 282 | review: merge |
+| `tablet` | `Tablet` | 282 | review: merge |
+| `umfassten` | `umfassen` | 282 | review: merge |
+| `Hach` | `hach` | 281 | review: merge |
+| `beat` | `Beat` | 281 | review: merge |
+| `leistungen` | `Leistung` | 281 | review: merge |
+| `mission` | `Mission` | 281 | review: merge |
+| `wlan` | `WLAN` | 281 | review: merge |
+| `geilsten` | `geil` | 280 | review: merge |
+| `landbasierten` | `landbasiert` | 280 | review: merge |
+| `stücke` | `Stück` | 280 | review: merge |
+| `Euros` | `Euro` | 279 | review: merge |
+| `Schiele` | `schielen` | 279 | review: merge |
+| `arena` | `Arena` | 279 | review: merge |
+| `figur` | `Figur` | 279 | review: merge |
+| `wahnsinn` | `Wahnsinn` | 279 | review: merge |
+| `äusserlich` | `äußerlich` | 279 | review: merge |
+| `Gesetzlichen` | `gesetzlich` | 278 | review: merge |
+| `Kunstdrucke` | `Kunstdruck` | 278 | review: merge |
+| `Persönlichen` | `persönlich` | 278 | review: merge |
+| `Pharaonen` | `Pharao` | 278 | review: merge |
+| `Schmuckstücken` | `Schmuckstück` | 276 | review: merge |
+| `Halog` | `Halogen` | 275 | review: merge |
+| `konn` | `können` | 275 | review: merge |
+| `spül` | `spülen` | 275 | review: merge |
+| `Erhol` | `erholen` | 274 | review: merge |
+| `Lebendige` | `lebendig` | 274 | review: merge |
+| `Leut` | `Leute` | 274 | review: merge |
+| `duft` | `dufte` | 274 | review: merge |
+| `Gema` | `GEMA` | 273 | review: merge |
+| `senkrechte` | `senkrecht` | 273 | review: merge |
+| `Brandenburgischen` | `brandenburgisch` | 272 | review: merge |
+| `Helmes` | `Helm` | 272 | review: merge |
+| `Pervers` | `pervers` | 272 | review: merge |
+| `Vornamen` | `Vorname` | 272 | review: merge |
+| `Minusgraden` | `Minusgrad` | 271 | review: merge |
+| `eshop` | `E-Shop` | 271 | review: merge |
+| `häng` | `hängen` | 271 | review: merge |
+| `Grotten` | `Grotte` | 270 | review: merge |
+| `Kammerspiele` | `Kammerspiel` | 270 | review: merge |
+| `Terrarie` | `Terrarium` | 270 | review: merge |
+| `aBER` | `aber` | 270 | review: merge |
+| `zurechtfinde` | `zurechtfinden` | 270 | review: merge |
+| `äuss` | `äußere` | 270 | review: merge |
+| `Avatare` | `Avatar` | 269 | review: merge |
+| `Hochsteckfrisure` | `Hochsteckfrisur` | 269 | review: merge |
+| `Hä` | `hä` | 269 | review: merge |
+| `Verifizierter` | `verifizieren` | 269 | review: merge |
+| `aphorismen` | `Aphorismus` | 269 | review: merge |
+| `oktober` | `Oktober` | 269 | review: merge |
+| `t-shirt` | `T-Shirt` | 269 | review: merge |
+| `umweltweit` | `Umwelt` | 269 | review: merge |
+| `Gewäch` | `Gewächs` | 268 | review: merge |
+| `Platzieren` | `platzieren` | 268 | review: merge |
+| `Weiterempfehlen` | `weiterempfehlen` | 268 | review: merge |
+| `Wohnideen` | `Wohnidee` | 268 | review: merge |
+| `abspül` | `abspülen` | 268 | review: merge |
+| `bh` | `BH` | 268 | review: merge |
+| `hIER` | `hier` | 268 | review: merge |
+| `schrumpfend` | `schrumpfen` | 268 | review: merge |
+| `wohnend` | `wohnen` | 268 | review: merge |
+| `Handicaps` | `Handicap` | 267 | review: merge |
+| `Stammdate` | `Stammdaten` | 267 | review: merge |
+| `ordn` | `ordnen` | 267 | review: merge |
+| `pseudonymisiert` | `pseudonymisieren` | 267 | review: merge |
+| `sexfilm` | `Sexfilm` | 267 | review: merge |
+| `Escorts` | `Escort` | 266 | review: merge |
+| `Gelatin` | `Gelatine` | 266 | review: merge |
+| `Muttergott` | `Muttergottes` | 266 | review: merge |
+| `Mühsam` | `mühsam` | 266 | review: merge |
+| `bondage` | `Bondage` | 266 | review: merge |
+| `haltend` | `halten` | 266 | review: merge |
+| `haus` | `Haus` | 266 | review: merge |
+| `selbstbestimmten` | `selbstbestimmt` | 266 | review: merge |
+| `zwischendr` | `zwischendrin` | 266 | review: merge |
+| `Beschäftigungsverhältnisse` | `Beschäftigungsverhältnis` | 265 | review: merge |
+| `Bildungsgäng` | `Bildungsgang` | 265 | review: merge |
+| `Christlichen` | `christlich` | 265 | review: merge |
+| `gepflegen` | `gepflegt` | 265 | review: merge |
+| `schlüsselanhäng` | `Schlüsselanhänger` | 265 | review: merge |
+| `wEITERLESEN` | `weiterlesen` | 265 | review: merge |
+| `Benzodiazepine` | `Benzodiazepin` | 264 | review: merge |
+| `Erstaun` | `Erstaunen` | 264 | review: merge |
+| `Lodg` | `Lodge` | 264 | review: merge |
+| `Schriftstell` | `Schriftstelle` | 264 | review: merge |
+| `Evangelisch-Lutherischen` | `evangelisch-lutherisch` | 263 | review: merge |
+| `Vogese` | `Vogesen` | 263 | review: merge |
+| `unternehm` | `Unternehmer` | 263 | review: merge |
+| `Verschluck` | `verschlucken` | 262 | review: merge |
+| `Begehrlichkeite` | `Begehrlichkeit` | 261 | review: merge |
+| `Bildrat` | `Bildrate` | 261 | review: merge |
+| `Kanufahr` | `Kanu fahren` | 261 | review: merge |
+| `kinderzimm` | `Kinderzimmer` | 261 | review: merge |
+| `Leckag` | `Leckage` | 260 | review: merge |
+| `salzburg` | `Salzburg` | 260 | review: merge |
+| `NutzerInnen` | `Nutzer` | 259 | review: merge |
+| `Verkehrsaufkomme` | `Verkehrsaufkommen` | 259 | review: merge |
+| `Nichtgefalle` | `Nichtgefallen` | 258 | review: merge |
+| `bruchsich` | `bruchsicher` | 258 | review: merge |
+| `Verfahrensweis` | `Verfahrensweise` | 257 | review: merge |
+| `Hörensag` | `Hörensagen` | 256 | review: merge |
+| `Karawan` | `Karawane` | 256 | review: merge |
+| `Rezensente` | `Rezensent` | 256 | review: merge |
+| `schwest` | `Schwester` | 256 | review: merge |
+| `Sterberat` | `Sterberate` | 255 | review: merge |
+| `Swaps` | `Swap` | 255 | review: merge |
+| `Gewinnzahlen` | `Gewinnzahl` | 254 | review: merge |
+| `Glatt` | `glatt` | 254 | review: merge |
+| `leistungsstärkst` | `leistungsstark` | 254 | review: merge |
+| `Altbatterien` | `Altbatterie` | 253 | review: merge |
+| `Umwandel` | `umwandeln` | 253 | review: merge |
+| `durchmess` | `Durchmesser` | 253 | review: merge |
+| `vorhäng` | `Vorhang` | 253 | review: merge |
+| `Balkongeland` | `Balkongeländer` | 252 | review: merge |
+| `Clutches` | `Clutch` | 252 | review: merge |
+| `Lockdowns` | `Lockdown` | 252 | review: merge |
+| `anfrag` | `anfragen` | 252 | review: merge |
+| `Formal` | `formal` | 251 | review: merge |
+| `Grundsatzfrag` | `Grundsatzfrage` | 251 | review: merge |
+| `AMI` | `Ami` | 250 | review: merge |
+| `Interne` | `intern` | 264 | review: merge |
+| `Kuß` | `Kuss` | 264 | review: merge |
+| `Rare` | `rar` | 264 | review: merge |
+| `Sichern` | `sichern` | 264 | review: merge |
+| `angel` | `angeln` | 264 | review: merge |
+| `belässt` | `belassen` | 264 | review: merge |
+| `eingenommen` | `einnehmen` | 264 | review: merge |
+| `kill` | `killen` | 264 | review: merge |
+| `Fussgänger` | `Fußgänger` | 263 | review: merge |
+| `eim` | `einem` | 263 | review: merge |
+| `europisch` | `europäisch` | 263 | review: merge |
+| `therapie` | `Therapie` | 263 | review: merge |
+| `Harten` | `hart` | 262 | review: merge |
+| `Spreads` | `Spread` | 262 | review: merge |
+| `erinnerung` | `Erinnerung` | 262 | review: merge |
+| `freunden` | `anfreunden` | 262 | review: merge |
+| `gesündesten` | `gesund` | 262 | review: merge |
+| `ggmbh` | `gGmbH` | 262 | review: merge |
+| `grundstzlich` | `grundsätzlich` | 262 | review: merge |
+| `kacke` | `Kacke` | 262 | review: merge |
+| `Geldinstitute` | `Geldinstitut` | 261 | review: merge |
+| `artgerechter` | `artgerecht` | 261 | review: merge |
+| `freu` | `sich freuen` | 261 | review: merge |
+| `muskuläre` | `muskulär` | 261 | review: merge |
+| `verf` | `verfügbar` | 261 | review: merge |
+| `Andernfalls` | `andernfalls` | 260 | review: merge |
+| `Entleere` | `entleeren` | 260 | review: merge |
+| `Geometrien` | `Geometrie` | 260 | review: merge |
+| `Optimisten` | `Optimist` | 260 | review: merge |
+| `jackpot` | `Jackpot` | 260 | review: merge |
+| `Einverstanden` | `einverstanden` | 259 | review: merge |
+| `Macarons` | `Macaron` | 259 | review: merge |
+| `Möpse` | `Mops` | 259 | review: merge |
+| `Verstösse` | `Verstoß` | 259 | review: merge |
+| `uNTER` | `unter` | 259 | review: merge |
+| `Dehn` | `dehnen` | 258 | review: merge |
+| `Happe` | `Happen` | 258 | review: merge |
+| `Hinterlasst` | `hinterlassen` | 258 | review: merge |
+| `Terpene` | `Terpen` | 258 | review: merge |
+| `dekor` | `Dekor` | 258 | review: merge |
+| `examinierte` | `examiniert` | 257 | review: merge |
+| `fllt` | `fallen` | 257 | review: merge |
+| `schlie` | `schließen` | 257 | review: merge |
+| `Herausnehme` | `herausnehmen` | 256 | review: merge |
+| `Masseurin` | `Masseur` | 256 | review: merge |
+| `Norddeutschen` | `norddeutsch` | 256 | review: merge |
+| `Verfeinern` | `verfeinern` | 256 | review: merge |
+| `standardmässig` | `standardmäßig` | 256 | review: merge |
+| `Chefin` | `Chef` | 255 | review: merge |
+| `Compagnie` | `Kompanie` | 255 | review: merge |
+| `Diesbezüglich` | `diesbezüglich` | 255 | review: merge |
+| `Plauder` | `plaudern` | 255 | review: merge |
+| `front` | `Front` | 255 | review: merge |
+| `rüstung` | `Rüstung` | 255 | review: merge |
+| `Definier` | `definieren` | 254 | review: merge |
+| `Fussballer` | `Fußballer` | 254 | review: merge |
+| `Schweiss` | `Schweiß` | 254 | review: merge |
+| `UnterstützerInnen` | `Unterstützer` | 254 | review: merge |
+| `Verwöhnen` | `verwöhnen` | 254 | review: merge |
+| `beruf` | `Beruf` | 254 | review: merge |
+| `gehäuse` | `Gehäuse` | 254 | review: merge |
+| `kilo` | `Kilo` | 254 | review: merge |
+| `mannheim` | `Mannheim` | 254 | review: merge |
+| `verändernd` | `verändern` | 254 | review: merge |
+| `Essbare` | `essbar` | 253 | review: merge |
+| `Frittier` | `frittieren` | 253 | review: merge |
+| `Massstäbe` | `Maßstab` | 253 | review: merge |
+| `Sauerkirschen` | `Sauerkirsche` | 253 | review: merge |
+| `Verzeihen` | `verzeihen` | 253 | review: merge |
+| `familiengeführten` | `familiengeführt` | 253 | review: merge |
+| `übertragend` | `übertragen` | 253 | review: merge |
+| `Bris` | `Brise` | 252 | review: merge |
+| `Reels` | `Reel` | 252 | review: merge |
+| `Umweltgifte` | `Umweltgift` | 252 | review: merge |
+| `ergangenen` | `ergehen` | 252 | review: merge |
+| `grundwissen` | `Grundwissen` | 252 | review: merge |
+| `selbsternannten` | `selbsternannt` | 252 | review: merge |
+| `Arkaden` | `Arkade` | 251 | review: merge |
+| `Brennessel` | `Brennnessel` | 251 | review: merge |
+| `Brosch` | `Brosche` | 251 | review: merge |
+| `DemonstrantInnen` | `Demonstrant` | 251 | review: merge |
+| `Kündig` | `kündigen` | 251 | review: merge |
+| `freiheit` | `Freiheit` | 251 | review: merge |
+| `input` | `Input` | 251 | review: merge |
+| `seeeehr` | `sehr` | 251 | review: merge |
+| `Netbooks` | `Netbook` | 250 | review: merge |
+| `Rohlinge` | `Rohling` | 250 | review: merge |
+| `Weinguts` | `Weingut` | 250 | review: merge |
+| `auffang` | `auffangen` | 250 | review: merge |
+| `bildung` | `Bildung` | 250 | review: merge |
+| `marke` | `Marke` | 250 | review: merge |
+| `nebenwirkung` | `Nebenwirkung` | 250 | review: merge |
+| `praxis` | `Praxis` | 250 | review: merge |
+| `unterander` | `unter anderem` | 250 | review: merge |
+| `wiederspiegeln` | `widerspiegeln` | 250 | review: merge |
+| `Abmelde` | `abmelden` | 249 | review: merge |
+| `Ordnen` | `ordnen` | 249 | review: merge |
+| `Seh` | `sehen` | 249 | review: merge |
+| `Unbedingt` | `unbedingt` | 249 | review: merge |
+| `alltag` | `Alltag` | 249 | review: merge |
+| `aufn` | `auf` | 249 | review: merge |
+| `fungier` | `fungieren` | 249 | review: merge |
+| `geplant` | `planen` | 249 | review: merge |
+| `master` | `Master` | 249 | review: merge |
+| `tausch` | `Tausch` | 249 | review: merge |
+| `wol` | `wohl` | 249 | review: merge |
+| `wos` | `was` | 249 | review: merge |
+| `zufall` | `Zufall` | 249 | review: merge |
+| `Abendkleider` | `Abendkleid` | 248 | review: merge |
+| `Bandscheiben` | `Bandscheibe` | 248 | review: merge |
+| `Erneuerbaren` | `erneuerbar` | 248 | review: merge |
+| `Hostesse` | `Hostess` | 248 | review: merge |
+| `Imame` | `Imam` | 248 | review: merge |
+| `Jour` | `Jour fixe` | 248 | review: merge |
+| `Klientinn` | `Klient` | 248 | review: merge |
+| `Mahal` | `Taj Mahal` | 248 | review: merge |
+| `Realistisch` | `realistisch` | 248 | review: merge |
+| `SCHWARZ` | `schwarz` | 248 | review: merge |
+| `einwenig` | `ein wenig` | 248 | review: merge |
+| `komfort` | `Komfort` | 248 | review: merge |
+| `modus` | `Modus` | 248 | review: merge |
+| `sedcards` | `Sedcard` | 248 | review: merge |
+| `vibrator` | `Vibrator` | 248 | review: merge |
+| `wil` | `wollen` | 248 | review: merge |
+| `übertrieb` | `übertrieben` | 248 | review: merge |
+| `ARBEITEN` | `arbeiten` | 247 | review: merge |
+| `Betrieben` | `betreiben` | 247 | review: merge |
+| `Curcuma` | `Kurkuma` | 247 | review: merge |
+| `Dülme` | `Dülmen` | 247 | review: merge |
+| `Einsparpotenziale` | `Einsparpotenzial` | 247 | review: merge |
+| `Gewinnspielen` | `Gewinnspiel` | 247 | review: merge |
+| `Mieterinn` | `Mieter` | 247 | review: merge |
+| `Veränderungsprozessen` | `Veränderungsprozess` | 247 | review: merge |
+| `deutsch-Französisch` | `deutsch-französisch` | 247 | review: merge |
+| `ers` | `er` | 247 | review: merge |
+| `giebt` | `geben` | 247 | review: merge |
+| `persöhnlich` | `persönlich` | 247 | review: merge |
+| `unterstütz` | `unterstützen` | 247 | review: merge |
+| `ANLEITUNG` | `Anleitung` | 246 | review: merge |
+| `HAMMER` | `Hammer` | 246 | review: merge |
+| `zuhause` | `zu Hause` | 23,674 | review: merge |
+| `integriert` | `integrieren` | 7,645 | review: merge |
+| `eingetragen` | `eintragen` | 7,507 | review: merge |
+| `abgestimmt` | `abstimmen` | 6,385 | review: merge |
+| `abgeschlossen` | `abschließen` | 5,661 | review: merge |
+| `ausgewählt` | `auswählen` | 5,442 | review: merge |
+| `dies` | `dieser` | 4,400 | review: merge |
+| `erhöht` | `erhöhen` | 4,198 | review: merge |
+| `angeschlossen` | `anschließen` | 3,829 | review: merge |
+| `verbessert` | `verbessern` | 3,539 | review: merge |
+| `gebunden` | `binden` | 3,428 | review: merge |
+| `erweitert` | `erweitern` | 3,330 | review: merge |
+| `na ja` | `naja` | 3,279 | review: merge |
+| `ausgerichtet` | `ausrichten` | 2,960 | review: merge |
+| `wechselnd` | `wechseln` | 2,662 | review: merge |
+| `geliebt` | `lieben` | 2,619 | review: merge |
+| `Trocknen` | `trocknen` | 2,441 | review: merge |
+| `duftend` | `duften` | 2,322 | review: merge |
+| `unterstützend` | `unterstützen` | 2,295 | review: merge |
+| `strukturiert` | `strukturieren` | 2,207 | review: merge |
+| `gebacken` | `backen` | 2,137 | review: merge |
+| `gedruckt` | `drucken` | 2,127 | review: merge |
+| `getrennt` | `trennen` | 2,111 | review: merge |
+| `existierend` | `existieren` | 2,091 | review: merge |
+| `abgerundet` | `abrunden` | 2,087 | review: merge |
+| `ausgefüllt` | `ausfüllen` | 2,033 | review: merge |
+| `Retro` | `retro` | 2,032 | review: merge |
+| `automatisiert` | `automatisieren` | 2,015 | review: merge |
+| `bezogen` | `beziehen` | 1,989 | review: merge |
+| `reduziert` | `reduzieren` | 1,933 | review: merge |
+| `gebraten` | `braten` | 1,912 | review: merge |
+| `vorgefertigt` | `vorfertigen` | 1,904 | review: merge |
+| `bestreben` | `bestrebt` | 1,873 | review: merge |
+| `geformt` | `formen` | 1,836 | review: merge |
+| `gerieben` | `reiben` | 1,833 | review: merge |
+| `beigefügt` | `beifügen` | 1,821 | review: merge |
+| `zugelassen` | `zulassen` | 1,738 | review: merge |
+| `Parfüm` | `Parfum` | 1,632 | review: merge |
+| `fliegend` | `fliegen` | 1,284 | review: merge |
+| `gehackt` | `hacken` | 1,578 | review: merge |
+| `anmutend` | `anmuten` | 1,577 | review: merge |
+| `gespielt` | `spielen` | 1,570 | review: merge |
+| `ausgebaut` | `ausbauen` | 1,552 | review: merge |
+| `personalisiert` | `personalisieren` | 1,533 | review: merge |
+| `entwickelt` | `entwickeln` | 1,531 | review: merge |
+| `angestrebt` | `anstreben` | 1,517 | review: merge |
+| `schimmernd` | `schimmern` | 1,516 | review: merge |
+| `geteilt` | `teilen` | 1,496 | review: merge |
+| `begleitend` | `begleiten` | 1,490 | review: merge |
+| `Grinsen` | `grinsen` | 1,477 | review: merge |
+| `umgebend` | `umgeben` | 1,468 | review: merge |
+| `eingelegt` | `einlegen` | 1,467 | review: merge |
+| `pulsierend` | `pulsieren` | 1,463 | review: merge |
+| `gegrillt` | `grillen` | 1,451 | review: merge |
+| `bekannt geben` | `bekanntgeben` | 1,437 | review: merge |
+| `Sanitär` | `sanitär` | 1,414 | review: merge |
+| `geschult` | `schulen` | 1,385 | review: merge |
+| `Einsetzen` | `einsetzen` | 1,374 | review: merge |
+| `es ist soweit` | `es ist so weit` | 1,339 | review: merge |
+| `schwarzweiß` | `schwarz-weiß` | 1,030 | review: merge |
+| `bevorzugt` | `bevorzugen` | 1,313 | review: merge |
+| `treibend` | `treiben` | 1,308 | review: merge |
+| `gebogen` | `biegen` | 1,307 | review: merge |
+| `lecken` | `lecken#lick` | 1,020 | review: merge |
+| `gedrückt` | `drücken` | 1,288 | review: merge |
+| `verstärkt` | `verstärken` | 1,283 | review: merge |
+| `Portrait` | `Porträt` | 1,282 | review: merge |
+| `gepolstert` | `polstern` | 1,265 | review: merge |
+| `ausgeschrieben` | `ausschreiben` | 1,263 | review: merge |
+| `See` | `See#Masc` | 116 | review: merge |
+| `Aufladen` | `aufladen` | 1,169 | review: merge |
+| `Aha` | `aha` | 1,148 | review: merge |
+| `organisiert` | `organisieren` | 1,111 | review: merge |
+| `zugeordnet` | `zuordnen` | 1,099 | review: merge |
+| `Betreiben` | `betreiben` | 1,083 | review: merge |
+| `geschützt` | `schützen` | 1,083 | review: merge |
+| `Zustandekommen` | `zustande kommen` | 1,081 | review: merge |
+| `festgesetzt` | `festsetzen` | 1,079 | review: merge |
+| `patentiert` | `patentieren` | 1,074 | review: merge |
+| `schwebend` | `schweben` | 1,047 | review: merge |
+| `erloschen` | `erlöschen` | 1,009 | review: merge |
+| `beginnend` | `beginnen` | 1,003 | review: merge |
+| `beratend` | `beraten` | 995 | review: merge |
+| `ausführend` | `ausführen` | 993 | review: merge |
+| `gefüllt` | `füllen` | 991 | review: merge |
+| `abgestorben` | `absterben` | 984 | review: merge |
+| `geflochten` | `flechten` | 978 | review: merge |
+| `überliefert` | `überliefern` | 963 | review: merge |
+| `geräuchert` | `räuchern` | 956 | review: merge |
+| `geröstet` | `rösten` | 953 | review: merge |
+| `kochend` | `kochen` | 947 | review: merge |
+| `Coronakrise` | `Corona-Krise` | 917 | review: merge |
+| `gefroren` | `gefrieren` | 912 | review: merge |
+| `Wlan` | `WLAN` | 900 | review: merge |
+| `zusammengesetzt` | `zusammensetzen` | 895 | review: merge |
+| `limitiert` | `limitieren` | 879 | review: merge |
+| `ferngesteuert` | `fernsteuern` | 865 | review: merge |
+| `hängend` | `hängen` | 862 | review: merge |
+| `krönend` | `krönen` | 860 | review: merge |
+| `lackiert` | `lackieren` | 859 | review: merge |
+| `Studieren` | `studieren` | 844 | review: merge |
+| `Onlinespiel` | `Online-Spiel` | 841 | review: merge |
+| `reflektierend` | `reflektieren` | 840 | review: merge |
+| `gewölbt` | `wölben` | 835 | review: merge |
+| `vernetzt` | `vernetzen` | 826 | review: merge |
+| `gezeichnet` | `zeichnen` | 796 | review: merge |
+| `überarbeitet` | `überarbeiten` | 796 | review: merge |
+| `angefertigt` | `anfertigen` | 795 | review: merge |
+| `Zittern` | `zittern` | 783 | review: merge |
+| `standardisiert` | `standardisieren` | 783 | review: merge |
+| `gemessen` | `messen` | 782 | review: merge |
+| `kombiniert` | `kombinieren` | 782 | review: merge |
+| `Livemusik` | `Live-Musik` | 776 | review: merge |
+| `nachwachsend` | `nachwachsen` | 773 | review: merge |
+| `Stöbern` | `stöbern` | 772 | review: merge |
+| `Onlinehandel` | `Online-Handel` | 771 | review: merge |
+| `bezahlt` | `bezahlen` | 764 | review: merge |
+| `heilend` | `heilen` | 755 | review: merge |
+| `steigend` | `steigen` | 755 | review: merge |
+| `Schnarchen` | `schnarchen` | 744 | review: merge |
+| `beheizt` | `beheizen` | 737 | review: merge |
+| `vertiefend` | `vertiefen` | 737 | review: merge |
+| `Verschieben` | `verschieben` | 736 | review: merge |
+| `bedruckt` | `bedrucken` | 727 | review: merge |
+| `Staunen` | `staunen` | 716 | review: merge |
+| `abfallend` | `abfallen` | 712 | review: merge |
+| `helfend` | `helfen` | 712 | review: merge |
+| `Rühren` | `rühren` | 702 | review: merge |
+| `geschädigt` | `schädigen` | 702 | review: merge |
+| `gestrichen` | `streichen` | 692 | review: merge |
+| `poliert` | `polieren` | 691 | review: merge |
+| `einhergehend` | `einhergehen` | 689 | review: merge |
+| `Heizen` | `heizen` | 686 | review: merge |
+| `sinkend` | `sinken` | 684 | review: merge |
+| `Flitterwoche` | `Flitterwochen` | 682 | review: merge |
+| `Einatmen` | `einatmen` | 681 | review: merge |
+| `verschlüsselt` | `verschlüsseln` | 680 | review: merge |
+| `Onlineportal` | `Online-Portal` | 679 | review: merge |
+| `verändert` | `verändern` | 669 | review: merge |
+| `gefärbt` | `färben` | 661 | review: merge |
+| `erfunden` | `erfinden` | 657 | review: merge |
+| `geschuldet` | `schulden` | 657 | review: merge |
+| `eingezäunt` | `einzäunen` | 643 | review: merge |
+| `stillend` | `stillen` | 640 | review: merge |
+| `vorangegangen` | `vorangehen` | 640 | review: merge |
+| `anonymisiert` | `anonymisieren` | 637 | review: merge |
+| `beschichtet` | `beschichten` | 630 | review: merge |
+| `schwankend` | `schwanken` | 624 | review: merge |
+| `zahlend` | `zahlen` | 624 | review: merge |
+| `Buchse#Fem` | `Buchse` | 623 | review: merge |
+| `abnehmend` | `abnehmen` | 615 | review: merge |
+| `zweit` | `zweite` | 613 | review: merge |
+| `schützend` | `schützen` | 612 | review: merge |
+| `verzinkt` | `verzinken` | 596 | review: merge |
+| `teilnehmend` | `teilnehmen` | 594 | review: merge |
+| `betreuend` | `betreuen` | 587 | review: merge |
+| `sprechend` | `sprechen` | 587 | review: merge |
+| `expandierend` | `expandieren` | 585 | review: merge |
+| `autorisiert` | `autorisieren` | 581 | review: merge |
+| `darstellend` | `darstellen` | 330 | review: merge |
+| `tosend` | `tosen` | 564 | review: merge |
+| `wiederkehrend` | `wiederkehren` | 564 | review: merge |
+| `belegt` | `belegen` | 563 | review: merge |
+| `gekrümmt` | `krümmen` | 558 | review: merge |
+| `Hi-Fi` | `HiFi` | 153 | review: merge |
+| `einführend` | `einführen` | 552 | review: merge |
+| `KiTa` | `Kita` | 549 | review: merge |
+| `gesichert` | `sichern` | 547 | review: merge |
+| `schmerzend` | `schmerzen` | 547 | review: merge |
+| `sitzend` | `sitzen` | 547 | review: merge |
+| `fehlend` | `fehlen` | 541 | review: merge |
+| `geflüchtet` | `flüchten` | 540 | review: merge |
+| `geöffnet` | `öffnen` | 538 | review: merge |
+| `Anfassen` | `anfassen` | 537 | review: merge |
+| `gefährdet` | `gefährden` | 537 | review: merge |
+| `angereichert` | `anreichern` | 534 | review: merge |
+| `fortschreitend` | `fortschreiten` | 533 | review: merge |
+| `Obergeschoß` | `Obergeschoss` | 532 | review: merge |
+| `ausgedruckt` | `ausdrucken` | 532 | review: merge |
+| `gebrannt` | `brennen` | 530 | review: merge |
+| `ausgetreten` | `austreten` | 527 | review: merge |
+| `Suchmaschinenmarketing` | `Suchmaschinen-Marketing` | 524 | review: merge |
+| `aufbauend` | `aufbauen` | 522 | review: merge |
+| `feststehend` | `feststehen` | 522 | review: merge |
+| `vor kurzem` | `vor Kurzem` | 522 | review: merge |
+| `Verrutschen` | `verrutschen` | 520 | review: merge |
+| `Wischen` | `wischen` | 519 | review: merge |
+| `gerötet` | `röten` | 516 | review: merge |
+| `Heben` | `heben` | 512 | review: merge |
+| `Streamingdienst` | `Streaming-Dienst` | 509 | review: merge |
+| `hängenbleiben` | `hängen bleiben` | 509 | review: merge |
+| `verpönen` | `verpönt` | 509 | review: merge |
+| `Fortschreiten` | `fortschreiten` | 507 | review: merge |
+| `ausgeschildert` | `ausschildern` | 505 | review: merge |
+| `gedämpft` | `dämpfen` | 505 | review: merge |
+| `animiert` | `animieren` | 502 | review: merge |
+| `renoviert` | `renovieren` | 502 | review: merge |
+| `genormt` | `normen` | 498 | review: merge |
+| `Aufwärmen` | `aufwärmen` | 496 | review: merge |
+| `Onlinekurs` | `Online-Kurs` | 492 | review: merge |
+| `Nachmachen` | `nachmachen` | 490 | review: merge |
+| `umkämpft` | `umkämpfen` | 488 | review: merge |
+| `Entwerfen` | `entwerfen` | 487 | review: merge |
+| `überdacht` | `überdachen` | 485 | review: merge |
+| `Bedienen` | `bedienen` | 484 | review: merge |
+| `orientiert` | `orientieren` | 482 | review: merge |
+| `Tauschen` | `tauschen` | 481 | review: merge |
+| `wärmend` | `wärmen` | 475 | review: merge |
+| `Erlöschen` | `erlöschen` | 473 | review: merge |
+| `festsitzend` | `festsitzen` | 473 | review: merge |
+| `juckend` | `jucken` | 465 | review: merge |
+| `restauriert` | `restaurieren` | 462 | review: merge |
+| `alternd` | `altern` | 454 | review: merge |
+| `Call Center` | `Callcenter` | 450 | review: merge |
+| `abgelaufen` | `ablaufen` | 443 | review: merge |
+| `abgebrochen` | `abbrechen` | 442 | review: merge |
+| `Loslassen` | `loslassen` | 440 | review: merge |
+| `lachend` | `lachen` | 439 | review: merge |
+| `Onlinedienst` | `Online-Dienst` | 438 | review: merge |
+| `Vorbeugen` | `vorbeugen` | 437 | review: merge |
+| `beschreibend` | `beschreiben` | 437 | review: merge |
+| `versunken` | `versinken` | 435 | review: merge |
+| `zulaufend` | `zulaufen` | 435 | review: merge |
+| `ablaufend` | `ablaufen` | 432 | review: merge |
+| `vorliegend` | `vorliegen` | 424 | review: merge |
+| `begeisternd` | `begeistern` | 423 | review: merge |
+| `Naschen` | `naschen` | 419 | review: merge |
+| `gefliest` | `fliesen` | 415 | review: merge |
+| `Vorbringen` | `vorbringen` | 414 | review: merge |
+| `isolierend` | `isolieren` | 412 | review: merge |
+| `Verschließen` | `verschließen` | 406 | review: merge |
+| `überlappend` | `überlappen` | 406 | review: merge |
+| `sterbend` | `sterben` | 404 | review: merge |
+| `abgegrenzt` | `abgrenzen` | 402 | review: merge |
+| `festgefahren` | `festfahren` | 401 | review: merge |
+| `gereift` | `reifen` | 401 | review: merge |
+| `vorbereitend` | `vorbereiten` | 401 | review: merge |
+| `agierend` | `agieren` | 400 | review: merge |
+| `zugewandert` | `zuwandern` | 397 | review: merge |
+| `klärend` | `klären` | 395 | review: merge |
+| `schwingend` | `schwingen` | 388 | review: merge |
+| `absteigend` | `absteigen` | 387 | review: merge |
+| `ausgeliefert` | `ausliefern` | 387 | review: merge |
+| `gestaffelt` | `staffeln` | 387 | review: merge |
+| `forschend` | `forschen` | 386 | review: merge |
+| `Sprühen` | `sprühen` | 382 | review: merge |
+| `Mitwirken` | `mitwirken` | 381 | review: merge |
+| `zerrissen` | `zerreißen` | 380 | review: merge |
+| `Bioprodukt` | `Bio-Produkt` | 379 | review: merge |
+| `bitte schön` | `bitteschön` | 374 | review: merge |
+| `Ansprechen` | `ansprechen` | 371 | review: merge |
+| `geweiht` | `weihen` | 365 | review: merge |
+| `umgestürzt` | `umstürzen` | 360 | review: merge |
+| `Anheben` | `anheben` | 356 | review: merge |
+| `eingewachsen` | `einwachsen` | 348 | review: merge |
+| `liebgewonnen` | `liebgewinnen` | 348 | review: merge |
+| `vergoldet` | `vergolden` | 345 | review: merge |
+| `Zurücksetzen` | `zurücksetzen` | 343 | review: merge |
+| `Überqueren` | `überqueren` | 343 | review: merge |
+| `werdend` | `werden` | 340 | review: merge |
+| `nachlassend` | `nachlassen` | 339 | review: merge |
+| `abgeschrägt` | `abschrägen` | 338 | review: merge |
+| `angesiedelt` | `ansiedeln` | 338 | review: merge |
+| `verarbeitend` | `verarbeiten` | 338 | review: merge |
+| `ruhend` | `ruhen` | 333 | review: merge |
+| `gestreckt` | `strecken` | 332 | review: merge |
+| `regenerierend` | `regenerieren` | 331 | review: merge |
+| `gedämmt` | `dämmen` | 329 | review: merge |
+| `abgenutzt` | `abnutzen` | 327 | review: merge |
+| `ausufernd` | `ausufern` | 323 | review: merge |
+| `Coronapandemie` | `Corona-Pandemie` | 322 | review: merge |
+| `Insidertipp` | `Insider-Tipp` | 321 | review: merge |
+| `Unesco` | `UNESCO` | 321 | review: merge |
+| `innewohnend` | `innewohnen` | 321 | review: merge |
+| `variierend` | `variieren` | 320 | review: merge |
+| `Onlineformular` | `Online-Formular` | 319 | review: merge |
+| `angebunden` | `anbinden` | 316 | review: merge |
+| `Behandelte` | `behandeln` | 315 | review: merge |
+| `Auskühlen` | `auskühlen` | 314 | review: merge |
+| `Downloadlink` | `Download-Link` | 314 | review: merge |
+| `Onlineplattform` | `Online-Plattform` | 312 | review: merge |
+| `eindringend` | `eindringen` | 312 | review: merge |
+| `angedacht` | `andenken` | 311 | review: merge |
+| `gebürstet` | `bürsten` | 309 | review: merge |
+| `gewürzt` | `würzen` | 309 | review: merge |
+| `tanzend` | `tanzen` | 309 | review: merge |
+| `eingelagert` | `einlagern` | 308 | review: merge |
+| `vorgewärmt` | `vorwärmen` | 304 | review: merge |
+| `überstehend` | `überstehen` | 304 | review: merge |
+| `durchgestrichen` | `durchstreichen` | 303 | review: merge |
+| `Obendrein` | `obendrein` | 302 | review: merge |
+| `versiegelt` | `versiegeln` | 302 | review: merge |
+| `Betaversion` | `Beta-Version` | 300 | review: merge |
+| `kontrastierend` | `kontrastieren` | 300 | review: merge |
+| `dienend` | `dienen` | 295 | review: merge |
+| `geladen` | `laden` | 293 | review: merge |
+| `Sticken` | `sticken` | 292 | review: merge |
+| `gesteppt` | `steppen` | 291 | review: merge |
+| `stinkend` | `stinken` | 290 | review: merge |
+| `Abrutschen` | `abrutschen` | 289 | review: merge |
+| `sprudelnd` | `sprudeln` | 288 | review: merge |
+| `Ersetzen` | `ersetzen` | 286 | review: merge |
+| `Simkarte` | `SIM-Karte` | 286 | review: merge |
+| `Frühstücksbüffet` | `Frühstücksbuffet` | 285 | review: merge |
+| `ablehnend` | `ablehnen` | 283 | review: merge |
+| `Kopieren` | `kopieren` | 281 | review: merge |
+| `gummiert` | `gummieren` | 280 | review: merge |
+| `erlaubt` | `erlauben` | 279 | review: merge |
+| `unterliegend` | `unterliegen` | 279 | review: merge |
+| `gewachst` | `wachsen` | 278 | review: merge |
+| `importiert` | `importieren` | 278 | review: merge |
+| `Fortbestehen` | `fortbestehen` | 277 | review: merge |
+| `strapaziert` | `strapazieren` | 277 | review: merge |
+| `vorbereitet` | `vorbereiten` | 277 | review: merge |
+| `ausgebrannt` | `ausbrennen` | 276 | review: merge |
+| `Premiumqualität` | `Premium-Qualität` | 275 | review: merge |
+| `desinfizierend` | `desinfizieren` | 275 | review: merge |
+| `gepanzert` | `panzern` | 275 | review: merge |
+| `abstehend` | `abstehen` | 274 | review: merge |
+| `bearbeitend` | `bearbeiten` | 274 | review: merge |
+| `handelnd` | `handeln` | 274 | review: merge |
+| `Knistern` | `knistern` | 273 | review: merge |
+| `abgeschwächt` | `abschwächen` | 273 | review: merge |
+| `benutzt` | `benutzen` | 273 | review: merge |
+| `lobend` | `loben` | 273 | review: merge |
+| `Unterlassen` | `unterlassen` | 272 | review: merge |
+| `Pornovideo` | `Porno-Video` | 271 | review: merge |
+| `Vorankommen` | `vorankommen` | 271 | review: merge |
+| `Dienen` | `dienen` | 270 | review: merge |
+| `Joggen` | `joggen` | 267 | review: merge |
+| `gegliedert` | `gliedern` | 267 | review: merge |
+| `Beheben` | `beheben` | 266 | review: merge |
+| `inspiriert` | `inspirieren` | 266 | review: merge |
+| `Jucken` | `jucken` | 265 | review: merge |
+| `Coronazeit` | `Corona-Zeit` | 264 | review: merge |
+| `Letztere` | `letztere` | 263 | review: merge |
+| `gefedert` | `federn` | 263 | review: merge |
+| `Onlinebestellung` | `Online-Bestellung` | 261 | review: merge |
+| `Onlinewerbung` | `Online-Werbung` | 261 | review: merge |
+| `eingeweiht` | `einweihen` | 261 | review: merge |
+| `Zuhören` | `zuhören` | 258 | review: merge |
+| `Fangen` | `fangen` | 256 | review: merge |
+| `fahrend` | `fahren` | 256 | review: merge |
+| `schwelend` | `schwelen` | 256 | review: merge |
+| `Biobaumwolle` | `Bio-Baumwolle` | 255 | review: merge |
+| `gefiltert` | `filtern` | 253 | review: merge |
+| `Onlinemedium` | `Online-Medium` | 252 | review: merge |
+| `ionisierend` | `ionisieren` | 252 | review: merge |
+| `Erstarken` | `erstarken` | 251 | review: merge |
+| `motorisiert` | `motorisieren` | 251 | review: merge |
+| `verschärft` | `verschärfen` | 251 | review: merge |
+| `LANDTAG` | `Landtag` | 246 | review: merge |
+| `Lud` | `Luder` | 246 | review: merge |
+| `Skalier` | `skalieren` | 246 | review: merge |
+| `Yogis` | `Yogi` | 246 | review: merge |
+| `angetreten` | `antreten` | 246 | review: merge |
+| `bike` | `Bike` | 246 | review: merge |
+| `daf` | `dafür` | 246 | review: merge |
+| `eisen` | `Eisen` | 246 | review: merge |
+| `gedeckelt` | `deckeln` | 246 | review: merge |
+| `haufen` | `Haufen` | 246 | review: merge |
+| `location` | `Location` | 246 | review: merge |
+| `product` | `Produkt` | 246 | review: merge |
+| `tuts` | `tun` | 246 | review: merge |
+| `verziert` | `verzieren` | 246 | review: merge |
+| `Angemessene` | `angemessen` | 245 | review: merge |
+| `Ans` | `an` | 245 | review: merge |
+| `Anwaltskanzleie` | `Anwaltskanzlei` | 245 | review: merge |
+| `Bastelideen` | `Bastelidee` | 245 | review: merge |
+| `Berghütt` | `Berghütte` | 245 | review: merge |
+| `Citrus` | `Zitrus` | 245 | review: merge |
+| `Enthalten` | `enthalten` | 245 | review: merge |
+| `Gesagte` | `sagen` | 245 | review: merge |
+| `Gymnasiaste` | `Gymnasiast` | 245 | review: merge |
+| `erhalt` | `Erhalt` | 253 | review: merge |
+| `Füne` | `Fünen` | 144 | review: merge |
+| `Hebride` | `Hebriden` | 64 | review: merge |
+| `Karpate` | `Karpaten` | 233 | review: merge |
+| `weisst` | `wissen` | 1,512 | accented spelling 12,344 vs 1,512 |
+| `Gunter` | `Günter` | 748 | accented spelling 9,391 vs 748 |
+| `Gartner` | `Gärtner` | 636 | accented spelling 6,220 vs 636 |
+| `Enthalt` | `enthalten` | 631 | accented spelling 49,887 vs 631 |
+| `Gunther` | `Günther` | 626 | accented spelling 8,814 vs 626 |
+| `Bader` | `Bad` | 535 | accented spelling 2,936 vs 535 |
+| `Kohler` | `Köhler` | 514 | accented spelling 3,861 vs 514 |
+| `Lucke` | `Lücke` | 511 | accented spelling 12,605 vs 511 |
+| `konnt` | `können` | 477 | accented spelling 55,178 vs 477 |
+| `OVP` | `ÖVP` | 435 | accented spelling 5,084 vs 435 |
+| `Damon` | `Dämon` | 431 | accented spelling 3,671 vs 431 |
+| `Gruner` | `grün` | 429 | accented spelling 5,556 vs 429 |
+| `Berat` | `beraten` | 414 | accented spelling 5,856 vs 414 |
+| `geniesse` | `genießen` | 406 | accented spelling 3,810 vs 406 |
+| `Jaeger` | `Jäger` | 310 | accented spelling 12,419 vs 310 |
+| `Geniesse` | `genießen` | 300 | accented spelling 3,810 vs 300 |
+| `Schroeder` | `Schröder` | 296 | accented spelling 7,165 vs 296 |
+| `Grossmutter` | `Großmutter` | 286 | accented spelling 5,790 vs 286 |
+| `Tribune` | `Tribüne` | 269 | accented spelling 2,362 vs 269 |
 | `heissem` | `heiß` | 261 | accented spelling 2,213 vs 261 |
-| `naechsten` | `nächst` | 260 | accented spelling 101,314 vs 260 |
-| `Fussballspiel` | `Fußballspiel` | 259 | accented spelling 2,409 vs 259 |
-| `mittelgross` | `mittelgroß` | 254 | accented spelling 3,494 vs 254 |
-| `weissem` | `weiß` | 252 | accented spelling 2,778 vs 252 |
-| `erhalt` | `erhalten` | 252 | accented spelling 35,204 vs 252 |
-| `frueh` | `früh` | 251 | accented spelling 70,206 vs 251 |
-| `SPO` | `SPÖ` | 249 | accented spelling 4,804 vs 249 |
-| `verfugen` | `verfügen` | 243 | accented spelling 98,662 vs 243 |
-| `laeng` | `läng` | 241 | accented spelling 2,371 vs 241 |
-| `Lugner` | `Lügner` | 239 | accented spelling 1,977 vs 239 |
-| `Weissen` | `weiß` | 236 | accented spelling 16,250 vs 236 |
-| `Dune` | `Düne` | 236 | accented spelling 2,528 vs 236 |
-| `walzen` | `wälzen` | 235 | accented spelling 2,006 vs 235 |
-| `Preussen` | `Preußen` | 234 | accented spelling 4,438 vs 234 |
-| `Aussenpolitik` | `Außenpolitik` | 232 | accented spelling 3,198 vs 232 |
-| `Goetz` | `Götz` | 229 | accented spelling 3,289 vs 229 |
-| `Gmund` | `Gmünd` | 228 | accented spelling 1,796 vs 228 |
-| `Massstab` | `Maßstab` | 228 | accented spelling 12,310 vs 228 |
-| `sassen` | `sitzen` | 226 | accented spelling 3,107 vs 226 |
-| `Sass` | `sitzen` | 225 | accented spelling 6,907 vs 225 |
-| `Grosseltern` | `Großeltern` | 225 | accented spelling 6,872 vs 225 |
-| `Anstoss` | `Anstoß` | 221 | accented spelling 3,747 vs 221 |
-| `Kraemer` | `Krämer` | 220 | accented spelling 1,844 vs 220 |
-| `Weisser` | `weiß` | 219 | accented spelling 5,466 vs 219 |
-| `Verstoss` | `Verstoß` | 218 | accented spelling 13,889 vs 218 |
-| `mUSS` | `müssen` | 217 | accented spelling 23,618 vs 217 |
-| `Kruger` | `Krüger` | 215 | accented spelling 3,977 vs 215 |
-| `aehnlich` | `ähnlich` | 212 | accented spelling 112,017 vs 212 |
-| `Blaser` | `Bläser` | 211 | accented spelling 1,257 vs 211 |
-| `GROSS` | `groß` | 208 | accented spelling 687,180 vs 208 |
-| `Grossraum` | `Großraum` | 208 | accented spelling 4,677 vs 208 |
-| `daruber` | `darüber` | 206 | accented spelling 256,011 vs 206 |
-| `erschliessen` | `erschließen` | 206 | accented spelling 8,949 vs 206 |
-| `Strassburg` | `Straßburg` | 205 | accented spelling 3,533 vs 205 |
-| `Grossvater` | `Großvater` | 204 | accented spelling 5,229 vs 204 |
-| `Erschliessung` | `Erschließung` | 203 | accented spelling 3,633 vs 203 |
-| `fahig` | `fähig` | 201 | accented spelling 6,984 vs 201 |
-| `Schoss` | `schießen` | 199 | accented spelling 1,694 vs 199 |
-| `verliess` | `verlassen` | 199 | accented spelling 3,503 vs 199 |
-| `gabe` | `geben` | 198 | accented spelling 7,483 vs 198 |
-| `blosse` | `bloß` | 196 | accented spelling 2,028 vs 196 |
-| `Fussboden` | `Fußboden` | 192 | accented spelling 3,985 vs 192 |
-| `zusaetzlich` | `zusätzlich` | 192 | accented spelling 203,159 vs 192 |
-| `zusatzlich` | `zusätzlich` | 190 | accented spelling 203,159 vs 190 |
-| `Buchner` | `Büchner` | 190 | accented spelling 1,046 vs 190 |
-| `Schoner` | `schön` | 188 | accented spelling 20,704 vs 188 |
+| `SPO` | `SPÖ` | 255 | accented spelling 4,804 vs 255 |
+| `frueh` | `früh` | 250 | accented spelling 69,830 vs 250 |
+| `Gmund` | `Gmünd` | 248 | accented spelling 1,802 vs 248 |
+| `daruber` | `darüber` | 247 | accented spelling 256,029 vs 247 |
+| `schmeissen` | `schmeißen` | 240 | accented spelling 3,580 vs 240 |
+| `Goetz` | `Götz` | 240 | accented spelling 3,308 vs 240 |
+| `Lugner` | `Lügner` | 239 | accented spelling 2,115 vs 239 |
+| `weissem` | `weiß` | 236 | accented spelling 2,777 vs 236 |
+| `walzen` | `wälzen` | 235 | accented spelling 1,465 vs 235 |
+| `Verstoss` | `Verstoß` | 235 | accented spelling 13,878 vs 235 |
+| `Preussen` | `Preußen` | 232 | accented spelling 4,438 vs 232 |
+| `Aussenpolitik` | `Außenpolitik` | 232 | accented spelling 4,431 vs 232 |
+| `Massstab` | `Maßstab` | 228 | accented spelling 12,318 vs 228 |
+| `Grosseltern` | `Großeltern` | 227 | accented spelling 6,881 vs 227 |
+| `Kraemer` | `Krämer` | 220 | accented spelling 1,863 vs 220 |
+| `Weisser` | `weiß` | 219 | accented spelling 5,448 vs 219 |
+| `aehnlich` | `ähnlich` | 219 | accented spelling 112,021 vs 219 |
+| `Blaser` | `Bläser` | 216 | accented spelling 1,283 vs 216 |
+| `Kruger` | `Krüger` | 212 | accented spelling 3,973 vs 212 |
+| `Grossraum` | `Großraum` | 210 | accented spelling 4,677 vs 210 |
+| `sassen` | `sitzen` | 208 | accented spelling 3,041 vs 208 |
+| `Strassburg` | `Straßburg` | 207 | accented spelling 3,533 vs 207 |
+| `Anstoss` | `Anstoß` | 206 | accented spelling 3,747 vs 206 |
+| `Erschliessung` | `Erschließung` | 206 | accented spelling 3,633 vs 206 |
+| `erschliessen` | `erschließen` | 205 | accented spelling 9,009 vs 205 |
+| `Fussballspiel` | `Fußballspiel` | 205 | accented spelling 2,443 vs 205 |
+| `zusatzlich` | `zusätzlich` | 204 | accented spelling 203,190 vs 204 |
+| `Grossvater` | `Großvater` | 204 | accented spelling 5,240 vs 204 |
+| `fahig` | `fähig` | 201 | accented spelling 6,992 vs 201 |
+| `verliess` | `verlassen` | 201 | accented spelling 3,507 vs 201 |
+| `zusaetzlich` | `zusätzlich` | 195 | accented spelling 203,190 vs 195 |
+| `uebrigens` | `übrigens` | 194 | accented spelling 79,828 vs 194 |
+| `Buchner` | `Büchner` | 192 | accented spelling 1,046 vs 192 |
+| `Fussboden` | `Fußboden` | 191 | accented spelling 3,926 vs 191 |
+| `naechst` | `nächst` | 190 | accented spelling 167,748 vs 190 |
+| `Schoner` | `schön` | 189 | accented spelling 20,708 vs 189 |
+| `Aussenseiter` | `Außenseiter` | 189 | accented spelling 2,813 vs 189 |
+| `massgeschneiderte` | `maßgeschneidert` | 188 | accented spelling 3,949 vs 188 |
 | `Grossstadt` | `Großstadt` | 186 | accented spelling 8,318 vs 186 |
 | `BADER` | `Bad` | 183 | accented spelling 2,936 vs 183 |
-| `Worth` | `Wörth` | 182 | accented spelling 1,677 vs 182 |
-| `Ara` | `Ära` | 182 | accented spelling 6,242 vs 182 |
-| `koennt` | `können` | 182 | accented spelling 55,166 vs 182 |
-| `Strassenbahn` | `Straßenbahn` | 180 | accented spelling 5,253 vs 180 |
-| `Fussweg` | `Fußweg` | 178 | accented spelling 3,514 vs 178 |
-| `Wolfe` | `Wolf` | 177 | accented spelling 2,248 vs 177 |
-| `Walder` | `Wald` | 176 | accented spelling 4,948 vs 176 |
-| `weisser` | `weiß` | 173 | accented spelling 5,466 vs 173 |
-| `Aussenseiter` | `Außenseiter` | 172 | accented spelling 2,706 vs 172 |
-| `Spielspass` | `Spielspaß` | 171 | accented spelling 3,422 vs 171 |
-| `Duster` | `düster` | 171 | accented spelling 5,731 vs 171 |
-| `ARA` | `Ära` | 170 | accented spelling 6,242 vs 170 |
-| `wuerden` | `werden` | 169 | accented spelling 62,603 vs 169 |
-| `zugange` | `Zugang` | 169 | accented spelling 1,676 vs 169 |
-| `anzuschliessen` | `anschließen` | 168 | accented spelling 1,150 vs 168 |
-| `Topfen` | `Topf` | 165 | accented spelling 838 vs 165 |
-| `Fussbodenheizung` | `Fußbodenheizung` | 165 | accented spelling 3,877 vs 165 |
-| `Verschleiss` | `Verschleiß` | 164 | accented spelling 4,461 vs 164 |
-| `Rachen` | `rächen` | 164 | accented spelling 1,181 vs 164 |
-| `Aussenseite` | `Außenseite` | 163 | accented spelling 2,931 vs 163 |
-| `lad` | `läd` | 163 | accented spelling 818 vs 163 |
-| `verliessen` | `verlassen` | 160 | accented spelling 1,601 vs 160 |
+| `Worth` | `Wörth` | 182 | accented spelling 1,676 vs 182 |
+| `Fussweg` | `Fußweg` | 181 | accented spelling 3,514 vs 181 |
+| `Strassenbahn` | `Straßenbahn` | 180 | accented spelling 5,255 vs 180 |
+| `Fuller` | `Füller` | 176 | accented spelling 1,247 vs 176 |
+| `voellig` | `völlig` | 175 | accented spelling 100,739 vs 175 |
+| `ARA` | `Ära` | 174 | accented spelling 6,243 vs 174 |
+| `offnen` | `öffnen` | 173 | accented spelling 114,238 vs 173 |
+| `fruh` | `früh` | 173 | accented spelling 69,830 vs 173 |
+| `Kalter` | `kalt` | 173 | accented spelling 1,275 vs 173 |
+| `Spiess` | `Spieß` | 172 | accented spelling 1,767 vs 172 |
+| `Ara` | `Ära` | 171 | accented spelling 6,243 vs 171 |
+| `zugange` | `Zugang` | 170 | accented spelling 1,676 vs 170 |
+| `mittelgross` | `mittelgroß` | 168 | accented spelling 3,540 vs 168 |
+| `Duster` | `düster` | 167 | accented spelling 5,765 vs 167 |
+| `Daemon` | `Dämon` | 167 | accented spelling 3,671 vs 167 |
+| `naechsten` | `nächst` | 165 | accented spelling 101,316 vs 165 |
+| `Goebel` | `Göbel` | 165 | accented spelling 943 vs 165 |
+| `gewissermassen` | `gewissermaßen` | 164 | accented spelling 3,268 vs 164 |
+| `Fussbodenheizung` | `Fußbodenheizung` | 164 | accented spelling 3,877 vs 164 |
+| `Umfasst` | `umfassen` | 163 | accented spelling 930 vs 163 |
+| `Aussenseite` | `Außenseite` | 162 | accented spelling 2,895 vs 162 |
+| `spassig` | `spaßig` | 162 | accented spelling 1,741 vs 162 |
+| `duerfen` | `dürfen` | 160 | accented spelling 316,908 vs 160 |
 | `Oeko-Tex` | `Öko-Tex` | 159 | accented spelling 914 vs 159 |
-| `Jah` | `jäh` | 159 | accented spelling 1,000 vs 159 |
+| `Jah` | `jäh` | 159 | accented spelling 998 vs 159 |
 | `Weissensee` | `Weißensee` | 158 | accented spelling 1,048 vs 158 |
-| `Waren` | `sein` | 158 | accented spelling 27,946 vs 158 |
-| `Aussenanlage` | `Außenanlage` | 157 | accented spelling 1,633 vs 157 |
-| `Goebel` | `Göbel` | 157 | accented spelling 937 vs 157 |
-| `bader` | `Bad` | 156 | accented spelling 2,936 vs 156 |
-| `uebrigens` | `übrigens` | 156 | accented spelling 79,828 vs 156 |
+| `verliessen` | `verlassen` | 158 | accented spelling 1,596 vs 158 |
+| `tatsachlich` | `tatsächlich` | 157 | accented spelling 122,584 vs 157 |
+| `Aussenanlage` | `Außenanlage` | 157 | accented spelling 1,603 vs 157 |
+| `Hansel` | `Hänsel` | 157 | accented spelling 1,046 vs 157 |
+| `Heisst` | `heißen` | 157 | accented spelling 73,594 vs 157 |
 | `erschliesst` | `erschließen` | 156 | accented spelling 1,567 vs 156 |
+| `russ` | `Ruß` | 156 | accented spelling 1,134 vs 156 |
+| `EPU` | `EPÜ` | 155 | accented spelling 929 vs 155 |
 | `gespurt` | `spüren` | 155 | accented spelling 1,179 vs 155 |
-| `russ` | `Ruß` | 155 | accented spelling 1,134 vs 155 |
-| `spassig` | `spaßig` | 154 | accented spelling 1,693 vs 154 |
-| `gewissermassen` | `gewissermaßen` | 154 | accented spelling 3,200 vs 154 |
 | `Weissrussland` | `Weißrussland` | 154 | accented spelling 2,003 vs 154 |
-| `Muench` | `Münch` | 153 | accented spelling 1,190 vs 153 |
-| `Hansel` | `Hänsel` | 153 | accented spelling 1,052 vs 153 |
-| `Geniesse` | `genießen` | 151 | accented spelling 3,809 vs 151 |
-| `Grunwald` | `Grünwald` | 150 | accented spelling 1,044 vs 150 |
+| `Grunwald` | `Grünwald` | 153 | accented spelling 1,057 vs 153 |
+| `anzuschliessen` | `anschließen` | 153 | accented spelling 982 vs 153 |
+| `Wolfe` | `Wolf` | 153 | accented spelling 2,248 vs 153 |
+| `Joerg` | `Jörg` | 148 | accented spelling 15,919 vs 148 |
+| `Menus` | `Menü` | 147 | accented spelling 2,614 vs 147 |
 | `Strassenrand` | `Straßenrand` | 146 | accented spelling 2,243 vs 146 |
-| `heisst` | `heißen` | 145 | accented spelling 73,587 vs 145 |
-| `Joerg` | `Jörg` | 145 | accented spelling 16,655 vs 145 |
-| `Fussballfan` | `Fußballfan` | 144 | accented spelling 1,443 vs 144 |
-| `hoeher` | `hoch` | 144 | accented spelling 26,456 vs 144 |
-| `naemlich` | `nämlich` | 144 | accented spelling 93,195 vs 144 |
-| `tatsaechlich` | `tatsächlich` | 143 | accented spelling 122,579 vs 143 |
-| `Weissgold` | `Weißgold` | 140 | accented spelling 965 vs 140 |
-| `anschliessender` | `anschließend` | 139 | accented spelling 1,748 vs 139 |
-| `fande` | `finden` | 139 | accented spelling 1,774 vs 139 |
-| `Grosskonzern` | `Großkonzern` | 138 | accented spelling 1,014 vs 138 |
-| `Wurmer` | `Wurm` | 138 | accented spelling 2,730 vs 138 |
-| `Laufer` | `Läufer` | 137 | accented spelling 8,180 vs 137 |
-| `Anlasse` | `Anlass` | 136 | accented spelling 3,860 vs 136 |
-| `Grossprojekt` | `Großprojekt` | 136 | accented spelling 1,755 vs 136 |
-| `waeren` | `sein` | 136 | accented spelling 27,946 vs 136 |
-| `Wachter` | `Wächter` | 135 | accented spelling 3,445 vs 135 |
-| `EPU` | `EPÜ` | 134 | accented spelling 929 vs 134 |
-| `Beschlage` | `Beschlag` | 133 | accented spelling 836 vs 133 |
-| `tatsachlich` | `tatsächlich` | 133 | accented spelling 122,579 vs 133 |
-| `anschliessendem` | `anschließend` | 133 | accented spelling 1,128 vs 133 |
+| `Fussballfan` | `Fußballfan` | 145 | accented spelling 1,716 vs 145 |
+| `naemlich` | `nämlich` | 145 | accented spelling 93,205 vs 145 |
+| `tatsaechlich` | `tatsächlich` | 143 | accented spelling 122,584 vs 143 |
+| `Dune` | `Düne` | 143 | accented spelling 2,534 vs 143 |
+| `Weissgold` | `Weißgold` | 140 | accented spelling 963 vs 140 |
+| `funf` | `fünf` | 140 | accented spelling 354,798 vs 140 |
+| `Wurmer` | `Wurm` | 139 | accented spelling 2,730 vs 139 |
+| `Laufer` | `Läufer` | 138 | accented spelling 9,045 vs 138 |
+| `hinreissen` | `hinreißen` | 137 | accented spelling 2,458 vs 137 |
+| `Grossprojekt` | `Großprojekt` | 136 | accented spelling 1,756 vs 136 |
+| `fande` | `finden` | 136 | accented spelling 1,789 vs 136 |
+| `Graber` | `Grab` | 135 | accented spelling 2,098 vs 135 |
+| `Wachter` | `Wächter` | 135 | accented spelling 3,509 vs 135 |
+| `Moerser` | `Mörser` | 134 | accented spelling 1,212 vs 134 |
+| `aussenpolitisch` | `außenpolitisch` | 134 | accented spelling 974 vs 134 |
+| `Beschlage` | `Beschlag` | 132 | accented spelling 836 vs 132 |
 | `Oekonomie` | `Ökonomie` | 132 | accented spelling 5,198 vs 132 |
-| `Menus` | `Menü` | 132 | accented spelling 2,614 vs 132 |
-| `haufig` | `häufig` | 131 | accented spelling 153,011 vs 131 |
-| `hinreissen` | `hinreißen` | 131 | accented spelling 1,407 vs 131 |
-| `gunther` | `Günther` | 131 | accented spelling 8,814 vs 131 |
-| `Foerster` | `Förster` | 131 | accented spelling 2,544 vs 131 |
-| `Grossunternehmen` | `Großunternehmen` | 130 | accented spelling 1,919 vs 130 |
+| `Walder` | `Wald` | 132 | accented spelling 4,949 vs 132 |
+| `Mohren` | `Möhre` | 131 | accented spelling 1,769 vs 131 |
+| `dune` | `Düne` | 130 | accented spelling 2,534 vs 130 |
 | `Fussball-Weltmeisterschaft` | `Fußball-Weltmeisterschaft` | 130 | accented spelling 1,600 vs 130 |
-| `Grusskarte` | `Grußkarte` | 130 | accented spelling 1,682 vs 130 |
-| `fruh` | `früh` | 129 | accented spelling 70,206 vs 129 |
-| `Graber` | `Gräber` | 129 | accented spelling 2,099 vs 129 |
-| `verhangen` | `verhängen` | 129 | accented spelling 4,123 vs 129 |
-| `fundig` | `fündig` | 128 | accented spelling 10,998 vs 128 |
-| `aussenpolitisch` | `außenpolitisch` | 128 | accented spelling 974 vs 128 |
-| `Unfalle` | `Unfall` | 126 | accented spelling 3,759 vs 126 |
-| `Moerser` | `Mörser` | 125 | accented spelling 1,212 vs 125 |
-| `topfen` | `Topf` | 124 | accented spelling 838 vs 124 |
+| `haufig` | `häufig` | 129 | accented spelling 153,018 vs 129 |
+| `Schliesse` | `schließen` | 129 | accented spelling 1,693 vs 129 |
+| `koennt` | `können` | 129 | accented spelling 55,178 vs 129 |
+| `Grossunternehmen` | `Großunternehmen` | 128 | accented spelling 1,921 vs 128 |
+| `Grusskarte` | `Grußkarte` | 128 | accented spelling 1,707 vs 128 |
+| `beschworen` | `beschwören` | 128 | accented spelling 2,158 vs 128 |
+| `Foerster` | `Förster` | 127 | accented spelling 2,575 vs 127 |
+| `masslos` | `maßlos` | 126 | accented spelling 1,163 vs 126 |
+| `verhangen` | `verhängen` | 126 | accented spelling 4,097 vs 126 |
+| `haetten` | `haben` | 124 | accented spelling 39,873 vs 124 |
+| `Juerg` | `Jürg` | 124 | accented spelling 1,652 vs 124 |
 | `Massgabe` | `Maßgabe` | 124 | accented spelling 6,824 vs 124 |
 | `Fussball-WM` | `Fußball-WM` | 123 | accented spelling 2,192 vs 123 |
+| `Aussenministerium` | `Außenministerium` | 123 | accented spelling 1,961 vs 123 |
 | `Debutalbum` | `Debütalbum` | 123 | accented spelling 1,950 vs 123 |
-| `Fleiss` | `Fleiß` | 123 | accented spelling 2,202 vs 123 |
-| `Freistoss` | `Freistoß` | 122 | accented spelling 2,901 vs 122 |
-| `offnen` | `öffnen` | 122 | accented spelling 118,270 vs 122 |
-| `Kammerer` | `Kämmerer` | 121 | accented spelling 790 vs 121 |
-| `Fahrspass` | `Fahrspaß` | 121 | accented spelling 2,358 vs 121 |
-| `Fussmatte` | `Fußmatte` | 120 | accented spelling 949 vs 120 |
-| `antragen` | `Antrag` | 119 | accented spelling 1,269 vs 119 |
+| `Fleiss` | `Fleiß` | 123 | accented spelling 2,203 vs 123 |
+| `Freistoss` | `Freistoß` | 122 | accented spelling 3,008 vs 122 |
+| `fundig` | `fündig` | 121 | accented spelling 10,996 vs 121 |
+| `Fussmatte` | `Fußmatte` | 121 | accented spelling 966 vs 121 |
 | `Aussenwelt` | `Außenwelt` | 119 | accented spelling 2,124 vs 119 |
-| `Aussenministerium` | `Außenministerium` | 117 | accented spelling 1,961 vs 117 |
-| `mitreissen` | `mitreißen` | 117 | accented spelling 2,023 vs 117 |
-| `Geissler` | `Geißler` | 115 | accented spelling 794 vs 115 |
-| `Strassenseite` | `Straßenseite` | 112 | accented spelling 1,861 vs 112 |
-| `Koehler` | `Köhler` | 112 | accented spelling 3,870 vs 112 |
-| `koennten` | `können` | 112 | accented spelling 49,157 vs 112 |
-| `Proll` | `Pröll` | 112 | accented spelling 738 vs 112 |
+| `nachst` | `nächst` | 118 | accented spelling 167,748 vs 118 |
+| `koennten` | `können` | 118 | accented spelling 49,171 vs 118 |
+| `antragen` | `Antrag` | 117 | accented spelling 1,269 vs 117 |
+| `Sosse` | `Soße` | 115 | accented spelling 5,210 vs 115 |
+| `Preuss` | `Preuß` | 115 | accented spelling 680 vs 115 |
+| `Koehler` | `Köhler` | 114 | accented spelling 3,861 vs 114 |
+| `Bahnhofstrasse` | `Bahnhofstraße` | 114 | accented spelling 2,595 vs 114 |
+| `Geissler` | `Geißler` | 113 | accented spelling 794 vs 113 |
+| `Grues` | `Gruß` | 113 | accented spelling 1,590 vs 113 |
 | `Aussenspiegel` | `Außenspiegel` | 112 | accented spelling 1,540 vs 112 |
-| `stiessen` | `stoßen` | 111 | accented spelling 977 vs 111 |
-| `Tucher` | `Tuch` | 111 | accented spelling 2,018 vs 111 |
-| `Juerg` | `Jürg` | 111 | accented spelling 1,661 vs 111 |
-| `weisses` | `weiß` | 110 | accented spelling 3,272 vs 110 |
-| `Lunette` | `Lünette` | 110 | accented spelling 805 vs 110 |
-| `masslos` | `maßlos` | 109 | accented spelling 1,173 vs 109 |
-| `besass` | `besitzen` | 109 | accented spelling 1,831 vs 109 |
-| `Umfasst` | `umfassen` | 107 | accented spelling 934 vs 107 |
-| `dufte` | `Duft` | 106 | accented spelling 2,370 vs 106 |
-| `riesengross` | `riesengroß` | 105 | accented spelling 1,802 vs 105 |
-| `Preuss` | `Preuß` | 105 | accented spelling 690 vs 105 |
-| `Lad` | `läd` | 104 | accented spelling 818 vs 104 |
-| `Fussballverein` | `Fußballverein` | 102 | accented spelling 1,503 vs 102 |
+| `zahnen` | `Zahn` | 112 | accented spelling 2,866 vs 112 |
+| `Lunette` | `Lünette` | 112 | accented spelling 796 vs 112 |
+| `besass` | `besitzen` | 110 | accented spelling 1,832 vs 110 |
+| `Islander` | `Isländer` | 110 | accented spelling 759 vs 110 |
+| `Strassenseite` | `Straßenseite` | 109 | accented spelling 1,861 vs 109 |
+| `gemutlich` | `gemütlich` | 109 | accented spelling 41,437 vs 109 |
+| `topfen` | `Topf` | 109 | accented spelling 838 vs 109 |
+| `samtlich` | `sämtlich` | 108 | accented spelling 35,474 vs 108 |
+| `stiessen` | `stoßen` | 108 | accented spelling 852 vs 108 |
+| `nutzlich` | `nützlich` | 107 | accented spelling 26,603 vs 107 |
+| `Tucher` | `Tuch` | 107 | accented spelling 2,018 vs 107 |
+| `Proll` | `Pröll` | 106 | accented spelling 731 vs 106 |
+| `riesengross` | `riesengroß` | 105 | accented spelling 1,805 vs 105 |
+| `Verfuge` | `verfügen` | 103 | accented spelling 832 vs 103 |
 | `Aussentemperatur` | `Außentemperatur` | 102 | accented spelling 1,613 vs 102 |
-| `Ausmasse` | `Ausmaß` | 101 | accented spelling 927 vs 101 |
-| `Aussenwand` | `Außenwand` | 100 | accented spelling 1,770 vs 100 |
-| `ahnlich` | `ähnlich` | 99 | accented spelling 112,017 vs 99 |
-| `Fussabdruck` | `Fußabdruck` | 99 | accented spelling 1,445 vs 99 |
-| `Fussballplatz` | `Fußballplatz` | 99 | accented spelling 1,310 vs 99 |
+| `Fussballverein` | `Fußballverein` | 101 | accented spelling 1,505 vs 101 |
+| `Ausmasse` | `Ausmaß` | 101 | accented spelling 928 vs 101 |
+| `ahnlich` | `ähnlich` | 100 | accented spelling 112,021 vs 100 |
+| `schoenen` | `schön` | 100 | accented spelling 45,731 vs 100 |
+| `Fussabdruck` | `Fußabdruck` | 99 | accented spelling 1,446 vs 99 |
+| `Fussballplatz` | `Fußballplatz` | 99 | accented spelling 1,311 vs 99 |
 | `Dorfer` | `Dorf` | 99 | accented spelling 3,943 vs 99 |
-| `aufklaren` | `aufklären` | 98 | accented spelling 9,434 vs 98 |
-| `Fussballverband` | `Fußballverband` | 98 | accented spelling 879 vs 98 |
-| `rachen` | `rächen` | 97 | accented spelling 1,181 vs 97 |
-| `Krueger` | `Krüger` | 97 | accented spelling 3,977 vs 97 |
+| `haschen` | `Häschen` | 98 | accented spelling 934 vs 98 |
+| `Aussenwand` | `Außenwand` | 98 | accented spelling 1,770 vs 98 |
+| `abschliessbar` | `abschließbar` | 97 | accented spelling 1,504 vs 97 |
+| `abreissen` | `abreißen` | 97 | accented spelling 4,651 vs 97 |
+| `sund` | `Sünde` | 97 | accented spelling 493 vs 97 |
+| `Fussmarsch` | `Fußmarsch` | 97 | accented spelling 914 vs 97 |
+| `Strassenbau` | `Straßenbau` | 97 | accented spelling 1,932 vs 97 |
+| `Traumen` | `träumen` | 97 | accented spelling 22,252 vs 97 |
+| `Krueger` | `Krüger` | 97 | accented spelling 3,973 vs 97 |
 | `Taufer` | `Täufer` | 97 | accented spelling 927 vs 97 |
-| `behalt` | `behalten` | 96 | accented spelling 4,069 vs 96 |
-| `Moeller` | `Möller` | 95 | accented spelling 2,648 vs 95 |
-| `abgiessen` | `abgießen` | 94 | accented spelling 2,094 vs 94 |
-| `grossformatig` | `großformatig` | 94 | accented spelling 1,248 vs 94 |
-| `Fuhre` | `führen` | 93 | accented spelling 3,248 vs 93 |
-| `Kuch` | `küch` | 93 | accented spelling 859 vs 93 |
-| `Ruediger` | `Rüdiger` | 93 | accented spelling 4,531 vs 93 |
+| `Graef` | `Graf` | 97 | accented spelling 767 vs 97 |
+| `grossformatig` | `großformatig` | 96 | accented spelling 1,298 vs 96 |
+| `zerreissen` | `zerreißen` | 95 | accented spelling 2,377 vs 95 |
+| `Fussballstadion` | `Fußballstadion` | 95 | accented spelling 824 vs 95 |
+| `Moeller` | `Möller` | 94 | accented spelling 2,646 vs 94 |
+| `haeufig` | `häufig` | 93 | accented spelling 153,018 vs 93 |
+| `Thur` | `Tür` | 93 | accented spelling 537 vs 93 |
+| `Boehm` | `Böhm` | 93 | accented spelling 2,196 vs 93 |
+| `Ruediger` | `Rüdiger` | 93 | accented spelling 4,525 vs 93 |
 | `Trummer` | `Trümmer` | 92 | accented spelling 1,764 vs 92 |
-| `Boehm` | `Böhm` | 92 | accented spelling 2,196 vs 92 |
-| `Odem` | `Ödem` | 91 | accented spelling 692 vs 91 |
-| `aussergerichtlich` | `außergerichtlich` | 91 | accented spelling 3,378 vs 91 |
+| `aussergerichtlich` | `außergerichtlich` | 92 | accented spelling 3,375 vs 92 |
 | `AUSSCHLIESSLICHER` | `ausschließlich` | 90 | accented spelling 789 vs 90 |
-| `Munch` | `Münch` | 90 | accented spelling 1,190 vs 90 |
-| `Jager` | `Jäger` | 90 | accented spelling 12,184 vs 90 |
-| `Fusspfleg` | `Fußpfleg` | 90 | accented spelling 574 vs 90 |
-| `haeufig` | `häufig` | 90 | accented spelling 153,011 vs 90 |
-| `Badespass` | `Badespaß` | 89 | accented spelling 1,078 vs 89 |
-| `Fussmarsch` | `Fußmarsch` | 88 | accented spelling 884 vs 88 |
-| `ploetzlich` | `plötzlich` | 88 | accented spelling 60,277 vs 88 |
-| `Vertrage` | `Vertrag` | 88 | accented spelling 9,403 vs 88 |
-| `Strassenbau` | `Straßenbau` | 88 | accented spelling 1,861 vs 88 |
-| `Meisse` | `Meiße` | 88 | accented spelling 921 vs 88 |
-| `fon` | `fönen` | 87 | accented spelling 1,498 vs 87 |
-| `Floss` | `fließen` | 87 | accented spelling 500 vs 87 |
-| `Fussnote` | `Fußnote` | 86 | accented spelling 1,425 vs 86 |
-| `ware` | `sein` | 85 | accented spelling 144,636 vs 85 |
-| `Ausstoss` | `Ausstoß` | 85 | accented spelling 1,428 vs 85 |
-| `statte` | `Stätte` | 85 | accented spelling 3,043 vs 85 |
-| `Menupunkt` | `Menüpunkt` | 85 | accented spelling 5,724 vs 85 |
-| `Ausserirdisch` | `außerirdisch` | 85 | accented spelling 1,581 vs 85 |
-| `abschliessbar` | `abschließbar` | 84 | accented spelling 1,445 vs 84 |
-| `Strassennetz` | `Straßennetz` | 83 | accented spelling 1,792 vs 83 |
-| `MUSS#Neut` | `müssen` | 82 | accented spelling 23,618 vs 82 |
-| `Spassfaktor` | `Spaßfaktor` | 82 | accented spelling 1,068 vs 82 |
-| `ausserirdisch` | `außerirdisch` | 82 | accented spelling 1,581 vs 82 |
-| `verschliessbar` | `verschließbar` | 82 | accented spelling 1,097 vs 82 |
-| `Gaertner` | `Gärtner` | 82 | accented spelling 6,048 vs 82 |
-| `ODP` | `ÖDP` | 82 | accented spelling 492 vs 82 |
-| `hinterliess` | `hinterlassen` | 81 | accented spelling 1,048 vs 81 |
-| `PASST` | `passen` | 81 | accented spelling 1,346 vs 81 |
-| `samtliche` | `sämtlich` | 80 | accented spelling 26,556 vs 80 |
+| `geheissen` | `heißen` | 90 | accented spelling 748 vs 90 |
+| `Fusspflege` | `Fußpflege` | 90 | accented spelling 1,400 vs 90 |
+| `Mucke` | `Mücke` | 89 | accented spelling 2,735 vs 89 |
+| `Sund` | `Sünde` | 89 | accented spelling 493 vs 89 |
+| `fon` | `föhnen` | 89 | accented spelling 1,498 vs 89 |
+| `Grosskonzern` | `Großkonzern` | 87 | accented spelling 965 vs 87 |
+| `Fussnote` | `Fußnote` | 87 | accented spelling 1,408 vs 87 |
+| `Weissen` | `weiß` | 86 | accented spelling 15,951 vs 86 |
+| `berat` | `beraten` | 85 | accented spelling 5,856 vs 85 |
+| `Menupunkt` | `Menüpunkt` | 85 | accented spelling 5,730 vs 85 |
+| `Jager` | `Jäger` | 84 | accented spelling 12,419 vs 84 |
+| `Kuch` | `Küche` | 84 | accented spelling 837 vs 84 |
+| `verschliessbar` | `verschließbar` | 84 | accented spelling 1,155 vs 84 |
+| `fuenf` | `fünf` | 84 | accented spelling 354,798 vs 84 |
+| `Strassennetz` | `Straßennetz` | 83 | accented spelling 1,796 vs 83 |
+| `ploetzlich` | `plötzlich` | 83 | accented spelling 60,283 vs 83 |
+| `Ausstoss` | `Ausstoß` | 83 | accented spelling 1,428 vs 83 |
+| `gemuetlich` | `gemütlich` | 83 | accented spelling 41,437 vs 83 |
+| `Gaertner` | `Gärtner` | 83 | accented spelling 6,220 vs 83 |
+| `Drucken` | `drücken` | 83 | accented spelling 49,751 vs 83 |
+| `vergass` | `vergessen` | 83 | accented spelling 828 vs 83 |
+| `hinterliess` | `hinterlassen` | 82 | accented spelling 1,049 vs 82 |
+| `Spassfaktor` | `Spaßfaktor` | 82 | accented spelling 1,072 vs 82 |
+| `ODP` | `ÖDP` | 82 | accented spelling 482 vs 82 |
+| `Backer` | `Bäcker` | 82 | accented spelling 5,785 vs 82 |
+| `Tischfussball` | `Tischfußball` | 81 | accented spelling 433 vs 81 |
+| `unabhaengig` | `unabhängig` | 81 | accented spelling 74,680 vs 81 |
+| `mitreissen` | `mitreißen` | 81 | accented spelling 3,136 vs 81 |
+| `PASST` | `passen` | 81 | accented spelling 1,329 vs 81 |
 | `verrat` | `verraten` | 80 | accented spelling 5,720 vs 80 |
-| `Zuschlage` | `Zuschlag` | 80 | accented spelling 1,339 vs 80 |
-| `entschliessen` | `entschließen` | 80 | accented spelling 2,803 vs 80 |
-| `haschen` | `Häsch` | 80 | accented spelling 444 vs 80 |
-| `Tischfussball` | `Tischfußball` | 80 | accented spelling 433 vs 80 |
+| `hiessen` | `heißen` | 80 | accented spelling 562 vs 80 |
 | `selbstverstaendlich` | `selbstverständlich` | 80 | accented spelling 74,679 vs 80 |
-| `Hauptstrasse` | `Hauptstraße` | 80 | accented spelling 6,523 vs 80 |
-| `unabhaengig` | `unabhängig` | 80 | accented spelling 74,170 vs 80 |
-| `Linkshand` | `Linkshänd` | 79 | accented spelling 474 vs 79 |
-| `Blumenstrauss` | `Blumenstrauß` | 78 | accented spelling 1,736 vs 78 |
-| `lastig` | `lästig` | 78 | accented spelling 7,000 vs 78 |
-| `hiessen` | `heißen` | 78 | accented spelling 562 vs 78 |
-| `wuenschen` | `wünschen` | 78 | accented spelling 145,435 vs 78 |
-| `Mohring` | `Möhring` | 78 | accented spelling 444 vs 78 |
-| `Statte` | `Stätte` | 77 | accented spelling 3,043 vs 77 |
-| `aelter` | `alt` | 77 | accented spelling 9,446 vs 77 |
-| `tanze` | `Tanz` | 76 | accented spelling 1,171 vs 76 |
-| `Graeber` | `Gräber` | 75 | accented spelling 2,099 vs 75 |
-| `LASS` | `lassen` | 75 | accented spelling 1,522 vs 75 |
+| `Fus` | `Fuß` | 78 | accented spelling 867 vs 78 |
+| `entschliessen` | `entschließen` | 78 | accented spelling 4,797 vs 78 |
+| `Blumenstrauss` | `Blumenstrauß` | 78 | accented spelling 1,735 vs 78 |
+| `aelter` | `alt` | 78 | accented spelling 9,451 vs 78 |
+| `Mohring` | `Möhring` | 78 | accented spelling 463 vs 78 |
+| `ausserirdisch` | `außerirdisch` | 77 | accented spelling 1,473 vs 77 |
+| `lastig` | `lästig` | 76 | accented spelling 6,996 vs 76 |
+| `spriessen` | `sprießen` | 76 | accented spelling 1,325 vs 76 |
+| `mocht` | `möchten` | 76 | accented spelling 600 vs 76 |
+| `LASS` | `lassen` | 75 | accented spelling 1,548 vs 75 |
 | `Geniesst` | `genießen` | 75 | accented spelling 6,733 vs 75 |
-| `erfasst` | `erfassen` | 74 | accented spelling 468 vs 74 |
-| `Heisst` | `heißen` | 74 | accented spelling 73,587 vs 74 |
-| `zahnen` | `Zahn` | 74 | accented spelling 2,866 vs 74 |
-| `Fussballstadion` | `Fußballstadion` | 74 | accented spelling 699 vs 74 |
-| `Rander` | `Rand` | 74 | accented spelling 1,751 vs 74 |
-| `namlich` | `nämlich` | 73 | accented spelling 93,195 vs 73 |
-| `zellular` | `zellulär` | 73 | accented spelling 438 vs 73 |
-| `verschliesst` | `verschließen` | 73 | accented spelling 665 vs 73 |
-| `range` | `Rang` | 73 | accented spelling 675 vs 73 |
+| `Roeder` | `Röder` | 74 | accented spelling 480 vs 74 |
+| `Zuschlage` | `Zuschlag` | 73 | accented spelling 1,339 vs 73 |
+| `namlich` | `nämlich` | 73 | accented spelling 93,205 vs 73 |
+| `Massnahmenpaket` | `Maßnahmenpaket` | 73 | accented spelling 688 vs 73 |
+| `zellular` | `zellulär` | 73 | accented spelling 486 vs 73 |
+| `hoeher` | `hoch` | 73 | accented spelling 26,456 vs 73 |
+| `gunther` | `Günther` | 73 | accented spelling 8,814 vs 73 |
 | `Bussgeld` | `Bußgeld` | 73 | accented spelling 4,401 vs 73 |
-| `Fluechtling` | `Flüchtling` | 73 | accented spelling 25,761 vs 73 |
-| `Neustadter` | `Neustädter` | 72 | accented spelling 947 vs 72 |
-| `Gebusch` | `Gebüsch` | 72 | accented spelling 1,197 vs 72 |
-| `Drucken` | `drücken` | 72 | accented spelling 48,434 vs 72 |
-| `Ganzkoerpermassage` | `Ganzkörpermassage` | 72 | accented spelling 618 vs 72 |
+| `abzuglich` | `abzüglich` | 72 | accented spelling 2,690 vs 72 |
+| `Graeber` | `Grab` | 72 | accented spelling 2,098 vs 72 |
+| `Standfuss` | `Standfuß` | 72 | accented spelling 1,793 vs 72 |
+| `Neustadter` | `Neustädter` | 72 | accented spelling 995 vs 72 |
+| `verschliesst` | `verschließen` | 72 | accented spelling 665 vs 72 |
+| `gangen` | `Gang` | 72 | accented spelling 1,023 vs 72 |
+| `Grossmacht` | `Großmacht` | 72 | accented spelling 741 vs 72 |
+| `Jorg` | `Jörg` | 72 | accented spelling 15,919 vs 72 |
+| `Aussenpool` | `Außenpool` | 72 | accented spelling 2,364 vs 72 |
+| `ermoeglicht` | `ermöglichen` | 72 | accented spelling 51,980 vs 72 |
+| `Aussendienstmitarbeiter` | `Außendienstmitarbeiter` | 72 | accented spelling 1,064 vs 72 |
+| `Ganzkoerpermassage` | `Ganzkörpermassage` | 72 | accented spelling 620 vs 72 |
 | `Grafe` | `Gräfe` | 71 | accented spelling 432 vs 71 |
-| `grundsaetzlich` | `grundsätzlich` | 71 | accented spelling 86,688 vs 71 |
-| `spriessen` | `sprießen` | 71 | accented spelling 1,337 vs 71 |
-| `Mariae` | `Maria` | 71 | accented spelling 464 vs 71 |
-| `Huter` | `Hüter` | 71 | accented spelling 1,823 vs 71 |
-| `ermoeglicht` | `ermöglichen` | 71 | accented spelling 51,979 vs 71 |
-| `ruber` | `rüber` | 70 | accented spelling 4,104 vs 70 |
-| `emporen` | `empören` | 70 | accented spelling 2,336 vs 70 |
-| `Hor` | `hören` | 70 | accented spelling 1,959 vs 70 |
-| `Schroder` | `Schröder` | 70 | accented spelling 7,229 vs 70 |
-| `gegenwartig` | `gegenwärtig` | 69 | accented spelling 13,188 vs 69 |
-| `Fussballclub` | `Fußballclub` | 69 | accented spelling 425 vs 69 |
-| `Massnahmenpaket` | `Maßnahmenpaket` | 69 | accented spelling 681 vs 69 |
-| `enthalt` | `enthalten` | 69 | accented spelling 49,946 vs 69 |
-| `anschliesst` | `anschließen` | 69 | accented spelling 421 vs 69 |
-| `Aussenpool` | `Außenpool` | 69 | accented spelling 2,356 vs 69 |
-| `anhalt` | `anhalten` | 69 | accented spelling 1,265 vs 69 |
-| `massvoll` | `maßvoll` | 68 | accented spelling 525 vs 68 |
-| `Karcher` | `Kärcher` | 68 | accented spelling 1,603 vs 68 |
-| `Debut-Album` | `Debüt-Album` | 68 | accented spelling 365 vs 68 |
-| `Schiesserei` | `Schießerei` | 68 | accented spelling 1,128 vs 68 |
-| `zunaechst` | `zunächst` | 68 | accented spelling 131,571 vs 68 |
-| `Durkheim` | `Dürkheim` | 68 | accented spelling 760 vs 68 |
-| `erschiessen` | `erschießen` | 68 | accented spelling 4,456 vs 68 |
-| `scheissegal` | `scheißegal` | 67 | accented spelling 494 vs 67 |
-| `Parfumerie` | `Parfümerie` | 67 | accented spelling 1,018 vs 67 |
-| `Draeger` | `Dräger` | 67 | accented spelling 1,112 vs 67 |
-| `Aussendienstmitarbeiter` | `Außendienstmitarbeiter` | 67 | accented spelling 1,049 vs 67 |
-| `Uebernachtung` | `Übernachtung` | 67 | accented spelling 19,899 vs 67 |
-| `abzuglich` | `abzüglich` | 66 | accented spelling 2,694 vs 66 |
-| `Weissbier` | `Weißbier` | 66 | accented spelling 615 vs 66 |
-| `ueblich` | `üblich` | 66 | accented spelling 37,426 vs 66 |
-| `Fussballfeld` | `Fußballfeld` | 65 | accented spelling 584 vs 65 |
-| `vielfaltig` | `vielfältig` | 65 | accented spelling 42,791 vs 65 |
-| `aufreissen` | `aufreißen` | 65 | accented spelling 1,859 vs 65 |
-| `passt` | `passen` | 65 | accented spelling 1,346 vs 65 |
-| `fussballerisch` | `fußballerisch` | 65 | accented spelling 554 vs 65 |
-| `Grusswort` | `Grußwort` | 65 | accented spelling 2,810 vs 65 |
-| `Sunder` | `Sünder` | 65 | accented spelling 1,709 vs 65 |
-| `oeffnen` | `öffnen` | 64 | accented spelling 118,270 vs 64 |
-| `Bohm` | `Böhm` | 64 | accented spelling 2,196 vs 64 |
-| `Fussbad` | `Fußbad` | 64 | accented spelling 766 vs 64 |
-| `einschliessen` | `einschließen` | 64 | accented spelling 6,941 vs 64 |
-| `Zollner` | `Zöllner` | 64 | accented spelling 1,091 vs 64 |
+| `enthalt` | `enthalten` | 71 | accented spelling 49,887 vs 71 |
+| `Mariae` | `Maria` | 71 | accented spelling 469 vs 71 |
+| `massvoll` | `maßvoll` | 70 | accented spelling 521 vs 70 |
+| `Sunde` | `Sünde` | 70 | accented spelling 9,804 vs 70 |
+| `gegenwartig` | `gegenwärtig` | 69 | accented spelling 13,234 vs 69 |
+| `scheissegal` | `scheißegal` | 69 | accented spelling 542 vs 69 |
+| `Schiesserei` | `Schießerei` | 69 | accented spelling 1,128 vs 69 |
+| `damon` | `Dämon` | 69 | accented spelling 3,671 vs 69 |
+| `Uebernachtung` | `Übernachtung` | 69 | accented spelling 19,896 vs 69 |
+| `duerfte` | `dürfen` | 68 | accented spelling 26,043 vs 68 |
+| `Debut-Album` | `Debütalbum` | 68 | accented spelling 365 vs 68 |
+| `erschiessen` | `erschießen` | 68 | accented spelling 4,595 vs 68 |
+| `schmeiss` | `schmeißen` | 67 | accented spelling 488 vs 67 |
+| `Durkheim` | `Dürkheim` | 67 | accented spelling 760 vs 67 |
+| `Todesfalle` | `Todesfall` | 66 | accented spelling 2,144 vs 66 |
+| `Bohm` | `Böhm` | 66 | accented spelling 2,196 vs 66 |
+| `Weissbier` | `Weißbier` | 66 | accented spelling 623 vs 66 |
+| `grundsaetzlich` | `grundsätzlich` | 66 | accented spelling 86,678 vs 66 |
+| `aufreissen` | `aufreißen` | 66 | accented spelling 1,825 vs 66 |
+| `Parfumerie` | `Parfümerie` | 66 | accented spelling 1,018 vs 66 |
+| `Huter` | `Hüter` | 66 | accented spelling 1,973 vs 66 |
+| `Grusswort` | `Grußwort` | 66 | accented spelling 2,828 vs 66 |
+| `Draeger` | `Dräger` | 66 | accented spelling 1,104 vs 66 |
+| `Heisser` | `heiß` | 65 | accented spelling 2,918 vs 65 |
+| `Lammer` | `Lamm` | 65 | accented spelling 382 vs 65 |
+| `Eheschliessung` | `Eheschließung` | 64 | accented spelling 2,208 vs 64 |
+| `dufte` | `Duft` | 64 | accented spelling 2,370 vs 64 |
+| `Resumee` | `Resümee` | 64 | accented spelling 1,760 vs 64 |
+| `Praxisnahe` | `Praxisnähe` | 64 | accented spelling 422 vs 64 |
+| `Fussballclub` | `Fußballclub` | 64 | accented spelling 425 vs 64 |
+| `Fussbad` | `Fußbad` | 64 | accented spelling 767 vs 64 |
+| `zugegebenermassen` | `zugegebenermaßen` | 64 | accented spelling 1,747 vs 64 |
+| `Karcher` | `Kärcher` | 64 | accented spelling 1,636 vs 64 |
 | `praesentiert` | `präsentieren` | 64 | accented spelling 29,000 vs 64 |
-| `Dobel` | `Döbel` | 64 | accented spelling 568 vs 64 |
-| `Resumee` | `Resümee` | 63 | accented spelling 1,762 vs 63 |
-| `Waechter` | `Wächter` | 63 | accented spelling 3,445 vs 63 |
-| `Menuepunkt` | `Menüpunkt` | 63 | accented spelling 5,724 vs 63 |
-| `Aufzahlung` | `Aufzählung` | 63 | accented spelling 2,228 vs 63 |
-| `Druse` | `Drüse` | 63 | accented spelling 804 vs 63 |
-| `anschliessenden` | `anschließend` | 63 | accented spelling 3,873 vs 63 |
+| `Dobel` | `Döbel` | 64 | accented spelling 466 vs 64 |
+| `getauscht` | `täuschen` | 63 | accented spelling 1,013 vs 63 |
+| `heisst` | `heißen` | 63 | accented spelling 73,594 vs 63 |
+| `Boller` | `Böller` | 63 | accented spelling 1,011 vs 63 |
+| `Waechter` | `Wächter` | 63 | accented spelling 3,509 vs 63 |
+| `Menuepunkt` | `Menüpunkt` | 63 | accented spelling 5,730 vs 63 |
+| `Aufzahlung` | `Aufzählung` | 63 | accented spelling 2,423 vs 63 |
+| `einschliessen` | `einschließen` | 63 | accented spelling 6,977 vs 63 |
+| `ueblich` | `üblich` | 63 | accented spelling 37,443 vs 63 |
+| `Zollner` | `Zöllner` | 63 | accented spelling 1,085 vs 63 |
+| `SCHLIESSEN` | `schließen` | 63 | accented spelling 76,004 vs 63 |
 | `abschliesst` | `abschließen` | 63 | accented spelling 1,409 vs 63 |
-| `Eheschliessung` | `Eheschließung` | 63 | accented spelling 2,208 vs 63 |
-| `Boller` | `Böller` | 62 | accented spelling 1,004 vs 62 |
-| `Daruber` | `darüber` | 62 | accented spelling 256,011 vs 62 |
-| `worth` | `Wörth` | 62 | accented spelling 1,677 vs 62 |
-| `Verheissung` | `Verheißung` | 62 | accented spelling 1,627 vs 62 |
+| `wegschmeissen` | `wegschmeißen` | 62 | accented spelling 810 vs 62 |
+| `worth` | `Wörth` | 62 | accented spelling 1,676 vs 62 |
 | `Gauss` | `Gauß` | 62 | accented spelling 380 vs 62 |
-| `zugegebenermassen` | `zugegebenermaßen` | 62 | accented spelling 1,744 vs 62 |
-| `Graser` | `Gras` | 62 | accented spelling 897 vs 62 |
-| `wegschmeissen` | `wegschmeißen` | 62 | accented spelling 726 vs 62 |
-| `Tuck` | `Tück` | 62 | accented spelling 629 vs 62 |
-| `Berat` | `beraten` | 62 | accented spelling 5,865 vs 62 |
-| `Oesterreichischen` | `österreichisch` | 62 | accented spelling 12,950 vs 62 |
-| `Gruenwald` | `Grünwald` | 62 | accented spelling 1,044 vs 62 |
-| `zukunftig` | `zukünftig` | 61 | accented spelling 37,879 vs 61 |
-| `Heisser` | `heiß` | 61 | accented spelling 2,917 vs 61 |
-| `ungefaehr` | `ungefähr` | 61 | accented spelling 32,918 vs 61 |
-| `urspruenglich` | `ursprünglich` | 61 | accented spelling 49,415 vs 61 |
-| `assen` | `essen` | 61 | accented spelling 749 vs 61 |
-| `gunter` | `Günter` | 61 | accented spelling 9,395 vs 61 |
-| `Zuechter` | `Züchter` | 61 | accented spelling 4,938 vs 61 |
-| `KOEHLER` | `Köhler` | 61 | accented spelling 3,870 vs 61 |
+| `aufdrucken` | `aufdrücken` | 62 | accented spelling 805 vs 62 |
+| `Zuechter` | `Züchter` | 62 | accented spelling 5,109 vs 62 |
+| `Gruenwald` | `Grünwald` | 62 | accented spelling 1,057 vs 62 |
+| `Fussballfeld` | `Fußballfeld` | 61 | accented spelling 586 vs 61 |
+| `saemtlich` | `sämtlich` | 61 | accented spelling 35,474 vs 61 |
+| `urspruenglich` | `ursprünglich` | 61 | accented spelling 49,422 vs 61 |
+| `Gliedmasse` | `Gliedmaße` | 61 | accented spelling 983 vs 61 |
+| `oesterreichischen` | `österreichisch` | 61 | accented spelling 12,918 vs 61 |
+| `Grossbritannien` | `Großbritannien` | 61 | accented spelling 25,909 vs 61 |
+| `Schliessen` | `schließen` | 61 | accented spelling 76,004 vs 61 |
+| `KOEHLER` | `Köhler` | 61 | accented spelling 3,861 vs 61 |
+| `enthaelt` | `enthalten` | 60 | accented spelling 49,887 vs 60 |
+| `aufgiessen` | `aufgießen` | 60 | accented spelling 1,658 vs 60 |
+| `zukunftig` | `zukünftig` | 60 | accented spelling 37,879 vs 60 |
+| `Loew` | `Löw` | 60 | accented spelling 3,466 vs 60 |
+
+### Possible second spellings, not yet reviewed: 21
+
+Kept lemmas that differ only in accents, hyphens or spaces. Merge the rarer spelling, or mark it `keep` when it is a word of its own.
+
+- `schon` / `schön`
+- `nutzen` / `nützen`
+- `fallen` / `fällen`
+- `zählen` / `zahlen`
+- `fördern` / `fordern`
+- `achten` / `ächten`
+- `Bürger` / `Burger`
+- `drücken` / `drucken`
+- `verbunden` / `verbünden`
+- `Förderung` / `Forderung`
+- `Zahlung` / `Zählung`
+- `lauten` / `läuten`
+- `auslösen` / `auslosen`
+- `ausdrücken` / `ausdrucken`
+- `vertraglich` / `verträglich`
+- `Währung` / `Wahrung`
+- `auszahlen` / `auszählen`
+- `wahren` / `währen`
+- `Zähler` / `Zahler`
+- `schwul` / `schwül`
+- `Bewährung` / `Bewahrung`
 
 ### Dropped by 2+ flags: random sample of 0 of 0 in the window
 
@@ -6654,7 +7531,7 @@ Examples: `du` (59), `Tom` (329), `weiterlesen` (523), `Absatz` (566), `Casino` 
 ### Single flag, not yet reviewed: 0 (kept until reviewed)
 
 
-Reviewed decisions applied in the window: 19,298 (keep 8,665, drop 10,633); review merges: 5,601.
+Reviewed decisions applied in the window: 20,699 (keep 10,784, drop 9,915); review merges: 6,494.
 
 ## Convergence
 
@@ -6662,36 +7539,31 @@ One row per counted shard: the shards counted so far, in the order they finished
 
 | tokens | per source | mix | 5k chg | 5k shift | f@5k | 5k split | 10k chg | 10k shift | f@10k | 10k split | 20k chg | 20k shift | f@20k | 20k split | 50k chg | 50k shift | f@50k | 50k split | stop |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1,858,929 | hplt-v2-de 1,858,929 | web only | - | - | 28 | - | - | - | 12 | - | - | - | 5 | - | - | - | 2 | - | 0/3 |
-| 3,228,275 | hplt-v2-de 3,228,275 | web only | 6.4% | 112 | 49 | 15.4% | 10.2% | 297 | 20 | 23.5% | 14.6% | 885 | 8 | 33.5% | 21.3% | 3,391 | 3 | 50.2% | 0/3 |
-| 5,035,140 | hplt-v2-de 5,035,140 | web only | 6.2% | 128 | 75 | 15.4% | 8.4% | 302 | 30 | 23.5% | 12.2% | 782 | 12 | 33.5% | 17.6% | 3,269 | 4 | 50.2% | 0/3 |
-| 7,843,966 | hplt-v2-de 5,035,140, tatoeba-deu 2,808,826 | partial (lacks tatoeba-deu) | 11.1% | 398 | 103 | 15.4% | 10.2% | 687 | 40 | 23.5% | 10.1% | 1,278 | 15 | 33.5% | 9.5% | 3,267 | 5 | 50.2% | 0/3 |
-| 11,145,054 | hplt-v2-de 5,035,140, tatoeba-deu 6,109,914 | full | 7.2% | 272 | 138 | 11.4% | 7.2% | 503 | 51 | 16.0% | 7.5% | 982 | 19 | 23.9% | 8.5% | 2,506 | 5 | 38.4% | 0/3 |
-| 12,858,618 | hplt-v2-de 6,748,704, tatoeba-deu 6,109,914 | full | 3.0% | 104 | 165 | 10.2% | 3.5% | 203 | 61 | 13.8% | 5.1% | 433 | 23 | 20.8% | 8.0% | 1,692 | 7 | 34.0% | 0/3 |
-| 14,661,404 | hplt-v2-de 8,551,490, tatoeba-deu 6,109,914 | full | 2.6% | 80 | 192 | 10.2% | 3.5% | 164 | 71 | 13.8% | 4.5% | 373 | 27 | 20.8% | 7.1% | 1,457 | 8 | 34.0% | 0/3 |
-| 16,598,866 | hplt-v2-de 10,488,952, tatoeba-deu 6,109,914 | full | 2.4% | 69 | 223 | 9.0% | 3.0% | 152 | 83 | 13.2% | 4.1% | 349 | 32 | 19.3% | 6.5% | 1,294 | 9 | 30.8% | 0/3 |
-| 18,137,485 | hplt-v2-de 12,027,571, tatoeba-deu 6,109,914 | full | 1.4% | 57 | 246 | 9.0% | 2.1% | 110 | 92 | 13.2% | 3.1% | 257 | 35 | 19.3% | 4.5% | 972 | 10 | 30.8% | 0/3 |
-| 19,961,780 | hplt-v2-de 13,851,866, tatoeba-deu 6,109,914 | full | 1.5% | 44 | 273 | 8.2% | 2.0% | 94 | 102 | 12.3% | 2.8% | 224 | 39 | 17.8% | 4.4% | 956 | 12 | 28.4% | 0/3 |
-| 21,607,573 | hplt-v2-de 15,497,659, tatoeba-deu 6,109,914 | full | 2.3% | 72 | 300 | 8.2% | 2.9% | 144 | 112 | 12.3% | 3.5% | 325 | 43 | 17.8% | 4.2% | 1,014 | 13 | 28.4% | 0/3 |
-| 23,438,824 | hplt-v2-de 17,328,910, tatoeba-deu 6,109,914 | full | 1.2% | 38 | 327 | 8.6% | 1.6% | 80 | 123 | 12.3% | 2.4% | 194 | 48 | 17.5% | 3.8% | 798 | 14 | 27.2% | 0/3 |
-| 30,163,693 | hplt-v2-de 24,053,779, tatoeba-deu 6,109,914 | full | 2.7% | 75 | 427 | 7.2% | 2.9% | 147 | 161 | 10.2% | 4.3% | 336 | 63 | 15.2% | 6.7% | 1,244 | 19 | 24.1% | 0/3 |
-| 35,680,128 | hplt-v2-de 29,570,214, tatoeba-deu 6,109,914 | full | 1.6% | 44 | 509 | 6.8% | 1.9% | 90 | 193 | 9.7% | 2.8% | 225 | 75 | 14.1% | 4.8% | 852 | 22 | 22.7% | 0/3 |
-| 37,460,081 | hplt-v2-de 31,350,167, tatoeba-deu 6,109,914 | full | 0.5% | 20 | 533 | 6.1% | 0.8% | 43 | 203 | 8.6% | 1.4% | 107 | 79 | 13.3% | 1.9% | 408 | 23 | 21.3% | 0/3 |
-| 41,345,162 | hplt-v2-de 35,235,248, tatoeba-deu 6,109,914 | full | 1.0% | 24 | 590 | 6.1% | 1.3% | 55 | 225 | 8.6% | 2.0% | 143 | 88 | 12.8% | 3.0% | 585 | 26 | 20.5% | 0/3 |
-| 44,367,274 | hplt-v2-de 38,257,360, tatoeba-deu 6,109,914 | full | 0.8% | 19 | 635 | 5.7% | 0.9% | 42 | 241 | 7.9% | 1.4% | 111 | 95 | 12.1% | 2.3% | 440 | 28 | 19.8% | 0/3 |
-| 75,475,936 | hplt-v2-de 69,366,022, tatoeba-deu 6,109,914 | full | 3.0% | 68 | 1,077 | 5.2% | 3.3% | 140 | 416 | 7.4% | 4.6% | 334 | 164 | 10.5% | 7.3% | 1,195 | 48 | 16.8% | 0/3 |
-| 107,046,033 | hplt-v2-de 100,936,119, tatoeba-deu 6,109,914 | full | 1.6% | 40 | 1,542 | 4.5% | 1.9% | 81 | 596 | 6.2% | 2.6% | 200 | 235 | 9.2% | 4.3% | 757 | 69 | 14.3% | 0/3 |
-| 139,877,087 | hplt-v2-de 133,767,173, tatoeba-deu 6,109,914 | full | 1.5% | 38 | 2,020 | 4.1% | 1.7% | 73 | 778 | 5.3% | 2.4% | 168 | 306 | 8.0% | 3.5% | 614 | 91 | 12.6% | 0/3 |
-| 176,047,733 | hplt-v2-de 169,937,819, tatoeba-deu 6,109,914 | full | 1.0% | 23 | 2,556 | 3.8% | 1.1% | 51 | 983 | 5.0% | 1.6% | 123 | 387 | 7.3% | 2.7% | 488 | 114 | 11.4% | 0/3 |
-| 217,170,036 | hplt-v2-de 211,060,122, tatoeba-deu 6,109,914 | full | 0.7% | 16 | 3,163 | 3.3% | 0.9% | 37 | 1,215 | 4.5% | 1.4% | 98 | 481 | 6.5% | 2.2% | 395 | 141 | 10.1% | 0/3 |
-| 262,241,563 | hplt-v2-de 256,131,649, tatoeba-deu 6,109,914 | full | 0.6% | 16 | 3,822 | 3.0% | 0.8% | 37 | 1,470 | 3.8% | 1.3% | 96 | 583 | 5.7% | 2.0% | 372 | 171 | 9.0% | 0/3 |
-| 350,250,058 | hplt-v2-de-deep 65,690,337, hplt-v2-de 278,449,807, tatoeba-deu 6,109,914 | full | 0.9% | 18 | 5,139 | 2.6% | 0.9% | 39 | 1,974 | 3.3% | 1.5% | 102 | 779 | 5.1% | 2.2% | 403 | 229 | 7.9% | 0/3 |
-| 385,935,865 | hplt-v2-de-deep 99,817,022, hplt-v2-de 280,008,929, tatoeba-deu 6,109,914 | full | 0.4% | 9 | 5,652 | 2.5% | 0.6% | 20 | 2,184 | 3.1% | 0.7% | 54 | 860 | 4.8% | 1.1% | 210 | 253 | 7.4% | 1/3 |
-| 411,513,342 | hplt-v2-de-deep 125,394,499, hplt-v2-de 280,008,929, tatoeba-deu 6,109,914 | full | 0.3% | 8 | 6,029 | 2.3% | 0.3% | 17 | 2,330 | 2.9% | 0.5% | 43 | 917 | 4.5% | 0.8% | 165 | 270 | 7.1% | 2/3 |
-| 440,125,254 | hplt-v2-de-deep 154,006,411, hplt-v2-de 280,008,929, tatoeba-deu 6,109,914 | full | 0.4% | 8 | 6,452 | 2.1% | 0.4% | 18 | 2,485 | 2.9% | 0.5% | 44 | 981 | 4.3% | 0.8% | 166 | 289 | 6.8% | 3/3 |
+| 1,863,966 | hplt-v2-de 1,863,966 | partial (lacks hplt-v2-de-deep, tatoeba-deu) | - | - | 26 | - | - | - | 10 | - | - | - | 4 | - | - | - | 1 | - | 0/3 |
+| 4,707,931 | hplt-v2-de 1,863,966, tatoeba-deu 2,843,965 | partial (lacks hplt-v2-de-deep, tatoeba-deu) | 19.4% | 623 | 53 | - | 18.8% | 1,122 | 19 | - | 20.3% | 2,178 | 7 | - | 19.9% | 6,702 | 2 | - | 0/3 |
+| 6,648,553 | hplt-v2-de 3,804,588, tatoeba-deu 2,843,965 | partial (lacks hplt-v2-de-deep, tatoeba-deu) | 8.0% | 232 | 81 | 17.6% | 9.2% | 443 | 29 | 24.8% | 12.6% | 956 | 10 | 36.6% | 21.0% | 3,316 | 3 | 53.3% | 0/3 |
+| 9,952,170 | hplt-v2-de 3,804,588, tatoeba-deu 6,147,582 | partial (lacks hplt-v2-de-deep) | 7.3% | 276 | 115 | 12.4% | 7.8% | 502 | 40 | 16.1% | 8.8% | 979 | 13 | 24.0% | 10.2% | 2,967 | 4 | 42.4% | 0/3 |
+| 11,783,415 | hplt-v2-de 5,635,833, tatoeba-deu 6,147,582 | partial (lacks hplt-v2-de-deep) | 3.9% | 136 | 142 | 12.4% | 4.1% | 252 | 50 | 16.1% | 6.0% | 509 | 17 | 24.0% | 10.3% | 1,749 | 5 | 42.4% | 0/3 |
+| 13,567,985 | hplt-v2-de 7,420,403, tatoeba-deu 6,147,582 | partial (lacks hplt-v2-de-deep) | 2.8% | 107 | 168 | 9.0% | 3.3% | 199 | 59 | 12.7% | 4.8% | 416 | 20 | 19.8% | 8.4% | 1,450 | 6 | 37.1% | 0/3 |
+| 15,466,584 | hplt-v2-de 9,319,002, tatoeba-deu 6,147,582 | partial (lacks hplt-v2-de-deep) | 2.3% | 73 | 194 | 9.0% | 2.6% | 140 | 68 | 12.7% | 3.7% | 314 | 24 | 19.8% | 6.9% | 1,168 | 7 | 37.1% | 0/3 |
+| 17,374,230 | hplt-v2-de 11,226,648, tatoeba-deu 6,147,582 | partial (lacks hplt-v2-de-deep) | 1.8% | 57 | 220 | 8.7% | 2.6% | 118 | 78 | 12.1% | 3.5% | 283 | 27 | 18.5% | 6.3% | 1,125 | 8 | 34.7% | 0/3 |
+| 28,498,879 | hplt-v2-de 22,351,297, tatoeba-deu 6,147,582 | partial (lacks hplt-v2-de-deep) | 4.7% | 172 | 375 | 7.0% | 5.6% | 315 | 134 | 9.7% | 7.1% | 636 | 47 | 14.6% | 13.3% | 2,000 | 13 | 29.2% | 0/3 |
+| 34,992,943 | hplt-v2-de 28,845,361, tatoeba-deu 6,147,582 | partial (lacks hplt-v2-de-deep) | 1.7% | 52 | 465 | 6.0% | 2.1% | 103 | 165 | 8.5% | 3.0% | 242 | 58 | 13.0% | 6.1% | 922 | 16 | 26.6% | 0/3 |
+| 60,483,323 | hplt-v2-de 54,335,741, tatoeba-deu 6,147,582 | partial (lacks hplt-v2-de-deep) | 3.0% | 85 | 809 | 4.7% | 3.6% | 173 | 293 | 6.8% | 5.0% | 388 | 102 | 10.1% | 10.1% | 1,350 | 28 | 21.5% | 0/3 |
+| 86,126,086 | hplt-v2-de 79,978,504, tatoeba-deu 6,147,582 | partial (lacks hplt-v2-de-deep) | 2.5% | 55 | 1,144 | 4.9% | 2.5% | 107 | 411 | 6.3% | 3.2% | 239 | 143 | 9.2% | 7.0% | 859 | 40 | 19.9% | 0/3 |
+| 112,778,329 | hplt-v2-de 106,630,747, tatoeba-deu 6,147,582 | partial (lacks hplt-v2-de-deep) | 1.1% | 29 | 1,507 | 4.0% | 1.4% | 63 | 541 | 5.0% | 2.0% | 152 | 189 | 7.4% | 4.7% | 616 | 52 | 17.1% | 0/3 |
+| 158,035,038 | hplt-v2-de 151,887,456, tatoeba-deu 6,147,582 | partial (lacks hplt-v2-de-deep) | 1.2% | 29 | 2,112 | 3.4% | 1.6% | 63 | 759 | 4.2% | 2.0% | 157 | 266 | 6.2% | 4.8% | 610 | 72 | 15.0% | 0/3 |
+| 159,834,666 | hplt-v2-de 153,687,084, tatoeba-deu 6,147,582 | partial (lacks hplt-v2-de-deep) | 0.1% | 3 | 2,138 | 3.3% | 0.1% | 7 | 768 | 4.2% | 0.2% | 18 | 270 | 6.1% | 0.6% | 71 | 73 | 14.9% | 0/3 |
+| 194,096,983 | hplt-v2-de 187,949,401, tatoeba-deu 6,147,582 | partial (lacks hplt-v2-de-deep) | 0.7% | 18 | 2,607 | 3.0% | 0.9% | 38 | 933 | 4.0% | 1.2% | 97 | 328 | 5.7% | 3.0% | 396 | 88 | 13.5% | 0/3 |
+| 247,899,747 | hplt-v2-de-deep 9,444,299, hplt-v2-de 232,307,866, tatoeba-deu 6,147,582 | full | 0.6% | 17 | 3,326 | 2.7% | 1.1% | 38 | 1,194 | 3.5% | 1.2% | 100 | 419 | 5.0% | 3.3% | 406 | 113 | 12.4% | 0/3 |
+| 303,434,138 | hplt-v2-de-deep 53,687,097, hplt-v2-de 243,599,459, tatoeba-deu 6,147,582 | full | 0.7% | 16 | 4,078 | 2.2% | 0.9% | 35 | 1,475 | 3.2% | 1.2% | 88 | 515 | 4.4% | 2.8% | 345 | 138 | 11.4% | 0/3 |
+| 369,363,407 | hplt-v2-de-deep 109,382,334, hplt-v2-de 253,833,491, tatoeba-deu 6,147,582 | full | 0.5% | 13 | 4,973 | 2.1% | 0.6% | 28 | 1,798 | 2.6% | 0.9% | 71 | 630 | 4.0% | 2.3% | 290 | 169 | 10.3% | 0/3 |
+| 417,494,367 | hplt-v2-de-deep 130,693,920, hplt-v2-de 280,652,865, tatoeba-deu 6,147,582 | full | 0.3% | 8 | 5,628 | 1.8% | 0.5% | 18 | 2,033 | 2.5% | 0.6% | 50 | 713 | 3.7% | 1.7% | 213 | 191 | 9.7% | 1/3 |
+| 448,529,831 | hplt-v2-de-deep 161,729,384, hplt-v2-de 280,652,865, tatoeba-deu 6,147,582 | full | 0.2% | 6 | 6,041 | 1.8% | 0.4% | 15 | 2,186 | 2.4% | 0.5% | 38 | 768 | 3.6% | 1.2% | 158 | 205 | 9.4% | 2/3 |
+| 452,606,888 | hplt-v2-de-deep 165,806,441, hplt-v2-de 280,652,865, tatoeba-deu 6,147,582 | full | 0.0% | 2 | 6,092 | 1.8% | 0.1% | 4 | 2,206 | 2.4% | 0.2% | 11 | 774 | 3.5% | 0.3% | 44 | 207 | 9.4% | 3/3 |
 
-Decision: **stop** at 440,125,254 tokens.
-Final list: 451,548,754 tokens (full).
+Decision: **stop** at 452,606,888 tokens.
+Final list: 452,606,888 tokens (full).
 
 ### Calibration
 
@@ -6699,31 +7571,26 @@ Each checkpoint's full-data top N against the final list's top N (**vs final**: 
 
 | tokens | 5k split | 5k vs final | 5k ratio | 10k split | 10k vs final | 10k ratio | 20k split | 20k vs final | 20k ratio | 50k split | 50k vs final | 50k ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1,858,929 | - | 14.0% | - | - | 22.1% | - | - | 32.0% | - | - | 46.5% | - |
-| 3,228,275 | 15.4% | 12.8% | 1.21 | 23.5% | 19.1% | 1.23 | 33.5% | 28.3% | 1.18 | 50.2% | 41.8% | 1.20 |
-| 5,035,140 | 15.4% | 10.9% | 1.41 | 23.5% | 17.9% | 1.32 | 33.5% | 25.9% | 1.30 | 50.2% | 38.9% | 1.29 |
-| 7,843,966 | 15.4% | 14.8% | 1.04 | 23.5% | 18.4% | 1.28 | 33.5% | 24.9% | 1.35 | 50.2% | 36.8% | 1.36 |
-| 11,145,054 | 11.4% | 19.4% | 0.59 | 16.0% | 20.9% | 0.76 | 23.9% | 26.3% | 0.91 | 38.4% | 36.2% | 1.06 |
-| 12,858,618 | 10.2% | 17.3% | 0.59 | 13.8% | 19.4% | 0.71 | 20.8% | 24.8% | 0.84 | 34.0% | 34.8% | 0.98 |
-| 14,661,404 | 10.2% | 16.3% | 0.63 | 13.8% | 18.6% | 0.75 | 20.8% | 24.2% | 0.86 | 34.0% | 34.3% | 0.99 |
-| 16,598,866 | 9.0% | 15.2% | 0.59 | 13.2% | 17.9% | 0.74 | 19.3% | 23.7% | 0.81 | 30.8% | 33.6% | 0.92 |
-| 18,137,485 | 9.0% | 14.5% | 0.62 | 13.2% | 17.2% | 0.77 | 19.3% | 23.1% | 0.84 | 30.8% | 33.1% | 0.93 |
-| 19,961,780 | 8.2% | 13.8% | 0.59 | 12.3% | 16.4% | 0.75 | 17.8% | 22.7% | 0.79 | 28.4% | 32.5% | 0.87 |
-| 21,607,573 | 8.2% | 13.3% | 0.62 | 12.3% | 16.2% | 0.76 | 17.8% | 22.5% | 0.79 | 28.4% | 32.3% | 0.88 |
-| 23,438,824 | 8.6% | 12.8% | 0.67 | 12.3% | 15.8% | 0.78 | 17.5% | 22.1% | 0.79 | 27.2% | 31.9% | 0.85 |
-| 30,163,693 | 7.2% | 11.4% | 0.63 | 10.2% | 14.8% | 0.69 | 15.2% | 21.4% | 0.71 | 24.1% | 30.9% | 0.78 |
-| 35,680,128 | 6.8% | 10.6% | 0.64 | 9.7% | 14.4% | 0.67 | 14.1% | 21.0% | 0.67 | 22.7% | 30.5% | 0.75 |
-| 37,460,081 | 6.1% | 10.4% | 0.58 | 8.6% | 14.3% | 0.61 | 13.3% | 20.8% | 0.64 | 21.3% | 30.2% | 0.71 |
-| 41,345,162 | 6.1% | 10.1% | 0.60 | 8.6% | 13.9% | 0.62 | 12.8% | 20.7% | 0.62 | 20.5% | 30.0% | 0.68 |
-| 44,367,274 | 5.7% | 9.7% | 0.59 | 7.9% | 13.7% | 0.58 | 12.1% | 20.5% | 0.59 | 19.8% | 29.8% | 0.67 |
-| 75,475,936 | 5.2% | 8.3% | 0.63 | 7.4% | 13.5% | 0.55 | 10.5% | 20.2% | 0.52 | 16.8% | 29.4% | 0.57 |
-| 107,046,033 | 4.5% | 8.0% | 0.56 | 6.2% | 13.1% | 0.48 | 9.2% | 20.0% | 0.46 | 14.3% | 29.1% | 0.49 |
-| 139,877,087 | 4.1% | 8.0% | 0.51 | 5.3% | 13.0% | 0.41 | 8.0% | 20.3% | 0.39 | 12.6% | 29.3% | 0.43 |
-| 176,047,733 | 3.8% | 7.8% | 0.49 | 5.0% | 12.9% | 0.39 | 7.3% | 20.0% | 0.36 | 11.4% | 29.3% | 0.39 |
-| 217,170,036 | 3.3% | 7.7% | 0.43 | 4.5% | 12.9% | 0.35 | 6.5% | 20.0% | 0.33 | 10.1% | 29.3% | 0.35 |
-| 262,241,563 | 3.0% | 7.7% | 0.39 | 3.8% | 12.9% | 0.30 | 5.7% | 20.0% | 0.29 | 9.0% | 29.3% | 0.31 |
-| 350,250,058 | 2.6% | 7.8% | 0.34 | 3.3% | 12.9% | 0.26 | 5.1% | 20.0% | 0.25 | 7.9% | 29.6% | 0.27 |
-| 385,935,865 | 2.5% | 7.8% | 0.32 | 3.1% | 13.0% | 0.24 | 4.8% | 20.0% | 0.24 | 7.4% | 29.6% | 0.25 |
-| 411,513,342 | 2.3% | 7.7% | 0.30 | 2.9% | 12.9% | 0.22 | 4.5% | 20.0% | 0.22 | 7.1% | 29.5% | 0.24 |
-| 440,125,254 | 2.1% | 7.6% | 0.27 | 2.9% | 12.9% | 0.22 | 4.3% | 19.9% | 0.22 | 6.8% | 29.5% | 0.23 |
+| 1,863,966 | - | 10.3% | - | - | 15.8% | - | - | 25.4% | - | - | 41.3% | - |
+| 4,707,931 | - | 19.3% | - | - | 19.8% | - | - | 24.0% | - | - | 37.5% | - |
+| 6,648,553 | 17.6% | 13.8% | 1.27 | 24.8% | 15.4% | 1.61 | 36.6% | 19.7% | 1.86 | 53.3% | 32.6% | 1.64 |
+| 9,952,170 | 12.4% | 19.4% | 0.64 | 16.1% | 19.2% | 0.84 | 24.0% | 22.0% | 1.09 | 42.4% | 31.9% | 1.33 |
+| 11,783,415 | 12.4% | 16.2% | 0.77 | 16.1% | 16.1% | 1.00 | 24.0% | 19.1% | 1.26 | 42.4% | 28.9% | 1.46 |
+| 13,567,985 | 9.0% | 13.9% | 0.65 | 12.7% | 14.2% | 0.89 | 19.8% | 17.1% | 1.16 | 37.1% | 26.8% | 1.39 |
+| 15,466,584 | 9.0% | 12.1% | 0.75 | 12.7% | 12.7% | 1.00 | 19.8% | 15.5% | 1.28 | 37.1% | 25.2% | 1.47 |
+| 17,374,230 | 8.7% | 11.2% | 0.77 | 12.1% | 11.8% | 1.03 | 18.5% | 14.6% | 1.26 | 34.7% | 24.2% | 1.43 |
+| 28,498,879 | 7.0% | 7.4% | 0.95 | 9.7% | 8.1% | 1.20 | 14.6% | 10.9% | 1.34 | 29.2% | 19.8% | 1.47 |
+| 34,992,943 | 6.0% | 6.2% | 0.97 | 8.5% | 7.0% | 1.21 | 13.0% | 9.7% | 1.34 | 26.6% | 18.4% | 1.45 |
+| 60,483,323 | 4.7% | 4.2% | 1.13 | 6.8% | 5.1% | 1.33 | 10.1% | 7.4% | 1.36 | 21.5% | 14.7% | 1.46 |
+| 86,126,086 | 4.9% | 3.8% | 1.27 | 6.3% | 4.7% | 1.36 | 9.2% | 6.8% | 1.35 | 19.9% | 13.8% | 1.44 |
+| 112,778,329 | 4.0% | 3.2% | 1.28 | 5.0% | 4.1% | 1.22 | 7.4% | 6.0% | 1.23 | 17.1% | 12.3% | 1.39 |
+| 158,035,038 | 3.4% | 2.5% | 1.34 | 4.2% | 3.5% | 1.21 | 6.2% | 5.1% | 1.21 | 15.0% | 10.6% | 1.41 |
+| 159,834,666 | 3.3% | 2.4% | 1.34 | 4.2% | 3.4% | 1.23 | 6.1% | 5.1% | 1.19 | 14.9% | 10.5% | 1.41 |
+| 194,096,983 | 3.0% | 2.1% | 1.42 | 4.0% | 3.1% | 1.27 | 5.7% | 4.7% | 1.21 | 13.5% | 9.5% | 1.42 |
+| 247,899,747 | 2.7% | 1.9% | 1.40 | 3.5% | 2.9% | 1.21 | 5.0% | 4.3% | 1.16 | 12.4% | 8.5% | 1.47 |
+| 303,434,138 | 2.2% | 1.5% | 1.48 | 3.2% | 2.5% | 1.28 | 4.4% | 3.9% | 1.15 | 11.4% | 7.6% | 1.51 |
+| 369,363,407 | 2.1% | 1.3% | 1.63 | 2.6% | 2.2% | 1.21 | 4.0% | 3.5% | 1.14 | 10.3% | 6.6% | 1.55 |
+| 417,494,367 | 1.8% | 1.2% | 1.54 | 2.5% | 1.9% | 1.30 | 3.7% | 3.2% | 1.14 | 9.7% | 6.0% | 1.61 |
+| 448,529,831 | 1.8% | 1.1% | 1.56 | 2.4% | 1.8% | 1.37 | 3.6% | 3.1% | 1.14 | 9.4% | 6.0% | 1.58 |
+| 452,606,888 | 1.8% | 1.1% | 1.61 | 2.4% | 1.7% | 1.37 | 3.5% | 3.1% | 1.14 | 9.4% | 6.0% | 1.58 |
 

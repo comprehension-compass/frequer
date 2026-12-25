@@ -1,0 +1,6 @@
+{"lang": "de", "language_name": "German", "work": "/home/user/fq-de/review", "counts": "/home/user/fq-de/data/de/counts",
+ "honeyeater": "/home/user/fq-de/he", "reference": "/home/user/fq-de/he",
+ "lemma_dir": "/home/user/fq-de/site/honeyeater_lemma_de", "wheel": "/home/user/fq-de/honeyeater_lemma_de-1.21.0-py3-none-any.whl",
+ "window": 40000, "join": " ", "sample": {"hplt-v2-de": {"urls": [2, 6, 11, 16], "max_chars": 25000000}},
+ "rules": "prompts/de/rules-flagged.md", "rules_unflagged": "prompts/de/rules-unflagged.md", "screener": "prompts/de/screener.md",
+ "reviewer_model": "sonnet", "adjudicator_model": "opus", "parallel": 6}
