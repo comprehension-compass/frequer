@@ -55,11 +55,21 @@ Commands run as in `scripts/review/README.md`; `$C` is the language's config.
    this check is meant to correct older decisions.
    In a language with loose spelling, then look for one word listed in two spellings: two readers judge the entries
    that differ only in letters people confuse (ne: 3,586 found after the ordinary review, `full/ne/tools/`).
+   Compare loosely as well: doubled and aspirated letters, spaces and hyphens, a last vowel, one letter of difference (ne: about
+   1,700 more, `full/ne/tools/near_pairs.py`). Then count the removed words that the labelled sentences use as their own headword
+   twice or more, and read those again with their sentences (`full/ne/tools/labelled_check.py`; ne: 16 of 288 came back).
 4. **Read the new arrivals.** Every removal pulls a word up from below the cut. Run `route.py` again and screen
    again under a new name with `--skip-read every`, which reads only the entries nobody has read. Repeat until a pass finds nothing pending and every entry has been read.
 5. **Read the removals.** `screen.py $C removed --pool removed` lists removals that look wrong, such as an old merge
    that today's guide no longer allows. Decide them as in step 3 and apply with `--redecide`.
-6. **Prove that it is complete.** Every lemma on the built list is in the `input.txt` of a finished screen.
+6. **Check what readers miss.** Four quick checks, each found faults on the Russian list after every entry had been
+   read: (a) count how often the lemmatiser's committed labels (`train`, `gold` and `heldout` `final` files) give each
+   removed lemma its own lemma, and review every removed non-name with two or more, because an old merge may predate the
+   guide (ru *тебя*, *нужен*); (b) compare entries without capitals, hyphens and accents (and, for ru, without the э/е difference and the -ый/-ой ending), and review the pairs, keeping
+   the spelling the lemmatiser writes most often (ru *Пермь* / *пермь*); (c) read the most frequent removals yourself; (d) check
+   every entry with a `#` against the lemmatiser's `registry/<lang>.tsv`: a key that is not listed there for that
+   word is invented, so merge it into the bare word (ru *полка#link*).
+7. **Prove that it is complete.** Every lemma on the built list is in the `input.txt` of a finished screen.
    `load_lemmas --dry-run` skips 0. Then look yourself at 50 random entries from each band of 10,000 and say what
    you found.
 

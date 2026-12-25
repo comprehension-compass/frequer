@@ -136,8 +136,60 @@ capitalised common words 1,481; participles 1,467; cut-off lemmas 1,374; adjecti
   Даллас, Сиэтл and others set to ignore). Rebuilt: 40,351 entries (40,000 + 351 names), sha256 `9d799214…`, at
   Honeyeater reference `4f45296`.
 
-## Second list, lemma release 1.15.0 (2026-12-24)
+## Second list, lemma release 1.25.0 (2026-12-24)
+
+40,362 entries: the top 40,000 plus 362 learnable names (310 counted below the cut, 52 bare), counted in 418,744,667
+tokens (HPLT v2.0 `rus_Cyrl` and the whole Tatoeba export), with 2,006 unit headwords (27 constructions) and 45
+homograph keys. sha256 `740f4722…d1251d79`, frequer `94b02ac` (rebuilt 2026-12-25 after the last two checks below). `load_lemmas ru --dry-run`: 40,362 ranked, 0 skipped.
+The count met the usual rule at 331.8M tokens (`convergence.md`); shards finished after that are in it too.
 
 The rules files follow guide v3.90: dictionary-listed diminutives, люди / дети / родители, quality and person
 participles, the learner forms and the personal pronouns' case forms keep their own lemma. Call 13 and the round-1
-diminutive rule are narrowed accordingly. The check is `docs/JUNK-CHECK.md`: every entry is read.
+diminutive rule are narrowed accordingly.
+
+A first count through release 1.15.0 was thrown away: its `paradigm` rule had replaced right lemmas the training text
+never showed (*раствор* under *растворить*, *шина* under *шить*). 1.25.0 fixes that.
+
+**The check** (`docs/JUNK-CHECK.md`). Two readers read every one of the top 40,000 (43,059 different entries in all,
+with the ones that later left) and 7,704 removals. 4,677 lemmas went through two reviewers and an adjudicator. No entry
+is pending. Of the lemmas an earlier review had dropped or merged, 126 are back.
+
+| on the final list or off it | lemmas |
+|---|---:|
+| dropped | 4,885 |
+| merged into another entry | 2,416 |
+| places off the names list | 415 |
+
+**What reading alone missed**, each found by a separate check:
+
+- *Merges older than today's guide.* *тебя, собой, мной, нужен, согласен, прав, расположенный* were still folded into
+  other words, and neither reader of the removals named them. Counting how often the committed labels give a removed
+  lemma its own lemma found them: 105 lemmas questioned, 47 decisions changed.
+- *One word listed twice* (*Пермь* and *пермь*, *причёска* and *прическа*): 131 pairs, by comparing entries without
+  capitals, hyphens and ё. The spelling the lemmatiser writes most often stays, because a headword it seldom writes
+  matches little text in the app, so *господь* and *демо-версия* stand where a dictionary prints *Господь* and
+  *демоверсия*. Different words stay apart (*Курган* and *курган*, *небо* and *нёбо*).
+- *Merges that pointed at each other* (*бустер* and *бустёр*): the later decision stands.
+- *Places nobody had judged*: 152 went through the names review; 20 joined Honeyeater's list (*Питер, Средняя Азия,
+  Каспий*). *Тыва* stays off with *Тува* (developer, 2026-12-03).
+- *Invented homograph keys*: the lemmatiser sometimes copies a key onto an unrelated word (*полка#link* from
+  *ссылка#link*, *лак#fist* from *кулак#fist*). Both readers passed six of them. Every key is now checked against the
+  lemmatiser's `registry/ru.tsv`; 89 decisions cover the ones below the cut too.
+- *Rules the reviewers never saw*: `rules-unflagged.md` pointed at the flagged file for shape and spelled numbers
+  without saying them. Checking every number word and hyphenated word took off *два-три, три-четыре, пять-шесть*,
+  *да-да* and *далеко-далеко*. The same look found 32 adjectives in a wrong or second ending (*исковый* → *исковой*,
+  *военно-морский* → *военно-морской*) and 15 more double spellings (*флэшка* / *флешка*): 58 entries in all. The
+  prompt now states both rules. *триллион* stays, as in the other languages.
+- *РФ* is kept as written, like *США* and *КНР*; an earlier merge had put it under *Россия*.
+
+**My own look:** 50 random entries from each band of 10,000 (200 in all): no junk. One count is inflated, *голь* by
+forms of *голем*.
+
+**What a merge does not fix.** The 2,416 merges cover 2.4M tokens (0.6 %). The app still gives those tokens the wrong
+lemma, which is off the list, until the next release. `lemmatiser-fixes.tsv` lists them by count.
+
+**Settled on precedent; the developer can overrule:** Спартак and Динамо kept as famous societies; Газпром-type state
+corporations as in call 1 (Роснано kept); МКАД and other roads off; БК, ПО, ОС and other abbreviations of a phrase off.
+
+- `removed.tsv`: every word taken off, with its count, where the count went and why. To put one back, set its line in
+  `corpora/review/ru.tsv` to `keep` and build again.

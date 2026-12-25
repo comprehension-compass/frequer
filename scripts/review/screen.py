@@ -38,6 +38,7 @@ from common import (
     release_entry,
     routed_rows,
     write_tsv,
+    written_together,
 )
 
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -59,7 +60,7 @@ if not args.prompt and key not in cfg:
     raise SystemExit(f"config has no {key!r} prompt; pass --prompt")
 PROMPT = Path(args.prompt or cfg[key]).read_text(encoding="utf-8").replace(
     "{language}", cfg["language_name"])
-names = learnable_names(cfg)
+names, units = learnable_names(cfg), written_together(cfg)
 items, left_out = [], Counter()
 if args.pool == "removed":
     for r in read_tsv(cfg["work"] / "removed.tsv", REMOVED_COLUMNS):
@@ -74,12 +75,12 @@ for _rank, lemma, action, _freq, pos, forms, flags, kept in routed_rows(cfg) if 
               "drops": action in ("review-drop", "propn-drop")}[args.pool]
     if not wanted:
         continue
-    why = release_entry(lemma, names) if args.pool == "keep" else None
+    why = release_entry(lemma, names, units) if args.pool == "keep" else None
     if why:
         left_out[why] += 1
         continue
     written = ", ".join(f.replace(" ", cfg.get("join", " ")) for f in list(json.loads(forms))[:3])
-    own = release_entry(lemma, names) if args.pool == "every" else None
+    own = release_entry(lemma, names, units) if args.pool == "every" else None
     items.append(f"{lemma}\t{pos}\t{written}" + (f"\t({own})" if own else ""))
 read = {x for name in args.skip_read for x in (cfg["work"] / name / "input.txt").read_text(encoding="utf-8").splitlines()}
 items = [x for x in items if x.split("\t")[0] not in read]

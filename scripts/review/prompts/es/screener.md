@@ -10,6 +10,7 @@ A lemma is a suspect when it looks like any of these:
   accent, a verb with a clitic attached), when the dictionary form differs;
 - a name (person, brand, company, product, place) or a multi-word name;
 - an abbreviation, code, fragment or web artefact;
+- a spelled-out compound number above 30 or its ordinal (*treinta y dos*, *centésimo*), but not the core number words;
 - not a word at all.
 
 A real Spanish word or established loan in its dictionary form is fine, even if rare or specialised. Also fine, so do
