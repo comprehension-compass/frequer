@@ -29736,3 +29736,94 @@ Audi A6	drop	car brand and model in Latin script
 Терек	pending-names	river, on the names list (was merge:терек)
 гост	merge:ГОСТ	one word in two spellings; kept as the lemmatiser writes it most often (was keep)
 христов	merge:Христов	one word in two spellings; kept as the lemmatiser writes it most often
+# 2026-12-25: homograph keys the lemmatiser copied onto a word the registry does not list (or a capitalised duplicate)
+лак#fist	merge:лак	invented key: лак is no registered homograph
+опцион#organ	merge:опцион	invented key: опцион is no registered homograph
+чек#background	merge:чек	invented key: чек is no registered homograph
+сушилка#link	merge:сушилка	invented key: сушилка is no registered homograph
+полка#link	merge:полка	invented key: полка is no registered homograph
+дробилка#link	merge:дробилка	invented key: дробилка is no registered homograph
+гарантия#head	merge:гарантия	invented key: гарантия is no registered homograph
+плагин#organ	merge:плагин	invented key: плагин is no registered homograph
+пошир#world	drop	invented key on a fragment
+Мир#world	merge:мир#world	capitalised duplicate of the same key
+ост#post	drop	invented key; the bare word is dropped too
+парикмахер#castle	merge:парикмахер	invented key: парикмахер is no registered homograph
+изюм#castle	merge:изюм	invented key: изюм is no registered homograph
+рельс#link	merge:рельс	invented key: рельс is no registered homograph
+отделка#link	merge:отделка	invented key: отделка is no registered homograph
+индивидуалка#link	drop	invented key; the bare word is dropped too
+веб-сайт#post	merge:веб-сайт	invented key: веб-сайт is no registered homograph
+горелка#link	merge:горелка	invented key: горелка is no registered homograph
+составной#reason	merge:составной	invented key: составной is no registered homograph
+в-третьих#background	merge:в-третьих	invented key: в-третьих is no registered homograph
+грань#link	merge:грань	invented key: грань is no registered homograph
+посылка#link	merge:посылка	invented key: посылка is no registered homograph
+шезлонг#state	merge:шезлонг	invented key: шезлонг is no registered homograph
+майнкрафт#state	drop	invented key; the bare word is dropped too
+зав#link	drop	invented key; the bare word is dropped too
+козырёк#lock	merge:козырёк	invented key: козырёк is no registered homograph
+чип#world	merge:чип	invented key: чип is no registered homograph
+пах#floor	merge:пах	invented key: пах is no registered homograph
+вилка#link	merge:вилка	invented key: вилка is no registered homograph
+мусс#sex	merge:мусс	invented key: мусс is no registered homograph
+турпоток#lock	merge:турпоток	invented key: турпоток is no registered homograph
+бензоат#no-time	merge:бензоат	invented key: бензоат is no registered homograph
+гильза#head	merge:гильза	invented key: гильза is no registered homograph
+кардиган#organ	merge:кардиган	invented key: кардиган is no registered homograph
+чек#post	merge:чек	invented key: чек is no registered homograph
+отыгрыш#organ	merge:отыгрыш	invented key: отыгрыш is no registered homograph
+уик-энд#dad	merge:уик-энд	invented key: уик-энд is no registered homograph
+прайс#post	merge:прайс	invented key: прайс is no registered homograph
+умеюч#key	drop	invented key on a fragment
+каскад#link	merge:каскад	invented key: каскад is no registered homograph
+джекпот#background	merge:джекпот	invented key: джекпот is no registered homograph
+сплит-системы#castle	drop	invented key on a fragment
+телеэфир#world	merge:телеэфир	invented key: телеэфир is no registered homograph
+тест-драйв#head	merge:тест-драйв	invented key: тест-драйв is no registered homograph
+водосток#marriage	merge:водосток	invented key: водосток is no registered homograph
+уик-энд#post	merge:уик-энд	invented key: уик-энд is no registered homograph
+муки#world	merge:муки	invented key: муки is no registered homograph
+заделка#link	merge:заделка	invented key: заделка is no registered homograph
+ногда#no-time	merge:ногда	invented key: ногда is no registered homograph
+прайс-лист#post	merge:прайс-лист	invented key: прайс-лист is no registered homograph
+злак#fist	merge:злак	invented key: злак is no registered homograph
+риск-игр#marriage	drop	invented key on a fragment
+ибупрофен#peace	merge:ибупрофен	invented key: ибупрофен is no registered homograph
+Замок#castle	merge:замок#castle	capitalised duplicate of the same key
+бла#world	drop	invented key; the bare word is dropped too
+пульпа#key	merge:пульпа	invented key: пульпа is no registered homograph
+штифт#state	merge:штифт	invented key: штифт is no registered homograph
+Среда#wednesday	merge:среда#wednesday	capitalised duplicate of the same key
+мак#marriage	merge:мак	invented key: мак is no registered homograph
+обломок#lock	merge:обломок	invented key: обломок is no registered homograph
+шомпол#sex	merge:шомпол	invented key: шомпол is no registered homograph
+грн#sex	drop	invented key; the bare word is dropped too
+желудей#leaf	drop	invented key on a fragment
+неувязка#dad	merge:неувязка	invented key: неувязка is no registered homograph
+увлекшись#conduct	merge:увлекшись	invented key: увлекшись is no registered homograph
+бабульк#marriage	merge:бабульк	invented key: бабульк is no registered homograph
+генерал-майор#link	merge:генерал-майор	invented key: генерал-майор is no registered homograph
+мыщелка#link	merge:мыщелка	invented key: мыщелка is no registered homograph
+Орган#organ	merge:орган#organ	capitalised duplicate of the same key
+мммм#peace	drop	invented key on a drawn-out sound
+соот#castle	merge:соот	invented key: соот is no registered homograph
+Пост#post	merge:пост#post	capitalised duplicate of the same key
+лейкоцит#state	merge:лейкоцит	invented key: лейкоцит is no registered homograph
+морс#sex	merge:морс	invented key: морс is no registered homograph
+гдз#world	drop	invented key; the bare word is dropped too
+императрица#head	merge:императрица	invented key: императрица is no registered homograph
+осмотр#state	merge:осмотр	invented key: осмотр is no registered homograph
+пфр#floor	drop	invented key on a fragment
+ценз#floor	merge:ценз	invented key: ценз is no registered homograph
+кашемир#peace	merge:кашемир	invented key: кашемир is no registered homograph
+непоседа#environment	merge:непоседа	invented key: непоседа is no registered homograph
+училка#link	merge:училка	invented key: училка is no registered homograph
+Щербак#peace	merge:Щербак	invented key: Щербак is no registered homograph
+копилка#link	merge:копилка	invented key: копилка is no registered homograph
+парилка#link	merge:парилка	invented key: парилка is no registered homograph
+попроще#link	drop	invented key on a fragment
+маг#world	merge:маг	invented key: маг is no registered homograph
+пвп#link	drop	invented key; the bare word is dropped too
+усл#peace	drop	invented key; the bare word is dropped too
+мммм	drop	drawn-out sound, not a word
