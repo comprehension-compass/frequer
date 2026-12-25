@@ -36,3 +36,10 @@ def test_a_filed_under_lemma_the_review_rejected_never_returns_through_a_name() 
     p = names.plan(spellings, [], ["p"], {"Po": "p", "Abidjan": "abidja"}.get, fold_case=False,
                    rejected={"p", "abidja"})
     assert p.filed == [] and p.appended() == ["Abidjan", "Po"]
+
+
+def test_a_rejected_capital_variant_does_not_stand_for_a_name() -> None:
+    plan = names.plan({"sango": "Sango", "sofia": "Sofia"}, [], ["SANGO", "Sofia"], lambda w: None, False,
+                      rejected={"SANGO", "Sofia"})
+    assert plan.counted == ["Sofia"]
+    assert plan.bare == ["Sango"]

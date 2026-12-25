@@ -57,6 +57,10 @@ found after the list was loaded; the review file now merges it into *de* for the
   different words (*ala* / *alá*) and are marked `keep`. The accent rule only moves a plain spelling into an
   accented one at least 5 times commoner, so it never saw *ícono* beside *icono*. The build report now lists every
   such group that no review has settled.
+- **Invented homograph keys.** The list has 51 entries with a `#` key; 41 are in Honeyeater's homograph registry.
+  The lemmatiser copied a key onto 10 words that have none: *flúor#Masc*, *pop-up#Masc*, *peritoneal#actual*,
+  *remix#Masc*, *tabaquismo#Masc*, *pepperoni#Masc*, *casaca#candle* and *cacatúa#Fem* merge into the plain word;
+  *framework#Masc* and *mate#railway* (the name Mate) are dropped.
 - **Accent merges follow the review.** An accent merge ran after the review merges without following them, so
   *en-linea* → *en-línea* brought back an entry the review had merged into *en línea* (also *sofá-cama* and
   *através*). It now goes to the final target.
