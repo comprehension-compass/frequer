@@ -192,6 +192,7 @@ lemma	correct	category	frequency	pos	forms	reason
 веб-сайта	веб-сайт	inflected-or-misfiled	2136	NOUN	"{""веб-сайты"": 1184, ""веб-сайта"": 952}"	Oblique or plural form filed as lemma
 корма	корм	inflected-or-misfiled	2107	NOUN	"{""корме"": 666, ""кормами"": 500, ""корму"": 245}"	"корме, кормами, корму are mostly ""feed""; stern is the minority"
 Ник	ник	common-word-capitalised	2096	PROPN	"{""ник"": 2034, ""ника"": 39, ""нику"": 23}"	common word (nickname) mistagged as PROPN
+лак#fist	лак	inflected-or-misfiled	2089	NOUN	"{""лак"": 2089}"	invented key: лак is no registered homograph
 очередность	очерёдность	yo-missing	2088	NOUN	"{""очередности"": 1049, ""очередность"": 955, ""очередностью"": 77}"	same word, ё missing
 метода	метод	inflected-or-misfiled	2075	NOUN	"{""методе"": 1950, ""методу"": 79, ""методи"": 16}"	forms are mostly oblique cases of метод
 платежеспособность	платёжеспособность	yo-missing	2069	NOUN	"{""платежеспособности"": 1278, ""платежеспособность"": 705, ""платежеспособностью"": 86}"	same word, ё missing
@@ -484,6 +485,7 @@ lemma	correct	category	frequency	pos	forms	reason
 минздрав	Минздрав	case	1051	NOUN	"{""минздрава"": 432, ""минздравом"": 207, ""минздрав"": 181}"	Ministry name is capitalised
 поющий	петь	verb-form	1049	VERB	"{""поющие"": 376, ""поющих"": 213, ""поющая"": 131}"	participle under its verb
 роговый	роговой	adjective-ending	1049	ADJ	"{""роговой"": 398, ""рогового"": 188, ""рогова"": 144}"	dictionary form is роговой
+опцион#organ	опцион	inflected-or-misfiled	1047	NOUN	"{""опционов"": 1047}"	invented key: опцион is no registered homograph
 Крайнего	крайний	inflected-or-misfiled	1045	PROPN	"{""крайнего"": 1045}"	oblique form of a common adjective
 блестка	блёстка	yo-missing	1042	NOUN	"{""блестки"": 591, ""блесток"": 441, ""блестка"": 7}"	missing ё
 приемной	приёмная	inflected-or-misfiled	1042	ADJ	"{""приемной"": 629, ""приемная"": 307, ""приемное"": 57}"	"Case form, mostly the noun ""reception office"", missing ё"
@@ -669,6 +671,7 @@ lemma	correct	category	frequency	pos	forms	reason
 Чайка	чайка	common-word-capitalised	791	PROPN	"{""чайка"": 749, ""чайке"": 36, ""чайки"": 6}"	common noun (seagull) tagged as a name
 актерский	актёрский	yo-missing	791	ADJ	"{""актерское"": 274, ""актерские"": 198, ""актерским"": 160}"	missing ё
 Балашихе	Балашиха	inflected-or-misfiled	790	PROPN	"{""балашихе"": 790}"	place name in oblique case, nominative is Балашиха (was pending-names: city (Балашиха))
+чек#background	чек	inflected-or-misfiled	787	NOUN	"{""чек"": 787}"	invented key: чек is no registered homograph
 туберкулез	туберкулёз	yo-missing	786	NOUN	"{""туберкулезом"": 785, ""туберкулезами"": 1}"	е spelling of туберкулёз
 обрезанный	обрезать	verb-form	786	ADJ	"{""обрезанные"": 233, ""обрезанный"": 101, ""обрезанными"": 74}"	participle
 Богородица	богородица	common-word-capitalised	785	PROPN	"{""богородице"": 461, ""богородица"": 205, ""богородицу"": 114}"	Same word; the twin is more frequent (3,590 vs 785) (was keep: common religious word, in everyday use)
@@ -1535,6 +1538,7 @@ lemma	correct	category	frequency	pos	forms	reason
 ингридиент	ингредиент	inflected-or-misfiled	363	NOUN	"{""ингридиенты"": 203, ""ингридиентов"": 108, ""ингридиент"": 17}"	misspelling
 четче	чёткий	inflected-or-misfiled	363	NOUN	"{""четче"": 361, ""почетче"": 2}"	comparative under its positive adjective
 дунай	Дунай	case	363	PROPN	"{""дунае"": 141, ""дунаев"": 125, ""дунаю"": 89}"	river name in lower case is the majority reading (was pending-names: river)
+сушилка#link	сушилка	inflected-or-misfiled	363	NOUN	"{""сушилка"": 363}"	invented key: сушилка is no registered homograph
 ВСЕГО	всего	common-word-capitalised	362	PROPN	"{""всего"": 362}"	all-caps common word
 миньет	минет	inflected-or-misfiled	362	NOUN	"{""миньет"": 276, ""миньета"": 36, ""миньеты"": 19}"	nonstandard spelling
 сергиевой	сергиев	inflected-or-misfiled	362	ADJ	"{""сергиевом"": 282, ""сергиевой"": 80}"	oblique form of the adjective in Сергиев Посад, a well-known city
@@ -1571,6 +1575,7 @@ lemma	correct	category	frequency	pos	forms	reason
 стеблевый	стеблевой	adjective-ending	352	ADJ	"{""стеблевыми"": 85, ""стеблевые"": 84, ""стеблевой"": 71}"	dictionary form is стеблевой (was keep: standard dictionary adjective)
 Лета	лето	inflected-or-misfiled	352	PROPN	"{""лету"": 205, ""лета"": 133, ""леты"": 12}"	"mostly forms of лето, wrongly capitalised (was keep: capitalised Лету/Леты is the river Lethe (""кануть в Лету"", ""воды Леты""); rule 8 keeps mythical places; lower-case ""на лету""/""к лету"" would have been tagged as nouns)"
 кашлевый	кашлевой	adjective-ending	352	ADJ	"{""кашлевой"": 138, ""кашлевого"": 89, ""кашлевые"": 42}"	dictionary spelling is кашлевой
+полка#link	полка	inflected-or-misfiled	352	NOUN	"{""полка"": 352}"	invented key: полка is no registered homograph
 разливный	разливной	adjective-ending	351	ADJ	"{""разливного"": 140, ""разливное"": 125, ""разливной"": 22}"	wrong ending (was keep: real adjective, standard dictionary form)
 сплит-системы	сплит-система	inflected-or-misfiled	351	NOUN	"{""сплит-системы"": 351}"	Plural filed as lemma
 трущийся	тереться	verb-form	351	VERB	"{""трущихся"": 255, ""трущиеся"": 74, ""трущимися"": 20}"	participle that only describes the action
@@ -2338,3 +2343,4 @@ lemma	correct	category	frequency	pos	forms	reason
 Печор	Печора	cut-off	223	PROPN	"{""печора"": 94, ""печоре"": 88, ""печор"": 21}"	cut-off river and town name
 всетака	всё-таки	inflected-or-misfiled	223	NOUN	"{""всетаки"": 223}"	misspelling of всё-таки written without the hyphen
 прибывание	пребывание	inflected-or-misfiled	223	NOUN	"{""прибывания"": 125, ""прибывание"": 83, ""прибывании"": 5}"	"the examples all mean ""stay"", so this is a misspelling; прибывание ""arrival"" is rare and not shown (the usual noun is прибытие)"
+дробилка#link	дробилка	inflected-or-misfiled	223	NOUN	"{""дробилка"": 223}"	invented key: дробилка is no registered homograph

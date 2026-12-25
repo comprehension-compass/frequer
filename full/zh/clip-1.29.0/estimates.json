@@ -1,0 +1,1619 @@
+{
+"sample": "60,000 HPLT-v2 zh sentences holding one of the characters (/tmp work sample, the frequer review sample), both releases through frequer Runtime",
+"pairs": [
+[
+"美",
+"美国",
+{
+"美国": 726,
+"美": 176,
+"(cut differently)": 220
+}
+],
+[
+"中",
+"中国",
+{
+"中#zhōng": 92,
+"中国": 232,
+"(cut differently)": 62,
+"中#zhòng": 11,
+"中文": 1
+}
+],
+[
+"日",
+"日本",
+{
+"(cut differently)": 27,
+"日本": 147,
+"日": 42,
+"日语": 1
+}
+],
+[
+"华",
+"中国",
+{
+"中国": 134,
+"(cut differently)": 37
+}
+],
+[
+"台",
+"台湾",
+{
+"台湾": 108,
+"台#stage": 31,
+"(cut differently)": 17
+}
+],
+[
+"欧",
+"欧洲",
+{
+"欧洲": 89,
+"(cut differently)": 23,
+"欧": 3,
+"欧盟": 1
+}
+],
+[
+"韩",
+"韩国",
+{
+"韩国": 98,
+"(cut differently)": 14,
+"韩": 1
+}
+],
+[
+"俄",
+"俄罗斯",
+{
+"俄罗斯": 96,
+"(cut differently)": 6,
+"俄": 2
+}
+],
+[
+"港",
+"香港",
+{
+"香港": 78,
+"(cut differently)": 5,
+"港": 1
+}
+],
+[
+"众",
+"众议院",
+{
+"众议院": 23,
+"(cut differently)": 29,
+"众": 23
+}
+],
+[
+"京",
+"北京",
+{
+"北京": 67,
+"(cut differently)": 7
+}
+],
+[
+"沪",
+"上海",
+{
+"上海": 43,
+"(cut differently)": 1
+}
+],
+[
+"乌",
+"乌克兰",
+{
+"乌克兰": 34,
+"乌兹别克斯坦": 4,
+"(cut differently)": 3
+}
+],
+[
+"么",
+"吗",
+{
+"吗": 39
+}
+],
+[
+"呆",
+"待#dāi",
+{
+"待#dāi": 30,
+"(cut differently)": 5
+}
+],
+[
+"印",
+"印度",
+{
+"印": 9,
+"印度": 20,
+"(cut differently)": 4,
+"印度洋": 1
+}
+],
+[
+"英",
+"英国",
+{
+"英国": 17,
+"英": 8,
+"(cut differently)": 5
+}
+],
+[
+"粤",
+"广东",
+{
+"广东": 29,
+"(cut differently)": 1
+}
+],
+[
+"越",
+"越南",
+{
+"越": 14,
+"越南": 7,
+"(cut differently)": 6
+}
+],
+[
+"澳",
+"澳大利亚",
+{
+"澳大利亚": 20,
+"澳门": 6,
+"(cut differently)": 1
+}
+],
+[
+"喜",
+"喜欢",
+{
+"喜欢": 26
+}
+],
+[
+"妳",
+"你",
+{
+"你": 26
+}
+],
+[
+"宜",
+"宜昌",
+{
+"宜昌": 25,
+"(cut differently)": 1
+}
+],
+[
+"沈",
+"沉",
+{
+"沉": 25
+}
+],
+[
+"墨",
+"墨西哥",
+{
+"墨西哥": 21,
+"(cut differently)": 3
+}
+],
+[
+"著",
+"着#zhe",
+{
+"着#zhe": 13,
+"(cut differently)": 3,
+"著": 6
+}
+],
+[
+"广",
+"广州",
+{
+"广州": 17,
+"广": 5
+}
+],
+[
+"府",
+"政府",
+{
+"府": 8,
+"政府": 12,
+"(cut differently)": 2
+}
+],
+[
+"媒",
+"媒体",
+{
+"媒": 19,
+"媒体": 1,
+"(cut differently)": 1
+}
+],
+[
+"补",
+"捕",
+{
+"补": 18,
+"(cut differently)": 1
+}
+],
+[
+"泰",
+"泰国",
+{
+"泰国": 19
+}
+],
+[
+"朝",
+"朝鲜",
+{
+"朝": 13,
+"朝鲜": 4,
+"(cut differently)": 1
+}
+],
+[
+"葡",
+"葡萄牙",
+{
+"(cut differently)": 10,
+"葡萄牙": 8
+}
+],
+[
+"掏",
+"淘",
+{
+"淘": 17
+}
+],
+[
+"亚",
+"亚洲",
+{
+"亚": 6,
+"亚洲": 9,
+"(cut differently)": 2
+}
+],
+[
+"巴",
+"巴基斯坦",
+{
+"(cut differently)": 1,
+"巴基斯坦": 7,
+"巴西": 8
+}
+],
+[
+"法",
+"法国",
+{
+"法国": 3,
+"法": 12
+}
+],
+[
+"共",
+"共产党",
+{
+"(cut differently)": 4,
+"共产党": 10,
+"共": 1
+}
+],
+[
+"庆",
+"重庆",
+{
+"重庆": 8,
+"(cut differently)": 6
+}
+],
+[
+"澳",
+"澳门",
+{
+"澳门": 14
+}
+],
+[
+"衣",
+"衣索比亚",
+{
+"衣索比亚": 12,
+"(cut differently)": 2
+}
+],
+[
+"德",
+"德国",
+{
+"德国": 12,
+"德语": 1
+}
+],
+[
+"川",
+"四川",
+{
+"四川": 7,
+"(cut differently)": 6
+}
+],
+[
+"巴",
+"巴勒斯坦",
+{
+"巴基斯坦": 5,
+"(cut differently)": 2,
+"巴勒斯坦": 2,
+"巴西": 2
+}
+],
+[
+"目",
+"目的",
+{
+"目的": 9,
+"(cut differently)": 1
+}
+],
+[
+"地",
+"的",
+{
+"地#de": 6,
+"的": 2,
+"地#dì": 2
+}
+],
+[
+"藏",
+"西藏",
+{
+"(cut differently)": 2,
+"西藏": 6,
+"藏": 1
+}
+],
+[
+"太",
+"太平洋",
+{
+"太": 71,
+"太平洋": 19,
+"(cut differently)": 5
+}
+],
+[
+"恩",
+"嗯",
+{
+"嗯": 5,
+"(cut differently)": 2
+}
+],
+[
+"乌",
+"乌兹别克斯坦",
+{
+"乌克兰": 1,
+"乌兹别克斯坦": 5,
+"(cut differently)": 1
+}
+],
+[
+"鄂",
+"湖北",
+{
+"湖北": 6
+}
+],
+[
+"肾",
+"甚至",
+{
+"甚至": 5
+}
+],
+[
+"菲",
+"菲律宾",
+{
+"菲律宾": 5
+}
+],
+[
+"阿",
+"阿富汗",
+{
+"阿国": 2,
+"阿富汗": 2,
+"(cut differently)": 1
+}
+],
+[
+"以",
+"以色列",
+{
+"以": 3,
+"以色列": 2
+}
+],
+[
+"汉",
+"武汉",
+{
+"武汉": 1,
+"(cut differently)": 1,
+"汉语": 1,
+"汉": 1,
+"四汉": 1
+}
+],
+[
+"委",
+"委内瑞拉",
+{
+"(cut differently)": 4,
+"委": 1
+}
+],
+[
+"策",
+"政策",
+{
+"政策": 5
+}
+],
+[
+"参",
+"参议院",
+{
+"参议院": 2,
+"参": 2
+}
+],
+[
+"国",
+"国民党",
+{
+"国": 3,
+"(cut differently)": 1
+}
+],
+[
+"巴",
+"巴西",
+{
+"巴西": 1,
+"(cut differently)": 2,
+"巴": 1
+}
+],
+[
+"非",
+"非洲",
+{
+"非洲": 2,
+"(cut differently)": 1,
+"非-": 1
+}
+],
+[
+"荷",
+"荷兰",
+{
+"荷兰": 3,
+"(cut differently)": 1
+}
+],
+[
+"疆",
+"新疆",
+{
+"新疆": 3
+}
+],
+[
+"办",
+"办事处",
+{
+"办": 3
+}
+],
+[
+"固",
+"故",
+{
+"固": 3
+}
+],
+[
+"硕",
+"硕士生",
+{
+"硕士生": 3
+}
+],
+[
+"窜",
+"蹿",
+{
+"蹿": 3
+}
+],
+[
+"柬",
+"柬埔寨",
+{
+"柬埔寨": 3
+}
+],
+[
+"伊",
+"伊朗",
+{
+"伊": 3
+}
+],
+[
+"知",
+"知道",
+{
+"知道": 3
+}
+],
+[
+"斯",
+"斯里兰卡",
+{
+"(cut differently)": 1,
+"斯里兰卡": 2
+}
+],
+[
+"秘",
+"秘书",
+{
+"秘书": 3
+}
+],
+[
+"吉",
+"吉尔吉斯斯坦",
+{
+"(cut differently)": 1,
+"吉": 2
+}
+],
+[
+"作",
+"做",
+{
+"作": 3
+}
+],
+[
+"捷",
+"捷克",
+{
+"捷克": 3
+}
+],
+[
+"英",
+"英语",
+{
+"英语": 1,
+"英": 1
+}
+],
+[
+"湘",
+"湖南",
+{
+"(cut differently)": 1,
+"湖南": 1
+}
+],
+[
+"加",
+"加拿大",
+{
+"加拿大": 2
+}
+],
+[
+"皖",
+"安徽",
+{
+"安徽": 2
+}
+],
+[
+"印",
+"印度洋",
+{
+"印": 1,
+"(cut differently)": 1
+}
+],
+[
+"飚",
+"飙",
+{
+"飙": 1
+}
+],
+[
+"藉",
+"借",
+{
+"藉": 1
+}
+],
+[
+"德",
+"德语",
+{
+"德语": 1
+}
+],
+[
+"埃",
+"埃及",
+{
+"埃及": 1
+}
+],
+[
+"缅",
+"缅甸",
+{
+"缅": 1
+}
+],
+[
+"葡",
+"葡萄牙语",
+{
+"葡萄牙语": 1
+}
+],
+[
+"意",
+"意大利",
+{
+"意大利": 1
+}
+],
+[
+"馀",
+"余#surplus",
+{
+"余#surplus": 1
+}
+],
+[
+"抑",
+"亦",
+{
+"亦": 1
+}
+],
+[
+"赤",
+"赤道几内亚",
+{
+"赤道几内亚": 1
+}
+],
+[
+"日",
+"日语",
+{
+"日": 1
+}
+],
+[
+"昆",
+"昆明",
+{
+"昆明": 1
+}
+],
+[
+"马",
+"马来西亚",
+{
+"马": 1
+}
+],
+[
+"钜",
+"巨",
+{
+"巨": 1
+}
+],
+[
+"侦",
+"侦察",
+{
+"侦察": 1
+}
+],
+[
+"中",
+"中#zhōng",
+{
+"中#zhōng": 4838,
+"(cut differently)": 119,
+"中国": 23,
+"中文": 1
+}
+],
+[
+"以",
+"以",
+{
+"以": 2191,
+"(cut differently)": 8,
+"以色列": 1
+}
+],
+[
+"日",
+"日",
+{
+"日本": 16,
+"日": 1864,
+"(cut differently)": 34,
+"-日": 2
+}
+],
+[
+"地",
+"地#de",
+{
+"地#de": 1217,
+"(cut differently)": 18,
+"的": 1
+}
+],
+[
+"超",
+"超",
+{
+"超": 435,
+"(cut differently)": 21,
+"超-": 28
+}
+],
+[
+"越",
+"越",
+{
+"越": 351,
+"(cut differently)": 11,
+"越南": 7
+}
+],
+[
+"地",
+"地#dì",
+{
+"地#dì": 337,
+"(cut differently)": 18,
+"的": 8
+}
+],
+[
+"共",
+"共",
+{
+"共": 277,
+"(cut differently)": 25,
+"共产党": 9
+}
+],
+[
+"加",
+"加",
+{
+"加": 225,
+"加拿大": 5,
+"(cut differently)": 12
+}
+],
+[
+"作",
+"作",
+{
+"作": 190,
+"(cut differently)": 29,
+"做": 3
+}
+],
+[
+"台",
+"台#stage",
+{
+"台#stage": 145,
+"(cut differently)": 9,
+"台湾": 8
+}
+],
+[
+"美",
+"美",
+{
+"(cut differently)": 29,
+"美": 115,
+"美国": 9,
+"美语": 1
+}
+],
+[
+"版",
+"版",
+{
+"版": 130,
+"-版": 7,
+"(cut differently)": 4
+}
+],
+[
+"知",
+"知",
+{
+"知道": 1,
+"知": 127,
+"(cut differently)": 10
+}
+],
+[
+"中",
+"中#zhòng",
+{
+"中#zhòng": 47,
+"(cut differently)": 18,
+"中国": 9
+}
+],
+[
+"广",
+"广",
+{
+"广": 57,
+"广州": 7,
+"(cut differently)": 3
+}
+],
+[
+"非",
+"非",
+{
+"非": 47,
+"非-": 14,
+"(cut differently)": 2
+}
+],
+[
+"朝",
+"朝",
+{
+"(cut differently)": 8,
+"朝": 40,
+"朝鲜": 1
+}
+],
+[
+"委",
+"委",
+{
+"(cut differently)": 14,
+"委": 26,
+"委内瑞拉": 4
+}
+],
+[
+"印",
+"印",
+{
+"印": 29,
+"印度洋": 3,
+"印度": 5,
+"(cut differently)": 1
+}
+],
+[
+"藏",
+"藏",
+{
+"藏": 30,
+"(cut differently)": 3,
+"西藏": 4
+}
+],
+[
+"意",
+"意",
+{
+"意": 19,
+"意大利": 6,
+"(cut differently)": 4
+}
+],
+[
+"参",
+"参",
+{
+"参": 21,
+"(cut differently)": 2,
+"参议院": 2,
+"参-": 1
+}
+],
+[
+"欧",
+"欧",
+{
+"欧洲": 4,
+"欧": 7,
+"欧盟": 1,
+"(cut differently)": 9,
+"欧语": 2
+}
+],
+[
+"墨",
+"墨",
+{
+"墨西哥": 8,
+"墨": 5,
+"(cut differently)": 3
+}
+],
+[
+"郑",
+"郑",
+{
+"郑州": 3,
+"郑": 13
+}
+],
+[
+"众",
+"众",
+{
+"(cut differently)": 5,
+"众议院": 1,
+"众": 8
+}
+],
+[
+"葡",
+"葡",
+{
+"葡萄牙语": 2,
+"葡萄牙": 8,
+"葡": 0
+}
+],
+[
+"阿",
+"阿",
+{
+"阿": 5,
+"(cut differently)": 1,
+"四阿": 1,
+"阿西哥": 1
+}
+],
+[
+"巴",
+"巴",
+{
+"巴基斯坦": 3,
+"(cut differently)": 1,
+"巴": 1,
+"巴勒斯坦": 3
+}
+],
+[
+"府",
+"府",
+{
+"政府": 4,
+"府": 1
+}
+],
+[
+"港",
+"港",
+{
+"香港": 3,
+"港": 1
+}
+],
+[
+"英",
+"英",
+{
+"英": 2,
+"英文": 1
+}
+],
+[
+"中",
+"中",
+{
+"中国": 1,
+"中": 0
+}
+],
+[
+"乌",
+"乌",
+{
+"乌克兰": 1,
+"乌": 0
+}
+]
+],
+"judge": {
+"what": "Opus, blind to which release, on 500 sampled occurrences that 1.29.0 files differently from 1.20.0 at the same span: which lemma is right (new = 1.29.0)",
+"triples": {
+"中|中#zhōng|中国": {
+"judged": 18,
+"new_right": 1,
+"wrong": 16,
+"move": false
+},
+"众|众议院|众": {
+"judged": 18,
+"new_right": 17,
+"wrong": 0,
+"move": true
+},
+"美|美国|美": {
+"judged": 92,
+"new_right": 89,
+"wrong": 2,
+"move": true
+},
+"巴|巴基斯坦|巴西": {
+"judged": 5,
+"new_right": 0,
+"wrong": 5,
+"move": false
+},
+"超|超|超-": {
+"judged": 20,
+"new_right": 3,
+"wrong": 12,
+"move": false
+},
+"作|作|做": {
+"judged": 3,
+"new_right": 0,
+"wrong": 2,
+"move": false
+},
+"共|共产党|共": {
+"judged": 1,
+"new_right": 1,
+"wrong": 0,
+"move": false
+},
+"日|日本|日": {
+"judged": 29,
+"new_right": 26,
+"wrong": 3,
+"move": true
+},
+"朝|朝鲜|朝": {
+"judged": 9,
+"new_right": 9,
+"wrong": 0,
+"move": true
+},
+"越|越|越南": {
+"judged": 7,
+"new_right": 1,
+"wrong": 6,
+"move": false
+},
+"阿|阿富汗|阿国": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"媒|媒体|媒": {
+"judged": 10,
+"new_right": 0,
+"wrong": 10,
+"move": false
+},
+"台|台湾|台#stage": {
+"judged": 21,
+"new_right": 17,
+"wrong": 4,
+"move": true
+},
+"版|版|-版": {
+"judged": 5,
+"new_right": 3,
+"wrong": 0,
+"move": false
+},
+"澳|澳大利亚|澳门": {
+"judged": 3,
+"new_right": 3,
+"wrong": 0,
+"move": false
+},
+"法|法国|法": {
+"judged": 9,
+"new_right": 8,
+"wrong": 1,
+"move": true
+},
+"藏|藏|西藏": {
+"judged": 3,
+"new_right": 0,
+"wrong": 3,
+"move": false
+},
+"非|非洲|非-": {
+"judged": 1,
+"new_right": 1,
+"wrong": 0,
+"move": false
+},
+"日|日|日本": {
+"judged": 12,
+"new_right": 1,
+"wrong": 11,
+"move": false
+},
+"中|中国|中#zhōng": {
+"judged": 56,
+"new_right": 34,
+"wrong": 19,
+"move": false
+},
+"广|广|广州": {
+"judged": 4,
+"new_right": 0,
+"wrong": 2,
+"move": false
+},
+"中|中#zhòng|中国": {
+"judged": 6,
+"new_right": 0,
+"wrong": 6,
+"move": false
+},
+"汉|武汉|四汉": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"非|非|非-": {
+"judged": 6,
+"new_right": 2,
+"wrong": 3,
+"move": false
+},
+"补|捕|补": {
+"judged": 9,
+"new_right": 9,
+"wrong": 0,
+"move": true
+},
+"巴|巴西|巴": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"台|台#stage|台湾": {
+"judged": 6,
+"new_right": 0,
+"wrong": 6,
+"move": false
+},
+"巴|巴勒斯坦|巴基斯坦": {
+"judged": 4,
+"new_right": 1,
+"wrong": 3,
+"move": false
+},
+"地|地#dì|的": {
+"judged": 3,
+"new_right": 0,
+"wrong": 2,
+"move": false
+},
+"印|印度|印": {
+"judged": 5,
+"new_right": 4,
+"wrong": 0,
+"move": false
+},
+"郑|郑|郑州": {
+"judged": 2,
+"new_right": 1,
+"wrong": 1,
+"move": false
+},
+"葡|葡|葡萄牙": {
+"judged": 5,
+"new_right": 3,
+"wrong": 0,
+"move": false
+},
+"巴|巴勒斯坦|巴西": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"中|中|中国": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"地|的|地#de": {
+"judged": 4,
+"new_right": 1,
+"wrong": 3,
+"move": false
+},
+"府|府|政府": {
+"judged": 3,
+"new_right": 0,
+"wrong": 3,
+"move": false
+},
+"意|意|意大利": {
+"judged": 4,
+"new_right": 3,
+"wrong": 1,
+"move": false
+},
+"乌|乌克兰|乌兹别克斯坦": {
+"judged": 2,
+"new_right": 0,
+"wrong": 2,
+"move": false
+},
+"以|以色列|以": {
+"judged": 2,
+"new_right": 2,
+"wrong": 0,
+"move": false
+},
+"印|印|印度": {
+"judged": 4,
+"new_right": 0,
+"wrong": 4,
+"move": false
+},
+"亚|亚洲|亚": {
+"judged": 3,
+"new_right": 2,
+"wrong": 1,
+"move": false
+},
+"广|广州|广": {
+"judged": 1,
+"new_right": 1,
+"wrong": 0,
+"move": false
+},
+"墨|墨|墨西哥": {
+"judged": 6,
+"new_right": 0,
+"wrong": 6,
+"move": false
+},
+"著|着#zhe|著": {
+"judged": 5,
+"new_right": 4,
+"wrong": 1,
+"move": true
+},
+"越|越南|越": {
+"judged": 7,
+"new_right": 6,
+"wrong": 1,
+"move": true
+},
+"参|参|参议院": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"加|加|加拿大": {
+"judged": 2,
+"new_right": 0,
+"wrong": 2,
+"move": false
+},
+"日|日语|日": {
+"judged": 1,
+"new_right": 1,
+"wrong": 0,
+"move": false
+},
+"府|政府|府": {
+"judged": 6,
+"new_right": 5,
+"wrong": 0,
+"move": true
+},
+"太|太平洋|太": {
+"judged": 8,
+"new_right": 8,
+"wrong": 0,
+"move": true
+},
+"中|中国|中#zhòng": {
+"judged": 5,
+"new_right": 0,
+"wrong": 5,
+"move": false
+},
+"美|美|美国": {
+"judged": 4,
+"new_right": 0,
+"wrong": 4,
+"move": false
+},
+"巴|巴|巴勒斯坦": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"地|的|地#dì": {
+"judged": 1,
+"new_right": 1,
+"wrong": 0,
+"move": false
+},
+"葡|葡|葡萄牙语": {
+"judged": 2,
+"new_right": 0,
+"wrong": 2,
+"move": false
+},
+"港|香港|港": {
+"judged": 1,
+"new_right": 1,
+"wrong": 0,
+"move": false
+},
+"欧|欧|欧盟": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"地|地#de|的": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"作|做|作": {
+"judged": 3,
+"new_right": 3,
+"wrong": 0,
+"move": false
+},
+"知|知|知道": {
+"judged": 1,
+"new_right": 1,
+"wrong": 0,
+"move": false
+},
+"英|英国|英": {
+"judged": 7,
+"new_right": 5,
+"wrong": 1,
+"move": true
+},
+"马|马来西亚|马": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"办|办事处|办": {
+"judged": 2,
+"new_right": 1,
+"wrong": 1,
+"move": false
+},
+"欧|欧洲|欧": {
+"judged": 2,
+"new_right": 0,
+"wrong": 2,
+"move": false
+},
+"欧|欧|欧洲": {
+"judged": 2,
+"new_right": 2,
+"wrong": 0,
+"move": false
+},
+"共|共|共产党": {
+"judged": 5,
+"new_right": 1,
+"wrong": 4,
+"move": false
+},
+"众|众|众议院": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"参|参|参-": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"印|印|印度洋": {
+"judged": 3,
+"new_right": 0,
+"wrong": 3,
+"move": false
+},
+"巴|巴|巴基斯坦": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"港|港|香港": {
+"judged": 2,
+"new_right": 1,
+"wrong": 1,
+"move": false
+},
+"中|中#zhōng|中文": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"中|中国|中文": {
+"judged": 1,
+"new_right": 0,
+"wrong": 0,
+"move": false
+},
+"日|日本|日语": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"以|以|以色列": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"欧|欧|欧语": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"伊|伊朗|伊": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"委|委|委内瑞拉": {
+"judged": 2,
+"new_right": 0,
+"wrong": 2,
+"move": false
+},
+"欧|欧洲|欧盟": {
+"judged": 1,
+"new_right": 1,
+"wrong": 0,
+"move": false
+},
+"朝|朝|朝鲜": {
+"judged": 1,
+"new_right": 0,
+"wrong": 0,
+"move": false
+},
+"阿|阿|四阿": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"俄|俄罗斯|俄": {
+"judged": 1,
+"new_right": 1,
+"wrong": 0,
+"move": false
+},
+"汉|武汉|汉语": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"乌|乌兹别克斯坦|乌克兰": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"阿|阿|阿西哥": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+},
+"英|英|英文": {
+"judged": 1,
+"new_right": 1,
+"wrong": 0,
+"move": false
+},
+"德|德国|德语": {
+"judged": 1,
+"new_right": 0,
+"wrong": 1,
+"move": false
+}
+},
+"rule": "a move is applied only for a (form, 1.20.0 lemma, 1.29.0 lemma) triple judged at least 5 times with 1.29.0 right on at least 70% of the decided ones"
+},
+"sample_tai": "太 pairs: from a second run of 25,000 HPLT sentences holding 太 (the main sample saw 太 → 太平洋 only 9 times)"
+}

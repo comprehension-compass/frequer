@@ -40,8 +40,9 @@ case "$LANG_CODE" in   # the lemma release each language counts with (its wheel 
       WHEEL_SHA=724504c5170c2556585c53db9fcfc36d87505807ce5d67671f9ad38490910075
       HE_COMMIT=089b1f9890616d27d23aa805137589706f5415dd   # Honeyeater: ar 1.24.0 pinned; blank spaCy, no model
       SYNC_GROUP=() ;;
-  de) WHEEL=honeyeater_lemma_de-1.5.1-py3-none-any.whl
-      WHEEL_SHA=f14d4d64be671ac155c5dc6f9c67d98e851ee9e507e27c2705ad0338c27f7822
+  de) WHEEL=honeyeater_lemma_de-1.21.0-py3-none-any.whl
+      WHEEL_SHA=58d619f4ffe1c311a01a1055fa67dee4bebd6a1bf34523d49bbf5656ccf002cf
+      HE_COMMIT=7a13c663ac3b9e1b5a5688ee2ce92f5212d46030   # Honeyeater main that de 1.21.0's parity ran against
       SYNC_GROUP=() ;;
   ne) WHEEL=honeyeater_lemma_ne-1.19.0-py3-none-any.whl
       WHEEL_SHA=a452e8cd092f7fed962edd6ba626240585f3390fd7bd45e7c38a0267d183b97e
@@ -86,7 +87,8 @@ if [ "$LANG_CODE" = ru ] && ! "$PY" -c "import ru_core_news_sm" 2>/dev/null; the
 fi
 # shards the coordinator counted before the run was distributed (deterministic names): cut past, never counted
 SKIP=()
-if [ -z "${SHARE:-}" ] && git -C "$FQ" show "origin/${LANG_CODE}-shards-setup:skip/${SKIP_NAME:-$LANG_CODE}.txt" > "$WORK/skip.txt" 2>/dev/null; then
+if [ -n "${SKIP_FILE:-}" ]; then SKIP=(--skip-file "$SKIP_FILE"); fi   # a hand-split part: the shards another machine counts
+if [ -z "${SHARE:-}" ] && [ -z "${SKIP_FILE:-}" ] && git -C "$FQ" show "origin/${LANG_CODE}-shards-setup:skip/${SKIP_NAME:-$LANG_CODE}.txt" > "$WORK/skip.txt" 2>/dev/null; then
   SKIP=(--skip-file "$WORK/skip.txt")
 fi
 [ -d "$WORK/deps/zstandard" ] || uv pip install -q --python "$PY" --target "$WORK/deps" zstandard

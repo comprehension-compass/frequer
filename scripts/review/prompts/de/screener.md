@@ -16,7 +16,9 @@ Below are lemmas (lemma, POS tag, how it is written in text). Most are fine. Lis
 Do NOT list ordinary words, established loans, nationally famous institutions (Bundestag, ARD, Deutsche Bahn),
 acronyms and abbreviations used as words (EU, USA, GmbH, PDF, WG, Kita, Lkw), demonyms of listed places (Berliner,
 Münchner), planets, interjections or grammatical words (including einem, eines, einer, einen, which are their own
-lemmas). DO list colloquial contractions (ner, gabs, aufm), Binnen-I forms (KundInnen) and Swiss ss spellings (Gruss).
+lemmas). DO list colloquial contractions (ner, gabs, aufm), Binnen-I forms (KundInnen) and Swiss ss spellings (Gruss), and regular
+feminine nouns for people and animals (Lehrerin, Ärztin, Freundin, Bundeskanzlerin), which now take the masculine
+(not Frau, Mutter, Schwester, Tochter, Prinzessin).
 
 Answer with one suspect per line: `<lemma>\t<short reason>`, the lemma copied exactly. If there are none, answer
 `none`. Nothing else.

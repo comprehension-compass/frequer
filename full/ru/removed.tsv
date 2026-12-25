@@ -615,6 +615,7 @@
 Ник	2096	PROPN	merged	ник	common word (nickname) mistagged as PROPN	{"ник": 2034, "ника": 39, "нику": 23}
 Влад	2094	PROPN	review-drop		first name	{"влад": 1146, "влада": 537, "владом": 103}
 Майнкрафт	2090	PROPN	review-drop		game/brand name	{"майнкрафт": 1943, "майнкрафта": 120, "майнкрафте": 25}
+лак#fist	2089	NOUN	merged	лак	invented key: лак is no registered homograph	{"лак": 2089}
 Джонс	2088	PROPN	review-drop		surname	{"джонс": 1299, "джонса": 498, "джонсом": 136}
 очередность	2088	NOUN	merged	очерёдность	same word, ё missing	{"очередности": 1049, "очередность": 955, "очередностью": 77}
 Чайковский	2084	PROPN	review-drop		Surname of person	{"чайковского": 1453, "чайковский": 492, "чайковскому": 43}
@@ -1505,6 +1506,7 @@ Google Chrome	1590	PROPN	review-drop		Latin script, brand	{"google chrome": 1590
 тер	1048	PROPN	review-drop		fragment, no examples	{"тер": 349, "тра": 227, "терм": 101}
 шкода	1048	PROPN	review-drop		examples are the car brand Škoda	{"шкода": 753, "шкоды": 148, "шкоду": 79}
 УМК	1047	PROPN	review-drop		abbreviation, full form is a phrase	{"умк": 1047}
+опцион#organ	1047	NOUN	merged	опцион	invented key: опцион is no registered homograph	{"опционов": 1047}
 Бэтмен	1046	PROPN	review-drop		fictional character	{"бэтмен": 432, "бэтмена": 410, "бэтмене": 96}
 Крайнего	1045	PROPN	merged	крайний	oblique form of a common adjective	{"крайнего": 1045}
 Авито	1043	PROPN	review-drop		website/brand	{"авито": 1043}
@@ -2097,6 +2099,7 @@ Associated Press	809	PROPN	review-drop		Latin script	{"associated press": 809}
 ЦФО	789	PROPN	place-drop		federal district, a region (was drop: specialist regional acronym (federal district))	{"цфо": 789}
 Джокович	787	PROPN	review-drop		surname of a tennis player	{"джокович": 586, "джоковича": 135, "джоковичем": 58}
 красносельский	787	ADJ	review-drop		small-district adjective	{"красносельского": 213, "красносельском": 174, "красносельский": 170}
+чек#background	787	NOUN	merged	чек	invented key: чек is no registered homograph	{"чек": 787}
 Биробиджан	786	PROPN	place-drop		place name	{"биробиджане": 314, "биробиджана": 308, "биробиджан": 153}
 НИОКР	786	PROPN	review-drop		economics jargon, abbreviation of a phrase (was keep: ordinary Russian acronym in official/business texts)	{"ниокр": 784, "ниокра": 1, "ниокре": 1}
 ООП	786	NOUN	review-drop		technical acronym	{"ооп": 786}
@@ -4828,6 +4831,7 @@ Lada Priora	367	PROPN	review-drop		Latin-script brand	{"lada priora": 367}
 Щукин	363	PROPN	review-drop		surname	{"щукин": 156, "щукина": 91, "щукино": 81}
 дунай	363	PROPN	merged	Дунай	river name in lower case is the majority reading (was pending-names: river)	{"дунае": 141, "дунаев": 125, "дунаю": 89}
 ингридиент	363	NOUN	merged	ингредиент	misspelling	{"ингридиенты": 203, "ингридиентов": 108, "ингридиент": 17}
+сушилка#link	363	NOUN	merged	сушилка	invented key: сушилка is no registered homograph	{"сушилка": 363}
 четче	363	NOUN	merged	чёткий	comparative under its positive adjective	{"четче": 361, "почетче": 2}
 Аверина	362	PROPN	review-drop		surname	{"аверин": 162, "аверина": 120, "авериной": 37}
 Александр Кокорин	362	PROPN	review-drop		person	{"александр кокорин": 216, "александра кокорина": 121, "александром кокориным": 17}
@@ -4983,6 +4987,7 @@ SARS-CoV-2	352	NOUN	review-drop		abbreviation/technical designation	{"sars cov-2
 Харт	352	PROPN	review-drop		surname	{"харт": 232, "харта": 60, "хартом": 25}
 ет	352	PUNCT	review-drop		cut-off fragment, no examples	{"ет": 321, "етом": 17, "ета": 10}
 кашлевый	352	ADJ	merged	кашлевой	dictionary spelling is кашлевой	{"кашлевой": 138, "кашлевого": 89, "кашлевые": 42}
+полка#link	352	NOUN	merged	полка	invented key: полка is no registered homograph	{"полка": 352}
 стеблевый	352	ADJ	merged	стеблевой	dictionary form is стеблевой (was keep: standard dictionary adjective)	{"стеблевыми": 85, "стеблевые": 84, "стеблевой": 71}
 ГУВМ	351	PROPN	review-drop		regional/specialist agency subdivision	{"гувм": 351}
 Карфаген	351	PROPN	place-drop		ancient city; place name	{"карфаген": 184, "карфагена": 114, "карфагеном": 31}
@@ -7614,6 +7619,7 @@ Mail.ru Group	230	PROPN	review-drop		company, Latin script	{"mail.ru group": 230
 Сирин	223	PROPN	review-drop		epithet of a saint	{"сирин": 118, "сирина": 88, "сирину": 12}
 Швецова	223	PROPN	review-drop		surname	{"швецова": 162, "швецовой": 42, "швецову": 17}
 всетака	223	NOUN	merged	всё-таки	misspelling of всё-таки written without the hyphen	{"всетаки": 223}
+дробилка#link	223	NOUN	merged	дробилка	invented key: дробилка is no registered homograph	{"дробилка": 223}
 заселённый	223	VERB	merged	заселить	participle that only says what was done	{"заселенные": 44, "заселенных": 28, "заселенном": 20}
 несчастливец	223	PROPN	review-drop		forms are almost all the surname Несчастливцев, in 4 documents	{"несчастливцев": 214, "несчастливца": 6, "несчастливец": 2}
 овер	223	NOUN	review-drop		betting jargon and garbled forms	{"овер": 70, "оверим": 55, "оверо": 46}
