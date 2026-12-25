@@ -9,9 +9,9 @@ set -euo pipefail
 LANG_CODE=$1; PART=$2; WORKERS=${3:-4}
 HE_COMMIT=c07c701585902f15fee2ef96a45893b1a5476940          # the counting runtime; shards are stamped with it
 case "$LANG_CODE" in   # the lemma release each language counts with (its wheel is on <lang>-shards-setup)
-  ja) WHEEL=honeyeater_lemma_ja-1.18.0-py3-none-any.whl   # in SHARE/wheels
-      WHEEL_SHA=1d013ab77810ace9e162395d0e6a9dd19f3b145880d6a63cd74b49b68f9719b1
-      HE_COMMIT=6ab5c55179d7adff2044ffc00a8a0ed89e323310   # Honeyeater main: ja 1.18.0's app parity ran here (0 of 4,524, units 0 of 747); not pinned yet
+  ja) WHEEL=honeyeater_lemma_ja-1.28.0-py3-none-any.whl   # in SHARE/wheels; guide v3.103 spellings (kanji from 30% of uses, two words two lemmas)
+      WHEEL_SHA=af5e06fe504a6ced45bbda84e2e82d386df691c220086805287accb685a9b4cc
+      HE_COMMIT=d92afae1f0ae59cc35d2f4c4fb48b1a3443e039b   # Honeyeater main: ja 1.28.0's app parity ran here (0 of 4,524, units 0 of 747); not pinned yet
       SYNC_GROUP=(--group nlp-models) ;;   # the Japanese dictionary
   es) WHEEL=honeyeater_lemma_es-1.16.0-py3-none-any.whl   # in SHARE/wheels
       WHEEL_SHA=f9cdc5e09325223dd5e28bc0145c9d6f7c088cdbfc728ad11a710619ddbd902d
