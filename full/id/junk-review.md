@@ -14,6 +14,9 @@ the developer to overrule.
 right on held-out sentences; the app's placeholder 82.6 %). The order had settled at 310.6M tokens: split-half disagreement
 1.6 % (top 5k), 2.5 % (10k), 4.1 % (20k), 7.1 % (50k), three checkpoints in a row.
 
+The list is 40,089 entries: the top 40,000 and 89 learnable place and language names that the text rarely has. 2,213 are
+multi-word entries.
+
 ## What was read
 
 | step | words | result |
@@ -49,7 +52,7 @@ in checks around that (*huawei#page*, *mie#flower*) and are gone; the random wor
 6. **Military and police ranks** stay as acronyms (*bripka*, *serda*), like *kapolres*. Three keep their full names instead:
    *komisaris besar*, *letnan kolonel*, *letnan jenderal*.
 7. **Places**: short province names (*Jatim*, *Jabar*) and countries (*Korsel*) are learnable; so are historical kingdoms and world
-   landmarks; long forms (*Pulau Jawa*) are ignored beside the bare name; both usual spellings of a place are learnable.
+   landmarks; long forms (*Pulau Jawa*) are ignored beside the bare name; two established names of one place are both learnable (*Afganistan*, *Afghanistan*), a variant that differs only in a hyphen or space is not.
 8. **Universities** beyond UI, UGM and ITB stay when nationally known (*Unhas*, *Padjadjaran*).
 9. **Slurs and sex-trade spam** are out; the words met in ordinary reading stay.
 
