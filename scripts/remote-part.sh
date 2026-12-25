@@ -28,9 +28,17 @@ case "$LANG_CODE" in   # the lemma release each language counts with (its wheel 
       WHEEL_SHA=2739ff3b99d2d196e041a97d98809493f6596417587875fefa66cbeadadad95f
       HE_COMMIT=3c8e43bbf6b827657e23c92663cfd1bb6a10ccbc   # Honeyeater main with #1257 (Le, Ce, Me are not ordinals); blank spaCy, no model
       SYNC_GROUP=() ;;
+  fi) WHEEL=honeyeater_lemma_fi-1.26.0-py3-none-any.whl
+      WHEEL_SHA=72968c816dfef54a45963af102939b57ed23125c03df88236cc293a972d4d2f7
+      HE_COMMIT=affa798a1a0d640242fa3f09bede4215441b3fa6   # Honeyeater claude/project-thread-vv2jwk: the listed rule, the longer tail ending; blank spaCy, no model
+      SYNC_GROUP=() ;;
   id) WHEEL=honeyeater_lemma_id-1.22.0-py3-none-any.whl
       WHEEL_SHA=0eedfe93435e62c1c1325ed0c5568c003dc3da8038764e2112b0a3ef56b62066
       HE_COMMIT=71bde13762760c4e1a2257816979a1d79c70b3ab   # Honeyeater main: words with endings (#1270); blank spaCy, no model
+      SYNC_GROUP=() ;;
+  ar) WHEEL=honeyeater_lemma_ar-1.24.0-py3-none-any.whl
+      WHEEL_SHA=724504c5170c2556585c53db9fcfc36d87505807ce5d67671f9ad38490910075
+      HE_COMMIT=089b1f9890616d27d23aa805137589706f5415dd   # Honeyeater: ar 1.24.0 pinned; blank spaCy, no model
       SYNC_GROUP=() ;;
   de) WHEEL=honeyeater_lemma_de-1.5.1-py3-none-any.whl
       WHEEL_SHA=f14d4d64be671ac155c5dc6f9c67d98e851ee9e507e27c2705ad0338c27f7822

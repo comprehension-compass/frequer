@@ -51,12 +51,16 @@ class Hygiene(Strict):
     spam_doc_pattern: str = ""
     spam_doc_min: int = 3
     spam_doc_share: float = 0.005
+    #: Page furniture cut out of a line before its tests, its own words not text (Finnish: Wikipedia's section edit
+    #: links, ``[muokkaa | muokkaa wikitekstiä]``, put *muokata* "edit" among the first 200 words). Empty: off.
+    strip_pattern: str = ""
 
 
 class JunkConfig(Strict):
     """The junk-filter heuristics (``frequer/junk.py``); a rule runs only when listed in ``rules``."""
 
-    rules: list[Literal["diversity", "citation", "foreign", "shape", "propn_band", "propn_usage"]] = Field(
+    rules: list[Literal["diversity", "citation", "foreign", "shape", "propn_band", "propn_usage",
+                        "respelled"]] = Field(
         default_factory=list)
     #: Merge an unaccented spelling into the lemma owning its accented spelling when that is this many
     #: times as frequent (None: no accent merges; languages without accents leave it off).
@@ -84,6 +88,8 @@ class JunkConfig(Strict):
     #: where two kanji is an ordinary word, one character).
     short_max_length: int = 2
     short_zipf_min: float = 3.5
+    #: Flag a lemma when another with the same letters, marks aside, is this many times as frequent (the respelled rule).
+    respelled_ratio: float = 10
     propn_drop: float = 0.9
     propn_keep: float = 0.2
     #: Where ``propn_band`` takes its evidence: ``case`` (capitalisation in running text, the case tally) or
