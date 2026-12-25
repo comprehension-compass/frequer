@@ -64,6 +64,10 @@ in checks around that (*huawei#page*, *mie#flower*) and are gone; the random wor
 - Release 1.22.0 sometimes copies a homograph key to an unrelated word (*kawah#time*, *melon#time*, *huawei#page*): 25 or so, all merged here.
   Homograph keys that are real: *kali*, *hak*, *halaman*, *bunga*, *seri*, *apel*.
 - *himpun* loses its *-pun* in the release (*him*).
+- The release files the city *Serang* under the verb *menyerang*. The list was corrected on 2026-12-25
+  (`scripts/correct_id_serang.py`): 224 of 358 sampled *serang* are the place, so 5,798 of the 9,267 counted moved to a new
+  entry *Serang*. It is an estimate, good to about 5 points either way. *Tigrinya*, cut to *tigri*, is listed under its own
+  name. The app still reads both wrongly until the next release learns them.
 - `learnable-multiword-names.tsv`: learnable places of two or more words that the release does not make a unit yet.
 
 `tools/` and `names-review/` hold the scripts as run; their paths are this build's.
