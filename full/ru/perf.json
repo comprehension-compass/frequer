@@ -3,8 +3,8 @@
  "scope": "full",
  "tokens": 418744667,
  "documents": 1044165,
- "lemma_types_ranked": 141222,
- "snapshot_entries": 40363,
+ "lemma_types_ranked": 141170,
+ "snapshot_entries": 40362,
  "stages": [
   {
    "stage": "fetch_decode",
@@ -80,11 +80,11 @@
   }
  ],
  "build_seconds": {
-  "merge": 564.75,
-  "rank": 28.5,
-  "snapshot": 11.85,
-  "cooc": 137.92,
-  "report": 55.01
+  "merge": 368.78,
+  "rank": 15.28,
+  "snapshot": 6.42,
+  "cooc": 96.73,
+  "report": 27.28
  },
  "worker_peak_rss_mb": 2016,
  "build_process_peak_rss_mb": 1912,
@@ -108,7 +108,7 @@
    "n4": 185350
   },
   "shipped_rows": 400000,
-  "table_bytes": 8918361,
+  "table_bytes": 8918360,
   "queue_rows": 2000
  },
  "checks": {
