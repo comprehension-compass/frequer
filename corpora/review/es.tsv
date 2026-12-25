@@ -1420,7 +1420,7 @@ kindergarten	keep	Established loan, especially in Latin America (was drop: Engli
 lun	drop	abbreviation/tech [both reviewers; flag: propn_band]
 mri	drop	English acronym [both reviewers; flag: foreign]
 mu	drop	Names and fragments; real-word use is marginal (was keep: onomatopoeia [both reviewers; flag: propn_band])
-nonagésimo	keep	Real ordinal with some word spellings (nonagésima); most counts are 90º, often meaning degrees. (was drop: only occurs as numerals [both reviewers; flag: citation])
+nonagésimo	drop	an ordinal above 30, which the app does not teach (spelled-number rule) (was keep: Real ordinal with some word spellings (nonagésima); most counts are 90º, often meaning degrees.)
 theme	drop	English [both reviewers; flag: foreign]
 acciona	drop	company [both reviewers; flag: propn_band]
 application	drop	English [both reviewers; flag: foreign]
@@ -3845,7 +3845,7 @@ quot	drop	HTML entity junk [both reviewers; flag: diversity]
 riders	drop	English [both reviewers; flag: foreign]
 saml	drop	specialist acronym [both reviewers; flag: shape]
 sbb	drop	company acronym [both reviewers; flag: propn_band]
-sexagésimo	keep	real ordinal numeral [both reviewers; flag: citation]
+sexagésimo	drop	an ordinal above 30, which the app does not teach (spelled-number rule) (was keep: real ordinal numeral [both reviewers; flag: citation])
 sketchup	drop	software brand [both reviewers; flag: propn_band]
 snack-bar	drop	English hotel-template compound, not established; Spanish uses snack/cafetería [adjudicated; flag: foreign]
 som	drop	acronym, names [both reviewers; flag: propn_band]
@@ -5387,7 +5387,7 @@ burst	drop	English word [both reviewers; flag: foreign]
 cccb	drop	institution acronym [both reviewers; flag: propn_band]
 centr	merge:centrar	cut form of centrar (centres) [both reviewers; flag: shape]
 centro-sur	drop	hyphenated web compound [both reviewers; flag: shape]
-centésimo	keep	real ordinal, written as 100º [both reviewers; flag: citation]
+centésimo	drop	an ordinal above 30, which the app does not teach (spelled-number rule) (was keep: real ordinal, written as 100º [both reviewers; flag: citation])
 creations	drop	English word [both reviewers; flag: foreign]
 dataset	drop	single-field loan [both reviewers; flag: foreign]
 devi	drop	name [both reviewers; flag: propn_band]
@@ -5589,7 +5589,7 @@ saf	drop	acronym [both reviewers; flag: propn_band]
 scouting	drop	English sports jargon [both reviewers; flag: foreign]
 sct	drop	acronym [both reviewers; flag: propn_band]
 sdg	drop	company acronym [both reviewers; flag: propn_band]
-septuagésimo	keep	real ordinal [both reviewers; flag: citation]
+septuagésimo	drop	an ordinal above 30, which the app does not teach (spelled-number rule) (was keep: real ordinal [both reviewers; flag: citation])
 sgp	drop	acronym [both reviewers; flag: propn_band]
 shared	drop	English word [both reviewers; flag: foreign]
 sica	keep	famous institution (developer ruling 2026-11-01): Central American integration system; was drop: organisation acronym [both reviewers; flag: propn_band]
@@ -6823,7 +6823,7 @@ lpm	drop	abbreviation [both reviewers; flag: propn_band]
 lug	drop	English word [both reviewers; flag: propn_band]
 magnificent	drop	English word [both reviewers; flag: foreign]
 mahle	drop	company [both reviewers; flag: propn_band]
-malayalam	keep	language name, general noun [both reviewers; flag: propn_band]
+malayalam	merge:malayálam	the spelling in the app's learnable-names list (was keep: language name, general noun [both reviewers; flag: propn_band])
 malt	drop	English word [both reviewers; flag: foreign]
 mani	drop	brand/extension junk [both reviewers; flag: propn_band]
 mcp	drop	acronym [both reviewers; flag: propn_band]
@@ -9504,7 +9504,7 @@ nite	drop	English [both reviewers; flag: propn_band]
 nublo	merge:nublar	"Nubla" is a form of nublar; "Nublo" is the name Roque Nublo. (was keep: real DLE adjective (nublado); a common word stays even when many occurrences are a name [adjudicated; flag: propn_band])
 oami	drop	organisation [both reviewers; flag: propn_band]
 oba	drop	junk [both reviewers; flag: propn_band]
-octogésimo	keep	real ordinal word [both reviewers; flag: citation]
+octogésimo	drop	an ordinal above 30, which the app does not teach (spelled-number rule) (was keep: real ordinal word [both reviewers; flag: citation])
 odf	drop	specialist acronym [both reviewers; flag: propn_band]
 onlus	drop	Italian [both reviewers; flag: propn_band]
 ontap	drop	brand [both reviewers; flag: propn_band]
@@ -13658,7 +13658,7 @@ memegen	drop	website
 meninge	keep	meninge is the correct DLE singular lemma for meninges
 menufilter	drop	web artefact
 mezquita-catedral	drop	place name
-millonésimo	keep	real word
+millonésimo	drop	an ordinal above 30, which the app does not teach (spelled-number rule) (was keep: real word)
 milpita	drop	place
 missa	drop	name
 mmx	drop	acronym
@@ -31404,7 +31404,7 @@ scriptura	drop	Latin [s11-unflagged]
 syllabus	drop	mostly English UI text glossed as plan de estudios, plus the encyclical's title [s11-unflagged]
 usahello	drop	brand/web artefact [s11-unflagged]
 vandetanib	drop	specialist drug [s11-unflagged]
-wolof	keep	lowercase ethnonym/language, mostly lowercase in text [s11-unflagged]
+wolof	merge:wólof	the spelling in the app's learnable-names list (was keep: lowercase ethnonym/language, mostly lowercase in text [s11-unflagged])
 acuñó	merge:acuñar	conjugated verb filed as lemma [s11-unflagged]
 antipasto	keep	lowercase in Spanish menu and recipe text with a Spanish plural; an established culinary loan [s11-unflagged]
 biofílico	keep	real adjective (diseño biofílico) [s11-unflagged]
@@ -47488,7 +47488,7 @@ hurdes	pending-names	region of Las Hurdes
 maître	merge:maitre	the language pattern has no î, so the app could not load it; Spanish menus write maitre
 del	merge:de	the contraction of de and el, filed on its own when capitalised (Del); found after the 1.16.0 list shipped, so it applies from the next build
 # Checks of 2026-12-24 against the labelled sentences and for second spellings; they apply from the next build
-milésimo	keep	irregular ordinal and fraction, like centésimo and millonésimo
+milésimo	drop	an ordinal above 30, which the app does not teach (spelled-number rule) (was keep: irregular ordinal and fraction, like centésimo and millonésimo)
 encomendarse	merge:encomendar	the plain verb is a word of its own and holds most of these forms
 materializarse	merge:materializar	the plain verb is a word of its own and holds most of these forms
 interiorizarse	merge:interiorizar	the plain verb is a word of its own and holds most of these forms
@@ -47578,7 +47578,7 @@ ex alcalde	merge:exalcalde	second spelling of exalcalde
 peciolo	merge:pecíolo	second spelling of pecíolo
 tai chi	merge:taichí	second spelling of taichí
 fotoperíodo	merge:fotoperiodo	second spelling of fotoperiodo
-malayálam	merge:malayalam	second spelling of malayalam
+malayálam	keep	the spelling in the app's learnable-names list (was merge:malayalam: second spelling of malayalam)
 siriaco	merge:siríaco	second spelling of siríaco
 priista	merge:priísta	second spelling of priísta
 ex embajador	merge:exembajador	second spelling of exembajador
@@ -47595,7 +47595,7 @@ ex futbolista	merge:exfutbolista	second spelling of exfutbolista
 laissez faire	merge:laissez-faire	second spelling of laissez-faire
 policromo	merge:polícromo	second spelling of polícromo
 exégeta	merge:exegeta	second spelling of exegeta
-wólof	merge:wolof	second spelling of wolof
+wólof	keep	the spelling in the app's learnable-names list (was merge:wolof: second spelling of wolof)
 framework#Masc	drop	the key is invented; the word itself was dropped as an English technical term
 mate#railway	drop	the key is invented (metro has it); every counted form is the capitalised name Mate
 flúor#Masc	merge:flúor	the homograph key is invented; the word has one entry
@@ -47605,3 +47605,4 @@ tabaquismo#Masc	merge:tabaquismo	the homograph key is invented; the word has one
 pepperoni#Masc	merge:pepperoni	the homograph key is invented; the word has one entry
 casaca#candle	merge:casaca	the homograph key is invented; the word has one entry
 cacatúa#Fem	merge:cacatúa	the homograph key is invented; the word has one entry
+fráncfort	merge:francfort	the spelling in the app's learnable-names list
