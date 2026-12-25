@@ -71,6 +71,7 @@ original post-processing ideas the review report now carries on.
 | `propn_usage.py` | article/adjective evidence for proper nouns where case says nothing (de) |
 | `converge.py`, `checkpoint.py` | per-shard convergence checkpoints, split-half stopping rule, calibration (pure core tested) |
 | `forms.py`, `forms_run.py`, `select.py` | the **form inventory** and candidate selection (below) |
+| `patch.py` | `frequer patch`: correct finished counts for a fixed lemma release by swapping the lines that hold given strings (below) |
 
 ## Running it
 
@@ -219,6 +220,35 @@ the snapshot will hold.
 **Co-occurrence** comes from the coordinator's part only: the per-shard files are tens of MB, too big to ship
 through git. The association table is self-consistent over what it counts (its marginals and `N` come from
 the same files); its header's totals say how much that was.
+
+## Patching finished counts for a fixed release
+
+When a fixed lemma release changes the analysis of known strings only, `frequer patch` corrects finished
+counts without a full recount (`frequer/patch.py` has the argument for why it is exact). Every line that
+matches a pattern is counted again under both releases and swapped (`stored - old + new`); a document's other
+lines keep the release they were counted with, and are read again only where a key's presence in the document
+changed (for exact document frequencies). Each shard is written, patched, to a new counts directory with the
+new release as its `runtime` and a `patched` record (base runtime, pattern, lines and documents touched);
+`merge` refuses a mix of patched and unpatched shards, and the snapshot header gets a `patched` block and says
+in `source` which release counted what. The document frequencies of the `units` sidecar and of co-occurrence
+items are swapped by the matching lines alone (off by one where a document's other lines also hold the item).
+
+```bash
+P=<patch dir>; OLD=<site with the counted release>; NEW=<site with the fixed release>
+PYTHONPATH=.:<frequer>:$OLD .venv/bin/python -m frequer patch ja select --data-dir <data> --patch-dir $P \
+    --pattern-file <regex file> [--keep-dir <kept shard files>] [--max-chars <the count's cap>]
+PYTHONPATH=.:<frequer>:$OLD .venv/bin/python -m frequer patch ja count --tag old --data-dir <data> --patch-dir $P \
+    --lemma-dir $OLD/honeyeater_lemma_ja --wheel <counted wheel> --workers 4
+PYTHONPATH=.:<frequer>:$NEW .venv/bin/python -m frequer patch ja count --tag new --data-dir <data> --patch-dir $P \
+    --lemma-dir $NEW/honeyeater_lemma_ja --wheel <fixed wheel> --workers 4
+PYTHONPATH=.:<frequer>:$OLD .venv/bin/python -m frequer patch ja count --tag rest --data-dir <data> --patch-dir $P \
+    --lemma-dir $OLD/honeyeater_lemma_ja --wheel <counted wheel> --workers 4
+.venv/bin/python -m frequer patch ja apply --data-dir <data> --patch-dir $P --out-counts <new data>/ja/counts
+```
+
+`select` takes each shard's cleaned lines from `--keep-dir` (copies of the cut shard files, kept while the count
+ran) or re-cuts its URL, and refuses a re-cut that differs from the stored header. Build from the new counts
+directory with the fixed release installed.
 
 ## What a build does
 

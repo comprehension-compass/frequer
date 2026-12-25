@@ -6,7 +6,7 @@ import gzip
 import resource
 import time
 from collections import Counter
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from dataclasses import asdict
 from itertools import groupby
 from pathlib import Path
@@ -58,8 +58,12 @@ def count_rows(
     manifest: Manifest,
     clock: StageClock,
     cooc: CoocAccumulator | None = None,
+    on_document: Callable[[int, set[str], set[str]], None] | None = None,
 ) -> tuple[ShardAccumulator, dict[str, Any]]:
-    """Run ``rows`` (doc, part, line) through the runtime and tally them."""
+    """Run ``rows`` (doc, part, line) through the runtime and tally them.
+
+    ``on_document`` gets each document's number (as in ``rows``), the keys it holds and the units
+    it holds (``frequer patch`` reads which documents hold what)."""
     lang = manifest.language
     acc = ShardAccumulator(manifest.parts)
     kinds: Counter[str] = Counter()
@@ -68,12 +72,14 @@ def count_rows(
     # spans lines and documents; a document is closed when the key moves on (or the stream
     # ends), and one with no sentences is still added.
     parts: list[int] = []
+    numbers: list[int] = []
 
     def lines() -> Iterator[tuple[tuple[int, int], str]]:
-        for number, (_doc, group) in enumerate(groupby(rows, key=lambda r: r[0])):
+        for number, (doc, group) in enumerate(groupby(rows, key=lambda r: r[0])):
             for _d, part, line in group:
                 if len(parts) == number:
                     parts.append(part)
+                    numbers.append(doc)
                 yield (number, parts[number]), line
 
     open_doc = 0
@@ -84,6 +90,8 @@ def count_rows(
         nonlocal local, doc_units
         for unit in doc_units:
             acc.units[unit][1] += 1
+        if on_document is not None:
+            on_document(numbers[open_doc], set(local), set(doc_units))
         acc.add_document(parts[open_doc], local)
         if cooc is not None:
             cooc.end_document()

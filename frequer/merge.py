@@ -42,6 +42,8 @@ class MergeResult:
     sentences: int
     occurrence_kinds: Counter[str]
     uncounted_occurrences: int
+    #: Shards patched by ``frequer patch``: the base runtime, the pattern and what was swapped (None: unpatched).
+    patched: dict[str, Any] | None = None
 
 
 def merge_counts(counts_dir: Path, parts: int, candidates: int | None,
@@ -61,6 +63,8 @@ def merge_counts(counts_dir: Path, parts: int, candidates: int | None,
     lang = ""
     peak = 0.0
     host = sentences = uncounted = 0
+    patched: dict[str, Any] | None = None
+    patched_shards = 0
     for source, path in files:
         shard = read_shard(path)
         if runtime is None:
@@ -83,9 +87,21 @@ def merge_counts(counts_dir: Path, parts: int, candidates: int | None,
         host += stats["host_tokens"]
         sentences += stats["sentences"]
         uncounted += stats["uncounted_occurrences"]
+        if "patched" in shard:
+            p = shard["patched"]
+            if patched is None:
+                patched = {"base_runtime": p["base_runtime"], "pattern": p["pattern"], "documents": 0, "lines": 0,
+                           "tokens_removed": 0, "tokens_added": 0}
+            elif p["base_runtime"] != patched["base_runtime"] or p["pattern"] != patched["pattern"]:
+                raise SystemExit(f"{path.name}: patched from another base runtime or pattern than the others")
+            patched_shards += 1
+            for key in ("documents", "lines", "tokens_removed", "tokens_added"):
+                patched[key] += p[key]
         merge_shard(merged, shard, source, keep)
     assert runtime is not None
-    return MergeResult(merged, runtime, lang, sources, seconds, peak, host, sentences, kinds, uncounted)
+    if patched is not None and patched_shards != len(files):
+        raise SystemExit(f"{patched_shards} of {len(files)} shards are patched: patch every shard or none")
+    return MergeResult(merged, runtime, lang, sources, seconds, peak, host, sentences, kinds, uncounted, patched)
 
 
 def dumps(obj: Any) -> str:

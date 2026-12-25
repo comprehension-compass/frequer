@@ -110,6 +110,18 @@ def main(argv: list[str] | None = None) -> None:
     sh.add_argument("--prefix", help="branch prefix (default <lang>-shards-)")
     sh.add_argument("--count-pid", type=int, help="the count's pid (started with setsid); ship until it ends")
     sh.add_argument("--interval", type=int, default=120)
+    pa = sub.add_parser("patch", help="swap the lines holding given strings to a fixed release (frequer/patch.py)")
+    _common(pa)
+    pa.add_argument("step", choices=["select", "count", "apply"])
+    pa.add_argument("--patch-dir", type=Path, required=True, help="the patch's work directory")
+    pa.add_argument("--pattern", help="select: a regex; every line it matches is swapped")
+    pa.add_argument("--pattern-file", type=Path, help="select: the regex, read from a file")
+    pa.add_argument("--keep-dir", type=Path, help="select: kept copies of the cut shard files (used before a re-cut)")
+    pa.add_argument("--max-chars", type=int, help="select: the cap the count ran with (default the manifest's)")
+    pa.add_argument("--tag", choices=["old", "new", "rest"],
+                    help="count: old and rest = the release the shards were counted with, new = the fixed one")
+    pa.add_argument("--no-cooc", action="store_true", help="count: skip the co-occurrence pass")
+    pa.add_argument("--out-counts", type=Path, help="apply: the new counts directory (never the stored one)")
     co = sub.add_parser("coordinate", help="receive remote parts' shards, take checkpoints, stop on convergence")
     _common(co)
     co.add_argument("--repo", type=Path, help="a scratch clone used to fetch the shard branches")
@@ -156,6 +168,29 @@ def main(argv: list[str] | None = None) -> None:
         transport.ship(args.lang, args.data_dir / args.lang / "counts", args.repo,
                        prefix=args.prefix or f"{args.lang}-shards-", part=i, count_pid=args.count_pid,
                        interval=args.interval, folder=args.folder)
+    elif args.cmd == "patch":
+        from frequer import patch
+
+        counts = args.data_dir / args.lang / "counts"
+        if args.step == "select":
+            pattern = args.pattern_file.read_text(encoding="utf-8").strip() if args.pattern_file else args.pattern
+            if not pattern:
+                raise SystemExit("patch select needs --pattern or --pattern-file")
+            done = patch.select(manifest, counts, args.patch_dir, pattern, keep_dir=args.keep_dir,
+                                limits=Limits(max_chars=args.max_chars))
+            print(json.dumps({"shards": len(done["shards"]),
+                              "lines": sum(v["lines"] for v in done["shards"].values()),
+                              "documents": sum(v["docs"] for v in done["shards"].values())}))
+        elif args.step == "count":
+            if not args.tag:
+                raise SystemExit("patch count needs --tag old|new|rest")
+            print(patch.count(manifest, args.patch_dir, args.tag, workers=args.workers, lemma_dir=args.lemma_dir,
+                              wheel=args.wheel, cooc=manifest.cooc.enabled and not args.no_cooc,
+                              counts_dir=counts), "shards counted")
+        else:
+            if not args.out_counts or args.out_counts.resolve() == counts.resolve():
+                raise SystemExit("patch apply needs --out-counts, a directory other than the stored counts")
+            print(json.dumps(patch.apply(counts, args.patch_dir, args.out_counts), indent=1))
     elif args.cmd == "coordinate":
         prefix = args.prefix or f"{args.lang}-shards-"
         if args.cleanup:

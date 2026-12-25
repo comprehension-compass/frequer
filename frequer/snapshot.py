@@ -100,6 +100,26 @@ def build_entries(
     return entries
 
 
+def patched_header(result: MergeResult) -> dict[str, Any]:
+    """What a ``frequer patch`` swapped: the release the shards were counted with, and the documents recounted."""
+    p = result.patched
+    assert p is not None
+    base = p["base_runtime"]
+    return {
+        "base_release": {"package": base["lemma_package"], "version": base["lemma_version"],
+                         "sha256": base["lemma_sha256"], "wheel_sha256": base["wheel_sha256"],
+                         "honeyeater_commit": base["honeyeater_commit"]},
+        "pattern": p["pattern"],
+        "lines_recounted": p["lines"],
+        "documents_touched": p["documents"],
+        "documents_share": round(p["documents"] / max(result.merged.docs, 1), 6),
+        "exact": "every cell but the document frequencies of the units sidecar and of co-occurrence items, "
+                 "which are swapped by the matching lines alone (frequer/patch.py)",
+        "tokens_removed": p["tokens_removed"],
+        "tokens_added": p["tokens_added"],
+    }
+
+
 def header(result: MergeResult, manifest: Manifest, score: str, weights: dict[str, float], scope: str) -> dict[str, Any]:
     rt = result.runtime
     pos_tagger = (
@@ -111,6 +131,9 @@ def header(result: MergeResult, manifest: Manifest, score: str, weights: dict[st
             f"honeyeater-frequer {frequer_commit()[:12]} ({scope}): production {rt['tokenizer']} "
             f"backend through nlp.sentence_stage.analyse_sentence with {rt['lemma_package']} "
             f"{rt['lemma_version']} (fallback {rt['fallback']}, units {'on' if rt['units'] else 'off'})"
+            + (f"; counted with {result.patched['base_runtime']['lemma_version']}, its "
+               f"{result.patched['lines']:,} lines matching the patch pattern counted again with "
+               f"{rt['lemma_version']} (frequer patch)" if result.patched else "")
         ),
         "corpus": " + ".join(result.sources),
         "pos_tagger": pos_tagger,
@@ -119,6 +142,7 @@ def header(result: MergeResult, manifest: Manifest, score: str, weights: dict[st
             "package": rt["lemma_package"], "version": rt["lemma_version"],
             "sha256": rt["lemma_sha256"], "wheel_sha256": rt["wheel_sha256"], "theta": rt["theta"],
         },
+        **({"patched": patched_header(result)} if result.patched else {}),
         "honeyeater": {"commit": rt["honeyeater_commit"], "dirty": rt["honeyeater_dirty"]},
         "overrides": (
             f"none applied to lemmas (a release language keeps only the desk's database rows, not "
