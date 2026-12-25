@@ -102,7 +102,8 @@ def test_can_hold_needs_every_token_of_a_form() -> None:
     assert patch.can_hold("について話す", [["に", "つい", "て"]])
 
 
-def test_swap_equals_counting_the_matching_lines_under_the_new_release(tmp_path: Path) -> None:
+@pytest.mark.parametrize("folded", [True, False], ids=["running-file", "shard-file"])
+def test_swap_equals_counting_the_matching_lines_under_the_new_release(tmp_path: Path, folded: bool) -> None:
     rows = rows_of(DOCS)
     matching, rest = patch.split_docs(rows, RX)
     stored, stored_cooc, _ = count(rows, OLD)
@@ -123,13 +124,15 @@ def test_swap_equals_counting_the_matching_lines_under_the_new_release(tmp_path:
     rest_body, _, rest_held = count(candidates, OLD)
     write(pdir / "rest" / "web.00.00000.json.gz", rest_body, len(candidates), "1.0")
     patch._dump_gz(pdir / "rest" / "web.00.00000.docs.json.gz", rest_held)
-    stored_cooc.write(counts / ACC, {"shard": "web.00.00000"})
-    meta = read_meta(counts / ACC)
-    meta["shards"] = ["web.00.00000"]
-    items = list(read_items(counts / ACC))
-    with gzip.open(counts / ACC, "wt", encoding="utf-8") as fp:
-        fp.write(json.dumps(meta, ensure_ascii=False) + "\n")
-        fp.writelines(f"{i}\t{f}\t{d}\n" for i, f, d in items)
+    cooc_name = ACC if folded else "web.00.00000.cooc.gz"  # folded by compact(), or not yet
+    stored_cooc.write(counts / cooc_name, {"shard": "web.00.00000"})
+    if folded:
+        meta = read_meta(counts / ACC)
+        meta["shards"] = ["web.00.00000"]
+        items = list(read_items(counts / ACC))
+        with gzip.open(counts / ACC, "wt", encoding="utf-8") as fp:
+            fp.write(json.dumps(meta, ensure_ascii=False) + "\n")
+            fp.writelines(f"{i}\t{f}\t{d}\n" for i, f, d in items)
     old_cooc.write(pdir / "old" / "web.00.00000.cooc.gz", {"shard": "web.00.00000"})
     new_cooc.write(pdir / "new" / "web.00.00000.cooc.gz", {"shard": "web.00.00000"})
     (pdir / "select.json").write_text(json.dumps(
@@ -159,7 +162,8 @@ def test_swap_equals_counting_the_matching_lines_under_the_new_release(tmp_path:
     assert got.runtime["lemma_version"] == "1.1"
     assert got.patched is not None and got.patched["base_runtime"]["lemma_version"] == "1.0"
     assert got.merged.units == {"phrase\t美味い話": [1, 1]}
-    cooc = {item: f for item, f, _d in read_items(out / ACC)}
+    assert totals["cooc_files"] == 1
+    cooc = {item: f for item, f, _d in read_items(out / cooc_name)}
     assert cooc["n\t美味い 話"] == 1 and "n\t上手い 話" not in cooc and cooc["u\t美味い"] == 5
 
 

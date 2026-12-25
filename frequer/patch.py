@@ -472,9 +472,14 @@ def apply(counts_dir: Path, patch_dir: Path, out_dir: Path, *,
         totals["tokens_removed"] += old["tokens"]
         totals["tokens_added"] += new["tokens"]
         log(f"patched {name}: {old['docs']:,} documents, {old['tokens']:,} -> {new['tokens']:,} tokens")
+    # The co-occurrence counts: the running file and every shard file not yet folded into it.
     acc = counts_dir / combos.ACC
-    if acc.exists():
-        totals["cooc_rows"] = patch_cooc(acc, patch_dir, out_dir / combos.ACC)
+    folded = set(read_meta(acc)["shards"]) if acc.exists() else set()
+    sources = [acc] if acc.exists() else []
+    sources += [p for p in combos.shard_files(counts_dir) if read_meta(p)["shard"] not in folded]
+    for src in sources:
+        totals["cooc_rows"] += patch_cooc(src, patch_dir, out_dir / src.name)
+        totals["cooc_files"] += 1
     return dict(totals)
 
 
@@ -484,9 +489,10 @@ def _signed(items: Iterator[tuple[str, int, int]], sign: int) -> Iterator[tuple[
 
 
 def patch_cooc(acc: Path, patch_dir: Path, out: Path) -> int:
-    """The running co-occurrence file with every held shard's documents swapped."""
+    """A co-occurrence file (the running file, or one shard's unfolded file) with the documents
+    of every shard it holds swapped."""
     meta = read_meta(acc)
-    held = set(meta.get("shards", []))
+    held = set(meta["shards"]) if "shards" in meta else {meta["shard"]}
     streams = [read_items(acc)]
     tokens, sentences = meta["tokens"], meta["sentences"]
     for name in sorted(held):
