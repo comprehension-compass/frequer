@@ -3,7 +3,7 @@
  "scope": "full",
  "tokens": 452606888,
  "documents": 1427093,
- "lemma_types_ranked": 137830,
+ "lemma_types_ranked": 137808,
  "snapshot_entries": 40252,
  "stages": [
   {
@@ -80,14 +80,14 @@
   }
  ],
  "build_seconds": {
-  "merge": 1111.17,
-  "rank": 82.81,
-  "snapshot": 19.0,
-  "cooc": 223.78,
-  "report": 302.13
+  "merge": 796.98,
+  "rank": 63.65,
+  "snapshot": 12.05,
+  "cooc": 171.17,
+  "report": 230.0
  },
  "worker_peak_rss_mb": 2868,
- "build_process_peak_rss_mb": 2123,
+ "build_process_peak_rss_mb": 2117,
  "host_tokens": 0,
  "occurrence_kinds": {
   "word": 394260394,
@@ -115,7 +115,7 @@
  },
  "checks": {
   "form_ratio": 445,
-  "plural": 1019,
+  "plural": 1014,
   "consistency": 254,
   "short": 55,
   "case": 1613

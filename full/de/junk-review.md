@@ -146,3 +146,24 @@ files suspended compounds (*Kunst-* in "Kunst- und Kulturgeschäft") under a glu
 that are not on the learnable-names list (*Amazonas*, *Anden* were raised); *Gunstgewerblerin* and *Sopranistin*
 were kept under their feminine as words whose masculine is rare (the guide's *Näherin* exception); *k.o.* drops only
 because the app's lemma pattern has no full stop.
+
+### Entries that meet once endings are stripped (x2, 2026-12-25)
+
+From the Russian review: list entries were compared with capitals, hyphens, spaces, accents and one variable ending
+(-e, -en, -er, -es, -em, -ern, -ens, -n, -s) stripped (`tools/endings_check.py`). That gave 2,085 pairs. I left out the
+pairs x1 had already reviewed, and the pairs where the labelled sentences use both lemmas, because the guide made them
+two lemmas (*ein* and *eine*, *der* and *deren*). The remaining 1,264 entries went through the same review: two
+reviewers, then the adjudicator for the 10 disagreements and 2 queried merges. Nearly all were different words
+(*Lage/Lager*, *Politik/Politiker*, *Junge/jung*).
+
+- **Merged (22):** the -er forms of nominalised adjectives go into the guide's -e headword (*Angestellter*,
+  *Datenschutzbeauftragter*, *Geflüchteter*, *Tabellenzweiter*, and *gleichgesinnt* into *Gleichgesinnte*).
+  Nominalised infinitives go into their verb (*Turnen*, *Snowboarden*). Others are variants and case forms:
+  *beinah*, *rapid*, *Halbfinal*, *irgendwem*, *fünft*, *allererst*, *PEGIDA*, *Queer*, *Initial*, *Stadtwerk* and
+  *Fußballspielen*. *nähern*, which is counted mostly as *nähere* (the comparative of *nah*), goes into *nah*.
+- **Dropped (4):** *pH*, *allround*, *Penner* and *Bielefelder*.
+- **Kept against a proposed merge:** *Haushälter*, which is the masculine headword the guide files *Haushälterin*
+  under. *dasein* stays, because *da sein* has no entry to merge into.
+- **Listed places:** *Uri*, *Posen* and *Dolomiten* stay, because the names list decides them.
+
+The rebuilt list still has 40,252 entries: 23 left and 22 read entries from just below the cut came in. `load_lemmas de --dry-run` skips 0 (sha256 df8af5355261).
