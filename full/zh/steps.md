@@ -232,3 +232,20 @@ constructions), 171 homograph keys [sha256 55368013854a]`. The other one-example
 5. Snapshot `snapshots/zh.json`: 40,080 entries; `load_lemmas zh --dry-run`: 40080 ranked entries, 0 skipped,
    210 unit headwords (11 constructions), 180 homograph keys. Against the 2026-11-14 snapshot: 36,033 entries in
    both.
+
+## 14. Recount and check through lemma release 1.33.0 (2026-12-26)
+
+1. Runtime: Honeyeater `d52944d` (#1312, which pins 1.33.0; wheel sha256
+   `d9798d92469a146f425cd68c2d43abc72e3691eb41c3c122b0d7dc11c8b403d5`), frequer at this branch.
+2. First count: 8 parts through the shared folder, 72 crawl files, converged at 448,470,591 tokens, but 28 files are
+   spam (`junk-review.md` §2026-12-26). Those were taken out and 21 clean files read a second shard deep, skipping the
+   files in `junk-check-2026-12-26/round2-skip.txt`.
+3. Convergence on the clean files (`convergence.md`): 4 passes in a row; at 461,503,889 tokens split-half is 3.7 % at
+   20k and 7.6 % at 50k.
+4. Junk check (`docs/JUNK-CHECK.md`): `junk-review.md` §2026-12-26. Route, `cascade.sh N`, `finish.sh N` until a pass
+   left nothing unread (rounds 2-5), then `look_alikes.py`, the removed words and the arrivals once more.
+5. Build: 461,503,889 tokens in 570,058 documents, without the co-occurrence pass (the parts counted with `--no-cooc`);
+   `snapshots/zh.json` 40,081 entries (40,000 + 81 learnable names), sha256
+   `11f82c8f0733c19e0f4424042e0eee4393b50ab26d778274a9aad2afae1c8870`; `load_lemmas zh --dry-run`: 40081 ranked
+   entries, 0 skipped, 893 unit headwords (11 constructions), 181 homograph keys. Against the app's list (1.7.0):
+   35,724 entries in both, 4,357 in, 4,337 out.

@@ -107,3 +107,45 @@ were re-applied over it (`corpora/review/zh.tsv`, both blocks). Rebuilt: 40,080 
 For the next release (`lemmatiser-fixes.tsv` lists the merges): the bare outputs above; and characters filed under
 a country or body they clip, which the list cannot split (太 under 太平洋, 5,397 of its 10,652 counts; 补 under 捕;
 朝 under 朝鲜; 越 under 越南; 乌 under 乌克兰; 巴 under 巴基斯坦; 墨 under 墨西哥).
+
+## 2026-12-26 recount and check through lemma release 1.33.0
+
+The record of what was run is `steps.md` §14; the removed words are `removed.tsv`, the merges and splits for the next
+release `lemmatiser-fixes.tsv`, the run's config, scripts and the reviewers' questions `junk-check-2026-12-26/`.
+
+**Spam files left out (the building agent's call, for the developer to overrule).** The first count (448.5M tokens over
+72 crawl files) put 时时 22nd and 彩 28th, from the lottery 时时彩. HPLT's zh pages come grouped by crawl file, and
+`tools/spam_rates.py` shows it file by file: 时时 is 5-20 per million tokens in most files and up to 26,689 in the worst.
+28 files are left out (lottery: 53-67, 69-71, 5, 7; casino, adult and machine-reworded text: 32-39), and 21 clean
+files were read a second shard deep. 时时 and 彩 now rank near 5,000th. The 1.7.0 list had the same fault (36th and 37th).
+
+**Rules brought up to guide v3.104 first**: rule 32, 超 as an adverb of degree is a word of its own (the labels for it
+come after 1.33.0, so this release still writes 超 mostly as a verb).
+
+| step | read | suspects or pending | decided |
+|---|---:|---:|---|
+| flagged, window to 40.5k (round 1, first count) | 760 pending | 760 | keep 491, drop 255, merge 14 (10 adjudicated) |
+| every entry, positions 1-40,500 (screen 1) | 40,500 | 1,902 (975 not decided before) | keep 653, drop 254, merge 68 (40 adjudicated) |
+| new arrivals after the spam files left (rounds and screens 2-5) | 3,278 | 736 flagged, 228 suspects | keep 347, drop 597, merge 20 (23 adjudicated) |
+| removals (`--pool removed`, two passes) | 6,339 | 112 re-reviewed | 83 kept, 28 drops confirmed, 1 merge (6 adjudicated); then the 7 places the app already lists kept |
+| one word listed twice (`tools/look_alikes.py`, two passes) | 3,894 pairs | 100 | 96 decisions, then 12, of which 3 were put back |
+
+**One word listed twice.** `look_alikes.py` pairs entries that sound alike with one character different, differ by an
+ending, or repeat a character; two readers judge each pair. Merged pairs keep the spelling this release writes most
+often, since the app matches on the lemma it is given: 干吗 (not 干嘛), 粘膜, 粘液, 粘性, 粘土, 飘渺, 详实, 恢弘, 寒颤, 磨练,
+粘稠, 颤栗, 黯淡. 空档 and 空当 are two words and both stay. A verb said twice (坐坐) counts under the verb. Left as two
+entries because the labels keep both: 作出/做出, 机率/几率, 配戴/佩戴, 勘查/勘察, 连结/联结, 纪录/记录, 亟需/急需, 他妈/他妈的,
+and 呈现出, 展现出, 描绘出, 显示出, 表现出, 反映出 beside their verbs. No bare entry stands beside its keyed ones.
+
+**Counts filed under the wrong word**, split back by form: 衣 (under 衣索比亚, 4,483 counts), 赤 (赤道几内亚, 4,243), 宜
+(宜昌, 7,356) and 亲 (亲民党, 1,325). The app gets the wrong word from this release too, so these need desk overrides or
+the next release; until then a reader meeting 衣 sees it filed under Ethiopia. Clipped forms filed under a country or
+body stay as they are (韩 under 韩国, 墨 under 墨西哥, 参 under 参议院).
+
+**Complete.** Every entry of the built list is in a finished screen's `input.txt`, apart from 81 places and language
+names appended from Honeyeater's `reference/learnable-names/zh.json`, which the orchestrator read. 休斯顿 left that file (it
+is 休斯敦). `load_lemmas zh --dry-run`: 0 skipped; 0 homograph keys outside the registry. 50 random entries from each band
+of 10,000 read by the orchestrator: 1 of 200 doubtful (周期长). The label check found nothing to restore: the removed
+words the labels use are spelled numbers, names and clubs.
+
+**Questions** (`junk-check-2026-12-26/questions.txt`): all inside classes the calls already settle.

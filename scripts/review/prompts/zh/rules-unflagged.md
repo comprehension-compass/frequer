@@ -107,7 +107,7 @@ make it clear, otherwise `drop`.
 
 25. **Deities and objects of worship** are religious vocabulary and keep (上帝, 真主, 佛祖, 如来, 观音, 耶稣, 玉帝, 关公 as the god, 女娲, 财神爷); people, historical or legendary (炎帝, 黄帝, 尧), drop.
 
-**Guide rulings since the calls (v3.52 to v3.97; binding, and they win over an older review decision):**
+**Guide rulings since the calls (v3.52 to v3.104; binding, and they win over an older review decision):**
 26. **Headwords** (the developer, 2026-12-24, all languages): a word dictionaries list as its own headword and
     learners learn as a separate word keeps its own lemma. Do not reduce words to a root, and do not merge a
     dictionary word into a shorter one.
@@ -126,5 +126,8 @@ make it clear, otherwise `drop`.
     phrase are the release's own entries and stay.
 31. **Near-variants of a set phrase** (v3.73: 愈来愈 beside 越来越, 离乡别井) take the main form's headword:
     `merge:` the main form when it is on the list, else `keep`.
+32. **超** (v3.104, the developer): 超 "super, very" before an adjective or verb is the adverb 超, its own word, as 很 is
+    (call 22 covers a fused 超棒, 超好吃: `merge:` the adjective). The prefix 超- in a term (超音速, 超市) and the verb 超
+    "exceed" are words of their own and keep.
 
 When the rules don't settle a case, still decide, and add a line `# question <lemma>: <what is unclear>`.

@@ -1,121 +1,97 @@
 {
  "language": "zh",
  "scope": "full",
- "tokens": 518527050,
- "documents": 660590,
- "lemma_types_ranked": 141980,
- "snapshot_entries": 40080,
+ "tokens": 461503889,
+ "documents": 570058,
+ "lemma_types_ranked": 140544,
+ "snapshot_entries": 40081,
  "stages": [
   {
    "stage": "fetch_decode",
    "what": "download, decompress, parse (main process)",
-   "core_seconds": 302.61,
-   "tokens_per_second": 1713506
+   "core_seconds": 218.08,
+   "tokens_per_second": 2116219
   },
   {
    "stage": "hygiene",
    "what": "length/alpha/GAP/dedup filters (main process)",
-   "core_seconds": 2062.57,
-   "tokens_per_second": 251399
+   "core_seconds": 1650.99,
+   "tokens_per_second": 279532
   },
   {
    "stage": "langid",
    "what": "py3langid (main process)",
-   "core_seconds": 2151.97,
-   "tokens_per_second": 240955
+   "core_seconds": 1471.97,
+   "tokens_per_second": 313528
   },
   {
    "stage": "read_shard",
    "what": "read the cleaned shard file (worker)",
-   "core_seconds": 42.82,
-   "tokens_per_second": 12108097
+   "core_seconds": 37.37,
+   "tokens_per_second": 12349574
   },
   {
    "stage": "segment",
    "what": "backend sentence segmentation (worker; German: the full parse)",
-   "core_seconds": 156.6,
-   "tokens_per_second": 3311110
+   "core_seconds": 127.93,
+   "tokens_per_second": 3607588
   },
   {
    "stage": "sentence_stage",
    "what": "analyse_sentence minus the release: tokenize, candidates, numbers, unit merge (worker)",
-   "core_seconds": 163710.1,
-   "tokens_per_second": 3167
+   "core_seconds": 114087.12,
+   "tokens_per_second": 4045
   },
   {
    "stage": "lemma_step",
    "what": "the release's lemma + UPOS (model on every sentence) (worker)",
-   "core_seconds": 29743.49,
-   "tokens_per_second": 17433
+   "core_seconds": 20955.54,
+   "tokens_per_second": 22023
   },
   {
    "stage": "units",
    "what": "the release's unit step: list candidates, spancat, parts list, splitter (worker)",
-   "core_seconds": 27410.61,
-   "tokens_per_second": 18917
+   "core_seconds": 16816.33,
+   "tokens_per_second": 27444
   },
   {
    "stage": "count",
    "what": "tally lemmas, forms, POS, readings, units (worker)",
-   "core_seconds": 2409.42,
-   "tokens_per_second": 215209
-  },
-  {
-   "stage": "cooc",
-   "what": "co-occurrence n-grams, pairs, marginals (worker)",
-   "core_seconds": 614.93,
-   "tokens_per_second": 843231
-  },
-  {
-   "stage": "cooc_write",
-   "what": "write the sorted co-occurrence file (worker)",
-   "core_seconds": 298.98,
-   "tokens_per_second": 1734328
+   "core_seconds": 1479.76,
+   "tokens_per_second": 311877
   },
   {
    "stage": "worker_total",
    "what": "everything a worker does per shard",
-   "core_seconds": 225813.16,
-   "tokens_per_second": 2296
+   "core_seconds": 154177.79,
+   "tokens_per_second": 2993
   }
  ],
  "build_seconds": {
-  "merge": 307.4,
-  "rank": 18.41,
-  "snapshot": 5.17,
-  "cooc": 218.18,
-  "report": 92.1
+  "merge": 185.02,
+  "rank": 14.55,
+  "snapshot": 4.93,
+  "report": 62.33
  },
- "worker_peak_rss_mb": 2620,
- "build_process_peak_rss_mb": 1749,
+ "worker_peak_rss_mb": 1371,
+ "build_process_peak_rss_mb": 1513,
  "host_tokens": 0,
  "occurrence_kinds": {
-  "compound1": 6076996,
-  "word": 505896081,
-  "phrase": 2680048,
-  "construction": 3639260,
-  "compound": 234665
+  "compound1": 5707763,
+  "word": 448812413,
+  "phrase": 3810174,
+  "construction": 2855523,
+  "compound": 318016
  },
- "uncounted_occurrences": 6176162,
- "sentences": 26834182,
- "units_found": 40768,
- "cooc": {
-  "merged_rows_at_min_count": 2727385,
-  "scored": 2289468,
-  "by_kind": {
-   "n2": 1118769,
-   "n3": 848613,
-   "n4": 322086
-  },
-  "shipped_rows": 400000,
-  "table_bytes": 8347906,
-  "queue_rows": 2000
- },
+ "uncounted_occurrences": 5325356,
+ "sentences": 23990509,
+ "units_found": 48026,
+ "cooc": null,
  "checks": {
-  "form_ratio": 303,
+  "form_ratio": 286,
   "plural": 0,
   "consistency": 2,
-  "short": 1538,
+  "short": 1574,
   "case": 0
  },
  "excluded_from_top_n": 0,
