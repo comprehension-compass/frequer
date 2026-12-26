@@ -1,0 +1,28 @@
+{
+ "lang": "zh",
+ "language_name": "Mandarin Chinese",
+ "work": ".",
+ "counts": "/root/clean/zh/counts",
+ "honeyeater": "/root/frequer-part/he",
+ "reference": "/home/user/honeyeater",
+ "lemma_dir": "/root/frequer-part/site/honeyeater_lemma_zh",
+ "wheel": "/root/frequer-part/honeyeater_lemma_zh-1.33.0-py3-none-any.whl",
+ "window": 40500,
+ "join": "",
+ "sample": {
+  "hplt-v2-zh": {
+   "urls": [
+    3,
+    23,
+    43,
+    63
+   ],
+   "max_chars": 25000000
+  }
+ },
+ "rules": "prompts/zh/rules-flagged.md",
+ "screener": "prompts/zh/screener.md",
+ "reviewer_model": "sonnet",
+ "adjudicator_model": "opus",
+ "parallel": 8
+}

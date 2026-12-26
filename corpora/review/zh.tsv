@@ -78,7 +78,7 @@
 发动机	keep	real word engine
 辰	keep	real word (earthly branch, time), also name
 界	keep	real word (realm, circle)
-蛋蛋	keep	ordinary colloquial word
+蛋蛋	drop	Testicle slang or nickname, with counts apparently driven by porn spam (was keep: ordinary colloquial word)
 杭州	keep	major city
 二手	keep	real word second-hand
 欧美	keep	established abbreviation Europe and America
@@ -424,7 +424,7 @@
 厉	drop	bound in modern use; otherwise a surname (was keep: real word "severe, fierce", also literary use)
 券商	keep	ordinary word "securities firm"
 交警	keep	established abbreviation "traffic police"
-奥	keep	used in 奥运 and 奥 as short form, real morpheme; see question
+奥	drop	as a single character mostly inside words and names (was keep: used in 奥运 and 奥 as short form, real morpheme; see question)
 凭证	keep	ordinary word "voucher, proof"
 妆	keep	real word "makeup"
 中奖	keep	ordinary verb "win a prize"
@@ -451,7 +451,7 @@
 博览会	keep	ordinary word, expo
 盛大	keep	ordinary adjective, grand
 威压	keep	real word, majestic pressure
-中路	drop	street name in examples; minor place (sense 中路 midfield is rare)
+中路	keep	ordinary word for middle route or lane (was drop: street name in examples; minor place (sense 中路 midfield is rare))
 开来	keep	real directional complement-like word (激荡开来)
 帅气	keep	ordinary adjective, handsome
 凌云	drop	name in examples; literary sense rare
@@ -699,7 +699,7 @@
 马丁	drop	personal name
 羞	keep	real word (shy, ashamed)
 新华网	keep	famous media organisation
-妇	drop	bound morpheme in modern use; no examples (was keep: real word (woman, 妇女), used in formal prose)
+妇	keep	real word for woman or wife in literary and formal use (was drop: bound morpheme in modern use; no examples (was keep: real word (woman, 妇女), used in formal prose))
 石英砂	keep	ordinary noun (quartz sand)
 莹	drop	given-name character only
 量化	keep	ordinary word (quantify), PROPN tag wrong
@@ -857,7 +857,7 @@
 荆	drop	mainly surname, place names and idioms (was keep: real word (vitex/thorn, 荆条) also literary)
 江枫	drop	person name, spam tag lists
 艾滋病	keep	named disease
-祝您	keep	real greeting phrase, segmenter word
+祝您	merge:祝	mis-cut of 祝 + 您 (was keep: real greeting phrase, segmenter word)
 京津冀	keep	well-known region
 修真者	keep	real word in common genre use, not a name
 端木	drop	surname/character names in fiction; no ordinary sense
@@ -1230,7 +1230,7 @@
 江东	keep	major historical region a reader meets (三国, 无颜见江东父老) (was drop: minor place or person name)
 叶泽涛	drop	fictional character name
 营业额	keep	ordinary word
-博会	merge:进博会	cut-off form; examples are 进博会
+博会	drop	Cut-off fragment of several expo names (was merge:进博会: cut-off form; examples are 进博会)
 青帝	drop	fictional or mythic name in fiction
 尾声	keep	ordinary word
 扎根	keep	ordinary verb
@@ -1344,7 +1344,7 @@
 刹	keep	real verb (brake), standalone in examples (急刹, 带刹)
 卸	keep	real verb (unload, uninstall)
 奥地利	keep	country
-综合症	keep	real word (syndrome)
+综合症	merge:综合征	same medical term (syndrome); 综合征 is the standard form (was keep: real word (syndrome))
 脸色苍白	keep	fixed expression, release's cut word
 正阳	drop	minor place/street names and given name, no common word
 〇一二	drop	digit-by-digit number/code, not a core number word
@@ -1367,7 +1367,7 @@
 龙辰	drop	fictional character name, novel spam
 液晶电视	keep	ordinary word (LCD TV), segmenter's cut
 罡	drop	piece of name/rare single character
-彪	drop	name fragment (舒印彪), not a standalone word
+彪	keep	dictionary word on its own (young tiger, literary measure 一彪人马, colloquial adjective) (was drop: name fragment (舒印彪), not a standalone word)
 雨泽	drop	given name, fiction character
 金子	keep	ordinary word "gold", common sense in examples
 聪	drop	piece of 慧聪, name fragment
@@ -1441,7 +1441,7 @@
 尽量避免	keep	segmenter word, ordinary phrase
 挪威	keep	country
 现金流	keep	real word, cash flow
-黏膜	keep	real word, mucous membrane
+黏膜	merge:粘膜	two spellings of one word; the lemmatiser writes the kept one more often, so the app matches it (was keep: real word, mucous membrane)
 张伯伦	drop	person name
 兴业	keep	real word, to boost industry; also literary
 暖气片	keep	ordinary word, radiator; diversity flag only
@@ -1670,7 +1670,7 @@
 哈利	drop	given name (Harry), person name
 需谨慎	merge:谨慎	modal + adjective mis-cut from a disclaimer slogan (was keep: segmenter's word "must be careful", from fixed disclaimer phrase; real phrase)
 靳	drop	surname only
-乐天	drop	name (Bai Juyi's courtesy name, Lotte brand); common sense rare
+乐天	keep	Ordinary word "optimistic" (乐天派); Lotte is also a household-name company (was drop: name (Bai Juyi's courtesy name, Lotte brand); common sense rare)
 北极	keep	Arctic, place/region
 卸载	keep	real verb "uninstall/unload"
 莫邪	drop	name of sword/character in fiction
@@ -2090,7 +2090,7 @@
 三支	drop	number + measure word glued
 秘鲁	keep	country
 江平	drop	personal name / street, spread thin
-负债表	keep	ordinary word (balance sheet liability side)
+负债表	merge:资产负债表	cut-off piece of 资产负债表 (was keep: ordinary word (balance sheet liability side))
 黄晓明	drop	person name
 国务院办公厅	keep	state body
 鄂尔多斯	keep	well-known city
@@ -2112,7 +2112,7 @@
 物理学	keep	ordinary word (physics)
 不介意	keep	ordinary word (don't mind)
 交通银行	keep	household-name bank
-奋	keep	used alone in formal/literary prose (奋起, 奋而…), not a name
+奋	drop	occurs essentially only inside words and set phrases (was keep: used alone in formal/literary prose (奋起, 奋而…), not a name)
 手提包	keep	ordinary word (handbag)
 调味品	keep	ordinary word (seasoning)
 中石化	keep	household-name company, abbreviation
@@ -2120,7 +2120,7 @@
 彩胆	drop	lottery spam jargon
 墨尔本	keep	well-known foreign city
 培训师	keep	ordinary word (trainer)
-悠	drop	bound character, examples are names
+悠	keep	real word (悠着点, to swing) (was drop: bound character, examples are names)
 拢	keep	real verb (draw together, 笑不拢嘴)
 庸	drop	no examples; mainly occurs inside words (was keep: literary standalone word (mediocre; 无庸), not a name)
 烟消云散	keep	成语
@@ -2188,7 +2188,7 @@
 诛仙	drop	title of novel/game
 罗汉	keep	common word arhat, Buddhist term
 一段距离	keep	ordinary phrase cut as one word
-神木	keep	county-level city in Shaanxi, but nationally known (coal); borderline, ruled county-level drops unless famous (was drop: minor county-level place)
+神木	drop	examples are mainly the county-level city or a brand (was keep: county-level city in Shaanxi, but nationally known (coal); borderline, ruled county-level drops unless famous (was drop: minor county-level place))
 各界人士	keep	ordinary word
 耳环	keep	ordinary word
 刘先生	keep	common form of address Mr. Liu, segmenter's word
@@ -2320,7 +2320,7 @@
 招标人	keep	ordinary word
 内伤	keep	ordinary word
 昨	keep	real word in compounds and formal prose (yesterday)
-淮	keep	river name Huai, standalone word (was drop: river-name piece, rarely standalone, no examples)
+淮	keep	already one of the app's learnable places (the river Huai) (was drop: no examples; occurs only inside names and compounds (淮河, 江淮) (call 10) (was keep: river name Huai, standalone word (was drop: river-name piece, rarely standalone, no examples)))
 公孙瓒	drop	historical person name
 哈萨克斯坦	keep	country
 番禺	drop	district name
@@ -2392,7 +2392,7 @@
 巴厘岛	keep	well-known place abroad (Bali)
 林先生	drop	surname + title, not a word to learn
 羿	drop	mythological person name
-肃	keep	real character (solemn, 严肃), also Gansu abbreviation; literary use
+肃	drop	bound in modern use (严肃, 肃清); the only example is a garbled piece of 严肃 (was keep: real character (solemn, 严肃), also Gansu abbreviation; literary use)
 富商	keep	ordinary word (wealthy merchant)
 滤镜	keep	ordinary word (filter)
 大西洋	keep	ocean
@@ -2628,7 +2628,7 @@
 马英九	drop	person name
 马铃薯	keep	ordinary word, potato
 对外贸易	keep	ordinary word, foreign trade
-紫晶	drop	fiction items/names; amethyst rare in examples
+紫晶	keep	Ordinary word, amethyst (was drop: fiction items/names; amethyst rare in examples)
 裳	keep	literary word for clothes
 华西	drop	regional/institution fragment, minor name
 威尔士	keep	well-known place, Wales
@@ -2913,7 +2913,7 @@
 容积率	keep	ordinary term (plot ratio)
 步行者	drop	sports club name (Pacers); sense pedestrian rare here
 石岩	drop	minor place/street; also name
-蒂	drop	counts are pieces of transliterated names; 蒂 is rarely a standalone word in modern use
+蒂	keep	dictionary noun for a fruit or flower stem (call 10) (was drop: counts are pieces of transliterated names; 蒂 is rarely a standalone word in modern use)
 驾驶舱	keep	ordinary word "cockpit", segmenter's cut, not a name
 麦田	keep	ordinary word "wheat field"; publisher name in examples is minor, common sense is real
 峡	keep	real word (gorge) used in 峡谷, 海峡
@@ -2955,7 +2955,7 @@
 李伟	drop	person name
 拘	keep	ordinary verb, as in 不拘 (was drop: bound piece of words like 拘留)
 涨势	keep	real word
-眠	drop	bound piece, not standalone in modern use
+眠	keep	literary standalone verb "to sleep" (was drop: bound piece, not standalone in modern use)
 沃克	drop	foreign person name
 滔滔不绝	keep	成语
 东汉	keep	dynasty/era name
@@ -2965,7 +2965,7 @@
 马不停蹄	keep	成语
 大都会	keep	ordinary word (metropolis)
 屑	keep	real word (scraps, bits), as in 铁屑
-廉	drop	single character, mostly name/piece of compounds; rare standalone
+廉	keep	Real word, cheap or incorrupt (was drop: single character, mostly name/piece of compounds; rare standalone)
 浦东新区	keep	well-known Shanghai district/new area, national-level significance
 立体感	keep	ordinary word (three-dimensional feel)
 潘多拉	drop	name/game/character, not a learnable place or institution
@@ -3118,7 +3118,7 @@
 佐藤	drop	person name
 匀	keep	real standalone word, even
 哨	keep	real standalone word, whistle
-新形势下	keep	segmenter's word, common in formal prose
+新形势下	merge:形势	fused phrase 新 + 形势 + 下; 形势 carries the meaning (was keep: segmenter's word, common in formal prose)
 王龙	drop	person name
 陈凡	drop	fictional character name
 匠	keep	real word, craftsman
@@ -3251,7 +3251,7 @@
 旺财	keep	ordinary word "bring wealth" in feng shui use
 洛阳市	keep	well-known city, one word as the release cut it
 鼓浪屿	keep	well-known landmark island
-一缕缕	keep	ordinary word "wisp by wisp"
+一缕缕	drop	reduplicated 一 + measure word (call 12) (was keep: ordinary word "wisp by wisp")
 周	drop	Bare entry is tagged as a name (surname or dynasty); the week word is already listed as 周#week, and merging would add name counts to it (was keep: ordinary word "week" and a surname)
 耽	keep	literary and formal standalone use (耽于 "indulge in")
 格力电器	keep	household-name company
@@ -3307,7 +3307,7 @@
 西伯利亚	keep	well-known region
 陈逸	drop	fictional character name
 徐州市	keep	prefecture-level city (was drop: city-level name written with 市; Xuzhou is a mid-size city but this is the municipal form)
-苟	drop	surname/given name, only in name or garbled contexts; rare as word
+苟	keep	Real standalone word, literary and current slang (was drop: surname/given name, only in name or garbled contexts; rare as word)
 中小板	keep	established finance term (SME board)
 仄	keep	real literary word (oblique tone, 平仄); the garbled substitutions for 平 don't change the word
 坐月子	keep	real verb phrase "postpartum confinement"
@@ -3789,7 +3789,7 @@
 佛经	keep	ordinary word (Buddhist sutra)
 史记	keep	famous classical work, ordinary vocabulary for learners
 蚊	keep	real standalone word (mosquito), used in wordplay
-余姚	drop	county-level city, not nationally famous (was keep: well-known county-level city, nationally famous (was drop: county-level city: a minor place under the rules))
+余姚	keep	already one of the app's learnable places (was drop: county-level city, not nationally famous (was keep: well-known county-level city, nationally famous (was drop: county-level city: a minor place under the rules)))
 开罗	keep	capital of Egypt
 长兴	drop	minor county/town, also a name
 七七八八	keep	established colloquial expression
@@ -3931,7 +3931,7 @@
 模范作用	keep	real word cut by segmenter, ordinary vocabulary
 盼乐	drop	company name, spam text, low diversity
 纸张	keep	ordinary noun (paper)
-迪斯尼	keep	household-name company/brand
+迪斯尼	merge:迪士尼	variant spelling of the brand name (was keep: household-name company/brand)
 马丁内斯	drop	person name
 培根	keep	ordinary word (bacon)
 门德斯	drop	person name
@@ -4260,7 +4260,7 @@
 名牌产品	keep	ordinary word, segmenter's cut
 数据处理	keep	ordinary word
 防弹	keep	ordinary word, bulletproof
-黏液	keep	ordinary word, mucus
+黏液	merge:粘液	two spellings of one word; the lemmatiser writes the kept one more often, so the app matches it (was keep: ordinary word, mucus)
 中南海	keep	well-known landmark and state seat
 承租人	keep	ordinary legal word, lessee
 沈翔	drop	person name, low diversity
@@ -4460,11 +4460,11 @@
 乐居	drop	minor website/brand
 争霸赛	keep	ordinary word
 卡哇伊	keep	ordinary loanword for "cute"
-卫龙	keep	household-name snack brand (call 3) (was drop: minor brand)
+卫龙	drop	examples are a fiction character; otherwise a minor snack brand (was keep: household-name snack brand (call 3) (was drop: minor brand))
 可汗	keep	historical title, common word
 叶旭	drop	person name
 大观园	keep	famous landmark/literary garden
-沙石	keep	ordinary word
+沙石	merge:砂石	同一词（沙子和石块）的两种写法，保留词频较高的“砂石” (was keep: ordinary word)
 雄安	keep	well-known new area, national significance
 顷刻之间	keep	fixed expression
 便利性	keep	ordinary word
@@ -4505,7 +4505,7 @@
 降低成本	keep	ordinary verb phrase word from release's cut
 中信证券	keep	household-name financial company
 中化	keep	Sinochem, a major central state enterprise talked about as an institution (中化国际)
-佰	drop	financial numeral form, not core number
+佰	keep	Standard financial numeral form of 百, met on cheques and receipts (was drop: financial numeral form, not core number)
 墨离	drop	fictional name
 甲状腺癌	keep	named disease
 黄金时代	keep	ordinary word
@@ -4710,7 +4710,7 @@
 君临	keep	real word (to reign over)
 康乐	keep	real word (healthy and happy)
 熄	keep	real word (to extinguish)
-白子	keep	white Go stone shows in the examples (拿起白子); also albino and milt
+白子	drop	counts are character names; Go-piece sense rare (was keep: white Go stone shows in the examples (拿起白子); also albino and milt)
 莱比锡	keep	well-known foreign city
 高低压	keep	real word, segmenter's cut
 中国社科院	keep	famous institution, established abbreviation
@@ -4747,7 +4747,7 @@
 肽	keep	real standalone word (peptide)
 莫里斯	drop	foreign personal name
 霎	merge:霎时	examples are mainly pieces of 霎时间 (was keep: real character in 霎时, literary use; low confidence)
-冶	keep	standalone literary verb (smelt) (was drop: bound piece of 冶金/冶炼/陶冶; no standalone use and no examples)
+冶	drop	bound character, occurs only inside words (was keep: standalone literary verb (smelt) (was drop: bound piece of 冶金/冶炼/陶冶; no standalone use and no examples))
 卡位	keep	real word (position/block)
 嗜	keep	productive literary verb (嗜酒, 嗜赌) and technical prefix (嗜碱性)
 宝马车	keep	real word (BMW car), segmenter's word
@@ -5090,7 +5090,7 @@
 小作坊	keep	real word, segmenter's cut
 布鲁克林	keep	well-known city district abroad with Chinese name
 景佳人	drop	fiction character name
-格力空调	keep	household-name brand, release's word (was drop: product line of a company, not a household company name itself (was keep: segmenter's word; household-name brand + product))
+格力空调	drop	brand + product string, falls under product lines (call 3) (was keep: household-name brand, release's word (was drop: product line of a company, not a household company name itself (was keep: segmenter's word; household-name brand + product)))
 乌龙茶	keep	real word (oolong tea)
 朝晖	drop	examples are all names (people, a factory); "morning sunlight" is rare and literary
 李青	drop	person name
@@ -5125,7 +5125,7 @@
 朱代东	drop	person name
 王羽	drop	fiction character name
 科研单位	keep	multi-character word of the release's cut; ordinary vocabulary
-豌豆荚	keep	well-known Android app store platform
+豌豆荚	drop	examples are all the app store, a lesser app; the "pea pod" sense is not shown (was keep: well-known Android app store platform)
 赵诺	drop	personal name, fiction-like spam in few documents
 二队	keep	ordinary word "second team"
 亚硝酸盐	keep	real word (nitrite)
@@ -5358,7 +5358,7 @@
 睹	keep	literary function verb "see" a reader meets in formal prose (睹物思人)
 胡来	keep	ordinary verb
 色情网站	keep	ordinary word, segmenter word
-苗条身材	keep	segmenter word, ordinary phrase
+苗条身材	drop	adjective + noun string made frequent only by porn-spam titles; not a word to learn (was keep: segmenter word, ordinary phrase)
 陈乔恩	drop	person name
 幻化成	merge:幻化	call 6 by analogy: transparent verb + 成 complement (was keep: segmenter word, verb plus complement)
 木村	drop	surname/person name
@@ -5498,7 +5498,7 @@
 安理会	keep	major international body abbreviation (Security Council)
 彻底清除	keep	segmenter's word, ordinary phrase
 标有	keep	segmenter's word, ordinary verb
-泓	drop	piece of a name, no standalone use in examples
+泓	keep	measure word for clear water (was drop: piece of a name, no standalone use in examples)
 淬	merge:淬火	piece of 淬火 in the example
 盐类	keep	ordinary word "salts"
 砷	keep	real word, arsenic
@@ -5791,7 +5791,7 @@
 二次元	keep	ordinary vocabulary (anime/2D world)
 北部湾	keep	well-known gulf/region
 尊龙	drop	gambling spam brand and actor name
-望望	keep	real verb (reduplicated 望, look)
+望望	merge:望	verb said twice ("have a try"), a form of the verb; the labels file it under the single verb (was keep: real verb (reduplicated 望, look))
 李德	drop	person name
 李易峰	drop	person name
 编组织	merge:编织	broken lemma; written form is 编织
@@ -6038,7 +6038,7 @@
 准	keep	real word "allow, accurate"
 玄	keep	standalone adjective "far-fetched, mysterious" (太玄了)
 二〇〇六	drop	digit-by-digit year
-皇	drop	only inside words such as 皇帝 and 皇宫 (was keep: call 10: literary standalone noun "emperor")
+皇	keep	standalone literary word for emperor (was drop: only inside words such as 皇帝 and 皇宫 (was keep: call 10: literary standalone noun "emperor"))
 器	keep	literary standalone noun "vessel, implement" (必先利其器)
 嫁	keep	real verb (嫁给), used on its own
 防	keep	verb used standalone (防截流)
@@ -6200,7 +6200,7 @@
 满脸	keep	real word: all over the face
 聊	keep	real verb: chat
 涂料	keep	real word: paint, coating
-卓	merge:安卓	cut-off piece of 安卓 in the only example
+卓	keep	no examples; literary word "outstanding, eminent" (卓有成效), tagged ADJ and unrelated to 安卓 (call 10) (was merge:安卓: cut-off piece of 安卓 in the only example)
 避	keep	standalone verb in formal and literary prose (避而不谈, 避一避); call 10
 大汉	keep	real word (big fellow) and Han dynasty era name
 甲	keep	standalone word (甲方, 甲乙丙)
@@ -6217,7 +6217,7 @@
 营	keep	standalone noun "battalion, camp" (一个营)
 联	keep	standalone noun "couplet" (上联, 一副联); dictionary standalone use
 敌	keep	standalone noun "enemy" and verb "to match" (the example 能敌烟)
-仪	drop	no modern standalone use; bound in 仪器 and 仪式; call 10
+仪	keep	no examples; literary standalone word (ceremony, bearing, gift), so call 10 keeps it (was drop: no modern standalone use; bound in 仪器 and 仪式; call 10)
 妻	keep	standalone formal noun (其妻); judge the word, not the spam examples
 威	drop	no modern standalone use; bound in 威力 and 威风
 有限责任	keep	established legal term (limited liability); the segmenter's cut 有限责任|公司 follows a real word boundary
@@ -6258,7 +6258,7 @@
 异	keep	standalone formal adjective/verb "different, differ" (异于常人, 无异)
 奔驰	keep	common verb "gallop" as well as the brand
 媒	keep	The guide's own lemma (我媒) (was drop: examples are pieces of 日媒/外媒 used for 媒体; standalone 媒 is rare and no single word carries the counts)
-液	drop	Bound morpheme with no standalone use shown (was keep: noun for liquid with its own dictionary word use (was drop: bound; only occurs inside compounds (液体, 血液); no examples))
+液	keep	dictionary noun "liquid", used on its own in technical and formal prose (was drop: Bound morpheme with no standalone use shown (was keep: noun for liquid with its own dictionary word use (was drop: bound; only occurs inside compounds (液体, 血液); no examples)))
 计	keep	standalone verb and noun "count; scheme" (不计成本, 以万计, 中计)
 险	keep	standalone adjective "dangerous, risky" (好险, 险些)
 切尔西	drop	football club
@@ -6419,7 +6419,7 @@
 抵	keep	real verb "arrive, offset, resist"
 伟	drop	no examples; only in 伟大 and given names
 敏	drop	name piece
-郎	drop	name piece in examples; rare as common word
+郎	keep	ordinary word for young man or husband (was drop: name piece in examples; rare as common word)
 神殿	keep	ordinary word "temple of gods"
 己	keep	real literary pronoun "self"
 向着	keep	ordinary preposition/verb
@@ -6527,7 +6527,7 @@
 泽	drop	bound (光泽, 沼泽) or a name piece in the examples
 巨	keep	used alone as a colloquial adverb "super" (巨好吃, 巨贵)
 网游	keep	ordinary word, online game
-诀	drop	bound (秘诀, 口诀); examples are fiction technique names
+诀	keep	real word for knack or formula (五字诀) (was drop: bound (秘诀, 口诀); examples are fiction technique names)
 助攻	keep	ordinary sports term
 施	keep	standalone verb "apply, bestow" (施了魔法, 施以援手); not only a surname
 环比	keep	ordinary economics term
@@ -6591,8 +6591,8 @@
 坊	drop	Mostly bound (作坊, 牌坊); examples are pieces of place or shop names (was keep: real word: lane, workshop (was drop: bound in modern use (作坊, 牌坊, 坊间); the examples are cut pieces of 以太坊 and 烧坊))
 尊者	keep	real word (venerable one), title in established use
 残	keep	standalone adjective (书残了, 手残, 身残志坚)
-金沙	drop	minor place and spam brand name; 金沙江 and 金沙遗址 are separate words
-预	drop	bound prefix only (预备, 预计); no standalone use
+金沙	keep	ordinary word (gold dust); spam and street names don't disqualify it (was drop: minor place and spam brand name; 金沙江 and 金沙遗址 are separate words)
+预	keep	literary and formal adverb "in advance" (was drop: bound prefix only (预备, 预计); no standalone use)
 资	keep	standalone literary verb "provide" (以资鼓励, 可资借鉴)
 弃	keep	standalone verb in literary and formal prose (弃城而逃, 弃之不顾)
 泛	keep	standalone verb (脸上泛红, 泛着光) and prefix 泛- in wide use
@@ -6608,7 +6608,7 @@
 中山	keep	well-known Guangdong city, also a common place name
 拨	keep	real verb and measure word (拨电话, 一拨人)
 全县	keep	segmenter's word, like 全市 and 全国; not a mis-cut
-祖	drop	bound character (祖先, 祖国); no standalone modern use
+祖	keep	real word for ancestor or forefather (was drop: bound character (祖先, 祖国); no standalone modern use)
 丹田	keep	real word (dantian), also used in everyday health talk
 诸葛	drop	surname/name piece with no ordinary use
 黑袍	keep	ordinary compound word ("black robe")
@@ -6694,7 +6694,7 @@
 或者…或者	keep	construction headword with slots
 趁着	keep	real preposition and the release's own cut
 早泄	keep	ordinary medical term
-望去	keep	real verb with direction complement, as in 一眼望去
+望去	merge:望	transparent verb + directional complement, split by the guide (call 6) (was keep: real verb with direction complement, as in 一眼望去)
 数万	keep	word like 数百, not a plain spelled number
 陶	keep	real word (pottery) and a surname
 鹏	drop	name piece
@@ -6932,7 +6932,7 @@
 恶	keep	no examples; standalone word (善与恶, evil); call 10
 黎	drop	no examples; surname, or bound in 黎族, 黎明, 黎民; no modern standalone use; call 10
 一九九五	drop	digit-by-digit year
-樱	drop	only in names/compounds (樱花)
+樱	keep	ordinary noun for cherry (was drop: only in names/compounds (樱花))
 汇	keep	no examples; standalone verb (汇钱, remit; 汇成); call 10
 对〜负责	keep	construction with slot, unit headword
 碳	keep	real word (carbon)
@@ -7452,12 +7452,12 @@
 电站	keep	ordinary word (power station)
 灵芝	keep	ordinary word (lingzhi mushroom)
 祸	keep	real word (calamity), literary and standalone
-坤	drop	name piece; rare as word
+坤	keep	Ordinary word (Kun trigram, female, as in 乾坤) (was drop: name piece; rare as word)
 阴道炎	keep	named disease, ordinary medical term
 震天	keep	real word (shaking the sky), used in 震天动地
 血量	keep	ordinary game term used widely
 仙女	keep	ordinary word (fairy)
-大圣	drop	epithet of a fictional character; the "great sage" sense is rare
+大圣	keep	dictionary word "great sage", a common noun in the examples (was drop: epithet of a fictional character; the "great sage" sense is rare)
 南阳	keep	call 1: prefecture-level city in Henan
 溪	keep	real word (stream), in literary use
 洛克	drop	person name
@@ -7521,13 +7521,13 @@
 爱车	keep	ordinary word (one's beloved car)
 奔腾	keep	real verb (to gallop), common sense dominates
 异能者	keep	segmenter's word, web-novel term
-粘膜	merge:黏膜	粘膜 is the 现汉-listed variant of standard 黏膜 (rule 7)
+粘膜	keep	main spelling; 黏膜 is merged here (was merge the other way) (was merge:黏膜: 粘膜 is the 现汉-listed variant of standard 黏膜 (rule 7))
 小兵	keep	ordinary word (common soldier)
 叉	keep	real standalone word (fork, cross)
 联队	keep	real word (wing, joint team)
 二层	drop	number + measure glued; not a word in its own right
 任凭	keep	real word (let, no matter)
-当做	keep	real word (treat as)
+当做	merge:当作	same word dāngzuò in two spellings; 当作 is the preferred form and has more counts (was keep: real word (treat as))
 经营部	keep	segmenter's word (business department)
 躬身	keep	real word (bow, bend the body)
 高强	keep	real word (high-strength; formidable)
@@ -7566,7 +7566,7 @@
 危	drop	bound in modern use (危险, 病危) (was keep: literary standalone word "dangerous, high" (危楼高百尺, 病危) (rule 10))
 石门	drop	minor place names (streets, passes, counties); no common sense in examples
 华硕	keep	household-name brand (ASUS) in everyday use
-蕾	keep	used alone as a noun "bud" in botanical and literary prose (现蕾, 一个蕾) (rule 10)
+蕾	drop	occurs only inside words and names (was keep: used alone as a noun "bud" in botanical and literary prose (现蕾, 一个蕾) (rule 10))
 赵家	drop	surname + 家, name-like
 尺	keep	real standalone measure word
 时报	keep	common noun "Times" in newspaper names; the release's word, not itself a title (was drop: piece of newspaper names)
@@ -7639,7 +7639,7 @@
 巷	keep	real word (lane), used alone
 长风	drop	name fragment, rare common sense
 衫	keep	real word (shirt), used alone in literary and compounds
-三板	merge:新三板	cut-off piece of 新三板
+三板	keep	Separate market term, also sampan (was merge:新三板: cut-off piece of 新三板)
 三点二	drop	spelled-out decimal, not a core number
 尼	drop	occurs mainly inside words and transliterated names (was keep: standalone literary use "nun" (出家为尼, 削发为尼) under call 10)
 天星	drop	minor company and fiction name fragments
@@ -7674,7 +7674,7 @@
 无数次	keep	adverbial word, not a plain number + measure
 廊坊	keep	prefecture-level city near Beijing
 揭	keep	real standalone verb
-旋	drop	fragment, not used alone in modern prose
+旋	keep	ordinary verb "to revolve" (was drop: fragment, not used alone in modern prose)
 龙城	drop	nickname of minor places and fiction name
 鸿蒙	keep	mythic term and HarmonyOS
 下品	keep	ordinary word (low grade)
@@ -7691,7 +7691,7 @@
 一九八四	drop	digit-by-digit year
 两百四十	drop	spelled-out number
 面目	keep	ordinary word
-先容	merge:介绍	spun-text synonym swap for 介绍 (简要先容 = 简要介绍); garbled form
+先容	keep	Literary dictionary headword, not merged into 介绍 (was merge:介绍: spun-text synonym swap for 介绍 (简要先容 = 简要介绍); garbled form)
 六点五	drop	spelled-out decimal
 琪琪	drop	given name
 豹	keep	real word (leopard)
@@ -7764,7 +7764,7 @@
 邯郸	keep	well-known city
 指着	merge:指	call 6: verb + aspect particle 着 merges into the verb
 揽	keep	real standalone verb (揽责任)
-宜昌	keep	well-known city
+宜昌	split:宜昌|宜=宜	four in five counts are the word 宜, filed under the city by the release (was keep: well-known city)
 暴风	keep	ordinary word (storm)
 电影网	drop	website template text
 天府	keep	established epithet (天府之国) in everyday use; also 天府新区, a state-level new area
@@ -7776,7 +7776,7 @@
 美腿	keep	ordinary word (shapely legs)
 泰坦	drop	mythic figure, game character and company name; call 4 drops mythic figures
 紧紧围绕	keep	release's one-word cut; established fixed collocation in official prose
-黑龙	merge:黑龙江	cut-off piece of 黑龙江
+黑龙	keep	"Black dragon" is a real word, distinct from the province 黑龙江 (was merge:黑龙江: cut-off piece of 黑龙江)
 木马	keep	real word (Trojan, wooden horse)
 金龙	drop	counts are an award and brand name; the common sense "golden dragon" is rare
 总能	drop	free 总 + 能 across a word boundary, like 让玩家; not a lexical unit
@@ -8124,7 +8124,7 @@
 火系	keep	ordinary compound "fire type/element", common in games and fiction (cf. call 9)
 擎天	drop	piece of name (擎天柱) / fictional
 身分	merge:身份	variant spelling of 身份
-四分之一	keep	fraction word, like 百分之 construction
+四分之一	drop	spelled fraction (call 12) (was keep: fraction word, like 百分之 construction)
 青莲	drop	fictional/epithet name
 兑	keep	real standalone word (exchange, 兑换; 港元兑美元)
 削	keep	real verb (peel, cut)
@@ -8133,7 +8133,7 @@
 彦	drop	only in names
 瑶瑶	drop	given name
 招聘网	keep	real word "recruitment site"; judge the word, not the template documents
-练气	keep	qi-practice word and a widely used genre term (call 9)
+练气	merge:炼气	same cultivation-fiction term in two spellings; 炼气 is the established Daoist form (was keep: qi-practice word and a widely used genre term (call 9))
 多特蒙德	drop	sports club
 珊	drop	only in names
 瑜	drop	given-name character; not a standalone word in modern use (the rules name it)
@@ -8144,7 +8144,7 @@
 大碍	keep	real word, in everyday use (没什么大碍)
 巡	keep	real word (patrol, round), used in 巡逻 and as measure word (一巡)
 轰出	keep	ordinary verb-complement word
-年青	merge:年轻	variant spelling of 年轻
+年青	keep	Separate headword from 年轻 in 现代汉语词典 (was merge:年轻: variant spelling of 年轻)
 棒子	keep	ordinary word for stick or club (was drop: ethnic slur for Koreans (also spam))
 禾	keep	real standalone literary word (grain seedling, 锄禾日当午)
 小姨	keep	ordinary kinship term
@@ -8246,7 +8246,7 @@
 为先	keep	established word "put first" (以…为先)
 星海	drop	counts are names and fiction titles; the "sea of stars" sense is rare
 护罩	keep	real word "protective cover"
-污	merge:污染	cut-off piece; not standalone, example is 吸污车 (sewage)
+污	keep	Real standalone word (dirt, dirty; slang lewd) (was merge:污染: cut-off piece; not standalone, example is 吸污车 (sewage))
 差一点	keep	real word "almost", segmenter's cut
 紫云	drop	county in Guizhou, plus personal names
 三百零四	drop	spelled number built from number words, written 304
@@ -8439,7 +8439,7 @@
 咽炎	keep	named disease
 邢台	keep	prefecture-level city (Hebei); call 1
 色图	drop	adult jargon that only web spam makes frequent; no ordinary-reading use
-剑锋	drop	given name
+剑锋	keep	ordinary noun for a sword's edge or tip (was drop: given name)
 晋江	keep	nationally famous county-level city (晋江经验, sportswear industry), also the famous 晋江文学城; call 1 exception like 义乌/昆山
 糊	keep	real standalone word (paste, burnt, muddled)
 顺丰	keep	household-name courier company
@@ -8571,7 +8571,7 @@
 十名	drop	number + measure word glued
 辩	keep	used as a standalone verb in modern Chinese (越辩越明, 辩了半天); call 10
 停放	keep	real verb, to park
-壹	merge:一	formal financial numeral form of 一; treated like a variant spelling
+壹	keep	Financial numeral with its own headword (was merge:一: formal financial numeral form of 一; treated like a variant spelling)
 平平	keep	real word, mediocre
 蟹	keep	real word, crab, standalone noun
 协和	keep	ordinary word "harmony"; 协和医院 is a nationally famous institution, so not a minor brand
@@ -8593,7 +8593,7 @@
 镁	keep	real word, magnesium
 七七	drop	name/spam; 七七 is a reduplicated number or date fragment
 汝	keep	literary pronoun, kept as pronoun even if archaic
-赢利	keep	dictionary-standard 异形词 with its own noun use "profit"; not a variant character, not broken
+赢利	merge:盈利	same word (yínglì, "profit") in two standard spellings; 盈利 has more counts (was keep: dictionary-standard 异形词 with its own noun use "profit"; not a variant character, not broken)
 锈钢	merge:不锈钢	cut-off piece of 不锈钢
 丘	keep	real word, mound/hill
 大罗	drop	name or nickname, or piece of 大罗天
@@ -8712,7 +8712,7 @@
 逼逼	drop	Vulgar slang made frequent by adult spam (was keep: common colloquial verb (别逼逼); judged by the word, not the spam (was drop: vulgar slang made frequent by sex spam; the "blabber" sense does not appear in the examples))
 投资收益	keep	segmenter's word, ordinary finance term
 风吹	keep	real word, segmenter's cut
-小马	drop	person name/nickname; 小马 "pony" rare
+小马	keep	ordinary word for pony, though examples use it as a name (was drop: person name/nickname; 小马 "pony" rare)
 公测	keep	real word (public beta test)
 二〇三〇	drop	digit-by-digit year
 灵符	keep	real word (spirit talisman)
@@ -8782,7 +8782,7 @@
 帆布	keep	canvas, ordinary noun
 理查德	drop	foreign given name
 尼康	keep	household-name brand (Nikon)
-老五	drop	nickname/person
+老五	keep	ordinary rank term for the fifth child (was drop: nickname/person)
 许昌	keep	prefecture-level city (call 1)
 嗡嗡	keep	onomatopoeia, real word
 林中	keep	real word (in the forest), segmenter's cut
@@ -8969,7 +8969,7 @@
 海姆	drop	piece of foreign name (霍芬海姆)
 皮肤科	keep	ordinary word, dermatology department
 别急	merge:急	negator 别 fused with a verb (call 18) (was keep: ordinary phrase "don't rush", word of the release's cut)
-卫国	drop	given name
+卫国	keep	Ordinary word, defend the country (was drop: given name)
 小升初	keep	established abbreviation, ordinary vocabulary
 优德	drop	gambling site name
 娇妻	keep	ordinary word "beautiful wife", spam only supplies examples
@@ -9042,7 +9042,7 @@
 闪电般	keep	segmenter's word (noun + 般), not across a word boundary
 零点七	drop	spelled-out number that is not a core number word
 学园	keep	real word (academy), not only the names in the examples
-北站	keep	ordinary word "north station"; 贵阳|北站 is a valid cut
+北站	drop	piece of named station names (was keep: ordinary word "north station"; 贵阳|北站 is a valid cut)
 千亿	drop	spelled number built only from number words
 二八	drop	number combination, not a word
 易购	drop	cut piece of the brand name 苏宁易购
@@ -9208,7 +9208,7 @@
 迫	keep	standalone formal verb "force, press" (迫于, 为…所迫); call 10 counts literary use
 遍布全国	keep	segmenter's word; free phrase but release cut
 别怪	merge:怪	fused negator 别 + verb (was keep: segmenter's word, common phrase)
-日日	drop	counts are name piece (日日新闻) and spam; 日日 not a main word
+日日	keep	ordinary word "every day" (was drop: counts are name piece (日日新闻) and spam; 日日 not a main word)
 足彩	keep	real word "football lottery" seen in news; judge the word, not the spam examples
 勒布朗	drop	person name
 四点八	drop	spelled number built from number words
@@ -9240,7 +9240,7 @@
 大部	keep	real noun "the greater part" (大部, 大部制), the release's word
 此病	drop	free phrase 此 + 病, not a word
 鸿钧	drop	mythic/fictional figure (道祖鸿钧); people drop, mythic figures included (call 4)
-律	drop	no examples; no free use in modern Chinese (法律, 规律, 律己 only in compounds or fixed phrases) (call 10)
+律	keep	real word for law or regulated verse (was drop: no examples; no free use in modern Chinese (法律, 规律, 律己 only in compounds or fixed phrases) (call 10))
 题为	keep	established formal word "titled", used in news prose
 龙战	drop	pieces of a game guild name and spam text; not a word
 修改器	keep	real everyday word (modifier/trainer tool, also 3D modifier), not just spam
@@ -9268,7 +9268,7 @@
 章子怡	drop	real person
 细看	keep	real verb "look closely"
 背靠	keep	real verb "lean against / backed by"
-一刀	keep	ordinary word "one stab/a cut", used in the set phrase 一刀切 and as a word
+一刀	drop	Number plus measure glued (was keep: ordinary word "one stab/a cut", used in the set phrase 一刀切 and as a word)
 九尾	drop	fictional creature/name piece
 北门	keep	ordinary common noun "north gate"; the address examples don't make it a name
 十四五	keep	established abbreviation for the 14th Five-Year Plan, an ordinary vocabulary item in news
@@ -9496,7 +9496,7 @@
 展板	keep	ordinary word (display board)
 数丈	drop	数 + measure 丈 glued ("several zhang"), not a word in its own right
 计委	keep	established abbreviation (planning commission)
-铁算盘	drop	fictional nickname, lottery spam
+铁算盘	keep	established expression for a shrewd calculator (was drop: fictional nickname, lottery spam)
 企业法人	keep	legal term, one word
 夫斯基	drop	cut piece of foreign names
 木叶	drop	counts are Konoha (Naruto) plus the 辣木叶 mis-cut; literary "leaves" sense rare
@@ -9627,7 +9627,7 @@
 克拉克	drop	personal name transliteration
 开发新	merge:开发	mis-cut 开发 + 新; 开发 carries the counts
 很惨	merge:惨	mis-cut 很 + 惨; 惨 carries the counts
-东站	keep	real word (east station)
+东站	drop	piece of station names (南宁东站, 贵阳东站) (was keep: real word (east station))
 刚度	keep	real technical word (stiffness)
 去皮	keep	real verb-object word (peel / tare)
 还给	keep	real word (give back)
@@ -9659,7 +9659,7 @@
 地点点头	merge:点点头	mis-cut 地 + 点点头; 点点头 carries the counts
 三百零一	drop	spelled number beyond core
 全体会议	keep	real word "plenary session"
-城关	drop	generic town/subdistrict name, county level and below
+城关	keep	ordinary word for the area outside a city gate or a county seat (was drop: generic town/subdistrict name, county level and below)
 字头	keep	real word, e.g. Z字头 "starting with"
 新安	drop	minor county-level place, no examples
 哗哗	keep	onomatopoeia, ordinary word
@@ -9689,7 +9689,7 @@
 雅阁	drop	car model; call 3
 怒道	keep	established fiction dialogue verb, real word
 窑	keep	real standalone word (kiln)
-东森	keep	major Taiwanese broadcaster (EBC) met by name; broadcasters keep as famous institutions
+东森	drop	minor Taiwanese media company (was keep: major Taiwanese broadcaster (EBC) met by name; broadcasters keep as famous institutions)
 六月	keep	calendar month name
 兽族	keep	ordinary word for a beast race; named group
 阜阳	keep	prefecture-level city of Anhui; call 1
@@ -9736,7 +9736,7 @@
 金毛	keep	ordinary word for golden retriever
 光谷	keep	Wuhan Optics Valley, a nationally famous zone met in national news (call 1 exception)
 济宁市	keep	prefecture-level city, suffixed form stands (calls 1, 2)
-算算	keep	reduplicated verb, real word
+算算	merge:算	verb said twice ("have a try"), a form of the verb; the labels file it under the single verb (was keep: reduplicated verb, real word)
 米处	drop	mis-cut: measure word + 处
 际	keep	literary standalone use (际此…, "at the time of") counts as a word (call 10)
 姨妈	keep	ordinary kinship word
@@ -9794,7 +9794,7 @@
 赏金	keep	real word, bounty
 嫩肤	keep	real word in cosmetics, everyday use
 继发	keep	real medical word, secondary
-缥缈	keep	real word, hazy/ethereal
+缥缈	merge:飘渺	two spellings of one word; the lemmatiser writes the kept one more often, so the app matches it (was keep: real word, hazy/ethereal)
 露西	drop	given name
 博鳌	keep	famous forum location, met in news
 特战	keep	real military word, special operations
@@ -9992,7 +9992,7 @@
 魔晶	keep	common fantasy noun "magic crystal", not a name; genre word kept per call 9
 三位一体	keep	established fixed expression
 冀州	keep	one of the ancient Nine Provinces, a historical region readers meet; also a city district
-咖	drop	no examples; not used on its own in modern Chinese (call 10)
+咖	keep	Established colloquial word (大咖, 咖位) (was drop: no examples; not used on its own in modern Chinese (call 10))
 婆	keep	real standalone word (old woman, mother-in-law) (was drop: no examples; only appears inside words (婆婆, 老婆, 媒婆) (call 10))
 存储空间	keep	segmenter's word, ordinary vocabulary
 大宋	keep	dynasty name
@@ -10013,7 +10013,7 @@
 〇〇〇	drop	code/digit string
 不至于	keep	ordinary word meaning "not to the extent of"
 型基金	merge:基金	cut-off piece of X型基金 (债券型/股票型)
-海宁	keep	county-level but nationally famous for the 海宁潮 tidal bore (in school texts)
+海宁	keep	already one of the app's learnable places (was drop: county-level city (call 1) (was keep: county-level but nationally famous for the 海宁潮 tidal bore (in school texts)))
 秦军	keep	ordinary historical term "the Qin army"; segmenter's word
 精讲	keep	ordinary word (intensive teaching)
 主创	keep	ordinary media vocabulary
@@ -10036,7 +10036,7 @@
 博世	keep	Bosch, a household-name auto-parts and appliance company in the news (call 3)
 多强	merge:强	degree adverb + adjective (有多强) (was keep: does not cross a word boundary (多 + 强 whole); also "several strong contenders"; release's cut)
 海贼	keep	ordinary word "pirate"
-自来	merge:自来水	example shows a cut-off piece of 自来水
+自来	keep	Adverb "from the start", a different word from 自来水 (was merge:自来水: example shows a cut-off piece of 自来水)
 身份证号	keep	ordinary word, one release word
 兵部	keep	historical ministry name, era/institution
 大祭司	keep	ordinary word "high priest"
@@ -10108,7 +10108,7 @@
 胜率	keep	real word "win rate"
 克莱	drop	foreign given name piece
 单相	keep	real technical term "single-phase"
-坐坐	keep	real reduplicated verb "sit a while"
+坐坐	merge:坐	ordinary verb reduplication ("sit a while"), not a separate dictionary headword (was keep: real reduplicated verb "sit a while")
 茎	keep	real botanical word "stem"
 这笔	keep	the release's cut, a demonstrative + measure word; the number + measure drop rule does not cover it
 一九四五	drop	digit-by-digit year
@@ -10168,12 +10168,12 @@
 九鼎	keep	dictionary word, the Nine Tripod Cauldrons (was drop: the counts are company and novel names; the historical "Nine Tripods" sense is rare)
 最新款	keep	word cut by the segmenter, ordinary vocabulary
 破阵	keep	ordinary verb compound ("break a battle formation"), shown in the examples
-西施	drop	historical person
+西施	keep	name that became an everyday term for a beauty (call 14) (was drop: historical person)
 剃	keep	real standalone verb (to shave)
 奥氏体	keep	segmenter's word, technical but real term
 汗青	keep	literary real word (history records)
 通灵	keep	real word (spirit-communicating)
-中投	drop	the counts are minor firms (中投顾问, 中投证券), not the China Investment Corporation
+中投	keep	short name of China Investment Corporation, a major state-owned group (call 3); also the ordinary basketball term for a mid-range shot (was drop: the counts are minor firms (中投顾问, 中投证券), not the China Investment Corporation)
 大夏	drop	minor name/fictional state in novels
 客家	keep	ethnic group
 校本	keep	real word (school-based), segmenter's cut
@@ -10263,7 +10263,7 @@
 塔防	keep	genre term in common use, ordinary vocabulary
 撒旦	keep	Satan, religious vocabulary (call 25) (was drop: mythic figure; the people ruling covers these (call 4))
 火辣辣	keep	real reduplicated adjective
-闽	drop	province abbreviation piece, not a word alone
+闽	keep	standard name for Fujian (was drop: province abbreviation piece, not a word alone)
 二郎	drop	fictional/person name
 用友	drop	lesser software company (call 3)
 用纸	keep	real word (paper for use)
@@ -10379,11 +10379,11 @@
 打样	keep	real word "make a sample/proof", ordinary vocabulary
 母狗	keep	ordinary word "female dog"; judge the word, not the spam examples
 融券	keep	real finance term, segmenter's word
-五分之一	keep	fraction, a word in its own right like 百分之
+五分之一	drop	spelled fraction (call 12) (was keep: fraction, a word in its own right like 百分之)
 冯小刚	drop	person name
 古龙	drop	person name (also minor dragon sense is rare)
 咬咬牙	keep	segmenter's word, ordinary idiomatic phrase
-猜猜	keep	real reduplicated verb "guess"
+猜猜	merge:猜	verb said twice ("have a try"), a form of the verb; the labels file it under the single verb (was keep: real reduplicated verb "guess")
 一三〇〇	drop	spelled-out number built only of number words
 一九七三	drop	digit-by-digit year
 三明	keep	prefecture-level city in Fujian, well known for 三明医改
@@ -10573,7 +10573,7 @@
 结构合理	keep	segmenter's word, sum-of-parts still kept
 分社	keep	ordinary word (branch office)
 究	keep	used on its own in formal prose (adverb "after all", as in 究应如何); call 10
-姊姊	merge:姐姐	variant spelling of 姐姐
+姊姊	keep	Separate dictionary headword (zǐzi) (was merge:姐姐: variant spelling of 姐姐)
 届生	merge:应届生	cut-off piece of 应届生
 易懂	keep	real word (easy to understand)
 零点零零	drop	spelled-out number
@@ -10844,7 +10844,7 @@
 嬴政	drop	historical person
 挑出	merge:挑	transparent verb + 出 complement (call 6)
 天成	drop	name/spam site fragment; 天成 as idiom only in 浑然天成
-金鸡	drop	counts are the 金鸡奖/金鸡百花电影节 award name; the common sense (golden pheasant) is rare
+金鸡	keep	ordinary word for golden rooster or pheasant (was drop: counts are the 金鸡奖/金鸡百花电影节 award name; the common sense (golden pheasant) is rare)
 零担	keep	real logistics word (LTL freight), segmenter's word
 卷帘	keep	real word (roller blind)
 哉	keep	literary particle, standalone in formal prose
@@ -10940,7 +10940,7 @@
 嗖嗖	keep	real onomatopoeia word
 四点九	drop	spelled-out decimal number
 国公	keep	historical noble title (call 5); judge the word, not the mis-cut 国公局 examples
-天长	keep	ordinary word (long as the sky, 天长地久) in examples; place sense minor
+天长	drop	county-level city or a cut-off string; no solid common word (was keep: ordinary word (long as the sky, 天长地久) in examples; place sense minor)
 奇缘	keep	ordinary word "romantic fate"
 晋国	keep	ancient state name, era-like historical polity
 烧成	keep	technical word (firing) in ceramics, segmenter's word
@@ -11035,7 +11035,7 @@
 央视网	keep	well-known broadcaster platform
 玄气	drop	invented fantasy-novel term
 胜区	merge:风景名胜区	cut-off piece of 风景名胜区
-骁龙	keep	everyday product name (Snapdragon)
+骁龙	drop	chip product line, which drops under the product-line rule (was keep: everyday product name (Snapdragon))
 两百零二	drop	spelled number beyond the core set
 仙魔	keep	widely used fantasy-genre compound (immortals and demons), as call 9
 冢	keep	real literary word (burial mound), even though examples are names
@@ -11101,7 +11101,7 @@
 间歇	keep	real word: intermittent
 附中	keep	established abbreviation for affiliated middle school
 两百八十八	drop	spelled number built from number words
-指指	keep	release's cut, reduplicated verb "point at" used as one verb; no boundary crossed
+指指	merge:指	verb said twice ("have a try"), a form of the verb; the labels file it under the single verb (was keep: release's cut, reduplicated verb "point at" used as one verb; no boundary crossed)
 耐烦	keep	real word: patient
 花旗	keep	household-name bank (Citibank)
 金家	drop	surname + 家, name
@@ -11293,7 +11293,7 @@
 直刺	keep	real verb, ordinary
 绥化	keep	call 1: prefecture-level city in Heilongjiang
 自治县	keep	ordinary admin term, common noun
-里尔	drop	Lille is not a well-known city with a Chinese name for this list; counts also include name pieces (达里尔)
+里尔	keep	Lille, a well-known French city (was drop: Lille is not a well-known city with a Chinese name for this list; counts also include name pieces (达里尔))
 惹恼	keep	real word
 活活	keep	real adverb
 遗留下	keep	segmenter's word, meaning is real; ordinary vocabulary
@@ -11351,7 +11351,7 @@
 信道	keep	real technical word "channel"
 俱全	keep	real word, used in 样样俱全
 倭寇	keep	historical term in ordinary reading, not a slur in this use
-叫作	keep	common verb "be called"
+叫作	merge:叫做	two standard spellings of one word; 叫做 has more counts (was keep: common verb "be called")
 喷塑	keep	real technical word, judge word not documents
 山上	keep	ordinary locative word
 洒下	keep	segmenter's word, verb+complement still a word
@@ -11396,7 +11396,7 @@
 认主	keep	real word in fiction use, ordinary verb-object term
 重宝	keep	real word (treasured valuable)
 三合	drop	minor place or name; the astrology use is niche (was keep: real word (三合 in zodiac/astrology), ordinary term)
-丫环	keep	variant spelling but own word in list, no key to merge
+丫环	merge:丫鬟	variant spellings of the same word (maidservant); 丫鬟 is the main form and has more counts (was keep: variant spelling but own word in list, no key to merge)
 大佐	keep	ordinary military rank word (was drop: foreign rank, rare)
 工商行政管理局	keep	state body met widely in the news; the segmenter's one-word cut
 当事	keep	real word (当事人/当事 handle matters)
@@ -11432,7 +11432,7 @@
 像…似的	keep	带空位的构式
 刑部	keep	历史官署,常见于阅读
 果品	keep	普通词
-几秒钟	keep	自成一词的常用词
+几秒钟	drop	number word + measure word (was keep: 自成一词的常用词)
 图象	merge:图像	异体写法
 宁远	drop	小地名
 广交会	keep	知名展会缩略语
@@ -11495,7 +11495,7 @@
 不在	keep	ordinary word "not present"
 亟需	keep	real word "urgently need"
 叶落	keep	ordinary word phrase "leaves fall", segmenter's word
-同花顺	drop	counts are the financial-data company; poker sense "straight flush" absent from examples
+同花顺	keep	Card term (straight flush); also a finance app readers meet by name (was drop: counts are the financial-data company; poker sense "straight flush" absent from examples)
 手把	merge:把手	variant/inverted form of 把手
 锚杆	keep	segmenter's word, technical term in engineering
 爱卿	keep	established address term, real word
@@ -11520,7 +11520,7 @@
 制做	merge:制作	variant spelling of 制作
 卢克	drop	foreign given name
 启东	drop	county-level city, not nationally famous (call 1)
-字型	merge:字体	variant spelling of 字体
+字型	keep	Separate headword for font or shape, learned apart from 字体 (was merge:字体: variant spelling of 字体)
 真意	keep	real word "true meaning", literary
 两百一十八	drop	spelled number not core
 四百零八	drop	spelled number not core
@@ -11619,10 +11619,10 @@
 一枝	drop	number + measure word glued; not a word in its own right
 七仙女	drop	mythic figures drop under call 4
 别哭	drop	phrase, not a word (negation + verb)
-教教	keep	reduplicated verb, ordinary word
+教教	merge:教	verb said twice ("have a try"), a form of the verb; the labels file it under the single verb (was keep: reduplicated verb, ordinary word)
 线图	merge:图	Mis-cut across K线 + 图 in the only example; 图 is the whole word that carries the meaning (was keep: ordinary term, line chart (was drop: cut-off tail of K线图, and a Latin-lettered target cannot be a lemma))
 八百零二	drop	spelled number built only from number words
-存眷	merge:关注	variant spelling of 关注
+存眷	keep	Literary headword of its own, not a form of 关注 (was merge:关注: variant spelling of 关注)
 炎炎	keep	real word in 炎炎夏日, 夏日炎炎
 着眼于	keep	ordinary multi-character word/construction
 不单单	keep	ordinary word, a variant of 不单
@@ -11639,7 +11639,7 @@
 欢乐谷	drop	theme park facility, not a famous landmark
 苏北	keep	major region
 诺曼	drop	person name
-透漏	merge:透露	variant spelling of 透露
+透漏	keep	Dictionary headword (to leak or divulge), distinct from 透露 (was merge:透露: variant spelling of 透露)
 顺子	keep	ordinary word (straight in cards) shown in the examples; name use secondary
 万立方米	drop	number + unit glued
 寒月	keep	real literary word (cold moon), examples show common sense
@@ -11706,7 +11706,7 @@
 外汇交易	keep	ordinary word
 浩宇	drop	given name
 申报材料	keep	ordinary word
-艳红	drop	given name
+艳红	keep	ordinary adjective, bright red (was drop: given name)
 三百零七	drop	spelled-out number
 上涌	keep	real verb (surge up)
 偏头	keep	real verb (turn the head)
@@ -11784,7 +11784,7 @@
 高附加值	keep	ordinary economic term
 五码	drop	number + measure glued; lottery spam
 史前	keep	real word "prehistoric"
-惊心	merge:惊心动魄	cut-off piece of 惊心动魄
+惊心	keep	Dictionary word (触目惊心), not the same headword as 惊心动魄 (was merge:惊心动魄: cut-off piece of 惊心动魄)
 桔子	merge:橘子	variant spelling (call 7) (was keep: common variant spelling of 橘子 in everyday use, a word in its own right)
 西风	keep	real word "west wind"
 连云	merge:连云港	cut-off piece of 连云港 (prefecture-level city, keeps)
@@ -11857,7 +11857,7 @@
 洛夫	drop	name piece
 柄剑	merge:剑	mis-cut measure word + noun (那柄剑, 七柄剑); 剑 carries the counts
 石原	drop	surname/name
-囡囡	drop	nickname/given name
+囡囡	keep	Regional dictionary word for a little girl (was drop: nickname/given name)
 忻州	keep	prefecture-level city in Shanxi (call 1)
 动地	merge:惊天动地	cut-off piece of the 成语 惊天动地
 合彩	drop	gambling spam, cut piece of 六合彩
@@ -11890,7 +11890,7 @@
 柯达	keep	household-name company (Kodak), met by name in business writing ("诺基亚和柯达的老路")
 满目	keep	real word "filling the eye", counts mostly from 满目含笑 style use
 炼器师	drop	narrow xianxia jargon, not a wide genre word like 修仙
-皂	merge:肥皂	cut-off piece of 肥皂/香皂; examples are garbled spam
+皂	keep	Standalone word for soap, also meaning black (was merge:肥皂: cut-off piece of 肥皂/香皂; examples are garbled spam)
 四千零八	drop	spelled number/code (4008)
 国服	keep	gaming term in wide use, "China server" (was drop: game-server jargon; the "national costume" sense does not show)
 婊子	drop	Sexist slur (was keep: common vulgar word met in ordinary reading (was drop: slur))
@@ -11936,7 +11936,7 @@
 福晋	keep	established historical title
 衡山	keep	famous mountain
 西行	keep	real word, go west
-身材苗条	keep	segmenter word, ordinary phrase
+身材苗条	drop	subject + predicate string made frequent only by porn-spam titles; not a word to learn (was keep: segmenter word, ordinary phrase)
 银甲	keep	real word, silver armour
 三股	drop	number+measure
 右拳	keep	release's word cut, ordinary compound
@@ -11948,7 +11948,7 @@
 拉皮	keep	real word, facelift
 新台币	keep	currency, ordinary vocabulary
 汉城	keep	old name of Seoul, a place
-资源网	keep	release's word cut, generic compound "resource site"; the site names are cut into ordinary words
+资源网	drop	website template and site-name text (was keep: release's word cut, generic compound "resource site"; the site names are cut into ordinary words)
 鉴证	keep	real word
 阴毒	keep	real word, insidious
 龙啸	keep	real word, dragon's roar
@@ -11960,7 +11960,7 @@
 东坡	drop	name/alias
 套票	keep	real word, package ticket
 查杀	keep	real word, scan and kill
-试练	keep	real word, trial/test
+试练	merge:试炼	试练 is a variant misspelling of 试炼 "trial, test" (was keep: real word, trial/test)
 赤红色	keep	ordinary colour word, segmenter's word
 女色	keep	ordinary word, women's beauty/lust, used in ordinary reading
 小兔	keep	ordinary word, little rabbit
@@ -11991,7 +11991,7 @@
 一双	keep	real word, a pair
 三无	keep	established abbreviation, no-brand etc.
 六和彩	drop	gambling name
-刷钱	drop	game/spam jargon
+刷钱	keep	real colloquial verb for farming money (was drop: game/spam jargon)
 名册	keep	real word, roster
 细说	keep	real word, explain in detail
 萱萱	drop	given name
@@ -12030,7 +12030,7 @@
 三毛	drop	person/pen name; common sense (three hairs) not in examples
 云水	keep	real literary word (clouds and water)
 田家	drop	mostly surname + 家; "farm household" sense rare (was keep: real word (farm household, literary))
-粥样	merge:动脉粥样硬化	cut-off piece; every example is 动脉粥样硬化
+粥样	keep	Real medical attribute word (porridge-like), a real-word piece of 动脉粥样硬化 (was merge:动脉粥样硬化: cut-off piece; every example is 动脉粥样硬化)
 郎平	drop	person
 针锋	merge:针锋相对	cut-off piece of the 成语; all examples are 针锋相对
 七八十	drop	spelled approximate number
@@ -12132,7 +12132,7 @@
 静安	drop	Shanghai district, not at 浦东/海淀 level; call 1
 淫语	drop	adult jargon only spam makes frequent
 程咬金	drop	historical/fictional person
-阴户	keep	standard dictionary anatomical word, not spam-coined jargon
+阴户	drop	sex term that porn spam makes frequent; not ordinary reading (was keep: standard dictionary anatomical word, not spam-coined jargon)
 龙威	keep	real fantasy-fiction word "dragon's might", used with that sense in examples
 不休	keep	real word, in use in 争论不休 and similar
 人社	keep	established abbreviation for 人力资源和社会保障, ordinary vocabulary
@@ -12237,7 +12237,7 @@
 货柜	keep	real word (cargo container)
 金雕	keep	real word (golden eagle)
 两百零四	drop	spelled number beyond core
-五环	drop	road name; piece of Beijing ring road
+五环	keep	Olympic rings and Beijing's well-known Fifth Ring Road (was drop: road name; piece of Beijing ring road)
 伟达	drop	piece of cut name 英伟达
 千千	drop	name/reduplication fragment
 嘿嘿嘿	drop	interjection repetition, spam-driven examples
@@ -12279,7 +12279,7 @@
 示范点	keep	ordinary multi-character word
 稳定版	keep	ordinary word (stable version), software term
 诏	keep	real literary word (imperial edict)
-跑跑	keep	real reduplicated verb (go run around)
+跑跑	merge:跑	ordinary verb reduplication of 跑, not a separate dictionary word (was keep: real reduplicated verb (go run around))
 靖国神社	keep	famous landmark a reader meets in news (was drop: named facility (shrine), not a major landmark in the rules' sense)
 业务素质	keep	multi-character word of the release's cut
 九点一	drop	spelled-out decimal number
@@ -12461,7 +12461,7 @@
 燕国	keep	era/dynasty-style ancient state name
 特岗	keep	established abbreviation, ordinary vocabulary in education
 省内外	keep	segmenter's word
-私彩	drop	gambling-spam jargon; web spam makes it frequent and a learner rarely meets it in ordinary reading
+私彩	keep	ordinary word for illegal private lottery (was drop: gambling-spam jargon; web spam makes it frequent and a learner rarely meets it in ordinary reading)
 一〇八〇	drop	digit-by-digit number
 四口	drop	number + measure glued (一家四口); not a word on its own
 易车网	drop	minor website
@@ -12499,7 +12499,7 @@
 玄阶	keep	genre rank term used as a common noun in xianxia fiction (call 9 spirit)
 纳西	merge:纳西族	cut-off piece of ethnic group name 纳西族
 股票软件	keep	segmenter's word, ordinary compound
-虎王	keep	common noun "tiger king"; name uses (银虎王, brand) don't remove the common sense
+虎王	drop	nickname or brand name in the examples (was keep: common noun "tiger king"; name uses (银虎王, brand) don't remove the common sense)
 难掩	keep	real word (hard to conceal)
 需不	drop	mis-cut of 需不需要 that crosses the A-not-A boundary
 先帝	keep	real word (late emperor)
@@ -12531,7 +12531,7 @@
 照曝光	drop	mis-cut fragment of 谍照曝光
 猫扑	drop	minor/dated website
 莆田市	keep	prefecture-level city; suffixed form keeps (calls 1-2)
-证监	keep	established abbreviation in standalone use (证监许可, 证监稽查); ordinary vocabulary
+证监	merge:证监会	clipped piece of 证监会 (was keep: established abbreviation in standalone use (证监许可, 证监稽查); ordinary vocabulary)
 诸暨	drop	county-level city, not nationally famous (call 1)
 主委	keep	ordinary abbreviation of 主任委员
 令下	merge:一声令下	cut piece of the fixed expression 一声令下
@@ -12586,7 +12586,7 @@
 晴空	keep	real word
 标出	keep	real word (verb + complement)
 老衲	keep	real word, monk's self-reference
-购价	drop	no examples; odd fragment (likely from 收购价/购价格)
+购价	keep	Ordinary word, purchase price (was drop: no examples; odd fragment (likely from 收购价/购价格))
 黑皮	drop	slang/slur-prone, counts mostly other senses
 一二八〇	drop	spelled-out year/number
 三百零六	drop	spelled-out number
@@ -12641,7 +12641,7 @@
 消消	drop	fragment, mostly from the game title 消消乐 (was keep: real reduplicated verb (消消火))
 烹制	keep	ordinary verb "to cook"
 特钢	keep	ordinary industry term (special steel), abbreviation word
-狗日	drop	slur
+狗日	keep	Common vulgar expression, not a slur (was drop: slur)
 玉盒	keep	release's compound "jade box"
 的哥	keep	established colloquial word for taxi driver
 稍安	merge:稍安勿躁	cut-off piece of the 成语
@@ -12655,7 +12655,7 @@
 惨嚎	keep	real word (miserable wail)
 暗叫	keep	real word (cry out inwardly), common in fiction
 碧蓝	keep	ordinary word (azure blue)
-紫竹	drop	Counts are a street name and spam; the purple-bamboo sense does not show
+紫竹	keep	Ordinary plant name, black bamboo (was drop: Counts are a street name and spam; the purple-bamboo sense does not show)
 红皮	keep	Release's word cut (红皮型 = 红皮 + 型), not a boundary-crossing mis-cut
 腾达	drop	Tenda router brand is a lesser brand; the "rise" sense is rare outside 飞黄腾达
 资阳	keep	Prefecture-level city (Sichuan), call 1
@@ -12670,7 +12670,7 @@
 假面	keep	real word (mask)
 内城	keep	real word (inner city)
 冰城	drop	nickname for Harbin, minor
-减振	keep	real technical word (vibration damping)
+减振	merge:减震	same word (jiǎnzhèn, "damping, shock absorption"), 振/震 interchangeable here; 减震 has more counts (was keep: real technical word (vibration damping))
 茵茵	drop	given name; the 绿草茵茵 sense is part of a longer phrase
 血河	drop	fictional name-like
 长白	merge:长白山	cut-off piece of 长白山
@@ -12696,7 +12696,7 @@
 金鹰	drop	Counts are award and company names; the eagle sense is rare
 博罗	drop	County, not nationally famous
 壳牌	keep	household-name company (Shell)
-常熟市	keep	County-level city famous on a par with 昆山 (call 1, suffixed form per call 2)
+常熟市	keep	already one of the app's learnable places (was drop: county-level city, not nationally famous enough (was keep: County-level city famous on a par with 昆山 (call 1, suffixed form per call 2)))
 当空	keep	real word (月当空, 当空照)
 桌面上	merge:桌面	Mis-cut noun + localiser 上 (whole word + whole word, like 书目的)
 玉女	keep	real word (fairy maiden, young beauty), literary and everyday
@@ -12758,7 +12758,7 @@
 失球	keep	ordinary sports word
 所求	keep	real word
 扛不	merge:扛不住	cut-off piece of 扛不住; every example is 扛不住
-浩博	keep	literary adjective meaning vast
+浩博	drop	gambling site name or given name (was keep: literary adjective meaning vast)
 第六届	drop	ordinal + measure word glued (call 8: number + measure stays a drop)
 音译	keep	ordinary word (transliteration)
 两台	drop	number + measure glued, not a word in its own right
@@ -12831,7 +12831,7 @@
 玉符	drop	fictional item name; rare common sense
 直跳	keep	real word in 心砰砰直跳 usage; segmenter word
 离岛	keep	real word, 离岛免税 in news, common sense
-练练	keep	reduplicated verb, ordinary vocabulary
+练练	merge:练	verb reduplication ("practise a bit"), a grammatical form of 练 (was keep: reduplicated verb, ordinary vocabulary)
 绵阳市	keep	prefecture-level city (call 1), suffixed form stands (call 2)
 蛇口	drop	sub-district of Shenzhen 南山区, below district level
 五爷	drop	character title/name and a temple name; no common sense in the examples
@@ -13024,7 +13024,7 @@
 第二十八	keep	ordinal within 第一 to 第三十, kept if the release holds it as one word
 紧握着	keep	segmenter's word, meaning is the sum of its parts but a word of the list
 八点九	drop	spelled-out decimal number
-寿光	keep	County-level city, but nationally famous as China's "vegetable capital" (national vegetable expo); fits call 1's exception like 义乌
+寿光	keep	already one of the app's learnable places (was drop: county-level city, not nationally famous enough (was keep: County-level city, but nationally famous as China's "vegetable capital" (national vegetable expo); fits call 1's exception like 义乌))
 担负起	keep	segmenter's word, verb + complement usable as one unit
 掳走	keep	real verb (to abduct), ordinary vocabulary
 更添	keep	real word (to add further), formal usage
@@ -13108,7 +13108,7 @@
 浮力	keep	ordinary physics noun
 病区	keep	ordinary hospital word
 费德勒	drop	person name
-陪陪	keep	ordinary reduplicated verb
+陪陪	merge:陪	verb reduplication of 陪, not a separate dictionary word (was keep: ordinary reduplicated verb)
 饭堂	keep	real word (canteen), regional but ordinary
 两百六十四	drop	spelled-out number, not core
 名曰	keep	literary fixed word
@@ -13168,7 +13168,7 @@
 阿美	drop	given name; 沙特阿美 is a cut name piece
 不良后果	keep	segmenter's word, ordinary vocabulary
 两百一十三	drop	spelled number beyond core
-动动	keep	reduplicated verb word, ordinary usage
+动动	merge:动	verb reduplication of 动, not a separate headword (was keep: reduplicated verb word, ordinary usage)
 天开	merge:异想天开	cut-off piece of idiom
 奶业	keep	ordinary industry word
 寒铁	drop	fantasy item name
@@ -13206,7 +13206,7 @@
 圣教	drop	fantasy-novel sect name, counts are names
 庞德	drop	Person name
 无一不	keep	established fixed construction "without exception"
-红杉	drop	Counts are Sequoia Capital; the tree sense is rare in the examples
+红杉	keep	Ordinary tree name, redwood (was drop: Counts are Sequoia Capital; the tree sense is rare in the examples)
 贤侄	keep	real address term, appears in ordinary historical prose
 阴道口	keep	anatomical term met in ordinary medical reading
 高云	drop	person name only
@@ -13234,7 +13234,7 @@
 总算是	keep	ordinary adverbial phrase, one word of the release's cut
 恒信	drop	minor company
 黑龙会	drop	organisation name from fiction, not famous institution
-三子	keep	"third son", a release word not a number+measure
+三子	drop	number + noun ("three sons", "third son") or part of a name (was keep: "third son", a release word not a number+measure)
 五步	drop	number + measure glued
 八宝	keep	real word (八宝茶, 八宝饭), common sense in examples
 庙里	merge:庙	transparent noun + localiser glued, like 书目的
@@ -13402,7 +13402,7 @@
 东星	drop	minor company or name
 搜服	drop	game-server spam template
 彩票软件	keep	ordinary compound word; judge the word, not the examples
-开彩	drop	counts come from the mis-cut 六开彩 spam; not an ordinary word
+开彩	keep	ordinary word for drawing a lottery (was drop: counts come from the mis-cut 六开彩 spam; not an ordinary word)
 办校	keep	real verb-object word (run a school); examples show it as one word
 铜川	keep	prefecture-level city
 轻舟	keep	ordinary literary word (light boat)
@@ -13421,12 +13421,12 @@
 刷蛋器	drop	lottery-spam tool
 国务	keep	Dictionary word meaning state affairs (rule 26) (was merge:国务院: cut-off piece of 国务院)
 定位胆	drop	lottery-spam jargon
-无赦	keep	literary word, fixed in 杀无赦
+无赦	merge:杀无赦	Bound piece of 杀无赦 (was keep: literary word, fixed in 杀无赦)
 新浪博客	keep	well-known blog platform
 金彩	drop	gambling/company name
 纯良	keep	real word
 大丰收	keep	ordinary word
-财付通	keep	well-known payment platform
+财付通	drop	lesser payment product, rarely met by name (was keep: well-known payment platform)
 合数	keep	real math term (composite number)
 喜来登	drop	hotel brand, not a household-name company in the news
 博友	keep	ordinary word
@@ -13516,10 +13516,10 @@
 肛瘘	keep	real medical term met in ordinary reading
 上攻	keep	real word (attack, push upward)
 村干	keep	established abbreviation, ordinary vocabulary
-做庄	keep	real word (be banker, manipulate stock)
+做庄	merge:坐庄	same word zuòzhuāng (be the banker); 坐庄 is the standard spelling (was keep: real word (be banker, manipulate stock))
 崔永元	drop	person
 手机网	drop	site template text
-极广	keep	segmenter's word, not a boundary cross (极 + 广)
+极广	merge:广	fused degree adverb + adjective (call 22) (was keep: segmenter's word, not a boundary cross (极 + 广))
 九点九九	drop	spelled number
 花呗	keep	everyday payment platform product
 夏琳	drop	person name
@@ -13552,7 +13552,7 @@
 必威	drop	gambling site name
 河池	keep	prefecture-level city
 金白银	merge:真金白银	cut-off piece of 真金白银
-学友	drop	name piece (张学友), company name examples
+学友	keep	Dictionary word for fellow student, though the examples are names (was drop: name piece (张学友), company name examples)
 支书	keep	ordinary abbreviation (党支部书记)
 苏木	keep	Inner Mongolia township-level unit and a herb; real common word
 刷返	drop	betting spam jargon
@@ -13560,7 +13560,7 @@
 险资	keep	financial abbreviation in news use
 七匹狼	drop	minor brand
 小马哥	drop	nickname of a person
-永康市	drop	county-level city, not nationally famous (was keep: county-level city nationally known for hardware (义乌 type); suffixed form follows the place)
+永康市	keep	already one of the app's learnable places (was drop: county-level city, not nationally famous (was keep: county-level city nationally known for hardware (义乌 type); suffixed form follows the place))
 秦淮	drop	district, not nationally famous
 二〇五〇	drop	digit-by-digit year
 西沙	keep	well-known island group (Xisha)
@@ -13630,7 +13630,7 @@
 两百二十六	drop	spelled-out number
 恐袭	keep	established abbreviation of 恐怖袭击 in news
 执委会	keep	ordinary abbreviation of 执行委员会
-纷歧	merge:分歧	variant/garbled spelling of 分歧
+纷歧	keep	Separate headword (意见纷歧); judge the word, not the spun spam examples (was merge:分歧: variant/garbled spelling of 分歧)
 要义	keep	real word (essential point)
 胡适	drop	person
 腾讯游戏	keep	household-name platform of Tencent (was drop: company division/product, lesser brand)
@@ -13665,7 +13665,7 @@
 数最	drop	mis-cut across 人数 + 最多
 湾区	keep	real word "bay area", common in 大湾区
 后经	drop	mis-cut 后 + 经
-换换	keep	reduplicated verb "change a bit", ordinary word
+换换	merge:换	verb said twice ("have a try"), a form of the verb; the labels file it under the single verb (was keep: reduplicated verb "change a bit", ordinary word)
 俞敏洪	drop	person
 存管	keep	ordinary finance word (custody)
 横琴	keep	Hengqin cooperation zone, a former state-level new area, nationally known
@@ -13676,7 +13676,7 @@
 可研	keep	established abbreviation (feasibility study)
 毛毡	keep	real word, felt
 夫妻间	keep	release's cut (夫妻 + localiser 间); does not cross a word boundary
-猪哥	keep	common slang "lecher"
+猪哥	drop	Counts are mainly nicknames in gambling spam; the slang sense is rare (was keep: common slang "lecher")
 自查自纠	keep	fixed expression
 院方	keep	ordinary word, hospital side
 全校师生	keep	segmenter's word, ordinary phrase
@@ -13736,7 +13736,7 @@
 蓉蓉	drop	given name
 光热	keep	ordinary compound noun "light and heat"
 千亩	drop	number + measure glued
-妙算	drop	piece of 神机妙算, mis-cut fragment
+妙算	keep	Dictionary word, as in 神机妙算 (was drop: piece of 神机妙算, mis-cut fragment)
 破解器	drop	piracy tool jargon from spam
 张曼玉	drop	person name
 搜搜	drop	app/site name, spam-driven
@@ -13777,7 +13777,7 @@
 降魔	keep	established Buddhist/fantasy verb-object word
 符合标准	keep	segmenter's word; sum-of-parts words stay
 定州	keep	prefecture-level/nationally known city (county-level city under Baoding, but well-known)
-护国	drop	name fragment (street/temple), no standalone use
+护国	keep	Dictionary word, defend the nation (was drop: name fragment (street/temple), no standalone use)
 疏影	drop	literary name fragment; counts are from 江疏影 actor name
 两千三百四十五	drop	spelled number built only from number words
 凸显出	merge:凸显	transparent verb + 出 complement
@@ -13901,7 +13901,7 @@
 两千零一十二	drop	spelled-out number (year 2012)
 农委	keep	established abbreviation for agriculture committee, ordinary vocabulary
 华星	drop	minor company name
-安邦	drop	minor company name; literary sense rare
+安邦	keep	Dictionary verb, as in 安邦定国 (was drop: minor company name; literary sense rare)
 小化	merge:最小化	cut-off piece of 最小化
 数位	keep	real word (digital; several persons; digit place)
 果壳	keep	ordinary word (nutshell), common sense in examples
@@ -14065,7 +14065,7 @@
 湖南日报	drop	regional newspaper, not nationally famous
 一时冲动	keep	fixed expression
 五帝	keep	established term (Five Emperors), not a person's name
-佣	keep	standalone noun "commission" (结佣, 抽佣); also yōng "servant"
+佣	drop	bound in modern Chinese, only inside 佣金, 雇佣, 女佣; no examples (call 10) (was keep: standalone noun "commission" (结佣, 抽佣); also yōng "servant")
 助人	keep	real word (help others)
 右肩	keep	ordinary word
 强风	keep	ordinary word
@@ -14086,7 +14086,7 @@
 预置	keep	real word
 飞翼	keep	real word
 利昂	drop	foreign name piece
-小辣椒	drop	nickname/spam, character
+小辣椒	keep	Ordinary word for a small chili pepper (was drop: nickname/spam, character)
 改变命运	keep	ordinary phrase
 检漏	keep	real word
 焦作市	keep	prefecture-level city, suffixed form
@@ -14191,7 +14191,7 @@
 孕妈咪	keep	ordinary commercial word for pregnant mom, a real word
 未有	keep	real literary word "have not had"
 桥本	drop	surname/name; examples are names, 桥本氏病 is rare
-虎威	keep	real word "tiger's might"
+虎威	drop	counts are mostly names of titles and game gear; common sense rare (was keep: real word "tiger's might")
 超短	keep	real word "ultra-short", as in 超短裙
 后感	keep	real word "reflections after (reading)", as in 读后感
 星宇	drop	given name
@@ -14473,7 +14473,7 @@
 黄沙	keep	real word, yellow sand
 试剂盒	keep	real word, reagent kit
 铜材	keep	real word, copper material
-胜负彩	keep	China Sports Lottery football-pool game type; a generic game name met in news (rule 9)
+胜负彩	drop	lottery game name, counts largely from spam (call 19) (was keep: China Sports Lottery football-pool game type; a generic game name met in news (rule 9))
 波色	drop	lottery jargon from spam
 唐浩	drop	fiction character name
 李云飞	drop	fiction character name
@@ -14598,7 +14598,7 @@
 吴秀波	drop	person
 小苹果	keep	release's word; common sense "small apple" shows in the examples beside the song title
 君山	drop	minor place and name
-彩友	drop	lottery spam jargon
+彩友	keep	common word for fellow lottery players (was drop: lottery spam jargon)
 真迹	keep	ordinary word, "authentic work"
 中彩网	drop	lottery website
 金沙江	keep	major river
@@ -14643,7 +14643,7 @@
 齿轮油	keep	ordinary word, gear oil
 彭博社	keep	major news agency, household name
 贸易顺差	keep	ordinary word, trade surplus
-琼海	keep	prefecture-level or well-known Hainan city; county-level city but 琼海 is nationally known
+琼海	keep	already one of the app's learnable places (was drop: minor county-level city (was keep: prefecture-level or well-known Hainan city; county-level city but 琼海 is nationally known))
 金榜	keep	ordinary word, honour roll
 神雕侠侣	drop	title of work, not a canonical schoolchild work
 吴彦祖	drop	person name
@@ -14651,7 +14651,7 @@
 郭晶晶	drop	person name
 阿勒泰	keep	prefecture-level area (Altay prefecture), rule 1
 有轨电车	keep	ordinary word (tram), segmenter's word
-休斯顿	keep	well-known foreign city
+休斯顿	merge:休斯敦	same city (Houston); 休斯敦 is the mainland standard (was keep: well-known foreign city)
 韧	keep	real standalone word (tough), literary/dictionary use
 榆林市	keep	prefecture-level city with suffix, rule 2
 库尔勒	keep	prefecture capital, well-known Xinjiang city (Bayingolin)
@@ -14824,7 +14824,7 @@
 艾米	drop	given name
 乌兰察布	keep	prefecture-level city
 交叉路口	keep	ordinary word
-南方日报	keep	famous newspaper, state-level institution
+南方日报	drop	regional newspaper (was keep: famous newspaper, state-level institution)
 柬	keep	used alone as the short form of Cambodia (赴柬); literary word for "card, letter" (请柬)
 武钢	keep	major state-owned steel group met in the news (rule 3)
 饷	keep	standalone noun (军饷, 吃空饷)
@@ -14858,7 +14858,7 @@ baidu.com	drop	Latin script/domain
 舆论监督	keep	ordinary word, supervision by public opinion
 崎	drop	only occurs inside names/words, no examples
 汉诺威	keep	well-known foreign city (Hanover)
-蒙娜丽莎	drop	title of artwork / company brand, not a canonical learnable name
+蒙娜丽莎	keep	World-famous painting, treated as a cultural landmark (was drop: title of artwork / company brand, not a canonical learnable name)
 钱学森	drop	person's name
 教育引导	keep	ordinary word, segmenter's cut
 朋克	keep	ordinary word, punk
@@ -14867,7 +14867,7 @@ baidu.com	drop	Latin script/domain
 仟	keep	formal (大写) numeral for 千, met in written sums on contracts and invoices
 卡纳瓦罗	drop	person's name
 沥	keep	standalone verb (to drain) shown in example
-援藏	keep	ordinary word, aid to Tibet
+援藏	merge:援	fused clipped form, 援 + 藏 (rule 28) (was keep: ordinary word, aid to Tibet)
 漳州市	keep	prefecture-level city with suffix, call 1 and 2
 著作权法	keep	ordinary word, copyright law
 奇形怪状	keep	成语
@@ -15054,7 +15054,7 @@ baidu.com	drop	Latin script/domain
 澳台	drop	mis-cut/ad hoc cut from 港澳台 crossing a word boundary
 祯	drop	given-name character only, no standalone modern use
 耳濡目染	keep	成语
-以致于	keep	conjunction, ordinary word
+以致于	merge:以至于	nonstandard spelling of 以至于 (was keep: conjunction, ordinary word)
 克里斯汀	drop	foreign personal name
 洗澡时	drop	mis-cut: 洗澡 + 时
 缔造者	keep	ordinary common noun (creator)
@@ -15207,7 +15207,7 @@ baidu.com	drop	Latin script/domain
 强弩之末	keep	成语
 成熟期	keep	ordinary word
 新年伊始	keep	fixed time expression, ordinary vocabulary
-达赖	drop	person name (Dalai Lama), people drop
+达赖	keep	Religious title, as in 达赖喇嘛 (was drop: person name (Dalai Lama), people drop)
 后半段	keep	ordinary word, segmenter's cut
 垛	keep	real standalone word (battlement/stack; measure word)
 奥林巴斯	keep	household-name company (Olympus) met in news
@@ -15311,7 +15311,7 @@ baidu.com	drop	Latin script/domain
 难当	keep	real word (hard to bear / hard to take on)
 古枫	drop	character name
 暗物质	keep	ordinary science word
-中金公司	keep	household-name financial company in the news
+中金公司	drop	finance-sector company, not a household name (was keep: household-name financial company in the news)
 亚瑟王	drop	person (legendary figure)
 反垄断法	keep	ordinary legal term
 淫色	drop	adult spam jargon, examples are only spam titles
@@ -15682,7 +15682,7 @@ baidu.com	drop	Latin script/domain
 秀晶	drop	given name
 老两	merge:老两口	cut-off piece of 老两口
 螺杆菌	keep	real term (Helicobacter), segmenter's own word, crosses no boundary
-轨制	merge:双轨制	cut-off piece of 双轨制
+轨制	keep	Real word for an institutional system, broader than 双轨制 (was merge:双轨制: cut-off piece of 双轨制)
 颜如玉	keep	established literary expression
 龙家	drop	surname + 家, family name
 三驾	merge:三驾马车	mis-cut piece of 三驾马车
@@ -15693,7 +15693,7 @@ baidu.com	drop	Latin script/domain
 楚河	drop	character name in fiction; piece of 楚河汉界
 解放后	drop	mis-cut phrase crossing a word boundary (解放 + 后)
 # round 6x (degree adverb + adjective, call 22)
-最优	merge:优	Degree adverb 最 + adjective, a mis-cut the guide splits (rule 22).
+最优	keep	Dictionary headword, optimal (was merge:优: Degree adverb 最 + adjective, a mis-cut the guide splits (rule 22).)
 太重	merge:重	Degree adverb 太 + adjective, a mis-cut (rule 22).
 最差	merge:差	Degree adverb 最 + adjective, a mis-cut (rule 22).
 最远	merge:远	Degree adverb 最 + adjective, a mis-cut (rule 22).
@@ -15705,7 +15705,7 @@ baidu.com	drop	Latin script/domain
 阜阳市	keep	prefecture-level city, suffixed form stands
 陈伟	drop	person name
 顾轻舟	drop	fictional character
-兴义	keep	county-level city but well known as seat of Qianxinan prefecture; borderline
+兴义	drop	county-level city, not nationally famous (was keep: county-level city but well known as seat of Qianxinan prefecture; borderline)
 坐便器	keep	ordinary common noun (toilet)
 弗洛伦蒂	drop	cut person name (弗洛伦蒂诺)
 静脉注射	keep	ordinary medical word
@@ -15739,7 +15739,7 @@ baidu.com	drop	Latin script/domain
 前腰	keep	ordinary football position term, also waist-front sense
 发贴	merge:发帖	variant spelling of 发帖
 在思想上	drop	mis-cut preposition + noun + localiser
-埋单	keep	ordinary Cantonese-origin word for paying the bill
+埋单	merge:买单	same word in two spellings; 买单 is standard and has more counts (was keep: ordinary Cantonese-origin word for paying the bill)
 大化	drop	mis-cut piece of county name, minor place
 永平	drop	county, minor place and given name
 海门	drop	district of Nantong (county-level, formerly a county-level city), not nationally famous; call 1
@@ -16047,7 +16047,7 @@ AC米兰	drop	Latin letters, sports club
 台球	keep	real word, billiards
 分版	drop	mis-cut from 不分版本/不分版别 boilerplate
 犹太	keep	Jewish/Judea, ethnic group
-黑彩	drop	spam jargon only gambling spam makes frequent
+黑彩	keep	Ordinary gambling vocabulary (illegal lottery); spam examples don't count against it (was drop: spam jargon only gambling spam makes frequent)
 所作所为	keep	established expression
 天国	keep	religious vocabulary, heavenly kingdom
 手忙脚乱	keep	成语
@@ -16337,7 +16337,7 @@ AC米兰	drop	Latin letters, sports club
 李浩	drop	person name
 苏白山	drop	fictional character name
 跌宕起伏	keep	成语
-乐视网	keep	household-name platform/company
+乐视网	drop	lesser company website (was keep: household-name platform/company)
 云淡风轻	keep	established fixed expression
 千军万马	keep	成语
 三合一	keep	ordinary word in own right
@@ -16523,7 +16523,7 @@ AC米兰	drop	Latin letters, sports club
 法布雷加斯	drop	person name (footballer)
 霉变	keep	ordinary word (to go mouldy)
 陈晋	drop	person name
-内应	keep	real word (inside collaborator)
+内应	drop	the example is a mis-cut of 范围内 + 应 (was keep: real word (inside collaborator))
 刘氏	drop	surname + 氏, name
 天麻	keep	ordinary word (gastrodia herb)
 天邪	drop	fiction sect name fragment
@@ -16888,7 +16888,7 @@ AC米兰	drop	Latin letters, sports club
 马报	drop	gambling spam
 梁振英	drop	person
 冷却器	keep	ordinary noun
-擎天柱	keep	common-word sense (pillar holding up the sky), not only the character name
+擎天柱	drop	counts are mainly the fictional character and products named for him (was keep: common-word sense (pillar holding up the sky), not only the character name)
 孤注一掷	keep	成语
 胸有成竹	keep	成语
 陈诉	keep	A real dictionary word ("to state, to complain") in its own reading; spun-text examples don't change the word
@@ -16927,7 +16927,7 @@ AC米兰	drop	Latin letters, sports club
 林若溪	drop	fiction character name
 柳风	drop	fiction name, spam-concentrated
 英语六级	keep	exam name, like 四级/六级 ruling
-天呐	keep	interjection
+天呐	merge:天哪	one word in two spellings (was keep: interjection)
 林洛	drop	fiction character name
 随处可见	keep	fixed expression
 拉货	keep	ordinary verb-object word
@@ -17014,7 +17014,7 @@ AC米兰	drop	Latin letters, sports club
 华晨宇	drop	person's name
 解剖学	keep	ordinary word (anatomy)
 七台河	keep	prefecture-level city (call 1)
-肢	keep	real word (limb), literary/standalone use; no examples (call 10)
+肢	drop	bound in modern Chinese, only inside 四肢, 肢体, 上肢; no examples (call 10) (was keep: real word (limb), literary/standalone use; no examples (call 10))
 上海交大	keep	famous university, established abbreviation
 卡纸	keep	ordinary word (cardstock)
 李儒	drop	person's name (historical/fictional)
@@ -17218,7 +17218,7 @@ AC米兰	drop	Latin letters, sports club
 云天	keep	real literary word "clouds and sky"; name use is secondary
 立高	drop	company name, no examples
 货到	merge:货到付款	cut-off piece of the template phrase 货到付款
-引人	merge:引人入胜	cut-off piece of 引人入胜
+引人	keep	Used across 引人注目, 引人深思 and others, so not a piece of one idiom (was merge:引人入胜: cut-off piece of 引人入胜)
 分钱	drop	mis-cut of number + 分钱 ("一分钱", "4分钱")
 彩定胆	drop	lottery spam
 吸脂	keep	ordinary medical vocabulary
@@ -17270,7 +17270,7 @@ AC米兰	drop	Latin letters, sports club
 婴期	merge:元婴期	cut-off piece of 元婴期
 药品监督	keep	release's compound (药品监督 + 管理局); no word boundary crossed
 时时彩	drop	lottery spam name (rule 19)
-十一五	drop	spelled number built only from number words, plan-period name
+十一五	keep	established abbreviation for the 11th Five-Year Plan (was drop: spelled number built only from number words, plan-period name)
 天狼	drop	fiction/product name; the common sense is rare
 有加	keep	dictionary word (赞赏有加) (was drop: mis-cut of 关怀有加/有加无已)
 本店	keep	ordinary word "this shop"
@@ -17410,7 +17410,7 @@ AC米兰	drop	Latin letters, sports club
 至高无	merge:至高无上	mis-cut of 至高无上
 中有数	merge:心中有数	mis-cut of 心中有数
 副区长	keep	ordinary title word
-学学	keep	real reduplicated verb, ordinary
+学学	merge:学	verb said twice ("have a try"), a form of the verb; the labels file it under the single verb (was keep: real reduplicated verb, ordinary)
 正因	keep	real word (正因为/正因如此), adverb
 开放型	keep	real word, ordinary vocabulary
 提不	drop	mis-cut from 提不起
@@ -17557,7 +17557,7 @@ AC米兰	drop	Latin letters, sports club
 液晶显示	keep	word of the release's cut
 小视	keep	ordinary verb (不可小视) (was drop: mis-cut fragment, no examples)
 天启	keep	era name (Tianqi reign)
-李四	drop	placeholder personal name
+李四	keep	Stock placeholder in 张三李四, not a real person (was drop: placeholder personal name)
 授牌	keep	real verb-object word
 学佛	keep	real verb-object word
 有生	drop	fragment of 有生之年 with no examples
@@ -17610,7 +17610,7 @@ AC米兰	drop	Latin letters, sports club
 紧抓	keep	adverb + verb word, release's cut
 偏弱	merge:弱	偏 as a degree adverb + adjective (call 22)
 隆重召开	keep	adverb + verb is the release's cut (call 22, last clause)
-读读	keep	reduplicated verb, real word
+读读	merge:读	unlisted verb reduplication of 读 (was keep: reduplicated verb, real word)
 止不	merge:止不住	cut-off piece of 止不住, which carries the counts
 分众	drop	brand name, counts include 分钟 mis-cut
 光剑	keep	common noun (lightsaber)
@@ -17639,7 +17639,7 @@ AC米兰	drop	Latin letters, sports club
 发展银行	keep	sum-of-parts word "development bank", the release's cut
 小敏	drop	given name
 直招	drop	recruitment spam/odd mis-cut
-倒	keep	real standalone word/adverb
+倒	drop	bare entry mixing 倒#dǎo and 倒#dào, each listed on its own (was keep: real standalone word/adverb)
 小宇	drop	given name
 挡得	merge:挡	verb + 得 potential complement mis-cut
 十五章	drop	number + measure
@@ -17685,7 +17685,7 @@ AC米兰	drop	Latin letters, sports club
 目中	merge:目中无人	cut-off piece of 目中无人
 睁不	drop	mis-cut (睁不开)
 重甲	keep	real word: heavy armour
-三室	keep	housing term (three-bedroom) used as a word
+三室	drop	number plus measure word (was keep: housing term (three-bedroom) used as a word)
 经审查	drop	mis-cut: 经 + 审查
 元境	drop	fiction realm name
 宝贝儿	keep	real word: 宝贝 with erhua, everyday
@@ -18228,21 +18228,21 @@ G20峰会	drop	contains Latin letters and digits
 双拼	keep	real word (double-flavour / shuangpin input), segmenter's cut
 新华路	drop	street name
 电子注册	keep	ordinary term in education context, segmenter's word
-登录器	drop	game spam tool (call 19)
+登录器	keep	Ordinary computing word for a login launcher (was drop: game spam tool (call 19))
 缓闭	drop	technical fragment (e.g. 缓闭止回阀), no examples
 副处级	keep	bureaucratic grade word, ordinary in news
 副镇长	keep	ordinary title word (call 5)
 南越	keep	historical kingdom/era name (Nanyue; also South Vietnam)
 大骇	keep	real literary verb/adjective
 成区	merge:建成区	mis-cut of 建成区 (examples show 建成区)
-擅于	merge:善于	non-standard spelling of 善于 (擅 for 善), treated like a variant spelling of a listed word
+擅于	merge:善于	one word in two spellings (was keep: Dictionary word, not to be folded into 善于 (was merge:善于: non-standard spelling of 善于 (擅 for 善), treated like a variant spelling of a listed word))
 棕熊	keep	ordinary animal word
 歌王	keep	ordinary honorific common noun
 母女俩	keep	real word (mother and daughter), 俩 inherent
 水利建设	keep	segmenter's word, ordinary news term
 细细的	merge:细细	mis-cut: reduplicated adjective + 的
 联排	keep	real estate term in ordinary use (联排别墅)
-秃驴	drop	slur
+秃驴	keep	common colloquial and fiction insult, a dictionary word (was drop: slur)
 软件技术	keep	segmenter's word, ordinary term
 〇二九	drop	spelled-out digit code (area code)
 嗔道	keep	literary verb of speech in wide use
@@ -18581,7 +18581,7 @@ G20峰会	drop	contains Latin letters and digits
 江景	keep	common noun for a river view
 火灵	drop	fiction term of a web novel
 玉蒲团	drop	title of a work
-登陆器	drop	game-login tool jargon
+登陆器	keep	Ordinary word for a lander (was drop: game-login tool jargon)
 计划单列市	keep	standard administrative term
 赣南	keep	well-known region
 乳沟	keep	ordinary adult word
@@ -18600,7 +18600,7 @@ G20峰会	drop	contains Latin letters and digits
 握有	keep	real verb
 时刻刻	merge:时时刻刻	cut-off piece of 时时刻刻
 模塑格栅	drop	product template text
-花莲	keep	well-known Taiwan place
+花莲	drop	county-level place (was keep: well-known Taiwan place)
 〇〇三	drop	spelled code
 兄弟会	keep	ordinary word for a brotherhood
 天野	drop	surname or given name
@@ -18656,7 +18656,7 @@ G20峰会	drop	contains Latin letters and digits
 雨花区	drop	Changsha district, not nationally famous
 包钢	drop	lesser-known company, mixed with cut strings (was keep: major state steel group, household name)
 地宝	drop	piece of 天材地宝, not a word
-大闹天宫	keep	canonical story/classic known to every schoolchild, also used as an idiom
+大闹天宫	drop	title of a story episode, film or game (was keep: canonical story/classic known to every schoolchild, also used as an idiom)
 左耳	keep	ordinary word "left ear", shown in the examples
 文末	keep	ordinary word
 蓝鸟	drop	Nissan model name / minor firm
@@ -19760,7 +19760,7 @@ G20峰会	drop	contains Latin letters and digits
 帽	keep	"hat, cap", a dictionary word, though examples are compounds
 姜#ginger	keep	"ginger"; the keyed sense is an everyday word
 符	keep	"talisman, symbol; to accord with"
-衣索比亚	keep	country name kept under call 29; 衣 counts are misfiled
+衣索比亚	split:衣索比亚|衣=衣	4,483 of 4,486 counts are the word 衣, filed under Ethiopia by the release (was keep: country name kept under call 29; 衣 counts are misfiled)
 窄	keep	everyday adjective "narrow"
 赵海	drop	fictional character's name
 踹	keep	verb "to kick"
@@ -21015,7 +21015,7 @@ G20峰会	drop	contains Latin letters and digits
 张宇	drop	person name
 贪生怕死	keep	成语
 乙肝疫苗	keep	release's cut; 乙肝 is a clipped form, ordinary medical term
-扎金花	keep	common card game, generic game noun (call 9)
+扎金花	merge:诈金花	same card game in two spellings; 诈金花 has more counts (was keep: common card game, generic game noun (call 9))
 苗旭	drop	person name
 诸暨市	drop	county-level city, not nationally famous
 青云门	drop	fictional sect name
@@ -21464,7 +21464,7 @@ G20峰会	drop	contains Latin letters and digits
 双氯芬	merge:双氯芬酸	cut piece of the drug name
 大喝一	merge:大喝一声	cut-off piece of 大喝一声, which carries the counts
 颜料	keep	ordinary noun; only the POS tag is off
-飘渺	merge:缥缈	variant spelling of 缥缈 (call 7)
+飘渺	keep	main spelling; 缥缈 is merged here (was merge the other way) (was merge:缥缈: variant spelling of 缥缈 (call 7))
 发丝	keep	ordinary noun, strand of hair
 一站式	keep	real word, "one-stop"
 全本	keep	real word (complete edition), even if the examples are site template text
@@ -21489,7 +21489,7 @@ G20峰会	drop	contains Latin letters and digits
 五阶	drop	number + rank glued together
 秦早	drop	name or mis-cut
 水份	merge:水分	variant spelling
-粘液	merge:黏液	variant spelling
+粘液	keep	main spelling; 黏液 is merged here (was merge the other way) (was merge:黏液: variant spelling)
 大秦	keep	dynasty name (also the old name for Rome)
 那岂	merge:岂	mis-cut of 那 + 岂; 岂 is the whole word carrying the meaning (call 24)
 进博会	keep	established abbreviation for a major national expo
@@ -21784,7 +21784,7 @@ G20峰会	drop	contains Latin letters and digits
 帝御山河	drop	title of a work
 路飞	drop	fictional character
 电芒	keep	web-fiction common noun
-符纹	keep	web-fiction common noun
+符纹	merge:符文	one word in two spellings (was keep: web-fiction common noun)
 仙魔天	drop	fragment of novel titles in spam
 修真强	drop	mis-cut across a title boundary
 宝光	keep	real if literary word, "precious radiance"
@@ -22225,7 +22225,7 @@ G20峰会	drop	contains Latin letters and digits
 跨文化	keep	ordinary word, cross-cultural
 陶谦	drop	historical person
 黄圣依	drop	person
-黏稠	keep	ordinary adjective, viscous
+黏稠	merge:粘稠	one word in two spellings; the lemmatiser writes 粘稠 more often (was keep: ordinary adjective, viscous)
 云裳	drop	counts are mostly a place name (云裳小镇) and a dance-channel name; the literary sense "cloud-like garment" is rare
 叶莫	drop	character name, no examples
 唐逍炎	drop	character name, concentrated in few documents
@@ -22503,6 +22503,2193 @@ G20峰会	drop	contains Latin letters and digits
 千兆	keep	ordinary technical word (gigabit)
 # 2026-12-24 label check: removed words the labelled sentences use as lemmas, and words listed twice (bare beside keyed, two spellings)
 分子	drop	Bare entry mixes 分子#fènzǐ and 分子#fēnzǐ
-干吗	merge:干嘛	Same word in two spellings; 干嘛 is the more frequent in the labels and text
+干吗	keep	main spelling; 干嘛 is merged here (was merge the other way) (was merge:干嘛: Same word in two spellings; 干嘛 is the more frequent in the labels and text)
 人家	drop	Bare entry mixes 人家#rénjia and 人家#rénjiā
 起	drop	Bare duplicate covering several keyed words
+# 2026-12-26 zh 1.33.0: flagged words (first count)
+走势	keep	ordinary word (trend)
+苹果	keep	apple, and the household company
+彩五星	drop	mis-cut across 时时彩 + 五星, lottery spam
+算法	keep	ordinary word (algorithm)
+全天	keep	ordinary word (all day)
+曾道	drop	cut piece of the gambling name 曾道人
+法师	keep	common noun (Buddhist or Taoist master, mage)
+彩杀	drop	mis-cut across 时时彩 + 杀号, lottery spam
+彩组	drop	mis-cut across 时时彩 + 组选, lottery spam
+跨度	keep	ordinary word (span)
+复印件	keep	ordinary word (photocopy)
+主营类	drop	supplier-listing template string (主营类☆)
+宝马	keep	household-name car marque
+目	keep	real standalone character (eye, item, order)
+智能化	keep	ordinary word (to make intelligent, smart)
+耳边	keep	ordinary word (by one's ear)
+证监会	keep	famous state regulator
+奥运	keep	Olympics, everyday word
+金砖国家	keep	BRICS, established term for a named group
+彩四	drop	mis-cut across 时时彩 + 四星, lottery spam
+导读	keep	ordinary word (reading guide, lead-in)
+黑衣人	keep	transparent common word (person in black)
+周身	keep	ordinary word (the whole body)
+卵巢	keep	ordinary word (ovary)
+明月	keep	ordinary and literary word (bright moon)
+宁夏	keep	autonomous region
+市级	keep	ordinary word (municipal level)
+彩大	drop	mis-cut across 时时彩 and the next word, lottery spam
+彩倍投	drop	mis-cut across 时时彩 + 倍投, lottery spam
+反水	keep	real word (to turn traitor, to backflow)
+快三	drop	lottery game name made frequent by gambling spam
+继电器	keep	ordinary word (relay)
+固	keep	standalone in formal prose (solid; admittedly)
+详解	keep	ordinary word (detailed explanation)
+武士	keep	ordinary word (warrior, samurai)
+彩注册	drop	mis-cut across 时时彩 + 注册, lottery spam
+彩龙虎	drop	mis-cut across 时时彩 + 龙虎, lottery spam
+白虎	keep	White Tiger, a cultural symbol and real word despite porn-spam examples
+武侠	keep	genre word (wuxia)
+赤道几内亚	split:赤道几内亚|赤=赤	nearly every count is the word 赤, filed under the country by the release (was keep: country name)
+彩一	drop	mis-cut from lottery spam (时时彩 + 一星)
+王府	keep	ordinary noun, a prince's mansion
+金价	keep	"gold price", the release's one-word cut
+口诀	keep	common word, mnemonic formula
+彩二	drop	mis-cut from lottery spam (时时彩 + 二星)
+彩网	drop	lottery spam string
+可知	keep	common literary and formal word, "it can be seen"
+盾牌	keep	common noun, shield
+查抄	keep	real word, to search and confiscate
+彩胆码	drop	lottery spam mis-cut (时时彩 + 胆码)
+漫步	keep	common verb, to stroll
+武林	keep	common word, the martial arts world
+皇上	keep	ordinary title for the emperor
+扳手	keep	common noun, wrench
+皇家马德里	drop	sports club
+彩后	drop	lottery spam mis-cut
+净化器	keep	common noun, purifier
+短袖	keep	common word, short sleeves
+圣经	keep	Bible, religious and canonical vocabulary
+黑色素	keep	common noun, melanin
+向下	keep	common word, downward
+招投标	keep	established term for tendering and bidding
+磁性	keep	common word, magnetism or magnetic
+分彩五星	drop	lottery spam mis-cut
+屏风	keep	common noun, folding screen
+复核	keep	common verb, to re-check
+摩托	keep	common word, motorcycle
+华东	keep	major region, East China
+美甲	keep	common word, manicure or nail art
+张力	keep	common noun, tension
+特种兵	keep	common noun, special forces soldier
+三个代表	keep	established political fixed expression (Three Represents)
+陶醉	keep	common verb, to be intoxicated or enchanted
+张子剑	drop	person's name
+念叨	keep	common verb, to keep mentioning
+库房	keep	common noun, storeroom
+温情	keep	common word, tender feeling
+心水	keep	real word (favourite, to one's liking) despite spam counts
+财运	keep	common word, luck with money
+月经不调	keep	established medical term, irregular menstruation
+嫂嫂	keep	ordinary kinship word, sister-in-law
+修行者	keep	real word, spiritual practitioner
+万里	keep	established word for a vast distance (碧空万里); person-name use is minor
+小户型	keep	real housing term, small flat
+顶点	keep	common word, peak or vertex
+容积	keep	common word, volume or capacity
+速递	keep	common word, express delivery
+要领	keep	common word, gist or key technique
+开课	keep	common word, to start or offer a course
+荆棘	keep	common word, thorns and brambles
+蓝宝石	keep	common word, sapphire
+舒适度	keep	real word, comfort level
+有机肥	keep	real word, organic fertiliser
+苍天	keep	real word, the blue sky or heavens
+宝箱	keep	common word, treasure chest
+尺码	keep	common word, clothing or shoe size
+尾数	keep	real word, trailing digits
+油烟机	keep	common household word, range hood
+司令员	keep	common title, commander
+主旋律	keep	real word, main theme
+碳水化合物	keep	common word, carbohydrate
+滚雪球	keep	real expression, to snowball
+好生	keep	real adverb, quite or properly
+肛肠	keep	medical word seen in hospital names and departments
+千古	keep	real word, through the ages
+二次开发	keep	established tech term, secondary development
+米粉	keep	common word, rice noodles or rice cereal
+上期	keep	period word, previous issue or period
+韩国瑜	drop	whole person name
+新全讯	drop	gambling site name
+金秋	keep	real word, golden autumn
+一塌糊涂	keep	established idiom, a complete mess
+环保部	keep	ministry, a state body
+讲义	keep	common word, lecture notes or handout
+彩二星	drop	mis-cut from 时时彩二星 lottery spam
+屋面	keep	real construction word, roof surface
+张天白	drop	person name
+重阳	keep	festival name, Double Ninth
+法兰克福	keep	well-known city abroad
+中国工程院	keep	famous national institution
+悟性	keep	ordinary noun, power of comprehension
+酋长	keep	ordinary noun, chief (the stadium examples use the same word)
+温差	keep	ordinary noun, temperature difference
+刘伯温特	drop	mis-cut from gambling spam (刘伯温 + 特码)
+调压器	keep	real technical word, voltage or pressure regulator
+周御龙	drop	fiction character name
+张望	keep	ordinary verb, to look around
+耳中	keep	release's cut, "in the ear"
+石榴	keep	ordinary noun, pomegranate
+腌制	keep	ordinary verb, to marinate or pickle
+恶狠狠	keep	ordinary adjective, ferocious
+英明	keep	ordinary adjective, wise and brilliant
+厨具	keep	ordinary noun, kitchenware
+爱不释手	keep	established idiom
+苍生	keep	literary word, the common people
+耳畔	keep	literary word, by one's ear
+乳制品	keep	ordinary noun, dairy products
+从政	keep	ordinary verb, to enter politics
+短语	keep	ordinary noun, phrase
+七乐彩	drop	name of a specific lottery game
+乌黑	keep	ordinary adjective, jet-black
+油管	keep	ordinary noun, oil pipe or fuel line
+焊缝	keep	real technical word, weld seam
+户口本	keep	ordinary noun, household register booklet
+燥热	keep	ordinary adjective, hot and dry
+耳聋	keep	ordinary word, deaf or deafness
+傲视	keep	ordinary verb, to look down on or tower over
+大枣	keep	ordinary noun, jujube
+中国农业	drop	noun + noun string, mostly a fragment of 中国农业银行
+产科	keep	ordinary noun, obstetrics
+纪念币	keep	ordinary noun, commemorative coin
+杨柳	keep	ordinary noun, willow
+井冈山	keep	nationally famous mountain and city
+婉仪	drop	given name concentrated in a few documents
+蛤蟆	keep	ordinary noun, toad
+触觉	keep	ordinary noun, sense of touch
+养殖业	keep	ordinary noun, breeding or aquaculture industry
+安微快	drop	gambling spam, misspelled lottery game name
+南都	drop	short name of a regional newspaper
+固体废物	keep	established term, solid waste
+棚改	keep	established abbreviation for shantytown redevelopment (棚户区改造)
+马会特	drop	mis-cut of 马会特码 from gambling spam
+鸿沟	keep	ordinary word: gap, divide
+神物	keep	real word: miraculous or sacred thing
+王路	drop	person name and fragments of street names (阜王路)
+靶向	keep	ordinary medical and policy term: targeted
+傲娇	keep	common slang adjective
+西岸	keep	ordinary word: west bank or west coast
+到极点	merge:极点	到 + 极点 fused across a word boundary (冷到极点, 尽到极点); 极点 is the whole word that carries the meaning
+城中村	keep	common word: urban village
+细菌性	keep	real word: bacterial
+高级职称	keep	fixed term: senior professional title
+勺子	keep	common word: spoon
+清热解毒	keep	established TCM expression
+脚掌	keep	common word: sole of the foot
+户口簿	keep	common word: household register booklet
+尖刀	keep	real word: sharp knife, spearhead
+荷载	keep	engineering term: load
+拉风	keep	colloquial word: flashy, cool
+小兄弟	keep	real word: little brother, young fellow
+马会彩	drop	gambling spam string with no usable example
+上辈子	keep	common word: previous life
+马蹄	keep	ordinary word: horse hoof, water chestnut
+扁桃体	keep	common medical word: tonsil
+氧化物	keep	ordinary science word: oxide
+综合型	keep	real word: comprehensive type
+纯手工	keep	common word: purely handmade
+交警大队	keep	common-noun unit: traffic police brigade
+责任书	keep	real word: responsibility pledge
+侍从	keep	real word: attendant
+签	merge:签#sign	bare entry beside its one keyed word (was keep: standalone word: to sign, a slip or tag)
+刺史	keep	historical office
+北宋	keep	dynasty name
+密封件	keep	real word: seal (component)
+耳目一新	keep	成语
+账务	keep	ordinary word: accounts
+臂膀	keep	ordinary word: arm
+文物局	keep	common-noun state body: cultural relics bureau
+普洱	keep	prefecture-level city and well-known tea
+甘露	keep	real word: sweet dew
+嘱托	keep	ordinary verb/noun (entrust, charge), not a name
+福少	drop	fragment of lottery spam site name
+北疆	keep	major region (northern Xinjiang, northern frontier)
+刮#scrape	keep	real verb, to scrape
+税后	keep	ordinary word, after tax
+秀美	keep	adjective, elegant and beautiful
+宦官	keep	ordinary historical word, eunuch
+彩冷	drop	apparent mis-cut from lottery text (彩 + 冷); no examples
+冷嘲热讽	keep	established idiom
+鹰眼	drop	examples are mainly character and game names
+中国航天	keep	release's cut, common news term for China's space programme
+大江南北	keep	fixed expression, all over the country
+彩黑马	drop	mis-cut of 时时彩 + 黑马 in lottery spam
+雷锋心	drop	spam forum name
+时代广场	keep	Times Square, a landmark known by name, though many examples are malls borrowing it
+陈阿蕾	drop	person name
+精挑细选	keep	established expression
+李桂英	drop	person name
+万不得已	keep	established expression
+地	drop	bare entry mixing several keyed words, each listed on its own (was keep: real standalone word (ground, place))
+冬瓜	keep	winter melon
+卡牌	keep	common noun, game cards
+滤油机	keep	real word (oil filter machine) despite shop text
+突进	keep	real verb, to charge forward
+金杯	keep	ordinary word, gold cup or trophy
+小希	drop	character or given name
+莲藕	keep	lotus root
+前列腺癌	keep	named disease
+爱彩乐	drop	gambling site name
+张艺兴	drop	person name
+何乐而不为	keep	established expression
+磨料	keep	real word, abrasive
+融会贯通	keep	established idiom
+千丝万缕	keep	established idiom
+新年快乐	keep	fixed greeting
+供销社	keep	ordinary word, supply and marketing cooperative
+可比性	keep	comparability
+晨练	keep	morning exercise
+滴血	keep	real verb, to drip blood (心在滴血)
+中恒	drop	minor company name
+点击量	keep	ordinary word, "click count"
+卐	drop	symbol inserted as junk in spam text
+吴京	drop	person name
+骨质增生	keep	medical term, bone hyperplasia
+生产厂	keep	ordinary word, manufacturing plant
+毛刷	keep	ordinary word, brush
+简而言之	keep	fixed expression, "in short"
+财经大学	keep	common noun, university of finance and economics
+哪有卖	drop	mis-cut of 哪 + 有 + 卖, mostly spam
+荷包	keep	ordinary word, pouch or wallet
+唐诗	keep	Tang poetry, cultural term
+聂天	drop	fiction character name
+孔洞	keep	ordinary word, hole
+刻字	keep	ordinary word, to engrave characters
+交互式	keep	ordinary word, "interactive"
+杨一	drop	person name or piece of a name
+凯发	drop	gambling site name
+殷血歌	drop	fiction character name
+面不改色	keep	成语
+心里面	keep	ordinary word, "in one's heart"
+长毛	keep	ordinary word, long hair or to grow hair
+领衔主演	keep	fixed expression, "starring in the lead role"
+高等级	keep	ordinary word, "high-grade"
+默不作声	keep	fixed expression, "keep silent"
+王城	keep	common noun, royal city
+丹轩	drop	fiction character name
+柯洁	drop	person name
+闭目的	merge:闭目	broken form; all counts are written 闭目
+伟岸	keep	ordinary adjective, imposing
+中央气象台	keep	famous state body
+九死一生	keep	成语
+萧桐	drop	character name, concentrated in few documents
+旖旎	keep	literary adjective, charming and gentle
+鲜奶	keep	ordinary word, fresh milk
+蝗虫	keep	ordinary word, locust
+心服口服	keep	fixed expression
+衣帽间	keep	ordinary word, cloakroom or walk-in closet
+宝盈	drop	minor company and gambling site name
+剑指	keep	common news verb, "take aim at"
+秦优优	drop	fiction character name
+定时器	keep	common noun, "timer"
+鸣叫	keep	ordinary verb, "to chirp, cry"
+里约奥运会	drop	name of one specific event, not an institution or holiday
+大鼠	keep	common noun, "rat"
+刘伯温六	drop	gambling spam name
+周董	drop	nickname of a person (Jay Chou)
+灶具	keep	common noun, "stove, cooking appliance"
+新居	keep	ordinary word, "new home"
+苍凉	keep	ordinary adjective, "desolate"
+飞机场	keep	common word, "airport"
+滴答	keep	ordinary onomatopoeia, "tick-tock, drip"
+内燃机	keep	common technical noun, "internal combustion engine"
+整形外科	keep	medical term, "plastic or orthopaedic surgery"
+汇市	keep	news word, "foreign exchange market"
+塞车	keep	ordinary word, "traffic jam"
+岩洞	keep	common noun, "cave"
+韩联社	keep	well-known news agency (Yonhap)
+特立独行	keep	成语, "independent and unconventional"
+陈设	keep	ordinary word, "to display; furnishings"
+康得	drop	cut piece of the company name 康得新
+林雅诗	drop	person or character name in spam text
+国家自然科学	merge:自然科学	mis-cut from 国家自然科学基金; 自然科学 carries the meaning
+侏罗纪	keep	geological period name, "Jurassic"
+美凯龙	drop	cut piece of the retail company name 红星美凯龙
+耕作	keep	ordinary word, "to farm, cultivate"
+周冬雨	drop	person name
+北京地铁	drop	name of a specific transit facility; 北京 and 地铁 are learnable separately
+甲乙双方	keep	fixed contract expression, "both Party A and Party B"
+俊秀	keep	ordinary adjective, "handsome, elegant"
+紫罗兰	keep	common flower and colour word, "violet"
+楚天明	drop	character or person name
+陆少华	drop	character or person name
+保质保量	keep	fixed expression, "guaranteeing quality and quantity"
+刹那之间	keep	fixed expression, "in an instant"
+扁桃体炎	keep	named disease, "tonsillitis"
+长安福特	drop	joint-venture car company, lesser than the household marques 长安 and 福特
+立博客	drop	broken form of 立博, a gambling bookmaker seen in spam
+李一飞	drop	person or character name
+金库	keep	common noun, "vault, treasury"
+香喷喷	keep	ordinary adjective, "fragrant, appetising"
+碎尸万段	keep	established 成语
+砖石	keep	ordinary noun, bricks and stones
+须	merge:须#must	bare entry beside its one keyed word (was keep: literary and formal modal "must")
+张小	drop	surname plus piece of a given name
+风绝羽	drop	fiction character name
+草图	keep	ordinary noun, sketch or draft
+不及格	keep	common word, to fail a test
+桃花源	keep	cultural word for an idyllic haven
+快充	keep	everyday word, fast charging
+师大	keep	established abbreviation of 师范大学
+多孔	keep	real word, porous
+允轩	drop	given name
+香辣	keep	common food word, spicy and fragrant
+狼吞虎咽	keep	成语
+中肯	keep	ordinary adjective, pertinent
+惟妙惟肖	keep	成语
+斗罗大陆	drop	title of a novel and game
+睫毛膏	keep	everyday word, mascara
+高飞	keep	real word "fly high", though one example is a company name
+费恒	drop	fiction character name
+集成化	keep	real word, integrated
+公务员法	keep	release's one-word term for the civil service law
+格拉诺夫斯基亚	drop	person's name
+鼻息	keep	ordinary noun, breath through the nose
+新路	keep	real word, new road or new path
+秦暮	drop	fiction character name
+孙宏斌	drop	person's name
+叶星辰	drop	fiction character name
+卡顿	keep	everyday word, to lag or stutter
+汇价	keep	finance word, exchange rate
+拉杆	keep	ordinary noun, pull rod or tie bar
+婉约	keep	ordinary adjective, graceful and restrained
+歌唱家	keep	ordinary noun, singer
+分彩四	drop	mis-cut from lottery spam (分分彩四星)
+滴灌	keep	ordinary word, drip irrigation
+展令扬	drop	fiction character name
+李乐	drop	person's name
+环环相扣	keep	established fixed expression
+福中福心	drop	mis-cut from gambling spam
+腥风血雨	keep	成语
+姐弟恋	keep	ordinary word for an older-woman, younger-man romance
+骆云	drop	piece of the reporter's name 骆云飞
+阳光灿烂	keep	fixed expression, "bright sunshine"
+量级	keep	common noun, "order of magnitude, weight class"
+短命	keep	ordinary word, "short-lived"
+米国	keep	common internet name for the US, a different rendering and a word of its own, not a misspelling of 美国
+陆为民	drop	person or character name
+李冰清	drop	character name in spam and fiction
+瑞博	drop	minor company name
+慌慌张张	keep	common reduplicated adjective, "flustered"
+大兴安岭	keep	well-known mountain range
+升模	drop	no examples; apparent mis-cut across a word boundary
+过头来	drop	mis-cut piece of 回过头来 or 转过头来
+雅诗阁	drop	minor hotel-apartment brand
+滗水	keep	real technical verb, "to decant water"
+科幻电影	keep	release's one-word cut, "science fiction film"
+俄罗斯联邦	keep	country name, the Russian Federation
+划	merge:划#draw	bare entry beside its one keyed word (was keep: common standalone verb, "to row, to scratch, to delimit")
+彩加	drop	mis-cut from 时时彩 + 加奖 in gambling spam
+线号机	keep	real device noun, wire-marking machine
+粪车	keep	ordinary noun, "night-soil cart, sewage truck"
+细胞膜	keep	ordinary science term, "cell membrane"
+苍山	keep	well-known mountain at Dali
+利差	keep	ordinary finance term, "interest spread"
+英伟达	keep	household-name company (Nvidia)
+抛光机	keep	ordinary noun, "polishing machine"
+贱卖	keep	ordinary verb, "sell off cheaply"
+一心一意	keep	established 成语
+欧阳海	drop	person name
+陆少游	drop	fictional character name
+马会特码	drop	gambling spam term
+奇谋	keep	real word, "ingenious stratagem"
+琢	keep	standalone verb "carve (jade)", as in 玉不琢不成器
+徐若瑄	drop	person name
+团团围住	keep	fixed expression, "surround completely"
+白百何	drop	person name
+海康威视	keep	major surveillance company often named in the news
+全款	keep	ordinary word, "full payment"
+王权	keep	common noun, "royal power"
+阿秀	drop	given name only
+科技大学	keep	ordinary term for a university of science and technology, the release's one-word cut
+中文系	keep	"Chinese department", an ordinary word
+秦曼曼	drop	person or character name
+许半生	drop	fictional character name
+职称评定	keep	"professional title assessment", a real term in the release's cut
+党参议院	drop	mis-cut across 党 + 参议院 (was merge:党参: broken lemma; every occurrence is written 党参 (codonopsis))
+夜镜	drop	fiction character name
+开户行	keep	"account-opening bank", ordinary banking word
+布防	keep	real word: deploy defences, arm an alarm
+柒	drop	formal financial form of 七, seen only inside a spelled-out amount
+跟随着	merge:跟随	verb plus aspect particle 着
+金富豪	drop	gambling spam site name
+糖尿病人	keep	"diabetic patient", the release's cut
+鲶鱼	keep	catfish, a common noun
+中天	keep	literary word for the zenith, as in 如日中天
+交响乐团	keep	symphony orchestra, a common noun
+瓶口	keep	bottle mouth, a common noun
+李云东	drop	fiction character name
+棉纱	keep	cotton yarn or gauze, a common noun
+利安德尔	drop	person name
+过多久	merge:多久	mis-cut of 过 + 多久 (没过多久)
+南苏丹	keep	South Sudan, a country
+同舟共济	keep	成语
+坑坑洼洼	keep	"full of potholes and bumps", a real expression
+帝级	keep	web-fiction rank term, a genre common noun
+王小明	drop	person name
+开场白	keep	opening remarks, an ordinary word
+知行合一	keep	established fixed expression (unity of knowledge and action)
+青藏	keep	Qinghai-Tibet, a major region
+大有裨益	keep	fixed expression
+甄嬛传	drop	title of a non-canonical work
+硼	keep	boron, a standalone word
+姚广孝	drop	historical person
+拾赛车	merge:赛车	mis-cut of 北京pk拾 + 赛车; 赛车 is the whole word inside it
+纪要	keep	minutes or summary record
+刘辩	drop	historical person
+哄笑	keep	burst into jeering laughter, a real word
+耶鲁大学	keep	world-famous university
+华彩	keep	real word: splendour, cadenza
+水大陆	merge:水陆	broken lemma; every occurrence is written 水陆
+不丹	keep	Country name
+吴敦义	drop	Person name
+智囊	keep	Common word, "think tank, brain trust"
+高歌猛进	keep	Established idiom
+勉为其难	keep	Established idiom
+柴油车	keep	Real word, "diesel vehicle"
+猫和老鼠	drop	Title of a work (Tom and Jerry)
+台湾海峡	keep	Major sea region (Taiwan Strait)
+喜气	keep	Common word, "joyful atmosphere"
+远光灯	keep	Real word, "high-beam headlights"
+阔别	keep	Real word, "long separated from"
+出血量	keep	Release's one-word cut, "amount of bleeding"
+郑恺	drop	Person name
+喜笑颜开	keep	Established idiom
+彩页	keep	Real word, "colour page or leaflet"
+水泥厂	keep	Real word, "cement plant"
+金字招牌	keep	Fixed expression, "prestigious reputation"
+蹑手蹑脚	keep	Established idiom, "on tiptoe"
+韩斌	drop	Person name
+李向	drop	Pieces of person names
+事不宜迟	keep	Fixed expression, "no time to lose"
+潘粤明	drop	Person name
+绫雅	drop	Fictional company name
+中央公园	keep	Well-known landmark (Central Park) and transparent common noun
+小分子	keep	Real term, "small molecule"
+张小虎	drop	Fictional character name
+白萝卜	keep	Common food word, "white radish"
+新北	keep	Well-known major city in Taiwan
+二氧化氯	keep	Real chemical term, "chlorine dioxide"
+牙买加	keep	Country name
+伊万卡	drop	Person name
+唐突	keep	Common word, "abrupt, presumptuous"
+快手	keep	Everyday platform (Kuaishou), also "quick worker"
+央广	keep	National broadcaster abbreviation
+泥水	keep	Real word, "muddy water"
+云梯	keep	Real word, "aerial ladder, scaling ladder"
+林缚	drop	Fictional character name
+捶打	keep	ordinary verb "to beat, pound"; the examples show the common sense, so the PROPN tag is wrong
+温纯	drop	Counts appear mainly to be a personal name; adjective sense is rare
+电子管	keep	Real word, "vacuum tube"
+法拉丝	drop	Concentrated in few documents, no examples; apparently a brand or product name
+刘修	drop	Person or character name
+石灰粉	keep	Ordinary noun, lime powder
+拉伤	keep	Ordinary word, to strain a muscle
+巴新	keep	Established abbreviation for Papua New Guinea, a country
+搂抱	keep	Ordinary verb, to hug
+衡器	keep	Real word, weighing instrument
+韩正	drop	Person name
+林小	drop	Surname plus a piece of a given name
+深仇大恨	keep	Fixed expression
+麻城	drop	County-level city, not nationally famous
+邱淑贞	drop	Person name
+徐铭	drop	Character or person name
+柏芝	drop	Given name of a person
+罗羽	drop	Person or character name
+鲁灰	drop	Stone product grade name, concentrated in few documents
+沈腾	drop	Person name
+腰椎病	keep	Named disease, lumbar spine disorder
+誉度	merge:美誉度	Cut-off piece of 美誉度
+古装剧	keep	Ordinary word, costume drama
+张军	drop	Person name
+西北角	keep	Ordinary word, northwest corner
+刘谦	drop	Person name
+氪	keep	Used on its own for paying in games; also krypton
+费时	keep	Ordinary word, time-consuming
+双面胶	keep	Ordinary noun, double-sided tape
+李登辉	drop	Person name
+桨	keep	Standalone word, oar
+硬道理	keep	Established expression, the overriding principle
+少泽	drop	Given name
+李梦龙	drop	Person name
+彩顺子	merge:顺子	mis-cut of 时时彩 + 顺子; 顺子 (a straight, a run) is the whole word inside it
+文博客	merge:文博	Broken lemma; the text writes 文博
+甘油	keep	Ordinary noun, glycerin
+阿尔卡特	drop	Alcatel, a lesser company and brand
+丁凡	drop	Person name
+唐小舟	drop	Fictional character name
+林中玉	drop	Person or character name
+江干区	drop	District, not nationally famous
+阿福	drop	Nickname or given name
+姜凯丽	drop	person's name
+李娟	drop	person's name
+波音公司	keep	household-name company (Boeing)
+知难而退	keep	established 成语
+萨满	keep	shaman, ordinary religious vocabulary
+青羊区	drop	Chengdu district, not nationally famous
+幕政府	merge:幕府	broken lemma; every occurrence is written 幕府
+敌我	keep	real word, "the enemy and ourselves"
+曹雪芹	drop	person's name
+赃物	keep	ordinary word, "stolen goods"
+戈尔	drop	person's name
+深圳大学	keep	widely known university
+采购师	keep	real job title, despite some spam documents
+严宁	drop	person's name
+多线程	keep	common computing term, "multithreading"
+横岗	drop	minor place (subdistrict or village)
+傅园慧	drop	person's name
+方运	drop	fiction character's name, concentrated in few documents
+邵东阳	drop	person's name
+雅间	keep	real word, "private room"
+利税	keep	real economic term, "profits and taxes"
+长	drop	bare entry mixing several keyed words, each listed on its own (was keep: core standalone word)
+具体化	keep	real word, "to make concrete"
+剑网	drop	game title (剑网3)
+哈尔滨工业大学	keep	nationally famous university
+玻利维亚	keep	country
+甲状腺炎	keep	named disease, thyroiditis
+幼儿教师	keep	release's cut, "preschool teacher"
+杨德龙	drop	person's name
+珠海航展	keep	famous national air show met in the news
+球墨铸铁	keep	real technical term, "ductile iron"
+何时何地	keep	fixed expression, "whenever and wherever"
+卡口	keep	real word, "checkpoint" or "bayonet mount"
+彩民心	merge:彩民	mis-cut of 彩民 + 心水
+戚烟梦	drop	fiction character's name
+乙肝患者	keep	release's cut, "hepatitis B patient"
+哄堂大笑	keep	established 成语
+庆忌	drop	name of a historical or legendary figure
+排除法	keep	real word, "process of elimination"
+李东	drop	person's name
+菜单栏	keep	ordinary computing noun (menu bar)
+八成新	keep	fixed expression for nearly new
+华中地区	keep	major region of China
+国家大剧院	keep	famous Beijing landmark and national institution
+张韶涵	drop	person name
+朱慕云	drop	fictional character name
+萧觉	drop	character name, concentrated in few documents
+西装革履	keep	成语
+南昌大学	drop	regional university, not nationally famous
+壕	keep	standalone word (flashy rich; trench)
+新手村	keep	common game-genre noun in wide use
+李健	drop	person name
+此消彼长	keep	成语
+罗成	drop	literary or historical person
+众信	drop	minor company name
+吴宗宪	drop	person name
+洪金宝	drop	person name
+金六福	drop	lesser liquor brand
+长信	drop	counts mostly a fund company name; "long letter" sense is rare
+齿轮泵	keep	ordinary technical noun (gear pump)
+八达岭	keep	famous Great Wall landmark
+平铺	keep	real verb (lay flat)
+皮笑肉不笑	keep	fixed expression
+美肤	keep	ordinary word (skin beautifying)
+青苹果	keep	common noun (green apple)
+周总理	drop	refers to a person (surname plus title)
+曹妃甸	drop	district, not nationally famous enough
+漫步者	drop	lesser audio brand
+货比三家	keep	fixed expression
+中国农业大学	keep	nationally famous university
+中芯	keep	short name of SMIC, a major company in the news
+兰蔻	keep	household-name cosmetics brand
+寰球	merge:环球	寰球 is a variant spelling of 环球 ("the whole world") (was keep: dictionary word (the whole world))
+杨叶	drop	personal name, concentrated in few documents
+三人行	keep	real expression despite spam examples
+快速路	keep	ordinary noun (expressway)
+抛物线	keep	ordinary noun (parabola)
+李清照	drop	historical person
+林沐	drop	character name, concentrated in few documents
+汪涵	drop	person name
+养家糊口	keep	Established expression, "to support a family"
+布控	keep	Real word, police surveillance and deployment
+黄子韬	drop	Person's name
+世界语	keep	Real word, "Esperanto"
+仰天长啸	keep	Fixed expression
+定位球	keep	Football term, "set piece"
+寄宿制	keep	Real word, "boarding system"
+炎症性	keep	Medical term, "inflammatory", the release's cut
+近东	keep	Major region, "Near East"
+叶天邪	drop	Fiction character name
+张歆艺	drop	Person's name
+智伦	drop	Given name, no ordinary sense
+林奕	drop	Person's name
+胡杏儿	drop	Person's name
+兽类	keep	Ordinary word, "beasts, mammals"
+林放	drop	Person's name
+深南	drop	Street name (深南东路)
+议事厅	keep	Ordinary word, "council chamber"
+龙雨	drop	Name-like, no common sense shown
+刘基	drop	Historical person
+天差地别	keep	Established expression, "worlds apart"
+孤寡老人	keep	Fixed term for elderly people without family
+张雨	drop	Person's name
+斐济	keep	Country, Fiji
+日本自卫队	keep	Famous state body, the release's one-word cut
+杨洁篪	drop	Person's name
+莎莉	drop	Person's given name
+金秀贤	drop	Person's name
+雨辰	drop	Fiction character name
+杨千嬅	drop	Person's name
+杨曦	drop	Person's name
+纪梵希	keep	Household-name brand, Givenchy
+衣食无忧	keep	Established expression
+韩辰	drop	Person or character name
+高欢	drop	Person's name
+张天元	drop	Person or character name
+扎哈维	drop	Person's name
+郭碧婷	drop	Person's name
+波动率	keep	Finance term, "volatility"
+莫高窟	keep	Famous landmark, Mogao Caves
+贝佐斯	drop	person name (Jeff Bezos)
+北京华	drop	mis-cut of 北京 plus the start of a company name (华仙, 华康, 华体会)
+大部地区	keep	"most areas", the release's cut, common in weather news
+布设	keep	real verb, to lay out or deploy
+建材行业	keep	building materials industry, the release's cut
+惠民生	keep	fixed policy phrase, "benefit people's livelihood"
+眷	drop	piece of 存眷, a spam-spun substitute for 关注, in all the examples; not used alone in modern Chinese
+吴放	drop	person name
+唉声叹气	keep	成语, to sigh in despair
+大马士革	keep	Damascus, well-known foreign capital
+张家辉	drop	person name
+朱茵	drop	person name
+格鲁吉亚	keep	country (Georgia)
+比尔·盖茨	drop	person name
+荆州市	keep	prefecture-level city
+轧	keep	real standalone verb, to roll or crush
+安联	drop	examples are all the stadium name 安联球场, a facility and sponsor name
+古邪	drop	fiction name
+鸭舌帽	keep	peaked cap, an ordinary word despite spam examples
+克里姆林宫	keep	the Kremlin, famous landmark
+四肖中特	drop	gambling spam term
+国际会议	keep	international conference, the release's cut
+李嘉欣	drop	person name
+溺	keep	real character word, to drown or to dote on
+华为公司	keep	household-name company with its suffix
+林可儿	drop	fiction character name
+长沙县	drop	county
+佐料	keep	seasoning, condiment
+吴哥	keep	Angkor, famous landmark
+帝云殇	drop	fiction name
+新郑	drop	county-level city, not nationally famous
+王宝	drop	piece of person names (王宝强, 王宝乐)
+王笑	drop	person name
+凶煞	keep	real word, an evil spirit or baleful influence (feng shui)
+宇冲	drop	fiction name
+抚州市	keep	prefecture-level city
+普攻	keep	common gaming term, basic attack
+绩效评价	keep	performance evaluation, the release's cut
+萧凌	drop	fiction character name
+进	drop	bare entry mixing several keyed words, each listed on its own (was keep: core verb, to enter)
+香港中文大学	keep	famous Hong Kong university
+德安东尼	drop	person (basketball coach)
+林毅晨	drop	person's name
+氧化剂	keep	ordinary chemistry word (oxidiser)
+燕小	drop	piece of a character name, no common sense
+三中三	drop	lottery betting jargon from gambling spam
+健身操	keep	ordinary word (aerobics)
+大义凛然	keep	set expression
+孟加拉	keep	country (Bangladesh)
+悉尼大学	keep	well-known university
+日本海	keep	Sea of Japan
+萧明	drop	person's name
+郑秀文	drop	person (singer)
+哈德森	drop	person's name
+大清早	keep	ordinary word (early in the morning)
+姐弟俩	keep	ordinary word (sister and younger brother)
+慈禧太后	drop	historical person
+标志物	keep	ordinary term (marker, landmark)
+范玮琪	drop	person (singer)
+莲花山	drop	minor local mountain or place name
+蜡笔小新	drop	cartoon title and character
+吴空	drop	character name
+头头是道	keep	set expression
+畅饮	keep	ordinary word (drink one's fill)
+王皓	drop	person's name
+金元宝	keep	ordinary word (gold ingot)
+中共中央办公厅	keep	major party body
+刘宇潇	drop	person's name
+唐装	keep	ordinary word (Tang-style jacket)
+护发素	keep	ordinary word (hair conditioner)
+拾冠亚	drop	mis-cut gambling spam (pk拾 冠亚)
+李华	drop	person's name
+苏泊尔	keep	household-name Chinese cookware and appliance brand met by name in the news
+潘基文	drop	person
+聚酰胺	keep	ordinary chemistry word (polyamide)
+雅戈尔	drop	lesser clothing brand
+雷曼	keep	Lehman, met in financial news as an institution
+高等学府	keep	ordinary term (institution of higher learning)
+万林	drop	character name
+扑鼻而来	keep	set expression
+纪念版	keep	ordinary word, "commemorative edition"
+耶稣基督	keep	Jesus Christ, object of worship (call 25)
+斯蒂文	drop	foreign given name
+比伯	drop	person's surname (Bieber)
+泰康	drop	insurance company, not clearly a household name
+金莎	drop	mostly a singer's name or spam
+鲍里斯	drop	person's given name
+七龙珠	drop	title of a manga
+厚脸皮	keep	ordinary word, "thick-skinned, brazen"
+天隐客	drop	apparent character or pen name, concentrated in few documents
+奇思妙想	keep	fixed expression, "whimsical ideas"
+民法通则	drop	title of a specific law
+赵纯良	drop	person or character name
+十万八千里	keep	fixed expression, "poles apart"
+周笔畅	drop	person (singer)
+念经	keep	ordinary verb, "chant scriptures"
+拉萨市	keep	suffixed form of a regional capital
+波导	keep	technical common noun, "waveguide"
+温习	keep	ordinary verb, "review, revise"
+责无旁贷	keep	fixed expression, "duty-bound"
+中央美术	merge:中央美术学院	cut-off piece of the nationally famous academy's name in all the examples
+品读	keep	ordinary verb, "read and savour"
+张小宝	drop	character name
+算不得	keep	real word, "cannot be counted as"
+华锦	drop	brand or character name
+叶少唐	drop	character name
+唐思思	drop	character name
+宜宾市	keep	suffixed form of a prefecture-level city
+李悠然	drop	character name
+衣衫褴褛	keep	fixed expression, "in rags"
+佘诗曼	drop	person (actress)
+郭沫若	drop	person (writer)
+Windows XP	drop	lemma holds Latin letters
+凯勒	drop	foreign personal name (Keller)
+南京城	keep	release's one-word form for the city of Nanjing
+卡扎菲	drop	person (Gaddafi)
+机不可失	keep	fixed expression, "opportunity not to be missed"
+梵高	drop	person (Van Gogh)
+欧阳娜娜	drop	person
+白兰地	keep	ordinary word, "brandy"
+# 2026-12-26 zh 1.33.0: every entry read, suspects decided
+当…的时候	keep	Construction with slot, a release unit
+即便…也	keep	Paired conjunction, a release unit
+在〜之下	keep	Frame construction, a release unit
+尽管…但	keep	Paired conjunction, a release unit
+接口	keep	Ordinary word "interface"; only the tag is off
+动词 + 得/不 + 起	keep	Construction with slot, a release unit
+虽…但	keep	Paired-conjunction frame, a release unit
+经济发展	keep	Release's one-word cut; transparent but not a mis-cut
+声道	keep	Real noun (sound channel), though some counts are mis-cuts
+虽然…却	keep	Paired-conjunction frame, a release unit
+性生活	keep	Ordinary word met in health and general reading
+陡然	keep	Ordinary adverb (suddenly)
+心神	keep	Ordinary word (mind, state of mind)
+少妇	keep	Ordinary word (young married woman), despite spam examples
+天窗	keep	Ordinary word (skylight, sunroof)
+要么…要么	keep	paired conjunction, a release unit
+冷汗	keep	ordinary word, "cold sweat"
+像是〜一样	keep	construction with slot, a release unit
+静静	keep	everyday adverb "quietly", not a name here
+记账	keep	ordinary separable verb, "keep accounts"
+总投资	keep	release's cut, common term "total investment"
+深港	keep	release's one-word cut; established Shenzhen–Hong Kong form (深港通)
+彩宝典	drop	lottery spam app name, cut from 时时彩宝典
+氨基丁酸	keep	real chemical name (γ-氨基丁酸)
+装有	keep	established verb "be fitted with"
+既然…那么	keep	paired-conjunction frame, a release unit
+如同〜一样	keep	frame construction, a release unit
+若有所思	keep	established four-character expression
+杀号	drop	lottery-betting jargon from spam
+反之	keep	common connective "conversely"
+真情	keep	ordinary word "true feelings"; tag is a mis-tag
+动词 + 得/不 + 动	keep	construction with slots, the release's own entry
+由于…而	keep	paired construction, the release's own entry
+倍投	drop	betting jargon made frequent by gambling spam
+老实实	merge:老老实实	cut-off piece of 老老实实
+国科	drop	fragment of longer institution names
+彩选	drop	mis-cut from lottery-site text (彩 + 选)
+彩规律	drop	mis-cut across 时时彩 + 规律
+货到付款	keep	fixed expression "cash on delivery"
+彩开	drop	mis-cut across lottery text (彩 + 开奖)
+报讯	drop	piece cut from the news template 本报讯 (本报 + 讯); no use as its own word shown
+彩票控	drop	lottery website or app name from gambling spam
+高颜	merge:高颜值	clipped piece of 高颜值
+彩后二	drop	garbled lottery spam string
+互联网+	merge:互联网	slogan with a symbol; counted surface is plain 互联网
+冷笑道	merge:冷笑	mis-cut of 冷笑 + 道
+金心	drop	mostly a piece of spam forum names (金心水论坛)
+富心	drop	fragment of spam forum names
+彩平	drop	trade clipping or cut from 时时彩平台
+地表	keep	ordinary word, "earth's surface"
+相称	keep	ordinary word
+因为…因此	keep	construction headword
+傻傻	keep	common reduplicated word
+对于〜来讲	keep	frame construction headword
+猫腻	keep	ordinary word for something fishy
+音乐节	keep	ordinary word, music festival
+铸铁	keep	ordinary word, cast iron
+大鱼	keep	release's cut, "big fish", also figurative
+小报	keep	ordinary word, tabloid or small newsletter
+彩小	drop	mis-cut from 时时彩 spam
+支线	keep	ordinary word, branch line
+彩单双	drop	mis-cut gambling spam string
+彩做	drop	mis-cut from 时时彩做号 spam
+像〜那么	keep	construction with a slot, the release's own entry
+刘军	drop	personal full name
+若…便	keep	paired conjunction frame
+微微一	merge:微微	mis-cut of 微微 + 一
+报码	drop	lottery spam term
+彩开奖	drop	mis-cut of 福彩/体彩 + 开奖
+彩全	drop	mis-cut string from lottery spam or 全彩全键
+控件	keep	computing term "UI control"
+总人口	keep	ordinary word "total population"
+自卸车	keep	ordinary word "dump truck"
+气机	keep	traditional medicine term "qi movement", also in fiction
+姐心	drop	mis-cut of 红姐心水 spam
+彩改	drop	mis-cut of 时时彩 + 改单
+肖中特	drop	gambling spam term
+信得过	keep	dictionary word "trustworthy"
+彩安卓	drop	mis-cut of 时时彩 + 安卓
+胆拖	drop	niche betting jargon inflated by lottery text
+到尾	merge:从头到尾	cut-off piece of 从头到尾
+彩包	drop	mis-cut of 时时彩 + 包
+救救	merge:救	verb said twice ("have a try"), a form of the verb; the labels file it under the single verb (was keep: reduplicated form of 救 as the release cuts it; not a broken string)
+彩靠谱	merge:靠谱	mis-cut of 时时彩 + 靠谱; holds the whole word 靠谱 (call 24)
+彩套利	merge:套利	mis-cut of 时时彩 + 套利; holds the whole word 套利 (call 24)
+彩日	drop	mis-cut from 时时彩 + 日赚/日赢
+有失	keep	established verb as in 有失公平
+彩四星	drop	mis-cut from 时时彩 + 四星
+彩断	drop	mis-cut from 时时彩 + 断组
+彩登陆	merge:登陆	mis-cut of 时时彩 + 登陆; holds the whole word 登陆 (call 24)
+彩双胆	drop	mis-cut from 时时彩 + 双胆
+彩赛车	merge:赛车	mis-cut of 时时彩 + 赛车; holds the whole word 赛车 (call 24)
+放管	merge:放管服	cut-off piece of 放管服, which the examples mainly show
+友情提示	keep	established notice phrase a reader often meets
+彩五	drop	mis-cut lottery fragment
+叹口	merge:叹气	cut-off piece of 叹口气, a split form of 叹气
+经济政策	keep	release's one-word cut, ordinary term
+彩三	drop	lottery spam fragment
+撇撇嘴	merge:撇嘴	reduplicated form of 撇嘴, not a headword of its own
+七星彩	drop	lottery game name made frequent by gambling spam (call 19)
+彩群	drop	lottery spam mis-cut
+修真	keep	genre word in wide use
+冷一笑	drop	mis-cut out of 冷冷一笑 and similar strings
+复方	keep	ordinary pharmaceutical word, compound formula
+定睛	keep	ordinary verb (定睛一看)
+如同〜一般	keep	construction with slot, a release entry
+彩中奖	drop	lottery spam mis-cut
+彩大底	drop	mis-cut across 时时彩 + 大底, from lottery spam
+网心	drop	mis-cut from spam strings such as 网心水论坛; the company sense is minor
+以〜为名	keep	construction with a slot, a release entry
+良师	keep	dictionary word, also used on its own
+实控	keep	established finance abbreviation, as in 实控人
+胭脂	keep	ordinary word (rouge)
+共商	keep	word of formal prose (discuss together)
+大展	keep	real word (major exhibition; 大展身手)
+得上	drop	cut-off piece of 称得上, 比得上 and others; no single target
+小鱼儿	merge:小鱼	-儿 spelling (was keep: ordinary "little fish" sense is everyday, though also a character name)
+国战	keep	game genre word in wide use (call 9)
+彩连	drop	mis-cut across 时时彩 + 连号
+投注法	drop	betting-system jargon made frequent by spam (call 19)
+起跑线上	merge:起跑线	fused noun + localiser 上
+胆杀	drop	lottery-tip jargon that only spam makes frequent
+彩反	drop	mis-cut from 时时彩 spam
+柯震	drop	cut piece of the person name 柯震东
+彩十	drop	lottery string fragment
+彩黑彩	merge:黑彩	mis-cut of 时时彩 + 黑彩; holds the whole word 黑彩 (call 24)
+彩倍率	merge:倍率	mis-cut of 时时彩 + 倍率; holds the whole word 倍率 (call 24)
+彩休市	merge:休市	mis-cut of 时时彩 + 休市; holds the whole word 休市 (call 24)
+沉声道	keep	adverbial + verb of whole words, "said in a low voice"; the release's cut (call 22)
+手机版	keep	"mobile version", an ordinary word in the release's cut
+彩总	drop	fragment of lottery spam (时时彩总代)
+易算	drop	minor lottery software name
+都行	keep	adverb + verb in the release's cut, "either is fine" (call 22)
+彩亏	merge:亏	mis-cut of 时时彩 + 亏; 亏 carries the meaning (call 24)
+鬼祟	keep	real adjective "furtive", usually as 鬼鬼祟祟
+彩五码	drop	lottery spam jargon
+废铁	keep	"scrap iron", an ordinary noun
+弯头	keep	pipe elbow, an ordinary hardware word; only the tag is off
+彩黑	drop	mis-cut across 时时彩 and 黑平台
+解梦	keep	"dream interpretation", a real word
+鲫鱼	keep	crucian carp, an ordinary food word
+薄唇	keep	"thin lips"; release's cut
+当街	keep	"right in the street", a dictionary word
+社部	merge:人社部	cut-off piece of 人社部
+彩万	drop	mis-cut string across a word boundary
+打篮球	keep	"play basketball", kept as the release's unit
+国杀	drop	piece of the game title 三国杀, and game titles drop
+放心好	merge:放心	mis-cut from 放心好了
+九肖	drop	lottery betting jargon from spam
+致胜	merge:制胜	variant spelling of 制胜
+死死地	merge:死死	adverb with the particle 地 glued on
+彩官网	drop	fragment of lottery spam site names
+角落里	keep	two whole words, no boundary crossed; the release's one-word cut stands
+彩混	drop	Mis-cut lottery spam (时时彩 + 混选)
+双句	drop	Mis-cut from 大小单双 + 句 in spam lists
+修者	keep	Genre common noun for a cultivator
+彩百	drop	Mis-cut lottery spam (时时彩 + 百位)
+彩代	drop	Gambling spam fragment
+餐桌上	keep	two whole words, no boundary crossed; the release's one-word cut stands
+彩牛牛	drop	Mis-cut spam (时时彩 + 牛牛)
+会计职称	keep	The release's cut; an ordinary professional term
+中阶	keep	Real word, intermediate level
+微眯	keep	Adverb plus verb in the release's cut
+接下	keep	Real verb, to take on or catch
+怀柔	keep	Real word meaning to conciliate, also a Beijing district
+手一	drop	Mis-cut across a word boundary (大手一挥)
+死不休	merge:不死不休	Cut-off piece of 不死不休
+平特一	drop	Piece of the lottery-spam term 平特一肖
+少儿英语	keep	Transparent compound "children's English"; the release's cut
+狐月	drop	Game map name (狐月山) from private-server spam
+三严	drop	Clipped piece of the slogan 三严三实
+网投	drop	Online-betting term from gambling spam
+时俱进	merge:与时俱进	Cut-off piece of 与时俱进
+彩保本	drop	Mis-cut from 时时彩保本 lottery spam
+彩压	drop	Mis-cut from 时时彩压 lottery spam
+眉头皱	merge:皱	Mis-cut of 眉头 + 皱; 皱 carries the meaning
+着办	merge:看着办	Cut-off piece of 看着办
+送器	merge:变送器	Cut-off piece of 变送器, as the examples show
+分分彩组	drop	Mis-cut lottery-spam string
+吉数	keep	"Auspicious number", a real word in numerology text
+四肖	drop	Lottery-betting jargon from spam
+经济参考报	keep	National financial newspaper
+英雄联盟	drop	Video game title
+欲罢	merge:欲罢不能	Cut-off piece of 欲罢不能
+高手榜	keep	Transparent word "ranking of experts", also in ordinary prose
+法战	drop	Unclear game jargon or fragment with no examples
+洁净室	keep	Ordinary technical noun "cleanroom"
+罐体	keep	Real noun "tank body"; only the tag is wrong
+彩单式	drop	Mis-cut from 时时彩单式 lottery spam
+三厢	keep	ordinary car term (three-box sedan)
+经济适用房	keep	established housing term
+想也不想	keep	fixed expression "without a second thought"
+极短	merge:短	degree adverb + adjective mis-cut
+彩千	drop	mis-cut from 时时彩 + 千位 spam
+步一个脚印	merge:一步一个脚印	cut-off piece of the set phrase
+睁一只眼	merge:睁一只眼闭一只眼	cut-off piece of the set phrase
+正当…时	keep	construction entry
+洛水	keep	historically and literarily well-known river
+伸缩门	keep	ordinary noun "retractable gate"
+彩快	drop	gambling spam mis-cut
+天恒	drop	minor company name
+彩赢彩	drop	mis-cut from gambling spam
+彩倍	drop	mis-cut from 时时彩 + 倍投 spam
+福心	drop	mis-cut from 福 + 心水 in spam
+三一	keep	Sany, a major heavy-machinery company
+高频彩	drop	gambling term made frequent by spam
+诡秘	keep	ordinary adjective "secretive, mysterious"
+劫云	keep	web-fiction common noun (call 13)
+与其…不如	keep	construction with slots, the release's own unit
+管家婆心	drop	mis-cut from 管家婆心水, gambling spam
+汪小菲	drop	real person's name
+搅珠	drop	Cantonese lottery-draw jargon, mostly gambling-site text
+公证处	keep	ordinary noun, notary office
+平码	drop	lottery betting jargon from gambling spam
+一条	drop	number + measure word
+九成	drop	spelled number + unit
+沉着脸	merge:沉	verb + 着 + object fused; 沉 is the verb (call 6)
+双色球五	merge:双色球	lottery name glued to part of the next word
+可用于	merge:用于	mis-cut of 可 + 用于
+点特	drop	mis-cut string
+彩七	drop	mis-cut from 时时彩 + 七码
+下端	keep	ordinary noun "lower end"; the VERB tag is only a tagging error
+家村	drop	piece cut from village names (X家村)
+总设计师	keep	ordinary title word, "chief designer"
+健硕	keep	ordinary adjective, "strong and muscular"
+大杀器	keep	established colloquial word, "ultimate weapon"
+村镇银行	keep	established banking term, "village bank"
+网联	keep	current word "networked, connected", as in 智能网联汽车
+扑来	merge:扑	transparent verb + directional complement
+梅姨	drop	a person's name or nickname
+独当一面	keep	成语
+高手坛	drop	gambling spam site name
+喝一	drop	mis-cut of 喝 + 一
+盈彩	drop	gambling site name
+彩凤凰	drop	lottery spam string crossing 时时彩 + 凤凰
+拾赢彩	drop	mis-cut from lottery spam (pk拾 + 赢彩)
+独到之	merge:独到	mis-cut of 独到 + 之(处)
+彩高	drop	mis-cut string
+彩招	drop	lottery spam mis-cut (时时彩 + 招)
+玛曲	drop	county in Gansu, a minor place
+粳米	keep	ordinary word, "japonica rice"
+警情	keep	ordinary word, "police incident or alert"
+爱爱	keep	common colloquial euphemism for sex, met in ordinary web reading despite the spam examples
+春暖花	merge:春暖花开	cut-off piece of the set phrase
+霍建	drop	piece of a person's name
+彩心	drop	fragment from lottery spam
+彩博彩	merge:博彩	mis-cut of 时时彩 + 博彩; holds the whole word 博彩 (call 24)
+信息港	drop	mostly the names of minor websites and portals
+摘帽	keep	ordinary verb (shed a label, exit poverty status)
+潘功	drop	piece of a person's name
+级党委	merge:党委	mis-cut of 各级党委; 党委 carries the meaning
+起止	keep	ordinary word (start and end)
+第一财经日报	keep	nationally known financial newspaper
+霆锋	drop	given name
+大包小包	keep	established expression
+彩图库	merge:图库	mis-cut of 六合彩 + 图库; holds the whole word 图库 (call 24)
+一分货	merge:一分钱一分货	fragment of the saying
+彩讯	drop	company or lottery-site name in spam
+向阀	merge:换向阀	cut-off piece of 换向阀, shown in all the examples
+高桥	drop	surname Takahashi or minor place name
+教版	drop	mis-cut of 人教版, 苏教版 and similar
+解特	drop	mis-cut from spam text
+群英会	keep	dictionary word for a gathering of outstanding people
+深表	keep	adverb + verb unit, the release's cut (call 22)
+广深	keep	established abbreviation for 广州 and 深圳, as in 北上广深
+彩掌	drop	mis-cut from 时时彩 + 掌赢 in lottery spam
+彩九	drop	mis-cut from 时时彩 + 九码 in lottery spam
+微彩	drop	lottery app or site name from spam
+果博	drop	gambling site name
+五菱	keep	household-name car marque (calls 3 and 17)
+彩客	drop	lottery site name
+水主	drop	mis-cut from 心水 + 主论坛 in spam
+程力	drop	minor truck maker
+彩控	drop	lottery spam fragment or site name
+已往	merge:以往	two spellings of "in the past" (was keep: dictionary headword meaning "the past", not merely a misspelling)
+博彩网	drop	gambling-site phrase that spam makes frequent (call 19)
+玻色	drop	cut from 玻色子, and the counts are lottery spam
+御彩轩	drop	gambling or spam site name
+开奘	merge:开奖	garbled form of 开奖
+喊道	keep	verb "shouted", the release's cut
+彩五星胆	drop	lottery jargon mis-cut from 时时彩 + 五星胆
+深怕	merge:生怕	variant form of 生怕
+王者荣耀	drop	game title
+肾小	drop	piece of several words (肾小球, 肾小管, 肾小盏); no single one plainly carries the counts
+彩乐彩	drop	lottery spam string or site name
+童童	drop	given name or nickname
+轰飞	keep	verb + result complement read as one verb (call 6)
+外情	drop	mis-cut fragment with no clear source word
+死死的	merge:死死	的 glued onto 死死
+互金	keep	abbreviation of 互联网金融 used as a word in finance writing
+桐庐	drop	county
+品厂	drop	mis-cut across words
+彩全能王	drop	gambling software or spam string
+百丽	drop	lesser shoe brand (call 3)
+赌法	keep	ordinary noun "way of betting", the release's cut
+银河证券	drop	securities firm, not a household-name company
+雨润	drop	lesser food and property company brand
+彩全能	drop	mis-cut of lottery spam (时时彩 + 全能)
+杀码	drop	lottery betting jargon that only spam makes frequent
+六合皇	drop	gambling site name
+打造成	merge:打造	transparent verb + complement 成
+彩宝	drop	counts come from lottery spam, gemstone sense rare
+彩质合	drop	mis-cut lottery chart string
+风萧萧	drop	subject plus predicate cut from a poem line, not a word
+彩拉手	drop	mis-cut of gambling spam (时时彩 + 拉手)
+余杭区	drop	district that is not nationally famous
+虎扑	drop	sports website, not an everyday platform
+正酣	keep	literary expression "in full swing", the release's cut
+行头	keep	ordinary word "outfit, costume"
+思客	drop	minor website name
+有意向	keep	release's one-word cut, a common predicate "be interested"; no word is cut apart
+秘史	keep	ordinary noun "secret history"
+彩中奖率	merge:中奖率	mis-cut holding the whole word 中奖率
+岛市	drop	cut-off piece of 青岛市, 秦皇岛市 and others
+井柏然	drop	person name
+苗圩	drop	person name
+银隆	drop	minor company
+〇〇八	drop	digit-by-digit code
+〇〇五	drop	digit-by-digit code
+爱彩	drop	gambling site name
+耐用性	keep	ordinary noun "durability"
+闵行	drop	Shanghai district that is not nationally famous
+优信	drop	minor used-car company
+戚薇	drop	person name (actress)
+正妹	keep	real Taiwan slang word; spam examples don't count against it
+叉叉	keep	real word (cross marks)
+崩碎	keep	segmenter's verb, "shatter"
+摇头叹息	keep	established four-character expression, release's cut
+耐水	keep	real word, "water-resistant"
+质合	drop	lottery jargon and a mis-cut in the example
+资料网	drop	website-name fragment
+国寿	keep	established short name of China Life, a major state-owned insurer
+白宇	drop	person name
+韩庚	drop	person name
+信阳市	keep	prefecture-level city with 市
+屠神剑	drop	fictional weapon name
+金湖	drop	county name
+占比例	merge:比例	mis-cut across 所占 + 比例; 比例 is the whole word carrying the meaning (call 24)
+法兰克	drop	counts are mainly a foreign personal or brand name
+彩组三	drop	mis-cut lottery spam
+快船队	drop	sports club
+所不惜	merge:在所不惜	cut-off piece of 在所不惜
+五十米	drop	number plus measure word
+分彩倍投	drop	mis-cut gambling spam
+女修	keep	genre common noun, female cultivator
+忠县	drop	county
+四不	drop	clipped slogan fragment
+晋城市	keep	prefecture-level city with 市
+鸿博	drop	counts are a company or spam site name
+一式两	merge:一式两份	mis-cut; every count is 一式两份
+临汾市	keep	prefecture-level city with 市
+亳州市	keep	prefecture-level city with 市
+头柜	merge:床头柜	cut-off piece of 床头柜
+彩必	drop	mis-cut from lottery spam (时时彩必中)
+奉节	drop	county name
+熊黛林	drop	real person
+轻放	merge:轻拿轻放	examples are pieces of 轻拿轻放 and its variant 轻举轻放
+侧目的	merge:侧目	mis-cut, 侧目 + 的
+号器	drop	fragment of 选号器 and similar words
+平度	drop	county-level city; the "flatness" use is marginal
+恒达	drop	minor company name
+沈从文	drop	real person
+淮北市	keep	prefecture-level city with 市
+卫青	drop	historical person
+开奖器	drop	lottery spam tool
+龙虎豹	drop	magazine title and gambling spam
+内训	keep	established short word for in-house training
+冲关	keep	ordinary word for clearing a stage or pushing past a barrier
+扭身	keep	ordinary verb, to twist round
+杂文	keep	ordinary word, essay as a genre
+汉唐	keep	Han and Tang dynasty names
+玄龟	keep	genre common noun for a mythic creature
+道门	keep	ordinary word for Taoism or a Taoist order
+龙游	drop	county name
+博园	drop	fragment of 园博园, 草博园 and similar
+富网	drop	site-name fragment
+彩任二	drop	mis-cut lottery spam
+连平	drop	county and person names; "两连平" is a number string
+陶喆	drop	real person
+特码主	drop	mis-cut gambling spam
+伏魔	keep	real verb-object word, to subdue demons
+彩五星独胆	drop	mis-cut lottery spam
+枭龙	drop	fighter jet product name
+中国共产党纪律处分条例	drop	title of a specific regulation
+光机	keep	real technical noun "light engine" shown in the projector example; X光机 counts can't be split here (call 15)
+关之琳	drop	person name
+宫崎骏	drop	person name
+彩六	drop	nickname of a game title
+日游	merge:一日游	cut-off piece of 一日游
+王小	drop	surname plus piece of a given name
+千面	drop	fragment of 千人千面 or of titles
+各乡	drop	mis-cut 各 + 乡
+明月刀	drop	piece of the game title 天涯明月刀
+胆选	drop	lottery jargon from spam
+渭南市	keep	prefecture-level city
+炫舞	drop	counts are mainly the game title
+片式	drop	mostly a mis-cut of 一片式, 锤片式 and similar
+财富网	drop	piece of website names
+伍兹	drop	foreign surname
+上城	drop	district name (上城区)
+岳麓区	drop	district, not nationally famous
+房祖	drop	cut piece of the name 房祖名
+〇〇四	drop	digit-by-digit code
+云购	drop	spam-like shopping site name
+冯德伦	drop	person name
+天将	keep	dictionary word "heavenly general" (天兵天将); no examples showing a mis-cut
+预感到	merge:预感	verb plus complement 到 (call 6)
+一两	drop	number plus measure word
+搏彩	merge:博彩	variant spelling of 博彩
+子心	drop	name piece or fragment
+拟向	drop	mis-cut 拟 + 向
+近千	drop	近 + number, not a word
+贝茨	drop	foreign surname
+中国经济周刊	drop	magazine title, not among the nationally famous outlets
+中金	keep	well-known investment bank CICC, met in financial news
+纳智捷	drop	minor car brand
+联建	keep	The release's one-word cut for 联合建设, used as ordinary formal vocabulary
+中国新闻网	keep	Nationally famous news agency outlet (call 16)
+彩贴吧	merge:贴吧	Mis-cut of 时时彩 + 贴吧; 贴吧 is the whole word inside
+莫愁	drop	Counts are a name or site name; otherwise only the transparent 莫 + 愁 of a quotation
+共工	drop	Mythic figure, and the clan named after him in fiction (call 4)
+堂心	drop	Mis-cut across 万人堂 + 心水 in spam, not a use of 溏心
+彩分红	merge:分红	Mis-cut of 时时彩 + 分红; 分红 carries the meaning
+武清区	drop	Tianjin district that is not nationally famous (calls 1 and 2)
+炼妖	keep	Web-fiction genre word, not itself a name (call 13)
+任盈盈	drop	Fictional character's full name
+无穷的	merge:无穷	Mis-cut with 的 glued on
+时报讯	drop	news byline template cut from newspaper names (信息时报, 京华时报) + 讯
+# 2026-12-26 zh 1.33.0: removals read
+千百万	drop	spelled number built only from number words
+# 2026-12-26 zh 1.33.0: one word listed twice (look-alike pairs, bare beside keyed)
+劝劝	merge:劝	verb reduplication of 劝, not a separate headword
+外型	merge:外形	variant spelling of wàixíng (external shape); 外形 is standard
+寒战	merge:寒颤	one word in two spellings; the lemmatiser writes 寒颤 more often
+恢宏	merge:恢弘	one word in two spellings; the lemmatiser writes 恢弘 more often
+噗通	merge:扑通	variant spelling of the onomatopoeia pūtōng; 扑通 is standard
+换档	merge:换挡	换挡 is the standard spelling; 换档 is a variant
+调头	merge:掉头	same word "turn around"; 掉头 is the main form
+曝晒	merge:暴晒	variant spelling of the same word; 暴晒 is standard and has more counts
+厨柜	merge:橱柜	variant spelling of the same word (kitchen cabinet); 橱柜 is standard
+汽缸	merge:气缸	同一词的两种写法,气缸为通行术语且词频更高
+水气	merge:水汽	指气态的水时为同一词,水汽是标准写法
+混浊	merge:浑浊	异形同义词,浑浊词频更高
+瘀血	merge:淤血	同一词的两种写法,淤血词频更高
+纯朴	merge:淳朴	同一词的两种写法,淳朴词频更高
+旋涡	merge:漩涡	same word in two standard spellings; 漩涡 has more counts
+看做	merge:看作	same word, 做/作 variant spelling; 看作 is standard and more frequent
+磨炼	merge:磨练	one word in two spellings; the lemmatiser writes 磨练 more often
+老头儿	merge:老头	same word with the erhua suffix 儿
+自动档	merge:自动挡	同一词的异形，规范写法为“挡”
+蕴涵	merge:蕴含	表“包含”义时是同一词的异形，“蕴含”为通行写法且词频更高
+赠予	merge:赠与	same word zèngyǔ "give as a gift"; 赠与 has more counts
+启航	merge:起航	same word qǐháng "set sail, take off"; 起航 has more counts
+联体	merge:连体	variant spelling of the same word (joined body or structure); 连体 has more counts
+阵形	merge:阵型	two spellings of "formation"; both in use, 阵型 has more counts
+战栗	merge:颤栗	one word in two spellings; the lemmatiser writes 颤栗 more often
+暗淡	merge:黯淡	one word in two spellings; the lemmatiser writes 黯淡 more often
+干嘛	merge:干吗	two spellings of one word; the lemmatiser writes the kept one more often, so the app matches it
+黏性	merge:粘性	two spellings of one word; the lemmatiser writes the kept one more often, so the app matches it
+粘性	keep	main spelling; 黏性 is merged here (was merge the other way)
+翔实	merge:详实	two spellings of one word; the lemmatiser writes the kept one more often, so the app matches it
+详实	keep	main spelling; 翔实 is merged here (was merge the other way)
+黏土	merge:粘土	two spellings of one word; the lemmatiser writes the kept one more often, so the app matches it
+粘土	keep	main spelling; 黏土 is merged here (was merge the other way)
+恢弘	keep	main spelling of the pair
+寒颤	keep	main spelling of the pair
+磨练	keep	main spelling of the pair
+粘稠	keep	main spelling of the pair
+颤栗	keep	main spelling of the pair
+黯淡	keep	main spelling of the pair
+摸摸	merge:摸	verb said twice ("have a try"), a form of the verb; the labels file it under the single verb
+查查	merge:查	verb said twice ("have a try"), a form of the verb; the labels file it under the single verb
+瞅瞅	merge:瞅	verb said twice ("have a try"), a form of the verb; the labels file it under the single verb
+回	drop	bare entry mixing several keyed words, each listed on its own
+花	drop	bare entry mixing several keyed words, each listed on its own
+# 2026-12-26 zh 1.33.0: flagged arrivals 2
+一	keep	core number word
+黑龙江	keep	Chinese province
+申购	keep	real finance word, to subscribe for shares or funds
+假体	keep	real word, implant or prosthesis
+黄瓜	keep	common word, cucumber, despite spam examples
+荨麻疹	keep	real disease word, hives
+新作	keep	ordinary word, new work
+脑瘫	keep	named disease, cerebral palsy
+克星	keep	ordinary word, nemesis
+代孕	keep	real word, surrogacy, despite spam examples
+波形	keep	ordinary word, waveform
+丙肝	keep	named disease, hepatitis C
+森林公园	keep	common noun, forest park; release's cut
+双子座	keep	constellation and zodiac sign
+险峻	keep	ordinary adjective, precipitous
+弄潮	keep	real word, to ride the tide
+蒸汽锅炉	keep	transparent compound, steam boiler; release's cut stands
+刊行	keep	real word, to publish or issue
+农网	keep	established abbreviation for rural power grid
+煲汤	keep	ordinary word, to simmer soup
+杨蛟	drop	person or character name
+何林华	drop	person name
+刘云轩	drop	person name
+敖烈	drop	fictional character name
+秦恩	drop	person name
+萧野	drop	fictional character name
+刘天	drop	person name
+江迪辉	drop	person name
+薛雪	drop	person or character name
+黎亚修	drop	person name
+卫展眉	drop	character name
+袁常	drop	character name
+风逍	drop	fiction name or name fragment
+鼎利	drop	minor company name
+林幽	drop	character name
+雷啸天	drop	character name
+徐少飞	drop	person name
+埃吉尔	drop	person or character name
+小庄	drop	character name
+幕辰楠	drop	character name
+方凌	drop	person or character name
+李智友	drop	fiction character name
+自由式	keep	real word, "freestyle" in sport
+阴魔	keep	genre common noun (demon), also a Buddhist term
+叶星寒	drop	character name
+月瑜	drop	given name, concentrated in 4 documents
+刘三	drop	person name
+王梓	drop	person name
+唐星	drop	person name
+张浩天	drop	person name
+方维	drop	person name
+青狼	keep	common noun for a beast in genre fiction
+李将军	drop	surname plus title, refers to particular people
+林逍遥	drop	character name
+肖林	drop	person name
+黄希庭	drop	person name
+文翰	drop	counts are personal names
+叶振	drop	person name
+江哲	drop	person name
+费翔	drop	person name (singer)
+陈戈	drop	person name
+杨辰宇	drop	character name
+王比安	drop	person name
+莫北	drop	character name
+姚源	drop	character name
+赵德良	drop	character name
+吴松	drop	character name
+独孤凤	drop	character name
+许轶初	drop	character name
+干衣机	keep	real word, "clothes dryer"
+易文墨	drop	character name
+齐东	drop	given name or minor county-level place
+伟奇	drop	name, no evidence of a common use
+朱天	drop	piece of personal names (朱天成, 朱天华)
+韦天	drop	name
+饱妹	drop	apparent nickname or character name, no examples
+叶天翔	drop	character name
+秦超	drop	person name
+林啸	drop	character name
+章邯	drop	historical person
+龙谦	drop	person or character name
+昊言	drop	person or character name
+刘宇浩	drop	whole person name
+周啸	drop	name, cut from 周啸天
+云歌	drop	minor company or product name
+林馨儿	drop	character name
+乔安	drop	person name, mostly adult spam and a novel title
+剑派	keep	common noun for a sword school in martial-arts fiction
+徐文	drop	person or character name
+沈妍	drop	person or character name
+赵原	drop	person or character name
+陈珞	drop	person or character name
+摩里亚蒂	drop	fictional character (Moriarty)
+韩风	drop	counts are a character name; "Korean style" sense not shown
+刘武	drop	person name
+天舒	drop	given name
+玉鼎	drop	mostly a fiction character or artefact name
+残狼	drop	fiction character or creature name
+洛旭	drop	character name
+裴东	drop	person or character name
+克霍夫	drop	piece of a foreign person name
+卡修	drop	character name
+徐城	drop	character name
+李星宇	drop	whole person name
+杨洁	drop	person name
+王丰	drop	person name
+世家子弟	keep	fixed expression, "scion of a prominent family"
+刘辉	drop	person name
+庞培	drop	historical person (Pompey)
+陈素	drop	person or character name
+吴小山	drop	whole person name
+周晓川	drop	whole person name
+李云峰	drop	whole person name
+沂水县	drop	county, a minor place
+王胜	drop	person name
+纪初浩	drop	character name from a single document
+龙身	keep	ordinary noun, "dragon's body"
+薇薇子	drop	nickname or character name
+灵梦	drop	fictional character name
+徐雨薇	drop	character name
+沈茜	drop	person (character) name
+慕容博	drop	fictional character
+普朗克	drop	person name (physicist)
+蛋鸡	keep	common word, laying hen
+鲁茜	drop	person name
+刘炜	drop	person name
+吴正东	drop	person name
+共济会	keep	Freemasons, a famous organisation a reader meets
+孙洁	drop	person name
+梅雪	drop	person name, no evidence of a common sense
+田菲菲	drop	person name
+盲淡	drop	no recognisable word, concentrated in few documents
+肾囊肿	keep	named disease, kidney cyst
+威利斯	drop	person name and gambling site name
+楚鹰	drop	character name
+云瑶	drop	character name
+平海	drop	fictional province or minor name
+张鹏飞	drop	person name
+穆巴拉克	drop	person name (Mubarak)
+鸡血石	keep	real word, bloodstone, though examples are spam
+林西索	drop	character name
+龙爷	drop	character name
+树精	keep	genre common noun, tree spirit
+陆小	drop	cut-off piece of a name
+五光十色	keep	established 成语
+徐宁	drop	person name
+斯特罗曼	drop	person name
+张夜空	drop	character name
+曼城队	drop	sports club
+话道	drop	mis-cut across 接话/东北话 and 道
+陈逍	drop	character name
+伏特加	keep	common word, vodka
+唐方	drop	character name
+欧阳平	drop	person name
+江昊	drop	character name
+谷林	drop	name, no evidence of a common sense
+韩硕	drop	person name
+吴家	drop	surname + 家
+唐春	drop	person name
+大步流星	keep	established 成语
+美国佬	keep	colloquial, mildly derogatory word for Americans, common in speech and fiction
+道玄	drop	fiction character and personal name
+王贤	drop	person name (reporter)
+罗斯柴尔德	drop	family name (Rothschild)
+萧影	drop	person or character name, no examples
+雨馨	drop	given name of fiction characters
+明知故问	keep	established 成语
+阿莱格里	drop	person name (football coach Allegri)
+吴辉	drop	person name
+姿吟	drop	name confined to a single document
+狼头	keep	real word "wolf's head", release's cut
+谢峰	drop	person name
+赤翔	drop	fiction character name
+仙风道骨	keep	established 成语
+爱莎	drop	person or character name
+米雪儿	drop	person name, spam text
+苏暮	drop	fiction character name
+乌迪内斯	drop	football club (Udinese)
+乔尼	drop	person name
+刘芳	drop	person name
+吴正邪	drop	person name
+周扬	drop	person name
+埃迪	drop	person name (Eddie)
+宁馨	drop	counts are mainly names; adjective use is rare
+左思齐	drop	person name
+李秀满	drop	person name (Lee Soo-man)
+高纯度	keep	real word "high-purity"
+厉子霆	drop	fiction character name
+巴图姆	drop	person name (basketball player Batum)
+李天一	drop	person name
+林琼	drop	person name, spam text
+膨润土	keep	real word "bentonite", examples are ordinary technical prose
+陈思	drop	person name
+叶维	drop	person name
+喷射出	merge:喷射	transparent verb + 出 complement (call 6)
+徐凤年	drop	fiction character name
+苏静妍	drop	person or character name
+谢枫	drop	fiction character name
+赵兴	drop	person name
+陈志豪	drop	person name
+吴欣	drop	person name (cut from 吴欣语)
+大舅	keep	ordinary kinship word, eldest maternal uncle
+林夜	drop	character name
+色迷迷	keep	ordinary adjective, lecherous-looking
+高少宇	drop	person name
+仲陵	drop	name only, no sign of common use
+剑舞	keep	real word, sword dance
+帕杜	drop	person name (football manager)
+张为康	drop	person name
+徐玄	drop	person name
+林沙	drop	person name
+萧雨萱	drop	character name
+三台县	drop	county, minor place
+义学	keep	real historical word, charity school
+周转箱	keep	real word, turnover crate
+孔璋	drop	person name
+沈浩	drop	person name
+剔透	keep	ordinary word, crystal-clear
+司命	keep	deity of fate, religious vocabulary (call 25)
+太田痣	keep	named disease (nevus of Ota)
+杜飞云	drop	character name
+林芷韵	drop	character name
+秦弱	drop	character name
+嫩绿	keep	ordinary word, tender green
+废话少说	keep	fixed expression
+曹胜元	drop	character name
+上官婉儿	drop	historical person
+人格权	keep	legal term, personality rights
+劫后余生	keep	set expression
+哈梅斯	drop	person name (James Rodríguez)
+王小波	drop	person name
+自由式摔跤	keep	real sport term, freestyle wrestling
+苏科	drop	clipped textbook-edition or company label
+锋芒毕露	keep	chengyu
+宝钢集团	keep	major state-owned steel group
+活动房	keep	real word, prefab house
+竿	keep	standalone word and measure, pole or rod
+钟点房	keep	real word, hourly hotel room
+雷罡	drop	web-fiction character name and coinage
+静秋	drop	name or title of a work
+客户机	keep	real computing term (client machine), tagged PROPN in error
+徐杰	drop	person's name
+赵莹	drop	person's name
+长生不死	keep	fixed expression, "immortality"
+严冯枫	drop	person or character name
+因祸得福	keep	成语
+掸邦	keep	Shan State, a major region of Myanmar met in the news; judged on the lemma's own reading (call 15), though most counts are the separate verb 掸
+桑乔	drop	person's name (Sancho)
+洛北	drop	fiction character name
+罗茜	drop	person or character name
+刘存	drop	person's name
+夏沐	drop	person or character name
+林宇凡	drop	character name
+流觞	keep	literary word for floating wine cups (曲水流觞)
+祁悠然	drop	character name
+脉管炎	keep	named disease (vasculitis)
+西南角	keep	ordinary word, "southwest corner"
+鹰目	keep	literary descriptive word, "eagle eyes"
+乔乔	drop	character name
+凯时	drop	gambling site name
+刘永强	drop	person's name
+易寒	drop	person or character name
+檀香	keep	sandalwood
+溃疡性	keep	medical word, "ulcerative", as the release cuts it
+王燕	drop	person's name
+芙兰	drop	character name
+蹬蹬	keep	onomatopoeia for footsteps
+刘大	drop	piece of a person's name
+剑齿虎	keep	sabre-toothed tiger
+土崩瓦解	keep	成语
+弱不禁风	keep	成语
+景文	drop	name only
+林皓明	drop	character name
+红娘子	drop	character name or title of a work
+傅雷	drop	person's name
+大队人马	keep	fixed expression, "a large body of people"
+天梭	keep	Tissot, a widely known watch marque in China
+帝羽	drop	piece of names cut across a boundary
+追踪者	keep	ordinary word, "tracker"
+门禁机	keep	real word for an access-control terminal, though examples are shop text
+刘紫絮	drop	fiction character name
+南浔	keep	nationally famous Jiangnan water town (南浔古镇), so it passes the famous-place exception in call 1
+叶宇	drop	person or character name
+夏奥	keep	established abbreviation for the Summer Olympics
+斩草除根	keep	成语
+秦宁	drop	name
+萨米	drop	counts are foreign personal names
+许泽	drop	character name
+辰逸	drop	given name
+长途汽车站	keep	common noun, long-distance bus station
+阖	keep	literary verb "to close", used on its own
+陈涛	drop	person name
+单郁助	drop	person or character name
+张子健	drop	person name
+徐寒	drop	character name
+杨诚	drop	person or character name
+楚智	drop	name
+王兄	drop	surname or title address, treated like surname + 家
+萨拉丁	drop	historical person
+云珠	drop	character name
+咂	keep	real verb (咂嘴, to smack the lips)
+圣日耳曼	drop	mainly the football club Paris Saint-Germain
+威金斯	drop	person name
+宿夜	drop	concentrated in few documents, likely a character name
+库恩	drop	person name
+许辰	drop	character name
+黄清明	drop	person name
+伯恩斯坦	drop	person name and minor company
+哇塞	keep	common interjection
+瞪大	keep	lexicalised verb + complement, "open (eyes) wide"
+石宣	drop	person name
+伊罗斯	drop	foreign name
+刘风	drop	character name
+李根硕	drop	character name
+梁逸	drop	character name
+甄妮	drop	person name
+空明	keep	real word, "clear and lucid"
+肯特	drop	counts are foreign personal names
+赵公明	keep	god of wealth, an object of worship (call 25)
+金戈铁马	keep	成语
+前端开发	keep	front-end development, a common tech term in the release's cut
+子叶	keep	cotyledon, a real botanical word
+文秀	drop	mostly names of places, sites and people
+泼妇	keep	ordinary word, "shrew"
+金山区	drop	Shanghai district, not nationally famous
+单项式	keep	monomial, a school maths term
+天下人	keep	"the people of the world", a real word
+李灵儿	drop	fictional or person name
+李辰	drop	person name
+林强	drop	person name
+清运	keep	to clear and haul away (refuse), a real verb
+羽林军	keep	historical imperial guard, an ordinary historical term
+达伦	drop	transliterated given name
+齐霖	drop	person name
+亚圣	drop	epithet of one person (Mencius), otherwise fiction ranks and a teahouse name; people drop
+唐吉	drop	name or cut piece of 唐吉诃德
+唷	keep	interjection or sentence particle
+夕颜	drop	counts are mainly a person or character name
+帕尔马	drop	smaller Italian city, not in the well-known-cities-abroad tier; examples are ham, a music school and a list of names
+潇子堇	drop	character name
+裤兜	keep	trouser pocket
+阿拉巴	drop	footballer's name
+项梁	drop	historical person
+康宝莱	drop	lesser brand (Herbalife)
+张天师	drop	name for a particular person or lineage holder
+戈薇	drop	character name
+杨靖	drop	person name
+林曦	drop	character name
+欲仙欲死	keep	established fixed expression, though examples are adult spam
+牧风	drop	name
+蒙恬	drop	historical person
+赵国栋	drop	person name
+阴沉沉	keep	gloomy, overcast; a real adjective
+一览无遗	keep	fixed expression, "plain to see at a glance"
+二彪子	drop	nickname with no examples, concentrated in few documents
+内分泌科	keep	endocrinology department
+咕噜咕噜	keep	ordinary onomatopoeia for gurgling
+宣武	drop	former Beijing district or historical title name
+胡顺唐	drop	character name
+萧宸	drop	character name
+龙暮云	drop	fictional character name
+于心不忍	keep	established fixed expression
+凤英	drop	given name
+卢杰	drop	person name
+啸天	drop	name or product name, no common sense
+国色天香	keep	成语
+太尉	keep	historical office title
+官羽	drop	piece of the character name 上官羽
+小狐	drop	nickname in names and spam text
+库普切克	drop	person name
+构造函数	keep	programming term (constructor)
+瑞秋	drop	person name
+秦天德	drop	character name
+糖尿病足	keep	named disease (diabetic foot)
+苏妃	drop	name or brand
+阿明	drop	person or character name
+霍力	drop	name fragment, no common sense
+丁一	drop	person name
+丁湛	drop	person name
+促排卵	keep	ordinary medical word (induce ovulation)
+叶静云	drop	character name
+吴佩孚	drop	historical person
+杨光	drop	person name
+梅隆	drop	counts are names, chiefly Carnegie Mellon
+詹森	drop	person name
+赵柽	drop	person or character name
+酣睡	keep	ordinary word (sleep soundly), mistagged
+华东师大	keep	established abbreviation of a famous university
+哈飞	drop	minor company
+大码	keep	ordinary word (large size)
+姜绅	drop	character name
+富士通	keep	well-known company met in the news
+斯台普斯	drop	named facility (Staples Center)
+湖里区	drop	minor district
+陆九霄	drop	character name
+林君	drop	character or person name
+洛卡卡	drop	fictional name
+西门宇	drop	character name
+古尸	keep	ordinary word (ancient corpse)
+哈雷	keep	household-name motorcycle marque
+多米尼加	keep	country name
+头晕眼花	keep	established fixed expression, "dizzy and blurry-eyed"
+左顾右盼	keep	成语, "look left and right"
+海丰县	drop	county-level place
+管奕	drop	fiction character name
+宋军	keep	"Song army", an ordinary word in historical prose, though some uses are a person
+紫灵	drop	fiction character name
+红卫兵	keep	Red Guards, a common historical term
+赛尔号	drop	game title
+陆文龙	drop	person name
+陈暮	drop	person name
+鲜味	keep	ordinary word, "umami, fresh flavour"
+三亚湾	keep	well-known tourist bay and landmark in Sanya that readers meet in travel text
+博山	drop	district of Zibo, not nationally famous
+印染助剂	keep	real technical term, "dyeing and printing auxiliaries"
+墨鱼妹	drop	nickname
+孙静怡	drop	person name
+广成子	drop	mythic or literary figure
+张北	drop	county-level place
+慕羽	drop	person name
+炎黄族	drop	no examples; apparently a fictional group, not a real ethnic group
+雪菜	keep	preserved mustard greens, a food word
+青梅	keep	ordinary word, "green plum"
+刘丽	drop	person name
+天巫	drop	invented fiction rank or title, concentrated in few documents; not an established genre word
+宇星	drop	name
+张太平	drop	person name
+拜尔斯多夫	drop	Beiersdorf, a company that is not a household name in Chinese
+沈傲	drop	fiction character name
+种植体	keep	real word, "dental implant"
+罗泰	drop	name
+青壮	keep	real word, "young and able-bodied (people)"
+东荒	drop	fictional place name
+刘飞雪	drop	person name
+卡特琳娜	drop	person name
+叶凌天	drop	fiction character name
+宁陵	drop	county-level place
+林修	drop	character name
+王华	drop	person name
+畲族	keep	ethnic group
+苏婉	drop	fictional person name
+阿赞仲	drop	person name (Thai amulet master)
+陈奇	drop	person name
+陈怡	drop	person name
+鲜榨	keep	ordinary word, "freshly squeezed", mistagged as a name
+麻六	drop	fictional character name
+伊利丹	drop	game character name
+布包	keep	ordinary word, "cloth bag"
+张展	drop	person name; the verb-like use is marginal
+文武百官	keep	fixed expression, "all civil and military officials"
+曹建	drop	piece of a person name (曹建方)
+李梅	drop	person name
+杨凤	drop	person name
+珠儿	drop	character name
+肖毅	drop	person name
+阎锡山	drop	historical person
+雷子枫	drop	fictional character name
+青玉	keep	a kind of jade; common sense shows alongside name uses
+促销价	keep	ordinary word, "promotional price"
+关节痛	keep	ordinary medical word, "joint pain"
+凌纯钧	drop	fictional character name
+叶湛	drop	fictional character name
+尹旷	drop	fictional character name
+艾美	drop	person or minor brand name
+颜汐	drop	fictional character name
+风子岳	drop	fictional character name
+高脂血症	keep	named disease, hyperlipidaemia
+魏无忌	drop	person name
+龙兴	drop	counts mainly a minor town name; literary "rise to power" sense is rare
+人杰地灵	keep	成语
+低氮	keep	real technical word, "low-nitrogen"
+王熙凤	drop	literary character
+苍梧	drop	county or ancient minor place name
+金夫人	drop	minor brand (wedding photography) or name
+金桔	keep	ordinary word, "kumquat"
+陈维	drop	person name
+霍山	drop	county and minor mountain name
+黑格尔	drop	person (Hegel)
+倦	keep	standalone word, "weary", used in literary and ordinary prose
+克劳德	drop	person name
+八云紫	drop	fictional character name (Touhou)
+安菲尔德	drop	named stadium (Anfield), a facility rather than a general landmark
+张顺	drop	person or character name
+志愿书	keep	ordinary word: application form, as in 入党志愿书
+杨鸣	drop	person name
+林天阳	drop	fiction character name
+沈辰	drop	character name
+洗洁精	keep	ordinary word: dish detergent
+王振	drop	person name
+英孚	drop	EF, a private training company that falls short of household-name institution
+莫天	drop	cut piece of the character name 莫天行
+裴炜	drop	person or character name
+金秀	drop	county-level place and personal names
+黑亮	keep	ordinary adjective: glossy black
+北齐	keep	dynasty name (Northern Qi)
+威尔金森	drop	foreign surname
+宜忌	keep	ordinary word: dos and don'ts, as in almanacs and diet advice
+巧夺天工	keep	成语
+张枫	drop	person name
+摧	keep	literary verb "destroy", as in 无坚不摧
+晞	drop	counts come from given names; the literary verb is rare
+普希金	drop	person name (Pushkin)
+智尸	keep	genre common noun (intelligent zombie), call 13
+李明豹	drop	person or character name
+沐凡	drop	character name
+泰德	drop	personal name (Ted)
+润色	keep	ordinary verb: to polish writing
+石嘴山	keep	prefecture-level city in Ningxia
+葛洲坝	keep	well-known Yangtze dam landmark
+贝弗利	drop	person name (Beverley)
+黄体酮	keep	common medical word: progesterone
+黄级	keep	web-fiction rank term, a genre common noun (call 13)
+刘文	drop	person name
+品评	keep	ordinary verb: to appraise
+哈德斯菲尔德	drop	small foreign town, mostly the football club
+戚继光	drop	historical person
+方昊	drop	person name
+林荫	keep	ordinary word: tree shade, as in 林荫道
+王母	keep	deity (Queen Mother of the West), call 25
+秦锋	drop	character name
+象解	drop	no example, no known common word; apparently a name or fragment
+雪雪	drop	given name or nickname
+二专	drop	concentrated in 2 documents, no examples, not established vocabulary
+伊瓜	drop	piece of the footballer's name 伊瓜因
+会计凭证	keep	real accounting term (accounting voucher), release's cut
+唐林	drop	personal or company name
+安卡	drop	name or cut-off piece, no common sense
+布鲁克斯	drop	person name (Brooks)
+托希尔	drop	person name (Thohir)
+方毅	drop	person name
+格莱美	keep	Grammy, a world-famous award a reader meets in news
+滴虫性	keep	medical term (trichomonal), one-character ending joined by the release
+菊花茶	keep	chrysanthemum tea, common word
+落地生根	keep	set expression, to take root
+黄连	keep	Chinese goldthread, common herb word
+大半辈子	keep	most of one's life, common expression
+奥古斯都	drop	Roman person name Augustus
+徐天阳	drop	person name
+攀枝花市	keep	prefecture-level city with suffix
+李公子	drop	surname plus title, a name
+柯北	drop	character name
+氯化钠	keep	sodium chloride, common chemistry word
+海参崴	keep	well-known city abroad (Vladivostok)
+玄微	drop	fiction character name
+白美	drop	name or fragment, concentrated in few documents
+秦寿	drop	character name
+秦海兰	drop	person name, single document
+紫枫	drop	character name
+陈珊	drop	person name
+韩易	drop	person name
+中时	drop	Taiwan paper short name or mis-cut of 中 plus 时
+变态反应	keep	allergic reaction, medical term
+哈希	keep	hash (computing), real word despite gambling spam
+戴笠	drop	historical person
+李易航	drop	person name
+杨泽	drop	person name
+江诗丹顿	keep	Vacheron Constantin, a top luxury watch marque widely known by name in China (call 3)
+灵溪	drop	town, brand or personal name
+狄锐	drop	character name
+糖葫芦	keep	candied haws on a stick, common word
+羊毛衫	keep	common noun "woollen sweater", mis-tagged PROPN
+肖邦	drop	person name (Chopin)
+莫雷	drop	person name (Daryl Morey)
+许姗姗	drop	fiction character's full name
+齐宁	drop	personal name, concentrated in few documents
+中型车	keep	ordinary word "mid-size car"
+九婴	drop	name of a mythic monster, counts from fiction
+叶碧煌	drop	personal name, concentrated in few documents
+墨绿	keep	common colour word "dark green"
+小逸	drop	given-name nickname
+望江阁	drop	named building or restaurant, not a famous landmark
+# 2026-12-26 zh 1.33.0: arrivals read 2
+资产负债表	keep	standard accounting term (balance sheet)
+不死不休	keep	fixed four-character expression
+人社部	keep	ministry, famous state body
+青岩	drop	minor town or place name
+无敌龙	drop	nickname or fictional name in spam
+九龙坡	drop	district, not nationally famous
+君悦	drop	hotel brand name
+新浦	drop	minor place or gambling-site name fragment
+在所不惜	keep	established expression
+辽国	keep	historical dynasty-state name
+二弟	keep	ordinary kin word (second younger brother)
+天级	keep	genre ranking term, common noun
+自然科学	keep	ordinary word (natural science)
+分录	keep	accounting term (journal entry)
+网套	keep	real product noun, the release's cut
+对望	keep	real verb (gaze at each other)
+放管服	keep	established policy abbreviation
+大纪元	drop	media outlet, not a nationally famous institution under the rules
+下款	keep	real dictionary word (signature line; loan payout); judged by its own reading although the examples are cross-boundary cuts (call 15)
+都匀	drop	county-level city, not nationally famous
+马军	drop	person name
+段家	drop	surname + 家
+唐军	keep	Tang army is in use alongside the personal name
+木棉	keep	common plant word (kapok)
+和平路	drop	street name
+汉尼拔	drop	person name
+海蒂	drop	person name
+霸天	drop	name piece
+防抱死	keep	technical word (anti-lock), the release's cut
+来想去	merge:想来想去	cut-off piece of 想来想去
+枪神	drop	counts are mainly a product line and game mode name
+取名字	keep	verb-object unit, "to give a name"
+腰牌	keep	ordinary historical noun, waist token
+口唾沫	merge:唾沫	mis-cut of 一口唾沫, 唾沫 carries the meaning
+朗声道	merge:朗声	朗声 + speech verb 道 fused; 朗声 is the whole word carrying the meaning (call 24)
+看也	merge:看	mis-cut across 看 + 也 (看也不看)
+基恩	drop	person name and minor university name
+宁家	drop	surname + 家
+品书	drop	counts largely from the site name 品书网, common sense rare
+康宇	drop	given name
+犹若	keep	literary function word, "just like"
+啧啧啧	keep	interjection
+衣人	merge:黑衣人	cut-off piece of 黑衣人
+大威	drop	name or fragment, no examples
+小艺	drop	given name or minor assistant name
+欲购从速	keep	established fixed expression
+剑体	keep	genre common noun in web fiction
+织田信长	drop	historical person
+言罢	keep	literary word, "having finished speaking"
+天街	drop	counts are street and mall names
+心惊胆颤	merge:心惊胆战	variant of the main form of the set phrase
+天哥	drop	nickname for a person
+阳神	keep	Taoist and genre common noun
+确切的说	merge:确切地说	的 for 地 variant spelling
+智通	drop	company and website name
+面面俱	merge:面面俱到	cut-off piece of 面面俱到
+献帝	drop	title referring to a historical person
+紫微	keep	named star and asterism of Chinese astronomy and astrology; the spam use is a disguised spelling and does not decide
+行刺	keep	ordinary verb, "to assassinate"
+铜线	keep	ordinary noun, copper wire
+古驰	keep	household-name brand (Gucci)
+冰蚕	keep	genre common noun, a mythical silkworm
+金系	keep	fiction common noun (metal-element category), not a name; release's cut
+先皇	keep	ordinary word, "the late emperor"
+双爪	keep	"pair of claws", the release's one-word cut
+坪山	drop	Shenzhen district, not nationally famous
+官术	drop	counts come from a novel title
+纯水机	keep	ordinary appliance noun, water purifier
+别墅设计	keep	release's cut; meaningful compound despite SEO use
+风轻云淡	keep	established four-character expression
+授权人	keep	ordinary word, authoriser
+浦路	drop	cut piece of street names (之浦路, 打浦路)
+皇姑	keep	historical title, imperial aunt, though also a Shenyang district
+参考书目	keep	ordinary word, bibliography
+坂田	drop	minor Shenzhen locality or Japanese surname
+之所以…因为	keep	construction with slots, a release entry
+郭家	drop	surname + 家
+神阶	keep	web-fiction common noun, divine rank
+古德	drop	transliterated name
+血精	keep	real medical term, hematospermia
+常平	drop	town or personal name; historical office use is rare
+严家	drop	surname + 家
+英雄无敌	drop	game title
+钳制	keep	ordinary verb, to restrain
+几何时	merge:曾几何时	cut-off piece of 曾几何时
+流风	keep	literary dictionary word, as in 流风余韵
+立减	keep	real shopping word, instant discount
+经历者	keep	ordinary word, one with the experience
+临淄	keep	well-known ancient capital of Qi
+发布会员	drop	forum template string crossing 发布 and 会员
+蓟县	drop	county
+霍恩	drop	surname
+三百米	drop	number + measure word
+别克凯	drop	cut piece of a car model name, which itself drops
+清障车	keep	ordinary word, tow truck
+缺铁性	keep	release's cut, "iron-deficiency" attributive
+两百米	drop	number + measure word
+对〜有兴趣	keep	Construction with a slot, the release's own entry
+搜房网	drop	Company website, not an everyday platform
+肘部	keep	Ordinary word, elbow
+和悦	keep	dictionary adjective "affable"; judged by its own reading although the examples are cuts of 和 + 悦刻/悦目 (call 15)
+烤漆房	keep	Ordinary word, paint booth
+耳里	keep	Noun plus localiser the release cuts as one word (听在耳里)
+切诺基	drop	Car model
+四叔	keep	Kinship term, fourth uncle
+通络	keep	TCM verb used as a word (舒筋通络)
+黑莲	keep	common noun "black lotus" in web fiction, not a character, sect or place name (call 13)
+双清	drop	District name and freight-forwarding jargon
+急售	keep	Real word, urgent sale
+盘式	keep	Technical attributive, disc-type
+香舌	drop	Erotic fiction wording
+一皱	keep	adverb 一 + verb (眉头一皱), the release's cut (call 22)
+南方都市报	drop	Regional newspaper
+博古特	drop	Person name
+各个击破	keep	成语
+通玄	keep	Literary word, reaching the profound (法力通玄)
+巫神	keep	Genre common noun
+灰灰	drop	Nickname or character name
+莫小	drop	Piece of a cut name
+齐天	drop	Counts come from titles and names (齐天大圣)
+宣城市	keep	Prefecture-level city
+平山	drop	County or surname
+强森	drop	Person or company name
+此机会	keep	此 + noun as one word, the release's cut, parallel to 此事
+武侯区	drop	District, not nationally famous
+石河子	keep	Nationally known Xinjiang city
+芙蓉区	drop	Minor district
+露娜	drop	Person or character name
+凌家	drop	Surname plus 家
+庐江	drop	County
+心魄	keep	Ordinary literary word, soul
+火狼	drop	Gang, brand or item name
+顺达	drop	company, street or given name
+〇三	drop	digit-by-digit spelled number
+一路行	merge:一路	mis-cut of 一路 + 行来; 一路 is the whole word carrying the meaning (call 24)
+何必要	keep	adverb 何必 + verb 要, the release's cut (call 22)
+法尔考	drop	person name (Falcao)
+海因	drop	piece of foreign person names (海因克斯, 海因莱因)
+花溪	drop	district or minor place
+蔡锷	drop	historical person
+辰辰	drop	given name
+安吉尔	drop	person or minor brand name
+感慨道	merge:感慨	感慨 + speech verb 道 fused; 感慨 carries the meaning (call 24)
+易制毒	keep	established attributive term, used on its own (易制毒及危险化学品)
+# 2026-12-26 zh 1.33.0: flagged arrivals 3
+招标	keep	ordinary business word, "invite bids"
+肌瘤	keep	real medical term, myoma/fibroid
+乙肝	keep	named disease, hepatitis B
+无邪	keep	real word (天真无邪); judge the word, not the spam examples
+霍一	drop	personal name, concentrated in 3 documents
+发行人	keep	ordinary finance term, "issuer"
+余洛晟	drop	personal name
+认认真真	keep	reduplicated form of 认真, "conscientiously"; mistagged PROPN
+家用车	keep	common noun, "family car"
+小可爱	keep	common word, "cutie", despite spam examples
+张天佑	drop	fictional personal name
+平行四边形	keep	geometry term, "parallelogram"
+赵定国	drop	personal name
+纳兰雪衣	drop	fictional character name
+清秋	keep	literary word, "clear autumn", used as such in the examples
+牛碧	drop	no examples, very concentrated; likely a name or junk
+袁天	drop	piece of a personal name (袁天罡)
+雨峰	drop	given name
+李天雄	drop	fictional character name
+杨涛	drop	personal name
+秦沐	drop	personal name
+胡媚儿	drop	fictional character name
+秦少	drop	name plus title, "Young Master Qin"
+绿柳	keep	common sense "green willows" shows in the examples
+风翊	drop	fictional character name
+周进	drop	personal name or mis-cut string
+羽天齐	drop	fictional character name
+夜影	drop	no examples, concentrated; likely a fiction name
+广州队	drop	sports club
+杨秋	drop	personal name
+楚梦琳	drop	fictional character name
+登贝莱	drop	person (footballer Dembélé)
+李信	drop	personal name
+云翼	drop	name (product plan or fiction), no everyday common sense
+唐金	drop	personal name
+菲利普斯	drop	personal surname (Phillips)
+雷战	drop	fictional character name
+苏信	drop	fictional character name
+扈宇	drop	personal name, single document
+李清	drop	personal name
+潘宝山	drop	person name (fiction character)
+陆黔	drop	person name, concentrated in 2 documents
+数字人民币	keep	established term for the digital yuan, a real word
+林无悔	drop	character name
+韩安康	drop	person name
+沈世韵	drop	character name
+吴晓天	drop	person name
+周宣	drop	character name
+杨玄	drop	fiction character name
+米子轩	drop	person name
+朱由校	drop	historical person
+李文载	drop	person name
+杨斌	drop	person name
+罗马诺	drop	person name (Romano)
+萧言	drop	person or character name
+陈逸寒	drop	person name
+珠江三角洲	keep	major region (Pearl River Delta)
+赵磊	drop	person name
+杨夜	drop	character name
+萧天佑	drop	character name
+虾皮	keep	common food word (dried small shrimp); also the Shopee platform
+谢安	drop	historical person
+高人一等	keep	fixed expression, "a cut above others"
+陆飞	drop	person name, mostly spam text
+爻	keep	real word, line of a hexagram in the Yijing
+德妃	keep	historical consort title, treated as an ordinary title word
+李培诚	drop	character name
+索斯盖特	drop	person name (Southgate)
+阿里山	keep	famous mountain in Taiwan
+萨索洛	drop	sports club (Sassuolo)
+葛老辉	drop	character name
+跤	keep	real word, a fall (摔一跤)
+杜少甫	drop	fiction character name
+林文	drop	person name
+秦卫	drop	character name
+叶凌风	drop	character name
+苏悦儿	drop	character name
+兔女郎	keep	"bunny girl", an ordinary word met outside adult spam
+李修	drop	person name
+赖斯	drop	person name (Rice)
+梁靖	drop	person name in a cast list
+王旭	drop	fiction character's name
+伯恩利	drop	football club and minor foreign town
+李业翎	drop	person name
+李季枫	drop	person name
+洋行	keep	ordinary historical word for a foreign trading firm
+秦南	drop	name only, with no common sense
+苍劲	keep	adjective, "vigorous and bold"
+吴世恭	drop	person name
+肖楠	drop	person name in the examples
+李时珍	drop	historical person
+桥牌	keep	the card game bridge
+江天	drop	counts are mostly personal and company names; literary "river and sky" is rare
+贵宾卡	keep	ordinary word for a VIP card
+埃尔南德斯	drop	foreign surname
+宋怀明	drop	fiction character's name
+费尔南德斯	drop	foreign surname
+李从	drop	piece of the person name 李从文
+睚眦必报	keep	成语
+达峰	keep	"reach a peak", as in 碳达峰
+嗲	keep	real word, "coy, affectedly sweet", despite the spam examples
+莘莘学子	keep	fixed expression
+莱曼	drop	person name
+小宁	drop	given name or nickname
+新课改	keep	established abbreviation for the new curriculum reform
+林楠	drop	person name
+激素类	keep	release's one-word cut, "hormone-type"
+中医学院	keep	release's cut, "college of Chinese medicine"
+乔安娜	drop	foreign given name
+叶兰	drop	mostly a name or spam text; the plant sense is rare
+斯洛文尼亚	keep	country
+武清	drop	district of Tianjin, not nationally famous
+泰兰德	drop	game character
+萧潇	drop	fiction character's name
+肠系膜	keep	anatomical term, "mesentery"
+李杨	drop	person name
+李泽楷	drop	person name
+椎体	keep	anatomical term, "vertebral body"
+中药学	keep	academic subject, Chinese materia medica
+太后	keep	historical title, "empress dowager"
+沌	drop	Bound character, used only in words such as 混沌
+潮州市	keep	Prefecture-level city with suffix
+肠管	keep	Ordinary anatomical word (intestinal tract)
+孟菲斯	keep	Well-known foreign city (Memphis)
+布兰登	drop	Person's name
+张辰	drop	Fictional person's name
+绿树成荫	keep	Fixed expression
+腰际	keep	Real word (waist)
+唐一	drop	Person and company name fragments
+艾伯特	drop	Person's name, also a foundation named after a person
+云浅	drop	Apparent fiction character name
+每时每刻	keep	Fixed expression (every moment)
+泰山队	drop	Sports club
+筷	keep	Dictionary noun for chopsticks, as in 碗筷
+老山	drop	Minor mountain and village name
+华雄	drop	Fictional or historical person
+孔明灯	keep	Ordinary noun (sky lantern)
+比利亚雷亚尔	drop	Football club and minor foreign city
+神经痛	keep	Medical word (neuralgia)
+罗真	drop	Person's name
+麦迪逊	drop	Counts are mainly people's names
+纽卡斯尔联队	drop	Sports club
+鄂尔多斯市	keep	Prefecture-level city with suffix
+惠阳	drop	District of Huizhou, not nationally famous
+热交换器	keep	Ordinary technical noun (heat exchanger)
+罗威	drop	Person's name
+芭比娃娃	keep	Everyday product name (Barbie doll)
+请求权	keep	Legal term (right of claim)
+谢恩	keep	Real word (give thanks for a favour)
+达官贵人	keep	Fixed expression
+寸步不离	keep	Fixed expression
+泗水	keep	River met in classical references, and Surabaya
+肠壁	keep	Ordinary anatomical word
+西维	drop	Fiction character name
+面如死灰	keep	Fixed expression
+龙少	drop	Character's name or form of address for a fictional person
+南岸区	drop	Chongqing district, not nationally famous
+# 2026-12-26 zh 1.33.0: arrivals read 3
+九游	drop	game platform brand, mostly spam
+三皇子	keep	"third prince", a title noun in the release's cut, not a name
+超神	keep	established gaming and internet slang, "godlike"
+看	merge:看#kàn	bare entry beside its keyed word (written 看也) (was keep: core verb; 看也 is only the written form)
+米诺	drop	piece of a person's name (米诺·拉伊奥拉)
+魔狼	keep	genre common noun for a fantasy creature
+咸猪手	keep	real slang word for a groper
+黑素	keep	medical term for melanin, as in 黑素细胞
+包河	drop	district of Hefei, not nationally famous
+幻灵	drop	game or novel coinage, likely from titles
+石家	drop	surname + 家
+富康	drop	car model
+老刘	drop	老 + surname, refers to a person
+鹰王	drop	fictional character's nickname
+古木	keep	real word, ancient trees
+天圆	drop	piece of 天圆地方, examples are garbled spam
+君莫	drop	mis-cut from the character name 君莫笑
+王俊	drop	person name
+中成	merge:中成药	cut piece of 中成药
+血歌	drop	title of a work
+龙天	drop	mainly a person name
+全顺	drop	vehicle model (Ford Transit)
+地灵	merge:人杰地灵	piece of the set phrase
+公牛队	drop	sports club
+惊道	keep	"said in surprise", release's cut like 笑道
+自从〜以后	keep	construction with a slot, a release entry
+跃层	keep	real property term, duplex
+给 + 动词	keep	grammar construction, a release entry
+顺治	keep	reign era name, the sense the examples show
+发梢	keep	ordinary noun, hair ends
+喝一杯	keep	established unit, "have a drink"
+海贼团	keep	common noun for a pirate crew
+赌坊	keep	ordinary noun, gambling house
+锤石	drop	game character (Thresh)
+虚境	keep	genre common noun for a cultivation realm
+重情	merge:重情重义	cut-off piece of the set phrase 重情重义 in every example; not an established word on its own
+二甲	merge:二甲双胍	the examples are mostly the drug name cut short
+无遮挡	merge:遮挡	negator 无 + verb 遮挡 fused, a mis-cut the guide splits (call 18); the verb is an ordinary word despite the spam examples
+化劲	keep	genre-internal common noun of martial-arts fiction (call 13)
+水机	drop	cut-off piece of 软水机, 净水机 and similar, with no single target
+瑜珈	merge:瑜伽	variant spelling of 瑜伽
+一前	merge:一前一后	cut-off piece of 一前一后
+权志龙	drop	real person's name
+众人道	merge:众人	mis-cut of 众人 + 道
+# 2026-12-26 zh 1.33.0: flagged arrivals 4
+秦玉	drop	fictional or personal name
+齐天府	drop	fictional faction name from web fiction
+白族	keep	ethnic group (Bai people)
+维埃拉	drop	person name (Vieira)
+莫兰	drop	person name (surname or character)
+黄帝内经	keep	canonical classic known by name, a cultural landmark
+李景	drop	person name
+# 2026-12-26 zh 1.33.0: arrivals read 4
+轴流	keep	technical term "axial-flow", a real word as cut in 轴流风机
+汉娜	drop	personal given name (Hannah)
+赤果果	keep	established slang word for 赤裸裸, a separate playful form that learners meet
+哨响	keep	两 whole morphemes, not a cut-off piece: used as one noun-like unit "whistle blast" (一声哨响, 哨响之后), so the release's cut stands even though the meaning is the sum of its parts
+# 2026-12-26 zh 1.33.0: flagged arrivals 5
+舒马赫	drop	person name (surname of Schumacher); people drop
+# 2026-12-26 zh 1.33.0: one word listed twice, second pass
+反问道	merge:反问	speech verb with the 道 attached
+惟独	merge:唯独	one word in two spellings
+座垫	merge:坐垫	one word in two spellings
+手动档	merge:手动挡	one word in two spellings
+空当	keep	its own word (kòngdāng, a gap), not 空档 (kòngdàng, a free slot or neutral gear) (was merge:空档: one word in two spellings; 空档 is the commoner)
+结点	keep	its own dictionary entry (a knot; a node), not only a spelling of 节点 (was merge:节点: one word in two spellings)
+补补	merge:补	verb repeated
+陪笑	merge:赔笑	one word in two spellings
+# 2026-12-26 zh 1.33.0: checks after the second pass
+空档	keep	its own word beside 空当
+# 2026-12-26 zh 1.33.0: counts filed under the wrong word
+亲民党	split:亲民党|亲=亲	nearly every count is the word 亲, filed under the party by the release
+# 2026-12-26 zh 1.33.0: counts filed under the wrong word, arrivals
+衣	keep	dictionary word for clothing (衣食住行, 上衣下裳), written alone

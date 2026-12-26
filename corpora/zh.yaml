@@ -49,6 +49,9 @@ sources:
       (documents arrive grouped by crawl file, so many shallow reads beat few deep ones). Simplified only:
       a line OpenCC t2s changes is dropped, and a document whose lines are 20 % or more Traditional is
       dropped whole (hygiene simplified_only; Honeyeater doc 06 §Simplified only).
+      2026-12-26 count (release 1.33.0): 28 of the 72 files read are left out, because lottery, casino and
+      adult pages fill them: 5, 7, 32-39, 53-67 and 69-71 (positions 22-29, 43-57, 59-61, 74, 76 in the list
+      below). 21 clean files were read a second shard deep instead. Files 3, 4, 6, 9, 74, 75 and 77 were not read.
     segment_lang: zho_Hans
     urls:
       - https://data.hplt-project.org/two/cleaned/zho_Hans/10.jsonl.zst
