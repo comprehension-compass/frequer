@@ -297,7 +297,7 @@ silently undo a dispersion ranking. See the report's note in the pilot summary.
 
 ### Chinese (zh)
 
-zh counts through `jieba-zh` with lemma release 1.6.4 (its segmenter decides the words; units give separable verbs
+zh counts through `jieba-zh` with lemma release 1.33.0 (its segmenter decides the words; units give separable verbs
 and 成语). **Simplified only, never folded** (Honeyeater doc 06): with `hygiene.simplified_only` a line OpenCC
 `t2s` changes is dropped, and a document whose lines are at least `traditional_doc_share` (0.2) Traditional is
 dropped whole. `langid_aliases: [wuu]` keeps the Mandarin py3langid labels Wu. Both options stay out of a shard's
